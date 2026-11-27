@@ -4,7 +4,7 @@ Biography
 
 Ahmadreza Samadi · Ahmad Samadi · Technology entrepreneur
 
-Ahmadreza Samadi, also known as Ahmad Samadi, is a Dubai-based technology entrepreneur. As Co-Founder & Technical Lead of Appraiva, Samadi builds AI products. As Co-Founder & CEO, he runs Royal Abraj Group. He writes about how businesses decide what to build, check and measure.
+Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based in Dubai. He is Co-Founder & Technical Lead at Appraiva and Co-Founder & CEO of Royal Abraj Group. His official profiles link his work under both names to Appraiva and Royal Abraj Group.
 
 Continue reading: [AI for property decisions](https://a-samadi.com/topics/ai-real-estate.html) · [Signature ideas](https://a-samadi.com/ideas.html)
 
