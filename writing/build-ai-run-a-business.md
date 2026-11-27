@@ -4,7 +4,7 @@ Essay · Building and operating
 
 By [Ahmadreza Samadi](https://a-samadi.com/about.html) · 9 November 2026
 
-I do two jobs that look at AI from opposite sides. At Appraiva, I build it. At Royal Abraj Group in Dubai, I run a business that has to live with what it does. Each job keeps the other honest.
+Running a business changed how I build AI products. I’m Ahmadreza Samadi. At Appraiva, I start with the decision the product should improve. At Royal Abraj, I ask who will check the answer and what an accepted result costs once review and corrections are included.
 
 ## The builder’s side: the model is the smaller part
 
