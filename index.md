@@ -2,7 +2,7 @@ Technology Entrepreneur · Dubai, UAE
 
 # Ahmadreza Samadi
 
-I build AI, and I run a business that has to live with it.
+I build AI products around real business problems.
 
 Co-Founder & Technical Lead at Appraiva. Co-Founder & CEO of Royal Abraj Group.
 
