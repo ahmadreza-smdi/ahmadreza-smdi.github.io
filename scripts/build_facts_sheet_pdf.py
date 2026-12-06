@@ -10,8 +10,8 @@ from pathlib import Path
 import argparse
 
 TEMPLATE_SHA256 = "ed936749f74ea12790d27fc49dc6bebd1f33f0869af2c55f4a5fb8291fedf58c"
-PUBLISHED_SHA256 = "a9cfd8ffb478b3e0da9c19d1dbd2fb6de1d3b9ec6aeda5e8ad36d522f88dd27b"
-SUMMARY = "I build AI, and I run a business that has to live with it."
+PUBLISHED_SHA256 = "359aacd676766a17836691c9b5d7da492b0eabd70fdda6978d9f631c44d633a8"
+SUMMARY = "I build AI products around real business problems."
 
 
 def build(template):

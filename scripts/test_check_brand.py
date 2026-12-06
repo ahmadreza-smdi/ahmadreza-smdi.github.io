@@ -5,6 +5,7 @@ from pathlib import Path
 import tempfile
 import unittest
 from check_brand import audit, review, inspect_page, document_findings, PROFILES
+from check_brand import IDENTITY_LEADS
 from seo_document import public_url
 
 FIXTURES = Path(__file__).with_name("fixtures") / "brand"
@@ -14,10 +15,11 @@ RULES = set(
 DESC = "A prepared example gives the reviewer enough information to identify the document, understand its purpose and decide whether the public text is accurate."
 
 
-def markup(path, lang, head="", body="", description=DESC, h1="Fixture"):
+def markup(path, lang, head="", body="", description=DESC, h1="Fixture", position=None):
+    lead = f'<p class="hero-statement">{position or IDENTITY_LEADS[lang]}</p>'
     return (
         f'<html lang="{lang}"><head><title>Example {lang}</title><meta name="description" content="{description}">'
-        f'<link rel="canonical" href="{public_url(path)}">{head}</head><body><main><h1>{h1}</h1>{body}</main></body></html>'
+        f'<link rel="canonical" href="{public_url(path)}">{head}</head><body><main><h1>{h1}</h1>{lead}{body}</main></body></html>'
     )
 
 
@@ -39,6 +41,14 @@ def graph(data):
 
 
 class BrandRules(unittest.TestCase):
+    def test_identity_pages_require_the_approved_position(self):
+        for path in ("index.html", "about.html"):
+            for wrong in ("I build AI, and I run a business that has to live with it.",
+                          "I build AI for property decisions."):
+                text = markup(path, "en", position=wrong)
+                findings = inspect_page(path, text)[-1]
+                self.assertIn("BR-IDENTITY-LEAD", {finding.rule for finding in findings})
+
     def test_fixtures(self):
         seen = set()
         for f in sorted(FIXTURES.glob("*.json")):
@@ -244,7 +254,7 @@ class BrandRules(unittest.TestCase):
             names = ["index.html", "fa/index.html"]
             sitemap(root, map(public_url, names))
             for path in names:
-                (root / path).write_text(markup(path, "en"))
+                (root / path).write_text(markup(path, "en", position=IDENTITY_LEADS["fa"] if path.startswith("fa/") else None))
             _, hits = audit(root, None, False)
             self.assertEqual({r.rule for r in hits}, {"SEO-HREFLANG", "SEO-META"})
 

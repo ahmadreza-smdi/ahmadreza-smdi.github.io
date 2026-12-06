@@ -12,7 +12,7 @@ REVISIONS = {path: revision['modified'] for revision in json.loads((ROOT / 'loca
              for path in revision['paths']}
 PERSON = 'https://a-samadi.com/#person'
 PORTRAIT = 'https://a-samadi.com/assets/img/ahmadreza-samadi-hero.jpg'
-DESCRIPTION = 'Dubai-based technology entrepreneur who builds AI as Co-Founder & Technical Lead of Appraiva and runs Royal Abraj Group as Co-Founder & CEO.'
+DESCRIPTION = 'Dubai-based technology entrepreneur who builds AI products around real business problems as Co-Founder & Technical Lead of Appraiva and leads Royal Abraj Group as Co-Founder & CEO.'
 NAME = 'Ahmadreza Samadi'
 MARKDOWN_LINK = re.compile(r'<link rel="alternate" type="text/markdown" href="[^"]+"\s*/?>')
 SCHEMA = re.compile(r'(<script\b[^>]*type=["\']application/ld\+json["\'][^>]*>)(.*?)(</script>)', re.S)

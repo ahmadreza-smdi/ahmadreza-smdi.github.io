@@ -66,6 +66,8 @@ Samadi explains this approach in [Start with the decision, then build the AI](ht
 
 ## Public reference
 
+[Visit Appraiva’s company website](https://appraiva.com/).
+
 [Appraiva’s founder and launch announcement, 12 January 2024](https://appraiva.com/blog/meet-the-founders-finding-real-estate-deals-for-investors-with-ai-that-can-see), identifies Ahmadreza Samadi as Co-Founder & Lead Data Architect and describes the platform’s early beta at that time. The historical title and beta reference belong to January 2024; his current title is Co-Founder & Technical Lead.
 
 Continue reading: [Signature ideas](https://a-samadi.com/ideas.html) · [Related reading path](https://a-samadi.com/topics/ai-real-estate.html)

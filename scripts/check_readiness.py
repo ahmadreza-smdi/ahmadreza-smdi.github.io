@@ -9,6 +9,7 @@ from urllib.parse import urlsplit
 
 from answer_resources import PAGES, mirror_path, markdown
 from check_internal_links import site_pages
+from check_weekly_videos import pages as weekly_pages
 from readiness import MODULES
 from seo_document import Document, nodes
 
@@ -25,6 +26,20 @@ def vocabulary(doc):
     return sorted((el.get('property'), el.get('content')) for el in doc.tags('meta') if el.get('property').startswith('profile:'))
 
 def evidence(doc):
+    # Weekly links are reproducible from the registry and checked by the hub builder.
+    # Keep the pinned main copy independent of future additions to that list.
+    dynamic = next((node for node in doc.tags('section') if node.get('aria-labelledby') == 'weekly-videos'), None)
+    if dynamic:
+        main = next(iter(doc.tags('main')))
+        index = main.children.index(dynamic)
+        del main.children[index]
+        try:
+            return evidence_values(doc)
+        finally:
+            main.children.insert(index, dynamic)
+    return evidence_values(doc)
+
+def evidence_values(doc):
     graphs = [json.loads(block) for block in doc.blocks()]
     return digest([graphs, vocabulary(doc)]), digest([el.text() for el in doc.tags('main')])
 
@@ -109,6 +124,9 @@ def film_texts(root):
         for details in doc.tags('details'):
             if 'transcript' in details.get('class').split():
                 options.add(' '.join(p.text() for p in doc.tags('p') if p.within(lambda n:n is details)))
+        if source.startswith('/assets/weekly/'):
+            editions = json.loads((root / source.lstrip('/')).with_name('transcripts.json').read_text())
+            options = {' '.join(lines) for lines in editions.values()}
         tracks={e.get('src') for e in doc.tags('track') if e.get('kind')=='captions'}
         for filename in tracks:
             cues=(root/filename.lstrip('/')).read_text().splitlines()
@@ -133,8 +151,13 @@ def parity(doc,expected):
 def main():
     pins=json.loads(PINS.read_text())
     bad=[];films=film_texts(ROOT)
+    weekly = weekly_pages(ROOT)
     for path in site_pages(ROOT):
         rel=path.relative_to(ROOT).as_posix();raw=path.read_text();doc=Document(raw);pin=pins['pages'].get(rel)
+        if rel in weekly:
+            for error in hygiene(doc, raw, digest([])) + landmarks(doc, rel) + media(doc, films):
+                bad.append((rel, error))
+            continue
         if pin is None:bad.append((rel,'missing evidence review'));continue
         for error in parity(doc,pin[:2])+hygiene(doc,raw,pin[2])+landmarks(doc,rel)+widgets(doc,rel)+media(doc,films):
             bad.append((rel,error))

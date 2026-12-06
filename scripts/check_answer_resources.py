@@ -18,7 +18,7 @@ FACTS = {
     'appraiva_role':r'(technical lead|راهبر فنی|مدیر فنی|قائد.{0,4}تقني|القيادة التقنية|قائدا تقنيا|تقنياً).{0,80}Appraiva|Appraiva.{0,100}(technical lead|راهبر فنی|تقنی|تقني)',
     'royal_role':r'(CEO|مدیرعامل|مدیر عامل|رئيس.{0,8}تنفيذي).{0,90}(Royal Abraj|رویال ابراج|رويال أبراج)|(Royal Abraj|رویال ابراج|رويال أبراج).{0,90}(CEO|مدیرعامل|مدیر عامل|رئيس.{0,8}تنفيذي)',
     'dubai':r'Dubai|دبی|دبي',
-    'position':r'I build AI, and I run a business|هوش مصنوعی می.سازم و|أبني الذكاء الاصطناعي وأدير|أبني الذكاء الاصطناعي، وأدير'
+    'position':r'I build AI products around real business problems|I build AI, and I run a business|هوش مصنوعی می.سازم و|أبني الذكاء الاصطناعي وأدير|أبني الذكاء الاصطناعي، وأدير'
 }
 
 def equal(actual, expected, what):

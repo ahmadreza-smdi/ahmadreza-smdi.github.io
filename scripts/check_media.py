@@ -5,7 +5,7 @@ import re
 from urllib.parse import urljoin, urlsplit, unquote
 from xml.etree import ElementTree
 from check_internal_links import protected, site_pages
-from enrich_metadata import local_image_dimensions, video_nodes, video_datetime_issues, first_public_time
+from enrich_metadata import local_image_dimensions, video_nodes, video_datetime_issues, first_public_time, weekly_film_content
 from seo_document import Document, SITE, public_url, nodes
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -33,7 +33,9 @@ def film_issues(root, film):
     if not (content or embed) or any(not reachable(root, u) for u in (content, embed) if u):
         issues.append("missing or unreadable contentUrl/embedUrl")
     when = film.get("uploadDate") or ""
-    if not isinstance(when, str) or not when.endswith("+03:30") or video_datetime_issues(when):
+    weekly = weekly_film_content(content)
+    if (not isinstance(when, str) or (not weekly and not when.endswith("+03:30"))
+            or video_datetime_issues(when, allow_date=weekly)):
         issues.append("invalid uploadDate or publishing offset")
     first = first_public_time(content)
     if first and when != first:

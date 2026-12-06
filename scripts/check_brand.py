@@ -14,7 +14,7 @@ import unicodedata
 from urllib.parse import urljoin, urlsplit
 from xml.etree import ElementTree
 
-from enrich_metadata import visible_trail
+from enrich_metadata import visible_trail, video_datetime_issues, weekly_film_content
 from redirect_stubs import inspect as inspect_redirect_stub
 from seo_document import Document, SITE, nodes, public_url
 from check_internal_links import site_pages as pages
@@ -301,6 +301,13 @@ def chronology_reversed(published, modified):
         return False
 
 
+IDENTITY_LEADS = {
+    "en": "I build AI products around real business problems.",
+    "fa": "محصولات هوش مصنوعی را حول مسائل واقعی کسب‌وکار می‌سازم.",
+    "ar": "أبني منتجات الذكاء الاصطناعي انطلاقاً من مشكلات الأعمال الفعلية.",
+}
+
+
 def inspect_page(path, raw, expected_hub=None):
     doc = Document(raw)
     url = public_url(path)
@@ -311,6 +318,14 @@ def inspect_page(path, raw, expected_hub=None):
 
     def hit(rule, field, msg, value):
         out.append(finding(rule, path, field, msg, value))
+
+    if re.fullmatch(r"(?:(?:fa|ar)/)?(?:index|about)\.html", path):
+        approved = IDENTITY_LEADS[lang]
+        leads = [el.text() for el in doc.tags("p")
+                 if (path.endswith("about.html") and el.within(lambda parent: parent.tag == "main"))
+                 or "hero-statement" in el.get("class").split()]
+        if approved not in leads:
+            hit("BR-IDENTITY-LEAD", "visible position", "missing the approved position", leads)
 
     for field, text in [
         ("title", e.text())
@@ -616,7 +631,13 @@ def inspect_page(path, raw, expected_hub=None):
                         actual,
                     )
         for key in ("datePublished", "dateModified", "dateCreated", "uploadDate"):
-            if key in n and not validate_date(n[key]):
+            if key not in n:
+                continue
+            if key == "uploadDate" and weekly_film_content(n.get("contentUrl")):
+                valid = not video_datetime_issues(n[key], allow_date=True)
+            else:
+                valid = validate_date(n[key])
+            if not valid:
                 hit("SEO-DATES", key, "invalid time, offset or future date", n[key])
         if (
             n.get("dateModified")
@@ -683,8 +704,8 @@ def document_findings(path, text):
     llms = path.startswith("llms")
     if llms:
         summary = next((line[2:] for line in text.splitlines() if line.startswith("> ")), "")
-        if property_first(summary):
-            hit("BR-IDENTITY-LEAD", "catalogue summary", "property leads the personal identity", summary)
+        if summary != IDENTITY_LEADS["en"]:
+            hit("BR-IDENTITY-LEAD", "catalogue summary", "missing the approved position", summary)
     if profile or llms:
         for line in text.splitlines():
             line = line.strip()

@@ -11,7 +11,7 @@ from seo_document import Document, SITE
 
 class PageQuality(unittest.TestCase):
     def test_identity_lead_including_a_property_study(self):
-        def check(node, path="index.html"):
+        def check(node, path="studies/rent-burden/index.html"):
             raw = '<html lang="en"><head><script type="application/ld+json">' + json.dumps(node) + '</script></head></html>'
             return {f.rule for f in inspect_page(path, raw)[-1]}
         for field, value in (("description", "Real estate before AI"), ("knowsAbout", ["Housing", "Business AI"]),

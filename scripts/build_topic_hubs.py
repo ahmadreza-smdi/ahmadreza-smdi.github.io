@@ -115,6 +115,18 @@ def _render(data, hub, language):
     alternates = [f'<link rel="alternate" hreflang="{code}" href="{urls[code]}">'
                   for code in ("en", "fa", "ar")]
     alternates.append(f'<link rel="alternate" hreflang="x-default" href="{urls["en"]}">')
+    weekly = ""
+    if hub["id"] == "tech-explained" and language in {"en", "fa"}:
+        index = ROOT / "locales/weekly-videos.json"
+        items = json.loads(index.read_text()) if index.exists() else {}
+        entries = [editions[language] for editions in items.values() if language in editions]
+        if entries:
+            heading = "Weekly videos" if language == "en" else "ویدیوهای هفتگی"
+            links = "".join(
+                f'<li><a href="{escape(item["path"])}">{escape(item["title"])}</a></li>'
+                for item in reversed(entries)
+            )
+            weekly = f'<section aria-labelledby="weekly-videos"><h2 id="weekly-videos">{heading}</h2><ul>{links}</ul></section>'
     rtl_head = ""
     if language != "en":
         rtl_head = ('<link rel="preload" as="font" type="font/woff2" '
@@ -270,7 +282,7 @@ def _render(data, hub, language):
 <h2 id="reading-path">{escape(copy["reading_heading"])}</h2>
 {chr(10).join(cards)}
 {additional}
-<section aria-labelledby="topic-film-heading">
+{weekly}<section aria-labelledby="topic-film-heading">
 <h2 id="topic-film-heading">{escape(film["heading"])}</h2>
 <p>{escape(film["summary"])}</p>
 <p>{tagged_link(destinations[film["resource"]], film["resource"], film["label"])}</p>{playlist_html}
