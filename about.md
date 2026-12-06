@@ -20,7 +20,7 @@ Data Engineer at Oxfam Novib, September 2022–June 2023, building Azure data in
 
 Predictive customer segmentation at MCI.
 
-I build AI, and I run a business that has to live with it.
+I build AI products around real business problems.
 
 ## At a glance — October 2026
 
