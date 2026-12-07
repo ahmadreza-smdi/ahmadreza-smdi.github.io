@@ -2,7 +2,7 @@ Wait, That’s Tech? · Battery design
 
 # Two batteries, one foldable phone: how the battery reading works
 
-A foldable phone can use two batteries to fit around its hinge while showing one charge reading. That reading estimates usable energy across the system; averaging the two percentages can mislead.
+Many foldable phones use two battery cells because the hinge divides the space inside the phone. You still see one charge level. The phone estimates the battery system’s remaining charge as a whole, so averaging two cell percentages can mislead when the cells have different capacities. [[Source 1]](https://www.ti.com/lit/SLUA364)
 
 Continue reading: [Tech, explained](https://a-samadi.com/topics/tech-explained.html) · [Signature ideas](https://a-samadi.com/ideas.html)
 

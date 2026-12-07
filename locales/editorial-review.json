@@ -1,0 +1,51 @@
+{
+  "writing/foldable-two-batteries.html": {
+    "sources": [
+      "https://www.ti.com/lit/SLUA364"
+    ],
+    "modified": "2026-12-07T17:19:47+03:30"
+  },
+  "writing/why-wifi-is-slow-with-full-bars.html": {
+    "sources": [
+      "https://support.google.com/googlehome/answer/6246489"
+    ],
+    "modified": "2026-12-07T17:19:47+03:30"
+  },
+  "writing/how-contactless-cards-work.html": {
+    "sources": [
+      "https://nfc-forum.org/learn/what-nfc-does"
+    ],
+    "modified": "2026-12-07T17:19:47+03:30"
+  },
+  "writing/why-phone-stops-charging-at-80.html": {
+    "sources": [
+      "https://support.apple.com/en-us/108055",
+      "https://support.google.com/pixelphone/answer/17412942",
+      "https://support.apple.com/en-us/105105"
+    ],
+    "modified": "2026-12-07T17:19:47+03:30"
+  },
+  "writing/why-full-storage-slows-computer.html": {
+    "sources": [
+      "https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/introduction-to-the-page-file",
+      "https://support.microsoft.com/en-gb/windows/deployment/updates-lifecycle/free-up-space-for-windows-updates",
+      "https://www.kingston.com/en/blog/servers-and-data-centers/garbage-collection",
+      "https://support.apple.com/guide/activity-monitor/view-memory-usage-actmntr1004/mac"
+    ],
+    "modified": "2026-12-07T17:19:47+03:30"
+  },
+  "writing/incognito-private-browsing.html": {
+    "sources": [
+      "https://support.google.com/chrome/answer/95464?hl=en"
+    ],
+    "modified": "2026-12-07T17:19:47+03:30"
+  },
+  "fa/writing/passkeys-face-id.html": {
+    "sources": [
+      "https://fidoalliance.org/passkeys/",
+      "https://support.apple.com/en-us/102195",
+      "https://www.w3.org/TR/webauthn-3/"
+    ],
+    "modified": "2026-12-07T17:19:47+03:30"
+  }
+}

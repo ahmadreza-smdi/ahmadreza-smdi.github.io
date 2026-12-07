@@ -2308,7 +2308,7 @@
       "language": "en",
       "type": "Article",
       "title": "Two batteries, one foldable phone: how the battery reading works",
-      "description": "See where two battery cells fit around the hinge and why a phone with two batteries can show one charge level and what that means in practice.",
+      "description": "See why the hinge can split the space for battery cells, how a foldable phone shows one charge level, and why averaging two percentages can mislead.",
       "date_published": "2026-10-03"
     },
     {
@@ -2340,7 +2340,7 @@
       "language": "en",
       "type": "Article",
       "title": "How does a contactless card work without a battery?",
-      "description": "Follow a tap from the terminal’s radio field to the card’s chip. See how the terminal powers the card and how the card sends payment data back.",
+      "description": "Follow a payment tap from the terminal’s radio field to the card’s chip, and see how the card gets power and sends data back to the terminal.",
       "date_published": "2026-10-10T03:05:36+03:30"
     },
     {
@@ -2404,7 +2404,7 @@
       "language": "en",
       "type": "Article",
       "title": "Does Incognito actually make you invisible?",
-      "description": "When you close an Incognito window, what disappears from your device? Follow a gift purchase through browser history, cookies, saved files and website records.",
+      "description": "See what Chrome drops when you close all Incognito windows, what stays on the device and what websites and the network can still see.",
       "date_published": "2026-10-05"
     },
     {
@@ -2596,7 +2596,7 @@
       "language": "en",
       "type": "Article",
       "title": "Why does your computer slow down when storage is almost full?",
-      "description": "See what happens when a drive runs low on space for temporary files, memory overflow and SSD housekeeping, and when freeing space can help.",
+      "description": "A nearly full drive leaves less room for updates, temporary files, paging and SSD housekeeping. See which storage and memory checks to make first.",
       "date_published": "2026-10-09"
     },
     {
@@ -2612,7 +2612,7 @@
       "language": "en",
       "type": "Article",
       "title": "Why does your phone stop charging at 80%?",
-      "description": "A phone can pause at 80% because of a charge limit, its learned routine or heat. Check the setting and the conditions around the pause to tell the causes apart.",
+      "description": "A charge limit, adaptive charging and a heat pause can all stop a phone at 80%. Check which cause fits before you change your charging settings.",
       "date_published": "2026-10-05"
     },
     {
@@ -2636,7 +2636,7 @@
       "language": "en",
       "type": "Article",
       "title": "Why is Wi-Fi slow even with full bars?",
-      "description": "Full bars measure the signal to your router. Learn how to tell whether the slowdown is on your device, your local network or your internet connection.",
+      "description": "Full bars tell you about the signal to your router. Compare devices, services and your internet connection to work out where the slowdown starts.",
       "date_published": "2026-10-10T06:01:29+03:30"
     }
   ]

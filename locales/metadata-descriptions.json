@@ -716,10 +716,10 @@
     "title": "مدل تصمیم‌گیری Jev در یک فرایند کسب‌وکار چه کاری می‌کند؟"
   },
   "fa/writing/passkeys-face-id.html": {
-    "previous": "احمدرضا صمدی توضیح می‌دهد پاس‌کی چگونه کار می‌کند، Face ID چه نقشی دارد، سایت چه اطلاعاتی می‌گیرد و بازیابی پس از گم‌شدن گوشی به چه چیزهایی بستگی دارد.",
-    "description": "Face ID استفاده از پاسکی یا کلید عبور را روی دستگاه تأیید می‌کند. مسیر ورود را دنبال کنید تا ببینید سایت چه مدرکی می‌گیرد و داده چهره چرا روی دستگاه می‌ماند.",
-    "previous_title": "پاس‌کی چیست و چرا Face ID رمز عبور شما نیست؟ | احمدرضا صمدی",
-    "title": "پاسکی یا کلید عبور چه فرقی با Face ID در ورود به سایت دارد؟"
+    "previous": "Face ID استفاده از پاسکی یا کلید عبور را روی دستگاه تأیید می‌کند. مسیر ورود را دنبال کنید تا ببینید سایت چه مدرکی می‌گیرد و داده چهره چرا روی دستگاه می‌ماند.",
+    "description": "پاس‌کی امکان ورود بدون وارد کردن رمز عبور را فراهم می‌کند. ببینید Face ID روی دستگاه چه چیزی را تأیید می‌کند و سایت هنگام ورود چه مدرکی را بررسی می‌کند.",
+    "previous_title": "پاسکی یا کلید عبور چه فرقی با Face ID در ورود به سایت دارد؟",
+    "title": "پاس‌کی چیست و Face ID در ورود با آن چه نقشی دارد؟"
   },
   "fa/writing/verify-ai-image-claims.html": {
     "previous": "برای بررسی عکس و ادعای همراه آن، منبع اصلی را پیدا کنید، جست‌وجوی معکوس انجام دهید، نشانه‌های منشأ را ببینید و تأیید مستقل بخواهید.",
@@ -806,16 +806,16 @@
     "title": "Connecting apps to AI: account access and approvals"
   },
   "writing/foldable-two-batteries.html": {
-    "previous": "See how two batteries power a folding phone with one charge indicator. Different cell capacities explain why averaging the two percentages can mislead you.",
-    "description": "See where two battery cells fit around the hinge and why a phone with two batteries can show one charge level and what that means in practice.",
-    "previous_title": "Do foldable phones have two batteries and one charge level?",
-    "title": "Why Do Foldable Phones Have Two Batteries?"
+    "previous": "See where two battery cells fit around the hinge and why a phone with two batteries can show one charge level and what that means in practice.",
+    "description": "See why the hinge can split the space for battery cells, how a foldable phone shows one charge level, and why averaging two percentages can mislead.",
+    "previous_title": "Why Do Foldable Phones Have Two Batteries?",
+    "title": "Do Foldable Phones Have Two Batteries?"
   },
   "writing/how-contactless-cards-work.html": {
-    "previous": "Trace a contactless payment from the reader's radio field to the card's chip. See how a tap supplies power and carries payment data back to the terminal.",
-    "description": "Follow a tap from the terminal’s radio field to the card’s chip. See how the terminal powers the card and how the card sends payment data back.",
-    "previous_title": "How contactless cards work without a battery inside",
-    "title": "How Do Contactless Cards Work Without a Battery?"
+    "previous": "Follow a tap from the terminal’s radio field to the card’s chip. See how the terminal powers the card and how the card sends payment data back.",
+    "description": "Follow a payment tap from the terminal’s radio field to the card’s chip, and see how the card gets power and sends data back to the terminal.",
+    "previous_title": "How Do Contactless Cards Work Without a Battery?",
+    "title": "How Does a Tap-to-Pay Card Work Without a Battery?"
   },
   "writing/how-many-coffees-to-break-even.html": {
     "previous": "A fictional cafe sells 100 coffees for $500 and makes $0 operating profit. Follow its costs to understand contribution and break-even.",
@@ -836,10 +836,10 @@
     "title": "How ZIP files compress data and restore every byte"
   },
   "writing/incognito-private-browsing.html": {
-    "previous": "A simple gift-shopping story explains Incognito, cookies, website records, saved files and what private browsing actually hides. By Ahmadreza Samadi.",
-    "description": "When you close an Incognito window, what disappears from your device? Follow a gift purchase through browser history, cookies, saved files and website records.",
-    "previous_title": "Does Incognito actually make you invisible? | Ahmadreza Samadi",
-    "title": "What Incognito mode hides and who can see your browsing"
+    "previous": "When you close an Incognito window, what disappears from your device? Follow a gift purchase through browser history, cookies, saved files and website records.",
+    "description": "See what Chrome drops when you close all Incognito windows, what stays on the device and what websites and the network can still see.",
+    "previous_title": "What Incognito mode hides and who can see your browsing",
+    "title": "What Does Incognito Mode Hide, and Who Can Still See?"
   },
   "writing/iphone-duo-price-per-day.html": {
     "previous": "A 104-second film turns the $800 US launch-price gap between iPhone Duo and iPhone 18 Pro into a daily comparison, with the assumptions made clear.",
@@ -872,16 +872,16 @@
     "title": "Why AI forgets earlier messages in a long conversation"
   },
   "writing/why-full-storage-slows-computer.html": {
-    "previous": "See why a nearly full drive leaves less room for temporary files, memory overflow and SSD housekeeping. These examples explain when freeing space can help.",
-    "description": "See what happens when a drive runs low on space for temporary files, memory overflow and SSD housekeeping, and when freeing space can help.",
-    "previous_title": "Does full storage slow down a computer with free RAM?",
-    "title": "Why Full Storage Can Slow Your Computer Even With Free RAM"
+    "previous": "See what happens when a drive runs low on space for temporary files, memory overflow and SSD housekeeping, and when freeing space can help.",
+    "description": "A nearly full drive leaves less room for updates, temporary files, paging and SSD housekeeping. See which storage and memory checks to make first.",
+    "previous_title": "Why Full Storage Can Slow Your Computer Even With Free RAM",
+    "title": "Can Full Storage Slow Your Computer Even With Free RAM?"
   },
   "writing/why-phone-stops-charging-at-80.html": {
-    "previous": "A chosen limit, a learned routine and a heat pause can look similar. They have different triggers and different ways to resume charging.",
-    "description": "A phone can pause at 80% because of a charge limit, its learned routine or heat. Check the setting and the conditions around the pause to tell the causes apart.",
-    "previous_title": "Why does your phone stop charging at 80%? | Ahmadreza Samadi",
-    "title": "Why your phone stops charging at 80% and what to check"
+    "previous": "A phone can pause at 80% because of a charge limit, its learned routine or heat. Check the setting and the conditions around the pause to tell the causes apart.",
+    "description": "A charge limit, adaptive charging and a heat pause can all stop a phone at 80%. Check which cause fits before you change your charging settings.",
+    "previous_title": "Why your phone stops charging at 80% and what to check",
+    "title": "Why Does My Phone Stop Charging at 80%?"
   },
   "writing/why-usb-c-cables-differ.html": {
     "previous": "USB-C describes the connector. Power, file-transfer speed and video support are separate capabilities to check in the whole connection.",
@@ -890,9 +890,9 @@
     "title": "Why USB-C cables with the same plug charge differently"
   },
   "writing/why-wifi-is-slow-with-full-bars.html": {
-    "previous": "Full Wi-Fi bars measure signal strength between your device and router. Compare local congestion, the internet connection and the service to locate the slowdown.",
-    "description": "Full bars measure the signal to your router. Learn how to tell whether the slowdown is on your device, your local network or your internet connection.",
-    "previous_title": "Why Wi-Fi can be slow even when you have full bars",
-    "title": "Why Is Wi-Fi Slow With Full Bars?"
+    "previous": "Full bars measure the signal to your router. Learn how to tell whether the slowdown is on your device, your local network or your internet connection.",
+    "description": "Full bars tell you about the signal to your router. Compare devices, services and your internet connection to work out where the slowdown starts.",
+    "previous_title": "Why Is Wi-Fi Slow With Full Bars?",
+    "title": "Full Wi-Fi Bars but Slow Internet? What to Check"
   }
 }
