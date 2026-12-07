@@ -1,33 +1,5 @@
 [
   {
-    "rule": "BR-HYPE",
-    "path": "writing/passkeys-face-id.html",
-    "field": "JSON-LD description",
-    "fingerprint": "9952c99d369cbcb48d37a21cb99b3c54a7ab040b263f41bd96b41e1d1778e088",
-    "reason": "The passkey explanation uses “unlock” literally for device authentication. It makes no marketing claim."
-  },
-  {
-    "rule": "BR-HYPE",
-    "path": "writing/passkeys-face-id.html",
-    "field": "description",
-    "fingerprint": "9952c99d369cbcb48d37a21cb99b3c54a7ab040b263f41bd96b41e1d1778e088",
-    "reason": "The passkey explanation uses “unlock” literally for device authentication. It makes no marketing claim."
-  },
-  {
-    "rule": "BR-HYPE",
-    "path": "writing/passkeys-face-id.html",
-    "field": "og:description",
-    "fingerprint": "9952c99d369cbcb48d37a21cb99b3c54a7ab040b263f41bd96b41e1d1778e088",
-    "reason": "The passkey explanation uses “unlock” literally for device authentication. It makes no marketing claim."
-  },
-  {
-    "rule": "BR-HYPE",
-    "path": "writing/passkeys-face-id.html",
-    "field": "twitter:description",
-    "fingerprint": "9952c99d369cbcb48d37a21cb99b3c54a7ab040b263f41bd96b41e1d1778e088",
-    "reason": "The passkey explanation uses “unlock” literally for device authentication. It makes no marketing claim."
-  },
-  {
     "rule": "BR-LINKS",
     "path": "studies/rent-own-2026/rent-own-study-source.zip!build_preview.py",
     "field": "download URL",

@@ -6,7 +6,7 @@ Start by checking the claim attached to the image. Search for earlier copies, lo
 
 By [Ahmadreza Samadi](https://a-samadi.com/about.html) · 3 October 2026
 
-Updated 14 October 2026
+Updated 7 December 2026
 
 ## At a glance
 

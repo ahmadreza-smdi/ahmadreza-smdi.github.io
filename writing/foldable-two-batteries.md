@@ -8,7 +8,7 @@ Continue reading: [Tech, explained](https://a-samadi.com/topics/tech-explained.h
 
 By [Ahmadreza Samadi](https://a-samadi.com/about.html) · 3 October 2026
 
-Updated 19 October 2026
+Updated 7 December 2026
 
 ## At a glance
 
