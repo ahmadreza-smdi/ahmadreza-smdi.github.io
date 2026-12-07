@@ -48,6 +48,8 @@ If a claim cannot be corroborated, mark it unresolved rather than treating the i
 
 The [Instagram carousel](https://www.instagram.com/p/Dd8rwIEirNj/) and [LinkedIn document](https://www.linkedin.com/feed/update/urn:li:activity:7511370607213715456/) show the three explicitly AI-generated example photos and the short verification workflow.
 
+[How I decide where to rely on AI in a business](https://a-samadi.com/writing/build-ai-run-a-business.html)
+
 ## Sources
 
 - [C2PA: Content Credentials, provenance limits and factual accuracy](https://spec.c2pa.org/specifications/specifications/2.4/explainer/Explainer.html)
