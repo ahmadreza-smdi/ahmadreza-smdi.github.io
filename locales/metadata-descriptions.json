@@ -486,8 +486,10 @@
     "description": "Zara reviews an AI-generated research result. Follow her questions about the evidence, assumptions and limitations behind a polished answer in this fictional case."
   },
   "writing/building-energy-audit-decisions.html": {
-    "previous": "Mira, a fictional building manager, sees a high energy bill and wants new equipment. Instead of choosing a machine from one number, she asks for the building assets and operations to be assessed.",
-    "description": "A fictional building manager investigates a high energy bill. Follow the audit questions about equipment and daily operation before deciding what to replace."
+    "previous": "A fictional building manager investigates a high energy bill. Follow the audit questions about equipment and daily operation before deciding what to replace.",
+    "description": "Follow a fictional building manager from a high energy bill to an audit of equipment and operating patterns before she decides what to replace.",
+    "previous_title": "Building energy audits: diagnose before replacing",
+    "title": "What a Building Energy Audit Checks Before You Buy"
   },
   "writing/cash-conversion-cycle-clocks.html": {
     "previous": "Sales alone do not tell Sami how much cash is available today.",
@@ -677,12 +679,10 @@
     "superseded_description": "دو باتری یک گوشی تاشو چگونه با هم یک دستگاه را روشن نگه می‌دارند؟ ببینید تفاوت ظرفیت سلول‌ها چرا میانگین ساده دو درصد را به معیار نامناسبی برای شارژ تبدیل می‌کند."
   },
   "fa/writing/how-contactless-cards-work.html": {
-    "previous": "پایانه پرداخت برای لحظه‌ای تراشه کارت بدون تماس غیرفعال را روشن می‌کند. مسیر انرژی و داده پرداخت را در یک ضربه دنبال کنید.",
-    "description": "تراشهٔ کارت بانکی برای پرداخت غیرتماسی به باتری نیاز ندارد. ببینید وقتی کارت را نزدیک کارت‌خوان می‌گیرید، دستگاه چطور به تراشه انرژی می‌رساند و پاسخ آن را می‌خواند.",
-    "previous_title": "کارت بدون تماس چطور بدون باتری کار می‌کند؟ | احمدرضا صمدی",
-    "title": "کارت بانکی بدون باتری چطور پرداخت غیرتماسی انجام می‌دهد؟",
-    "superseded_title": "کارت بانکی بدون تماس چطور بدون باتری پرداخت را انجام می‌دهد؟",
-    "superseded_description": "مسیر پرداخت بدون تماس را از میدان رادیویی کارت‌خوان تا تراشه کارت دنبال کنید. ببینید کارت چطور انرژی می‌گیرد و داده پرداخت را در همان تماس کوتاه پس می‌فرستد."
+    "previous": "تراشهٔ کارت بانکی برای پرداخت غیرتماسی به باتری نیاز ندارد. ببینید وقتی کارت را نزدیک کارت‌خوان می‌گیرید، دستگاه چطور به تراشه انرژی می‌رساند و پاسخ آن را می‌خواند.",
+    "description": "وقتی کارت را نزدیک دستگاه پرداخت می‌گیرید، میدان رادیویی دستگاه به تراشه انرژی می‌دهد. مسیر انتقال انرژی و بازگشت اطلاعات را در یک پرداخت دنبال کنید.",
+    "previous_title": "کارت بانکی بدون باتری چطور پرداخت غیرتماسی انجام می‌دهد؟",
+    "title": "کارت بانکی بدون تماس چطور بدون باتری کار می‌کند؟"
   },
   "fa/writing/how-many-coffees-to-break-even.html": {
     "previous": "کافه‌ای فرضی با فروش ۱۰۰ قهوه، ۵۰۰ دلار درآمد و صفر سود عملیاتی دارد. هزینه‌ها را دنبال کنید تا حاشیه مشارکت و نقطه سربه‌سر را بفهمید.",
@@ -698,10 +698,10 @@
     "title": "وقتی گوشی آنتن ندارد پیام‌رسانی ماهواره‌ای چگونه کار می‌کند؟"
   },
   "fa/writing/how-zip-files-work.html": {
-    "previous": "احمدرضا صمدی ساختار ZIP، فشرده‌سازی DEFLATE، داده‌های تکراری و کدگذاری هافمن را توضیح می‌دهد؛ چرا عکس و ویدئو گاهی کوچک‌تر نمی‌شوند؟",
-    "description": "ببینید فشرده‌سازی بدون اتلاف ZIP چطور از الگوهای تکراری استفاده می‌کند و همه بایت‌ها را برمی‌گرداند. چرا پوشه عکس یا ویدیو گاهی چندان کوچک‌تر نمی‌شود؟",
-    "previous_title": "فایل ZIP چگونه کار می‌کند؟ فشرده‌سازی داده | احمدرضا صمدی",
-    "title": "فایل ZIP چگونه داده را فشرده و دوباره بدون تغییر باز می‌کند؟"
+    "previous": "ببینید فشرده‌سازی بدون اتلاف ZIP چطور از الگوهای تکراری استفاده می‌کند و همه بایت‌ها را برمی‌گرداند. چرا پوشه عکس یا ویدیو گاهی چندان کوچک‌تر نمی‌شود؟",
+    "description": "ببینید فایل ZIP چطور چند فایل را در یک بسته نگه می‌دارد و بدون از دست دادن داده فشرده می‌کند. دلیل کم‌فشرده‌شدن بعضی عکس‌ها و ویدیوها را هم بخوانید.",
+    "previous_title": "فایل ZIP چگونه داده را فشرده و دوباره بدون تغییر باز می‌کند؟",
+    "title": "فایل زیپ چیست و چرا بعضی فایل‌ها کمتر فشرده می‌شوند؟"
   },
   "fa/writing/iphone-duo-price-per-day.html": {
     "previous": "فیلمی ۱۰۴ ثانیه‌ای اختلاف قیمت اولیه ۸۰۰ دلاری آیفون Duo و آیفون 18 Pro در آمریکا را به مقایسه‌ای روزانه تبدیل می‌کند و فرض‌ها را روشن می‌سازد.",
@@ -710,10 +710,10 @@
     "title": "اختلاف قیمت آیفون Duo و آیفون ۱۸ پرو روزی چقدر می‌شود؟"
   },
   "fa/writing/jev-ai-decision-model.html": {
-    "previous": "Jev از TypeSafe AI چیست؟ تفاوت یک مدل تصمیم‌گیر با GPT و Claude، نتیجه آزمون اولیه Banking77 و روش آزمودن آن به‌عنوان لایه مسیریابی.",
-    "description": "ببینید TypeSafe مدل Jev را چگونه معرفی می‌کند، انتخاب از چند نتیجه مشخص چه فرقی با پاسخ چت دارد و پیش از سپردن مسیر یک کار به مدل چه چیزی باید بررسی شود.",
-    "previous_title": "Jev: مدل تصمیم‌گیر هوش مصنوعی | احمدرضا صمدی",
-    "title": "مدل تصمیم‌گیری Jev در یک فرایند کسب‌وکار چه کاری می‌کند؟"
+    "previous": "ببینید TypeSafe مدل Jev را چگونه معرفی می‌کند، انتخاب از چند نتیجه مشخص چه فرقی با پاسخ چت دارد و پیش از سپردن مسیر یک کار به مدل چه چیزی باید بررسی شود.",
+    "description": "Jev از میان گزینه‌هایی انتخاب می‌کند که برنامه مشخص کرده است. ببینید چگونه می‌توان تصمیم‌های آن را روی نمونه‌های قابل بررسی سنجید و نتیجه را ارزیابی کرد.",
+    "previous_title": "مدل تصمیم‌گیری Jev در یک فرایند کسب‌وکار چه کاری می‌کند؟",
+    "title": "Jev چیست؟ مدل تصمیم‌گیری TypeSafe AI به زبان ساده"
   },
   "fa/writing/passkeys-face-id.html": {
     "previous": "Face ID استفاده از پاسکی یا کلید عبور را روی دستگاه تأیید می‌کند. مسیر ورود را دنبال کنید تا ببینید سایت چه مدرکی می‌گیرد و داده چهره چرا روی دستگاه می‌ماند.",
@@ -782,10 +782,10 @@
     "title": "AI Agent Safety: What Access Should an Agent Have?"
   },
   "writing/ai-home-value-estimates.html": {
-    "previous": "AI property valuation needs current facts, comparable sales and uncertainty checks. Learn how to review an estimate and resolve conflicting valuations.",
-    "description": "When two AI estimates disagree on a home's value, start with the facts each used. Review the sale dates, comparable homes and uncertainty before relying on a figure.",
-    "previous_title": "AI property valuation: what an estimate misses",
-    "title": "How to check an AI home value estimate against sales"
+    "previous": "When two AI estimates disagree on a home's value, start with the facts each used. Review the sale dates, comparable homes and uncertainty before relying on a figure.",
+    "description": "See how an automated estimate such as Zestimate uses available property and market data, and what to check before relying on the figure for a decision.",
+    "previous_title": "How to check an AI home value estimate against sales",
+    "title": "What AI Home Value Estimates Can Tell You"
   },
   "writing/avm-vs-appraisal.html": {
     "previous": "Compare an automated valuation, a broker opinion and an appraisal. See how missing sales, uncertain property condition and the intended use affect the choice.",
@@ -884,10 +884,10 @@
     "title": "Why Does My Phone Stop Charging at 80%?"
   },
   "writing/why-usb-c-cables-differ.html": {
-    "previous": "USB-C describes the connector. Power, file-transfer speed and video support are separate capabilities to check in the whole connection.",
-    "description": "Two USB-C cables can look alike and support different charging power, data speeds or video. Check what the cable, charger and device support before choosing one.",
-    "previous_title": "Why USB-C cables work differently | Ahmadreza Samadi",
-    "title": "Why USB-C cables with the same plug charge differently"
+    "previous": "Two USB-C cables can look alike and support different charging power, data speeds or video. Check what the cable, charger and device support before choosing one.",
+    "description": "USB-C describes the connector shape. Check what the cable and both devices support for charging, data speed and displays before picking a replacement.",
+    "previous_title": "Why USB-C cables with the same plug charge differently",
+    "title": "Why USB-C Cables With the Same Plug Work Differently"
   },
   "writing/why-wifi-is-slow-with-full-bars.html": {
     "previous": "Full bars measure the signal to your router. Learn how to tell whether the slowdown is on your device, your local network or your internet connection.",
@@ -900,5 +900,17 @@
     "description": "See what accepting optional cookies can allow, from analytics to advertising, and how that differs from cookies that keep a shopping basket working.",
     "previous_title": "What does Accept cookies actually mean? | Ahmadreza Samadi",
     "title": "What Happens When You Accept Cookies?"
+  },
+  "fa/writing/what-accept-cookies-means.html": {
+    "previous": "همان یادداشت کوچک مرورگر می‌تواند سبد خریدتان را به خاطر بسپارد یا به شرکتی کمک کند شما را میان وب‌سایت‌ها بشناسد. انتخاب شما دربارهٔ کاربرد آن یادداشت است.",
+    "description": "کوکی داده‌ای است که وب‌سایت در مرورگر ذخیره می‌کند. ببینید کوکی‌های سبد خرید با کوکی‌های آمار یا تبلیغات چه فرقی دارند و بنر چه گزینه‌هایی می‌دهد.",
+    "previous_title": "با «پذیرش کوکی‌ها» چه چیزی را قبول می‌کنید؟ | احمدرضا صمدی",
+    "title": "کوکی چیست و پذیرفتن آن چه معنایی دارد؟"
+  },
+  "writing/ai-cost-per-verified-result.html": {
+    "previous": "A practical framework for measuring AI workflow cost: include tokens, tools, retries and human review, then divide by results that pass verification.",
+    "description": "Count failed attempts, retries, tools and human review, then divide by the distinct results you accept. See what to record before the test starts.",
+    "previous_title": "AI cost per accepted result",
+    "title": "How to Measure AI Cost per Accepted Result"
   }
 }

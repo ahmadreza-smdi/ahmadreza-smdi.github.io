@@ -358,5 +358,19 @@
       "writing/verify-ai-image-claims.html",
       "writing/what-accept-cookies-means.html"
     ]
+  },
+  {
+    "source_commit": "ada5567841ecf1eba64e70fb535bc2a5b3076264",
+    "modified": "2026-12-07T17:30:16+03:30",
+    "paths": [
+      "fa/writing/how-contactless-cards-work.html",
+      "fa/writing/how-zip-files-work.html",
+      "fa/writing/jev-ai-decision-model.html",
+      "fa/writing/what-accept-cookies-means.html",
+      "writing/ai-cost-per-verified-result.html",
+      "writing/ai-home-value-estimates.html",
+      "writing/building-energy-audit-decisions.html",
+      "writing/why-usb-c-cables-differ.html"
+    ]
   }
 ]

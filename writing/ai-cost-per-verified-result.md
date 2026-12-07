@@ -2,7 +2,7 @@ Analysis · AI product economics
 
 # AI cost per accepted result
 
-Divide the full recorded workflow cost, including failed attempts, retries, tools and human review, by distinct results accepted under a rule fixed before the test. With no accepted results, unit cost is undefined. This is a measurement method, not independent certification of the outputs.
+To see whether a workflow using AI costs too much, divide its full recorded cost by the number of distinct results you accept. Include failed attempts, retries, tools and human review. Decide what counts as accepted before testing. If you accept zero results, the cost per accepted result is undefined. [[Source 1]](https://github.com/ahmadreza-smdi/ai-workflow-cost)
 
 ## Key points
 
@@ -44,7 +44,7 @@ Total / one accepted result
 
 Fictional costs, not a measured benchmark
 
-By [Ahmadreza Samadi](https://a-samadi.com/about.html) · 24 September 2026 · Updated 21 October 2026
+By [Ahmadreza Samadi](https://a-samadi.com/about.html) · 24 September 2026 · Updated 7 December 2026
 
 ## Measure cost per accepted result
 

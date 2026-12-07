@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="author" content="Ahmadreza Samadi">
-<title>مدل تصمیم‌گیری Jev در یک فرایند کسب‌وکار چه کاری می‌کند؟</title>
-<meta name="description" content="ببینید TypeSafe مدل Jev را چگونه معرفی می‌کند، انتخاب از چند نتیجه مشخص چه فرقی با پاسخ چت دارد و پیش از سپردن مسیر یک کار به مدل چه چیزی باید بررسی شود.">
+<title>Jev چیست؟ مدل تصمیم‌گیری TypeSafe AI به زبان ساده</title>
+<meta name="description" content="Jev از میان گزینه‌هایی انتخاب می‌کند که برنامه مشخص کرده است. ببینید چگونه می‌توان تصمیم‌های آن را روی نمونه‌های قابل بررسی سنجید و نتیجه را ارزیابی کرد.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="canonical" href="https://a-samadi.com/fa/writing/jev-ai-decision-model.html">
@@ -17,11 +17,11 @@
 <link rel="stylesheet" href="../../css/site.css?v=20261009-lagoon4">
 <link rel="stylesheet" href="../../css/rtl.css?v=20261009-lagoon4">
 <meta property="og:type" content="article"><meta property="og:site_name" content="Ahmadreza Samadi">
-<meta property="og:title" content="مدل تصمیم‌گیری Jev در یک فرایند کسب‌وکار چه کاری می‌کند؟">
-<meta property="og:description" content="ببینید TypeSafe مدل Jev را چگونه معرفی می‌کند، انتخاب از چند نتیجه مشخص چه فرقی با پاسخ چت دارد و پیش از سپردن مسیر یک کار به مدل چه چیزی باید بررسی شود.">
+<meta property="og:title" content="Jev چیست؟ مدل تصمیم‌گیری TypeSafe AI به زبان ساده">
+<meta property="og:description" content="Jev از میان گزینه‌هایی انتخاب می‌کند که برنامه مشخص کرده است. ببینید چگونه می‌توان تصمیم‌های آن را روی نمونه‌های قابل بررسی سنجید و نتیجه را ارزیابی کرد.">
 <meta property="og:url" content="https://a-samadi.com/fa/writing/jev-ai-decision-model.html"><meta property="og:locale" content="fa_IR"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="ar_AE">
 <meta property="og:image" content="https://a-samadi.com/assets/share/jev-ai-decision-model.png">
-<meta property="og:image:alt" content="طرح جلد مقالهٔ انگلیسی: Jev: an AI decision model, not another chatbot"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="مدل تصمیم‌گیری Jev در یک فرایند کسب‌وکار چه کاری می‌کند؟"><meta name="twitter:description" content="ببینید TypeSafe مدل Jev را چگونه معرفی می‌کند، انتخاب از چند نتیجه مشخص چه فرقی با پاسخ چت دارد و پیش از سپردن مسیر یک کار به مدل چه چیزی باید بررسی شود."><meta name="twitter:image" content="https://a-samadi.com/assets/share/jev-ai-decision-model.png"><meta name="twitter:image:alt" content="طرح جلد مقالهٔ انگلیسی: Jev: an AI decision model, not another chatbot">
+<meta property="og:image:alt" content="طرح جلد مقالهٔ انگلیسی: Jev: an AI decision model, not another chatbot"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Jev چیست؟ مدل تصمیم‌گیری TypeSafe AI به زبان ساده"><meta name="twitter:description" content="Jev از میان گزینه‌هایی انتخاب می‌کند که برنامه مشخص کرده است. ببینید چگونه می‌توان تصمیم‌های آن را روی نمونه‌های قابل بررسی سنجید و نتیجه را ارزیابی کرد."><meta name="twitter:image" content="https://a-samadi.com/assets/share/jev-ai-decision-model.png"><meta name="twitter:image:alt" content="طرح جلد مقالهٔ انگلیسی: Jev: an AI decision model, not another chatbot">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -30,7 +30,7 @@
       "@type": "Article",
       "@id": "https://a-samadi.com/fa/writing/jev-ai-decision-model.html#article",
       "headline": "Jev: مدل تصمیم‌گیر هوش مصنوعی، نه یک چت‌بات دیگر",
-      "description": "ببینید TypeSafe مدل Jev را چگونه معرفی می‌کند، انتخاب از چند نتیجه مشخص چه فرقی با پاسخ چت دارد و پیش از سپردن مسیر یک کار به مدل چه چیزی باید بررسی شود.",
+      "description": "Jev از میان گزینه‌هایی انتخاب می‌کند که برنامه مشخص کرده است. ببینید چگونه می‌توان تصمیم‌های آن را روی نمونه‌های قابل بررسی سنجید و نتیجه را ارزیابی کرد.",
       "url": "https://a-samadi.com/fa/writing/jev-ai-decision-model.html",
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -48,10 +48,10 @@
         "breadcrumb": {
           "@id": "https://a-samadi.com/fa/writing/jev-ai-decision-model.html#breadcrumbs"
         },
-        "dateModified": "2026-11-13T16:25:17+03:30"
+        "dateModified": "2026-12-07T17:30:16+03:30"
       },
       "datePublished": "2026-09-25",
-      "dateModified": "2026-10-10T14:19:03+03:30",
+      "dateModified": "2026-12-07T17:30:16+03:30",
       "inLanguage": "fa",
       "image": {
         "@type": "ImageObject",
@@ -99,7 +99,7 @@
       "translationOfWork": {
         "@id": "https://a-samadi.com/writing/jev-ai-decision-model.html#article"
       },
-      "name": "مدل تصمیم‌گیری Jev در یک فرایند کسب‌وکار چه کاری می‌کند؟"
+      "name": "Jev چیست؟ مدل تصمیم‌گیری TypeSafe AI به زبان ساده"
     },
     {
       "@type": "BreadcrumbList",
@@ -199,8 +199,8 @@
 <nav class="byline" aria-label="مسیر صفحه"><a href="/fa/">صفحه اصلی</a> / <a href="/fa/topics/business-systems-dubai.html">هوش مصنوعی و سامانه‌های کسب‌وکار</a></nav>
 <article><p class="eyebrow">تحلیل · مدل‌های تصمیم‌گیر هوش مصنوعی</p>
 <h1>Jev: مدل تصمیم‌گیر هوش مصنوعی، نه یک چت‌بات دیگر</h1>
-<p class="lead">بیشتر مردم هوش مصنوعی را سیستمی می‌شناسند که می‌نویسد. Jev از این جهت جالب است که برای انتخاب کردن ساخته شده: گرفتن تصمیمی محدود که نرم‌افزار بتواند بر اساس آن عمل کند.</p>
-<p class="byline">نوشته <a href="/fa/about.html" rel="author">احمدرضا صمدی</a> · <time datetime="2026-09-25">۲۵ سپتامبر ۲۰۲۶</time> · <a href="/writing/jev-ai-decision-model.html" hreflang="en">نسخه انگلیسی مقاله</a> · به‌روزرسانی <time datetime="2026-10-10T14:19:03+03:30">۱۰ اکتبر ۲۰۲۶</time></p>
+<p class="lead">Jev مدل تصمیم‌گیری شرکت TypeSafe AI است. برنامه گزینه‌های مجاز را مشخص می‌کند و مدل از میان همان گزینه‌ها انتخاب می‌کند. برای ارزیابی آن در کار خودتان، تصمیم‌ها را روی نمونه‌هایی بررسی کنید که نتیجه‌شان قابل سنجش است. درست بودن قالب پاسخ، درست بودن انتخاب را تضمین نمی‌کند. <a href="https://typesafe.ai/blog/introducing-system-one-models-and-jev">[منبع 1]</a> <a href="https://docs.typesafe.ai/introduction">[منبع 2]</a></p>
+<p class="byline">نوشته <a href="/fa/about.html" rel="author">احمدرضا صمدی</a> · <time datetime="2026-09-25">۲۵ سپتامبر ۲۰۲۶</time> · <a href="/writing/jev-ai-decision-model.html" hreflang="en">نسخه انگلیسی مقاله</a> · به‌روزرسانی <time datetime="2026-12-07T17:30:16+03:30">۷ دسامبر ۲۰۲۶</time></p>
 <section aria-labelledby="article-at-a-glance">
 <h2 id="article-at-a-glance">در یک نگاه</h2>
 <p>به گفتهٔ TypeSafe، Jev در چارچوب گزینه‌هایی که نرم‌افزار تعریف می‌کند پاسخ می‌دهد. پاسخ ساختاریافته همچنان می‌تواند تصمیمی اشتباه باشد و آزمون نقل‌شده رتبه‌بندی کلی مدل‌ها نیست. در آزمایش پیشنهادی من، آستانه‌های اطمینان را روی داده‌های کنارگذاشته از فرایند واقعی بررسی می‌کردم، موارد نامطمئن را به بازبینی می‌سپردم و مجوزها و اقدام‌های نهایی را در کد نرم‌افزار نگه می‌داشتم.</p>

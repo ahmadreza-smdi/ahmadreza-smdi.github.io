@@ -34,10 +34,10 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 - [Writing on AI products and business](https://a-samadi.com/writing/): Read Ahmadreza Samadi on building AI products, testing them on real tasks and counting review costs. Explore property examples and everyday technology explainers.
 - [Start with the decision, then build the AI](https://a-samadi.com/writing/start-with-the-decision.html): A practical approach to AI product decisions: start with the customer’s decision, assess the evidence, and evaluate the whole workflow.
 - [AI evaluations: test the task, not just the demo](https://a-samadi.com/writing/business-ai-evaluation-cases.html): Ahmadreza Samadi explains why a polished AI demonstration does not establish reliability for the real task: choose evaluation cases from the work.
-- [AI cost per accepted result](https://a-samadi.com/writing/ai-cost-per-verified-result.html): A practical framework for measuring AI workflow cost: include tokens, tools, retries and human review, then divide by results that pass verification.
+- [How to Measure AI Cost per Accepted Result](https://a-samadi.com/writing/ai-cost-per-verified-result.html): Count failed attempts, retries, tools and human review, then divide by the distinct results you accept. See what to record before the test starts.
 - [AI in real estate decisions: where AI should stop](https://a-samadi.com/writing/ai-human-review-real-estate.html): AI can prepare real estate information; people must verify material claims and explain uncertainty before a client decides. Use an explicit review handoff.
 - [AI Agent Safety: What Access Should an Agent Have?](https://a-samadi.com/writing/ai-agent-safety-boundaries.html): Define what an AI agent can read or change, where a person must approve an action and how to revoke access. Use a checklist to plan the boundaries.
-- [How to check an AI home value estimate against sales](https://a-samadi.com/writing/ai-home-value-estimates.html): When two AI estimates disagree on a home's value, start with the facts each used. Review the sale dates, comparable homes and uncertainty before relying on a figure.
+- [What AI Home Value Estimates Can Tell You](https://a-samadi.com/writing/ai-home-value-estimates.html): See how an automated estimate such as Zestimate uses available property and market data, and what to check before relying on the figure for a decision.
 - [Dubai property costs and data: choose the right source](https://a-samadi.com/writing/which-dubai-property-source.html): Choose Dubai property sources by purpose: sale and mortgage fees, rental benchmarks, sales-price indices or a specific valuation. Keep dates and limits visible.
 - [AVM vs Appraisal When Comparable Sales Are Limited](https://a-samadi.com/writing/avm-vs-appraisal.html): Compare an automated estimate with the valuation your lender requires. Check the comparable sales, condition, valuation date and purpose behind each number.
 - [How does property data enrichment connect the right records?](https://a-samadi.com/writing/property-data-enrichment.html): A fictional image-and-record comparison shows how to check property identity, source dates and unresolved claims before combining property information.
@@ -60,7 +60,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 - [iPhone Duo vs. iPhone 18 Pro: the price gap per day](https://a-samadi.com/writing/iphone-duo-price-per-day.html): Compare the $800 US launch-price gap by day of ownership. Check the installment example and see how an uncertain resale value affects the cost calculation.
 - [How Does a Tap-to-Pay Card Work Without a Battery?](https://a-samadi.com/writing/how-contactless-cards-work.html): Follow a payment tap from the terminal’s radio field to the card’s chip, and see how the card gets power and sends data back to the terminal.
 - [How noise cancellation works](https://a-samadi.com/writing/how-noise-cancellation-works.html): Microphones measure outside noise and a speaker adds a carefully timed opposite wave. Why this reduces a hum better than every sudden voice.
-- [Why USB-C cables with the same plug charge differently](https://a-samadi.com/writing/why-usb-c-cables-differ.html): Two USB-C cables can look alike and support different charging power, data speeds or video. Check what the cable, charger and device support before choosing one.
+- [Why USB-C Cables With the Same Plug Work Differently](https://a-samadi.com/writing/why-usb-c-cables-differ.html): USB-C describes the connector shape. Check what the cable and both devices support for charging, data speed and displays before picking a replacement.
 - [How phones read text in photos](https://a-samadi.com/writing/how-photo-text-recognition-works.html): OCR finds text regions and recognises visual patterns as letters and words. The AI feature can save typing, but copied text still needs checking.
 - [Full Wi-Fi Bars but Slow Internet? What to Check](https://a-samadi.com/writing/why-wifi-is-slow-with-full-bars.html): Full bars tell you about the signal to your router. Compare devices, services and your internet connection to work out where the slowdown starts.
 - [Why AI forgets earlier messages in a long conversation](https://a-samadi.com/writing/why-ai-loses-earlier-chat-context.html): Your chat history can contain details the model no longer sees. Compare the context window, summaries and saved memory to understand why a chatbot misses a detail.
@@ -100,7 +100,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 - [AI research output needs examination and understanding](https://a-samadi.com/writing/ai-research-examination-understanding.html): Zara reviews an AI-generated research result. Follow her questions about the evidence, assumptions and limitations behind a polished answer in this fictional case.
 - [Cash conversion cycle: follow the three clocks](https://a-samadi.com/writing/cash-conversion-cycle-clocks.html): Follow a fictional lamp workshop from buying inventory to collecting cash. See why a recorded sale and cash available to pay a bill can fall on different days.
 - [Structured AI output: correct shape is not truth](https://a-samadi.com/writing/structured-output-source-checks.html): Follow Noor as she checks a delivery date against a supplier quote. A fictional example shows how an AI response can fit its schema and still get a fact wrong.
-- [Building energy audits: diagnose before replacing](https://a-samadi.com/writing/building-energy-audit-decisions.html): A fictional building manager investigates a high energy bill. Follow the audit questions about equipment and daily operation before deciding what to replace.
+- [What a Building Energy Audit Checks Before You Buy](https://a-samadi.com/writing/building-energy-audit-decisions.html): Follow a fictional building manager from a high energy bill to an audit of equipment and operating patterns before she decides what to replace.
 - [More AI agents can expose a shared bottleneck](https://a-samadi.com/writing/agent-workflow-shared-bottlenecks.html): In a fictional dispatch library, every helper needs the same key. Follow the queue to see which tasks an extra agent can take on and which still have to wait.
 
 ## Topics
@@ -1461,7 +1461,7 @@ Analysis · AI product economics
 
 # AI cost per accepted result
 
-Divide the full recorded workflow cost, including failed attempts, retries, tools and human review, by distinct results accepted under a rule fixed before the test. With no accepted results, unit cost is undefined. This is a measurement method, not independent certification of the outputs.
+To see whether a workflow using AI costs too much, divide its full recorded cost by the number of distinct results you accept. Include failed attempts, retries, tools and human review. Decide what counts as accepted before testing. If you accept zero results, the cost per accepted result is undefined. [[Source 1]](https://github.com/ahmadreza-smdi/ai-workflow-cost)
 
 ## Key points
 
@@ -1503,7 +1503,7 @@ Total / one accepted result
 
 Fictional costs, not a measured benchmark
 
-By Ahmadreza Samadi · 24 September 2026 · Updated 21 October 2026
+By Ahmadreza Samadi · 24 September 2026 · Updated 7 December 2026
 
 ## Measure cost per accepted result
 

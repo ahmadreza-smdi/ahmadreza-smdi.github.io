@@ -102,5 +102,59 @@
       "https://www.w3.org/TR/webauthn-3/"
     ],
     "modified": "2026-12-07T17:23:26+03:30"
+  },
+  "fa/writing/what-accept-cookies-means.html": {
+    "sources": [
+      "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies",
+      "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/cookies-and-similar-technologies/"
+    ],
+    "modified": "2026-12-07T17:30:16+03:30"
+  },
+  "fa/writing/how-zip-files-work.html": {
+    "sources": [
+      "https://pkware.cachefly.net/webdocs/casestudies/APPNOTE.TXT"
+    ],
+    "modified": "2026-12-07T17:30:16+03:30"
+  },
+  "fa/writing/jev-ai-decision-model.html": {
+    "sources": [
+      "https://typesafe.ai/blog/introducing-system-one-models-and-jev",
+      "https://docs.typesafe.ai/introduction"
+    ],
+    "modified": "2026-12-07T17:30:16+03:30"
+  },
+  "fa/writing/how-contactless-cards-work.html": {
+    "sources": [
+      "https://nfc-forum.org/learn/what-nfc-does",
+      "https://www.emvco.com/emv-technologies/emv-contactless-chip/"
+    ],
+    "modified": "2026-12-07T17:30:16+03:30"
+  },
+  "writing/why-usb-c-cables-differ.html": {
+    "sources": [
+      "https://usb.org/cable_connector",
+      "https://www.usb.org/sites/default/files/usb_type-c_language_product_and_packaging_guidelines_20230320.pdf"
+    ],
+    "modified": "2026-12-07T17:30:16+03:30"
+  },
+  "writing/ai-cost-per-verified-result.html": {
+    "sources": [
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost"
+    ],
+    "modified": "2026-12-07T17:30:16+03:30"
+  },
+  "writing/building-energy-audit-decisions.html": {
+    "sources": [
+      "https://www.energy.gov/cmei/buildings/audit-template",
+      "https://www.energy.gov/cmei/buildings/buildingsync"
+    ],
+    "modified": "2026-12-07T17:30:16+03:30"
+  },
+  "writing/ai-home-value-estimates.html": {
+    "sources": [
+      "https://www.zillow.com/zestimate/",
+      "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/"
+    ],
+    "modified": "2026-12-07T17:30:16+03:30"
   }
 }
