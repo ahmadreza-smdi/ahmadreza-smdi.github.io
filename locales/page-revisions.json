@@ -344,5 +344,19 @@
       "writing/why-phone-stops-charging-at-80.html",
       "writing/why-wifi-is-slow-with-full-bars.html"
     ]
+  },
+  {
+    "source_commit": "1f598e686dcef3528f1a53a9a2f5d708777a7c28",
+    "modified": "2026-12-07T17:23:26+03:30",
+    "paths": [
+      "writing/ai-agent-safety-boundaries.html",
+      "writing/avm-vs-appraisal.html",
+      "writing/how-satellite-messaging-works.html",
+      "writing/how-zip-files-work.html",
+      "writing/jev-ai-decision-model.html",
+      "writing/passkeys-face-id.html",
+      "writing/verify-ai-image-claims.html",
+      "writing/what-accept-cookies-means.html"
+    ]
   }
 ]

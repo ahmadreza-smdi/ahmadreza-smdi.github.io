@@ -249,7 +249,7 @@
     <item>
       <title>AVM vs appraisal: which fits your decision?</title>
       <link>https://a-samadi.com/writing/avm-vs-appraisal.html</link>
-      <description>Compare an automated valuation, a broker opinion and an appraisal. See how missing sales, uncertain property condition and the intended use affect the choice.</description>
+      <description>Compare an automated estimate with the valuation your lender requires. Check the comparable sales, condition, valuation date and purpose behind each number.</description>
       <dc:creator>Ahmadreza Samadi</dc:creator>
       <pubDate>Tue, 20 Oct 2026 15:08:29 GMT</pubDate>
       <guid isPermaLink="true">https://a-samadi.com/writing/avm-vs-appraisal.html</guid>
@@ -559,7 +559,7 @@
     <item>
       <title>What does Accept cookies actually mean?</title>
       <link>https://a-samadi.com/writing/what-accept-cookies-means.html</link>
-      <description>The same small browser note can remember your shopping basket or help a company recognise you across websites. The choice is about what that note does.</description>
+      <description>See what accepting optional cookies can allow, from analytics to advertising, and how that differs from cookies that keep a shopping basket working.</description>
       <dc:creator>Ahmadreza Samadi</dc:creator>
       <pubDate>Mon, 05 Oct 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://a-samadi.com/writing/what-accept-cookies-means.html</guid>
@@ -586,7 +586,7 @@
     <item>
       <title>How satellite messaging works without cell towers</title>
       <link>https://a-samadi.com/writing/how-satellite-messaging-works.html</link>
-      <description>Trace a phone message through a satellite to a ground station. See why delivery can take longer than a regular text and how sky visibility affects the connection.</description>
+      <description>Follow a satellite text from your phone to a satellite and back to Earth. See why service support and a clear view of the sky affect delivery.</description>
       <dc:creator>Ahmadreza Samadi</dc:creator>
       <pubDate>Sun, 04 Oct 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://a-samadi.com/writing/how-satellite-messaging-works.html</guid>
@@ -626,7 +626,7 @@
     <item>
       <title>How to check an image claim, AI-made or not</title>
       <link>https://a-samadi.com/writing/verify-ai-image-claims.html</link>
-      <description>Trace an image to its source, use reverse image search and compare dated evidence to check what the image can support and what that means in practice.</description>
+      <description>Use reverse image search, the original publisher and dated evidence to check an image claim. See what provenance can tell you about the file.</description>
       <dc:creator>Ahmadreza Samadi</dc:creator>
       <pubDate>Sat, 03 Oct 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://a-samadi.com/writing/verify-ai-image-claims.html</guid>
@@ -634,7 +634,7 @@
     <item>
       <title>AI agent safety: boundaries before actions</title>
       <link>https://a-samadi.com/writing/ai-agent-safety-boundaries.html</link>
-      <description>Define which accounts, data and tools an AI agent can access. See where permissions are enforced, when a person approves an action and how to revoke access.</description>
+      <description>Define what an AI agent can read or change, where a person must approve an action and how to revoke access. Use a checklist to plan the boundaries.</description>
       <dc:creator>Ahmadreza Samadi</dc:creator>
       <pubDate>Tue, 29 Sep 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://a-samadi.com/writing/ai-agent-safety-boundaries.html</guid>
@@ -642,7 +642,7 @@
     <item>
       <title>How ZIP files work: compression without losing data</title>
       <link>https://a-samadi.com/writing/how-zip-files-work.html</link>
-      <description>See how lossless ZIP compression stores repeating data and rebuilds the original file. Find out why a folder of photos or videos may shrink very little.</description>
+      <description>See how ZIP can bundle files and compress them without losing the original bytes, why some files barely shrink and when encryption is separate.</description>
       <dc:creator>Ahmadreza Samadi</dc:creator>
       <pubDate>Mon, 28 Sep 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://a-samadi.com/writing/how-zip-files-work.html</guid>
@@ -650,7 +650,7 @@
     <item>
       <title>How passkeys work: why Face ID is not your password</title>
       <link>https://a-samadi.com/writing/passkeys-face-id.html</link>
-      <description>Face ID unlocks a passkey locally. Follow a sign-in to see how the site checks the cryptographic proof, where your face data stays and how recovery fits in.</description>
+      <description>Face ID can approve sign-in on your device. See how the site verifies a passkey and why your face scan and private key stay on the device.</description>
       <dc:creator>Ahmadreza Samadi</dc:creator>
       <pubDate>Mon, 28 Sep 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://a-samadi.com/writing/passkeys-face-id.html</guid>
@@ -666,7 +666,7 @@
     <item>
       <title>Jev: an AI decision model, not another chatbot</title>
       <link>https://a-samadi.com/writing/jev-ai-decision-model.html</link>
-      <description>See how TypeSafe describes Jev, how it picks from a bounded set of outcomes and what you need to check before a model's decision can route a business task.</description>
+      <description>Jev chooses among options defined by an application. See how to check its choices on real examples and count which results you would accept.</description>
       <dc:creator>Ahmadreza Samadi</dc:creator>
       <pubDate>Fri, 25 Sep 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://a-samadi.com/writing/jev-ai-decision-model.html</guid>

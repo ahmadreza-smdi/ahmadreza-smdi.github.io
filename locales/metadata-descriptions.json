@@ -776,10 +776,10 @@
     "title": "Dubai rental yield calculator for gross and net income"
   },
   "writing/ai-agent-safety-boundaries.html": {
-    "previous": "Before an AI agent acts, define its account, data, tools and approval rules. A practical guide to permissions enforced outside the model and revoking access.",
-    "description": "Define which accounts, data and tools an AI agent can access. See where permissions are enforced, when a person approves an action and how to revoke access.",
-    "previous_title": "AI Agent Safety: Accounts, Tools and Approval | Ahmadreza Samadi",
-    "title": "AI agent safety policy for accounts, tools and approvals"
+    "previous": "Define which accounts, data and tools an AI agent can access. See where permissions are enforced, when a person approves an action and how to revoke access.",
+    "description": "Define what an AI agent can read or change, where a person must approve an action and how to revoke access. Use a checklist to plan the boundaries.",
+    "previous_title": "AI agent safety policy for accounts, tools and approvals",
+    "title": "AI Agent Safety: What Access Should an Agent Have?"
   },
   "writing/ai-home-value-estimates.html": {
     "previous": "AI property valuation needs current facts, comparable sales and uncertainty checks. Learn how to review an estimate and resolve conflicting valuations.",
@@ -788,10 +788,10 @@
     "title": "How to check an AI home value estimate against sales"
   },
   "writing/avm-vs-appraisal.html": {
-    "previous": "Choose the valuation process for the decision: compare AVMs, broker opinions and appraisals, then examine identity, dates, evidence and uncertainty.",
-    "description": "Compare an automated valuation, a broker opinion and an appraisal. See how missing sales, uncertain property condition and the intended use affect the choice.",
-    "previous_title": "AVM vs appraisal: which fits your decision?",
-    "title": "AVM vs. appraisal when comparable sales are limited"
+    "previous": "Compare an automated valuation, a broker opinion and an appraisal. See how missing sales, uncertain property condition and the intended use affect the choice.",
+    "description": "Compare an automated estimate with the valuation your lender requires. Check the comparable sales, condition, valuation date and purpose behind each number.",
+    "previous_title": "AVM vs. appraisal when comparable sales are limited",
+    "title": "AVM vs Appraisal When Comparable Sales Are Limited"
   },
   "writing/chatgpt-intelligent-ui-explained.html": {
     "previous": "A simple explanation of ChatGPT's interactive answers, the 7 October announcement and a fictional budget that shows why assumptions still matter.",
@@ -824,16 +824,16 @@
     "title": "How many coffees must a café sell to break even each day?"
   },
   "writing/how-satellite-messaging-works.html": {
-    "previous": "Follow a supported phone message from a satellite back to Earth. Check service support, a clear sky view and delivery limits before going off-grid.",
-    "description": "Trace a phone message through a satellite to a ground station. See why delivery can take longer than a regular text and how sky visibility affects the connection.",
-    "previous_title": "How Phones Send Satellite Messages | Ahmadreza Samadi",
-    "title": "How satellite messaging works when your phone has no signal"
+    "previous": "Trace a phone message through a satellite to a ground station. See why delivery can take longer than a regular text and how sky visibility affects the connection.",
+    "description": "Follow a satellite text from your phone to a satellite and back to Earth. See why service support and a clear view of the sky affect delivery.",
+    "previous_title": "How satellite messaging works when your phone has no signal",
+    "title": "How Satellite Texting Works and Why It Can Take Longer"
   },
   "writing/how-zip-files-work.html": {
-    "previous": "ZIP bundles files and can use lossless compression. Learn how DEFLATE restores every byte, why JPG and MP4 may barely shrink, and why compression is not encryption.",
-    "description": "See how lossless ZIP compression stores repeating data and rebuilds the original file. Find out why a folder of photos or videos may shrink very little.",
-    "previous_title": "How ZIP compression works | Ahmadreza Samadi",
-    "title": "How ZIP files compress data and restore every byte"
+    "previous": "See how lossless ZIP compression stores repeating data and rebuilds the original file. Find out why a folder of photos or videos may shrink very little.",
+    "description": "See how ZIP can bundle files and compress them without losing the original bytes, why some files barely shrink and when encryption is separate.",
+    "previous_title": "How ZIP files compress data and restore every byte",
+    "title": "How ZIP Compression Works and Why Some Files Barely Shrink"
   },
   "writing/incognito-private-browsing.html": {
     "previous": "When you close an Incognito window, what disappears from your device? Follow a gift purchase through browser history, cookies, saved files and website records.",
@@ -848,22 +848,22 @@
     "title": "iPhone Duo vs. iPhone 18 Pro: the price gap per day"
   },
   "writing/jev-ai-decision-model.html": {
-    "previous": "How TypeSafe describes Jev, how bounded decisions differ from chatbot replies, and what to check before using a model to route a real workflow.",
-    "description": "See how TypeSafe describes Jev, how it picks from a bounded set of outcomes and what you need to check before a model's decision can route a business task.",
-    "previous_title": "What is Jev? AI Decision Models Explained | Ahmadreza Samadi",
-    "title": "What the Jev AI decision model does in a business workflow"
+    "previous": "See how TypeSafe describes Jev, how it picks from a bounded set of outcomes and what you need to check before a model's decision can route a business task.",
+    "description": "Jev chooses among options defined by an application. See how to check its choices on real examples and count which results you would accept.",
+    "previous_title": "What the Jev AI decision model does in a business workflow",
+    "title": "What Is Jev? TypeSafe AI’s Decision Model Explained"
   },
   "writing/passkeys-face-id.html": {
-    "previous": "A passkey proves access to a private key; Face ID approves its use locally. Learn what the website receives and what to check for account recovery.",
-    "description": "Face ID unlocks a passkey locally. Follow a sign-in to see how the site checks the cryptographic proof, where your face data stays and how recovery fits in.",
-    "previous_title": "Passkeys and Face ID explained | Ahmadreza Samadi",
-    "title": "Passkey vs. Face ID: what a website actually receives"
+    "previous": "Face ID unlocks a passkey locally. Follow a sign-in to see how the site checks the cryptographic proof, where your face data stays and how recovery fits in.",
+    "description": "Face ID can approve sign-in on your device. See how the site verifies a passkey and why your face scan and private key stay on the device.",
+    "previous_title": "Passkey vs. Face ID: what a website actually receives",
+    "title": "Passkey vs Face ID: What Does the Website Check?"
   },
   "writing/verify-ai-image-claims.html": {
-    "previous": "Trace a photo back to its source, try a reverse image search and compare independent evidence. Learn what provenance can tell you when a photo is called AI-made.",
-    "description": "Trace an image to its source, use reverse image search and compare dated evidence to check what the image can support and what that means in practice.",
-    "previous_title": "How to verify an image and the claim attached to it",
-    "title": "How to Verify an AI Image and the Claim Attached to It"
+    "previous": "Trace an image to its source, use reverse image search and compare dated evidence to check what the image can support and what that means in practice.",
+    "description": "Use reverse image search, the original publisher and dated evidence to check an image claim. See what provenance can tell you about the file.",
+    "previous_title": "How to Verify an AI Image and the Claim Attached to It",
+    "title": "How to Verify an Image and the Claim Behind It"
   },
   "writing/why-ai-loses-earlier-chat-context.html": {
     "previous": "Chat history, working context, summaries, saved memory and training are different things. Understand why a chatbot can miss an earlier detail and how to help.",
@@ -894,5 +894,11 @@
     "description": "Full bars tell you about the signal to your router. Compare devices, services and your internet connection to work out where the slowdown starts.",
     "previous_title": "Why Is Wi-Fi Slow With Full Bars?",
     "title": "Full Wi-Fi Bars but Slow Internet? What to Check"
+  },
+  "writing/what-accept-cookies-means.html": {
+    "previous": "The same small browser note can remember your shopping basket or help a company recognise you across websites. The choice is about what that note does.",
+    "description": "See what accepting optional cookies can allow, from analytics to advertising, and how that differs from cookies that keep a shopping basket working.",
+    "previous_title": "What does Accept cookies actually mean? | Ahmadreza Samadi",
+    "title": "What Happens When You Accept Cookies?"
   }
 }

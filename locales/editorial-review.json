@@ -47,5 +47,60 @@
       "https://www.w3.org/TR/webauthn-3/"
     ],
     "modified": "2026-12-07T17:19:47+03:30"
+  },
+  "writing/avm-vs-appraisal.html": {
+    "sources": [
+      "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
+      "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/valuation-standards/automated-valuation-models"
+    ],
+    "modified": "2026-12-07T17:23:26+03:30"
+  },
+  "writing/verify-ai-image-claims.html": {
+    "sources": [
+      "https://support.google.com/websearch/answer/1325808",
+      "https://spec.c2pa.org/specifications/specifications/2.4/explainer/Explainer.html"
+    ],
+    "modified": "2026-12-07T17:23:26+03:30"
+  },
+  "writing/jev-ai-decision-model.html": {
+    "sources": [
+      "https://typesafe.ai/blog/introducing-system-one-models-and-jev",
+      "https://docs.typesafe.ai/introduction"
+    ],
+    "modified": "2026-12-07T17:23:26+03:30"
+  },
+  "writing/how-satellite-messaging-works.html": {
+    "sources": [
+      "https://support.apple.com/en-us/120930",
+      "https://starlink.com/public-files/DIRECT_TO_CELL_FIRST_TEXT_UPDATE.pdf"
+    ],
+    "modified": "2026-12-07T17:23:26+03:30"
+  },
+  "writing/ai-agent-safety-boundaries.html": {
+    "sources": [
+      "https://nvidianews.nvidia.com/news/open-agent-safety-platform"
+    ],
+    "modified": "2026-12-07T17:23:26+03:30"
+  },
+  "writing/how-zip-files-work.html": {
+    "sources": [
+      "https://pkware.cachefly.net/webdocs/casestudies/APPNOTE.TXT",
+      "https://www.rfc-editor.org/rfc/rfc1951"
+    ],
+    "modified": "2026-12-07T17:23:26+03:30"
+  },
+  "writing/what-accept-cookies-means.html": {
+    "sources": [
+      "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies",
+      "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/cookies-and-similar-technologies/"
+    ],
+    "modified": "2026-12-07T17:23:26+03:30"
+  },
+  "writing/passkeys-face-id.html": {
+    "sources": [
+      "https://support.apple.com/en-us/102195",
+      "https://www.w3.org/TR/webauthn-3/"
+    ],
+    "modified": "2026-12-07T17:23:26+03:30"
   }
 }

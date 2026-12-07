@@ -2100,7 +2100,7 @@
       "language": "en",
       "type": "Article",
       "title": "AI agent safety: boundaries before actions",
-      "description": "Define which accounts, data and tools an AI agent can access. See where permissions are enforced, when a person approves an action and how to revoke access.",
+      "description": "Define what an AI agent can read or change, where a person must approve an action and how to revoke access. Use a checklist to plan the boundaries.",
       "date_published": "2026-09-29"
     },
     {
@@ -2180,7 +2180,7 @@
       "language": "en",
       "type": "Article",
       "title": "AVM vs appraisal: which fits your decision?",
-      "description": "Compare an automated valuation, a broker opinion and an appraisal. See how missing sales, uncertain property condition and the intended use affect the choice.",
+      "description": "Compare an automated estimate with the valuation your lender requires. Check the comparable sales, condition, valuation date and purpose behind each number.",
       "date_published": "2026-10-20T18:38:29+03:30"
     },
     {
@@ -2372,7 +2372,7 @@
       "language": "en",
       "type": "Article",
       "title": "How satellite messaging works without cell towers",
-      "description": "Trace a phone message through a satellite to a ground station. See why delivery can take longer than a regular text and how sky visibility affects the connection.",
+      "description": "Follow a satellite text from your phone to a satellite and back to Earth. See why service support and a clear view of the sky affect delivery.",
       "date_published": "2026-10-04"
     },
     {
@@ -2380,7 +2380,7 @@
       "language": "en",
       "type": "Article",
       "title": "How ZIP files work: compression without losing data",
-      "description": "See how lossless ZIP compression stores repeating data and rebuilds the original file. Find out why a folder of photos or videos may shrink very little.",
+      "description": "See how ZIP can bundle files and compress them without losing the original bytes, why some files barely shrink and when encryption is separate.",
       "date_published": "2026-09-28"
     },
     {
@@ -2420,7 +2420,7 @@
       "language": "en",
       "type": "Article",
       "title": "Jev: an AI decision model, not another chatbot",
-      "description": "See how TypeSafe describes Jev, how it picks from a bounded set of outcomes and what you need to check before a model's decision can route a business task.",
+      "description": "Jev chooses among options defined by an application. See how to check its choices on real examples and count which results you would accept.",
       "date_published": "2026-09-25"
     },
     {
@@ -2436,7 +2436,7 @@
       "language": "en",
       "type": "Article",
       "title": "How passkeys work: why Face ID is not your password",
-      "description": "Face ID unlocks a passkey locally. Follow a sign-in to see how the site checks the cryptographic proof, where your face data stays and how recovery fits in.",
+      "description": "Face ID can approve sign-in on your device. See how the site verifies a passkey and why your face scan and private key stay on the device.",
       "date_published": "2026-09-28"
     },
     {
@@ -2532,7 +2532,7 @@
       "language": "en",
       "type": "Article",
       "title": "How to check an image claim, AI-made or not",
-      "description": "Trace an image to its source, use reverse image search and compare dated evidence to check what the image can support and what that means in practice.",
+      "description": "Use reverse image search, the original publisher and dated evidence to check an image claim. See what provenance can tell you about the file.",
       "date_published": "2026-10-03"
     },
     {
@@ -2548,7 +2548,7 @@
       "language": "en",
       "type": "Article",
       "title": "What does Accept cookies actually mean?",
-      "description": "The same small browser note can remember your shopping basket or help a company recognise you across websites. The choice is about what that note does.",
+      "description": "See what accepting optional cookies can allow, from analytics to advertising, and how that differs from cookies that keep a shopping basket working.",
       "date_published": "2026-10-05"
     },
     {
