@@ -912,5 +912,17 @@
     "description": "Count failed attempts, retries, tools and human review, then divide by the distinct results you accept. See what to record before the test starts.",
     "previous_title": "AI cost per accepted result",
     "title": "How to Measure AI Cost per Accepted Result"
+  },
+  "writing/property-comparables-evidence.html": {
+    "previous": "Fictional buyer Mina compares neighbouring flats: one asking price and one older agreed sale. Nearby doors do not make them identical valuation evidence.",
+    "description": "A nearby asking price and an older agreed sale can represent different evidence. Check the source, date and property details before comparing the figures.",
+    "previous_title": "Property comparables: evidence beyond the nearby price",
+    "title": "Property Comparables: Checking the Source of Each Price"
+  },
+  "writing/building-digital-twin-data-freshness.html": {
+    "previous": "In a fictional office, Omar sees a polished building model while a room feels wrong. Check which physical asset the data describes and when it was observed.",
+    "description": "Check what equipment the data describes, when it was observed and whether the feed is updating. Follow an example with an old building reading.",
+    "previous_title": "Building digital twins: ask how fresh the data is",
+    "title": "How to Check Data Freshness in a Building Digital Twin"
   }
 }

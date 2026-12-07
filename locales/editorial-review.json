@@ -156,5 +156,51 @@
       "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/"
     ],
     "modified": "2026-12-07T17:30:16+03:30"
+  },
+  "ar/writing/ai-agent-safety-boundaries.html": {
+    "sources": [
+      "https://nvidianews.nvidia.com/news/open-agent-safety-platform"
+    ],
+    "modified": "2026-12-07T17:32:16+03:30"
+  },
+  "ar/writing/incognito-private-browsing.html": {
+    "sources": [
+      "https://support.google.com/chrome/answer/95464?hl=en"
+    ],
+    "modified": "2026-12-07T17:32:16+03:30"
+  },
+  "ar/writing/why-phone-stops-charging-at-80.html": {
+    "sources": [
+      "https://support.apple.com/en-us/108055",
+      "https://support.google.com/pixelphone/answer/17412942",
+      "https://support.apple.com/en-us/105105"
+    ],
+    "modified": "2026-12-07T17:32:16+03:30"
+  },
+  "ar/writing/passkeys-face-id.html": {
+    "sources": [
+      "https://support.apple.com/en-us/102195",
+      "https://www.w3.org/TR/webauthn-3/"
+    ],
+    "modified": "2026-12-07T17:32:16+03:30"
+  },
+  "ar/writing/jev-ai-decision-model.html": {
+    "sources": [
+      "https://typesafe.ai/blog/introducing-system-one-models-and-jev",
+      "https://docs.typesafe.ai/introduction"
+    ],
+    "modified": "2026-12-07T17:32:16+03:30"
+  },
+  "writing/property-comparables-evidence.html": {
+    "sources": [
+      "https://www.rics.org/content/dam/ricsglobal/documents/standards/comparable_evidence_in_real_estate_valuation.pdf"
+    ],
+    "modified": "2026-12-07T17:32:16+03:30"
+  },
+  "writing/building-digital-twin-data-freshness.html": {
+    "sources": [
+      "https://damassets.autodesk.net/content/dam/autodesk/www/solutions/aec/bim-and-digital-twin-report-executive-summary-en.pdf"
+    ],
+    "modified": "2026-12-07T17:32:16+03:30"
   }
 }
