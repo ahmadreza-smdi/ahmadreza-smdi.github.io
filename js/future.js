@@ -846,7 +846,11 @@
             if (go && !running) { running = true; last = 0; raf = requestAnimationFrame(step); }
             if (!go && running) { running = false; if (raf) cancelAnimationFrame(raf); raf = 0; }
         };
+        // The first resize delivery can arrive during the portrait entrance.
+        // Let the post-load measurement own startup, then handle real resizes.
+        let started = false;
         const start = () => {
+            started = true;
             if (!measure()) return;
             sync();
         };
@@ -870,6 +874,7 @@
         if ('ResizeObserver' in window) {
             let pending = 0;
             new ResizeObserver(() => {
+                if (!started) return;
                 window.clearTimeout(pending);
                 pending = window.setTimeout(() => { if (measure()) sync(); }, 120);
             }).observe(hero);
