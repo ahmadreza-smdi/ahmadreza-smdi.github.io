@@ -38,8 +38,28 @@ function render(preserveShareNotice=false){
  $('page').textContent=`Page ${page+1} of ${pages}`;$('previous').disabled=page===0;$('next').disabled=page>=pages-1;
  $('axis').textContent=`Chart scale: ${money(-extent)} to ${money(extent)} annually; centre line is zero.`;details(s);
 }
-for(const f of data.fields){const label=el('label',f.label),input=el('input');input.id=f.key;input.type='number';input.min='0';input.step=f.step||'any';if(f.max!==undefined)input.max=f.max;label.append(input);$('assumptions').append(label);input.addEventListener('input',()=>{page=0;render();});}
-data.scenarios.forEach(s=>{const o=el('option',s.label);o.value=s.id;$('preset').append(o);});
+for (const f of data.fields) {
+ const existing = $(f.key);
+ const input = existing || el('input');
+ if (!existing) {
+  const label = el('label', f.label);
+  input.id = f.key;
+  input.type = 'number';
+  input.min = '0';
+  input.step = f.step || 'any';
+  if (f.max !== undefined) input.max = f.max;
+  label.append(input);
+  $('assumptions').append(label);
+ }
+ input.addEventListener('input', () => {page = 0; render();});
+}
+if (!$('preset').options.length) {
+ for (const scenario of data.scenarios) {
+  const option = el('option', scenario.label);
+  option.value = scenario.id;
+  $('preset').append(option);
+ }
+}
 $('preset').addEventListener('change',()=>{setCase(data.scenarios.find(s=>s.id===$('preset').value));page=0;render();});
 for(const id of ['search','sort'])$(id).addEventListener('input',()=>{page=0;render();});
 $('previous').addEventListener('click',()=>{page--;render();});$('next').addEventListener('click',()=>{page++;render();});
@@ -58,3 +78,4 @@ function restoreLink(){
 }
 $('share').addEventListener('click',()=>{try{const s=inputs();summarize(selected,s);const state={version:1,inputs:Object.fromEntries(keys.map(k=>[k,s[k]])),search:$('search').value,cbsa:selected.cbsa};$('share-url').value=location.href.split('#')[0]+'#scenario='+encodeURIComponent(JSON.stringify(state));$('share-url').hidden=false;$('share-url').select();$('share-status').textContent='Scenario link ready to copy. Assumptions are in the link fragment; they are not sent to the website server.';}catch(e){$('share-status').textContent=e.message;}});
 setCase(current);restoreLink();render(true);
+document.querySelector('.embed-initial-results')?.setAttribute('data-rendered', '');

@@ -19,6 +19,9 @@ STYLESHEET = '<style data-author-box>\n' + (ROOT / 'css/author-box.css').read_te
 STYLE_LINK = re.compile(r'<link\s+rel="stylesheet"\s+href="/css/author-box\.css(?:\?[^\"]*)?"\s*/?>')
 STYLE_INLINE = re.compile(r'<style data-author-box>.*?</style>', re.S)
 BIOS = json.loads((ROOT / 'locales/author-bios.json').read_text())
+BRAND_LINES = json.loads((ROOT / 'locales/brand-layer.json').read_text())['identity']['brand_line']
+REVIEW_PATH = ROOT / 'locales/editorial-review.json'
+REVIEWED_ARTICLES = json.loads(REVIEW_PATH.read_text()) if REVIEW_PATH.is_file() else {}
 BOX = re.compile(r'<!-- author-box:start -->.*?<!-- author-box:end -->', re.S)
 COPY = {
     'en': {
@@ -71,14 +74,15 @@ def series_for(path):
     return 'Tech, explained'
 
 
-def author_box(lang, series=None):
+def author_box(lang, series=None, position=None):
     copy = COPY[lang]
     series_line = (f'<p class="article-author__series">{SERIES_PREFIX[lang]} '
                    f'<bdi lang="en">{escape(series)}</bdi></p>\n') if series else ''
+    lead = f'<p><q>{escape(position)}</q></p>\n' if position else ''
     return ('<!-- author-box:start -->\n'
             '<aside class="article-author" aria-labelledby="article-author-title">\n'
             f'<h2 id="article-author-title">{copy["heading"]}</h2>\n'
-            f'<p>{copy["summary"]}</p>\n'
+            f'{lead}<p>{copy["summary"]}</p>\n'
             f'<p class="article-author__name"><a href="{copy["about"]}" rel="author">{copy["name"]}</a></p>\n'
             f'{series_line}'
             '</aside>\n<!-- author-box:end -->')
@@ -123,7 +127,8 @@ def enrich_author(path, text):
         text = sync_byline(text, node, lang)
     if len(BOX.findall(text)) > 1 or len(STYLE_LINK.findall(text)) + len(STYLE_INLINE.findall(text)) > 1:
         raise ValueError(f'{path}: duplicate author boxes or stylesheet links')
-    box = author_box(lang, series_for(path))
+    position = BRAND_LINES[lang] if lang != 'en' and path.relative_to(ROOT).as_posix() in REVIEWED_ARTICLES else None
+    box = author_box(lang, series_for(path), position)
     if path.relative_to(ROOT).parts[:2] == ('tools', 'embed'):
         from build_calculator_embeds import outbound_links
         box = outbound_links(box)

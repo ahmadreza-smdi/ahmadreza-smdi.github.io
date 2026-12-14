@@ -2,13 +2,13 @@ Wait, That’s Tech? · Battery design
 
 # Two batteries, one foldable phone: how the battery reading works
 
-A foldable phone can use two batteries to fit around its hinge while showing one charge reading. That reading estimates usable energy across the system; averaging the two percentages can mislead.
+Many foldable phones use two battery cells because the hinge divides the space inside the phone. You still see one charge level. The phone estimates the battery system’s remaining charge as a whole, so averaging two cell percentages can mislead when the cells have different capacities. [[Source 1]](https://www.ti.com/lit/SLUA364)
 
 Continue reading: [Tech, explained](https://a-samadi.com/topics/tech-explained.html) · [Signature ideas](https://a-samadi.com/ideas.html)
 
 By [Ahmadreza Samadi](https://a-samadi.com/about.html) · 3 October 2026
 
-Updated 19 October 2026
+Updated 7 December 2026
 
 ## At a glance
 
@@ -18,7 +18,7 @@ A combined battery reading estimates usable energy across the system. Capacity, 
 
 A folding hinge interrupts the space that an ordinary flat phone can use. Apple says its announced iPhone Duo places one high-energy battery on each side and uses Apple silicon and “energy rebalancing algorithms” to make them operate seamlessly as one. That confirms the two-battery design and the stated software-level goal. The announcement does not publish a detailed circuit diagram or the exact control algorithm, so the explanation below is about the general principle, not a teardown of iPhone Duo.
 
-## How does one reading combine two stores of energy?
+## Why does a phone with two batteries show one charge level?
 
 The phone needs to estimate how much usable energy remains in the system. Battery fuel gauges do more than read an instantaneous voltage: they estimate state of charge and health using models that can account for capacity, load, resistance and temperature. The phone can then present a single system-level reading while managing charging and power use behind the scenes. The exact physical connection and balancing strategy depend on the product design.
 

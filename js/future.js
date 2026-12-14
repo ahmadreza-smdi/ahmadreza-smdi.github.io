@@ -556,13 +556,19 @@
             const box = canvas.getBoundingClientRect();
             if (!box.width || !box.height) return false;
             const fr = frame.getBoundingClientRect();
-            dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+            const ratio = Math.min(window.devicePixelRatio || 1, 1.5);
+            const nextX = fr.left + fr.width / 2 - box.left;
+            const nextY = fr.top + fr.height * 0.46 - box.top;
+            // Initial ResizeObserver delivery and the post-load timer can both
+            // request this geometry. Keep the live canvas when nothing moved.
+            if (w === box.width && h === box.height && dpr === ratio && cx === nextX && cy === nextY) return true;
+            dpr = ratio;
             w = box.width; h = box.height;
             canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr);
             cs = w < 700 ? 15 : 12;
             nx = Math.ceil(w / cs) + 2; ny = Math.ceil(h / cs) + 2;
-            cx = fr.left + fr.width / 2 - box.left;
-            cy = fr.top + fr.height * 0.46 - box.top;
+            cx = nextX;
+            cy = nextY;
             const n = nx * ny;
             field = new Float32Array(n); base = new Float32Array(n); summit = new Float32Array(n); dist = new Float32Array(n);
             waves = new Float64Array(n * 6);
@@ -840,7 +846,11 @@
             if (go && !running) { running = true; last = 0; raf = requestAnimationFrame(step); }
             if (!go && running) { running = false; if (raf) cancelAnimationFrame(raf); raf = 0; }
         };
+        // The first resize delivery can arrive during the portrait entrance.
+        // Let the post-load measurement own startup, then handle real resizes.
+        let started = false;
         const start = () => {
+            started = true;
             if (!measure()) return;
             sync();
         };
@@ -864,6 +874,7 @@
         if ('ResizeObserver' in window) {
             let pending = 0;
             new ResizeObserver(() => {
+                if (!started) return;
                 window.clearTimeout(pending);
                 pending = window.setTimeout(() => { if (measure()) sync(); }, 120);
             }).observe(hero);

@@ -2100,7 +2100,7 @@
       "language": "en",
       "type": "Article",
       "title": "AI agent safety: boundaries before actions",
-      "description": "Define which accounts, data and tools an AI agent can access. See where permissions are enforced, when a person approves an action and how to revoke access.",
+      "description": "Define what an AI agent can read or change, where a person must approve an action and how to revoke access. Use a checklist to plan the boundaries.",
       "date_published": "2026-09-29"
     },
     {
@@ -2116,7 +2116,7 @@
       "language": "en",
       "type": "Article",
       "title": "AI cost per accepted result",
-      "description": "A practical framework for measuring the full cost of accepted AI workflow results.",
+      "description": "Count failed attempts, retries, tools and human review, then divide by the distinct results you accept. See what to record before the test starts.",
       "date_published": "2026-09-24"
     },
     {
@@ -2140,7 +2140,7 @@
       "language": "en",
       "type": "Article",
       "title": "AI property valuation: what an estimate misses",
-      "description": "When two AI estimates disagree on a home's value, start with the facts each used. Review the sale dates, comparable homes and uncertainty before relying on a figure.",
+      "description": "See how an automated estimate such as Zestimate uses available property and market data, and what to check before relying on the figure for a decision.",
       "date_published": "2026-10-03"
     },
     {
@@ -2180,7 +2180,7 @@
       "language": "en",
       "type": "Article",
       "title": "AVM vs appraisal: which fits your decision?",
-      "description": "Compare an automated valuation, a broker opinion and an appraisal. See how missing sales, uncertain property condition and the intended use affect the choice.",
+      "description": "Compare an automated estimate with the valuation your lender requires. Check the comparable sales, condition, valuation date and purpose behind each number.",
       "date_published": "2026-10-20T18:38:29+03:30"
     },
     {
@@ -2204,7 +2204,7 @@
       "language": "en",
       "type": "Article",
       "title": "A beautiful building model can still be out of date",
-      "description": "In a fictional office, Omar sees a polished building model while a room feels wrong. Check which physical asset the data describes and when it was observed.",
+      "description": "Check what equipment the data describes, when it was observed and whether the feed is updating. Follow an example with an old building reading.",
       "date_published": "2026-10-27T13:10:13+03:30"
     },
     {
@@ -2212,7 +2212,7 @@
       "language": "en",
       "type": "Article",
       "title": "Before buying a new machine, find where the energy goes",
-      "description": "A fictional building manager investigates a high energy bill. Follow the audit questions about equipment and daily operation before deciding what to replace.",
+      "description": "Follow a fictional building manager from a high energy bill to an audit of equipment and operating patterns before she decides what to replace.",
       "date_published": "2026-11-03T19:07:36+03:30"
     },
     {
@@ -2308,7 +2308,7 @@
       "language": "en",
       "type": "Article",
       "title": "Two batteries, one foldable phone: how the battery reading works",
-      "description": "See where two battery cells fit around the hinge and why a phone with two batteries can show one charge level and what that means in practice.",
+      "description": "See why the hinge can split the space for battery cells, how a foldable phone shows one charge level, and why averaging two percentages can mislead.",
       "date_published": "2026-10-03"
     },
     {
@@ -2340,7 +2340,7 @@
       "language": "en",
       "type": "Article",
       "title": "How does a contactless card work without a battery?",
-      "description": "Follow a tap from the terminal’s radio field to the card’s chip. See how the terminal powers the card and how the card sends payment data back.",
+      "description": "Follow a payment tap from the terminal’s radio field to the card’s chip, and see how the card gets power and sends data back to the terminal.",
       "date_published": "2026-10-10T03:05:36+03:30"
     },
     {
@@ -2372,7 +2372,7 @@
       "language": "en",
       "type": "Article",
       "title": "How satellite messaging works without cell towers",
-      "description": "Trace a phone message through a satellite to a ground station. See why delivery can take longer than a regular text and how sky visibility affects the connection.",
+      "description": "Follow a satellite text from your phone to a satellite and back to Earth. See why service support and a clear view of the sky affect delivery.",
       "date_published": "2026-10-04"
     },
     {
@@ -2380,7 +2380,7 @@
       "language": "en",
       "type": "Article",
       "title": "How ZIP files work: compression without losing data",
-      "description": "See how lossless ZIP compression stores repeating data and rebuilds the original file. Find out why a folder of photos or videos may shrink very little.",
+      "description": "See how ZIP can bundle files and compress them without losing the original bytes, why some files barely shrink and when encryption is separate.",
       "date_published": "2026-09-28"
     },
     {
@@ -2404,7 +2404,7 @@
       "language": "en",
       "type": "Article",
       "title": "Does Incognito actually make you invisible?",
-      "description": "When you close an Incognito window, what disappears from your device? Follow a gift purchase through browser history, cookies, saved files and website records.",
+      "description": "See what Chrome drops when you close all Incognito windows, what stays on the device and what websites and the network can still see.",
       "date_published": "2026-10-05"
     },
     {
@@ -2420,7 +2420,7 @@
       "language": "en",
       "type": "Article",
       "title": "Jev: an AI decision model, not another chatbot",
-      "description": "See how TypeSafe describes Jev, how it picks from a bounded set of outcomes and what you need to check before a model's decision can route a business task.",
+      "description": "Jev chooses among options defined by an application. See how to check its choices on real examples and count which results you would accept.",
       "date_published": "2026-09-25"
     },
     {
@@ -2436,7 +2436,7 @@
       "language": "en",
       "type": "Article",
       "title": "How passkeys work: why Face ID is not your password",
-      "description": "Face ID unlocks a passkey locally. Follow a sign-in to see how the site checks the cryptographic proof, where your face data stays and how recovery fits in.",
+      "description": "Face ID can approve sign-in on your device. See how the site verifies a passkey and why your face scan and private key stay on the device.",
       "date_published": "2026-09-28"
     },
     {
@@ -2468,7 +2468,7 @@
       "language": "en",
       "type": "Article",
       "title": "Next door is not always comparable",
-      "description": "Fictional buyer Mina compares neighbouring flats: one asking price and one older agreed sale. Nearby doors do not make them identical valuation evidence.",
+      "description": "A nearby asking price and an older agreed sale can represent different evidence. Check the source, date and property details before comparing the figures.",
       "date_published": "2026-10-25T21:10:29+03:30"
     },
     {
@@ -2532,7 +2532,7 @@
       "language": "en",
       "type": "Article",
       "title": "How to check an image claim, AI-made or not",
-      "description": "Trace an image to its source, use reverse image search and compare dated evidence to check what the image can support and what that means in practice.",
+      "description": "Use reverse image search, the original publisher and dated evidence to check an image claim. See what provenance can tell you about the file.",
       "date_published": "2026-10-03"
     },
     {
@@ -2548,7 +2548,7 @@
       "language": "en",
       "type": "Article",
       "title": "What does Accept cookies actually mean?",
-      "description": "The same small browser note can remember your shopping basket or help a company recognise you across websites. The choice is about what that note does.",
+      "description": "See what accepting optional cookies can allow, from analytics to advertising, and how that differs from cookies that keep a shopping basket working.",
       "date_published": "2026-10-05"
     },
     {
@@ -2596,7 +2596,7 @@
       "language": "en",
       "type": "Article",
       "title": "Why does your computer slow down when storage is almost full?",
-      "description": "See what happens when a drive runs low on space for temporary files, memory overflow and SSD housekeeping, and when freeing space can help.",
+      "description": "A nearly full drive leaves less room for updates, temporary files, paging and SSD housekeeping. See which storage and memory checks to make first.",
       "date_published": "2026-10-09"
     },
     {
@@ -2612,7 +2612,7 @@
       "language": "en",
       "type": "Article",
       "title": "Why does your phone stop charging at 80%?",
-      "description": "A phone can pause at 80% because of a charge limit, its learned routine or heat. Check the setting and the conditions around the pause to tell the causes apart.",
+      "description": "A charge limit, adaptive charging and a heat pause can all stop a phone at 80%. Check which cause fits before you change your charging settings.",
       "date_published": "2026-10-05"
     },
     {
@@ -2628,7 +2628,7 @@
       "language": "en",
       "type": "Article",
       "title": "Why do identical-looking USB-C cables behave differently?",
-      "description": "Two USB-C cables can look alike and support different charging power, data speeds or video. Check what the cable, charger and device support before choosing one.",
+      "description": "USB-C describes the connector shape. Check what the cable and both devices support for charging, data speed and displays before picking a replacement.",
       "date_published": "2026-10-10T03:05:36+03:30"
     },
     {
@@ -2636,7 +2636,7 @@
       "language": "en",
       "type": "Article",
       "title": "Why is Wi-Fi slow even with full bars?",
-      "description": "Full bars measure the signal to your router. Learn how to tell whether the slowdown is on your device, your local network or your internet connection.",
+      "description": "Full bars tell you about the signal to your router. Compare devices, services and your internet connection to work out where the slowdown starts.",
       "date_published": "2026-10-10T06:01:29+03:30"
     }
   ]

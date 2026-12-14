@@ -18,6 +18,7 @@ function harness(lang,hash=''){
  const nodes=new Map();let capturedBlob;
  class E{
   constructor(tag){this.tag=tag;this.children=[];this.attributes={};this.listeners={};this._text='';this._value='';}
+  get options(){return this.children.filter(el=>el.tag==='option');}
   set id(v){this._id=v;nodes.set(v,this);}get id(){return this._id;}
   set value(v){this._value=String(v);}get value(){return this._value;}
   set textContent(v){this._text=String(v);this.children=[];}get textContent(){return this._text+this.children.map(c=>c.textContent??String(c)).join('');}
@@ -30,7 +31,7 @@ function harness(lang,hash=''){
  const locale=lang==='en'?null:embedded(html,'study-locale');if(locale)nodes.get('study-locale').textContent=JSON.stringify(locale);
  const filename=lang==='en'?'study-ui.mjs':'study-ui-localized.mjs';
  const code=fs.readFileSync(path.join(root,'studies/rent-own-2026',filename),'utf8').replace(/^import .*?;\n/m,'');
- const ctx={summarize,document:{getElementById:id=>nodes.get(id),createElement:t=>new E(t),createElementNS:(_,t)=>new E(t)},Intl,console,location:{hash,href:'https://a-samadi.com/'+(lang==='en'?'':lang+'/')+'studies/rent-own-2026/'},window:{print(){}},Blob,URL:{createObjectURL:b=>{capturedBlob=b;return 'blob:test';},revokeObjectURL(){}},setTimeout:f=>f()};
+ const ctx={summarize,document:{querySelector:()=>null,getElementById:id=>nodes.get(id),createElement:t=>new E(t),createElementNS:(_,t)=>new E(t)},Intl,console,location:{hash,href:'https://a-samadi.com/'+(lang==='en'?'':lang+'/')+'studies/rent-own-2026/'},window:{print(){}},Blob,URL:{createObjectURL:b=>{capturedBlob=b;return 'blob:test';},revokeObjectURL(){}},setTimeout:f=>f()};
  vm.runInNewContext(code,ctx,{filename});
  const event=(id,type)=>nodes.get(id).listeners[type]();
  const geometry=()=>nodes.get('result-body').children.map(row=>({name:row.children[0].textContent,areas:row.children[1].textContent,graphic:row.children[2].children.map(svg=>svg.children.map(x=>x.attributes))}));

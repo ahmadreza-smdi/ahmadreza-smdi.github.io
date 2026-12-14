@@ -2,11 +2,11 @@ Wait, That’s Tech? · Digital literacy
 
 # How to check an image claim, AI-made or not
 
-A convincing picture is not proof of its origin—or of the story attached to it. Check the claim around the image before trusting the pixels.
+Start by checking the claim attached to the image. Search for earlier copies, look for the original publisher and compare the stated place or date with independent evidence. Provenance records can help you trace the file, but you still need to check what the image is being used to prove. [[Source 1]](https://support.google.com/websearch/answer/1325808) [[Source 2]](https://spec.c2pa.org/specifications/specifications/2.4/explainer/Explainer.html)
 
 By [Ahmadreza Samadi](https://a-samadi.com/about.html) · 3 October 2026
 
-Updated 14 October 2026
+Updated 7 December 2026
 
 ## At a glance
 
@@ -47,6 +47,8 @@ If a claim cannot be corroborated, mark it unresolved rather than treating the i
 ## See the original demonstration
 
 The [Instagram carousel](https://www.instagram.com/p/Dd8rwIEirNj/) and [LinkedIn document](https://www.linkedin.com/feed/update/urn:li:activity:7511370607213715456/) show the three explicitly AI-generated example photos and the short verification workflow.
+
+[How I decide where to rely on AI in a business](https://a-samadi.com/writing/build-ai-run-a-business.html)
 
 ## Sources
 

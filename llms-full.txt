@@ -34,35 +34,35 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 - [Writing on AI products and business](https://a-samadi.com/writing/): Read Ahmadreza Samadi on building AI products, testing them on real tasks and counting review costs. Explore property examples and everyday technology explainers.
 - [Start with the decision, then build the AI](https://a-samadi.com/writing/start-with-the-decision.html): A practical approach to AI product decisions: start with the customer’s decision, assess the evidence, and evaluate the whole workflow.
 - [AI evaluations: test the task, not just the demo](https://a-samadi.com/writing/business-ai-evaluation-cases.html): Ahmadreza Samadi explains why a polished AI demonstration does not establish reliability for the real task: choose evaluation cases from the work.
-- [AI cost per accepted result](https://a-samadi.com/writing/ai-cost-per-verified-result.html): A practical framework for measuring AI workflow cost: include tokens, tools, retries and human review, then divide by results that pass verification.
+- [How to Measure AI Cost per Accepted Result](https://a-samadi.com/writing/ai-cost-per-verified-result.html): Count failed attempts, retries, tools and human review, then divide by the distinct results you accept. See what to record before the test starts.
 - [AI in real estate decisions: where AI should stop](https://a-samadi.com/writing/ai-human-review-real-estate.html): AI can prepare real estate information; people must verify material claims and explain uncertainty before a client decides. Use an explicit review handoff.
-- [AI agent safety policy for accounts, tools and approvals](https://a-samadi.com/writing/ai-agent-safety-boundaries.html): Define which accounts, data and tools an AI agent can access. See where permissions are enforced, when a person approves an action and how to revoke access.
-- [How to check an AI home value estimate against sales](https://a-samadi.com/writing/ai-home-value-estimates.html): When two AI estimates disagree on a home's value, start with the facts each used. Review the sale dates, comparable homes and uncertainty before relying on a figure.
+- [AI Agent Safety: What Access Should an Agent Have?](https://a-samadi.com/writing/ai-agent-safety-boundaries.html): Define what an AI agent can read or change, where a person must approve an action and how to revoke access. Use a checklist to plan the boundaries.
+- [What AI Home Value Estimates Can Tell You](https://a-samadi.com/writing/ai-home-value-estimates.html): See how an automated estimate such as Zestimate uses available property and market data, and what to check before relying on the figure for a decision.
 - [Dubai property costs and data: choose the right source](https://a-samadi.com/writing/which-dubai-property-source.html): Choose Dubai property sources by purpose: sale and mortgage fees, rental benchmarks, sales-price indices or a specific valuation. Keep dates and limits visible.
-- [AVM vs. appraisal when comparable sales are limited](https://a-samadi.com/writing/avm-vs-appraisal.html): Compare an automated valuation, a broker opinion and an appraisal. See how missing sales, uncertain property condition and the intended use affect the choice.
+- [AVM vs Appraisal When Comparable Sales Are Limited](https://a-samadi.com/writing/avm-vs-appraisal.html): Compare an automated estimate with the valuation your lender requires. Check the comparable sales, condition, valuation date and purpose behind each number.
 - [How does property data enrichment connect the right records?](https://a-samadi.com/writing/property-data-enrichment.html): A fictional image-and-record comparison shows how to check property identity, source dates and unresolved claims before combining property information.
 - [I build AI, and I run a business that has to live with it](https://a-samadi.com/writing/build-ai-run-a-business.html): Ahmadreza Samadi builds AI at Appraiva and runs Royal Abraj Group in Dubai. Three questions for deciding where AI belongs in a business, and where it must stop.
 - [Connecting apps to AI: account access and approvals](https://a-samadi.com/writing/connected-ai-apps.html): What can a connected AI app read or change? Use examples from ChatGPT and Gemini to check the account, the scope of access and the actions that require approval.
-- [What the Jev AI decision model does in a business workflow](https://a-samadi.com/writing/jev-ai-decision-model.html): See how TypeSafe describes Jev, how it picks from a bounded set of outcomes and what you need to check before a model's decision can route a business task.
-- [Passkey vs. Face ID: what a website actually receives](https://a-samadi.com/writing/passkeys-face-id.html): Face ID unlocks a passkey locally. Follow a sign-in to see how the site checks the cryptographic proof, where your face data stays and how recovery fits in.
-- [How ZIP files compress data and restore every byte](https://a-samadi.com/writing/how-zip-files-work.html): See how lossless ZIP compression stores repeating data and rebuilds the original file. Find out why a folder of photos or videos may shrink very little.
-- [How to Verify an AI Image and the Claim Attached to It](https://a-samadi.com/writing/verify-ai-image-claims.html): Trace an image to its source, use reverse image search and compare dated evidence to check what the image can support and what that means in practice.
-- [Why Do Foldable Phones Have Two Batteries?](https://a-samadi.com/writing/foldable-two-batteries.html): See where two battery cells fit around the hinge and why a phone with two batteries can show one charge level and what that means in practice.
+- [What Is Jev? TypeSafe AI’s Decision Model Explained](https://a-samadi.com/writing/jev-ai-decision-model.html): Jev chooses among options defined by an application. See how to check its choices on real examples and count which results you would accept.
+- [Passkey vs Face ID: What Does the Website Check?](https://a-samadi.com/writing/passkeys-face-id.html): Face ID can approve sign-in on your device. See how the site verifies a passkey and why your face scan and private key stay on the device.
+- [How ZIP Compression Works and Why Some Files Barely Shrink](https://a-samadi.com/writing/how-zip-files-work.html): See how ZIP can bundle files and compress them without losing the original bytes, why some files barely shrink and when encryption is separate.
+- [How to Verify an Image and the Claim Behind It](https://a-samadi.com/writing/verify-ai-image-claims.html): Use reverse image search, the original publisher and dated evidence to check an image claim. See what provenance can tell you about the file.
+- [Do Foldable Phones Have Two Batteries?](https://a-samadi.com/writing/foldable-two-batteries.html): See why the hinge can split the space for battery cells, how a foldable phone shows one charge level, and why averaging two percentages can mislead.
 - [Humanoid robots at home: what can they do on their own?](https://a-samadi.com/writing/humanoid-robots-at-home.html): What does a humanoid robot shipment tell you about its ability to work at home? Compare deliveries, demonstrations and evidence of autonomous household tasks.
-- [How satellite messaging works when your phone has no signal](https://a-samadi.com/writing/how-satellite-messaging-works.html): Trace a phone message through a satellite to a ground station. See why delivery can take longer than a regular text and how sky visibility affects the connection.
-- [What Incognito mode hides and who can see your browsing](https://a-samadi.com/writing/incognito-private-browsing.html): When you close an Incognito window, what disappears from your device? Follow a gift purchase through browser history, cookies, saved files and website records.
+- [How Satellite Texting Works and Why It Can Take Longer](https://a-samadi.com/writing/how-satellite-messaging-works.html): Follow a satellite text from your phone to a satellite and back to Earth. See why service support and a clear view of the sky affect delivery.
+- [What Does Incognito Mode Hide, and Who Can Still See?](https://a-samadi.com/writing/incognito-private-browsing.html): See what Chrome drops when you close all Incognito windows, what stays on the device and what websites and the network can still see.
 - [Why AI sounds confident when wrong](https://a-samadi.com/writing/why-ai-sounds-confident.html): Ahmadreza Samadi explains confident AI mistakes with a fictional museum example, an animated film and a simple way to check claims against evidence.
-- [What does Accept cookies actually mean?](https://a-samadi.com/writing/what-accept-cookies-means.html): The same small browser note can remember your shopping basket or help a company recognise you across websites. The choice is about what that note does.
-- [Why your phone stops charging at 80% and what to check](https://a-samadi.com/writing/why-phone-stops-charging-at-80.html): A phone can pause at 80% because of a charge limit, its learned routine or heat. Check the setting and the conditions around the pause to tell the causes apart.
+- [What Happens When You Accept Cookies?](https://a-samadi.com/writing/what-accept-cookies-means.html): See what accepting optional cookies can allow, from analytics to advertising, and how that differs from cookies that keep a shopping basket working.
+- [Why Does My Phone Stop Charging at 80%?](https://a-samadi.com/writing/why-phone-stops-charging-at-80.html): A charge limit, adaptive charging and a heat pause can all stop a phone at 80%. Check which cause fits before you change your charging settings.
 - [How can a profitable business run out of cash?](https://a-samadi.com/writing/profitable-but-out-of-cash.html): A profitable sale can leave a business unable to pay its supplier. Follow one order to see why earned money and available cash are different.
 - [Why can 8% rental yield still leave a cash shortfall?](https://a-samadi.com/writing/ai-rental-yield-cash-flow.html): A correct rental-yield calculation can still leave a cash shortfall. Follow a fictional home from headline yield to money left after costs and the loan.
-- [Why Full Storage Can Slow Your Computer Even With Free RAM](https://a-samadi.com/writing/why-full-storage-slows-computer.html): See what happens when a drive runs low on space for temporary files, memory overflow and SSD housekeeping, and when freeing space can help.
+- [Can Full Storage Slow Your Computer Even With Free RAM?](https://a-samadi.com/writing/why-full-storage-slows-computer.html): A nearly full drive leaves less room for updates, temporary files, paging and SSD housekeeping. See which storage and memory checks to make first.
 - [iPhone Duo vs. iPhone 18 Pro: the price gap per day](https://a-samadi.com/writing/iphone-duo-price-per-day.html): Compare the $800 US launch-price gap by day of ownership. Check the installment example and see how an uncertain resale value affects the cost calculation.
-- [How Do Contactless Cards Work Without a Battery?](https://a-samadi.com/writing/how-contactless-cards-work.html): Follow a tap from the terminal’s radio field to the card’s chip. See how the terminal powers the card and how the card sends payment data back.
+- [How Does a Tap-to-Pay Card Work Without a Battery?](https://a-samadi.com/writing/how-contactless-cards-work.html): Follow a payment tap from the terminal’s radio field to the card’s chip, and see how the card gets power and sends data back to the terminal.
 - [How noise cancellation works](https://a-samadi.com/writing/how-noise-cancellation-works.html): Microphones measure outside noise and a speaker adds a carefully timed opposite wave. Why this reduces a hum better than every sudden voice.
-- [Why USB-C cables with the same plug charge differently](https://a-samadi.com/writing/why-usb-c-cables-differ.html): Two USB-C cables can look alike and support different charging power, data speeds or video. Check what the cable, charger and device support before choosing one.
+- [Why USB-C Cables With the Same Plug Work Differently](https://a-samadi.com/writing/why-usb-c-cables-differ.html): USB-C describes the connector shape. Check what the cable and both devices support for charging, data speed and displays before picking a replacement.
 - [How phones read text in photos](https://a-samadi.com/writing/how-photo-text-recognition-works.html): OCR finds text regions and recognises visual patterns as letters and words. The AI feature can save typing, but copied text still needs checking.
-- [Why Is Wi-Fi Slow With Full Bars?](https://a-samadi.com/writing/why-wifi-is-slow-with-full-bars.html): Full bars measure the signal to your router. Learn how to tell whether the slowdown is on your device, your local network or your internet connection.
+- [Full Wi-Fi Bars but Slow Internet? What to Check](https://a-samadi.com/writing/why-wifi-is-slow-with-full-bars.html): Full bars tell you about the signal to your router. Compare devices, services and your internet connection to work out where the slowdown starts.
 - [Why AI forgets earlier messages in a long conversation](https://a-samadi.com/writing/why-ai-loses-earlier-chat-context.html): Your chat history can contain details the model no longer sees. Compare the context window, summaries and saved memory to understand why a chatbot misses a detail.
 - [How many coffees must a café sell to break even each day?](https://a-samadi.com/writing/how-many-coffees-to-break-even.html): A fictional café sells 100 coffees for $500 and earns no operating profit. Follow the price, variable cost per cup and fixed costs to calculate its break-even point.
 - [How a digital twin models a real building](https://a-samadi.com/writing/how-building-digital-twins-work.html): Sensors connect real rooms and equipment to an updating digital model. See how a building digital twin turns readings into useful context.
@@ -94,13 +94,13 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 - [RAG: check the record behind an AI answer](https://a-samadi.com/writing/rag-check-business-records.html): In a fictional hotel, Leila asks an AI assistant for a meeting-room quote. Before sending its fluent answer, she checks the source and finds an old price list.
 - [Dubai project escrow: control is not a guarantee](https://a-samadi.com/writing/dubai-project-escrow-controls.html): Fictional buyer Rami sees a model of an unfinished building and asks which records support its payment instructions. No real project or account is represented.
 - [AI computer use: check the result, not just the click](https://a-samadi.com/writing/computer-agent-check-result.html): In a fictional parcel studio, Nora asks an AI helper for a label. A panel moves before the click arrives: the cursor moves, but the label is still missing.
-- [Property comparables: evidence beyond the nearby price](https://a-samadi.com/writing/property-comparables-evidence.html): Fictional buyer Mina compares neighbouring flats: one asking price and one older agreed sale. Nearby doors do not make them identical valuation evidence.
-- [Building digital twins: ask how fresh the data is](https://a-samadi.com/writing/building-digital-twin-data-freshness.html): In a fictional office, Omar sees a polished building model while a room feels wrong. Check which physical asset the data describes and when it was observed.
+- [Property Comparables: Checking the Source of Each Price](https://a-samadi.com/writing/property-comparables-evidence.html): A nearby asking price and an older agreed sale can represent different evidence. Check the source, date and property details before comparing the figures.
+- [How to Check Data Freshness in a Building Digital Twin](https://a-samadi.com/writing/building-digital-twin-data-freshness.html): Check what equipment the data describes, when it was observed and whether the feed is updating. Follow an example with an old building reading.
 - [Prompt injection: give documents less power](https://a-samadi.com/writing/prompt-injection-layered-controls.html): A fictional theatre shows why a document should not control an AI assistant. Fewer tools, content checks and human approval can limit misleading instructions.
 - [AI research output needs examination and understanding](https://a-samadi.com/writing/ai-research-examination-understanding.html): Zara reviews an AI-generated research result. Follow her questions about the evidence, assumptions and limitations behind a polished answer in this fictional case.
 - [Cash conversion cycle: follow the three clocks](https://a-samadi.com/writing/cash-conversion-cycle-clocks.html): Follow a fictional lamp workshop from buying inventory to collecting cash. See why a recorded sale and cash available to pay a bill can fall on different days.
 - [Structured AI output: correct shape is not truth](https://a-samadi.com/writing/structured-output-source-checks.html): Follow Noor as she checks a delivery date against a supplier quote. A fictional example shows how an AI response can fit its schema and still get a fact wrong.
-- [Building energy audits: diagnose before replacing](https://a-samadi.com/writing/building-energy-audit-decisions.html): A fictional building manager investigates a high energy bill. Follow the audit questions about equipment and daily operation before deciding what to replace.
+- [What a Building Energy Audit Checks Before You Buy](https://a-samadi.com/writing/building-energy-audit-decisions.html): Follow a fictional building manager from a high energy bill to an audit of equipment and operating patterns before she decides what to replace.
 - [More AI agents can expose a shared bottleneck](https://a-samadi.com/writing/agent-workflow-shared-bottlenecks.html): In a fictional dispatch library, every helper needs the same key. Follow the queue to see which tasks an extra agent can take on and which still have to wait.
 
 ## Topics
@@ -1461,7 +1461,7 @@ Analysis · AI product economics
 
 # AI cost per accepted result
 
-Divide the full recorded workflow cost, including failed attempts, retries, tools and human review, by distinct results accepted under a rule fixed before the test. With no accepted results, unit cost is undefined. This is a measurement method, not independent certification of the outputs.
+To see whether a workflow using AI costs too much, divide its full recorded cost by the number of distinct results you accept. Include failed attempts, retries, tools and human review. Decide what counts as accepted before testing. If you accept zero results, the cost per accepted result is undefined. [[Source 1]](https://github.com/ahmadreza-smdi/ai-workflow-cost)
 
 ## Key points
 
@@ -1503,7 +1503,7 @@ Total / one accepted result
 
 Fictional costs, not a measured benchmark
 
-By Ahmadreza Samadi · 24 September 2026 · Updated 21 October 2026
+By Ahmadreza Samadi · 24 September 2026 · Updated 7 December 2026
 
 ## Measure cost per accepted result
 
@@ -1779,11 +1779,11 @@ Wait, That’s Tech? · Digital literacy
 
 # How to check an image claim, AI-made or not
 
-A convincing picture is not proof of its origin—or of the story attached to it. Check the claim around the image before trusting the pixels.
+Start by checking the claim attached to the image. Search for earlier copies, look for the original publisher and compare the stated place or date with independent evidence. Provenance records can help you trace the file, but you still need to check what the image is being used to prove. [[Source 1]](https://support.google.com/websearch/answer/1325808) [[Source 2]](https://spec.c2pa.org/specifications/specifications/2.4/explainer/Explainer.html)
 
 By Ahmadreza Samadi · 3 October 2026
 
-Updated 14 October 2026
+Updated 7 December 2026
 
 ## At a glance
 
@@ -1825,6 +1825,8 @@ If a claim cannot be corroborated, mark it unresolved rather than treating the i
 
 The Instagram carousel and LinkedIn document show the three explicitly AI-generated example photos and the short verification workflow.
 
+How I decide where to rely on AI in a business
+
 ## Sources
 
 • C2PA: Content Credentials, provenance limits and factual accuracy
@@ -1837,13 +1839,13 @@ Wait, That’s Tech? · Battery design
 
 # Two batteries, one foldable phone: how the battery reading works
 
-A foldable phone can use two batteries to fit around its hinge while showing one charge reading. That reading estimates usable energy across the system; averaging the two percentages can mislead.
+Many foldable phones use two battery cells because the hinge divides the space inside the phone. You still see one charge level. The phone estimates the battery system’s remaining charge as a whole, so averaging two cell percentages can mislead when the cells have different capacities. [[Source 1]](https://www.ti.com/lit/SLUA364)
 
 Continue reading: Tech, explained · Signature ideas
 
 By Ahmadreza Samadi · 3 October 2026
 
-Updated 19 October 2026
+Updated 7 December 2026
 
 ## At a glance
 
@@ -1853,7 +1855,7 @@ A combined battery reading estimates usable energy across the system. Capacity, 
 
 A folding hinge interrupts the space that an ordinary flat phone can use. Apple says its announced iPhone Duo places one high-energy battery on each side and uses Apple silicon and “energy rebalancing algorithms” to make them operate seamlessly as one. That confirms the two-battery design and the stated software-level goal. The announcement does not publish a detailed circuit diagram or the exact control algorithm, so the explanation below is about the general principle, not a teardown of iPhone Duo.
 
-## How does one reading combine two stores of energy?
+## Why does a phone with two batteries show one charge level?
 
 The phone needs to estimate how much usable energy remains in the system. Battery fuel gauges do more than read an instantaneous voltage: they estimate state of charge and health using models that can account for capacity, load, resistance and temperature. The phone can then present a single system-level reading while managing charging and power use behind the scenes. The exact physical connection and balancing strategy depend on the product design.
 
