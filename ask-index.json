@@ -1788,7 +1788,7 @@
       "language": "en",
       "type": "CollectionPage",
       "title": "Dubai project status and registration | Ahmadreza Samadi",
-      "description": "Match a Dubai project to its registered record before reading a progress update. Use the slides to check that the evidence describes the same project.",
+      "description": "Check Dubai project status against the registered project record. Use the identifier in the slides to tell a project match from a reported progress update.",
       "date_published": "2026-11-03T20:52:05+03:30"
     },
     {
@@ -2164,7 +2164,7 @@
       "language": "en",
       "type": "Article",
       "title": "AI in real estate decisions: where AI should stop",
-      "description": "AI can prepare real estate information; people must verify material claims and explain uncertainty before a client decides. Use an explicit review handoff.",
+      "description": "An AI draft can organise a property file. Find out who should check the original records, explain uncertainty and decide whether a report can go to a client.",
       "date_published": "2026-10-03"
     },
     {
@@ -2260,7 +2260,7 @@
       "language": "en",
       "type": "Article",
       "title": "The sale happened. The cash is still on its way.",
-      "description": "Follow a fictional lamp workshop from buying inventory to collecting cash. See why a recorded sale and cash available to pay a bill can fall on different days.",
+      "description": "Add inventory days to collection days and subtract supplier payment days. A fictional lamp workshop shows what a 35-day cash conversion cycle means.",
       "date_published": "2026-11-03T19:07:36+03:30"
     },
     {
@@ -2268,7 +2268,7 @@
       "language": "en",
       "type": "Article",
       "title": "How does ChatGPT's Intelligent UI work?",
-      "description": "Explore ChatGPT's interactive answers using a fictional budget. Changing a number shows what the interface can calculate and which assumptions still need checking.",
+      "description": "An interactive ChatGPT answer can let you change an input and inspect a chart. See which assumptions to check before acting on the result.",
       "date_published": "2026-10-12T12:09:26+03:30"
     },
     {
@@ -2284,7 +2284,7 @@
       "language": "en",
       "type": "Article",
       "title": "Connected AI apps: access, scope and approval",
-      "description": "What can a connected AI app read or change? Use examples from ChatGPT and Gemini to check the account, the scope of access and the actions that require approval.",
+      "description": "Finding a calendar entry and creating one need different permissions. Check the account, available actions and approval steps in ChatGPT or Gemini.",
       "date_published": "2026-09-25"
     },
     {
@@ -2316,7 +2316,7 @@
       "language": "en",
       "type": "Article",
       "title": "Dubai service charge: same rent, different bills",
-      "description": "A fictional Dubai comparison by Ahmadreza Samadi separates advertised rent from cash after service charges, with DLD’s definition and limits.",
+      "description": "Two fictional Dubai apartments each rent for AED 80,000 a year. Compare their service charges and see why one leaves AED 8,000 less before other costs.",
       "date_published": "2026-10-21T21:20:06+03:30"
     },
     {
@@ -2348,7 +2348,7 @@
       "language": "en",
       "type": "Article",
       "title": "How can a building have a live digital copy?",
-      "description": "Sensors connect real rooms and equipment to an updating digital model. See how a building digital twin turns readings into useful context.",
+      "description": "A building digital twin links spaces and equipment to readings. Follow a warm office from a sensor to the cooling system and check when the data last changed.",
       "date_published": "2026-10-11T00:08:56+03:30"
     },
     {
@@ -2364,7 +2364,7 @@
       "language": "en",
       "type": "Article",
       "title": "How many coffees must a cafe sell before it makes any profit?",
-      "description": "A fictional café sells 100 coffees for $500 and earns no operating profit. Follow the price, variable cost per cup and fixed costs to calculate its break-even point.",
+      "description": "At $5 per coffee and $2 in variable costs, a fictional café needs 100 cups to cover $300 in fixed costs. See how a price cut changes that target.",
       "date_published": "2026-10-10T18:02:07+03:30"
     },
     {
@@ -2380,7 +2380,7 @@
       "language": "en",
       "type": "Article",
       "title": "How does your phone turn text in a photo into copyable words?",
-      "description": "OCR finds text regions and recognises visual patterns as letters and words. The AI feature can save typing, but copied text still needs checking.",
+      "description": "Optical character recognition (OCR) finds words in an image and turns them into text you can copy. See how blur and glare can change a digit on a receipt.",
       "date_published": "2026-10-10T03:05:36+03:30"
     },
     {
@@ -2404,7 +2404,7 @@
       "language": "en",
       "type": "Article",
       "title": "Where the person signs off: property AI review",
-      "description": "A practical human-review checklist for property AI: define the decision, check evidence, preserve uncertainty and record who can approve the next action.",
+      "description": "Use this property checklist to match a claim to the right unit, inspect the source and record who can stop the action. Includes the scope of NIST AI 600-1.",
       "date_published": "2026-10-20T18:38:29+03:30"
     },
     {
@@ -2428,7 +2428,7 @@
       "language": "en",
       "type": "Article",
       "title": "iPhone Duo: what does the extra $800 cost per day?",
-      "description": "Compare the $800 US launch-price gap by day of ownership. Check the installment example and see how an uncertain resale value affects the cost calculation.",
+      "description": "The $800 US launch-price gap is about 73 cents a day over three years. See how to compare the two phones when you have a resale estimate for each.",
       "date_published": "2026-10-10T02:10:47+03:30"
     },
     {
@@ -2460,7 +2460,7 @@
       "language": "en",
       "type": "Article",
       "title": "Why your phone puts you across the street",
-      "description": "A fictional pickup explains reflected satellite signals, an uncertain map dot and a practical way to agree where to meet.",
+      "description": "Tall buildings can reflect satellite signals and move the dot on your phone’s map. See how a rider and driver can agree on the right side of the street.",
       "date_published": "2026-10-18T21:00:00+03:30"
     },
     {
@@ -2508,7 +2508,7 @@
       "language": "en",
       "type": "Article",
       "title": "Rent or buy: the five numbers that decide it",
-      "description": "Compare rent and ownership using matched housing, running costs, upfront cash, time and net exit proceeds. Keep cash affordability separate from wealth.",
+      "description": "Compare rent, ownership payments, upfront cash, years in the home and net sale proceeds. A three-year example shows why you should count principal only once.",
       "date_published": "2026-10-20T18:38:29+03:30"
     },
     {
@@ -2524,7 +2524,7 @@
       "language": "en",
       "type": "Article",
       "title": "Start with the decision, then build the AI",
-      "description": "A practical approach to AI product decisions: start with the customer’s decision, assess the evidence, and evaluate the whole workflow.",
+      "description": "Name the person making the decision, the evidence they need and the action that follows. Use a short decision brief to test an AI product from start to finish.",
       "date_published": "2026-09-13T13:36:07+03:30"
     },
     {
@@ -2540,7 +2540,7 @@
       "language": "en",
       "type": "Article",
       "title": "Tesla says Roadster can fly: three questions to ask",
-      "description": "Ahmadreza Samadi’s fictional hangar explains thrust and separates a manufacturer’s Tesla Roadster claim from availability and public-road approval.",
+      "description": "What did Tesla claim about the Roadster, who could get it and where could it be used? Separate the company’s October description from evidence of approval.",
       "date_published": "2026-10-19T21:25:38+03:30"
     },
     {
@@ -2572,7 +2572,7 @@
       "language": "en",
       "type": "Article",
       "title": "Where does your wearable’s AI run?",
-      "description": "Ahmadreza Samadi explains wearable AI computation: which tasks run locally, what data is sent out and what happens without a connection.",
+      "description": "A wearable can process a signal near its sensor and still rely on a cloud service. Check which tasks run locally and what works without a connection.",
       "date_published": "2026-10-16T23:41:18+03:30"
     },
     {
@@ -2580,7 +2580,7 @@
       "language": "en",
       "type": "Article",
       "title": "Dubai property costs and data: choose the right source",
-      "description": "Choose Dubai property sources by purpose: sale and mortgage fees, rental benchmarks, sales-price indices or a specific valuation. Keep dates and limits visible.",
+      "description": "Dubai Land Department publishes price indices, valuation services and registration fees separately. Find the source that fits the property question you have.",
       "date_published": "2026-10-17T00:57:39+03:30"
     },
     {
@@ -2588,7 +2588,7 @@
       "language": "en",
       "type": "Article",
       "title": "Why can AI lose track of something you already said?",
-      "description": "Your chat history can contain details the model no longer sees. Compare the context window, summaries and saved memory to understand why a chatbot misses a detail.",
+      "description": "An AI can miss the budget you gave it earlier. See how the context window, chat summaries and saved memory affect a reply, and which details to repeat.",
       "date_published": "2026-10-10T12:00:13+03:30"
     },
     {
@@ -2596,7 +2596,7 @@
       "language": "en",
       "type": "Article",
       "title": "Why does AI sound so confident when it is wrong?",
-      "description": "Ahmadreza Samadi explains confident AI mistakes with a fictional museum example, an animated film and a simple way to check claims against evidence.",
+      "description": "An AI answer can sound certain even when it contains an error. Separate the claims, check the source for each one and keep unsupported details out.",
       "date_published": "2026-10-05"
     },
     {

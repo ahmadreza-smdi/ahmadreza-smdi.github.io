@@ -7,48 +7,6 @@
     "reason": "This retired newsletter URL occurs in the original archived preview builder. The reproducible study archive is preserved; the published study pages do not link to the newsletter."
   },
   {
-    "rule": "BR-ROLE-ORDER",
-    "path": "ar/about.html",
-    "field": "description",
-    "fingerprint": "9bc7c84fe600674bb7e6e868ebde0acb5d647167e30ad59ceea36b4e26b72d10",
-    "reason": "The reviewed short About snippet names Appraiva first and abbreviates the operating role to fit the search field. The visible biography and Person graph give both full titles. Owner review is required to change this localized snippet."
-  },
-  {
-    "rule": "BR-ROLE-ORDER",
-    "path": "ar/about.html",
-    "field": "og:description",
-    "fingerprint": "9bc7c84fe600674bb7e6e868ebde0acb5d647167e30ad59ceea36b4e26b72d10",
-    "reason": "The reviewed short About snippet names Appraiva first and abbreviates the operating role to fit the search field. The visible biography and Person graph give both full titles. Owner review is required to change this localized snippet."
-  },
-  {
-    "rule": "BR-ROLE-ORDER",
-    "path": "ar/about.html",
-    "field": "twitter:description",
-    "fingerprint": "9bc7c84fe600674bb7e6e868ebde0acb5d647167e30ad59ceea36b4e26b72d10",
-    "reason": "The reviewed short About snippet names Appraiva first and abbreviates the operating role to fit the search field. The visible biography and Person graph give both full titles. Owner review is required to change this localized snippet."
-  },
-  {
-    "rule": "BR-ROLE-ORDER",
-    "path": "fa/about.html",
-    "field": "description",
-    "fingerprint": "9a40c3137160efd4626c2b0585841d115bb6ed67310f03c9619684d35c19b81b",
-    "reason": "The reviewed short About snippet names Appraiva first and abbreviates the operating role to fit the search field. The visible biography and Person graph give both full titles. Owner review is required to change this localized snippet."
-  },
-  {
-    "rule": "BR-ROLE-ORDER",
-    "path": "fa/about.html",
-    "field": "og:description",
-    "fingerprint": "9a40c3137160efd4626c2b0585841d115bb6ed67310f03c9619684d35c19b81b",
-    "reason": "The reviewed short About snippet names Appraiva first and abbreviates the operating role to fit the search field. The visible biography and Person graph give both full titles. Owner review is required to change this localized snippet."
-  },
-  {
-    "rule": "BR-ROLE-ORDER",
-    "path": "fa/about.html",
-    "field": "twitter:description",
-    "fingerprint": "9a40c3137160efd4626c2b0585841d115bb6ed67310f03c9619684d35c19b81b",
-    "reason": "The reviewed short About snippet names Appraiva first and abbreviates the operating role to fit the search field. The visible biography and Person graph give both full titles. Owner review is required to change this localized snippet."
-  },
-  {
     "rule": "SEO-DATES",
     "path": "about.html",
     "field": "datePublished",

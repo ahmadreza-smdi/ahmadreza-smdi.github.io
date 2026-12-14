@@ -2,7 +2,7 @@ Essay · Start with the decision
 
 # Start with the decision, then build the AI
 
-An AI product earns its place when it helps someone make a useful decision and act on it. Define the evidence, responsible person and acceptance rule before choosing a model, then test the complete workflow.
+Start with the decision someone needs to make. Name the person responsible, the evidence they need and the action they can take. Before choosing a model, write down what would count as an acceptable result. Test the whole sequence against that rule. [[Source 1]](https://developers.google.com/machine-learning/guides/rules-of-ml) [[Source 2]](https://www.nist.gov/itl/ai-risk-management-framework)
 
 ## Key points
 
@@ -40,9 +40,9 @@ Generated text alone is not completion
 
 By [Ahmadreza Samadi](https://a-samadi.com/about.html) · 13 September 2026
 
-Updated 21 October 2026
+Updated 15 December 2026
 
-## A decision brief before a model brief
+## What belongs in a decision brief?
 
 Define the decision, evidence, responsible person and acceptance rule before choosing the AI system. A useful experiment tests the whole path from evidence to action.
 
@@ -145,3 +145,5 @@ These three primary sources were opened on 20 October 2026. Access dates do not 
 The examples and proposed methods are editorial teaching work. They are not company results or independently certified findings. Educational, not financial advice.
 
 Prefer a copy you can edit in a text editor? [Download the decision-first text kit (in English)](https://a-samadi.com/assets/downloads/decision-first-ai-text-kit.zip) for a blank template, a separate fictional example and reading notes. Extract the ZIP and save a private working copy. This is another format for the existing planning aid; no experiment was run.
+
+[More agents. The same queue.](https://a-samadi.com/writing/agent-workflow-shared-bottlenecks.html)

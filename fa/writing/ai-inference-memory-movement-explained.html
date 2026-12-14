@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="author" content="Ahmadreza Samadi">
-<title>داده و تراشه هوش مصنوعی | احمدرضا صمدی</title><meta name="description" content="ابتدا کار را تعریف کنید، سپس گلوگاه را پیدا کنید و نتیجه کامل را آزمایش کنید. این چارچوب آموزشی است؛ هیچ آزمون تراشه یا صرفه‌جویی اندازه‌گیری‌شده ادعا نمی‌شود."><meta name="robots" content="index, follow, max-image-preview:large"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="canonical" href="https://a-samadi.com/fa/writing/ai-inference-memory-movement-explained.html"><link rel="alternate" type="application/rss+xml" title="Ahmadreza Samadi: English writing" href="https://a-samadi.com/writing/feed.xml">
+<title>جابه‌جایی داده چطور بر سرعت هوش مصنوعی اثر می‌گذارد؟</title><meta name="description" content="چرا یک تراشهٔ سریع هم ممکن است منتظر داده بماند؟ در اجرای مدل هوش مصنوعی، مسیر داده از حافظه تا واحد محاسباتی و زمان رسیدن به پاسخ را بررسی کنید."><meta name="robots" content="index, follow, max-image-preview:large"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="canonical" href="https://a-samadi.com/fa/writing/ai-inference-memory-movement-explained.html"><link rel="alternate" type="application/rss+xml" title="Ahmadreza Samadi: English writing" href="https://a-samadi.com/writing/feed.xml">
 <link rel="alternate" hreflang="en" href="https://a-samadi.com/writing/ai-inference-memory-movement-explained.html">
 <link rel="alternate" hreflang="fa" href="https://a-samadi.com/fa/writing/ai-inference-memory-movement-explained.html">
 <link rel="alternate" hreflang="ar" href="https://a-samadi.com/ar/writing/ai-inference-memory-movement-explained.html">
@@ -9,8 +9,8 @@
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/vazirmatn-arabic-wght.woff2" crossorigin><link rel="stylesheet" href="/css/rtl.css?v=20261009-lagoon4">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Ahmadreza Samadi">
-<meta property="og:title" content="چرا جابه‌جایی داده برای تراشه هوش مصنوعی مهم است؟">
-<meta property="og:description" content="ابتدا کار را تعریف کنید، سپس گلوگاه را پیدا کنید و نتیجه کامل را آزمایش کنید. این چارچوب آموزشی است؛ هیچ آزمون تراشه یا صرفه‌جویی اندازه‌گیری‌شده ادعا نمی‌شود.">
+<meta property="og:title" content="جابه‌جایی داده چطور بر سرعت هوش مصنوعی اثر می‌گذارد؟">
+<meta property="og:description" content="چرا یک تراشهٔ سریع هم ممکن است منتظر داده بماند؟ در اجرای مدل هوش مصنوعی، مسیر داده از حافظه تا واحد محاسباتی و زمان رسیدن به پاسخ را بررسی کنید.">
 <meta property="og:url" content="https://a-samadi.com/fa/writing/ai-inference-memory-movement-explained.html">
 <meta property="og:locale" content="fa_IR">
 <meta property="og:image" content="https://a-samadi.com/assets/share/ai-inference-memory-movement-explained-og-1200x630.png">
@@ -20,8 +20,8 @@
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:locale:alternate" content="ar_AE">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="چرا جابه‌جایی داده برای تراشه هوش مصنوعی مهم است؟">
-<meta name="twitter:description" content="ابتدا کار را تعریف کنید، سپس گلوگاه را پیدا کنید و نتیجه کامل را آزمایش کنید. این چارچوب آموزشی است؛ هیچ آزمون تراشه یا صرفه‌جویی اندازه‌گیری‌شده ادعا نمی‌شود.">
+<meta name="twitter:title" content="جابه‌جایی داده چطور بر سرعت هوش مصنوعی اثر می‌گذارد؟">
+<meta name="twitter:description" content="چرا یک تراشهٔ سریع هم ممکن است منتظر داده بماند؟ در اجرای مدل هوش مصنوعی، مسیر داده از حافظه تا واحد محاسباتی و زمان رسیدن به پاسخ را بررسی کنید.">
 <meta name="twitter:image" content="https://a-samadi.com/assets/share/ai-inference-memory-movement-explained-og-1200x630.png">
 <meta name="twitter:image:alt" content="نمودار مفهومی اصلی، اسلاید 1. اعلام مایکروسافت در ۱۲ اکتبر، اهمیت جابه‌جایی داده در زیرساخت هوش مصنوعی را مطرح می‌کند. این توضیح، پیش‌بینی عملکرد فروشنده را تکرار نمی‌کند.">
 <script type="application/ld+json">
@@ -32,7 +32,7 @@
       "@type": "Article",
       "@id": "https://a-samadi.com/fa/writing/ai-inference-memory-movement-explained.html#article",
       "headline": "چرا جابه‌جایی داده برای تراشه هوش مصنوعی مهم است؟",
-      "description": "ابتدا کار را تعریف کنید، سپس گلوگاه را پیدا کنید و نتیجه کامل را آزمایش کنید. این چارچوب آموزشی است؛ هیچ آزمون تراشه یا صرفه‌جویی اندازه‌گیری‌شده ادعا نمی‌شود.",
+      "description": "چرا یک تراشهٔ سریع هم ممکن است منتظر داده بماند؟ در اجرای مدل هوش مصنوعی، مسیر داده از حافظه تا واحد محاسباتی و زمان رسیدن به پاسخ را بررسی کنید.",
       "url": "https://a-samadi.com/fa/writing/ai-inference-memory-movement-explained.html",
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -50,10 +50,10 @@
         "breadcrumb": {
           "@id": "https://a-samadi.com/fa/writing/ai-inference-memory-movement-explained.html#breadcrumbs"
         },
-        "dateModified": "2026-11-13T16:25:17+03:30"
+        "dateModified": "2026-12-15T02:44:12+03:30"
       },
       "datePublished": "2026-10-14T12:04:37+03:30",
-      "dateModified": "2026-10-14T12:04:37+03:30",
+      "dateModified": "2026-12-15T02:44:12+03:30",
       "inLanguage": "fa",
       "image": "https://a-samadi.com/assets/share/ai-inference-memory-movement-explained.png",
       "author": {
@@ -98,58 +98,59 @@
           "contentUrl": "https://a-samadi.com/assets/writing/ai-inference-memory-movement-explained/slide-01.png",
           "width": 1080,
           "height": 1350,
-          "caption": "نمودار مفهومی اصلی، اسلاید 1. اعلام مایکروسافت در ۱۲ اکتبر، اهمیت جابه‌جایی داده در زیرساخت هوش مصنوعی را مطرح می‌کند. این توضیح، پیش‌بینی عملکرد فروشنده را تکرار نمی‌کند."
+          "caption": "نمودار مفهومی اصلی، اسلاید ۱. اعلام مایکروسافت در ۱۲ اکتبر، اهمیت جابه‌جایی داده در زیرساخت هوش مصنوعی را مطرح می‌کند. این توضیح، پیش‌بینی عملکرد فروشنده را تکرار نمی‌کند."
         },
         {
           "@type": "ImageObject",
           "contentUrl": "https://a-samadi.com/assets/writing/ai-inference-memory-movement-explained/slide-02.png",
           "width": 1080,
           "height": 1350,
-          "caption": "نمودار مفهومی اصلی، اسلاید 2. آموزش، پارامترهای مدل را تغییر می‌دهد. استنتاج از مدل آموزش‌دیده برای تولید نتیجه از ورودی استفاده می‌کند. موضوع این خبر، استنتاج است."
+          "caption": "نمودار مفهومی اصلی، اسلاید ۲. آموزش، پارامترهای مدل را تغییر می‌دهد. استنتاج از مدل آموزش‌دیده برای تولید نتیجه از ورودی استفاده می‌کند. موضوع این خبر، استنتاج است."
         },
         {
           "@type": "ImageObject",
           "contentUrl": "https://a-samadi.com/assets/writing/ai-inference-memory-movement-explained/slide-03.png",
           "width": 1080,
           "height": 1350,
-          "caption": "نمودار مفهومی اصلی، اسلاید 3. واحد محاسباتی عملیات را انجام می‌دهد، اما داده مدل و اطلاعات کاری باید از حافظه به آن برسند. انتظار برای داده می‌تواند کار مفید را محدود کند."
+          "caption": "نمودار مفهومی اصلی، اسلاید ۳. واحد محاسباتی عملیات را انجام می‌دهد، اما داده مدل و اطلاعات کاری باید از حافظه به آن برسند. انتظار برای داده می‌تواند کار مفید را محدود کند."
         },
         {
           "@type": "ImageObject",
           "contentUrl": "https://a-samadi.com/assets/writing/ai-inference-memory-movement-explained/slide-04.png",
           "width": 1080,
           "height": 1350,
-          "caption": "نمودار مفهومی اصلی، اسلاید 4. آشپزی را با مواد اولیه تصور کنید. آشپز سریع هم ممکن است منتظر تحویل مواد بماند. نگهداری نزدیک می‌تواند بعضی رفت‌وآمدها را کم کند. این تشبیه است، نه نقشه واقعی تراشه."
+          "caption": "نمودار مفهومی اصلی، اسلاید ۴. آشپزی را با مواد اولیه تصور کنید. آشپز سریع هم ممکن است منتظر تحویل مواد بماند. نگهداری نزدیک می‌تواند بعضی رفت‌وآمدها را کم کند. این تشبیه است، نه نقشه واقعی تراشه."
         },
         {
           "@type": "ImageObject",
           "contentUrl": "https://a-samadi.com/assets/writing/ai-inference-memory-movement-explained/slide-05.png",
           "width": 1080,
           "height": 1350,
-          "caption": "نمودار مفهومی اصلی، اسلاید 5. خدمت‌رسانی به کاربران متعدد به حافظه، ارتباط و زمان‌بندی هم وابسته است. یک عدد عملکرد تراشه، همه بارهای کاری را توصیف نمی‌کند."
+          "caption": "نمودار مفهومی اصلی، اسلاید ۵. خدمت‌رسانی به کاربران متعدد به حافظه، ارتباط و زمان‌بندی هم وابسته است. یک عدد عملکرد تراشه، همه بارهای کاری را توصیف نمی‌کند."
         },
         {
           "@type": "ImageObject",
           "contentUrl": "https://a-samadi.com/assets/writing/ai-inference-memory-movement-explained/slide-06.png",
           "width": 1080,
           "height": 1350,
-          "caption": "نمودار مفهومی اصلی، اسلاید 6. مایکروسافت می‌گوید Maia 200 در بارهای کاری عملیاتی استفاده می‌شود و استقرار عملیاتی Maia 300 را برای سال ۲۰۲۷ برنامه‌ریزی کرده است. برنامه، مدرک استقرار امروز نیست."
+          "caption": "نمودار مفهومی اصلی، اسلاید ۶. مایکروسافت می‌گوید Maia 200 در بارهای کاری عملیاتی استفاده می‌شود و استقرار عملیاتی Maia 300 را برای سال ۲۰۲۷ برنامه‌ریزی کرده است. برنامه، مدرک استقرار امروز نیست."
         },
         {
           "@type": "ImageObject",
           "contentUrl": "https://a-samadi.com/assets/writing/ai-inference-memory-movement-explained/slide-07.png",
           "width": 1080,
           "height": 1350,
-          "caption": "نمودار مفهومی اصلی، اسلاید 7. چارچوب پیشنهادی ما سه پرسش دارد: مدل و اندازه ورودی چیست، پاسخ مفید چقدر زمان می‌برد و انرژی و هزینه کل سامانه چقدر است؟ شرط کیفیت خروجی را ثابت نگه دارید."
+          "caption": "نمودار مفهومی اصلی، اسلاید ۷. چارچوب پیشنهادی ما سه پرسش دارد: مدل و اندازه ورودی چیست، پاسخ مفید چقدر زمان می‌برد و انرژی و هزینه کل سامانه چقدر است؟ شرط کیفیت خروجی را ثابت نگه دارید."
         },
         {
           "@type": "ImageObject",
           "contentUrl": "https://a-samadi.com/assets/writing/ai-inference-memory-movement-explained/slide-08.png",
           "width": 1080,
           "height": 1350,
-          "caption": "نمودار مفهومی اصلی، اسلاید 8. ابتدا کار را تعریف کنید، سپس گلوگاه را پیدا کنید و نتیجه کامل را آزمایش کنید. این چارچوب اصلی آموزشی است؛ هیچ آزمون تراشه، صرفه‌جویی اندازه‌گیری‌شده یا رتبه‌بندی فروشنده ادعا نمی‌شود."
+          "caption": "نمودار مفهومی اصلی، اسلاید ۸. ابتدا کار را تعریف کنید، سپس گلوگاه را پیدا کنید و نتیجه کامل را آزمایش کنید. این چارچوب اصلی آموزشی است؛ هیچ آزمون تراشه، صرفه‌جویی اندازه‌گیری‌شده یا رتبه‌بندی فروشنده ادعا نمی‌شود."
         }
-      ]
+      ],
+      "name": "جابه‌جایی داده چطور بر سرعت هوش مصنوعی اثر می‌گذارد؟"
     },
     {
       "@type": "BreadcrumbList",
@@ -240,9 +241,9 @@
 </head>
 <body class="editorial-body"><a class="skip-link" href="#main">رفتن به محتوا</a><header class="editorial-header"><a href="/fa/"><img src="/assets/brand/ahmadreza-samadi-mark-azure.svg" alt="" width="44" height="28">احمدرضا صمدی / خانه</a></header>
 <main id="main" class="editorial"><nav class="byline" aria-label="مسیر صفحه"><a href="/fa/">خانه</a> / <a href="/fa/topics/tech-explained.html">فناوری به زبان ساده</a></nav>
-<article><p class="eyebrow">فناوری و فناوری املاک به زبان ساده</p><h1>چرا جابه‌جایی داده برای تراشه هوش مصنوعی مهم است؟</h1><p class="lead">اعلام مایکروسافت در ۱۲ اکتبر، اهمیت جابه‌جایی داده در زیرساخت هوش مصنوعی را مطرح می‌کند. این توضیح، پیش‌بینی عملکرد فروشنده را تکرار نمی‌کند.</p>
-<p class="byline">نویسنده: <a href="/fa/about.html" rel="author">احمدرضا صمدی</a> · <time datetime="2026-10-14T12:04:37+03:30">۱۴ اکتبر ۲۰۲۶</time> · <a href="https://a-samadi.com/writing/ai-inference-memory-movement-explained.html" hreflang="en">نسخه انگلیسی</a></p>
-<div class="carousel-opening"><figure class="carousel-cover"><img src="/assets/writing/ai-inference-memory-movement-explained/slide-01.png" alt="نمودار مفهومی اصلی، اسلاید 1. اعلام مایکروسافت در ۱۲ اکتبر، اهمیت جابه‌جایی داده در زیرساخت هوش مصنوعی را مطرح می‌کند. این توضیح، پیش‌بینی عملکرد فروشنده را تکرار نمی‌کند." width="1080" height="1350" decoding="async"><figcaption>کاروسل اصلی با رنگ هلویی پاستلی و نمودارهای ساده‌شده برای توضیح.</figcaption></figure><div class="carousel-summary">
+<article><p class="eyebrow">فناوری و فناوری املاک به زبان ساده</p><h1>چرا جابه‌جایی داده برای تراشه هوش مصنوعی مهم است؟</h1><p class="lead">برای تولید پاسخ، واحد محاسباتی باید داده‌های مدل را از حافظه بگیرد. اگر داده به‌موقع نرسد، حتی تراشهٔ سریع هم منتظر می‌ماند. برای مقایسهٔ دو سامانه، کار و کیفیت مورد انتظار را یکسان بگیرید و زمان رسیدن به پاسخ مفید را بسنجید. <a href="https://blogs.microsoft.com/blog/2026/10/12/microsoft-to-expand-azure-maia-system-to-multi-gigawatt-deployments/">[منبع ۱]</a> <a href="https://www.ibm.com/think/topics/ai-inference">[منبع ۲]</a></p>
+<p class="byline">نویسنده: <a href="/fa/about.html" rel="author">احمدرضا صمدی</a> · <time datetime="2026-10-14T12:04:37+03:30">۱۴ اکتبر ۲۰۲۶</time> · <a href="https://a-samadi.com/writing/ai-inference-memory-movement-explained.html" hreflang="en">نسخه انگلیسی</a> · به‌روزرسانی <time datetime="2026-12-15T02:39:58+03:30">۱۵ دسامبر ۲۰۲۶</time></p>
+<div class="carousel-opening"><figure class="carousel-cover"><img src="/assets/writing/ai-inference-memory-movement-explained/slide-01.png" alt="نمودار مفهومی اصلی، اسلاید ۱. اعلام مایکروسافت در ۱۲ اکتبر، اهمیت جابه‌جایی داده در زیرساخت هوش مصنوعی را مطرح می‌کند. این توضیح، پیش‌بینی عملکرد فروشنده را تکرار نمی‌کند." width="1080" height="1350" decoding="async"><figcaption>کاروسل اصلی با رنگ هلویی پاستلی و نمودارهای ساده‌شده برای توضیح.</figcaption></figure><div class="carousel-summary">
 <div><h2>آموزش و استنتاج</h2><p>آموزش، پارامترهای مدل را تغییر می‌دهد. استنتاج از مدل آموزش‌دیده برای تولید نتیجه از ورودی استفاده می‌کند. موضوع این خبر، استنتاج است.</p></div>
 <div><h2>سه پرسش کاربردی</h2><p>چارچوب پیشنهادی ما سه پرسش دارد: مدل و اندازه ورودی چیست، پاسخ مفید چقدر زمان می‌برد و انرژی و هزینه کل سامانه چقدر است؟ شرط کیفیت خروجی را ثابت نگه دارید.</p></div>
 <div><h2>چارچوب پیشنهادی</h2><p>ابتدا کار را تعریف کنید، سپس گلوگاه را پیدا کنید و نتیجه کامل را آزمایش کنید. این چارچوب اصلی آموزشی است؛ هیچ آزمون تراشه، صرفه‌جویی اندازه‌گیری‌شده یا رتبه‌بندی فروشنده ادعا نمی‌شود.</p></div>
@@ -255,20 +256,21 @@
 <section><h2>امروز و برنامه آینده</h2><p>مایکروسافت می‌گوید Maia 200 در بارهای کاری عملیاتی استفاده می‌شود و استقرار عملیاتی Maia 300 را برای سال ۲۰۲۷ برنامه‌ریزی کرده است. برنامه، مدرک استقرار امروز نیست.</p><p class="carousel-note">منبع: <a href="https://blogs.microsoft.com/blog/2026/10/12/microsoft-to-expand-azure-maia-system-to-multi-gigawatt-deployments/" hreflang="en"><bdi>Microsoft 12 October Maia announcement</bdi></a></p></section>
 <section><h2>سه پرسش کاربردی</h2><p>چارچوب پیشنهادی ما سه پرسش دارد: مدل و اندازه ورودی چیست، پاسخ مفید چقدر زمان می‌برد و انرژی و هزینه کل سامانه چقدر است؟ شرط کیفیت خروجی را ثابت نگه دارید.</p><p class="carousel-note">منبع: <a href="https://www.ibm.com/think/topics/ai-inference" hreflang="en"><bdi>IBM: What is AI inference?</bdi></a></p></section>
 <section><h2>چارچوب پیشنهادی</h2><p>ابتدا کار را تعریف کنید، سپس گلوگاه را پیدا کنید و نتیجه کامل را آزمایش کنید. این چارچوب اصلی آموزشی است؛ هیچ آزمون تراشه، صرفه‌جویی اندازه‌گیری‌شده یا رتبه‌بندی فروشنده ادعا نمی‌شود.</p><p class="carousel-note">منبع: <a href="https://www.ibm.com/think/topics/ai-inference" hreflang="en"><bdi>IBM: What is AI inference?</bdi></a></p></section>
-<h2>توضیح در اسلایدها</h2><p>این نمودارهای اصلی سازوکار را توضیح می‌دهند. متن کاروسل به انگلیسی است.</p><details class="carousel-slides"><summary>نمایش هر 8 اسلاید انگلیسی</summary><div class="carousel-gallery">
-<figure><img src="/assets/writing/ai-inference-memory-movement-explained/slide-01.png" alt="نمودار مفهومی اصلی، اسلاید 1. اعلام مایکروسافت در ۱۲ اکتبر، اهمیت جابه‌جایی داده در زیرساخت هوش مصنوعی را مطرح می‌کند. این توضیح، پیش‌بینی عملکرد فروشنده را تکرار نمی‌کند." width="1080" height="1350" loading="lazy" decoding="async"><figcaption>اسلاید <bdi>1 / 8</bdi></figcaption></figure>
-<figure><img src="/assets/writing/ai-inference-memory-movement-explained/slide-02.png" alt="نمودار مفهومی اصلی، اسلاید 2. آموزش، پارامترهای مدل را تغییر می‌دهد. استنتاج از مدل آموزش‌دیده برای تولید نتیجه از ورودی استفاده می‌کند. موضوع این خبر، استنتاج است." width="1080" height="1350" loading="lazy" decoding="async"><figcaption>اسلاید <bdi>2 / 8</bdi></figcaption></figure>
-<figure><img src="/assets/writing/ai-inference-memory-movement-explained/slide-03.png" alt="نمودار مفهومی اصلی، اسلاید 3. واحد محاسباتی عملیات را انجام می‌دهد، اما داده مدل و اطلاعات کاری باید از حافظه به آن برسند. انتظار برای داده می‌تواند کار مفید را محدود کند." width="1080" height="1350" loading="lazy" decoding="async"><figcaption>اسلاید <bdi>3 / 8</bdi></figcaption></figure>
-<figure><img src="/assets/writing/ai-inference-memory-movement-explained/slide-04.png" alt="نمودار مفهومی اصلی، اسلاید 4. آشپزی را با مواد اولیه تصور کنید. آشپز سریع هم ممکن است منتظر تحویل مواد بماند. نگهداری نزدیک می‌تواند بعضی رفت‌وآمدها را کم کند. این تشبیه است، نه نقشه واقعی تراشه." width="1080" height="1350" loading="lazy" decoding="async"><figcaption>اسلاید <bdi>4 / 8</bdi></figcaption></figure>
-<figure><img src="/assets/writing/ai-inference-memory-movement-explained/slide-05.png" alt="نمودار مفهومی اصلی، اسلاید 5. خدمت‌رسانی به کاربران متعدد به حافظه، ارتباط و زمان‌بندی هم وابسته است. یک عدد عملکرد تراشه، همه بارهای کاری را توصیف نمی‌کند." width="1080" height="1350" loading="lazy" decoding="async"><figcaption>اسلاید <bdi>5 / 8</bdi></figcaption></figure>
-<figure><img src="/assets/writing/ai-inference-memory-movement-explained/slide-06.png" alt="نمودار مفهومی اصلی، اسلاید 6. مایکروسافت می‌گوید Maia 200 در بارهای کاری عملیاتی استفاده می‌شود و استقرار عملیاتی Maia 300 را برای سال ۲۰۲۷ برنامه‌ریزی کرده است. برنامه، مدرک استقرار امروز نیست." width="1080" height="1350" loading="lazy" decoding="async"><figcaption>اسلاید <bdi>6 / 8</bdi></figcaption></figure>
-<figure><img src="/assets/writing/ai-inference-memory-movement-explained/slide-07.png" alt="نمودار مفهومی اصلی، اسلاید 7. چارچوب پیشنهادی ما سه پرسش دارد: مدل و اندازه ورودی چیست، پاسخ مفید چقدر زمان می‌برد و انرژی و هزینه کل سامانه چقدر است؟ شرط کیفیت خروجی را ثابت نگه دارید." width="1080" height="1350" loading="lazy" decoding="async"><figcaption>اسلاید <bdi>7 / 8</bdi></figcaption></figure>
-<figure><img src="/assets/writing/ai-inference-memory-movement-explained/slide-08.png" alt="نمودار مفهومی اصلی، اسلاید 8. ابتدا کار را تعریف کنید، سپس گلوگاه را پیدا کنید و نتیجه کامل را آزمایش کنید. این چارچوب اصلی آموزشی است؛ هیچ آزمون تراشه، صرفه‌جویی اندازه‌گیری‌شده یا رتبه‌بندی فروشنده ادعا نمی‌شود." width="1080" height="1350" loading="lazy" decoding="async"><figcaption>اسلاید <bdi>8 / 8</bdi></figcaption></figure>
+<h2>توضیح در اسلایدها</h2><p>این نمودارهای اصلی سازوکار را توضیح می‌دهند. متن کاروسل به انگلیسی است.</p><details class="carousel-slides"><summary>نمایش هر ۸ اسلاید انگلیسی</summary><div class="carousel-gallery">
+<figure><img src="/assets/writing/ai-inference-memory-movement-explained/slide-01.png" alt="نمودار مفهومی اصلی، اسلاید ۱. اعلام مایکروسافت در ۱۲ اکتبر، اهمیت جابه‌جایی داده در زیرساخت هوش مصنوعی را مطرح می‌کند. این توضیح، پیش‌بینی عملکرد فروشنده را تکرار نمی‌کند." width="1080" height="1350" loading="lazy" decoding="async"><figcaption>اسلاید <bdi>1 / 8</bdi></figcaption></figure>
+<figure><img src="/assets/writing/ai-inference-memory-movement-explained/slide-02.png" alt="نمودار مفهومی اصلی، اسلاید ۲. آموزش، پارامترهای مدل را تغییر می‌دهد. استنتاج از مدل آموزش‌دیده برای تولید نتیجه از ورودی استفاده می‌کند. موضوع این خبر، استنتاج است." width="1080" height="1350" loading="lazy" decoding="async"><figcaption>اسلاید <bdi>2 / 8</bdi></figcaption></figure>
+<figure><img src="/assets/writing/ai-inference-memory-movement-explained/slide-03.png" alt="نمودار مفهومی اصلی، اسلاید ۳. واحد محاسباتی عملیات را انجام می‌دهد، اما داده مدل و اطلاعات کاری باید از حافظه به آن برسند. انتظار برای داده می‌تواند کار مفید را محدود کند." width="1080" height="1350" loading="lazy" decoding="async"><figcaption>اسلاید <bdi>3 / 8</bdi></figcaption></figure>
+<figure><img src="/assets/writing/ai-inference-memory-movement-explained/slide-04.png" alt="نمودار مفهومی اصلی، اسلاید ۴. آشپزی را با مواد اولیه تصور کنید. آشپز سریع هم ممکن است منتظر تحویل مواد بماند. نگهداری نزدیک می‌تواند بعضی رفت‌وآمدها را کم کند. این تشبیه است، نه نقشه واقعی تراشه." width="1080" height="1350" loading="lazy" decoding="async"><figcaption>اسلاید <bdi>4 / 8</bdi></figcaption></figure>
+<figure><img src="/assets/writing/ai-inference-memory-movement-explained/slide-05.png" alt="نمودار مفهومی اصلی، اسلاید ۵. خدمت‌رسانی به کاربران متعدد به حافظه، ارتباط و زمان‌بندی هم وابسته است. یک عدد عملکرد تراشه، همه بارهای کاری را توصیف نمی‌کند." width="1080" height="1350" loading="lazy" decoding="async"><figcaption>اسلاید <bdi>5 / 8</bdi></figcaption></figure>
+<figure><img src="/assets/writing/ai-inference-memory-movement-explained/slide-06.png" alt="نمودار مفهومی اصلی، اسلاید ۶. مایکروسافت می‌گوید Maia 200 در بارهای کاری عملیاتی استفاده می‌شود و استقرار عملیاتی Maia 300 را برای سال ۲۰۲۷ برنامه‌ریزی کرده است. برنامه، مدرک استقرار امروز نیست." width="1080" height="1350" loading="lazy" decoding="async"><figcaption>اسلاید <bdi>6 / 8</bdi></figcaption></figure>
+<figure><img src="/assets/writing/ai-inference-memory-movement-explained/slide-07.png" alt="نمودار مفهومی اصلی، اسلاید ۷. چارچوب پیشنهادی ما سه پرسش دارد: مدل و اندازه ورودی چیست، پاسخ مفید چقدر زمان می‌برد و انرژی و هزینه کل سامانه چقدر است؟ شرط کیفیت خروجی را ثابت نگه دارید." width="1080" height="1350" loading="lazy" decoding="async"><figcaption>اسلاید <bdi>7 / 8</bdi></figcaption></figure>
+<figure><img src="/assets/writing/ai-inference-memory-movement-explained/slide-08.png" alt="نمودار مفهومی اصلی، اسلاید ۸. ابتدا کار را تعریف کنید، سپس گلوگاه را پیدا کنید و نتیجه کامل را آزمایش کنید. این چارچوب اصلی آموزشی است؛ هیچ آزمون تراشه، صرفه‌جویی اندازه‌گیری‌شده یا رتبه‌بندی فروشنده ادعا نمی‌شود." width="1080" height="1350" loading="lazy" decoding="async"><figcaption>اسلاید <bdi>8 / 8</bdi></figcaption></figure>
 </div></details><p><a href="/assets/writing/ai-inference-memory-movement-explained/ai-inference-memory-movement-explained-carousel.pdf" type="application/pdf" hreflang="en">دانلود کاروسل انگلیسی به صورت PDF</a></p>
 <h2>منابع</h2><p class="carousel-note">منابع اصلی در 2026-10-13 بررسی شدند. اطلاعیه‌های تاریخ‌دار و گزارش‌های ارائه‌دهندگان در متن مشخص شده‌اند؛ دسترسی و شرایط ممکن است تغییر کند.</p><ul>
 <li><a href="https://blogs.microsoft.com/blog/2026/10/12/microsoft-to-expand-azure-maia-system-to-multi-gigawatt-deployments/" hreflang="en"><bdi>Microsoft 12 October Maia announcement</bdi></a></li>
 <li><a href="https://www.ibm.com/think/topics/ai-inference" hreflang="en"><bdi>IBM: What is AI inference?</bdi></a></li>
 </ul>
+<p class="byline"><a href="/fa/writing/ai-cost-per-verified-result.html">هزینه هوش مصنوعی به‌ازای هر نتیجه پذیرفته‌شده</a></p>
 <!-- article-hubs:start -->
 <aside aria-labelledby="article-related-title"><nav class="article-reading-path" aria-labelledby="article-related-title">
 <p>بخشی از: <a href="/fa/topics/tech-explained.html" data-hub-primary="tech-explained">فناوری به زبان ساده</a></p>

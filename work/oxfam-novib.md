@@ -2,9 +2,7 @@ Professional background
 
 # Oxfam Novib: a data foundation for CRM and analytics
 
-Azure data infrastructure for CRM migration and analytics.
-
-Data Engineer at Oxfam Novib, September 2022–June 2023, building Azure data infrastructure for CRM migration and analytics.
+Ahmadreza Samadi worked as a Data Engineer at Oxfam Novib from September 2022 to June 2023. His work focused on Azure data infrastructure for CRM migration and analytics. The links below put this role in the context of his other work.
 
 By [Ahmadreza Samadi](https://a-samadi.com/about.html)
 

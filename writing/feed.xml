@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
   <channel>
-    <title>Writing on AI products and business | Ahmadreza Samadi</title>
+    <title>AI products, property data and business | Ahmadreza Samadi</title>
     <link>https://a-samadi.com/writing/</link>
-    <description>Read Ahmadreza Samadi on building AI products, testing them on real tasks and counting review costs. Explore property examples and everyday technology explainers.</description>
+    <description>Articles by Ahmadreza Samadi on AI products and property technology. Start with a business decision, check the evidence and measure the cost of human review.</description>
     <language>en</language>
     <dc:creator>Ahmadreza Samadi</dc:creator>
     <atom:link href="https://a-samadi.com/writing/feed.xml" rel="self" type="application/rss+xml" />
@@ -42,7 +42,7 @@
     <item>
       <title>Dubai project status and registration | Ahmadreza Samadi</title>
       <link>https://a-samadi.com/carousels/dubai-project-status-check.html</link>
-      <description>Match a Dubai project to its registered record before reading a progress update. Use the slides to check that the evidence describes the same project.</description>
+      <description>Check Dubai project status against the registered project record. Use the identifier in the slides to tell a project match from a reported progress update.</description>
       <dc:creator>Ahmadreza Samadi</dc:creator>
       <pubDate>Tue, 03 Nov 2026 17:22:05 GMT</pubDate>
       <guid isPermaLink="true">https://a-samadi.com/carousels/dubai-project-status-check.html</guid>
@@ -116,7 +116,7 @@
     <item>
       <title>The sale happened. The cash is still on its way.</title>
       <link>https://a-samadi.com/writing/cash-conversion-cycle-clocks.html</link>
-      <description>Follow a fictional lamp workshop from buying inventory to collecting cash. See why a recorded sale and cash available to pay a bill can fall on different days.</description>
+      <description>Add inventory days to collection days and subtract supplier payment days. A fictional lamp workshop shows what a 35-day cash conversion cycle means.</description>
       <dc:creator>Ahmadreza Samadi</dc:creator>
       <pubDate>Tue, 03 Nov 2026 15:37:36 GMT</pubDate>
       <guid isPermaLink="true">https://a-samadi.com/writing/cash-conversion-cycle-clocks.html</guid>
@@ -222,7 +222,7 @@
     <item>
       <title>Dubai service charge: same rent, different bills</title>
       <link>https://a-samadi.com/writing/dubai-service-charge-same-rent.html</link>
-      <description>A fictional Dubai comparison by Ahmadreza Samadi separates advertised rent from cash after service charges, with DLD’s definition and limits.</description>
+      <description>Two fictional Dubai apartments each rent for AED 80,000 a year. Compare their service charges and see why one leaves AED 8,000 less before other costs.</description>
       <dc:creator>Ahmadreza Samadi</dc:creator>
       <pubDate>Wed, 21 Oct 2026 17:50:06 GMT</pubDate>
       <guid isPermaLink="true">https://a-samadi.com/writing/dubai-service-charge-same-rent.html</guid>
@@ -265,7 +265,7 @@
     <item>
       <title>Where the person signs off: property AI review</title>
       <link>https://a-samadi.com/writing/human-review-property-ai-checklist.html</link>
-      <description>A practical human-review checklist for property AI: define the decision, check evidence, preserve uncertainty and record who can approve the next action.</description>
+      <description>Use this property checklist to match a claim to the right unit, inspect the source and record who can stop the action. Includes the scope of NIST AI 600-1.</description>
       <dc:creator>Ahmadreza Samadi</dc:creator>
       <pubDate>Tue, 20 Oct 2026 15:08:29 GMT</pubDate>
       <guid isPermaLink="true">https://a-samadi.com/writing/human-review-property-ai-checklist.html</guid>
@@ -273,7 +273,7 @@
     <item>
       <title>Rent or buy: the five numbers that decide it</title>
       <link>https://a-samadi.com/writing/rent-or-buy-five-numbers.html</link>
-      <description>Compare rent and ownership using matched housing, running costs, upfront cash, time and net exit proceeds. Keep cash affordability separate from wealth.</description>
+      <description>Compare rent, ownership payments, upfront cash, years in the home and net sale proceeds. A three-year example shows why you should count principal only once.</description>
       <dc:creator>Ahmadreza Samadi</dc:creator>
       <pubDate>Tue, 20 Oct 2026 15:08:29 GMT</pubDate>
       <guid isPermaLink="true">https://a-samadi.com/writing/rent-or-buy-five-numbers.html</guid>
@@ -281,7 +281,7 @@
     <item>
       <title>Tesla says Roadster can fly: three questions to ask</title>
       <link>https://a-samadi.com/writing/tesla-roadster-flight-claim.html</link>
-      <description>Ahmadreza Samadi’s fictional hangar explains thrust and separates a manufacturer’s Tesla Roadster claim from availability and public-road approval.</description>
+      <description>What did Tesla claim about the Roadster, who could get it and where could it be used? Separate the company’s October description from evidence of approval.</description>
       <dc:creator>Ahmadreza Samadi</dc:creator>
       <pubDate>Mon, 19 Oct 2026 17:55:38 GMT</pubDate>
       <guid isPermaLink="true">https://a-samadi.com/writing/tesla-roadster-flight-claim.html</guid>
@@ -299,7 +299,7 @@
     <item>
       <title>Why your phone puts you across the street</title>
       <link>https://a-samadi.com/writing/phone-location-across-street.html</link>
-      <description>A fictional pickup explains reflected satellite signals, an uncertain map dot and a practical way to agree where to meet.</description>
+      <description>Tall buildings can reflect satellite signals and move the dot on your phone’s map. See how a rider and driver can agree on the right side of the street.</description>
       <dc:creator>Ahmadreza Samadi</dc:creator>
       <pubDate>Sun, 18 Oct 2026 17:30:00 GMT</pubDate>
       <guid isPermaLink="true">https://a-samadi.com/writing/phone-location-across-street.html</guid>
@@ -332,7 +332,7 @@
     <item>
       <title>Dubai property costs and data: choose the right source</title>
       <link>https://a-samadi.com/writing/which-dubai-property-source.html</link>
-      <description>Choose Dubai property sources by purpose: sale and mortgage fees, rental benchmarks, sales-price indices or a specific valuation. Keep dates and limits visible.</description>
+      <description>Dubai Land Department publishes price indices, valuation services and registration fees separately. Find the source that fits the property question you have.</description>
       <dc:creator>Ahmadreza Samadi</dc:creator>
       <pubDate>Fri, 16 Oct 2026 21:27:39 GMT</pubDate>
       <guid isPermaLink="true">https://a-samadi.com/writing/which-dubai-property-source.html</guid>
@@ -340,7 +340,7 @@
     <item>
       <title>Where does your wearable’s AI run?</title>
       <link>https://a-samadi.com/writing/where-wearable-ai-computation-runs.html</link>
-      <description>Ahmadreza Samadi explains wearable AI computation: which tasks run locally, what data is sent out and what happens without a connection.</description>
+      <description>A wearable can process a signal near its sensor and still rely on a cloud service. Check which tasks run locally and what works without a connection.</description>
       <dc:creator>Ahmadreza Samadi</dc:creator>
       <pubDate>Fri, 16 Oct 2026 20:11:18 GMT</pubDate>
       <guid isPermaLink="true">https://a-samadi.com/writing/where-wearable-ai-computation-runs.html</guid>
@@ -436,7 +436,7 @@
     <item>
       <title>How does ChatGPT's Intelligent UI work?</title>
       <link>https://a-samadi.com/writing/chatgpt-intelligent-ui-explained.html</link>
-      <description>Explore ChatGPT's interactive answers using a fictional budget. Changing a number shows what the interface can calculate and which assumptions still need checking.</description>
+      <description>An interactive ChatGPT answer can let you change an input and inspect a chart. See which assumptions to check before acting on the result.</description>
       <dc:creator>Ahmadreza Samadi</dc:creator>
       <pubDate>Mon, 12 Oct 2026 08:39:26 GMT</pubDate>
       <guid isPermaLink="true">https://a-samadi.com/writing/chatgpt-intelligent-ui-explained.html</guid>
@@ -444,7 +444,7 @@
     <item>
       <title>How can a building have a live digital copy?</title>
       <link>https://a-samadi.com/writing/how-building-digital-twins-work.html</link>
-      <description>Sensors connect real rooms and equipment to an updating digital model. See how a building digital twin turns readings into useful context.</description>
+      <description>A building digital twin links spaces and equipment to readings. Follow a warm office from a sensor to the cooling system and check when the data last changed.</description>
       <dc:creator>Ahmadreza Samadi</dc:creator>
       <pubDate>Sat, 10 Oct 2026 20:38:56 GMT</pubDate>
       <guid isPermaLink="true">https://a-samadi.com/writing/how-building-digital-twins-work.html</guid>
@@ -460,7 +460,7 @@
     <item>
       <title>How many coffees must a cafe sell before it makes any profit?</title>
       <link>https://a-samadi.com/writing/how-many-coffees-to-break-even.html</link>
-      <description>A fictional café sells 100 coffees for $500 and earns no operating profit. Follow the price, variable cost per cup and fixed costs to calculate its break-even point.</description>
+      <description>At $5 per coffee and $2 in variable costs, a fictional café needs 100 cups to cover $300 in fixed costs. See how a price cut changes that target.</description>
       <dc:creator>Ahmadreza Samadi</dc:creator>
       <pubDate>Sat, 10 Oct 2026 14:32:07 GMT</pubDate>
       <guid isPermaLink="true">https://a-samadi.com/writing/how-many-coffees-to-break-even.html</guid>
@@ -468,7 +468,7 @@
     <item>
       <title>Why can AI lose track of something you already said?</title>
       <link>https://a-samadi.com/writing/why-ai-loses-earlier-chat-context.html</link>
-      <description>Your chat history can contain details the model no longer sees. Compare the context window, summaries and saved memory to understand why a chatbot misses a detail.</description>
+      <description>An AI can miss the budget you gave it earlier. See how the context window, chat summaries and saved memory affect a reply, and which details to repeat.</description>
       <dc:creator>Ahmadreza Samadi</dc:creator>
       <pubDate>Sat, 10 Oct 2026 08:30:13 GMT</pubDate>
       <guid isPermaLink="true">https://a-samadi.com/writing/why-ai-loses-earlier-chat-context.html</guid>
@@ -500,7 +500,7 @@
     <item>
       <title>How does your phone turn text in a photo into copyable words?</title>
       <link>https://a-samadi.com/writing/how-photo-text-recognition-works.html</link>
-      <description>OCR finds text regions and recognises visual patterns as letters and words. The AI feature can save typing, but copied text still needs checking.</description>
+      <description>Optical character recognition (OCR) finds words in an image and turns them into text you can copy. See how blur and glare can change a digit on a receipt.</description>
       <dc:creator>Ahmadreza Samadi</dc:creator>
       <pubDate>Fri, 09 Oct 2026 23:35:36 GMT</pubDate>
       <guid isPermaLink="true">https://a-samadi.com/writing/how-photo-text-recognition-works.html</guid>
@@ -516,7 +516,7 @@
     <item>
       <title>iPhone Duo: what does the extra $800 cost per day?</title>
       <link>https://a-samadi.com/writing/iphone-duo-price-per-day.html</link>
-      <description>Compare the $800 US launch-price gap by day of ownership. Check the installment example and see how an uncertain resale value affects the cost calculation.</description>
+      <description>The $800 US launch-price gap is about 73 cents a day over three years. See how to compare the two phones when you have a resale estimate for each.</description>
       <dc:creator>Ahmadreza Samadi</dc:creator>
       <pubDate>Fri, 09 Oct 2026 22:40:47 GMT</pubDate>
       <guid isPermaLink="true">https://a-samadi.com/writing/iphone-duo-price-per-day.html</guid>
@@ -568,7 +568,7 @@
     <item>
       <title>Why does AI sound so confident when it is wrong?</title>
       <link>https://a-samadi.com/writing/why-ai-sounds-confident.html</link>
-      <description>Ahmadreza Samadi explains confident AI mistakes with a fictional museum example, an animated film and a simple way to check claims against evidence.</description>
+      <description>An AI answer can sound certain even when it contains an error. Separate the claims, check the source for each one and keep unsupported details out.</description>
       <dc:creator>Ahmadreza Samadi</dc:creator>
       <pubDate>Mon, 05 Oct 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://a-samadi.com/writing/why-ai-sounds-confident.html</guid>
@@ -602,7 +602,7 @@
     <item>
       <title>AI in real estate decisions: where AI should stop</title>
       <link>https://a-samadi.com/writing/ai-human-review-real-estate.html</link>
-      <description>AI can prepare real estate information; people must verify material claims and explain uncertainty before a client decides. Use an explicit review handoff.</description>
+      <description>An AI draft can organise a property file. Find out who should check the original records, explain uncertainty and decide whether a report can go to a client.</description>
       <dc:creator>Ahmadreza Samadi</dc:creator>
       <pubDate>Sat, 03 Oct 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://a-samadi.com/writing/ai-human-review-real-estate.html</guid>
@@ -658,7 +658,7 @@
     <item>
       <title>Connected AI apps: access, scope and approval</title>
       <link>https://a-samadi.com/writing/connected-ai-apps.html</link>
-      <description>What can a connected AI app read or change? Use examples from ChatGPT and Gemini to check the account, the scope of access and the actions that require approval.</description>
+      <description>Finding a calendar entry and creating one need different permissions. Check the account, available actions and approval steps in ChatGPT or Gemini.</description>
       <dc:creator>Ahmadreza Samadi</dc:creator>
       <pubDate>Fri, 25 Sep 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://a-samadi.com/writing/connected-ai-apps.html</guid>
@@ -682,7 +682,7 @@
     <item>
       <title>Start with the decision, then build the AI</title>
       <link>https://a-samadi.com/writing/start-with-the-decision.html</link>
-      <description>A practical approach to AI product decisions: start with the customer’s decision, assess the evidence, and evaluate the whole workflow.</description>
+      <description>Name the person making the decision, the evidence they need and the action that follows. Use a short decision brief to test an AI product from start to finish.</description>
       <dc:creator>Ahmadreza Samadi</dc:creator>
       <pubDate>Sun, 13 Sep 2026 10:06:07 GMT</pubDate>
       <guid isPermaLink="true">https://a-samadi.com/writing/start-with-the-decision.html</guid>
