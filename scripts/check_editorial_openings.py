@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 import subprocess
 
-from check_brand import inspect_page
+from check_brand import HYPE, inspect_page
 from seo_document import Document, nodes
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -30,6 +30,20 @@ def opening_checks(source, record, commit):
     date = record["modified"]
     if len(articles) != 1 or articles[0].get("dateModified") != date:
         raise ValueError("Article modification timestamp differs from its reviewed revision")
+    # Some articles cite additional references below the opening. Compare
+    # both the structured list and the visible links with the reviewed URLs.
+    expected = record["article_citations"]
+    if articles[0].get("citation", []) != expected:
+        raise ValueError("Article citations differ from the reviewed source list")
+    # Two guide templates put their references after the article, inside main.
+    bodies = doc.tags("main")
+    if len(bodies) != 1:
+        raise ValueError("Expected one main region")
+    linked = {a.get("href") for a in doc.tags("a") if a.within(lambda el: el is bodies[0])}
+    if set(expected + record["sources"]) - linked:
+        raise ValueError("A reviewed citation is missing from the article body")
+    if HYPE.search(bodies[0].text()):
+        raise ValueError("Unapproved hype in article prose")
     if datetime.fromisoformat(date) > datetime.fromisoformat(commit):
         raise ValueError("Article dateModified is later than its source commit")
 

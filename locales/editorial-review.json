@@ -3,19 +3,37 @@
     "sources": [
       "https://www.ti.com/lit/SLUA364"
     ],
-    "modified": "2026-12-07T17:19:47+03:30"
+    "modified": "2026-12-07T17:19:47+03:30",
+    "article_citations": [
+      "https://www.apple.com/newsroom/2026/09/apple-unveils-iphone-duo/",
+      "https://www.ti.com/product-category/battery-management-ics/battery-fuel-gauges/overview.html",
+      "https://www.ti.com/lit/SLUA364"
+    ]
   },
   "writing/why-wifi-is-slow-with-full-bars.html": {
     "sources": [
       "https://support.google.com/googlehome/answer/6246489"
     ],
-    "modified": "2026-12-07T17:19:47+03:30"
+    "modified": "2026-12-07T17:19:47+03:30",
+    "article_citations": [
+      "https://support.google.com/googlehome/answer/6246489",
+      "https://support.google.com/googlehome/answer/6246634?hl=en",
+      "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/wi-fi-and-your-home-layout",
+      "https://www.cisco.com/c/en/us/support/docs/wireless/wireless-lan-controller-software/220877-troubleshoot-wireless-speed-issues.html"
+    ]
   },
   "writing/how-contactless-cards-work.html": {
     "sources": [
       "https://nfc-forum.org/learn/what-nfc-does"
     ],
-    "modified": "2026-12-07T17:19:47+03:30"
+    "modified": "2026-12-07T17:19:47+03:30",
+    "article_citations": [
+      "https://nfc-forum.org/learn/what-nfc-does",
+      "https://www.emvco.com/emv-technologies/emv-contactless-chip/",
+      "https://www.emvco.com/knowledge-hub/emvco-announces-communication-enhancement-of-emv-contactless-payment-devices/",
+      "https://nfc-forum.org/learn/nfc-technology/",
+      "https://www.st.com/resource/en/technical_note/dm00190233-st25-nfc-guide-stmicroelectronics.pdf"
+    ]
   },
   "writing/why-phone-stops-charging-at-80.html": {
     "sources": [
@@ -23,7 +41,13 @@
       "https://support.google.com/pixelphone/answer/17412942",
       "https://support.apple.com/en-us/105105"
     ],
-    "modified": "2026-12-07T17:19:47+03:30"
+    "modified": "2026-12-07T17:19:47+03:30",
+    "article_citations": [
+      "https://support.apple.com/en-us/108055",
+      "https://support.google.com/pixelphone/answer/17412942",
+      "https://support.apple.com/en-us/105105",
+      "https://support.apple.com/en-us/108805"
+    ]
   },
   "writing/why-full-storage-slows-computer.html": {
     "sources": [
@@ -32,13 +56,28 @@
       "https://www.kingston.com/en/blog/servers-and-data-centers/garbage-collection",
       "https://support.apple.com/guide/activity-monitor/view-memory-usage-actmntr1004/mac"
     ],
-    "modified": "2026-12-07T17:19:47+03:30"
+    "modified": "2026-12-07T17:19:47+03:30",
+    "article_citations": [
+      "https://support.apple.com/guide/mac-help/if-your-mac-runs-slowly-mchlp1731/mac",
+      "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/free-up-drive-space-in-windows",
+      "https://support.microsoft.com/en-gb/windows/deployment/updates-lifecycle/free-up-space-for-windows-updates",
+      "https://support.apple.com/guide/activity-monitor/view-memory-usage-actmntr1004/mac",
+      "https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/introduction-to-the-page-file",
+      "https://www.kingston.com/en/blog/servers-and-data-centers/garbage-collection",
+      "https://www.kingston.com/en/ssd/ssd-faq"
+    ]
   },
   "writing/incognito-private-browsing.html": {
     "sources": [
       "https://support.google.com/chrome/answer/95464?hl=en"
     ],
-    "modified": "2026-12-07T17:19:47+03:30"
+    "modified": "2026-12-07T17:19:47+03:30",
+    "article_citations": [
+      "https://support.google.com/chrome/answer/95464?hl=en",
+      "https://www.cloudflare.com/learning/privacy/what-are-cookies/",
+      "https://www.cloudflare.com/learning/ssl/what-is-https/",
+      "https://support.mozilla.org/en-US/kb/private-browsing-use-firefox-without-history"
+    ]
   },
   "fa/writing/passkeys-face-id.html": {
     "sources": [
@@ -46,128 +85,222 @@
       "https://support.apple.com/en-us/102195",
       "https://www.w3.org/TR/webauthn-3/"
     ],
-    "modified": "2026-12-07T17:19:47+03:30"
+    "modified": "2026-12-07T17:19:47+03:30",
+    "article_citations": [
+      "https://fidoalliance.org/passkeys/",
+      "https://support.apple.com/en-us/102195",
+      "https://www.w3.org/TR/webauthn-3/"
+    ]
   },
   "writing/avm-vs-appraisal.html": {
     "sources": [
       "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
       "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/valuation-standards/automated-valuation-models"
     ],
-    "modified": "2026-12-07T17:23:26+03:30"
+    "modified": "2026-12-07T17:23:26+03:30",
+    "article_citations": [
+      "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
+      "https://www.zillow.com/zestimate/",
+      "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/valuation-standards/automated-valuation-models"
+    ]
   },
   "writing/verify-ai-image-claims.html": {
     "sources": [
       "https://support.google.com/websearch/answer/1325808",
       "https://spec.c2pa.org/specifications/specifications/2.4/explainer/Explainer.html"
     ],
-    "modified": "2026-12-07T17:23:26+03:30"
+    "modified": "2026-12-07T17:23:26+03:30",
+    "article_citations": [
+      "https://openai.com/index/advancing-content-provenance/",
+      "https://support.google.com/websearch/answer/1325808",
+      "https://spec.c2pa.org/specifications/specifications/2.4/explainer/Explainer.html"
+    ]
   },
   "writing/jev-ai-decision-model.html": {
     "sources": [
       "https://typesafe.ai/blog/introducing-system-one-models-and-jev",
       "https://docs.typesafe.ai/introduction"
     ],
-    "modified": "2026-12-07T17:23:26+03:30"
+    "modified": "2026-12-07T17:23:26+03:30",
+    "article_citations": [
+      "https://typesafe.ai/blog/introducing-system-one-models-and-jev",
+      "https://docs.typesafe.ai/introduction",
+      "https://openrouter.ai/blog/insights/jev-vs-claude-opus-5-classification/"
+    ]
   },
   "writing/how-satellite-messaging-works.html": {
     "sources": [
       "https://support.apple.com/en-us/120930",
       "https://starlink.com/public-files/DIRECT_TO_CELL_FIRST_TEXT_UPDATE.pdf"
     ],
-    "modified": "2026-12-07T17:23:26+03:30"
+    "modified": "2026-12-07T17:23:26+03:30",
+    "article_citations": [
+      "https://support.apple.com/en-us/120930",
+      "https://www.globalstar.com/en-us/about/our-technology",
+      "https://starlink.com/public-files/DIRECT_TO_CELL_FIRST_TEXT_UPDATE.pdf",
+      "https://www.t-mobile.com/coverage/satellite-phone-service"
+    ]
   },
   "writing/ai-agent-safety-boundaries.html": {
     "sources": [
       "https://nvidianews.nvidia.com/news/open-agent-safety-platform"
     ],
-    "modified": "2026-12-07T17:23:26+03:30"
+    "modified": "2026-12-07T17:23:26+03:30",
+    "article_citations": [
+      "https://nvidianews.nvidia.com/news/open-agent-safety-platform"
+    ]
   },
   "writing/how-zip-files-work.html": {
     "sources": [
       "https://pkware.cachefly.net/webdocs/casestudies/APPNOTE.TXT",
       "https://www.rfc-editor.org/rfc/rfc1951"
     ],
-    "modified": "2026-12-07T17:23:26+03:30"
+    "modified": "2026-12-07T17:23:26+03:30",
+    "article_citations": [
+      "https://pkware.cachefly.net/webdocs/casestudies/APPNOTE.TXT",
+      "https://www.rfc-editor.org/rfc/rfc1951"
+    ]
   },
   "writing/what-accept-cookies-means.html": {
     "sources": [
       "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies",
       "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/cookies-and-similar-technologies/"
     ],
-    "modified": "2026-12-07T17:23:26+03:30"
+    "modified": "2026-12-07T17:23:26+03:30",
+    "article_citations": [
+      "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies",
+      "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/cookies-and-similar-technologies/",
+      "https://europa.eu/youreurope/business/growing/digitalising/online-privacy/index_en.htm"
+    ]
   },
   "writing/passkeys-face-id.html": {
     "sources": [
       "https://support.apple.com/en-us/102195",
       "https://www.w3.org/TR/webauthn-3/"
     ],
-    "modified": "2026-12-07T17:23:26+03:30"
+    "modified": "2026-12-07T17:23:26+03:30",
+    "article_citations": [
+      "https://fidoalliance.org/passkeys/",
+      "https://support.apple.com/en-us/102195",
+      "https://www.w3.org/TR/webauthn-3/"
+    ]
   },
   "fa/writing/what-accept-cookies-means.html": {
     "sources": [
       "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies",
       "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/cookies-and-similar-technologies/"
     ],
-    "modified": "2026-12-07T17:30:16+03:30"
+    "modified": "2026-12-07T17:30:16+03:30",
+    "article_citations": [
+      "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies",
+      "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/cookies-and-similar-technologies/",
+      "https://europa.eu/youreurope/business/growing/digitalising/online-privacy/index_en.htm"
+    ]
   },
   "fa/writing/how-zip-files-work.html": {
     "sources": [
       "https://pkware.cachefly.net/webdocs/casestudies/APPNOTE.TXT"
     ],
-    "modified": "2026-12-07T17:30:16+03:30"
+    "modified": "2026-12-07T17:30:16+03:30",
+    "article_citations": [
+      "https://pkware.cachefly.net/webdocs/casestudies/APPNOTE.TXT",
+      "https://www.rfc-editor.org/rfc/rfc1951"
+    ]
   },
   "fa/writing/jev-ai-decision-model.html": {
     "sources": [
       "https://typesafe.ai/blog/introducing-system-one-models-and-jev",
       "https://docs.typesafe.ai/introduction"
     ],
-    "modified": "2026-12-07T17:30:16+03:30"
+    "modified": "2026-12-07T17:30:16+03:30",
+    "article_citations": [
+      "https://typesafe.ai/blog/introducing-system-one-models-and-jev",
+      "https://docs.typesafe.ai/introduction",
+      "https://openrouter.ai/blog/insights/jev-vs-claude-opus-5-classification/"
+    ]
   },
   "fa/writing/how-contactless-cards-work.html": {
     "sources": [
       "https://nfc-forum.org/learn/what-nfc-does",
       "https://www.emvco.com/emv-technologies/emv-contactless-chip/"
     ],
-    "modified": "2026-12-07T17:30:16+03:30"
+    "modified": "2026-12-07T17:30:16+03:30",
+    "article_citations": [
+      "https://nfc-forum.org/learn/what-nfc-does",
+      "https://www.emvco.com/emv-technologies/emv-contactless-chip/",
+      "https://www.emvco.com/knowledge-hub/emvco-announces-communication-enhancement-of-emv-contactless-payment-devices/",
+      "https://nfc-forum.org/learn/nfc-technology/",
+      "https://www.st.com/resource/en/technical_note/dm00190233-st25-nfc-guide-stmicroelectronics.pdf"
+    ]
   },
   "writing/why-usb-c-cables-differ.html": {
     "sources": [
       "https://usb.org/cable_connector",
       "https://www.usb.org/sites/default/files/usb_type-c_language_product_and_packaging_guidelines_20230320.pdf"
     ],
-    "modified": "2026-12-07T17:30:16+03:30"
+    "modified": "2026-12-07T17:30:16+03:30",
+    "article_citations": [
+      "https://usb.org/cable_connector",
+      "https://www.usb.org/usb-charger-pd",
+      "https://www.usb.org/sites/default/files/usb_type-c_language_product_and_packaging_guidelines_20230320.pdf",
+      "https://www.usb.org/cable_connector",
+      "https://www.ti.com/lit/wp/slly021/slly021.pdf"
+    ]
   },
   "writing/ai-cost-per-verified-result.html": {
     "sources": [
       "https://github.com/ahmadreza-smdi/ai-workflow-cost"
     ],
-    "modified": "2026-12-07T17:30:16+03:30"
+    "modified": "2026-12-07T17:30:16+03:30",
+    "article_citations": [
+      "https://arxiv.org/abs/2211.09110",
+      "https://www.nist.gov/itl/ai-risk-management-framework",
+      "https://developers.google.com/machine-learning/guides/rules-of-ml"
+    ]
   },
   "writing/building-energy-audit-decisions.html": {
     "sources": [
       "https://www.energy.gov/cmei/buildings/audit-template",
       "https://www.energy.gov/cmei/buildings/buildingsync"
     ],
-    "modified": "2026-12-07T17:30:16+03:30"
+    "modified": "2026-12-07T17:30:16+03:30",
+    "article_citations": [
+      "https://www.energy.gov/cmei/buildings/buildingsync",
+      "https://www.energy.gov/cmei/buildings/audit-template"
+    ]
   },
   "writing/ai-home-value-estimates.html": {
     "sources": [
       "https://www.zillow.com/zestimate/",
       "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/"
     ],
-    "modified": "2026-12-07T17:30:16+03:30"
+    "modified": "2026-12-07T17:30:16+03:30",
+    "article_citations": [
+      "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
+      "https://www.zillow.com/zestimate/",
+      "https://www.urban.org/sites/default/files/2025-10/Final_AVMs_Perpetuate_Long-Standing_Racial_Disparities_in_Home_Values_0.pdf"
+    ]
   },
   "ar/writing/ai-agent-safety-boundaries.html": {
     "sources": [
       "https://nvidianews.nvidia.com/news/open-agent-safety-platform"
     ],
-    "modified": "2026-12-07T17:32:16+03:30"
+    "modified": "2026-12-07T17:32:16+03:30",
+    "article_citations": [
+      "https://nvidianews.nvidia.com/news/open-agent-safety-platform"
+    ]
   },
   "ar/writing/incognito-private-browsing.html": {
     "sources": [
       "https://support.google.com/chrome/answer/95464?hl=en"
     ],
-    "modified": "2026-12-07T17:32:16+03:30"
+    "modified": "2026-12-07T17:32:16+03:30",
+    "article_citations": [
+      "https://support.google.com/chrome/answer/95464?hl=en",
+      "https://www.cloudflare.com/learning/privacy/what-are-cookies/",
+      "https://www.cloudflare.com/learning/ssl/what-is-https/",
+      "https://support.mozilla.org/en-US/kb/private-browsing-use-firefox-without-history"
+    ]
   },
   "ar/writing/why-phone-stops-charging-at-80.html": {
     "sources": [
@@ -175,32 +308,55 @@
       "https://support.google.com/pixelphone/answer/17412942",
       "https://support.apple.com/en-us/105105"
     ],
-    "modified": "2026-12-07T17:32:16+03:30"
+    "modified": "2026-12-07T17:32:16+03:30",
+    "article_citations": [
+      "https://support.apple.com/en-us/108055",
+      "https://support.google.com/pixelphone/answer/17412942",
+      "https://support.apple.com/en-us/105105",
+      "https://support.apple.com/en-us/108805"
+    ]
   },
   "ar/writing/passkeys-face-id.html": {
     "sources": [
       "https://support.apple.com/en-us/102195",
       "https://www.w3.org/TR/webauthn-3/"
     ],
-    "modified": "2026-12-07T17:32:16+03:30"
+    "modified": "2026-12-07T17:32:16+03:30",
+    "article_citations": [
+      "https://fidoalliance.org/passkeys/",
+      "https://support.apple.com/en-us/102195",
+      "https://www.w3.org/TR/webauthn-3/"
+    ]
   },
   "ar/writing/jev-ai-decision-model.html": {
     "sources": [
       "https://typesafe.ai/blog/introducing-system-one-models-and-jev",
       "https://docs.typesafe.ai/introduction"
     ],
-    "modified": "2026-12-07T17:32:16+03:30"
+    "modified": "2026-12-07T17:32:16+03:30",
+    "article_citations": [
+      "https://typesafe.ai/blog/introducing-system-one-models-and-jev",
+      "https://docs.typesafe.ai/introduction",
+      "https://openrouter.ai/blog/insights/jev-vs-claude-opus-5-classification/"
+    ]
   },
   "writing/property-comparables-evidence.html": {
     "sources": [
       "https://www.rics.org/content/dam/ricsglobal/documents/standards/comparable_evidence_in_real_estate_valuation.pdf"
     ],
-    "modified": "2026-12-07T17:32:16+03:30"
+    "modified": "2026-12-07T17:32:16+03:30",
+    "article_citations": [
+      "https://www.rics.org/content/dam/ricsglobal/documents/standards/comparable_evidence_in_real_estate_valuation.pdf",
+      "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/valuation-standards/comparable-evidence-in-real-estate-valuation"
+    ]
   },
   "writing/building-digital-twin-data-freshness.html": {
     "sources": [
       "https://damassets.autodesk.net/content/dam/autodesk/www/solutions/aec/bim-and-digital-twin-report-executive-summary-en.pdf"
     ],
-    "modified": "2026-12-07T17:32:16+03:30"
+    "modified": "2026-12-07T17:32:16+03:30",
+    "article_citations": [
+      "https://damassets.autodesk.net/content/dam/autodesk/www/solutions/aec/bim-and-digital-twin-report-executive-summary-en.pdf"
+    ]
   }
 }
