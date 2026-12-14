@@ -16,11 +16,11 @@ Technology entrepreneur in Dubai · Co-Founder & Technical Lead, Appraiva · Co-
 
 ### Professional introduction
 
-Ahmadreza Samadi is a technology entrepreneur based in Dubai. He builds AI products as Co-Founder & Technical Lead of Appraiva and runs Royal Abraj Group as Co-Founder & CEO.
+Ahmadreza Samadi is a technology entrepreneur based in Dubai. He builds AI products around real business problems as Co-Founder & Technical Lead of Appraiva and runs Royal Abraj Group as Co-Founder & CEO.
 
 ### 100-word biography
 
-Ahmadreza Samadi is a technology entrepreneur based in Dubai. He builds AI products as Co-Founder & Technical Lead of Appraiva and runs Royal Abraj Group as Co-Founder & CEO. Appraiva is based in Cleveland, Ohio, in the United States. Samadi works remotely from Dubai, connecting property imagery, records and search. At Royal Abraj Group, he leads digital strategy for property brokerage and documents clearing. His work includes websites, CRM workflows and a customer portal. His background includes data engineering at Oxfam Novib and machine learning at MCI. His public guides cover human review and the cost per accepted AI result.
+Ahmadreza Samadi is a technology entrepreneur based in Dubai. He builds AI products around real business problems as Co-Founder & Technical Lead of Appraiva and runs Royal Abraj Group as Co-Founder & CEO. Appraiva is based in Cleveland, Ohio. Samadi works remotely from Dubai, connecting property imagery, records and search. At Royal Abraj Group, he leads digital strategy for property brokerage and documents clearing. His work includes websites, CRM workflows and a customer portal. His background includes data engineering at Oxfam Novib and machine learning at MCI. His public guides cover human review and the cost per accepted AI result.
 
 ### Background
 
@@ -78,7 +78,7 @@ Ahmad Samadi
 
 Positioning
 
-I build AI, and I run a business that has to live with it.
+I build AI products around real business problems.
 
 Personal location
 

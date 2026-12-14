@@ -133,3 +133,11 @@ For a local preview, run `python3 scripts/build_publish_tree.py --output /path/t
 - It also checks positive image dimensions and a 512 KiB initial first-party budget, with 1,792 KiB for the interactive data explorer.
 - For a real offline WCAG A/AA scan, run the in-app template check in the handbook, then set `WEBSITE_AXE_RECEIPT` when running `scripts/check_all.py`. Missing receipts are skipped; stale or failing receipts fail.
 - `scripts/test_page_quality.py` exercises failing fixtures for each guardrail. The manual runner discovers both scripts. The source repository includes the handbook at `docs/SEO-HANDBOOK.md`.
+
+### Add a published weekly video
+
+Run `python3 scripts/add_weekly_video.py --help` for the folder, public post URLs and publication date.
+Pass the final MP4, published cover and verbatim caption source. Use `--fa-title` and `--fa-description` when Persian captions exist.
+The command needs ffprobe, Python and the dependencies in `scripts/requirements-film-css.txt`.
+It generates the watch pages, updates discovery, runs local checks and prints the manual publishing steps.
+Review and commit the result before using the documented Pages publisher.

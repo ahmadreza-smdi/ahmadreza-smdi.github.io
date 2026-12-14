@@ -230,6 +230,7 @@ def catalogue(pages, curated):
         raise ValueError('Missing curated destinations: ' + ', '.join(sorted(missing)))
     if curated:
         chosen.update(recent_companions(pages))
+        chosen.update(url for url in pages if url.startswith(BASE + "watch/weekly-"))
     priority = {BASE + path: index for index, path in enumerate(CORE_PATHS)}
     ordered = sorted(pages, key=lambda url: priority.get(url, len(priority)))
     for url in ordered:

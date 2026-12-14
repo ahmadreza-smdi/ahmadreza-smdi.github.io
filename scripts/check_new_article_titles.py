@@ -237,7 +237,9 @@ def check_existing(root):
     head = git(root, 'rev-parse', 'HEAD')
     paths = git(root, 'diff', '--name-only', '-z', 'HEAD', '--', '*.html')
     untracked = git(root, 'ls-files', '--others', '--exclude-standard', '-z', '--', '*.html')
-    if untracked:
+    from check_weekly_videos import pages as weekly_pages
+    weekly = weekly_pages(root)
+    if any(path.decode() not in weekly for path in untracked.split(b'\0') if path):
         raise ValueError('New HTML pages require --release-receipt')
     sources = {}; lengths = {}
     for raw_path in paths.split(b'\0'):
@@ -247,7 +249,8 @@ def check_existing(root):
         try:
             git(root, 'cat-file', '-e', head.decode() + ':' + relative)
         except subprocess.CalledProcessError:
-            raise ValueError('New HTML pages require --release-receipt: ' + relative)
+            if relative not in weekly:
+                raise ValueError('New HTML pages require --release-receipt: ' + relative)
         data = read_regular(root / relative)
         sources[relative] = data
         source = data.decode('utf-8')

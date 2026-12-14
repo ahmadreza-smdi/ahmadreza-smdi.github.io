@@ -551,8 +551,14 @@ def video_nodes(text):
         yield from walk(data)
 
 
-def video_datetime_issues(value, label='VideoObject uploadDate', now=None):
+def video_datetime_issues(value, label='VideoObject uploadDate', now=None, *, allow_date=False):
     """Reject incomplete, impossible, timezone-free and future video publication times."""
+    if allow_date and isinstance(value, str) and re.fullmatch(r"\d{4}-\d{2}-\d{2}", value):
+        try:
+            day = datetime.fromisoformat(value).date()
+        except ValueError:
+            return [f"{label} is not a valid publication date"]
+        return [f"{label} cannot be in the future"] if day > (now or datetime.now(timezone.utc)).date() else []
     if not isinstance(value, str) or not re.fullmatch(
             r'\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d{1,6})?(?:Z|[+-]\d{2}:\d{2})', value):
         return [f'{label} must use a real ISO 8601 datetime with an explicit timezone']
@@ -568,9 +574,16 @@ def video_datetime_issues(value, label='VideoObject uploadDate', now=None):
     return []
 
 
+def weekly_film_content(url):
+    return isinstance(url, str) and bool(re.fullmatch(
+        re.escape(BASE) + r'assets/weekly/[a-z0-9-]+/film\.mp4', url
+    ))
+
+
 def video_issues(text, now=None):
     return [issue for node in video_nodes(text)
-            for issue in video_datetime_issues(node.get('uploadDate'), now=now)]
+            for issue in video_datetime_issues(node.get('uploadDate'), now=now,
+                                               allow_date=weekly_film_content(node.get('contentUrl')))]
 
 
 def video_collection_issues(records, sitemap_text):
@@ -580,7 +593,7 @@ def video_collection_issues(records, sitemap_text):
     for source, node in records:
         content = node.get('contentUrl')
         value = node.get('uploadDate')
-        if not content or video_datetime_issues(value):
+        if not content or video_datetime_issues(value, allow_date=weekly_film_content(content)):
             continue
         instant = datetime.fromisoformat(value.replace('Z', '+00:00'))
         if content in instants and instant != instants[content][0]:
@@ -594,7 +607,7 @@ def video_collection_issues(records, sitemap_text):
         for video in entry.findall(f'{video_ns}video'):
             content = video.findtext(f'{video_ns}content_loc')
             value = video.findtext(f'{video_ns}publication_date')
-            invalid = video_datetime_issues(value, 'video sitemap publication_date')
+            invalid = video_datetime_issues(value, 'video sitemap publication_date', allow_date=weekly_film_content(content))
             issues.extend(f'{source}: {issue}' for issue in invalid)
             if invalid:
                 continue

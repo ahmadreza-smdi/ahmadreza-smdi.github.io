@@ -24,7 +24,8 @@ class Catalogues(unittest.TestCase):
         self.assertTrue(25 <= len(catalog.CORE_PATHS) <= 30)
         for path in catalog.CORE_PATHS:
             self.assertEqual(primary.count('](' + catalog.BASE + path + ')'), 1, path)
-        self.assertNotIn('## Films', primary)
+        self.assertIn('## Films', primary)
+        self.assertIn('/watch/weekly-', primary)
         self.assertIn('(article + [film]', primary)
         self.assertIn('## Films', outputs['llms-full.txt'])
         self.assertIn('](https://a-samadi.com/llms-full.txt)', primary)

@@ -213,6 +213,7 @@ for url in listed:
 
 video_ns='{http://www.google.com/schemas/sitemap-video/1.1}'
 watch_pages={BASE+path.relative_to(ROOT).as_posix() for path in (ROOT/'watch').glob('*.html')}
+watch_pages.update(BASE+path.relative_to(ROOT).as_posix() for path in (ROOT/'fa/watch').glob('weekly-*.html'))
 assert watch_pages <= set(listed), 'watch page missing from sitemap'
 from enrich_metadata import ARTICLE_FILMS, video_nodes
 article_video_pages = {BASE + 'writing/' + slug + '.html' for slug in ARTICLE_FILMS}

@@ -2048,6 +2048,38 @@
       "date_published": "2026-10-19T21:00:31+03:30"
     },
     {
+      "url": "https://a-samadi.com/watch/weekly-anthropic-ipo-news.html",
+      "language": "en",
+      "type": "VideoObject",
+      "title": "Anthropic's record IPO: who they are, what happened, and why it matters",
+      "description": "Watch the story behind Anthropic and what the November reporting said about the prospect of an IPO. Read the full transcript in English or Persian.",
+      "date_published": "2026-11-24"
+    },
+    {
+      "url": "https://a-samadi.com/watch/weekly-embeddings-explained.html",
+      "language": "en",
+      "type": "VideoObject",
+      "title": "How does AI know what you mean? Embeddings explained simply",
+      "description": "A supermarket example shows how embeddings represent similar meanings and why businesses use search by meaning. Watch the video or read the transcript.",
+      "date_published": "2026-11-24"
+    },
+    {
+      "url": "https://a-samadi.com/watch/weekly-first-video-apple-touch-screen.html",
+      "language": "en",
+      "type": "VideoObject",
+      "title": "Was Steve Jobs wrong? | Apple's touchscreen MacBook Pro",
+      "description": "Watch Ahmadreza Samadi explain Apple’s touchscreen MacBook Pro and the decision the company spent years saying no to. Read the English or Persian transcript.",
+      "date_published": "2026-11-10"
+    },
+    {
+      "url": "https://a-samadi.com/watch/weekly-llm-explained.html",
+      "language": "en",
+      "type": "VideoObject",
+      "title": "AI vs Machine Learning vs Deep Learning vs LLMs, explained with one apartment",
+      "description": "See how one apartment example explains the difference between AI, machine learning, deep learning and large language models. Includes the full transcript.",
+      "date_published": "2026-11-16"
+    },
+    {
       "url": "https://a-samadi.com/writing/agent-workflow-shared-bottlenecks.html",
       "language": "en",
       "type": "Article",
@@ -2276,7 +2308,7 @@
       "language": "en",
       "type": "Article",
       "title": "Two batteries, one foldable phone: how the battery reading works",
-      "description": "See how two batteries power a folding phone with one charge indicator. Different cell capacities explain why averaging the two percentages can mislead you.",
+      "description": "See where two battery cells fit around the hinge and why a phone with two batteries can show one charge level and what that means in practice.",
       "date_published": "2026-10-03"
     },
     {
@@ -2308,7 +2340,7 @@
       "language": "en",
       "type": "Article",
       "title": "How does a contactless card work without a battery?",
-      "description": "Trace a contactless payment from the reader's radio field to the card's chip. See how a tap supplies power and carries payment data back to the terminal.",
+      "description": "Follow a tap from the terminal’s radio field to the card’s chip. See how the terminal powers the card and how the card sends payment data back.",
       "date_published": "2026-10-10T03:05:36+03:30"
     },
     {
@@ -2500,7 +2532,7 @@
       "language": "en",
       "type": "Article",
       "title": "How to check an image claim, AI-made or not",
-      "description": "Trace a photo back to its source, try a reverse image search and compare independent evidence. Learn what provenance can tell you when a photo is called AI-made.",
+      "description": "Trace an image to its source, use reverse image search and compare dated evidence to check what the image can support and what that means in practice.",
       "date_published": "2026-10-03"
     },
     {
@@ -2564,7 +2596,7 @@
       "language": "en",
       "type": "Article",
       "title": "Why does your computer slow down when storage is almost full?",
-      "description": "See why a nearly full drive leaves less room for temporary files, memory overflow and SSD housekeeping. These examples explain when freeing space can help.",
+      "description": "See what happens when a drive runs low on space for temporary files, memory overflow and SSD housekeeping, and when freeing space can help.",
       "date_published": "2026-10-09"
     },
     {
@@ -2604,7 +2636,7 @@
       "language": "en",
       "type": "Article",
       "title": "Why is Wi-Fi slow even with full bars?",
-      "description": "Full Wi-Fi bars measure signal strength between your device and router. Compare local congestion, the internet connection and the service to locate the slowdown.",
+      "description": "Full bars measure the signal to your router. Learn how to tell whether the slowdown is on your device, your local network or your internet connection.",
       "date_published": "2026-10-10T06:01:29+03:30"
     }
   ]
