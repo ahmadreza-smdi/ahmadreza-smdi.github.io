@@ -3,7 +3,7 @@ import json
 import unittest
 
 from build_explorer_initial import BUDGET, ROOT, payload
-from build_study_embed_startup import EMBED, startup
+from build_study_embed_startup import EMBED, check_reservation, startup
 
 
 class FirstViewTests(unittest.TestCase):
@@ -29,8 +29,13 @@ class FirstViewTests(unittest.TestCase):
 
     def test_embed_reserves_results_before_render_only(self):
         styles = (EMBED.parent / "study.css").read_text()
-        self.assertIn(".embed-initial-results:has(#result-body:empty):not([data-rendered])", styles)
-        self.assertIn('class="table-wrap embed-initial-results"', EMBED.read_text())
+        html = EMBED.read_text()
+        check_reservation(html, styles)
+        with self.assertRaisesRegex(ValueError, "wrapper"):
+            check_reservation(html.replace("embed-initial-results", ""), styles)
+        for height in ("69px", "65px"):
+            with self.subTest(height=height), self.assertRaisesRegex(ValueError, "results space"):
+                check_reservation(html, styles.replace(height, "0px"))
 
 
 if __name__ == "__main__":

@@ -34,6 +34,17 @@ def startup(source):
     return source
 
 
+def check_reservation(html, css):
+    selector = ".embed-initial-results:has(#result-body:empty):not([data-rendered])"
+    if 'class="table-wrap embed-initial-results"' not in html:
+        raise ValueError("Missing initial results wrapper")
+    rules = re.findall(re.escape(selector) + r"\s*\{([^}]*)\}", css)
+    for height in (69, 65):
+        expected = f"min-block-size:calc(20*{height}px+82px)"
+        if not any(expected in "".join(rule.split()) for rule in rules):
+            raise ValueError("Missing initial results space for a reviewed viewport")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true")
@@ -41,6 +52,7 @@ def main():
     source = EMBED.read_text()
     result = startup(source)
     if args.check:
+        check_reservation(source, EMBED.with_name("study.css").read_text())
         if source != result:
             raise SystemExit("Embed startup controls are missing or stale")
     else:
