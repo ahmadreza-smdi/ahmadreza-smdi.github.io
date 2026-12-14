@@ -136,7 +136,7 @@ def semantics(text, path):
             text=text.replace('<p class="status" role="status"', '<p id="calculator-status" class="status" role="status"')
             text=re.sub(r'<output(?![^>]*aria-describedby)(\b[^>]*)>',r'<output aria-describedby="calculator-status"\1>',text)
         text=text.replace('<p id="status" class="status" role="status">','<p id="status" class="status" role="status" aria-live="polite">')
-        text=text.replace('<div id="brief-content">','<div id="brief-content" aria-labelledby="brief-heading" aria-describedby="status">')
+        text=text.replace('<div id="brief-content">','<div id="brief-content" role="group" aria-labelledby="brief-heading" aria-describedby="status">')
     if 'studies/' in path:
         text=re.sub(r'(<(?:input|select)\b[^>]*\bid="(?:search|preset|scenario|dataset)")((?:(?!aria-describedby)[^>])*)>',lambda m:m[1]+' aria-describedby="'+('results' if 'id="results"' in text else 'count')+'"'+m[2]+'>' if 'id="results"' in text or 'id="count"' in text else m[0],text)
     return text

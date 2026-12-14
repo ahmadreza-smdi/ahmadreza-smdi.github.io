@@ -1,0 +1,1499 @@
+{
+  "agent-workflow-shared-bottlenecks": {
+    "headings": [
+      {
+        "cue": 1,
+        "en": "Mina’s dispatch library"
+      },
+      {
+        "cue": 8,
+        "en": "Repository versions and branches"
+      },
+      {
+        "cue": 15,
+        "en": "Ordering writes by reference"
+      },
+      {
+        "cue": 23,
+        "en": "Mapping the whole workflow"
+      }
+    ]
+  },
+  "ai-agent-permissions-ability-authority": {
+    "headings": [
+      {
+        "cue": 1,
+        "en": "An instruction inside an invoice"
+      },
+      {
+        "cue": 10,
+        "en": "Ability and authority"
+      },
+      {
+        "cue": 18,
+        "en": "Separate payment approval"
+      },
+      {
+        "cue": 23,
+        "en": "Warnings and tool permissions"
+      },
+      {
+        "cue": 31,
+        "en": "Three questions before connecting an agent"
+      }
+    ]
+  },
+  "ai-agents-shared-notebook": {
+    "headings": [
+      {
+        "cue": 1,
+        "en": "Leila’s repair workshop"
+      },
+      {
+        "cue": 9,
+        "en": "Stack Overflow for Agents"
+      },
+      {
+        "cue": 16,
+        "en": "What a shared note changes"
+      },
+      {
+        "cue": 22,
+        "en": "Checking a fix in context"
+      },
+      {
+        "cue": 29,
+        "en": "Playbooks and privacy controls"
+      },
+      {
+        "cue": 35,
+        "en": "Three questions about a shared fix"
+      }
+    ]
+  },
+  "ai-confidence": {
+    "headings": [
+      {
+        "cue": 1,
+        "en": "The Willowmere Museum question"
+      },
+      {
+        "cue": 8,
+        "en": "Checking the museum’s hours"
+      },
+      {
+        "cue": 15,
+        "en": "Why the answer sounds certain"
+      },
+      {
+        "cue": 24,
+        "en": "What rewards a confident guess"
+      },
+      {
+        "cue": 30,
+        "en": "Finding the supporting sentence"
+      }
+    ]
+  },
+  "ai-research-examination-understanding": {
+    "headings": [
+      {
+        "cue": 1,
+        "en": "A surprising research result"
+      },
+      {
+        "cue": 6,
+        "en": "Manuscripts as raw research data"
+      },
+      {
+        "cue": 13,
+        "en": "Steps, assumptions and implications"
+      },
+      {
+        "cue": 23,
+        "en": "The puzzle board example"
+      },
+      {
+        "cue": 30,
+        "en": "Three questions about a result"
+      }
+    ]
+  },
+  "building-digital-twin-data-freshness": {
+    "headings": [
+      {
+        "cue": 1,
+        "en": "The pump that still shows green"
+      },
+      {
+        "cue": 5,
+        "en": "Building models and operating data"
+      },
+      {
+        "cue": 11,
+        "en": "What happens when the feed stops"
+      },
+      {
+        "cue": 19,
+        "en": "Different levels of digital twins"
+      },
+      {
+        "cue": 24,
+        "en": "Checking the timestamp and source"
+      }
+    ]
+  },
+  "building-energy-audit-decisions": {
+    "headings": [
+      {
+        "cue": 1,
+        "en": "A higher winter bill"
+      },
+      {
+        "cue": 9,
+        "en": "What an energy audit checks"
+      },
+      {
+        "cue": 12,
+        "en": "Audit Template and BuildingSync"
+      },
+      {
+        "cue": 17,
+        "en": "Tracing overnight energy use"
+      },
+      {
+        "cue": 23,
+        "en": "What an audit can establish"
+      },
+      {
+        "cue": 29,
+        "en": "Local rules and verification"
+      }
+    ]
+  },
+  "business-ai-evaluation-cases": {
+    "headings": [
+      {
+        "cue": 1,
+        "en": "The bakery order the demo missed"
+      },
+      {
+        "cue": 9,
+        "en": "Success criteria and example cases"
+      },
+      {
+        "cue": 18,
+        "en": "Separate checks and a review rubric"
+      },
+      {
+        "cue": 26,
+        "en": "Questions to ask about a demo"
+      }
+    ]
+  },
+  "cash-conversion-cycle-clocks": {
+    "headings": [
+      {
+        "cue": 1,
+        "en": "Growing orders and tight cash"
+      },
+      {
+        "cue": 7,
+        "en": "The cash conversion cycle"
+      },
+      {
+        "cue": 11,
+        "en": "Inventory, collection and supplier clocks"
+      },
+      {
+        "cue": 19,
+        "en": "The 35-day example"
+      },
+      {
+        "cue": 24,
+        "en": "What averages leave out"
+      }
+    ]
+  },
+  "charging-80": {
+    "headings": [
+      {
+        "cue": 1,
+        "en": "Why charging stops at 80%"
+      },
+      {
+        "cue": 5,
+        "en": "A charge limit you chose"
+      },
+      {
+        "cue": 8,
+        "en": "A learned charging routine"
+      },
+      {
+        "cue": 13,
+        "en": "A pause for heat"
+      },
+      {
+        "cue": 17,
+        "en": "Battery wear and time spent full"
+      },
+      {
+        "cue": 23,
+        "en": "When you need a full charge"
+      }
+    ]
+  },
+  "computer-agent-check-result": {
+    "headings": [
+      {
+        "cue": 1,
+        "en": "The missing shipping label"
+      },
+      {
+        "cue": 8,
+        "en": "How a computer agent acts"
+      },
+      {
+        "cue": 14,
+        "en": "Look, act, check"
+      },
+      {
+        "cue": 24,
+        "en": "Checking the draft and status"
+      },
+      {
+        "cue": 29,
+        "en": "Evidence of a completed task"
+      }
+    ]
+  },
+  "cookie-consent": {
+    "headings": [
+      {
+        "cue": 1,
+        "en": "The cookie banner and browser notes"
+      },
+      {
+        "cue": 7,
+        "en": "The shopping basket and sign-in"
+      },
+      {
+        "cue": 12,
+        "en": "Analytics and advertising cookies"
+      },
+      {
+        "cue": 19,
+        "en": "Accept, reject or manage"
+      }
+    ]
+  },
+  "dubai-project-escrow-controls": {
+    "headings": [
+      {
+        "cue": 1,
+        "en": "Where off-plan payments go"
+      },
+      {
+        "cue": 6,
+        "en": "The project escrow account"
+      },
+      {
+        "cue": 14,
+        "en": "How stage payments are released"
+      },
+      {
+        "cue": 23,
+        "en": "What escrow cannot promise"
+      },
+      {
+        "cue": 29,
+        "en": "Checking project and account records"
+      }
+    ]
+  },
+  "dubai-service-charge-same-rent": {
+    "headings": [
+      {
+        "cue": 1,
+        "en": "Two apartments with the same rent"
+      },
+      {
+        "cue": 6,
+        "en": "Two service charge bills"
+      },
+      {
+        "cue": 10,
+        "en": "The difference after one cost"
+      },
+      {
+        "cue": 17,
+        "en": "What service charges cover"
+      },
+      {
+        "cue": 22,
+        "en": "The service charge index"
+      },
+      {
+        "cue": 28,
+        "en": "Comparing the right buildings"
+      }
+    ]
+  },
+  "heat-pump-moves-heat-explained": {
+    "headings": [
+      {
+        "cue": 1,
+        "en": "Heat in cold air"
+      },
+      {
+        "cue": 11,
+        "en": "Refrigerant in the outdoor coil"
+      },
+      {
+        "cue": 15,
+        "en": "The compressor and indoor coil"
+      },
+      {
+        "cue": 21,
+        "en": "The expansion valve"
+      },
+      {
+        "cue": 27,
+        "en": "The four-unit heat example"
+      },
+      {
+        "cue": 34,
+        "en": "Why results vary"
+      },
+      {
+        "cue": 41,
+        "en": "Questions about the building"
+      }
+    ]
+  },
+  "iphone-duo": {
+    "headings": [
+      {
+        "cue": 1,
+        "en": "The price of the fold"
+      },
+      {
+        "cue": 6,
+        "en": "Screen size and reflections"
+      },
+      {
+        "cue": 13,
+        "en": "Monthly payments and full price"
+      },
+      {
+        "cue": 17,
+        "en": "Cost per day"
+      },
+      {
+        "cue": 21,
+        "en": "The extra cost per opening"
+      },
+      {
+        "cue": 29,
+        "en": "Resale and repair costs"
+      },
+      {
+        "cue": 34,
+        "en": "Three questions before buying"
+      }
+    ]
+  },
+  "phone-location-across-street": {
+    "headings": [
+      {
+        "cue": 1,
+        "en": "The wrong side of the street"
+      },
+      {
+        "cue": 4,
+        "en": "Satellite signals and distance"
+      },
+      {
+        "cue": 11,
+        "en": "How buildings affect the signal"
+      },
+      {
+        "cue": 18,
+        "en": "An echo and an extra delay"
+      },
+      {
+        "cue": 26,
+        "en": "Other networks and the blue circle"
+      },
+      {
+        "cue": 32,
+        "en": "Finding a pickup point"
+      }
+    ]
+  },
+  "profit-cash": {
+    "headings": [
+      {
+        "cue": 1,
+        "en": "A profitable sale"
+      },
+      {
+        "cue": 7,
+        "en": "Supplier and customer payment terms"
+      },
+      {
+        "cue": 15,
+        "en": "Invoices and cash flow"
+      },
+      {
+        "cue": 20,
+        "en": "The late payment survey"
+      },
+      {
+        "cue": 25,
+        "en": "Mapping payments before an order"
+      },
+      {
+        "cue": 28,
+        "en": "Three questions about the gap"
+      }
+    ]
+  },
+  "prompt-injection-layered-controls": {
+    "headings": [
+      {
+        "cue": 1,
+        "en": "The hidden note"
+      },
+      {
+        "cue": 7,
+        "en": "Research on browser agents"
+      },
+      {
+        "cue": 16,
+        "en": "Limiting tools and separating documents"
+      },
+      {
+        "cue": 24,
+        "en": "Human approval for consequential actions"
+      },
+      {
+        "cue": 30,
+        "en": "Questions about access and approval"
+      }
+    ]
+  },
+  "property-comparables-evidence": {
+    "headings": [
+      {
+        "cue": 1,
+        "en": "Asking price and completed sale"
+      },
+      {
+        "cue": 8,
+        "en": "Differences between neighbouring flats"
+      },
+      {
+        "cue": 13,
+        "en": "What RICS says about evidence"
+      },
+      {
+        "cue": 19,
+        "en": "Date, match and missing details"
+      },
+      {
+        "cue": 26,
+        "en": "Adjustments and uncertainty"
+      }
+    ]
+  },
+  "rag-check-business-records": {
+    "headings": [
+      {
+        "cue": 1,
+        "en": "The hotel’s outdated record"
+      },
+      {
+        "cue": 8,
+        "en": "How retrieval supplies context"
+      },
+      {
+        "cue": 15,
+        "en": "Checking the current version"
+      },
+      {
+        "cue": 22,
+        "en": "Checking what a source supports"
+      },
+      {
+        "cue": 28,
+        "en": "When a record is missing"
+      }
+    ]
+  },
+  "rental-yield": {
+    "headings": [
+      {
+        "cue": 1,
+        "en": "The 8% headline"
+      },
+      {
+        "cue": 5,
+        "en": "Calculating gross rental yield"
+      },
+      {
+        "cue": 14,
+        "en": "Vacancy and running costs"
+      },
+      {
+        "cue": 20,
+        "en": "Loan payments and cash shortfall"
+      },
+      {
+        "cue": 29,
+        "en": "Checking the report’s assumptions"
+      }
+    ]
+  },
+  "structured-output-source-checks": {
+    "headings": [
+      {
+        "cue": 1,
+        "en": "The missing delivery date"
+      },
+      {
+        "cue": 8,
+        "en": "What a schema controls"
+      },
+      {
+        "cue": 15,
+        "en": "Comparing values with the quote"
+      },
+      {
+        "cue": 18,
+        "en": "Format, source and business rules"
+      },
+      {
+        "cue": 24,
+        "en": "Handling refusals and model differences"
+      }
+    ]
+  },
+  "tesla-roadster-flight-claim": {
+    "headings": [
+      {
+        "cue": 1,
+        "en": "The Roadster headline"
+      },
+      {
+        "cue": 8,
+        "en": "Three versions and the fan system"
+      },
+      {
+        "cue": 15,
+        "en": "What Tesla says about thrust"
+      },
+      {
+        "cue": 24,
+        "en": "The flight claim and its evidence"
+      },
+      {
+        "cue": 30,
+        "en": "Availability and road approval"
+      }
+    ]
+  },
+  "weekly-anthropic-ipo-news": {
+    "headings": [
+      {
+        "cue": 1,
+        "en": "How Anthropic began",
+        "fa": "آغاز کار آنتروپیک"
+      },
+      {
+        "cue": 5,
+        "en": "What companies use Claude for",
+        "fa": "کاربردهای کلود در شرکت‌ها"
+      },
+      {
+        "cue": 11,
+        "en": "Revenue and the public offering",
+        "fa": "درآمد و عرضهٔ عمومی سهام"
+      },
+      {
+        "cue": 16,
+        "en": "The market reaction",
+        "fa": "واکنش بازار"
+      },
+      {
+        "cue": 19,
+        "en": "Why the listing matters",
+        "fa": "اهمیت عرضهٔ سهام"
+      },
+      {
+        "cue": 22,
+        "en": "Using AI for real results",
+        "fa": "نتیجهٔ واقعی استفاده از هوش مصنوعی"
+      }
+    ],
+    "times": [
+      [
+        0.35,
+        3.959
+      ],
+      [
+        4.139,
+        8.702
+      ],
+      [
+        8.882,
+        11.647
+      ],
+      [
+        12.267,
+        17.564
+      ],
+      [
+        17.744,
+        20.916
+      ],
+      [
+        21.096,
+        25.508
+      ],
+      [
+        25.958,
+        30.873
+      ],
+      [
+        31.053,
+        33.279
+      ],
+      [
+        33.459,
+        40.56
+      ],
+      [
+        40.74,
+        46.18
+      ],
+      [
+        46.36,
+        53.196
+      ],
+      [
+        53.646,
+        56.683
+      ],
+      [
+        56.863,
+        59.65
+      ],
+      [
+        59.83,
+        63.677
+      ],
+      [
+        63.857,
+        67.753
+      ],
+      [
+        67.933,
+        71.873
+      ],
+      [
+        72.053,
+        76.862
+      ],
+      [
+        77.432,
+        78.708
+      ],
+      [
+        78.888,
+        84.092
+      ],
+      [
+        84.272,
+        90.289
+      ],
+      [
+        90.469,
+        97.889
+      ],
+      [
+        98.459,
+        101.473
+      ],
+      [
+        101.653,
+        105.715
+      ],
+      [
+        105.895,
+        108.432
+      ],
+      [
+        108.612,
+        113.27
+      ]
+    ]
+  },
+  "weekly-embeddings-explained": {
+    "headings": [
+      {
+        "cue": 1,
+        "en": "Cheap hotel and budget stay",
+        "fa": "هتل ارزان و اقامت اقتصادی"
+      },
+      {
+        "cue": 4,
+        "en": "Supermarket aisles and shelves",
+        "fa": "راهرو و قفسهٔ فروشگاه"
+      },
+      {
+        "cue": 9,
+        "en": "How an embedding represents words",
+        "fa": "نمایش واژه‌ها با عدد"
+      },
+      {
+        "cue": 14,
+        "en": "Directions in an embedding",
+        "fa": "بُعدهای بردار معنایی"
+      },
+      {
+        "cue": 19,
+        "en": "Search by meaning",
+        "fa": "جست‌وجو بر اساس معنا"
+      },
+      {
+        "cue": 23,
+        "en": "Checking the closest match",
+        "fa": "بررسی نزدیک‌ترین نتیجه"
+      }
+    ],
+    "times": [
+      [
+        0.35,
+        4.983
+      ],
+      [
+        5.163,
+        7.176
+      ],
+      [
+        7.356,
+        11.503
+      ],
+      [
+        12.123,
+        14.472
+      ],
+      [
+        14.652,
+        18.711
+      ],
+      [
+        18.891,
+        21.16
+      ],
+      [
+        21.34,
+        26.085
+      ],
+      [
+        26.265,
+        31.549
+      ],
+      [
+        32.419,
+        35.219
+      ],
+      [
+        35.399,
+        40.99
+      ],
+      [
+        41.17,
+        43.519
+      ],
+      [
+        43.699,
+        48.066
+      ],
+      [
+        48.246,
+        52.741
+      ],
+      [
+        53.511,
+        57.267
+      ],
+      [
+        57.447,
+        61.266
+      ],
+      [
+        61.446,
+        65.536
+      ],
+      [
+        65.716,
+        70.67
+      ],
+      [
+        70.85,
+        76.743
+      ],
+      [
+        77.613,
+        79.238
+      ],
+      [
+        79.418,
+        85.836
+      ],
+      [
+        86.016,
+        88.762
+      ],
+      [
+        88.942,
+        94.671
+      ],
+      [
+        95.241,
+        99.881
+      ],
+      [
+        100.061,
+        104.219
+      ],
+      [
+        104.399,
+        109.706
+      ]
+    ]
+  },
+  "weekly-first-video-apple-touch-screen": {
+    "headings": [
+      {
+        "cue": 1,
+        "en": "The touchscreen MacBook Pro",
+        "fa": "مک‌بوک پرو با صفحهٔ لمسی"
+      },
+      {
+        "cue": 4,
+        "en": "Display and design",
+        "fa": "صفحه‌نمایش و طراحی"
+      },
+      {
+        "cue": 8,
+        "en": "Touch, hinge and price",
+        "fa": "لمس، لولا و قیمت"
+      },
+      {
+        "cue": 12,
+        "en": "Why Apple said no",
+        "fa": "چرا اپل مخالفت می‌کرد؟"
+      },
+      {
+        "cue": 15,
+        "en": "Three things that changed",
+        "fa": "سه چیزی که تغییر کرد"
+      },
+      {
+        "cue": 20,
+        "en": "When to revisit a decision",
+        "fa": "زمان بازنگری در تصمیم"
+      }
+    ],
+    "times": [
+      [
+        0.19,
+        3.99
+      ],
+      [
+        3.98,
+        7.69
+      ],
+      [
+        8.78,
+        13.89
+      ],
+      [
+        13.88,
+        19.65
+      ],
+      [
+        19.64,
+        26.66
+      ],
+      [
+        26.65,
+        32.1
+      ],
+      [
+        32.09,
+        35.27
+      ],
+      [
+        35.26,
+        40.11
+      ],
+      [
+        40.1,
+        45.42
+      ],
+      [
+        45.41,
+        55.08
+      ],
+      [
+        55.07,
+        58.33
+      ],
+      [
+        59.42,
+        64.45
+      ],
+      [
+        64.44,
+        69.19
+      ],
+      [
+        69.18,
+        72.76
+      ],
+      [
+        72.75,
+        76.56
+      ],
+      [
+        76.55,
+        80.1
+      ],
+      [
+        80.09,
+        84.2
+      ],
+      [
+        84.19,
+        90.34
+      ],
+      [
+        90.33,
+        96.00999999999999
+      ],
+      [
+        96.0,
+        99.63
+      ],
+      [
+        99.62,
+        104.58
+      ],
+      [
+        104.57,
+        107.91
+      ],
+      [
+        108.3,
+        113.25999999999999
+      ],
+      [
+        113.25,
+        115.69
+      ],
+      [
+        115.68,
+        117.84
+      ]
+    ]
+  },
+  "weekly-llm-explained": {
+    "headings": [
+      {
+        "cue": 1,
+        "en": "Four terms and one apartment",
+        "fa": "چهار اصطلاح و یک آپارتمان"
+      },
+      {
+        "cue": 6,
+        "en": "AI and handwritten rules",
+        "fa": "هوش مصنوعی و قواعد دستی"
+      },
+      {
+        "cue": 10,
+        "en": "Machine learning from past sales",
+        "fa": "یادگیری ماشین از فروش‌های گذشته"
+      },
+      {
+        "cue": 15,
+        "en": "Deep learning from listing photos",
+        "fa": "یادگیری عمیق از عکس آگهی‌ها"
+      },
+      {
+        "cue": 21,
+        "en": "Large language models",
+        "fa": "مدل‌های زبانی بزرگ"
+      },
+      {
+        "cue": 25,
+        "en": "Predicting the next word",
+        "fa": "حدس زدن واژهٔ بعدی"
+      },
+      {
+        "cue": 31,
+        "en": "Plausible answers and real numbers",
+        "fa": "پاسخ باورپذیر و عدد واقعی"
+      },
+      {
+        "cue": 37,
+        "en": "Choosing the simplest tool",
+        "fa": "انتخاب ساده‌ترین ابزار"
+      },
+      {
+        "cue": 42,
+        "en": "The four-box quiz",
+        "fa": "آزمون چهار جعبه"
+      }
+    ],
+    "times": [
+      [
+        0.35,
+        3.742
+      ],
+      [
+        3.922,
+        6.579
+      ],
+      [
+        6.759,
+        7.722
+      ],
+      [
+        7.902,
+        10.544
+      ],
+      [
+        10.724,
+        13.975
+      ],
+      [
+        14.425,
+        19.484
+      ],
+      [
+        19.664,
+        23.402
+      ],
+      [
+        23.582,
+        28.5
+      ],
+      [
+        28.68,
+        33.037
+      ],
+      [
+        33.487,
+        36.043
+      ],
+      [
+        36.223,
+        41.034
+      ],
+      [
+        41.214,
+        43.801
+      ],
+      [
+        43.981,
+        47.697
+      ],
+      [
+        47.877,
+        50.232
+      ],
+      [
+        50.682,
+        53.179
+      ],
+      [
+        53.359,
+        56.287
+      ],
+      [
+        56.467,
+        58.782
+      ],
+      [
+        58.962,
+        64.113
+      ],
+      [
+        64.293,
+        67.201
+      ],
+      [
+        67.381,
+        70.29
+      ],
+      [
+        70.74,
+        75.331
+      ],
+      [
+        75.511,
+        77.605
+      ],
+      [
+        77.785,
+        82.159
+      ],
+      [
+        82.339,
+        83.773
+      ],
+      [
+        83.953,
+        87.48
+      ],
+      [
+        87.66,
+        90.006
+      ],
+      [
+        91.206,
+        92.467
+      ],
+      [
+        92.647,
+        95.135
+      ],
+      [
+        95.315,
+        98.613
+      ],
+      [
+        98.793,
+        100.95
+      ],
+      [
+        101.4,
+        105.863
+      ],
+      [
+        106.043,
+        110.05
+      ],
+      [
+        110.23,
+        112.922
+      ],
+      [
+        113.372,
+        116.148
+      ],
+      [
+        116.328,
+        118.93
+      ],
+      [
+        119.11,
+        121.674
+      ],
+      [
+        121.854,
+        124.167
+      ],
+      [
+        124.347,
+        129.554
+      ],
+      [
+        129.734,
+        132.534
+      ],
+      [
+        132.714,
+        136.635
+      ],
+      [
+        136.815,
+        139.1
+      ],
+      [
+        139.55,
+        141.368
+      ],
+      [
+        141.548,
+        144.589
+      ],
+      [
+        144.769,
+        148.49
+      ],
+      [
+        148.67,
+        152.154
+      ],
+      [
+        152.334,
+        154.062
+      ],
+      [
+        157.062,
+        159.936
+      ],
+      [
+        160.116,
+        163.466
+      ]
+    ]
+  },
+  "weekly-encryption-explained": {
+    "headings": [
+      {
+        "cue": 1,
+        "en": "The lock behind a message",
+        "fa": "قفل پشت یک پیام"
+      },
+      {
+        "cue": 5,
+        "en": "Moving each letter one step",
+        "fa": "یک حرف جلوتر"
+      },
+      {
+        "cue": 9,
+        "en": "The problem of sharing a key",
+        "fa": "مسئلهٔ فرستادن کلید"
+      },
+      {
+        "cue": 12,
+        "en": "The open padlock example",
+        "fa": "مثال قفل باز"
+      },
+      {
+        "cue": 17,
+        "en": "Why the maths is harder in reverse",
+        "fa": "چرا برگشتن به جواب اولیه سخت‌تر است؟"
+      },
+      {
+        "cue": 21,
+        "en": "Quantum computers and new locks",
+        "fa": "رایانه‌های کوانتومی و قفل‌های تازه"
+      }
+    ],
+    "times": [
+      [
+        0.35,
+        5.249
+      ],
+      [
+        5.429,
+        8.726
+      ],
+      [
+        9.396,
+        12.522
+      ],
+      [
+        12.702,
+        14.648
+      ],
+      [
+        14.828,
+        21.553
+      ],
+      [
+        21.733,
+        25.564
+      ],
+      [
+        25.744,
+        29.496
+      ],
+      [
+        29.676,
+        34.355
+      ],
+      [
+        35.125,
+        40.408
+      ],
+      [
+        40.588,
+        43.882
+      ],
+      [
+        44.652,
+        48.203
+      ],
+      [
+        48.383,
+        53.48
+      ],
+      [
+        53.66,
+        56.386
+      ],
+      [
+        56.566,
+        60.818
+      ],
+      [
+        60.998,
+        64.414
+      ],
+      [
+        64.594,
+        70.446
+      ],
+      [
+        71.266,
+        76.858
+      ],
+      [
+        77.038,
+        81.74
+      ],
+      [
+        81.92,
+        89.399
+      ],
+      [
+        89.579,
+        93.02
+      ],
+      [
+        93.79,
+        98.294
+      ],
+      [
+        98.474,
+        102.719
+      ],
+      [
+        102.899,
+        108.166
+      ],
+      [
+        108.936,
+        115.55
+      ],
+      [
+        115.73,
+        120.672
+      ]
+    ]
+  },
+  "weekly-ai-crypto-news": {
+    "headings": [
+      {
+        "cue": 1,
+        "en": "The two labs’ announcement",
+        "fa": "اعلام خبر از سوی دو آزمایشگاه"
+      },
+      {
+        "cue": 7,
+        "en": "Post-quantum encryption and the industry response",
+        "fa": "رمزنگاری پساکوانتومی و واکنش شرکت‌ها"
+      },
+      {
+        "cue": 11,
+        "en": "What the labs say about immediate risk",
+        "fa": "نظر دو آزمایشگاه دربارهٔ خطر فوری"
+      },
+      {
+        "cue": 15,
+        "en": "What to ask your IT team",
+        "fa": "پرسشی از تیم فناوری اطلاعات"
+      }
+    ],
+    "times": [
+      [
+        0.35,
+        5.032
+      ],
+      [
+        5.212,
+        6.814
+      ],
+      [
+        7.434,
+        12.088
+      ],
+      [
+        12.268,
+        20.454
+      ],
+      [
+        20.634,
+        24.609
+      ],
+      [
+        24.789,
+        29.412
+      ],
+      [
+        30.182,
+        35.471
+      ],
+      [
+        35.651,
+        38.932
+      ],
+      [
+        39.112,
+        44.945
+      ],
+      [
+        45.125,
+        53.133
+      ],
+      [
+        53.903,
+        56.772
+      ],
+      [
+        57.122,
+        60.261
+      ],
+      [
+        60.441,
+        63.505
+      ],
+      [
+        63.685,
+        68.828
+      ],
+      [
+        69.598,
+        75.518
+      ],
+      [
+        75.698,
+        79.649
+      ],
+      [
+        80.419,
+        84.765
+      ],
+      [
+        84.945,
+        87.012
+      ],
+      [
+        87.312,
+        89.954
+      ],
+      [
+        90.134,
+        96.647
+      ]
+    ]
+  }
+}

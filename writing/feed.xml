@@ -650,7 +650,7 @@
     <item>
       <title>How passkeys work: why Face ID is not your password</title>
       <link>https://a-samadi.com/writing/passkeys-face-id.html</link>
-      <description>Face ID can approve sign-in on your device. See how the site verifies a passkey and why your face scan and private key stay on the device.</description>
+      <description>Face ID can approve sign-in on your device. See how a website verifies a passkey without receiving your face scan or private key.</description>
       <dc:creator>Ahmadreza Samadi</dc:creator>
       <pubDate>Mon, 28 Sep 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://a-samadi.com/writing/passkeys-face-id.html</guid>

@@ -46,5 +46,29 @@
       "title": "امبدینگ به زبان ساده",
       "description": "مثال یک سوپرمارکت نشان می‌دهد امبدینگ چگونه شباهت معنایی را نمایش می‌دهد و در جست‌وجو به کار می‌رود. ویدیو و متن کامل آن را در این صفحه ببینید."
     }
+  },
+  "encryption-explained": {
+    "en": {
+      "path": "/watch/weekly-encryption-explained.html",
+      "title": "How encryption works, from a note to a padlock",
+      "description": "Follow a classroom note and an open padlock to see how public key encryption works, why the key stays private and what quantum computers could change."
+    },
+    "fa": {
+      "path": "/fa/watch/weekly-encryption-explained.html",
+      "title": "رمزنگاری چگونه کار می‌کند؟ از یادداشت تا قفل باز",
+      "description": "با مثال یک یادداشت در کلاس و یک قفل باز ببینید رمزنگاری با کلید عمومی چطور کار می‌کند، چرا کلید خصوصی می‌ماند و رایانه‌های کوانتومی چه چیزی را تغییر می‌دهند."
+    }
+  },
+  "ai-crypto-news": {
+    "en": {
+      "path": "/watch/weekly-ai-crypto-news.html",
+      "title": "What did two AI labs report about encryption?",
+      "description": "What did OpenAI and Anthropic say about encryption in December? Watch the report and hear the question to ask your IT team about post-quantum encryption."
+    },
+    "fa": {
+      "path": "/fa/watch/weekly-ai-crypto-news.html",
+      "title": "دو آزمایشگاه هوش مصنوعی دربارهٔ رمزنگاری چه گفتند؟",
+      "description": "اوپن‌ای‌آی و آنتروپیک در دسامبر دربارهٔ رمزنگاری چه گفتند؟ گزارش را ببینید و بشنوید که دربارهٔ رمزنگاری پساکوانتومی چه سؤالی از تیم فناوری اطلاعات بپرسید."
+    }
   }
 }

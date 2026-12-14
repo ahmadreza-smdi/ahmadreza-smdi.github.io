@@ -855,7 +855,7 @@
   },
   "writing/passkeys-face-id.html": {
     "previous": "Face ID unlocks a passkey locally. Follow a sign-in to see how the site checks the cryptographic proof, where your face data stays and how recovery fits in.",
-    "description": "Face ID can approve sign-in on your device. See how the site verifies a passkey and why your face scan and private key stay on the device.",
+    "description": "Face ID can approve sign-in on your device. See how a website verifies a passkey without receiving your face scan or private key.",
     "previous_title": "Passkey vs. Face ID: what a website actually receives",
     "title": "Passkey vs Face ID: What Does the Website Check?"
   },

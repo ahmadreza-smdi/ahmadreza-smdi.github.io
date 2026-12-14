@@ -45,7 +45,7 @@ html.terrain-live .hero::before{opacity:0}
 .hero-name{margin:26px 0 28px;color:var(--ink);font-family:var(--display);font-size:clamp(3.4rem,6.6vw,6.5rem);font-weight:600;line-height:.98;letter-spacing:-.05em}
 .hero-name>span{display:block;width:fit-content;max-width:100%}
 .hero-statement{max-width:24ch;margin:0 0 16px;color:var(--ink);font-family:var(--display);font-size:clamp(1.3rem,1.9vw,1.6rem);font-weight:500;line-height:1.3;letter-spacing:-.025em}
-.hero-context{max-width:33rem;margin:0 0 30px;color:var(--muted);font-size:1.0625rem;line-height:1.55}
+.hero-context{max-width:33rem;margin:0 0 30px;color:var(--ink-soft);font-size:1.0625rem;line-height:1.55}
 .hero-actions{display:flex;flex-wrap:wrap;gap:12px}
 [data-magnetic]{translate:var(--tx,0px) var(--ty,0px)}
 

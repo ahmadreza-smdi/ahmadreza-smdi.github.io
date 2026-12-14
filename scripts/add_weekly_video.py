@@ -10,6 +10,9 @@ import subprocess
 import sys
 from urllib.parse import urlsplit
 
+from video_moments import (PLAYER, REGISTRY, caption_path, clips, seek_action,
+                           sitemap_duration, weekly_captions)
+
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://a-samadi.com"
@@ -67,7 +70,7 @@ def render(template, record, lang, title, description, lines, links, hub, dimens
         f'<title>{escape(title)}</title><meta name="description" content="{escape(description)}">'
         '<meta name="robots" content="index, follow, max-image-preview:large">'
         f'<link rel="canonical" href="{url}">{style}{watch_style}{head}'
-        f'<meta name="twitter:card" content="summary_large_image">{schema(record)}{schema(main)}</head><body class="editorial-body">'
+        f'<meta name="twitter:card" content="summary_large_image">{schema(record)}{schema(main)}{PLAYER}</head><body class="editorial-body">'
         f'<a class="skip-link" href="#main">{home}</a><header class="editorial-header">'
         f'<a href="{"/fa/" if fa else "/"}"><img src="/assets/brand/ahmadreza-samadi-mark-azure.svg" alt="" width="44" height="28">Ahmadreza Samadi</a></header>'
         f'<main id="main" class="editorial"><nav class="byline" aria-label="{topic}"><a href="{hub}">{topic}</a></nav>'
@@ -76,17 +79,6 @@ def render(template, record, lang, title, description, lines, links, hub, dimens
         f'<details class="watch-transcript"><summary>{transcript}</summary>'
         + ''.join(f'<p>{escape(line)}</p>' for line in lines) + '</details></main></body></html>\n'
     )
-
-
-def read_lines(source, lang):
-    if source.suffix == ".json":
-        return [row[lang] for row in json.loads(source.read_text())]
-    if source.suffix == ".srt":
-        return [
-            " ".join(block.splitlines()[2:]) for block in re.split(r"\n\s*\n", source.read_text().strip())
-            if len(block.splitlines()) >= 3
-        ]
-    return [line.strip() for line in source.read_text().splitlines() if line.strip()]
 
 
 def add(args):
@@ -120,12 +112,21 @@ def add(args):
         editions["fa"] = (args.fa_title, args.fa_description, args.fa_transcript or args.transcript)
     asset = ROOT / "assets/weekly" / slug
     urls = {lang: ("/fa" if lang == "fa" else "") + f"/watch/weekly-{slug}.html" for lang in editions}
+    registry = ROOT / REGISTRY
+    moments = json.loads(registry.read_text())
+    selection = json.loads(args.chapters.read_text()) if args.chapters else []
+    if not isinstance(selection, list):
+        raise ValueError('Pass a JSON list of reviewed cue headings')
+    timings = None
     pages = {}
     entries = []
     transcripts = {}
     template = (ROOT / "watch/cookie-consent.html").read_text()
     for lang, (title, description, transcript) in editions.items():
-        lines = read_lines(args.folder / transcript, lang)
+        lines, times = weekly_captions(caption_path(args.folder, transcript), lang)
+        if timings is not None and timings != times:
+            raise ValueError('English and Persian timestamps differ')
+        timings = times
         if not lines or any(not line.strip() for line in lines):
             raise ValueError(f"Missing {lang} transcript")
         transcripts[lang] = lines
@@ -139,6 +140,13 @@ def add(args):
             "sameAs": args.youtube, "subjectOf": {"@type": "SocialMediaPosting", "url": args.linkedin},
             "transcript": " ".join(lines),
         }
+        record["potentialAction"] = seek_action(url)
+        if times:
+            if not selection:
+                raise ValueError('Timestamped captions require --chapters with reviewed cue numbers and names')
+            record["hasPart"] = clips(url, lang, record["duration"], times, selection)
+        elif selection:
+            raise ValueError('Cannot apply chapter headings without timestamped captions')
         hub = "/" + (("fa/" if lang == "fa" else "") + TOPIC)
         pages[lang] = render(template, record, lang, title, description, lines,
                              urls if len(urls) > 1 else {}, hub, (dimensions["width"], dimensions["height"]))
@@ -147,11 +155,16 @@ def add(args):
         for tag, key in (("thumbnail_loc", "thumbnailUrl"), ("title", "name"), ("description", "description"),
                          ("content_loc", "contentUrl"), ("publication_date", "uploadDate")):
             entry += f'            <video:{tag}>{escape(record[key])}</video:{tag}>\n'
+        entry += f'            <video:duration>{sitemap_duration(record["duration"])}</video:duration>\n'
         entries.append(entry + '        </video:video>\n    </url>\n')
     sitemap = ROOT / "sitemap.xml"
     xml = sitemap.read_text()
     if any(url in xml for url in urls.values()) or asset.exists():
         raise ValueError("This weekly video already has site assets or a sitemap entry")
+    if 'weekly-' + slug in moments or any((ROOT / url.lstrip('/')).exists() for url in urls.values()):
+        raise ValueError("This film already has chapter evidence or a watch page")
+    moments['weekly-' + slug] = ({"headings": selection, "times": timings} if timings
+                                 else {"reason": "No timestamped captions"})
     asset.mkdir(parents=True)
     shutil.copyfile(source, asset / "film.mp4")
     shutil.copyfile(poster, asset / "cover.jpg")
@@ -161,6 +174,7 @@ def add(args):
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(page)
     sitemap.write_text(xml.replace("</urlset>", "".join(entries) + "</urlset>"))
+    registry.write_text(json.dumps(moments, ensure_ascii=False, indent=2) + "\n")
     index = ROOT / "locales/weekly-videos.json"
     items = json.loads(index.read_text()) if index.exists() else {}
     items[slug] = {lang: {"path": urls[lang], "title": title, "description": desc}
@@ -173,6 +187,7 @@ def main():
     parser.add_argument("folder", type=Path)
     for name in ("youtube", "linkedin", "title", "description", "video", "cover", "transcript"):
         parser.add_argument("--" + name, required=True)
+    parser.add_argument("--chapters", type=Path, help="Reviewed JSON list of cue (one-based), en and optionally fa headings")
     parser.add_argument("--date", required=True, type=date.fromisoformat)
     for name in ("fa-title", "fa-description", "fa-transcript"):
         parser.add_argument("--" + name)

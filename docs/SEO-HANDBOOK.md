@@ -47,3 +47,7 @@ Run `python3 scripts/check_readiness.py` through the usual offline suite. The si
 - Interactive tool inputs require accessible names, and updating results require announcements and valid output descriptions.
 - Markdown excerpts exclude repeated author, follow and related modules. The full catalogue check also rebuilds the complete output from its sources.
 - Film transcripts must equal the published watch transcript or subtitle cue text, and caption links must resolve to the corresponding player track.
+
+## Offline checks for published pages
+
+- `check_watch_pages.py` matches transcript text, reviewed chapter cues, timestamp links and video sitemap fields against each watch page.

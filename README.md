@@ -138,6 +138,7 @@ For a local preview, run `python3 scripts/build_publish_tree.py --output /path/t
 
 Run `python3 scripts/add_weekly_video.py --help` for the folder, public post URLs and publication date.
 Pass the final MP4, published cover and verbatim caption source. Use `--fa-title` and `--fa-description` when Persian captions exist.
+For timestamped captions, pass `--chapters` with a reviewed JSON file such as `[{"cue":1,"en":"Opening","fa":"آغاز"}]`. Cue numbers start at one. Select headings and times from the captions. A social post file can resolve to the project's bilingual `build/cues.json`. The command rejects post descriptions as transcripts. Untimed transcripts carry a recorded omission in `locales/video-moments.json`.
 The command needs ffprobe, Python and the dependencies in `scripts/requirements-film-css.txt`.
 It generates the watch pages, updates discovery, runs local checks and prints the manual publishing steps.
 Review and commit the result before using the documented Pages publisher.

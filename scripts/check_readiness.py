@@ -75,6 +75,14 @@ def hygiene(doc, raw, expected):
 
 def landmarks(doc,path):
     problems = []
+    ids = {node.get("id"): node for node in doc.elements if node.get("id")}
+    for node in doc.tags("div"):
+        if "public-tools-data" in node.get("class").split() or node.get("id") == "brief-content":
+            label = ids.get(node.get("aria-labelledby"))
+            if node.get("role") != "group" or label is None or not label.text().strip():
+                problems.append("missing named group or visible group heading")
+            if node.get("id") == "brief-content" and node.get("aria-describedby") not in ids:
+                problems.append("brief needs a status description")
     if len(doc.tags('main')) != 1: problems.append('expected exactly one main')
     for el in doc.elements:
         cl = set(el.get('class').split())
