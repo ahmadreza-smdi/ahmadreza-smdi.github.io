@@ -2,11 +2,11 @@
 
 # پیام‌رسانی ماهواره‌ای بدون دکل موبایل چگونه کار می‌کند؟
 
-نبود دکل موبایل در نزدیکی شما همیشه به معنی نداشتن راهی برای ارسال پیام نیست. با سرویس ماهواره‌ای سازگار، اولین اتصال گوشی می‌تواند از طریق فضا برقرار شود.
+وقتی دکل موبایل در دسترس نیست، گوشی و سرویس سازگار می‌توانند پیام را ابتدا به ماهواره بفرستند. پیام از آنجا به شبکهٔ زمینی می‌رسد و به سمت گیرنده می‌رود. پیش از سفر، پشتیبانی گوشی، محدودهٔ پوشش سرویس و نیاز به دید باز آسمان را بررسی کنید. [[منبع ۱]](https://support.apple.com/en-us/120930) [[منبع ۲]](https://www.globalstar.com/en-us/about/our-technology) [[منبع ۳]](https://starlink.com/public-files/DIRECT_TO_CELL_FIRST_TEXT_UPDATE.pdf) [[منبع ۴]](https://www.t-mobile.com/coverage/satellite-phone-service)
 
 نوشتهٔ [احمدرضا صمدی](https://a-samadi.com/fa/about.html) · ۴ اکتبر ۲۰۲۶ · [نسخهٔ انگلیسی](https://a-samadi.com/writing/how-satellite-messaging-works.html)
 
-به‌روزرسانی ۱۰ اکتبر ۲۰۲۶
+به‌روزرسانی ۱۵ دسامبر ۲۰۲۶
 
 ## در یک نگاه
 
@@ -66,29 +66,29 @@
 
 دیدن ۱۲ اسلاید انگلیسی
 
-اسلاید 1 / 12
+اسلاید ۱ / ۱۲
 
-اسلاید 2 / 12
+اسلاید ۲ / ۱۲
 
-اسلاید 3 / 12
+اسلاید ۳ / ۱۲
 
-اسلاید 4 / 12
+اسلاید ۴ / ۱۲
 
-اسلاید 5 / 12
+اسلاید ۵ / ۱۲
 
-اسلاید 6 / 12
+اسلاید ۶ / ۱۲
 
-اسلاید 7 / 12
+اسلاید ۷ / ۱۲
 
-اسلاید 8 / 12
+اسلاید ۸ / ۱۲
 
-اسلاید 9 / 12
+اسلاید ۹ / ۱۲
 
-اسلاید 10 / 12
+اسلاید ۱۰ / ۱۲
 
-اسلاید 11 / 12
+اسلاید ۱۱ / ۱۲
 
-اسلاید 12 / 12
+اسلاید ۱۲ / ۱۲
 
 [دریافت فایل PDF مجموعه انگلیسی](https://a-samadi.com/assets/writing/satellite-messaging/satellite-messaging-carousel.pdf)
 
@@ -111,3 +111,5 @@
 - [Starlink: Direct to Cell engineering](https://starlink.com/public-files/DIRECT_TO_CELL_FIRST_TEXT_UPDATE.pdf)
 
 - [T-Mobile: current T-Satellite features and requirements](https://www.t-mobile.com/coverage/satellite-phone-service)
+
+[چرا گوشی شما را آن‌سوی خیابان نشان می‌دهد؟](https://a-samadi.com/fa/writing/phone-location-across-street.html)

@@ -2,11 +2,11 @@
 
 # اتصال اپ‌ها به هوش مصنوعی: دسترسی، محدوده و تأیید
 
-وقتی دستیار هوش مصنوعی از شما می‌خواهد اپی را متصل کنید، در واقع تصمیم می‌گیرید چه چیزی را ببیند و چه چیزی را تغییر دهد. این تصمیم یک دقیقه توجه می‌خواهد.
+وقتی برنامه‌ای را به دستیار هوش مصنوعی وصل می‌کنید، حساب و مجوزهایی که انتخاب کرده‌اید حدود دسترسی دستیار را تعیین می‌کنند. پیدا کردن یک جلسه در تقویم با ساختن جلسهٔ تازه فرق دارد. پیش از اتصال، ببینید کدام کارها مجازند و چه زمانی از شما تأیید می‌خواهند. [[منبع ۱]](https://blog.google/innovation-and-ai/products/gemini-app/new-connected-apps-gemini/) [[منبع ۲]](https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt)
 
 نوشته [احمدرضا صمدی](https://a-samadi.com/fa/about.html) · ۲۵ سپتامبر ۲۰۲۶ · [نسخه انگلیسی مقاله](https://a-samadi.com/writing/connected-ai-apps.html)
 
-به‌روزرسانی ۱۰ اکتبر ۲۰۲۶
+به‌روزرسانی ۱۵ دسامبر ۲۰۲۶
 
 ## در یک نگاه
 
@@ -73,3 +73,5 @@
 - Google، [«A new wave of Connected Apps is rolling out to Gemini»](https://blog.google/innovation-and-ai/products/gemini-app/new-connected-apps-gemini/)، ۲۳ سپتامبر ۲۰۲۶.
 
 - مرکز راهنمای OpenAI، [«Connected apps in ChatGPT»](https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt)، بررسی‌شده در ۲۵ سپتامبر ۲۰۲۶.
+
+[عامل هوش مصنوعی: توانایی با اختیار فرق دارد](https://a-samadi.com/fa/writing/ai-agent-permissions-ability-authority.html)
