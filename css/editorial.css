@@ -184,3 +184,9 @@ html[dir="rtl"] .editorial details.watch-transcript[open]>summary::before{transf
   .editorial-body::before,.editorial-body::after{display:none}
   .editorial-header{position:static;box-shadow:none;background:none;-webkit-backdrop-filter:none;backdrop-filter:none}
 }
+
+/* Use the existing deeper tones where small type crosses the contour lines.
+   English reading pages with in-article films carry their own inlined styles. */
+body:not(:has(video)) :is(.eyebrow,.byline),
+body:is(.persian-page,.arabic-page) :is(.eyebrow,.byline),
+body:has(.watch-film) :is(.eyebrow,.byline){--teal:var(--teal-hover);--muted:var(--ink-soft)}

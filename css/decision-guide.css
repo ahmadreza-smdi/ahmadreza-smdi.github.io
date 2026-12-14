@@ -55,6 +55,7 @@
 .guide-outro h2{color:var(--ink);font-family:var(--display);font-size:27px;font-weight:600;line-height:1.25;letter-spacing:-.03em}
 .guide-outro p:not(.eyebrow){color:var(--ink-soft);line-height:1.7}
 .guide-outro a,.guide-footer a,.notice a{color:var(--teal);text-underline-offset:4px}
+.guide-outro>a{text-decoration:underline}
 .guide-footer{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:30px 0 40px;border-top:1px solid var(--line);font-size:13px}
 .guide-footer p{color:var(--muted);line-height:1.7}
 .guide-footer a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}

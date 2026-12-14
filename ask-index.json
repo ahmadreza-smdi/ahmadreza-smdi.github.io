@@ -2048,6 +2048,14 @@
       "date_published": "2026-10-19T21:00:31+03:30"
     },
     {
+      "url": "https://a-samadi.com/watch/weekly-ai-crypto-news.html",
+      "language": "en",
+      "type": "VideoObject",
+      "title": "What did two AI labs report about encryption?",
+      "description": "What did OpenAI and Anthropic say about encryption in December? Watch the report and hear the question to ask your IT team about post-quantum encryption.",
+      "date_published": "2026-12-06"
+    },
+    {
       "url": "https://a-samadi.com/watch/weekly-anthropic-ipo-news.html",
       "language": "en",
       "type": "VideoObject",
@@ -2062,6 +2070,14 @@
       "title": "How does AI know what you mean? Embeddings explained simply",
       "description": "A supermarket example shows how embeddings represent similar meanings and why businesses use search by meaning. Watch the video or read the transcript.",
       "date_published": "2026-11-24"
+    },
+    {
+      "url": "https://a-samadi.com/watch/weekly-encryption-explained.html",
+      "language": "en",
+      "type": "VideoObject",
+      "title": "How encryption works, from a note to a padlock",
+      "description": "Follow a classroom note and an open padlock to see how public key encryption works, why the key stays private and what quantum computers could change.",
+      "date_published": "2026-12-06"
     },
     {
       "url": "https://a-samadi.com/watch/weekly-first-video-apple-touch-screen.html",
@@ -2436,7 +2452,7 @@
       "language": "en",
       "type": "Article",
       "title": "How passkeys work: why Face ID is not your password",
-      "description": "Face ID can approve sign-in on your device. See how the site verifies a passkey and why your face scan and private key stay on the device.",
+      "description": "Face ID can approve sign-in on your device. See how a website verifies a passkey without receiving your face scan or private key.",
       "date_published": "2026-09-28"
     },
     {
