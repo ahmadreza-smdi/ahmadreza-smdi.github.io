@@ -2,7 +2,7 @@ Reading path · AI in business
 
 # AI and business systems
 
-Follow a customer enquiry into the work behind it: the next sales action, the active case, the permissions and the payment dates.
+Start with a customer enquiry and write down who decides what happens next. Give the assistant only the access that step requires. Check the result before acting, include retries when you calculate its cost, and compare the payment date with the day the business needs the cash.
 
 By [Ahmadreza Samadi](https://a-samadi.com/about.html)
 

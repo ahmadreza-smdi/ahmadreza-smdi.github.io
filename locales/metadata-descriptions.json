@@ -144,7 +144,9 @@
   },
   "ar/topics/tech-explained.html": {
     "previous": "شروحات مبسطة للتكنولوجيا وأفلام أصلية. افهم الآلية وحدودها، ثم اربطها بالقرار الذي تحتاج إلى اتخاذه.",
-    "description": "شروحات أحمدرضا صمدي المبسطة للتكنولوجيا وأفلامه الأصلية: افهم الآلية وحدودها، ثم اربطها بالقرار الذي تحتاج إلى اتخاذه، مع مصادر وقراءات مرتبطة."
+    "description": "شروحات أحمدرضا صمدي المبسطة للتكنولوجيا وأفلامه الأصلية: افهم الآلية وحدودها، ثم اربطها بالقرار الذي تحتاج إلى اتخاذه، مع مصادر وقراءات مرتبطة.",
+    "title": "التكنولوجيا ببساطة | أحمدرضا صمدي",
+    "previous_title": "التكنولوجيا ببساطة | أحمدرضا صمدي"
   },
   "fa/writing/chatgpt-intelligent-ui-explained.html": {
     "previous": "احمدرضا صمدی پاسخ‌های تعاملی ChatGPT و معرفی ۷ اکتبر را توضیح می‌دهد؛ یک بودجهٔ فرضی نشان می‌دهد چرا حتی با رابط تعاملی، بررسی فرض‌ها مهم است.",
@@ -451,9 +453,11 @@
   },
   "fa/topics/business-systems-dubai.html": {
     "previous": "مسیر مطالعه‌ای از کار احمدرضا صمدی در رویال ابراج تا فرایند مشتری، طراحی محصول بر پایه تصمیم، مجوز اپ‌های متصل و زمان‌بندی جریان نقدی.",
-    "description": "مسیر مطالعه‌ای از کار احمدرضا صمدی در رویال ابراج تا فرایند مشتری، طراحی محصول بر پایه تصمیم، مجوز اپ‌های متصل و زمان‌بندی جریان نقدی.",
+    "description": "از پیگیری درخواست مشتری در دبی تا بررسی دسترسی دستیار هوش مصنوعی، هزینهٔ هر نتیجهٔ پذیرفته‌شده و زمان دریافت پول را با مثال دنبال کنید.",
     "previous_title": "هوش مصنوعی و سیستم‌های کسب‌وکار: درس‌هایی از دبی | احمدرضا صمدی",
-    "title": "هوش مصنوعی و سیستم‌های کسب‌وکار در دبی | احمدرضا صمدی"
+    "title": "کاربرد هوش مصنوعی در کسب‌وکارهای دبی | احمدرضا صمدی",
+    "superseded_title": "هوش مصنوعی و سیستم‌های کسب‌وکار در دبی | احمدرضا صمدی",
+    "superseded_description": "مسیر مطالعه‌ای از کار احمدرضا صمدی در رویال ابراج تا فرایند مشتری، طراحی محصول بر پایه تصمیم، مجوز اپ‌های متصل و زمان‌بندی جریان نقدی."
   },
   "fa/writing/agent-workflow-shared-bottlenecks.html": {
     "previous": "در کتابخانهٔ ارسال خیالی، اضافه‌کردن دستیار صف را کوتاه نمی‌کند؛ هر کار مستقل منتظر همان کلید است. این مثال می‌پرسد کجا هماهنگی لازم است و کجا کارها می‌توانند مستقل پیش بروند.",
@@ -495,9 +499,11 @@
   },
   "topics/business-systems-dubai.html": {
     "previous": "Follow a customer enquiry at Royal Abraj Group in Dubai, then explore how to assess an AI assistant’s access, review steps and cost per accepted result.",
-    "description": "Follow a customer enquiry at Royal Abraj Group in Dubai, then explore how to assess an AI assistant’s access, review steps and cost per accepted result.",
+    "description": "Follow a customer enquiry in Dubai. Check what an AI agent may do, who approves the next step and how to calculate the cost of each accepted result.",
     "previous_title": "AI and business systems: lessons from Dubai | Ahmadreza Samadi",
-    "title": "Business AI and operations in Dubai | Ahmadreza Samadi"
+    "title": "AI agent safety and business operations in Dubai",
+    "superseded_title": "Business AI and operations in Dubai | Ahmadreza Samadi",
+    "superseded_description": "Follow a customer enquiry at Royal Abraj Group in Dubai, then explore how to assess an AI assistant’s access, review steps and cost per accepted result."
   },
   "watch/agent-workflow-shared-bottlenecks.html": {
     "previous": "Watch the English film: In a fictional dispatch library, adding more helpers does not shorten the queue: every independent task waits for the same key. The illustration asks where work must be coordinated and where it can proceed independently.",
@@ -1213,10 +1219,16 @@
   },
   "fa/topics/tech-explained.html": {
     "previous": "توضیح‌های ساده فناوری و فیلم‌های اصلی. سازوکار را بشناسید، محدودیت‌ها را بررسی کنید و آن را به تصمیم موردنیازتان پیوند دهید.",
-    "description": "توضیح‌های احمدرضا صمدی دربارهٔ فناوری روزمره را بخوانید. از شارژ گوشی و سرعت وای‌فای تا پاسخ هوش مصنوعی، هر موضوع را با مثال، تصویر یا فیلم دنبال کنید."
+    "description": "توضیح‌های احمدرضا صمدی دربارهٔ فناوری روزمره را بخوانید. از شارژ گوشی و سرعت وای‌فای تا پاسخ هوش مصنوعی، هر موضوع را با مثال، تصویر یا فیلم دنبال کنید.",
+    "title": "فناوری به زبان ساده، از وای‌فای تا شارژ گوشی | احمدرضا صمدی",
+    "previous_title": "فناوری به زبان ساده | احمدرضا صمدی",
+    "superseded_title": "فناوری به زبان ساده | احمدرضا صمدی"
   },
   "fa/topics/ai-real-estate.html": {
     "previous": "مسیر مطالعه‌ای درباره داده‌های ملک، بازبینی انسانی، هزینه فرایند هوش مصنوعی و جریان نقدی اجاره، با نگاهی به کار احمدرضا صمدی در Appraiva.",
-    "description": "نوشته‌های احمدرضا صمدی را دربارهٔ استفاده از هوش مصنوعی در املاک بخوانید. از تطبیق عکس و پروندهٔ ملک تا بازبینی گزارش و بررسی جریان نقدی پیش بروید."
+    "description": "نوشته‌های احمدرضا صمدی را دربارهٔ استفاده از هوش مصنوعی در املاک بخوانید. از تطبیق عکس و پروندهٔ ملک تا بازبینی گزارش و بررسی جریان نقدی پیش بروید.",
+    "title": "هوش مصنوعی در املاک و بررسی قیمت ملک | احمدرضا صمدی",
+    "previous_title": "هوش مصنوعی در املاک: از شواهد تا تصمیم | احمدرضا صمدی",
+    "superseded_title": "هوش مصنوعی در املاک: از شواهد تا تصمیم | احمدرضا صمدی"
   }
 }

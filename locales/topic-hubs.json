@@ -655,11 +655,11 @@
       },
       "locales": {
         "en": {
-          "title": "AI in real estate: evidence and decisions | Ahmadreza Samadi",
+          "title": "AI in real estate, property checks and rental yield",
           "heading": "AI in real estate",
-          "description": "A reading path through property data, human review, AI workflow costs and rental cash flow, with Ahmadreza Samadi’s work at Appraiva as context.",
+          "description": "Match property photos to records, check AI estimates against the evidence and compare Dubai rental yield with cash flow after costs and loan payments.",
           "eyebrow": "Reading path · AI and property research",
-          "lead": "Follow a property signal through the questions that make it useful: what supports it, who checks it, and what decision comes next.",
+          "lead": "Start by matching the photo to the property and checking when the record was updated. Before using an AI estimate, compare its evidence with relevant sales and flag any gaps for review. For a rental decision, work out how much cash remains after costs and loan payments.",
           "context_heading": "From an image to a research workflow",
           "context": [
             "Co-Founder & Technical Lead, Appraiva. Appraiva is a US company in Cleveland, Ohio; he works remotely from Dubai. It builds AI tools that help real estate investors and developers find distressed and off-market properties through imagery analysis and enriched property data.",
@@ -684,6 +684,11 @@
               "summary": "A fictional image-and-record comparison shows how to check property identity, source dates and unresolved claims before combining property information."
             },
             {
+              "resource": "verified_cost",
+              "question": "What does a useful AI result cost?",
+              "summary": "Count tools, retries and human review as well as model calls. The property-research test is a proposed experiment, not a company result."
+            },
+            {
               "resource": "home_estimates",
               "question": "What does the estimate know?",
               "summary": "Check property facts, comparable sales and uncertainty before relying on an automated home-value estimate."
@@ -692,11 +697,6 @@
               "resource": "human_review",
               "question": "Who checks a material claim?",
               "summary": "Separate AI preparation from professional verification and the client’s decision."
-            },
-            {
-              "resource": "verified_cost",
-              "question": "What does a useful AI result cost?",
-              "summary": "Count tools, retries and human review as well as model calls. The property-research test is a proposed experiment, not a company result."
             },
             {
               "resource": "rental_yield",
@@ -726,10 +726,13 @@
             "label": "AI and business systems",
             "summary": "Continue with the customer journey, permissions and payment timing behind everyday business operations."
           },
-          "author_bio": "Ahmadreza Samadi builds AI products at Appraiva and runs Royal Abraj Group in Dubai. He writes about how businesses decide what to build, check and measure."
+          "author_bio": "Ahmadreza Samadi builds AI products at Appraiva and runs Royal Abraj Group in Dubai. He writes about how businesses decide what to build, check and measure.",
+          "featured": [
+            "article_dubai_property_tokenisation_explained"
+          ]
         },
         "fa": {
-          "title": "هوش مصنوعی در املاک: از شواهد تا تصمیم | احمدرضا صمدی",
+          "title": "هوش مصنوعی در املاک و بررسی قیمت ملک | احمدرضا صمدی",
           "heading": "هوش مصنوعی در املاک",
           "description": "نوشته‌های احمدرضا صمدی را دربارهٔ استفاده از هوش مصنوعی در املاک بخوانید. از تطبیق عکس و پروندهٔ ملک تا بازبینی گزارش و بررسی جریان نقدی پیش بروید.",
           "eyebrow": "مسیر مطالعه · هوش مصنوعی و بررسی ملک",
@@ -800,18 +803,20 @@
             "label": "هوش مصنوعی و سامانه‌های کسب‌وکار",
             "summary": "مسیر مشتری، مجوزهای دسترسی و زمان‌بندی پرداخت‌ها در کار روزمره کسب‌وکار را دنبال کنید."
           },
-          "author_bio": "احمدرضا صمدی کارآفرین فناوری ساکن دبی، هم‌بنیان‌گذار و راهبر فنی Appraiva، سازندهٔ هوش مصنوعی برای تحلیل اطلاعات املاک، و هم‌بنیان‌گذار و مدیرعامل Royal Abraj Group است."
+          "author_bio": "احمدرضا صمدی کارآفرین فناوری ساکن دبی، هم‌بنیان‌گذار و راهبر فنی Appraiva، سازندهٔ هوش مصنوعی برای تحلیل اطلاعات املاک، و هم‌بنیان‌گذار و مدیرعامل Royal Abraj Group است.",
+          "featured": [
+            "day2_avm_vs_appraisal"
+          ]
         },
         "ar": {
-          "title": "الذكاء الاصطناعي في العقارات: الأدلة والقرارات | أحمدرضا صمدي",
+          "title": "قرارات الاستثمار العقاري بالذكاء الاصطناعي | أحمدرضا صمدي",
           "heading": "الذكاء الاصطناعي في العقارات",
           "description": "أي عقار وسجلات مصدر تدعم النتيجة؟ من يتحقق من الادعاءات المهمة قبل اتخاذ إجراء؟ ما تكلفة سير العمل كاملًا، وما المال المتبقي بعد تكاليف العقار وأقساط القرض؟",
           "eyebrow": "مسار قراءة · الذكاء الاصطناعي والبحث العقاري",
-          "lead": "تتبّع مؤشرًا عن عقار من خلال الأسئلة التي تجعله مفيدًا: ما الأدلة التي تدعمه، ومن يتحقق منه، وما القرار التالي؟ أي عقار وسجلات مصدر تدعم النتيجة؟ من يتحقق من الادعاءات المهمة قبل اتخاذ إجراء؟ ما تكلفة سير العمل كاملًا، وما المال المتبقي بعد تكاليف العقار وأقساط القرض؟",
+          "lead": "تتبّع مؤشرًا عن عقار من خلال الأسئلة التي تجعله مفيدًا: ما الأدلة التي تدعمه، ومن يتحقق منه، وما القرار التالي؟ ثم تتناول القراءات التالية خمس نقاط حول القرار العقاري: ربط الصورة بهوية العقار ومصادر مؤرخة، والبيانات وراء التقدير، والمراجعة البشرية، وتكلفة العمل المفيد بالذكاء الاصطناعي، والفرق بين عائد الإيجار والتدفق النقدي.",
           "context_heading": "من الصورة إلى سير البحث العقاري",
           "context": [
-            "شريك مؤسس وقائد تقني في Appraiva. أبرايفا شركة أمريكية في كليفلاند بولاية أوهايو؛ ويعمل عن بُعد من دبي. تبني الشركة أدوات ذكاء اصطناعي تساعد المستثمرين والمطورين العقاريين على العثور على العقارات المتعثرة وغير المعروضة في السوق من خلال تحليل الصور والبيانات العقارية المعززة.",
-            "تشرح دراسة الحالة هذه الروابط. ثم تتناول القراءات التالية خمس نقاط حول القرار العقاري: ربط الصورة بهوية العقار ومصادر مؤرخة، والبيانات وراء التقدير، والمراجعة البشرية، وتكلفة العمل المفيد بالذكاء الاصطناعي، والفرق بين عائد الإيجار والتدفق النقدي."
+            "شريك مؤسس وقائد تقني في Appraiva. أبرايفا شركة أمريكية في كليفلاند بولاية أوهايو؛ ويعمل عن بُعد من دبي. تبني الشركة أدوات ذكاء اصطناعي تساعد المستثمرين والمطورين العقاريين على العثور على العقارات المتعثرة وغير المعروضة في السوق من خلال تحليل الصور والبيانات العقارية المعززة."
           ],
           "case_study": {
             "resource": "appraiva",
@@ -832,14 +837,14 @@
               "summary": "يوضح مثال خيالي يقارن صورة بسجل كيفية فحص هوية العقار وتواريخ المصادر والادعاءات التي لم تُحسم قبل جمع المعلومات العقارية."
             },
             {
-              "resource": "home_estimates",
-              "question": "ماذا يعرف التقدير؟",
-              "summary": "راجع بيانات العقار والمبيعات القابلة للمقارنة وعدم اليقين قبل الاعتماد على تقدير آلي لقيمة المنزل."
-            },
-            {
               "resource": "human_review",
               "question": "من يتحقق من الادعاء المهم؟",
               "summary": "افصل إعداد الذكاء الاصطناعي عن تحقق المختص وقرار العميل."
+            },
+            {
+              "resource": "home_estimates",
+              "question": "ماذا يعرف التقدير؟",
+              "summary": "راجع بيانات العقار والمبيعات القابلة للمقارنة وعدم اليقين قبل الاعتماد على تقدير آلي لقيمة المنزل."
             },
             {
               "resource": "verified_cost",
@@ -874,7 +879,8 @@
             "label": "الذكاء الاصطناعي وأنظمة الأعمال",
             "summary": "تابع رحلة العميل والصلاحيات وتوقيت المدفوعات وراء العمليات اليومية للشركة."
           },
-          "author_bio": "أحمدرضا صمدي رائد أعمال تقني مقيم في دبي، وشريك مؤسس وقائد تقني في Appraiva التي تطوّر ذكاءً اصطناعيًا لتحليل المعلومات العقارية، وشريك مؤسس ورئيس تنفيذي في Royal Abraj Group."
+          "author_bio": "أحمدرضا صمدي رائد أعمال تقني مقيم في دبي، وشريك مؤسس وقائد تقني في Appraiva التي تطوّر ذكاءً اصطناعيًا لتحليل المعلومات العقارية، وشريك مؤسس ورئيس تنفيذي في Royal Abraj Group.",
+          "featured": []
         }
       },
       "ordered_resources": [
@@ -979,11 +985,11 @@
       },
       "locales": {
         "en": {
-          "title": "AI and business systems: lessons from Dubai | Ahmadreza Samadi",
+          "title": "AI agent safety and business operations in Dubai",
           "heading": "AI and business systems",
-          "description": "Follow a customer enquiry at Royal Abraj Group in Dubai, then explore how to assess an AI assistant’s access, review steps and cost per accepted result.",
+          "description": "Follow a customer enquiry in Dubai. Check what an AI agent may do, who approves the next step and how to calculate the cost of each accepted result.",
           "eyebrow": "Reading path · AI in business",
-          "lead": "Follow a customer enquiry into the work behind it: the next sales action, the active case, the permissions and the payment dates.",
+          "lead": "Start with a customer enquiry and write down who decides what happens next. Give the assistant only the access that step requires. Check the result before acting, include retries when you calculate its cost, and compare the payment date with the day the business needs the cash.",
           "context_heading": "Give each system a clear job",
           "context": [
             "Co-Founder & CEO, Royal Abraj Group, Dubai. The group covers property brokerage and documents-clearing services; he leads its digital strategy and technology.",
@@ -1040,14 +1046,15 @@
             "label": "AI in real estate",
             "summary": "Continue with the property data and human review that support investment research."
           },
-          "author_bio": "Ahmadreza Samadi builds AI products at Appraiva and runs Royal Abraj Group in Dubai. He writes about how businesses decide what to build, check and measure."
+          "author_bio": "Ahmadreza Samadi builds AI products at Appraiva and runs Royal Abraj Group in Dubai. He writes about how businesses decide what to build, check and measure.",
+          "featured": []
         },
         "fa": {
-          "title": "هوش مصنوعی و سیستم‌های کسب‌وکار: درس‌هایی از دبی | احمدرضا صمدی",
+          "title": "کاربرد هوش مصنوعی در کسب‌وکارهای دبی | احمدرضا صمدی",
           "heading": "هوش مصنوعی و سامانه‌های کسب‌وکار",
-          "description": "مسیر مطالعه‌ای از کار احمدرضا صمدی در رویال ابراج تا فرایند مشتری، طراحی محصول بر پایه تصمیم، مجوز اپ‌های متصل و زمان‌بندی جریان نقدی.",
+          "description": "از پیگیری درخواست مشتری در دبی تا بررسی دسترسی دستیار هوش مصنوعی، هزینهٔ هر نتیجهٔ پذیرفته‌شده و زمان دریافت پول را با مثال دنبال کنید.",
           "eyebrow": "مسیر مطالعه · هوش مصنوعی در کسب‌وکار",
-          "lead": "درخواست مشتری را تا کارهای پس از آن دنبال کنید: اقدام بعدی فروش، پرونده فعال، مجوزهای دسترسی و تاریخ پرداخت‌ها.",
+          "lead": "از یک درخواست واقعی مشتری شروع کنید. چه کسی باید دربارهٔ قدم بعدی تصمیم بگیرد؟ دستیار هوش مصنوعی برای آن کار به کدام اطلاعات نیاز دارد؟ پیش از دادن دسترسی، مسئول تأیید نتیجه را مشخص کنید. هزینهٔ تلاش‌های ناموفق و زمان دریافت پول را هم در نظر بگیرید.",
           "context_heading": "برای هر سیستم وظیفه‌ای روشن تعیین کنید",
           "context": [
             "هم‌بنیان‌گذار و مدیرعامل Royal Abraj Group در دبی. این گروه در کارگزاری املاک و خدمات انجام امور اسناد فعالیت دارد؛ او راهبرد دیجیتال و فناوری آن را هدایت می‌کند.",
@@ -1104,18 +1111,22 @@
             "label": "هوش مصنوعی در املاک",
             "summary": "داده‌های ملک و بازبینی انسانی را که از بررسی فرصت‌های سرمایه‌گذاری پشتیبانی می‌کنند دنبال کنید."
           },
-          "author_bio": "احمدرضا صمدی کارآفرین فناوری ساکن دبی، هم‌بنیان‌گذار و راهبر فنی Appraiva، سازندهٔ هوش مصنوعی برای تحلیل اطلاعات املاک، و هم‌بنیان‌گذار و مدیرعامل Royal Abraj Group است."
+          "author_bio": "احمدرضا صمدی کارآفرین فناوری ساکن دبی، هم‌بنیان‌گذار و راهبر فنی Appraiva، سازندهٔ هوش مصنوعی برای تحلیل اطلاعات املاک، و هم‌بنیان‌گذار و مدیرعامل Royal Abraj Group است.",
+          "featured": [
+            "article_jev_ai_decision_model",
+            "article_how_many_coffees_to_break_even",
+            "article_ai_document_review_claim_evidence_checklist"
+          ]
         },
         "ar": {
           "title": "الذكاء الاصطناعي وأنظمة الأعمال: دروس من دبي | أحمدرضا صمدي",
           "heading": "الذكاء الاصطناعي وأنظمة الأعمال",
           "description": "مسار قراءة من عمل أحمدرضا صمدي في رويال أبراج إلى رحلة العميل وتصميم المنتجات حول القرار وصلاحيات التطبيقات المتصلة وتوقيت النقد.",
           "eyebrow": "مسار قراءة · الذكاء الاصطناعي في الأعمال",
-          "lead": "تتبّع استفسار العميل إلى العمل الذي يليه: إجراء المبيعات التالي، والحالة الجارية، والصلاحيات، ومواعيد الدفع.",
+          "lead": "تتبّع استفسار العميل إلى العمل الذي يليه: إجراء المبيعات التالي، والحالة الجارية، والصلاحيات، ومواعيد الدفع. تركّز القراءات هنا على هذه القرارات اليومية للمنتج والعمليات. ابدأ برحلة العميل الفعلية، وحدّد أين تساعد التقنية، وعيّن حدود الوصول قبل ربط المساعد، واجعل توقيت المدفوعات واضحًا.",
           "context_heading": "حدّد وظيفة واضحة لكل نظام",
           "context": [
-            "شريك مؤسس ورئيس تنفيذي في Royal Abraj Group بدبي. تشمل أعمال المجموعة الوساطة العقارية وخدمات تخليص المعاملات؛ ويقود استراتيجيتها الرقمية وتقنيتها.",
-            "تركّز القراءات هنا على هذه القرارات اليومية للمنتج والعمليات. ابدأ برحلة العميل الفعلية، وحدّد أين تساعد التقنية، وعيّن حدود الوصول قبل ربط المساعد، واجعل توقيت المدفوعات واضحًا."
+            "شريك مؤسس ورئيس تنفيذي في Royal Abraj Group بدبي. تشمل أعمال المجموعة الوساطة العقارية وخدمات تخليص المعاملات؛ ويقود استراتيجيتها الرقمية وتقنيتها."
           ],
           "case_study": {
             "resource": "royal_abraj",
@@ -1168,7 +1179,10 @@
             "label": "الذكاء الاصطناعي في العقارات",
             "summary": "تابع بيانات العقارات والمراجعة البشرية التي تدعم البحث عن فرص الاستثمار."
           },
-          "author_bio": "أحمدرضا صمدي رائد أعمال تقني مقيم في دبي، وشريك مؤسس وقائد تقني في Appraiva التي تطوّر ذكاءً اصطناعيًا لتحليل المعلومات العقارية، وشريك مؤسس ورئيس تنفيذي في Royal Abraj Group."
+          "author_bio": "أحمدرضا صمدي رائد أعمال تقني مقيم في دبي، وشريك مؤسس وقائد تقني في Appraiva التي تطوّر ذكاءً اصطناعيًا لتحليل المعلومات العقارية، وشريك مؤسس ورئيس تنفيذي في Royal Abraj Group.",
+          "featured": [
+            "article_jev_ai_decision_model"
+          ]
         }
       },
       "ordered_resources": [
@@ -1310,9 +1324,9 @@
       "locales": {
         "en": {
           "heading": "Tech, explained",
-          "title": "Tech, explained | Ahmadreza Samadi",
-          "description": "Plain-language technology explainers and original films. Choose a mechanism, check its limits, and connect it to the decision you need to make.",
-          "lead": "Start with the job you need to do, then understand the mechanism and its limits. These existing explainers use diagrams, films and clearly labeled examples.",
+          "title": "Slow Wi-Fi with full bars and other tech questions",
+          "description": "Why is Wi-Fi slow with full bars? Explore phone charging, USB-C cables, online privacy and AI answers through everyday examples and short films.",
+          "lead": "For slow Wi-Fi with full bars, keep the device in the same place, pause large downloads and try another service. Then compare another device. Use the same approach with a charging problem or an AI answer. Pick one possible cause and look for the evidence that would distinguish it from the others.",
           "context_heading": "Choose an explanation for the decision",
           "context": [
             "For a device problem, compare the parts of the connection before guessing at one cause. For an AI answer, inspect the supporting source before relying on fluent wording.",
@@ -1349,11 +1363,19 @@
             "hub": "ai-real-estate",
             "label": "AI in real estate",
             "summary": "Continue with property information, human review and decision-first AI."
-          }
+          },
+          "featured": [
+            "article_why_wifi_is_slow_with_full_bars",
+            "article_why_usb_c_cables_differ",
+            "article_verify_ai_image_claims",
+            "article_foldable_two_batteries",
+            "article_how_contactless_cards_work",
+            "article_how_satellite_messaging_works"
+          ]
         },
         "fa": {
           "heading": "فناوری به زبان ساده",
-          "title": "فناوری به زبان ساده | احمدرضا صمدی",
+          "title": "فناوری به زبان ساده، از وای‌فای تا شارژ گوشی | احمدرضا صمدی",
           "description": "توضیح‌های احمدرضا صمدی دربارهٔ فناوری روزمره را بخوانید. از شارژ گوشی و سرعت وای‌فای تا پاسخ هوش مصنوعی، هر موضوع را با مثال، تصویر یا فیلم دنبال کنید.",
           "lead": "برای فهمیدن اینکه چرا شارژ گوشی روی ۸۰ درصد می‌ماند یا چرا با آنتن کامل وای‌فای ویدیو دیر باز می‌شود، از همان نشانه شروع کنید. هر نوشته یک سازوکار را توضیح می‌دهد و نشان می‌دهد برای تشخیص علت چه چیزی را باید بررسی کنید.",
           "context_heading": "توضیح مناسب تصمیم را انتخاب کنید",
@@ -1392,16 +1414,24 @@
             "hub": "ai-real-estate",
             "label": "هوش مصنوعی در املاک: شواهد و تصمیم‌ها",
             "summary": "با اطلاعات ملک، بررسی انسانی و هوش مصنوعی مبتنی بر تصمیم ادامه دهید."
-          }
+          },
+          "featured": [
+            "article_why_wifi_is_slow_with_full_bars",
+            "article_why_usb_c_cables_differ",
+            "article_how_satellite_messaging_works",
+            "article_why_full_storage_slows_computer",
+            "article_incognito_private_browsing",
+            "article_why_ai_sounds_confident",
+            "article_why_ai_loses_earlier_chat_context"
+          ]
         },
         "ar": {
           "heading": "التكنولوجيا ببساطة",
           "title": "التكنولوجيا ببساطة | أحمدرضا صمدي",
-          "description": "شروحات مبسطة للتكنولوجيا وأفلام أصلية. افهم الآلية وحدودها، ثم اربطها بالقرار الذي تحتاج إلى اتخاذه.",
-          "lead": "ابدأ بالمهمة التي تحتاج إلى إنجازها، ثم افهم الآلية وحدودها. تستخدم هذه الشروحات الحالية الرسوم والأفلام والأمثلة الموضحة بوضوح.",
+          "description": "شروحات أحمدرضا صمدي المبسطة للتكنولوجيا وأفلامه الأصلية: افهم الآلية وحدودها، ثم اربطها بالقرار الذي تحتاج إلى اتخاذه، مع مصادر وقراءات مرتبطة.",
+          "lead": "عند وجود مشكلة في جهاز، قارن أجزاء الاتصال قبل تخمين سبب واحد. ولإجابة الذكاء الاصطناعي، افحص المصدر الداعم قبل الاعتماد على الصياغة السلسة. ابدأ بالمهمة التي تحتاج إلى إنجازها، ثم افهم الآلية وحدودها. تستخدم هذه الشروحات الحالية الرسوم والأفلام والأمثلة الموضحة بوضوح.",
           "context_heading": "اختر شرحًا يخدم القرار",
           "context": [
-            "عند وجود مشكلة في جهاز، قارن أجزاء الاتصال قبل تخمين سبب واحد. ولإجابة الذكاء الاصطناعي، افحص المصدر الداعم قبل الاعتماد على الصياغة السلسة.",
             "في الحسابات، تحقق من المدخلات وما لا تشملُه النتيجة. تُظهر الأفلام والأمثلة المصورة هذه الفحوص؛ ولا تقدم نتائج للعملاء."
           ],
           "questions_heading": "ثلاثة فحوص قبل التصرف",
@@ -1435,7 +1465,15 @@
             "hub": "ai-real-estate",
             "label": "الذكاء الاصطناعي في العقارات",
             "summary": "تابع مع معلومات العقارات والمراجعة البشرية والذكاء الاصطناعي الذي يبدأ بالقرار."
-          }
+          },
+          "featured": [
+            "article_why_wifi_is_slow_with_full_bars",
+            "article_why_usb_c_cables_differ",
+            "article_why_phone_stops_charging_at_80",
+            "article_verify_ai_image_claims",
+            "article_how_contactless_cards_work",
+            "article_passkeys_face_id"
+          ]
         }
       },
       "video_playlist": {
