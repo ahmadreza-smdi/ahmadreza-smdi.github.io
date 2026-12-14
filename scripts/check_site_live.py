@@ -14,7 +14,7 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import quote, urlsplit
 from urllib.request import build_opener, Request, HTTPRedirectHandler
 
-from seo_document import Document, SITE
+from seo_document import Document, SITE, public_url
 from redirect_stubs import inspect as inspect_stub, locale as stub_locale
 from check_internal_links import protected
 from site_resources import inventory
@@ -129,7 +129,7 @@ def committed_csv(root, rel):
     return local, "checkout"
 
 
-def compare(root, rel, reader, want_absent=False):
+def compare(root, rel, reader, want_absent=False, *, directory=False):
     p = root / rel
     if (
         protected(rel)
@@ -138,7 +138,10 @@ def compare(root, rel, reader, want_absent=False):
         or p.is_symlink()
     ):
         raise ValueError("Unapproved public verification path")
-    url = SITE + quote(rel, safe="/._-") + "?v=" + secrets.token_hex(6)
+    if directory and (want_absent or Path(rel).name != "index.html"):
+        raise ValueError("Expected a public directory index")
+    endpoint = public_url(rel) if directory else SITE + quote(rel, safe="/._-")
+    url = endpoint + "?v=" + secrets.token_hex(6)
     if want_absent:
         status, _, _ = reader.get(url)
         return dict(
@@ -207,6 +210,17 @@ def compare(root, rel, reader, want_absent=False):
     )
 
 
+def probe(root, rel, reader, absent=False, directory=False):
+    # Keep the first transport error in the receipt. Never retry an HTTP
+    # failure or a content mismatch, and never treat a timeout as a 404.
+    try:
+        return compare(root, rel, reader, absent, directory=directory)
+    except (OSError, URLError) as exc:
+        result = compare(root, rel, reader, absent, directory=directory)
+        result["first_transport_error"] = type(exc).__name__
+        return result
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--live", action="store_true")
@@ -224,10 +238,12 @@ def main():
         )
     findings = []
     reader = Reader()
-    checks = [(p, True) for p in excluded] + [(p, False) for p in sorted(resources)]
-    for rel, absent in checks:
+    checks = [(p, True, False) for p in excluded] + [(p, False, False) for p in sorted(resources)]
+    # Directory canonicals can fail separately from their physical files.
+    checks.extend((p, False, True) for p in sorted(pg) if Path(p).name == "index.html")
+    for rel, absent, directory in checks:
         try:
-            r = compare(ROOT, rel, reader, absent)
+            r = probe(ROOT, rel, reader, absent, directory)
         except (OSError, ValueError, URLError) as exc:
             r = dict(path=rel, pass_check=False, error=type(exc).__name__)
         findings.append(r)
@@ -249,7 +265,7 @@ def main():
             print("FAIL public route", rel, r.get("status", r.get("error")), flush=True)
     bad = sum(not r["pass_check"] for r in findings)
     print(
-        f"{'FAIL' if bad else 'PASS'} live website: {len(pg)} pages, {len(resources) - len(pg)} resources, {len(excluded)} exclusions, {bad} differences"
+        f"{'FAIL' if bad else 'PASS'} live website: {len(pg)} pages, {len(resources) - len(pg)} resources, {len(excluded)} exclusions, {len(checks)} requests, {bad} differences"
     )
     return int(bool(bad))
 

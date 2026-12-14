@@ -1,0 +1,2433 @@
+{
+  "ar/writing/ai-home-value-estimates.html": {
+    "prose_sha256": "1fe3314cb1754f250f7252111ffff059ddd95bd715af762956c73485b09e2b32",
+    "references": [
+      "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
+      "https://www.zillow.com/zestimate/",
+      "https://www.urban.org/sites/default/files/2025-10/Final_AVMs_Perpetuate_Long-Standing_Racial_Disparities_in_Home_Values_0.pdf"
+    ],
+    "passages": [
+      {
+        "sha256": "1313be05beb7e3c36dd73afca8d77598de5e25d57d149923fa3d2036f961300a",
+        "sources": [
+          "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
+          "https://www.zillow.com/zestimate/"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
+        "https://www.zillow.com/zestimate/"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
+        "https://www.zillow.com/zestimate/",
+        "https://www.urban.org/sites/default/files/2025-10/Final_AVMs_Perpetuate_Long-Standing_Racial_Disparities_in_Home_Values_0.pdf"
+      ]
+    }
+  },
+  "ar/writing/ai-human-review-real-estate.html": {
+    "prose_sha256": "cc87f7d1ed8ec08863bb8329ea96f8138beb066495ccea833d61870278d60179",
+    "references": [
+      "https://www.nist.gov/itl/ai-risk-management-framework",
+      "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "https://www.microsoft.com/en-us/research/project/guidelines-for-human-ai-interaction/",
+      "https://www.nar.realtor/newsroom/realtors-adopt-technology-to-save-time-and-improve-the-client-experience-nar-report-finds"
+    ],
+    "passages": [
+      {
+        "sha256": "64d1030afcdfc244d4f3647896fdf4f66bab49990904339eee506892889e5ba0",
+        "sources": [
+          "https://www.nist.gov/itl/ai-risk-management-framework",
+          "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://www.nist.gov/itl/ai-risk-management-framework",
+        "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://www.nist.gov/itl/ai-risk-management-framework",
+        "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+        "https://www.microsoft.com/en-us/research/project/guidelines-for-human-ai-interaction/",
+        "https://www.nar.realtor/newsroom/realtors-adopt-technology-to-save-time-and-improve-the-client-experience-nar-report-finds"
+      ]
+    }
+  },
+  "ar/writing/ai-rental-yield-cash-flow.html": {
+    "prose_sha256": "593ce157f09e1dc894a59a377c06f5e76c9bc0389c9269d492b4d0ab4bc7438d",
+    "references": [
+      "https://www.zillow.com/rentals-network/rental-property-calculator/",
+      "https://www.zillow.help/article/what-is-a-rent-zestimate-zd203340274",
+      "https://www.consumerfinance.gov/ask-cfpb/how-does-paying-down-a-mortgage-work-en-1943/",
+      "https://www.consumerfinance.gov/ask-cfpb/on-a-mortgage-whats-the-difference-between-my-principal-and-interest-payment-and-my-total-monthly-payment-en-1941/"
+    ],
+    "passages": [
+      {
+        "sha256": "4b0f6da6ab6018efe7494440e2b539c5bfa59652f23058db4e109d9583ce06fd",
+        "sources": [
+          "https://www.zillow.com/rentals-network/rental-property-calculator/",
+          "https://www.consumerfinance.gov/ask-cfpb/how-does-paying-down-a-mortgage-work-en-1943/",
+          "https://www.consumerfinance.gov/ask-cfpb/on-a-mortgage-whats-the-difference-between-my-principal-and-interest-payment-and-my-total-monthly-payment-en-1941/"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://www.zillow.com/rentals-network/rental-property-calculator/",
+        "https://www.consumerfinance.gov/ask-cfpb/how-does-paying-down-a-mortgage-work-en-1943/",
+        "https://www.consumerfinance.gov/ask-cfpb/on-a-mortgage-whats-the-difference-between-my-principal-and-interest-payment-and-my-total-monthly-payment-en-1941/"
+      ],
+      "modified": "2026-12-15T02:45:45+03:30",
+      "article_citations": [
+        "https://www.zillow.com/rentals-network/rental-property-calculator/",
+        "https://www.zillow.help/article/what-is-a-rent-zestimate-zd203340274",
+        "https://www.consumerfinance.gov/ask-cfpb/how-does-paying-down-a-mortgage-work-en-1943/",
+        "https://www.consumerfinance.gov/ask-cfpb/on-a-mortgage-whats-the-difference-between-my-principal-and-interest-payment-and-my-total-monthly-payment-en-1941/"
+      ]
+    }
+  },
+  "ar/writing/building-laser-scans-point-clouds-explained.html": {
+    "prose_sha256": "cd1613c68e82e0f0a05cbfce13117926ee014037b068e9fedfc0199c33c8148e",
+    "references": [
+      "https://www.rcon2026.com/",
+      "https://www.usgs.gov/ngp-standards-and-specifications/lidar-base-specification-glossary",
+      "https://leica-geosystems.com/en/products/laser-scanners/software/leica-cyclone/leica-cyclone-register"
+    ],
+    "passages": [
+      {
+        "sha256": "c706e18f661f1d0078c667459487b8a0d69d7e5ec6a978d509d75ae4d3597d34",
+        "sources": [
+          "https://www.usgs.gov/ngp-standards-and-specifications/lidar-base-specification-glossary",
+          "https://leica-geosystems.com/en/products/laser-scanners/software/leica-cyclone/leica-cyclone-register"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://www.usgs.gov/ngp-standards-and-specifications/lidar-base-specification-glossary",
+        "https://leica-geosystems.com/en/products/laser-scanners/software/leica-cyclone/leica-cyclone-register"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://www.rcon2026.com/",
+        "https://www.usgs.gov/ngp-standards-and-specifications/lidar-base-specification-glossary",
+        "https://leica-geosystems.com/en/products/laser-scanners/software/leica-cyclone/leica-cyclone-register"
+      ]
+    }
+  },
+  "ar/writing/chatgpt-intelligent-ui-explained.html": {
+    "prose_sha256": "ad21712ac7a308110ec673a49fe0473d8dba18f5378ea94dee6d9759d9544341",
+    "references": [
+      "https://openai.com/index/gpt-6-for-everyone/"
+    ],
+    "passages": [
+      {
+        "sha256": "47137557462ad9c5c91e9acbf684546bc1421491f9c78979d9ed66f0fbb77270",
+        "sources": [
+          "https://openai.com/index/gpt-6-for-everyone/"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://openai.com/index/gpt-6-for-everyone/"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://openai.com/index/gpt-6-for-everyone/"
+      ]
+    }
+  },
+  "ar/writing/computer-agent-check-result.html": {
+    "prose_sha256": "50ebaf84b5c783bd6ae1bc81aa9f6139fda18140f0e3bee9c69a01fb62d2d28e",
+    "references": [
+      "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool"
+    ],
+    "passages": [
+      {
+        "sha256": "ef1f6dc80b2fc478bea60e667331ec6b1c06e1f358d560785bac09fd5eb6a109",
+        "sources": [
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool"
+      ]
+    }
+  },
+  "ar/writing/connected-ai-apps.html": {
+    "prose_sha256": "36f82777c3882aa34441bbb2d173476219613f1fbbb29da285773890500f88c3",
+    "references": [
+      "https://blog.google/innovation-and-ai/products/gemini-app/new-connected-apps-gemini/",
+      "https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt"
+    ],
+    "passages": [
+      {
+        "sha256": "5d8941e555b67efb5f135fbab7fb7a5a0038248dd38de0ae72d30aec3f75bc06",
+        "sources": [
+          "https://blog.google/innovation-and-ai/products/gemini-app/new-connected-apps-gemini/",
+          "https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://blog.google/innovation-and-ai/products/gemini-app/new-connected-apps-gemini/",
+        "https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt"
+      ],
+      "modified": "2026-12-15T02:45:45+03:30",
+      "article_citations": [
+        "https://blog.google/innovation-and-ai/products/gemini-app/new-connected-apps-gemini/",
+        "https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt"
+      ]
+    }
+  },
+  "ar/writing/foldable-two-batteries.html": {
+    "prose_sha256": "e5799a03811d55cfa50496ce703ef1bf34164a3913ce76c4693d1470372c51ba",
+    "references": [
+      "https://www.apple.com/newsroom/2026/09/apple-unveils-iphone-duo/",
+      "https://www.ti.com/product-category/battery-management-ics/battery-fuel-gauges/overview.html",
+      "https://www.ti.com/lit/SLUA364"
+    ],
+    "passages": [
+      {
+        "sha256": "f82a5994bef9ab6160c220f6ba74b842390081db72fbfa8ca22762a1edabef30",
+        "sources": [
+          "https://www.apple.com/newsroom/2026/09/apple-unveils-iphone-duo/",
+          "https://www.ti.com/product-category/battery-management-ics/battery-fuel-gauges/overview.html",
+          "https://www.ti.com/lit/SLUA364"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://www.apple.com/newsroom/2026/09/apple-unveils-iphone-duo/",
+        "https://www.ti.com/product-category/battery-management-ics/battery-fuel-gauges/overview.html",
+        "https://www.ti.com/lit/SLUA364"
+      ],
+      "modified": "2026-12-15T02:45:45+03:30",
+      "article_citations": [
+        "https://www.apple.com/newsroom/2026/09/apple-unveils-iphone-duo/",
+        "https://www.ti.com/product-category/battery-management-ics/battery-fuel-gauges/overview.html",
+        "https://www.ti.com/lit/SLUA364"
+      ]
+    }
+  },
+  "ar/writing/geospatial-ai-map-answer-review.html": {
+    "prose_sha256": "f3db2b05289addabd1f80288be3bda55e7cc3e13ae0a4281714483af565d7b13",
+    "references": [
+      "https://research.google/blog/putting-earth-ai-to-work-geospatial-agents-for-our-planets-biggest-challenges/"
+    ],
+    "passages": [
+      {
+        "sha256": "b72b80466e6d5473267d9790d75f84a5239942b1659930e900ea5e5595651323",
+        "sources": [
+          "https://research.google/blog/putting-earth-ai-to-work-geospatial-agents-for-our-planets-biggest-challenges/"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://research.google/blog/putting-earth-ai-to-work-geospatial-agents-for-our-planets-biggest-challenges/"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://research.google/blog/putting-earth-ai-to-work-geospatial-agents-for-our-planets-biggest-challenges/"
+      ]
+    }
+  },
+  "ar/writing/how-contactless-cards-work.html": {
+    "prose_sha256": "304c5c59d0f9a11f393d9770f893f0e4d831f9425aa7865eeccf84334e3cf382",
+    "references": [
+      "https://nfc-forum.org/learn/what-nfc-does",
+      "https://www.emvco.com/emv-technologies/emv-contactless-chip/",
+      "https://www.emvco.com/knowledge-hub/emvco-announces-communication-enhancement-of-emv-contactless-payment-devices/",
+      "https://nfc-forum.org/learn/nfc-technology/",
+      "https://www.st.com/resource/en/technical_note/dm00190233-st25-nfc-guide-stmicroelectronics.pdf"
+    ],
+    "passages": [
+      {
+        "sha256": "bfe4e49f6f87e9f45b3abed07daa5a2b8e76fc00055b0a255a87f31fceb622dd",
+        "sources": [
+          "https://nfc-forum.org/learn/what-nfc-does",
+          "https://www.emvco.com/emv-technologies/emv-contactless-chip/"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://nfc-forum.org/learn/what-nfc-does",
+        "https://www.emvco.com/emv-technologies/emv-contactless-chip/"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://nfc-forum.org/learn/what-nfc-does",
+        "https://www.emvco.com/emv-technologies/emv-contactless-chip/",
+        "https://www.emvco.com/knowledge-hub/emvco-announces-communication-enhancement-of-emv-contactless-payment-devices/",
+        "https://nfc-forum.org/learn/nfc-technology/",
+        "https://www.st.com/resource/en/technical_note/dm00190233-st25-nfc-guide-stmicroelectronics.pdf"
+      ]
+    }
+  },
+  "ar/writing/how-many-coffees-to-break-even.html": {
+    "prose_sha256": "3b4ef1a0a137010668156599189330502d7ad6356c621f04ff4257e661a17518",
+    "references": [
+      "https://legacy.sba.gov/business-guide/plan-your-business/calculate-your-startup-costs/break-even-point",
+      "https://extension.missouri.edu/publications/g648"
+    ],
+    "passages": [
+      {
+        "sha256": "3f5c72b29ad8ac1e173734546c6d6fa31784e72fc4b4b703df9d7a38315c1970",
+        "sources": [
+          "https://legacy.sba.gov/business-guide/plan-your-business/calculate-your-startup-costs/break-even-point",
+          "https://extension.missouri.edu/publications/g648"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://legacy.sba.gov/business-guide/plan-your-business/calculate-your-startup-costs/break-even-point",
+        "https://extension.missouri.edu/publications/g648"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://legacy.sba.gov/business-guide/plan-your-business/calculate-your-startup-costs/break-even-point",
+        "https://extension.missouri.edu/publications/g648"
+      ]
+    }
+  },
+  "ar/writing/how-photo-text-recognition-works.html": {
+    "prose_sha256": "664e246d7343caa49e3a104b9091fe84cd787a32604ed551950d7fd764970c3e",
+    "references": [
+      "https://developers.google.com/ml-kit/vision/text-recognition/v2",
+      "https://developers.google.com/ml-kit/vision/text-recognition/v2/android",
+      "https://support.apple.com/en-ie/guide/iphone/iph37fdd714b/ios",
+      "https://support.apple.com/en-us/120004",
+      "https://www.apple.com/newsroom/2021/09/ios-15-is-available-today/",
+      "https://developers.google.com/ml-kit/guides",
+      "https://learn.microsoft.com/en-us/azure/cognitive-services/Computer-vision/how-to/call-read-api"
+    ],
+    "passages": [
+      {
+        "sha256": "8f6fdef0e5143753d736a1f8af0557f3ba739b5a7669e91878980f21ad247765",
+        "sources": [
+          "https://developers.google.com/ml-kit/vision/text-recognition/v2",
+          "https://developers.google.com/ml-kit/vision/text-recognition/v2/android",
+          "https://support.apple.com/en-ie/guide/iphone/iph37fdd714b/ios"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://developers.google.com/ml-kit/vision/text-recognition/v2",
+        "https://developers.google.com/ml-kit/vision/text-recognition/v2/android",
+        "https://support.apple.com/en-ie/guide/iphone/iph37fdd714b/ios"
+      ],
+      "modified": "2026-12-15T02:45:45+03:30",
+      "article_citations": [
+        "https://developers.google.com/ml-kit/vision/text-recognition/v2",
+        "https://developers.google.com/ml-kit/vision/text-recognition/v2/android",
+        "https://support.apple.com/en-ie/guide/iphone/iph37fdd714b/ios",
+        "https://support.apple.com/en-us/120004",
+        "https://www.apple.com/newsroom/2021/09/ios-15-is-available-today/",
+        "https://developers.google.com/ml-kit/guides",
+        "https://learn.microsoft.com/en-us/azure/cognitive-services/Computer-vision/how-to/call-read-api"
+      ]
+    }
+  },
+  "ar/writing/how-satellite-messaging-works.html": {
+    "prose_sha256": "7dc605126a1f8bb3f1e333f143dcb43dcd26bbdcc28127dd9c47bd6d2d780e54",
+    "references": [
+      "https://support.apple.com/en-us/120930",
+      "https://www.globalstar.com/en-us/about/our-technology",
+      "https://starlink.com/public-files/DIRECT_TO_CELL_FIRST_TEXT_UPDATE.pdf",
+      "https://www.t-mobile.com/coverage/satellite-phone-service"
+    ],
+    "passages": [
+      {
+        "sha256": "31c586e6db36a123ca6dffe067ba85b22ee3dec8eec1d6b5eebf947f71976caf",
+        "sources": [
+          "https://support.apple.com/en-us/120930",
+          "https://www.globalstar.com/en-us/about/our-technology"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://support.apple.com/en-us/120930",
+        "https://www.globalstar.com/en-us/about/our-technology"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://support.apple.com/en-us/120930",
+        "https://www.globalstar.com/en-us/about/our-technology",
+        "https://starlink.com/public-files/DIRECT_TO_CELL_FIRST_TEXT_UPDATE.pdf",
+        "https://www.t-mobile.com/coverage/satellite-phone-service"
+      ]
+    }
+  },
+  "ar/writing/how-zip-files-work.html": {
+    "prose_sha256": "6704fad0fa0c69b34b41fceb24e2b9700b83c75ce57109adb7f45fa3e0f1ad0f",
+    "references": [
+      "https://pkware.cachefly.net/webdocs/casestudies/APPNOTE.TXT",
+      "https://www.rfc-editor.org/rfc/rfc1951"
+    ],
+    "passages": [
+      {
+        "sha256": "36912f9a1a9e499f7478bff655a90299a29e545e835dc739506d0d8021e95f50",
+        "sources": [
+          "https://pkware.cachefly.net/webdocs/casestudies/APPNOTE.TXT",
+          "https://www.rfc-editor.org/rfc/rfc1951"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://pkware.cachefly.net/webdocs/casestudies/APPNOTE.TXT",
+        "https://www.rfc-editor.org/rfc/rfc1951"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://pkware.cachefly.net/webdocs/casestudies/APPNOTE.TXT",
+        "https://www.rfc-editor.org/rfc/rfc1951"
+      ]
+    }
+  },
+  "ar/writing/iphone-duo-price-per-day.html": {
+    "prose_sha256": "fd4d8e162227e35fc527e458c1383f410bfe4baa4167351fb6a694ecc62e0413",
+    "references": [
+      "https://www.apple.com/newsroom/2026/09/apple-unveils-iphone-duo/",
+      "https://www.apple.com/newsroom/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/",
+      "https://support.apple.com/iphone/repair?services=service",
+      "https://support.apple.com/en-us/104950"
+    ],
+    "passages": [
+      {
+        "sha256": "2148c82f14a731436556db03c7c43cd00624f592b71be4e0949d36083d4ed8c6",
+        "sources": [
+          "https://www.apple.com/newsroom/2026/09/apple-unveils-iphone-duo/",
+          "https://www.apple.com/newsroom/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://www.apple.com/newsroom/2026/09/apple-unveils-iphone-duo/",
+        "https://www.apple.com/newsroom/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/"
+      ],
+      "modified": "2026-12-15T02:45:45+03:30",
+      "article_citations": [
+        "https://www.apple.com/newsroom/2026/09/apple-unveils-iphone-duo/",
+        "https://www.apple.com/newsroom/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/",
+        "https://support.apple.com/iphone/repair?services=service",
+        "https://support.apple.com/en-us/104950"
+      ]
+    }
+  },
+  "ar/writing/small-ai-models-task-routing-explained.html": {
+    "prose_sha256": "e5518440d99852103bbe0bb8517dad0f6867e73bfa893803ce2f29944a0a4e18",
+    "references": [
+      "https://www.anthropic.com/claude-haiku-5-5",
+      "https://platform.claude.com/docs/en/test-and-evaluate/develop-tests",
+      "https://platform.claude.com/docs/en/about-claude/pricing",
+      "https://www.anthropic.com/claude/haiku"
+    ],
+    "passages": [
+      {
+        "sha256": "935a4ddb0c3531d497532e1adc6bb81a34c4bcb6d92dbc9ff29d2872d14f0589",
+        "sources": [
+          "https://platform.claude.com/docs/en/test-and-evaluate/develop-tests",
+          "https://platform.claude.com/docs/en/about-claude/pricing"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://platform.claude.com/docs/en/test-and-evaluate/develop-tests",
+        "https://platform.claude.com/docs/en/about-claude/pricing"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://www.anthropic.com/claude-haiku-5-5",
+        "https://platform.claude.com/docs/en/test-and-evaluate/develop-tests",
+        "https://platform.claude.com/docs/en/about-claude/pricing",
+        "https://www.anthropic.com/claude/haiku"
+      ]
+    }
+  },
+  "ar/writing/tesla-roadster-flight-claim.html": {
+    "prose_sha256": "9f5dee21a388d999626c2cafdc92a9b7e6995d4a27c19e7618173825d221a3a8",
+    "references": [
+      "https://www.tesla.com/roadster",
+      "https://www.nasa.gov/wp-content/uploads/2023/05/4.-soa-in-space-propulsion-chapter-2022.pdf"
+    ],
+    "passages": [
+      {
+        "sha256": "dbd8a7553f5436e61902c7b3375ec42190fd472aabaf8956493a5931243df528",
+        "sources": [
+          "https://www.tesla.com/roadster"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://www.tesla.com/roadster"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://www.tesla.com/roadster",
+        "https://www.nasa.gov/wp-content/uploads/2023/05/4.-soa-in-space-propulsion-chapter-2022.pdf"
+      ]
+    }
+  },
+  "ar/writing/verify-ai-image-claims.html": {
+    "prose_sha256": "8fd2ebad568ff2b9b6c5c4d707433d398e00c339dfb087ef427d393586cc30ae",
+    "references": [
+      "https://openai.com/index/advancing-content-provenance/",
+      "https://support.google.com/websearch/answer/1325808"
+    ],
+    "passages": [
+      {
+        "sha256": "b817362574e0739da9476b605d3b061e46a1379b85b316b86801cea98375d01f",
+        "sources": [
+          "https://openai.com/index/advancing-content-provenance/",
+          "https://support.google.com/websearch/answer/1325808"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://openai.com/index/advancing-content-provenance/",
+        "https://support.google.com/websearch/answer/1325808"
+      ],
+      "modified": "2026-12-15T02:45:45+03:30",
+      "article_citations": [
+        "https://openai.com/index/advancing-content-provenance/",
+        "https://support.google.com/websearch/answer/1325808"
+      ]
+    }
+  },
+  "ar/writing/what-accept-cookies-means.html": {
+    "prose_sha256": "3c6550b1f9578f23ef340c13fe880dd74ff3d92bce459d8c7014aca4b6d54c96",
+    "references": [
+      "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies",
+      "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/cookies-and-similar-technologies/",
+      "https://europa.eu/youreurope/business/growing/digitalising/online-privacy/index_en.htm"
+    ],
+    "passages": [
+      {
+        "sha256": "2b142070ff8cbc9ca9dba8d37e6a83e8775b8adce2b3c70ab7e06e356844f48e",
+        "sources": [
+          "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies",
+          "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/cookies-and-similar-technologies/",
+          "https://europa.eu/youreurope/business/growing/digitalising/online-privacy/index_en.htm"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies",
+        "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/cookies-and-similar-technologies/",
+        "https://europa.eu/youreurope/business/growing/digitalising/online-privacy/index_en.htm"
+      ],
+      "modified": "2026-12-15T02:45:45+03:30",
+      "article_citations": [
+        "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies",
+        "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/cookies-and-similar-technologies/",
+        "https://europa.eu/youreurope/business/growing/digitalising/online-privacy/index_en.htm"
+      ]
+    }
+  },
+  "ar/writing/why-ai-loses-earlier-chat-context.html": {
+    "prose_sha256": "0712773918183c3b0570e646188975fd6ac1c346d19dfa5b2ccab42a0421d94d",
+    "references": [
+      "https://platform.claude.com/docs/en/build-with-claude/context-windows",
+      "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+      "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context",
+      "https://www.ibm.com/think/topics/ai-inference"
+    ],
+    "passages": [
+      {
+        "sha256": "c7143dfaca46c662dcf1e5847a2ead3fb98edfeaf20cf52e42c70fb0c16027d3",
+        "sources": [
+          "https://platform.claude.com/docs/en/build-with-claude/context-windows",
+          "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://platform.claude.com/docs/en/build-with-claude/context-windows",
+        "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://platform.claude.com/docs/en/build-with-claude/context-windows",
+        "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+        "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context",
+        "https://www.ibm.com/think/topics/ai-inference"
+      ]
+    }
+  },
+  "ar/writing/why-ai-sounds-confident.html": {
+    "prose_sha256": "4c5df72e0f41908f1b77f25ca054e6798fcc5c16f09ebcffa8b0463c376d8a85",
+    "references": [
+      "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "https://arxiv.org/abs/2509.04664",
+      "https://arxiv.org/abs/2304.09848"
+    ],
+    "passages": [
+      {
+        "sha256": "62020274fab8e5c640c424a393a0f620d09a73329789a865dba19867c4355c16",
+        "sources": [
+          "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+          "https://arxiv.org/abs/2509.04664"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+        "https://arxiv.org/abs/2509.04664"
+      ],
+      "modified": "2026-12-15T02:45:45+03:30",
+      "article_citations": [
+        "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+        "https://arxiv.org/abs/2509.04664",
+        "https://arxiv.org/abs/2304.09848"
+      ]
+    }
+  },
+  "ar/writing/why-full-storage-slows-computer.html": {
+    "prose_sha256": "61ec4b250aff6cd30791da3d3eb0ce8d003708958e27b11a80e82cbcb560e70e",
+    "references": [
+      "https://support.apple.com/guide/mac-help/if-your-mac-runs-slowly-mchlp1731/mac",
+      "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/free-up-drive-space-in-windows",
+      "https://support.microsoft.com/en-gb/windows/deployment/updates-lifecycle/free-up-space-for-windows-updates",
+      "https://support.apple.com/guide/activity-monitor/view-memory-usage-actmntr1004/mac",
+      "https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/introduction-to-the-page-file",
+      "https://www.kingston.com/en/blog/servers-and-data-centers/garbage-collection",
+      "https://www.kingston.com/en/ssd/ssd-faq"
+    ],
+    "passages": [
+      {
+        "sha256": "52a066b184fbc77773e287976841b9f0174e639fdba7429a787fbb0dadc00d11",
+        "sources": [
+          "https://support.apple.com/guide/mac-help/if-your-mac-runs-slowly-mchlp1731/mac",
+          "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/free-up-drive-space-in-windows",
+          "https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/introduction-to-the-page-file",
+          "https://www.kingston.com/en/blog/servers-and-data-centers/garbage-collection"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://support.apple.com/guide/mac-help/if-your-mac-runs-slowly-mchlp1731/mac",
+        "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/free-up-drive-space-in-windows",
+        "https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/introduction-to-the-page-file",
+        "https://www.kingston.com/en/blog/servers-and-data-centers/garbage-collection"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://support.apple.com/guide/mac-help/if-your-mac-runs-slowly-mchlp1731/mac",
+        "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/free-up-drive-space-in-windows",
+        "https://support.microsoft.com/en-gb/windows/deployment/updates-lifecycle/free-up-space-for-windows-updates",
+        "https://support.apple.com/guide/activity-monitor/view-memory-usage-actmntr1004/mac",
+        "https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/introduction-to-the-page-file",
+        "https://www.kingston.com/en/blog/servers-and-data-centers/garbage-collection",
+        "https://www.kingston.com/en/ssd/ssd-faq"
+      ]
+    }
+  },
+  "ar/writing/why-usb-c-cables-differ.html": {
+    "prose_sha256": "65222a04a9415718815682e15d82c7201c203638c6101de2ba19569d239ae23e",
+    "references": [
+      "https://usb.org/cable_connector",
+      "https://www.usb.org/usb-charger-pd",
+      "https://www.usb.org/sites/default/files/usb_type-c_language_product_and_packaging_guidelines_20230320.pdf",
+      "https://www.usb.org/cable_connector",
+      "https://www.ti.com/lit/wp/slly021/slly021.pdf"
+    ],
+    "passages": [
+      {
+        "sha256": "1cbf416b28b827c888453cc084d3e26c7353575a16dfebe9cac161485eaeba61",
+        "sources": [
+          "https://usb.org/cable_connector",
+          "https://www.usb.org/usb-charger-pd",
+          "https://www.usb.org/sites/default/files/usb_type-c_language_product_and_packaging_guidelines_20230320.pdf"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://usb.org/cable_connector",
+        "https://www.usb.org/usb-charger-pd",
+        "https://www.usb.org/sites/default/files/usb_type-c_language_product_and_packaging_guidelines_20230320.pdf"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://usb.org/cable_connector",
+        "https://www.usb.org/usb-charger-pd",
+        "https://www.usb.org/sites/default/files/usb_type-c_language_product_and_packaging_guidelines_20230320.pdf",
+        "https://www.usb.org/cable_connector",
+        "https://www.ti.com/lit/wp/slly021/slly021.pdf"
+      ]
+    }
+  },
+  "ar/writing/why-wifi-is-slow-with-full-bars.html": {
+    "prose_sha256": "7174b6d3361a9325cdb30e7b69cb7f031f2edf55d56f9ca4516ad9bccc32f90e",
+    "references": [
+      "https://support.google.com/googlehome/answer/6246489",
+      "https://support.google.com/googlehome/answer/6246634?hl=en",
+      "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/wi-fi-and-your-home-layout",
+      "https://www.cisco.com/c/en/us/support/docs/wireless/wireless-lan-controller-software/220877-troubleshoot-wireless-speed-issues.html"
+    ],
+    "passages": [
+      {
+        "sha256": "f188fe7f4c53908ad70fc024ef74f8ac1bd2ccf23b91a6bd9dd851a3266fcb80",
+        "sources": [
+          "https://support.google.com/googlehome/answer/6246489",
+          "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/wi-fi-and-your-home-layout",
+          "https://www.cisco.com/c/en/us/support/docs/wireless/wireless-lan-controller-software/220877-troubleshoot-wireless-speed-issues.html"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://support.google.com/googlehome/answer/6246489",
+        "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/wi-fi-and-your-home-layout",
+        "https://www.cisco.com/c/en/us/support/docs/wireless/wireless-lan-controller-software/220877-troubleshoot-wireless-speed-issues.html"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://support.google.com/googlehome/answer/6246489",
+        "https://support.google.com/googlehome/answer/6246634?hl=en",
+        "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/wi-fi-and-your-home-layout",
+        "https://www.cisco.com/c/en/us/support/docs/wireless/wireless-lan-controller-software/220877-troubleshoot-wireless-speed-issues.html"
+      ]
+    }
+  },
+  "fa/writing/ai-agent-permissions-ability-authority.html": {
+    "prose_sha256": "56814ff49a104896bc4ea9db09eeb5781ac9e6bbe2342d18319c43db5e4a37fb",
+    "references": [
+      "https://www.anthropic.com/engineering/how-we-contain-claude",
+      "https://newsroom.workday.com/2026-10-13-Workday-and-Anthropic-Announce-New-Partnership-to-Connect-Reasoning-to-the-Rules-That-Run-the-Business,-Wherever-People-Choose-to-Work"
+    ],
+    "passages": [
+      {
+        "sha256": "561733677307fc87a1c7e2fb3a56e3c5a804e7fc799fd68f6a637540f226e689",
+        "sources": [
+          "https://www.anthropic.com/engineering/how-we-contain-claude",
+          "https://newsroom.workday.com/2026-10-13-Workday-and-Anthropic-Announce-New-Partnership-to-Connect-Reasoning-to-the-Rules-That-Run-the-Business,-Wherever-People-Choose-to-Work"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://www.anthropic.com/engineering/how-we-contain-claude",
+        "https://newsroom.workday.com/2026-10-13-Workday-and-Anthropic-Announce-New-Partnership-to-Connect-Reasoning-to-the-Rules-That-Run-the-Business,-Wherever-People-Choose-to-Work"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://www.anthropic.com/engineering/how-we-contain-claude",
+        "https://newsroom.workday.com/2026-10-13-Workday-and-Anthropic-Announce-New-Partnership-to-Connect-Reasoning-to-the-Rules-That-Run-the-Business,-Wherever-People-Choose-to-Work"
+      ]
+    }
+  },
+  "fa/writing/ai-cost-per-verified-result.html": {
+    "prose_sha256": "c91e74cdafa86ffab833477bbfb7946cfe725983b59f6d9cd061141c88204fc4",
+    "references": [
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/v0.1.0"
+    ],
+    "passages": [
+      {
+        "sha256": "edd280d9a1b1e9bdbed5966a6947e24256bcbbf5c72bf2e803068926fbbf9044",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/v0.1.0"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://github.com/ahmadreza-smdi/ai-workflow-cost",
+        "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/v0.1.0"
+      ],
+      "modified": "2026-12-15T02:44:12+03:30",
+      "article_citations": [
+        "https://github.com/ahmadreza-smdi/ai-workflow-cost",
+        "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/v0.1.0"
+      ]
+    }
+  },
+  "fa/writing/ai-document-review-claim-evidence-checklist.html": {
+    "prose_sha256": "e8e8746826a579d606da570e54dc6e15322b52e0e3bb4d02d1471bf6d1f28879",
+    "references": [
+      "https://research.google/blog/analyzing-technical-documents-with-deep-review/"
+    ],
+    "passages": [
+      {
+        "sha256": "856a121dcae8b20311f3957d73ab2673172a695bcaaf6576bfae9c5be882afef",
+        "sources": [
+          "https://research.google/blog/analyzing-technical-documents-with-deep-review/"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://research.google/blog/analyzing-technical-documents-with-deep-review/"
+      ],
+      "modified": "2026-12-15T02:44:12+03:30",
+      "article_citations": [
+        "https://research.google/blog/analyzing-technical-documents-with-deep-review/"
+      ]
+    }
+  },
+  "fa/writing/ai-home-value-estimates.html": {
+    "prose_sha256": "ae86cccb41bc585b360816e60502bebf9aed62ca88413cffdfff0e6be89687a8",
+    "references": [
+      "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
+      "https://www.zillow.com/zestimate/",
+      "https://www.urban.org/sites/default/files/2025-10/Final_AVMs_Perpetuate_Long-Standing_Racial_Disparities_in_Home_Values_0.pdf"
+    ],
+    "passages": [
+      {
+        "sha256": "3b436299809eb054f4ea37b47344dcf1435cbcb6d6fdefa0bee0eae4cd5f646c",
+        "sources": [
+          "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
+          "https://www.zillow.com/zestimate/"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
+        "https://www.zillow.com/zestimate/"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
+        "https://www.zillow.com/zestimate/",
+        "https://www.urban.org/sites/default/files/2025-10/Final_AVMs_Perpetuate_Long-Standing_Racial_Disparities_in_Home_Values_0.pdf"
+      ]
+    }
+  },
+  "fa/writing/ai-human-review-real-estate.html": {
+    "prose_sha256": "2a10ab3c2b61c0da75640252dde4fa6c0952eccfaada2a882764ef706b08ed77",
+    "references": [
+      "https://www.nist.gov/itl/ai-risk-management-framework",
+      "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "https://www.microsoft.com/en-us/research/project/guidelines-for-human-ai-interaction/",
+      "https://www.nar.realtor/newsroom/realtors-adopt-technology-to-save-time-and-improve-the-client-experience-nar-report-finds"
+    ],
+    "passages": [
+      {
+        "sha256": "2541be7abfcef0c902378f48b35dfae164c6864b3768d6905369139932051e16",
+        "sources": [
+          "https://www.nist.gov/itl/ai-risk-management-framework",
+          "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://www.nist.gov/itl/ai-risk-management-framework",
+        "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://www.nist.gov/itl/ai-risk-management-framework",
+        "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+        "https://www.microsoft.com/en-us/research/project/guidelines-for-human-ai-interaction/",
+        "https://www.nar.realtor/newsroom/realtors-adopt-technology-to-save-time-and-improve-the-client-experience-nar-report-finds"
+      ]
+    }
+  },
+  "fa/writing/ai-inference-memory-movement-explained.html": {
+    "prose_sha256": "99c5c0e6e01358c330e0e3fed2ca554dbb456f991c1c36d6d3dbba247a0ef99a",
+    "references": [
+      "https://blogs.microsoft.com/blog/2026/10/12/microsoft-to-expand-azure-maia-system-to-multi-gigawatt-deployments/",
+      "https://www.ibm.com/think/topics/ai-inference"
+    ],
+    "passages": [
+      {
+        "sha256": "8245adf7a9438d2fd46781dade6941c8d872ed40707b760d048c582e992f0ee6",
+        "sources": [
+          "https://blogs.microsoft.com/blog/2026/10/12/microsoft-to-expand-azure-maia-system-to-multi-gigawatt-deployments/",
+          "https://www.ibm.com/think/topics/ai-inference"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://blogs.microsoft.com/blog/2026/10/12/microsoft-to-expand-azure-maia-system-to-multi-gigawatt-deployments/",
+        "https://www.ibm.com/think/topics/ai-inference"
+      ],
+      "modified": "2026-12-15T02:44:12+03:30",
+      "article_citations": [
+        "https://blogs.microsoft.com/blog/2026/10/12/microsoft-to-expand-azure-maia-system-to-multi-gigawatt-deployments/",
+        "https://www.ibm.com/think/topics/ai-inference"
+      ]
+    }
+  },
+  "fa/writing/ai-rental-yield-cash-flow.html": {
+    "prose_sha256": "71961c8347f0669c44eee5d3f422e0cf707351ba2a0a0f8110db469109ae39e0",
+    "references": [
+      "https://www.zillow.com/rentals-network/rental-property-calculator/",
+      "https://www.zillow.help/article/what-is-a-rent-zestimate-zd203340274",
+      "https://www.consumerfinance.gov/ask-cfpb/how-does-paying-down-a-mortgage-work-en-1943/",
+      "https://www.consumerfinance.gov/ask-cfpb/on-a-mortgage-whats-the-difference-between-my-principal-and-interest-payment-and-my-total-monthly-payment-en-1941/"
+    ],
+    "passages": [
+      {
+        "sha256": "318f21c81cd90c4258666424c4061565c6a11c49acce255eb01cca2905ec4558",
+        "sources": [
+          "https://www.zillow.com/rentals-network/rental-property-calculator/",
+          "https://www.consumerfinance.gov/ask-cfpb/how-does-paying-down-a-mortgage-work-en-1943/",
+          "https://www.consumerfinance.gov/ask-cfpb/on-a-mortgage-whats-the-difference-between-my-principal-and-interest-payment-and-my-total-monthly-payment-en-1941/"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://www.zillow.com/rentals-network/rental-property-calculator/",
+        "https://www.consumerfinance.gov/ask-cfpb/how-does-paying-down-a-mortgage-work-en-1943/",
+        "https://www.consumerfinance.gov/ask-cfpb/on-a-mortgage-whats-the-difference-between-my-principal-and-interest-payment-and-my-total-monthly-payment-en-1941/"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://www.zillow.com/rentals-network/rental-property-calculator/",
+        "https://www.zillow.help/article/what-is-a-rent-zestimate-zd203340274",
+        "https://www.consumerfinance.gov/ask-cfpb/how-does-paying-down-a-mortgage-work-en-1943/",
+        "https://www.consumerfinance.gov/ask-cfpb/on-a-mortgage-whats-the-difference-between-my-principal-and-interest-payment-and-my-total-monthly-payment-en-1941/"
+      ]
+    }
+  },
+  "fa/writing/avm-vs-appraisal.html": {
+    "prose_sha256": "0c38a0f9e2b33b2463bad34b5a672aeb225b86e740fed976acd4020faa855530",
+    "references": [
+      "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
+      "https://www.zillow.com/zestimate/",
+      "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/valuation-standards/automated-valuation-models"
+    ],
+    "passages": [
+      {
+        "sha256": "abcc6ad6aca1bc18f519683521c21cc31d319010b196702d797e250460047e97",
+        "sources": [
+          "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
+          "https://www.zillow.com/zestimate/",
+          "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/valuation-standards/automated-valuation-models"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
+        "https://www.zillow.com/zestimate/",
+        "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/valuation-standards/automated-valuation-models"
+      ],
+      "modified": "2026-12-15T02:44:12+03:30",
+      "article_citations": [
+        "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
+        "https://www.zillow.com/zestimate/",
+        "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/valuation-standards/automated-valuation-models"
+      ]
+    }
+  },
+  "fa/writing/building-laser-scans-point-clouds-explained.html": {
+    "prose_sha256": "2d30fbd289ee852e9b93afa529732c7d4c4d9d51531940edbfa1d8c8ee453ec0",
+    "references": [
+      "https://www.rcon2026.com/",
+      "https://www.usgs.gov/ngp-standards-and-specifications/lidar-base-specification-glossary",
+      "https://leica-geosystems.com/en/products/laser-scanners/software/leica-cyclone/leica-cyclone-register"
+    ],
+    "passages": [
+      {
+        "sha256": "093c2b13261d65c966d4f9a8ea61835c673f61138f8b9c5fc9ed87b509b21d49",
+        "sources": [
+          "https://www.usgs.gov/ngp-standards-and-specifications/lidar-base-specification-glossary",
+          "https://leica-geosystems.com/en/products/laser-scanners/software/leica-cyclone/leica-cyclone-register"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://www.usgs.gov/ngp-standards-and-specifications/lidar-base-specification-glossary",
+        "https://leica-geosystems.com/en/products/laser-scanners/software/leica-cyclone/leica-cyclone-register"
+      ],
+      "modified": "2026-12-15T02:44:12+03:30",
+      "article_citations": [
+        "https://www.rcon2026.com/",
+        "https://www.usgs.gov/ngp-standards-and-specifications/lidar-base-specification-glossary",
+        "https://leica-geosystems.com/en/products/laser-scanners/software/leica-cyclone/leica-cyclone-register"
+      ]
+    }
+  },
+  "fa/writing/chatgpt-intelligent-ui-explained.html": {
+    "prose_sha256": "84ef7caa288b84e95df0c5686cddc5a6b2f527ac736337da29e05f4e308b8ccd",
+    "references": [
+      "https://openai.com/index/gpt-6-for-everyone/"
+    ],
+    "passages": [
+      {
+        "sha256": "ee5c55a00b47c868b5438c5287f197b5c2407e9fc3c507ce884ff5674cced4d6",
+        "sources": [
+          "https://openai.com/index/gpt-6-for-everyone/"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://openai.com/index/gpt-6-for-everyone/"
+      ],
+      "modified": "2026-12-15T02:44:12+03:30",
+      "article_citations": [
+        "https://openai.com/index/gpt-6-for-everyone/"
+      ]
+    }
+  },
+  "fa/writing/connected-ai-apps.html": {
+    "prose_sha256": "befe2cfdd2471adbb2b9191f30a8a31a8b3c1265ff2f758351cada72fe7e669c",
+    "references": [
+      "https://blog.google/innovation-and-ai/products/gemini-app/new-connected-apps-gemini/",
+      "https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt"
+    ],
+    "passages": [
+      {
+        "sha256": "e391a1d6e5c4ba90301a969e927c0900764b127a1582a868efb5753e5fd62172",
+        "sources": [
+          "https://blog.google/innovation-and-ai/products/gemini-app/new-connected-apps-gemini/",
+          "https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://blog.google/innovation-and-ai/products/gemini-app/new-connected-apps-gemini/",
+        "https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://blog.google/innovation-and-ai/products/gemini-app/new-connected-apps-gemini/",
+        "https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt"
+      ]
+    }
+  },
+  "fa/writing/dubai-property-buying-costs.html": {
+    "prose_sha256": "5c281c952da1d13cb725e25bfda66fb3c794d1d1dd459bedec0dcf1ee8715e8c",
+    "references": [
+      "https://dubailand.gov.ae/en/eservices/property-sale-registration",
+      "https://dubailand.gov.ae/en/eservices/request-for-mortgage-registration/"
+    ],
+    "passages": [
+      {
+        "sha256": "adb6754d4e86ca3dad5c39ca1f518646c12818f7a59544862cc3cb336efcfaa3",
+        "sources": [
+          "https://dubailand.gov.ae/en/eservices/property-sale-registration",
+          "https://dubailand.gov.ae/en/eservices/request-for-mortgage-registration/",
+          "https://tax.gov.ae/en/faq.aspx?keyword=How+will+real+estate+be+treated%3F"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://dubailand.gov.ae/en/eservices/property-sale-registration",
+        "https://dubailand.gov.ae/en/eservices/request-for-mortgage-registration/",
+        "https://tax.gov.ae/en/faq.aspx?keyword=How+will+real+estate+be+treated%3F"
+      ],
+      "modified": "2026-12-15T02:44:12+03:30",
+      "article_citations": [
+        "https://dubailand.gov.ae/en/eservices/property-sale-registration",
+        "https://dubailand.gov.ae/en/eservices/request-for-mortgage-registration/",
+        "https://tax.gov.ae/en/faq.aspx?keyword=How+will+real+estate+be+treated%3F"
+      ]
+    }
+  },
+  "fa/writing/dubai-property-tokenisation-explained.html": {
+    "prose_sha256": "e9afa4eb60afff0250a6bbd69916e3d787cdc58e5b48bdc3180cff76561789d1",
+    "references": [
+      "https://prypco.com/mint/liquidity-report",
+      "https://help.prypco.com/mint/en/articles/13396281-what-is-a-property-token-and-how-does-it-work",
+      "https://prypco.com/mint/risk-warnings",
+      "https://prypco.com/mint/terms-and-conditions",
+      "https://dubailand.gov.ae/en/news-media/dubai-land-department-launches-phase-ii-of-the-real-estate-tokenisation-project-enabling-resale-in-the-secondary-market-from-20-february/",
+      "https://www.vara.ae/en/regulations/regulatory-notices/vara-consumer-and-marketplace-alert-update-on-the-real-estate-tokenisation-pilot/"
+    ],
+    "passages": [
+      {
+        "sha256": "621bb1ae64ac8aaa41bcbadb2be39149b8c9adf567b74ace5ee6e5dc0c612258",
+        "sources": [
+          "https://help.prypco.com/mint/en/articles/13396281-what-is-a-property-token-and-how-does-it-work",
+          "https://prypco.com/mint/risk-warnings",
+          "https://dubailand.gov.ae/en/news-media/dubai-land-department-launches-phase-ii-of-the-real-estate-tokenisation-project-enabling-resale-in-the-secondary-market-from-20-february/"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://help.prypco.com/mint/en/articles/13396281-what-is-a-property-token-and-how-does-it-work",
+        "https://prypco.com/mint/risk-warnings",
+        "https://dubailand.gov.ae/en/news-media/dubai-land-department-launches-phase-ii-of-the-real-estate-tokenisation-project-enabling-resale-in-the-secondary-market-from-20-february/"
+      ],
+      "modified": "2026-12-15T02:44:12+03:30",
+      "article_citations": [
+        "https://prypco.com/mint/liquidity-report",
+        "https://help.prypco.com/mint/en/articles/13396281-what-is-a-property-token-and-how-does-it-work",
+        "https://prypco.com/mint/risk-warnings",
+        "https://prypco.com/mint/terms-and-conditions",
+        "https://dubailand.gov.ae/en/news-media/dubai-land-department-launches-phase-ii-of-the-real-estate-tokenisation-project-enabling-resale-in-the-secondary-market-from-20-february/",
+        "https://www.vara.ae/en/regulations/regulatory-notices/vara-consumer-and-marketplace-alert-update-on-the-real-estate-tokenisation-pilot/"
+      ]
+    }
+  },
+  "fa/writing/foldable-two-batteries.html": {
+    "prose_sha256": "ec4228122029b9e7968410b360666398b89d9874ba64b1074612d053b7c2e21b",
+    "references": [
+      "https://www.apple.com/newsroom/2026/09/apple-unveils-iphone-duo/",
+      "https://www.ti.com/product-category/battery-management-ics/battery-fuel-gauges/overview.html",
+      "https://www.ti.com/lit/SLUA364"
+    ],
+    "passages": [
+      {
+        "sha256": "a220fd013e6aaed2aeecfbf9a09f3b06e6d6f119cfe464ba027b3a8ba5eec938",
+        "sources": [
+          "https://www.apple.com/newsroom/2026/09/apple-unveils-iphone-duo/",
+          "https://www.ti.com/product-category/battery-management-ics/battery-fuel-gauges/overview.html",
+          "https://www.ti.com/lit/SLUA364"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://www.apple.com/newsroom/2026/09/apple-unveils-iphone-duo/",
+        "https://www.ti.com/product-category/battery-management-ics/battery-fuel-gauges/overview.html",
+        "https://www.ti.com/lit/SLUA364"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://www.apple.com/newsroom/2026/09/apple-unveils-iphone-duo/",
+        "https://www.ti.com/product-category/battery-management-ics/battery-fuel-gauges/overview.html",
+        "https://www.ti.com/lit/SLUA364"
+      ]
+    }
+  },
+  "fa/writing/heat-pump-moves-heat-explained.html": {
+    "prose_sha256": "b4d23f3838f8f83eab8ccc5c61d62cf8dfe4954d3fa7bd6366b1ca7541a9d36b",
+    "references": [
+      "https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works",
+      "https://www.energy.gov/heat-pumps",
+      "https://heatpumpingtechnologies.org/articles/heat-pump-work/"
+    ],
+    "passages": [
+      {
+        "sha256": "ff6ac7f4a6d2c3d45d8c795a28146ae52b8fc35344f56df46466a4be2bd12a22",
+        "sources": [
+          "https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works",
+          "https://www.energy.gov/heat-pumps"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works",
+        "https://www.energy.gov/heat-pumps"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works",
+        "https://www.energy.gov/heat-pumps",
+        "https://heatpumpingtechnologies.org/articles/heat-pump-work/"
+      ]
+    }
+  },
+  "fa/writing/how-many-coffees-to-break-even.html": {
+    "prose_sha256": "173ade3ba1e1e20afe70485937f571e2cbad61219092415a9ce50f692484022b",
+    "references": [
+      "https://legacy.sba.gov/business-guide/plan-your-business/calculate-your-startup-costs/break-even-point",
+      "https://extension.missouri.edu/publications/g648"
+    ],
+    "passages": [
+      {
+        "sha256": "ea891e010de684a5869c51ffd4c26c13bfd6ffc77aac35ffb783072e79e37abe",
+        "sources": [
+          "https://legacy.sba.gov/business-guide/plan-your-business/calculate-your-startup-costs/break-even-point",
+          "https://extension.missouri.edu/publications/g648"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://legacy.sba.gov/business-guide/plan-your-business/calculate-your-startup-costs/break-even-point",
+        "https://extension.missouri.edu/publications/g648"
+      ],
+      "modified": "2026-12-15T02:44:12+03:30",
+      "article_citations": [
+        "https://legacy.sba.gov/business-guide/plan-your-business/calculate-your-startup-costs/break-even-point",
+        "https://extension.missouri.edu/publications/g648"
+      ]
+    }
+  },
+  "fa/writing/how-photo-text-recognition-works.html": {
+    "prose_sha256": "94e0289cf22270109ccbfef7fa29ff6fd075ef11ae2e0f621456121fda3d68ae",
+    "references": [
+      "https://developers.google.com/ml-kit/vision/text-recognition/v2",
+      "https://developers.google.com/ml-kit/vision/text-recognition/v2/android",
+      "https://support.apple.com/en-ie/guide/iphone/iph37fdd714b/ios",
+      "https://support.apple.com/en-us/120004",
+      "https://www.apple.com/newsroom/2021/09/ios-15-is-available-today/",
+      "https://developers.google.com/ml-kit/guides",
+      "https://learn.microsoft.com/en-us/azure/cognitive-services/Computer-vision/how-to/call-read-api"
+    ],
+    "passages": [
+      {
+        "sha256": "0976441b816dfbf3b643147072cd2f025c9a121219c8b05b5da34aabe2d4eac5",
+        "sources": [
+          "https://developers.google.com/ml-kit/vision/text-recognition/v2",
+          "https://developers.google.com/ml-kit/vision/text-recognition/v2/android",
+          "https://support.apple.com/en-ie/guide/iphone/iph37fdd714b/ios"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://developers.google.com/ml-kit/vision/text-recognition/v2",
+        "https://developers.google.com/ml-kit/vision/text-recognition/v2/android",
+        "https://support.apple.com/en-ie/guide/iphone/iph37fdd714b/ios"
+      ],
+      "modified": "2026-12-15T02:44:12+03:30",
+      "article_citations": [
+        "https://developers.google.com/ml-kit/vision/text-recognition/v2",
+        "https://developers.google.com/ml-kit/vision/text-recognition/v2/android",
+        "https://support.apple.com/en-ie/guide/iphone/iph37fdd714b/ios",
+        "https://support.apple.com/en-us/120004",
+        "https://www.apple.com/newsroom/2021/09/ios-15-is-available-today/",
+        "https://developers.google.com/ml-kit/guides",
+        "https://learn.microsoft.com/en-us/azure/cognitive-services/Computer-vision/how-to/call-read-api"
+      ]
+    }
+  },
+  "fa/writing/how-satellite-messaging-works.html": {
+    "prose_sha256": "a8794bf446805e3a778d053da8e9b985aa8d4af3bb8c16238fc46db7f75762b8",
+    "references": [
+      "https://support.apple.com/en-us/120930",
+      "https://www.globalstar.com/en-us/about/our-technology",
+      "https://starlink.com/public-files/DIRECT_TO_CELL_FIRST_TEXT_UPDATE.pdf",
+      "https://www.t-mobile.com/coverage/satellite-phone-service"
+    ],
+    "passages": [
+      {
+        "sha256": "7679aae8755a37cab430d8ec58a7928a45f9b15fd909c63321b2db6e3f866b7c",
+        "sources": [
+          "https://support.apple.com/en-us/120930",
+          "https://www.globalstar.com/en-us/about/our-technology",
+          "https://starlink.com/public-files/DIRECT_TO_CELL_FIRST_TEXT_UPDATE.pdf",
+          "https://www.t-mobile.com/coverage/satellite-phone-service"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://support.apple.com/en-us/120930",
+        "https://www.globalstar.com/en-us/about/our-technology",
+        "https://starlink.com/public-files/DIRECT_TO_CELL_FIRST_TEXT_UPDATE.pdf",
+        "https://www.t-mobile.com/coverage/satellite-phone-service"
+      ],
+      "modified": "2026-12-15T02:44:12+03:30",
+      "article_citations": [
+        "https://support.apple.com/en-us/120930",
+        "https://www.globalstar.com/en-us/about/our-technology",
+        "https://starlink.com/public-files/DIRECT_TO_CELL_FIRST_TEXT_UPDATE.pdf",
+        "https://www.t-mobile.com/coverage/satellite-phone-service"
+      ]
+    }
+  },
+  "fa/writing/human-review-property-ai-checklist.html": {
+    "prose_sha256": "26be843c01049f0c1bc48addaaea5165a0a3c0dd7aaf72e26ee998b9c004280e",
+    "references": [
+      "https://www.nist.gov/itl/ai-risk-management-framework",
+      "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "https://www.microsoft.com/en-us/research/publication/guidelines-for-human-ai-interaction/"
+    ],
+    "passages": [
+      {
+        "sha256": "701e79ec09c793e45e5cca9d9220a5a03b42f6cf3fa86799d9fcf47264253ed2",
+        "sources": [
+          "https://www.nist.gov/itl/ai-risk-management-framework",
+          "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://www.nist.gov/itl/ai-risk-management-framework",
+        "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://www.nist.gov/itl/ai-risk-management-framework",
+        "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+        "https://www.microsoft.com/en-us/research/publication/guidelines-for-human-ai-interaction/"
+      ]
+    }
+  },
+  "fa/writing/incognito-private-browsing.html": {
+    "prose_sha256": "c77035fc1d2fbc5cf2fcfb0a8b14adceb3703f5e9c45973762c11073b866f216",
+    "references": [
+      "https://support.google.com/chrome/answer/95464?hl=en",
+      "https://www.cloudflare.com/learning/privacy/what-are-cookies/",
+      "https://www.cloudflare.com/learning/ssl/what-is-https/",
+      "https://support.mozilla.org/en-US/kb/private-browsing-use-firefox-without-history"
+    ],
+    "passages": [
+      {
+        "sha256": "44af7b77da7cbb811f30bec16ca15f2110bcd18061560370f71d82bfad58d648",
+        "sources": [
+          "https://support.google.com/chrome/answer/95464?hl=en"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://support.google.com/chrome/answer/95464?hl=en"
+      ],
+      "modified": "2026-12-15T02:44:12+03:30",
+      "article_citations": [
+        "https://support.google.com/chrome/answer/95464?hl=en",
+        "https://www.cloudflare.com/learning/privacy/what-are-cookies/",
+        "https://www.cloudflare.com/learning/ssl/what-is-https/",
+        "https://support.mozilla.org/en-US/kb/private-browsing-use-firefox-without-history"
+      ]
+    }
+  },
+  "fa/writing/iphone-duo-price-per-day.html": {
+    "prose_sha256": "23d176faddcea8445ffbb7b24f7807cf466777a3f6cc41ec7cfcf9adb00cfebf",
+    "references": [
+      "https://www.apple.com/newsroom/2026/09/apple-unveils-iphone-duo/",
+      "https://www.apple.com/newsroom/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/",
+      "https://support.apple.com/iphone/repair?services=service",
+      "https://support.apple.com/en-us/104950"
+    ],
+    "passages": [
+      {
+        "sha256": "861101995e420d68cff6f6cccd26cdeb0d02f7e0e8a06266866b932b4989beb5",
+        "sources": [
+          "https://www.apple.com/newsroom/2026/09/apple-unveils-iphone-duo/",
+          "https://www.apple.com/newsroom/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/"
+        ]
+      },
+      {
+        "sha256": "9a073b0d90c1a2f150fd2aeb4f64f09c8ef259fe6e89e7cba6461ab10e41241f",
+        "sources": [
+          "https://www.apple.com/newsroom/2026/09/apple-unveils-iphone-duo/",
+          "https://www.apple.com/newsroom/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://www.apple.com/newsroom/2026/09/apple-unveils-iphone-duo/",
+        "https://www.apple.com/newsroom/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://www.apple.com/newsroom/2026/09/apple-unveils-iphone-duo/",
+        "https://www.apple.com/newsroom/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/",
+        "https://support.apple.com/iphone/repair?services=service",
+        "https://support.apple.com/en-us/104950"
+      ]
+    }
+  },
+  "fa/writing/on-device-ai-scam-warnings-explained.html": {
+    "prose_sha256": "ca95373206c75e8a6557610f1f58a560b6a527710aa3b1a74c5b7bd1468a6a94",
+    "references": [
+      "https://deepmind.google/blog/on-device-ai-scam-detection-mddi/"
+    ],
+    "passages": [
+      {
+        "sha256": "b8c69f89c256de7c63a59f41cc39801a763629c9eda79aaf4d898fa3eefdf4ea",
+        "sources": [
+          "https://deepmind.google/blog/on-device-ai-scam-detection-mddi/"
+        ]
+      },
+      {
+        "sha256": "8f732a895710c4ca0ac42c75468441814602246782d41c3adf3a99612fedf1f3",
+        "sources": [
+          "https://deepmind.google/blog/on-device-ai-scam-detection-mddi/"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://deepmind.google/blog/on-device-ai-scam-detection-mddi/"
+      ],
+      "modified": "2026-12-15T02:44:12+03:30",
+      "article_citations": [
+        "https://deepmind.google/blog/on-device-ai-scam-detection-mddi/"
+      ]
+    }
+  },
+  "fa/writing/phone-location-across-street.html": {
+    "prose_sha256": "a4b71e208a067f0c63f65afca02a9f5ad83beec6f9babab5ffd2e0082237c9b3",
+    "references": [
+      "https://android-developers.googleblog.com/2020/12/improving-urban-gps-accuracy-for-your.html",
+      "https://support.apple.com/en-us/102515",
+      "https://support.google.com/maps/answer/2839911"
+    ],
+    "passages": [
+      {
+        "sha256": "cdecc5fa89870371068296d6013a33d794b9452da019eadd5f9b4c0ab28af36c",
+        "sources": [
+          "https://android-developers.googleblog.com/2020/12/improving-urban-gps-accuracy-for-your.html",
+          "https://support.apple.com/en-us/102515",
+          "https://support.google.com/maps/answer/2839911"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://android-developers.googleblog.com/2020/12/improving-urban-gps-accuracy-for-your.html",
+        "https://support.apple.com/en-us/102515",
+        "https://support.google.com/maps/answer/2839911"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://android-developers.googleblog.com/2020/12/improving-urban-gps-accuracy-for-your.html",
+        "https://support.apple.com/en-us/102515",
+        "https://support.google.com/maps/answer/2839911"
+      ]
+    }
+  },
+  "fa/writing/prompt-injection-layered-controls.html": {
+    "prose_sha256": "6ffc2ac845390963eefaf83bb6a0db427bb75decefa863ba43006ea4308496e1",
+    "references": [
+      "https://www.anthropic.com/research/prompt-injection-defenses"
+    ],
+    "passages": [
+      {
+        "sha256": "c115baa7a063dc9517273a43409682949f0257031eb760a6a636f996587ecf25",
+        "sources": [
+          "https://www.anthropic.com/research/prompt-injection-defenses"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://www.anthropic.com/research/prompt-injection-defenses"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://www.anthropic.com/research/prompt-injection-defenses"
+      ]
+    }
+  },
+  "fa/writing/property-comparables-evidence.html": {
+    "prose_sha256": "8ad9acf64eb665f276c64067c359386daaeaa7da1a3f2155b15740065585c280",
+    "references": [
+      "https://www.rics.org/content/dam/ricsglobal/documents/standards/comparable_evidence_in_real_estate_valuation.pdf",
+      "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/valuation-standards/comparable-evidence-in-real-estate-valuation"
+    ],
+    "passages": [
+      {
+        "sha256": "9c6cf2d9e181b3790de64a2c64d826cb69cc333fa7139483c5db97b075f0453c",
+        "sources": [
+          "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/valuation-standards/comparable-evidence-in-real-estate-valuation"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/valuation-standards/comparable-evidence-in-real-estate-valuation"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://www.rics.org/content/dam/ricsglobal/documents/standards/comparable_evidence_in_real_estate_valuation.pdf",
+        "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/valuation-standards/comparable-evidence-in-real-estate-valuation"
+      ]
+    }
+  },
+  "fa/writing/property-data-enrichment.html": {
+    "prose_sha256": "436c1a9307826f5376144a2fbb3379a307c731559a6b7046a01470f636a873e0",
+    "references": [
+      "https://a-samadi.com/fa/work/appraiva.html"
+    ],
+    "passages": [],
+    "opening": {
+      "sources": [],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://a-samadi.com/fa/work/appraiva.html"
+      ]
+    }
+  },
+  "fa/writing/rag-check-business-records.html": {
+    "prose_sha256": "cadee78b7501045fa137ec24c2cde73b1972c9e82fa18fbe33771a4d92ca6669",
+    "references": [
+      "https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation",
+      "https://www.anthropic.com/research/contextual-retrieval"
+    ],
+    "passages": [
+      {
+        "sha256": "c54ea306cd0230dc4f14aeb71e96ada0f01553a4ff470fe42f00b472f8fbecec",
+        "sources": [
+          "https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation",
+          "https://www.anthropic.com/research/contextual-retrieval"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation",
+        "https://www.anthropic.com/research/contextual-retrieval"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation",
+        "https://www.anthropic.com/research/contextual-retrieval"
+      ]
+    }
+  },
+  "fa/writing/small-ai-models-task-routing-explained.html": {
+    "prose_sha256": "d0812b5ed369c91afea8de03e7ef0ffe2416fca9922e1c8dd6fac5931c2ba0d5",
+    "references": [
+      "https://www.anthropic.com/claude-haiku-5-5",
+      "https://platform.claude.com/docs/en/test-and-evaluate/develop-tests",
+      "https://platform.claude.com/docs/en/about-claude/pricing",
+      "https://www.anthropic.com/claude/haiku"
+    ],
+    "passages": [
+      {
+        "sha256": "e0707cb47245f480a66d857e70ba7462b9d54659e969e1d4ca60e9ac1e515bd4",
+        "sources": [
+          "https://platform.claude.com/docs/en/test-and-evaluate/develop-tests",
+          "https://platform.claude.com/docs/en/about-claude/pricing"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://platform.claude.com/docs/en/test-and-evaluate/develop-tests",
+        "https://platform.claude.com/docs/en/about-claude/pricing"
+      ],
+      "modified": "2026-12-15T02:44:12+03:30",
+      "article_citations": [
+        "https://www.anthropic.com/claude-haiku-5-5",
+        "https://platform.claude.com/docs/en/test-and-evaluate/develop-tests",
+        "https://platform.claude.com/docs/en/about-claude/pricing",
+        "https://www.anthropic.com/claude/haiku"
+      ]
+    }
+  },
+  "fa/writing/start-with-the-decision.html": {
+    "prose_sha256": "48e0aedb62dde822ed5672bb627d6577a9d62be007012ba014c43016f1ddec83",
+    "references": [
+      "https://developers.google.com/machine-learning/guides/rules-of-ml",
+      "https://www.nist.gov/itl/ai-risk-management-framework"
+    ],
+    "passages": [
+      {
+        "sha256": "1d4d0b40bad1064c1df9b91ab5b901341c71a7adf7767fbe92d098cfc58b5f92",
+        "sources": [
+          "https://developers.google.com/machine-learning/guides/rules-of-ml",
+          "https://www.nist.gov/itl/ai-risk-management-framework"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://developers.google.com/machine-learning/guides/rules-of-ml",
+        "https://www.nist.gov/itl/ai-risk-management-framework"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://developers.google.com/machine-learning/guides/rules-of-ml",
+        "https://www.nist.gov/itl/ai-risk-management-framework"
+      ]
+    }
+  },
+  "fa/writing/tesla-roadster-flight-claim.html": {
+    "prose_sha256": "dabe86dba6003cbd252609d0d60b4f79aaf7d3283ee920c5f96273de4ce09830",
+    "references": [
+      "https://www.tesla.com/roadster",
+      "https://www.nasa.gov/wp-content/uploads/2023/05/4.-soa-in-space-propulsion-chapter-2022.pdf"
+    ],
+    "passages": [
+      {
+        "sha256": "fffb3129dc5a0371d76a99976224a1cd06a2dda17844312caad0e34902e0fd2a",
+        "sources": [
+          "https://www.tesla.com/roadster"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://www.tesla.com/roadster"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://www.tesla.com/roadster",
+        "https://www.nasa.gov/wp-content/uploads/2023/05/4.-soa-in-space-propulsion-chapter-2022.pdf"
+      ]
+    }
+  },
+  "fa/writing/verify-ai-image-claims.html": {
+    "prose_sha256": "ca79eae03ebc443941d70632918904a67fcb337d3287ce41a446339a787f0e1a",
+    "references": [
+      "https://openai.com/index/advancing-content-provenance/",
+      "https://support.google.com/websearch/answer/1325808"
+    ],
+    "passages": [
+      {
+        "sha256": "fde3a4a7077032f2308927467425c729eb7b252594c34c338827a2e4b739e64c",
+        "sources": [
+          "https://openai.com/index/advancing-content-provenance/",
+          "https://support.google.com/websearch/answer/1325808"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://openai.com/index/advancing-content-provenance/",
+        "https://support.google.com/websearch/answer/1325808"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://openai.com/index/advancing-content-provenance/",
+        "https://support.google.com/websearch/answer/1325808"
+      ]
+    }
+  },
+  "fa/writing/which-dubai-property-source.html": {
+    "prose_sha256": "7fa2e4b56ae60e3f7767ccb1ecd9d6956087ca777cd836a4a53d2577bec5ddbb",
+    "references": [
+      "https://dubailand.gov.ae/en/open-data/residential-properties-price-index-rppi/",
+      "https://dubailand.gov.ae/media/qnslugbi/the-dubai-house-price-index-methodology.pdf",
+      "https://dubailand.gov.ae/media/thwlcxn4/smart_rental_index_en.pdf",
+      "https://dubailand.gov.ae/en/eservices/property-valuation",
+      "https://dubailand.gov.ae/en/eservices/property-sale-registration",
+      "https://dubailand.gov.ae/en/eservices/request-for-mortgage-registration/"
+    ],
+    "passages": [
+      {
+        "sha256": "36791fc865708b7fc8b84a56d1baf23862d42fb604341007ec59bd4b989f69b2",
+        "sources": [
+          "https://dubailand.gov.ae/en/open-data/residential-properties-price-index-rppi/",
+          "https://dubailand.gov.ae/en/eservices/property-valuation",
+          "https://dubailand.gov.ae/en/eservices/property-sale-registration"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://dubailand.gov.ae/en/open-data/residential-properties-price-index-rppi/",
+        "https://dubailand.gov.ae/en/eservices/property-valuation",
+        "https://dubailand.gov.ae/en/eservices/property-sale-registration"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://dubailand.gov.ae/en/open-data/residential-properties-price-index-rppi/",
+        "https://dubailand.gov.ae/media/qnslugbi/the-dubai-house-price-index-methodology.pdf",
+        "https://dubailand.gov.ae/media/thwlcxn4/smart_rental_index_en.pdf",
+        "https://dubailand.gov.ae/en/eservices/property-valuation",
+        "https://dubailand.gov.ae/en/eservices/property-sale-registration",
+        "https://dubailand.gov.ae/en/eservices/request-for-mortgage-registration/"
+      ]
+    }
+  },
+  "fa/writing/why-ai-loses-earlier-chat-context.html": {
+    "prose_sha256": "3df1901c43ef48bad9e8e8ffefe6fbcee98b444e8debd37dc01c060f8312e6a9",
+    "references": [
+      "https://platform.claude.com/docs/en/build-with-claude/context-windows",
+      "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+      "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context",
+      "https://www.ibm.com/think/topics/ai-inference"
+    ],
+    "passages": [
+      {
+        "sha256": "49bd2d58c852c6b2ee79515eea6576dd37fc7b9659811dad63bd8def7177f0e7",
+        "sources": [
+          "https://platform.claude.com/docs/en/build-with-claude/context-windows",
+          "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://platform.claude.com/docs/en/build-with-claude/context-windows",
+        "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents"
+      ],
+      "modified": "2026-12-15T02:44:12+03:30",
+      "article_citations": [
+        "https://platform.claude.com/docs/en/build-with-claude/context-windows",
+        "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+        "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context",
+        "https://www.ibm.com/think/topics/ai-inference"
+      ]
+    }
+  },
+  "fa/writing/why-ai-sounds-confident.html": {
+    "prose_sha256": "8fea566d0856c2b0ca97311026c406834e16b2e538d27ab9a427243352a5d6d5",
+    "references": [
+      "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "https://arxiv.org/abs/2509.04664",
+      "https://arxiv.org/abs/2304.09848"
+    ],
+    "passages": [
+      {
+        "sha256": "4641aa7708046f7d909beef2d52224c8d95b04c9015e7ab70de3344222b31e3c",
+        "sources": [
+          "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+          "https://arxiv.org/abs/2509.04664"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+        "https://arxiv.org/abs/2509.04664"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+        "https://arxiv.org/abs/2509.04664",
+        "https://arxiv.org/abs/2304.09848"
+      ]
+    }
+  },
+  "fa/writing/why-full-storage-slows-computer.html": {
+    "prose_sha256": "f31f20ed46457a5fd23b15501bf17d6dd25a09f73b0bf086266984683ee9297f",
+    "references": [
+      "https://support.apple.com/guide/mac-help/if-your-mac-runs-slowly-mchlp1731/mac",
+      "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/free-up-drive-space-in-windows",
+      "https://support.microsoft.com/en-gb/windows/deployment/updates-lifecycle/free-up-space-for-windows-updates",
+      "https://support.apple.com/guide/activity-monitor/view-memory-usage-actmntr1004/mac",
+      "https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/introduction-to-the-page-file",
+      "https://www.kingston.com/en/blog/servers-and-data-centers/garbage-collection",
+      "https://www.kingston.com/en/ssd/ssd-faq"
+    ],
+    "passages": [
+      {
+        "sha256": "8ddada11129152e6794c0b9f65ce2eda44944b4b687b1a28ec649ddf84aa36fc",
+        "sources": [
+          "https://support.apple.com/guide/mac-help/if-your-mac-runs-slowly-mchlp1731/mac",
+          "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/free-up-drive-space-in-windows",
+          "https://support.microsoft.com/en-gb/windows/deployment/updates-lifecycle/free-up-space-for-windows-updates",
+          "https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/introduction-to-the-page-file"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://support.apple.com/guide/mac-help/if-your-mac-runs-slowly-mchlp1731/mac",
+        "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/free-up-drive-space-in-windows",
+        "https://support.microsoft.com/en-gb/windows/deployment/updates-lifecycle/free-up-space-for-windows-updates",
+        "https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/introduction-to-the-page-file"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://support.apple.com/guide/mac-help/if-your-mac-runs-slowly-mchlp1731/mac",
+        "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/free-up-drive-space-in-windows",
+        "https://support.microsoft.com/en-gb/windows/deployment/updates-lifecycle/free-up-space-for-windows-updates",
+        "https://support.apple.com/guide/activity-monitor/view-memory-usage-actmntr1004/mac",
+        "https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/introduction-to-the-page-file",
+        "https://www.kingston.com/en/blog/servers-and-data-centers/garbage-collection",
+        "https://www.kingston.com/en/ssd/ssd-faq"
+      ]
+    }
+  },
+  "fa/writing/why-phone-stops-charging-at-80.html": {
+    "prose_sha256": "f306beec8d3855dadef7115d97ff6e67506fbf1b1299fa01bad09e11a6355b29",
+    "references": [
+      "https://support.apple.com/en-us/108055",
+      "https://support.google.com/pixelphone/answer/17412942",
+      "https://support.apple.com/en-us/105105",
+      "https://support.apple.com/en-us/108805"
+    ],
+    "passages": [
+      {
+        "sha256": "8e3a3a10909966b7751a219332944ef274ebb1640623c6c7242abee1c784e461",
+        "sources": [
+          "https://support.apple.com/en-us/108055",
+          "https://support.google.com/pixelphone/answer/17412942",
+          "https://support.apple.com/en-us/105105"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://support.apple.com/en-us/108055",
+        "https://support.google.com/pixelphone/answer/17412942",
+        "https://support.apple.com/en-us/105105"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://support.apple.com/en-us/108055",
+        "https://support.google.com/pixelphone/answer/17412942",
+        "https://support.apple.com/en-us/105105",
+        "https://support.apple.com/en-us/108805"
+      ]
+    }
+  },
+  "fa/writing/why-rent-to-value-is-not-property-yield.html": {
+    "prose_sha256": "6f00adb5db09a7f8ec2bfea035d3796f1bf522b41a3375f393f167517e953b80",
+    "references": [
+      "https://www.huduser.gov/portal/datasets/fmr.html",
+      "https://data.census.gov/table/ACSDT1Y2024.B25077",
+      "https://github.com/ahmadreza-smdi/rent-own-metro-study/releases/tag/v1.0.0"
+    ],
+    "passages": [
+      {
+        "sha256": "d569f909a43a277f56224187623af26c3be127b917aa13b54f269109f847b904",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr.html",
+          "https://data.census.gov/table/ACSDT1Y2024.B25077",
+          "https://github.com/ahmadreza-smdi/rent-own-metro-study/releases/tag/v1.0.0"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://www.huduser.gov/portal/datasets/fmr.html",
+        "https://data.census.gov/table/ACSDT1Y2024.B25077",
+        "https://github.com/ahmadreza-smdi/rent-own-metro-study/releases/tag/v1.0.0"
+      ],
+      "modified": "2026-12-15T02:44:12+03:30",
+      "article_citations": [
+        "https://www.huduser.gov/portal/datasets/fmr.html",
+        "https://data.census.gov/table/ACSDT1Y2024.B25077",
+        "https://github.com/ahmadreza-smdi/rent-own-metro-study/releases/tag/v1.0.0"
+      ]
+    }
+  },
+  "fa/writing/why-usb-c-cables-differ.html": {
+    "prose_sha256": "2cf2bade6889f6e80e095d83f335f9a90d591552d3f6a38bacaba3ebed7d4864",
+    "references": [
+      "https://usb.org/cable_connector",
+      "https://www.usb.org/usb-charger-pd",
+      "https://www.usb.org/sites/default/files/usb_type-c_language_product_and_packaging_guidelines_20230320.pdf",
+      "https://www.usb.org/cable_connector",
+      "https://www.ti.com/lit/wp/slly021/slly021.pdf"
+    ],
+    "passages": [
+      {
+        "sha256": "a75f7c3a45d0c92fb33894baedaacb5601517a736adf78c19121af7c547ff919",
+        "sources": [
+          "https://usb.org/cable_connector",
+          "https://www.usb.org/usb-charger-pd",
+          "https://www.usb.org/sites/default/files/usb_type-c_language_product_and_packaging_guidelines_20230320.pdf"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://usb.org/cable_connector",
+        "https://www.usb.org/usb-charger-pd",
+        "https://www.usb.org/sites/default/files/usb_type-c_language_product_and_packaging_guidelines_20230320.pdf"
+      ],
+      "modified": "2026-12-15T02:44:12+03:30",
+      "article_citations": [
+        "https://usb.org/cable_connector",
+        "https://www.usb.org/usb-charger-pd",
+        "https://www.usb.org/sites/default/files/usb_type-c_language_product_and_packaging_guidelines_20230320.pdf",
+        "https://www.usb.org/cable_connector",
+        "https://www.ti.com/lit/wp/slly021/slly021.pdf"
+      ]
+    }
+  },
+  "fa/writing/why-wifi-is-slow-with-full-bars.html": {
+    "prose_sha256": "4442e4645a0cf046c08bb87238ca55b913101091dd363f67383363bc43d2f0ac",
+    "references": [
+      "https://support.google.com/googlehome/answer/6246489",
+      "https://support.google.com/googlehome/answer/6246634?hl=en",
+      "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/wi-fi-and-your-home-layout",
+      "https://www.cisco.com/c/en/us/support/docs/wireless/wireless-lan-controller-software/220877-troubleshoot-wireless-speed-issues.html"
+    ],
+    "passages": [
+      {
+        "sha256": "a74541645e64424cc18111b37f71f2dc40eb81d16df37b078d3801e2f239c5f0",
+        "sources": [
+          "https://support.google.com/googlehome/answer/6246489",
+          "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/wi-fi-and-your-home-layout",
+          "https://www.cisco.com/c/en/us/support/docs/wireless/wireless-lan-controller-software/220877-troubleshoot-wireless-speed-issues.html"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://support.google.com/googlehome/answer/6246489",
+        "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/wi-fi-and-your-home-layout",
+        "https://www.cisco.com/c/en/us/support/docs/wireless/wireless-lan-controller-software/220877-troubleshoot-wireless-speed-issues.html"
+      ],
+      "modified": "2026-12-15T02:44:12+03:30",
+      "article_citations": [
+        "https://support.google.com/googlehome/answer/6246489",
+        "https://support.google.com/googlehome/answer/6246634?hl=en",
+        "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/wi-fi-and-your-home-layout",
+        "https://www.cisco.com/c/en/us/support/docs/wireless/wireless-lan-controller-software/220877-troubleshoot-wireless-speed-issues.html"
+      ]
+    }
+  },
+  "studies/rent-burden/index.html": {
+    "prose_sha256": "4507e46801eac99e1f6806fd49e589a02dd151428198a0a8104cc32962daf5aa",
+    "references": [
+      "https://www.census.gov/programs-surveys/acs/news/data-releases/2025/release.html"
+    ],
+    "passages": [
+      {
+        "sha256": "87d89250d1b68ddbeb291a95b25e52f4279eed7fd3536c1f416904e9add549a6",
+        "sources": [
+          "https://www.census.gov/programs-surveys/acs/news/data-releases/2025/release.html"
+        ]
+      }
+    ]
+  },
+  "writing/ai-human-review-real-estate.html": {
+    "prose_sha256": "b592938642c5abdffdb7c3200e294eaaf3a04b7fee81fd94428438371149f9e0",
+    "references": [
+      "https://www.nist.gov/itl/ai-risk-management-framework",
+      "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "https://www.microsoft.com/en-us/research/project/guidelines-for-human-ai-interaction/",
+      "https://www.nar.realtor/newsroom/realtors-adopt-technology-to-save-time-and-improve-the-client-experience-nar-report-finds"
+    ],
+    "passages": [
+      {
+        "sha256": "cbc627fdbf52e210e284fbb3465bf543e76fc437cf3433621b30fdf8095efbbd",
+        "sources": [
+          "https://www.nist.gov/itl/ai-risk-management-framework",
+          "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://www.nist.gov/itl/ai-risk-management-framework",
+        "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://www.nist.gov/itl/ai-risk-management-framework",
+        "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+        "https://www.microsoft.com/en-us/research/project/guidelines-for-human-ai-interaction/",
+        "https://www.nar.realtor/newsroom/realtors-adopt-technology-to-save-time-and-improve-the-client-experience-nar-report-finds"
+      ]
+    }
+  },
+  "writing/cash-conversion-cycle-clocks.html": {
+    "prose_sha256": "f7ca1df9d2146b6cc54d6c9dbb3dcc8a8412f9362ecb529f858a6015e5c57eb3",
+    "references": [
+      "https://www.bdc.ca/en/articles-tools/money-finance/manage-finances/how-boost-cash-flow"
+    ],
+    "passages": [
+      {
+        "sha256": "8f689cc708737fea4e77d379d11a2555eb4c58e2c7d5d28417391839d776784f",
+        "sources": [
+          "https://www.bdc.ca/en/articles-tools/money-finance/manage-finances/how-boost-cash-flow"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://www.bdc.ca/en/articles-tools/money-finance/manage-finances/how-boost-cash-flow"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://www.bdc.ca/en/articles-tools/money-finance/manage-finances/how-boost-cash-flow"
+      ]
+    }
+  },
+  "writing/chatgpt-intelligent-ui-explained.html": {
+    "prose_sha256": "24ebe7ce4c5a092e3058eb7a6d8757b2bf8a4f4f716accd692f3d71ffecd82a3",
+    "references": [
+      "https://openai.com/index/gpt-6-for-everyone/"
+    ],
+    "passages": [
+      {
+        "sha256": "2727d37f1d78c14b2c1a81af8c9bde44a149af61e8da981a4a09d3cf484b8494",
+        "sources": [
+          "https://openai.com/index/gpt-6-for-everyone/"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://openai.com/index/gpt-6-for-everyone/"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://openai.com/index/gpt-6-for-everyone/"
+      ]
+    }
+  },
+  "writing/connected-ai-apps.html": {
+    "prose_sha256": "c31b1815d822c6671d9fec3d55b2d31469265bbcc274884e0417760d1851d91c",
+    "references": [
+      "https://blog.google/innovation-and-ai/products/gemini-app/new-connected-apps-gemini/",
+      "https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt"
+    ],
+    "passages": [
+      {
+        "sha256": "1cfbdf57df48e8e0a4bebec513ba149ad2ea2dd4ea5722f33069e0355897cfac",
+        "sources": [
+          "https://blog.google/innovation-and-ai/products/gemini-app/new-connected-apps-gemini/",
+          "https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://blog.google/innovation-and-ai/products/gemini-app/new-connected-apps-gemini/",
+        "https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://blog.google/innovation-and-ai/products/gemini-app/new-connected-apps-gemini/",
+        "https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt"
+      ]
+    }
+  },
+  "writing/dubai-service-charge-same-rent.html": {
+    "prose_sha256": "3681dda01bb37271e3f3bd888a361cfea59b28974c8aea6a4a37775930718a97",
+    "references": [
+      "https://backoffice.dubailand.gov.ae/en/frequently-asked-questions/",
+      "https://mollak.dubailand.gov.ae/publicpages/home.html",
+      "https://mollak.dubailand.gov.ae/publicpages/service-charge-index.html"
+    ],
+    "passages": [
+      {
+        "sha256": "7733504614369548c242a6f9a86fde409b883fd44d6d2bbdbf3b15da47a93afc",
+        "sources": [
+          "https://backoffice.dubailand.gov.ae/en/frequently-asked-questions/",
+          "https://mollak.dubailand.gov.ae/publicpages/service-charge-index.html"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://backoffice.dubailand.gov.ae/en/frequently-asked-questions/",
+        "https://mollak.dubailand.gov.ae/publicpages/service-charge-index.html"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://backoffice.dubailand.gov.ae/en/frequently-asked-questions/",
+        "https://mollak.dubailand.gov.ae/publicpages/home.html",
+        "https://mollak.dubailand.gov.ae/publicpages/service-charge-index.html"
+      ]
+    }
+  },
+  "writing/how-building-digital-twins-work.html": {
+    "prose_sha256": "c61da039f3222f385520229c40859ab2c673575668eaf8d0cf215b0970c99977",
+    "references": [
+      "https://www.ibm.com/think/topics/digital-twin",
+      "https://intandem.autodesk.com/features/",
+      "https://learn.microsoft.com/en-us/azure/digital-twins/tutorial-end-to-end"
+    ],
+    "passages": [
+      {
+        "sha256": "dfa3a59fba11be11b1d9a9ac1071fd80d3c37999bd3fc1b03f55f8e25c96b4db",
+        "sources": [
+          "https://www.ibm.com/think/topics/digital-twin",
+          "https://learn.microsoft.com/en-us/azure/digital-twins/tutorial-end-to-end"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://www.ibm.com/think/topics/digital-twin",
+        "https://learn.microsoft.com/en-us/azure/digital-twins/tutorial-end-to-end"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://www.ibm.com/think/topics/digital-twin",
+        "https://intandem.autodesk.com/features/",
+        "https://learn.microsoft.com/en-us/azure/digital-twins/tutorial-end-to-end"
+      ]
+    }
+  },
+  "writing/how-many-coffees-to-break-even.html": {
+    "prose_sha256": "8c9de0baee40e3bba694fc687134215e1ffba2837772282bb89870b4296e1515",
+    "references": [
+      "https://legacy.sba.gov/business-guide/plan-your-business/calculate-your-startup-costs/break-even-point",
+      "https://extension.missouri.edu/publications/g648"
+    ],
+    "passages": [
+      {
+        "sha256": "c9d6aaac311465f7babcb133a4d37f477d60e526df108cce134864824c0388fe",
+        "sources": [
+          "https://legacy.sba.gov/business-guide/plan-your-business/calculate-your-startup-costs/break-even-point",
+          "https://extension.missouri.edu/publications/g648"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://legacy.sba.gov/business-guide/plan-your-business/calculate-your-startup-costs/break-even-point",
+        "https://extension.missouri.edu/publications/g648"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://legacy.sba.gov/business-guide/plan-your-business/calculate-your-startup-costs/break-even-point",
+        "https://extension.missouri.edu/publications/g648"
+      ]
+    }
+  },
+  "writing/how-photo-text-recognition-works.html": {
+    "prose_sha256": "f6c321234ba8e36b4c2d36ff7ac67e3a81343c4238123fd2d1d740650fcb646d",
+    "references": [
+      "https://developers.google.com/ml-kit/vision/text-recognition/v2",
+      "https://developers.google.com/ml-kit/vision/text-recognition/v2/android",
+      "https://support.apple.com/en-ie/guide/iphone/iph37fdd714b/ios",
+      "https://support.apple.com/en-us/120004",
+      "https://www.apple.com/newsroom/2021/09/ios-15-is-available-today/",
+      "https://developers.google.com/ml-kit/guides",
+      "https://learn.microsoft.com/en-us/azure/cognitive-services/Computer-vision/how-to/call-read-api"
+    ],
+    "passages": [
+      {
+        "sha256": "590bac835b7227b6ae4c32ba3320c3f334afb55bb259af2dc74f7c6439411803",
+        "sources": [
+          "https://developers.google.com/ml-kit/vision/text-recognition/v2",
+          "https://developers.google.com/ml-kit/vision/text-recognition/v2/android",
+          "https://support.apple.com/en-ie/guide/iphone/iph37fdd714b/ios"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://developers.google.com/ml-kit/vision/text-recognition/v2",
+        "https://developers.google.com/ml-kit/vision/text-recognition/v2/android",
+        "https://support.apple.com/en-ie/guide/iphone/iph37fdd714b/ios"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://developers.google.com/ml-kit/vision/text-recognition/v2",
+        "https://developers.google.com/ml-kit/vision/text-recognition/v2/android",
+        "https://support.apple.com/en-ie/guide/iphone/iph37fdd714b/ios",
+        "https://support.apple.com/en-us/120004",
+        "https://www.apple.com/newsroom/2021/09/ios-15-is-available-today/",
+        "https://developers.google.com/ml-kit/guides",
+        "https://learn.microsoft.com/en-us/azure/cognitive-services/Computer-vision/how-to/call-read-api"
+      ]
+    }
+  },
+  "writing/human-review-property-ai-checklist.html": {
+    "prose_sha256": "b88b5114711f405e0dbdd7878c9085a3fd224458c1b8c61cf59335ad673a1dca",
+    "references": [
+      "https://www.nist.gov/itl/ai-risk-management-framework",
+      "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "https://www.microsoft.com/en-us/research/publication/guidelines-for-human-ai-interaction/"
+    ],
+    "passages": [
+      {
+        "sha256": "c9199f81159ed57685e21632ccead17ce704f7d60cc212a91b2e7018f3049c57",
+        "sources": [
+          "https://www.nist.gov/itl/ai-risk-management-framework",
+          "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://www.nist.gov/itl/ai-risk-management-framework",
+        "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://www.nist.gov/itl/ai-risk-management-framework",
+        "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+        "https://www.microsoft.com/en-us/research/publication/guidelines-for-human-ai-interaction/"
+      ]
+    }
+  },
+  "writing/iphone-duo-price-per-day.html": {
+    "prose_sha256": "ea29a3d6e6d565c2c518aec997e71e2142f1bf7bdc8d8b4de34fd04f45145001",
+    "references": [
+      "https://www.apple.com/newsroom/2026/09/apple-unveils-iphone-duo/",
+      "https://www.apple.com/newsroom/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/",
+      "https://support.apple.com/iphone/repair?services=service",
+      "https://support.apple.com/en-us/104950"
+    ],
+    "passages": [
+      {
+        "sha256": "58bf4a35a90131ea36c59d8dc1972cd3e504dffdac7fd519a4f910151cd1f616",
+        "sources": [
+          "https://www.apple.com/newsroom/2026/09/apple-unveils-iphone-duo/",
+          "https://www.apple.com/newsroom/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/"
+        ]
+      },
+      {
+        "sha256": "11f3be4066f91b74c136596be1495d961f10f17a81216f4519e04a054e0f3f14",
+        "sources": [
+          "https://www.apple.com/newsroom/2026/09/apple-unveils-iphone-duo/",
+          "https://www.apple.com/newsroom/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://www.apple.com/newsroom/2026/09/apple-unveils-iphone-duo/",
+        "https://www.apple.com/newsroom/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://www.apple.com/newsroom/2026/09/apple-unveils-iphone-duo/",
+        "https://www.apple.com/newsroom/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/",
+        "https://support.apple.com/iphone/repair?services=service",
+        "https://support.apple.com/en-us/104950"
+      ]
+    }
+  },
+  "writing/phone-location-across-street.html": {
+    "prose_sha256": "80312d00f6548f6627519c87e63c59ed55e4ad4d24b08d06b8071d9101661bd6",
+    "references": [
+      "https://android-developers.googleblog.com/2020/12/improving-urban-gps-accuracy-for-your.html",
+      "https://support.apple.com/en-us/102515",
+      "https://support.google.com/maps/answer/2839911"
+    ],
+    "passages": [
+      {
+        "sha256": "75ea00cf2d2242257fc88683296a2907caeb711dc1e2d8b01715e1477f8664bb",
+        "sources": [
+          "https://android-developers.googleblog.com/2020/12/improving-urban-gps-accuracy-for-your.html",
+          "https://support.apple.com/en-us/102515",
+          "https://support.google.com/maps/answer/2839911"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://android-developers.googleblog.com/2020/12/improving-urban-gps-accuracy-for-your.html",
+        "https://support.apple.com/en-us/102515",
+        "https://support.google.com/maps/answer/2839911"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://android-developers.googleblog.com/2020/12/improving-urban-gps-accuracy-for-your.html",
+        "https://support.apple.com/en-us/102515",
+        "https://support.google.com/maps/answer/2839911"
+      ]
+    }
+  },
+  "writing/rent-or-buy-five-numbers.html": {
+    "prose_sha256": "6199583df533e498f9d31f4802c82bf72abaaf3149165a354f0b5565d3a1294c",
+    "references": [
+      "https://www.consumerfinance.gov/ask-cfpb/on-a-mortgage-whats-the-difference-between-my-principal-and-interest-payment-and-my-total-monthly-payment-en-1941/",
+      "https://www.consumerfinance.gov/owning-a-home/loan-estimate/",
+      "https://www.consumerfinance.gov/owning-a-home/closing-disclosure/"
+    ],
+    "passages": [
+      {
+        "sha256": "ab243e734da8c4bfb1daea2b8a1e41bea0f6325e07006f78fbe945984eb5793d",
+        "sources": [
+          "https://www.consumerfinance.gov/ask-cfpb/on-a-mortgage-whats-the-difference-between-my-principal-and-interest-payment-and-my-total-monthly-payment-en-1941/",
+          "https://www.consumerfinance.gov/owning-a-home/loan-estimate/",
+          "https://www.consumerfinance.gov/owning-a-home/closing-disclosure/"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://www.consumerfinance.gov/ask-cfpb/on-a-mortgage-whats-the-difference-between-my-principal-and-interest-payment-and-my-total-monthly-payment-en-1941/",
+        "https://www.consumerfinance.gov/owning-a-home/loan-estimate/",
+        "https://www.consumerfinance.gov/owning-a-home/closing-disclosure/"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://www.consumerfinance.gov/ask-cfpb/on-a-mortgage-whats-the-difference-between-my-principal-and-interest-payment-and-my-total-monthly-payment-en-1941/",
+        "https://www.consumerfinance.gov/owning-a-home/loan-estimate/",
+        "https://www.consumerfinance.gov/owning-a-home/closing-disclosure/"
+      ]
+    }
+  },
+  "writing/start-with-the-decision.html": {
+    "prose_sha256": "73c5d914e7432391e66b1cd2b1c926f917ee90928254c897c2942d14f3c5b11f",
+    "references": [
+      "https://developers.google.com/machine-learning/guides/rules-of-ml",
+      "https://www.nist.gov/itl/ai-risk-management-framework",
+      "https://www.microsoft.com/en-us/research/project/guidelines-for-human-ai-interaction/"
+    ],
+    "passages": [
+      {
+        "sha256": "b1fbd0df5e0c4691c41e0a46380cb949635f0722fd584eaa6aac99fe65a88b11",
+        "sources": [
+          "https://developers.google.com/machine-learning/guides/rules-of-ml",
+          "https://www.nist.gov/itl/ai-risk-management-framework"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://developers.google.com/machine-learning/guides/rules-of-ml",
+        "https://www.nist.gov/itl/ai-risk-management-framework"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://developers.google.com/machine-learning/guides/rules-of-ml",
+        "https://www.nist.gov/itl/ai-risk-management-framework",
+        "https://www.microsoft.com/en-us/research/project/guidelines-for-human-ai-interaction/"
+      ]
+    }
+  },
+  "writing/tesla-roadster-flight-claim.html": {
+    "prose_sha256": "0c07f11c720b479f59b4b303d82ccd3d2293985c38ec09ea6b727a631dfe10e2",
+    "references": [
+      "https://www.tesla.com/roadster",
+      "https://www.nasa.gov/wp-content/uploads/2023/05/4.-soa-in-space-propulsion-chapter-2022.pdf"
+    ],
+    "passages": [
+      {
+        "sha256": "e02a63379637cf4d9ce624b0ffebd653b53f27d0393449985d4b656570bd253d",
+        "sources": [
+          "https://www.tesla.com/roadster"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://www.tesla.com/roadster"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://www.tesla.com/roadster",
+        "https://www.nasa.gov/wp-content/uploads/2023/05/4.-soa-in-space-propulsion-chapter-2022.pdf"
+      ]
+    }
+  },
+  "writing/where-wearable-ai-computation-runs.html": {
+    "prose_sha256": "626012c84aadc2658e532fe16af94318c6906aee69a7fc1d002825fc656cecf6",
+    "references": [
+      "https://research.google/blog/research-2026-10-ways-were-amplifying-human-ingenuity/"
+    ],
+    "passages": [
+      {
+        "sha256": "ef8475af69c14baf28afd9ac5e50a971eb2d32178b054812d4f63d8b03e25c82",
+        "sources": [
+          "https://research.google/blog/research-2026-10-ways-were-amplifying-human-ingenuity/"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://research.google/blog/research-2026-10-ways-were-amplifying-human-ingenuity/"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://research.google/blog/research-2026-10-ways-were-amplifying-human-ingenuity/"
+      ]
+    }
+  },
+  "writing/which-dubai-property-source.html": {
+    "prose_sha256": "63f917404559ac834ddaf505c9cb8e3b4af1447e26ec071d91a85dca99cdf054",
+    "references": [
+      "https://dubailand.gov.ae/en/open-data/residential-properties-price-index-rppi/",
+      "https://dubailand.gov.ae/media/qnslugbi/the-dubai-house-price-index-methodology.pdf",
+      "https://dubailand.gov.ae/media/thwlcxn4/smart_rental_index_en.pdf",
+      "https://dubailand.gov.ae/en/eservices/property-valuation",
+      "https://dubailand.gov.ae/en/eservices/property-sale-registration",
+      "https://dubailand.gov.ae/en/eservices/request-for-mortgage-registration/"
+    ],
+    "passages": [
+      {
+        "sha256": "64306a7ef342af681bdf7a5919e5190949f0a669dc917383c9f50067e90bca08",
+        "sources": [
+          "https://dubailand.gov.ae/en/open-data/residential-properties-price-index-rppi/",
+          "https://dubailand.gov.ae/en/eservices/property-valuation",
+          "https://dubailand.gov.ae/en/eservices/property-sale-registration"
+        ]
+      },
+      {
+        "sha256": "9362ac829f9219d12667665879a9b7935eaf7f4135308b4bfecacff38ee19b6a",
+        "sources": [
+          "https://dubailand.gov.ae/en/open-data/residential-properties-price-index-rppi/"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://dubailand.gov.ae/en/open-data/residential-properties-price-index-rppi/",
+        "https://dubailand.gov.ae/en/eservices/property-valuation",
+        "https://dubailand.gov.ae/en/eservices/property-sale-registration"
+      ],
+      "modified": "2026-12-15T02:45:45+03:30",
+      "article_citations": [
+        "https://dubailand.gov.ae/en/open-data/residential-properties-price-index-rppi/",
+        "https://dubailand.gov.ae/media/qnslugbi/the-dubai-house-price-index-methodology.pdf",
+        "https://dubailand.gov.ae/media/thwlcxn4/smart_rental_index_en.pdf",
+        "https://dubailand.gov.ae/en/eservices/property-valuation",
+        "https://dubailand.gov.ae/en/eservices/property-sale-registration",
+        "https://dubailand.gov.ae/en/eservices/request-for-mortgage-registration/"
+      ]
+    }
+  },
+  "writing/why-ai-loses-earlier-chat-context.html": {
+    "prose_sha256": "062ae0caaa1f2cd8ad2535c51040966efda68915621e7b6183108ab12c88f076",
+    "references": [
+      "https://platform.claude.com/docs/en/build-with-claude/context-windows",
+      "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+      "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context",
+      "https://www.ibm.com/think/topics/ai-inference"
+    ],
+    "passages": [
+      {
+        "sha256": "cdf6ab5a7c9b217ca729720995f2c20299b06c63b955a11f87359ea6d04e9044",
+        "sources": [
+          "https://platform.claude.com/docs/en/build-with-claude/context-windows",
+          "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://platform.claude.com/docs/en/build-with-claude/context-windows",
+        "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://platform.claude.com/docs/en/build-with-claude/context-windows",
+        "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+        "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context",
+        "https://www.ibm.com/think/topics/ai-inference"
+      ]
+    }
+  },
+  "writing/why-ai-sounds-confident.html": {
+    "prose_sha256": "21e6b298e312e5452afbee86cc46ac3d34533f2e788a7fdee20fe6ab6f9d04a5",
+    "references": [
+      "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "https://arxiv.org/abs/2509.04664",
+      "https://arxiv.org/abs/2304.09848"
+    ],
+    "passages": [
+      {
+        "sha256": "a4fdcbf6b35ec407ae2cf6780d660734b32235b3518a0ae4e2742a61c38d994b",
+        "sources": [
+          "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+          "https://arxiv.org/abs/2509.04664"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+        "https://arxiv.org/abs/2509.04664"
+      ],
+      "modified": "2026-12-15T02:39:58+03:30",
+      "article_citations": [
+        "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+        "https://arxiv.org/abs/2509.04664",
+        "https://arxiv.org/abs/2304.09848"
+      ]
+    }
+  }
+}

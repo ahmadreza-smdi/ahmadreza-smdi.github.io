@@ -1,0 +1,440 @@
+{
+  "404": {
+    "max_bytes": 245760,
+    "max_task_ms": 300,
+    "code_sha256": "79189a2020aadc13355de9e5d7440a8f72b779d43dcdc8632dd9c150fa3529ca",
+    "samples": {
+      "404.html": {
+        "html_sha256": "2d8ba056e86c2410fa586453af122cb580f5f84c8bda5f81eff5a7e9f36da42a",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "about": {
+    "max_bytes": 360448,
+    "max_task_ms": 300,
+    "code_sha256": "d98764060a51685841d14f852497fe8283436b8f5b4f4e1021f5b846f0a02170",
+    "samples": {
+      "about.html": {
+        "html_sha256": "10680f6515649937b500a1f6d8b9c0f5a6e9480ad6ff8e5b27a2d7cc63102243",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "article": {
+    "max_bytes": 475136,
+    "max_task_ms": 300,
+    "code_sha256": "8a9e0b1a246df64836afe9fffbc579a9acfb8aeee3a5064a10712cf4e88fe944",
+    "samples": {
+      "writing/why-phone-stops-charging-at-80.html": {
+        "html_sha256": "f0c82c5507d55e8b3f427e15608d0ef4d631de982b2abdee0da4017fc32d7f73",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "ar/writing/computer-agent-check-result.html": {
+        "html_sha256": "ba6e9b44bff410158edaf782484ce5ba0d914c4989022d04d1ce74d7998de2b5",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fa/writing/connected-ai-apps.html": {
+        "html_sha256": "a8a8a57cb24cd7855767d25c3349d7912e381f3c4a5f083935c85b3372545987",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "calculator": {
+    "max_bytes": 278528,
+    "max_task_ms": 300,
+    "code_sha256": "bce589c9c21e18d6b5f455149850528196db51ca259bb7cab8543d4680797931",
+    "samples": {
+      "tools/dubai-purchase-cost.html": {
+        "html_sha256": "19f4850bd360bb626380993def2ad4115c3ccd6767a3407d3c28361aa34299d5",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "calculator embed": {
+    "max_bytes": 278528,
+    "max_task_ms": 300,
+    "code_sha256": "51202181dd8184363e8eae73507b7e77be9796efff307a58ee4dda25de3ae5bc",
+    "samples": {
+      "tools/embed/dubai-purchase-cost.html": {
+        "html_sha256": "16bad9956b555328928622c7d169827bc0010e4c45884b382d508b83d0fc729a",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "carousel": {
+    "max_bytes": 376832,
+    "max_task_ms": 300,
+    "code_sha256": "eba19b4d47426043c090304447549d08d8aef281928ad1a417a64e60fd2372b8",
+    "samples": {
+      "carousels/dubai-broker-record-check.html": {
+        "html_sha256": "03af6204d14242b25c982091bd2fbf44aa7c74c949014e312f8368d3ac052619",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "carousels index": {
+    "max_bytes": 245760,
+    "max_task_ms": 300,
+    "code_sha256": "749ed041a33892c5b801e699539c883120398559519d4795a315ba1f9c82365d",
+    "samples": {
+      "carousels/index.html": {
+        "html_sha256": "dde905324919fc26e848b7ca9d8a270a66c08715ed333399cd9cf0ff8019ef57",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "case study": {
+    "max_bytes": 262144,
+    "max_task_ms": 300,
+    "code_sha256": "3e539b0c12c0b65f8dee2c95438552be6bf65206fa46f6012826a0d1a56cc154",
+    "samples": {
+      "fa/work/appraiva.html": {
+        "html_sha256": "672b64d7a97eab31d479893543aee5c3a00587f2a640484d2abfc7dc23e544df",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "decision guide": {
+    "max_bytes": 278528,
+    "max_task_ms": 300,
+    "code_sha256": "475302b159809ae9e4d800dfaa416c85d3ba89c7b54190206cbbf22efaf0bdc4",
+    "samples": {
+      "fa/tools/before-you-build-ai.html": {
+        "html_sha256": "69fe96a5e404b5429752887a74a88007049353d5ad858ae803bccc369836ce13",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "film": {
+    "max_bytes": 262144,
+    "max_task_ms": 300,
+    "code_sha256": "2f4c1dd43947a0516b70fc329aba4cec0db354c18a81e8b156bd485f1b17c6de",
+    "samples": {
+      "watch/charging-80.html": {
+        "html_sha256": "93e9761a3d5bb4d270fbcf9b8bfec66237fe2015719bcc9ad7a948550d9dc4bd",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "film embed": {
+    "max_bytes": 229376,
+    "max_task_ms": 300,
+    "code_sha256": "db264ab5f82ca2905507fc8c7efcd60c386577b1aa963e4ed427687761de04db",
+    "samples": {
+      "watch/embed/charging-80.html": {
+        "html_sha256": "7574f095e7d16fa349776d8cc9a4afa28be7b99b0cbac6782e4bce4a5ebab54e",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "home": {
+    "max_bytes": 458752,
+    "max_task_ms": 300,
+    "code_sha256": "16c1699e7faa66df6d56c671d3f06a62563ae44cbdf98d6290d26e7fbf0c523b",
+    "samples": {
+      "index.html": {
+        "html_sha256": "272b29d28ee3e516d48f3b3a753e704068912d3b81b88294e1804f83a050cea7",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "ideas": {
+    "max_bytes": 245760,
+    "max_task_ms": 300,
+    "code_sha256": "45049a2371ae20d21926e46907fb1e820fca0755e11d9ef19c6cf16eac2208f3",
+    "samples": {
+      "ideas.html": {
+        "html_sha256": "2de2c591343ebcc5bfa16185d0960626f881f476c2ef5569d29d9a773da27007",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "interactive study explorer": {
+    "max_bytes": 1769472,
+    "max_task_ms": 300,
+    "code_sha256": "c925c14f8c9377c23084bc5d93dc6cf3e115d0c13f59ce3e78a5ee2948c57bd9",
+    "samples": {
+      "studies/explorer.html": {
+        "html_sha256": "afbf55b05ad66be5bb8e21dca6d6c8e7b8b3e8adc6c0b40767dfff1ea19f76f4",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "now": {
+    "max_bytes": 245760,
+    "max_task_ms": 300,
+    "code_sha256": "21e11187a6dbbc7f16be3d708b46d25c8c0796b6c340c160bdaa0c9c9f0ab3cd",
+    "samples": {
+      "fa/now.html": {
+        "html_sha256": "c22e3c8cdcb272fe2cef4fc5f6d33ab537bcf7104dd20043c1a5a7d31f0a77fb",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "press": {
+    "max_bytes": 344064,
+    "max_task_ms": 300,
+    "code_sha256": "e954a7dc5f01873dd768df99706cc4509832b7c1163d182dd5355d0f0a6c8045",
+    "samples": {
+      "fa/press.html": {
+        "html_sha256": "6b8517a36ca92a950288120cc7c8d3446b26c96f4f07697fbd01575243803f27",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "speaking": {
+    "max_bytes": 245760,
+    "max_task_ms": 300,
+    "code_sha256": "21e11187a6dbbc7f16be3d708b46d25c8c0796b6c340c160bdaa0c9c9f0ab3cd",
+    "samples": {
+      "fa/speaking.html": {
+        "html_sha256": "c8ea29501250adcf3e9cd654e6fe21a0553bcb146207400a29a4843fb04e8aad",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "studies index": {
+    "max_bytes": 245760,
+    "max_task_ms": 300,
+    "code_sha256": "45049a2371ae20d21926e46907fb1e820fca0755e11d9ef19c6cf16eac2208f3",
+    "samples": {
+      "studies/index.html": {
+        "html_sha256": "9bd3792859168be25d58c3aa66e4fca8e860892867e7b74c13f3dd1551e0b4cc",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "study": {
+    "max_bytes": 311296,
+    "max_task_ms": 300,
+    "code_sha256": "6b18d52fed1a9a43c7821b70362511245f8b6468d0d73b9fc1f2bc7fd9fe8cbe",
+    "samples": {
+      "studies/rent-burden/index.html": {
+        "html_sha256": "27079516cc69e8f383501f9a8e2298838e6df30d3da79b55706a205dcb300416",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "studies/rent-own-2026/index.html": {
+        "html_sha256": "37056a1ed594ad08738f39888da8c590bfce1eddeb253173aa8b3d0f5a937a56",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "study embed": {
+    "max_bytes": 180224,
+    "max_task_ms": 300,
+    "code_sha256": "12a1ea271c36c1cd6efab610394a7d9bce8430da7d83ce14a744303669d45971",
+    "samples": {
+      "studies/rent-own-2026/embed.html": {
+        "html_sha256": "2da38154fa3cac420615e339b979cb4a45ecd991cc76ed5dc65f7084072ea4ad",
+        "longest_task_ms": [
+          51,
+          56,
+          0,
+          0,
+          56
+        ]
+      }
+    }
+  },
+  "topic hub": {
+    "max_bytes": 278528,
+    "max_task_ms": 300,
+    "code_sha256": "d523f6555ddf9e9eaa807169476fcb9523b1d5ebcdf6d22c95fb9b0437b42909",
+    "samples": {
+      "fa/topics/tech-explained.html": {
+        "html_sha256": "acf2137dca848de750a4bb409bd5ff4b7e7d25cabedebad1a13337da643a7831",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "weekly film": {
+    "max_bytes": 442368,
+    "max_task_ms": 300,
+    "code_sha256": "e4bd0fa9f288db7e6a67abdc6e631d7a500cc4be4b8df97ae98355012323f29e",
+    "samples": {
+      "fa/watch/weekly-encryption-explained.html": {
+        "html_sha256": "03def25c525ad451f60ef5b7de1e4d9e30820686b04110b59b8dfee3c35ddb36",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "work index": {
+    "max_bytes": 262144,
+    "max_task_ms": 300,
+    "code_sha256": "3e539b0c12c0b65f8dee2c95438552be6bf65206fa46f6012826a0d1a56cc154",
+    "samples": {
+      "fa/work/index.html": {
+        "html_sha256": "903d90fc806160c159a46cb8641b3c216e4cb0d5ecd0cb0a2ca2ce6598925dc6",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "writing index": {
+    "max_bytes": 327680,
+    "max_task_ms": 300,
+    "code_sha256": "b71a1ffddc7045a9db4dbd47b524c72d88d8fe31bf19f90dab9f1e3d2cec0990",
+    "samples": {
+      "fa/writing/index.html": {
+        "html_sha256": "81d6b3bb2b1851dbd3d27315bf421a2635d6e2add543b5bb0b68c43113475491",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  }
+}

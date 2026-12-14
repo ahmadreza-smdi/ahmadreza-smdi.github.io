@@ -51,3 +51,10 @@ Run `python3 scripts/check_readiness.py` through the usual offline suite. The si
 ## Offline checks for published pages
 
 - `check_watch_pages.py` matches transcript text, reviewed chapter cues, timestamp links and video sitemap fields against each watch page.
+- `check_editorial_policy.py` rejects noindex URLs in the sitemap and noindex directives on protected pages.
+- Canonicals must resolve directly to an indexable, self-canonical file in the sitemap. The live check verifies HTTP 200 and matching content on directory URLs too.
+- Topic hubs must reproduce the visible link names, order and destinations in a single CollectionPage ItemList.
+- Persian body copy, metadata and labels use Persian yeh and kaf outside the approved Arabic name or Arabic passages.
+- For sourced edits, read each new claim against its visible citation before updating the prose and passage hashes in `scripts/fixtures/reviewed-sources.json`. The guard detects changes and separated references.
+- `check_template_budgets.py` checks estimated initial bytes against a limit for each template, including the explorer data.
+- Repeat five in-app runs per affected sample after code, style or sampled HTML changes. Update `scripts/fixtures/template-budgets.json` with reviewed fingerprints and measured longest tasks of at most 300 ms per run.
