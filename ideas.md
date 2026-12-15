@@ -1,3 +1,11 @@
+---
+canonical: "https://a-samadi.com/ideas.html"
+language: "en"
+title: "Where AI belongs in a business | Ahmadreza Samadi"
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+dates: [{"entity": "https://a-samadi.com/ideas.html#page", "dateModified": "2026-11-09T17:18:38+03:30"}]
+---
+
 # Where AI belongs in a business
 
 Three questions to ask before using AI in a business. Which decision will it improve, who will check the result, and what does each accepted result cost?

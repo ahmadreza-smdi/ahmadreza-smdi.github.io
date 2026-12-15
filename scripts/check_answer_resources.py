@@ -6,7 +6,7 @@ from datetime import datetime
 from pathlib import Path
 from urllib import robotparser
 from xml.etree import ElementTree
-from answer_resources import ROOT, PAGES, REVISIONS, PERSON, PORTRAIT, DESCRIPTION, markdown, mirror_path
+from answer_resources import ROOT, HEAD_LINKS, PAGES, REVISIONS, PERSON, PORTRAIT, DESCRIPTION, markdown, mirror_path
 from seo_document import Document, nodes
 from build_llms import build as catalogues
 
@@ -87,7 +87,8 @@ def main():
         if p in PAGES:
             equal((ROOT/mirror_path(p)).read_text(),markdown(source,p),'Markdown differs from HTML: '+p)
             alternate=[l.get('href') for l in doc.links('alternate') if l.get('type')=='text/markdown']
-            equal(alternate,['/'+mirror_path(p)],'missing Markdown alternate: '+p)
+            expected = ['/'+mirror_path(p)] if p in HEAD_LINKS else []
+            equal(alternate, expected, 'unexpected Markdown alternate set: '+p)
     for row in ElementTree.parse(ROOT/'sitemap.xml').getroot():
         url=row.findtext('{*}loc');path=url.removeprefix('https://a-samadi.com/')
         path=path+'index.html' if not path or path.endswith('/') else path

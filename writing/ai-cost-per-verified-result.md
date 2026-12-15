@@ -1,3 +1,11 @@
+---
+canonical: "https://a-samadi.com/writing/ai-cost-per-verified-result.html"
+language: "en"
+title: "How to Measure AI Cost per Accepted Result"
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi"}
+dates: [{"entity": "https://a-samadi.com/writing/ai-cost-per-verified-result.html#article", "datePublished": "2026-09-24", "dateModified": "2026-12-07T17:30:16+03:30"}, {"entity": "https://a-samadi.com/writing/ai-cost-per-verified-result.html", "dateModified": "2026-12-07T17:30:16+03:30"}]
+---
+
 Analysis · AI product economics
 
 # AI cost per accepted result

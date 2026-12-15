@@ -1,3 +1,11 @@
+---
+canonical: "https://a-samadi.com/work/royal-abraj.html"
+language: "en"
+title: "Royal Abraj Group in Dubai and Ahmadreza Samadi’s role"
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi"}
+dates: [{"entity": "https://a-samadi.com/work/royal-abraj.html#webpage", "dateModified": "2026-12-15T02:39:58+03:30"}]
+---
+
 Professional work
 
 # Ahmadreza Samadi at Royal Abraj Group

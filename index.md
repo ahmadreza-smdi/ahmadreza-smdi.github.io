@@ -1,3 +1,11 @@
+---
+canonical: "https://a-samadi.com/"
+language: "en"
+title: "Ahmadreza Samadi | AI Products for Business"
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+dates: [{"entity": "https://a-samadi.com/#profile", "dateModified": "2026-11-13T16:25:17+03:30"}, {"entity": "CreativeWork", "datePublished": "2024-01-12"}]
+---
+
 Technology Entrepreneur · Dubai, UAE
 
 # Ahmadreza Samadi

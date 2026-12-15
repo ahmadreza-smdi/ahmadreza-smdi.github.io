@@ -1,0 +1,41 @@
+---
+canonical: "https://a-samadi.com/ar/writing/ai-agent-permissions-ability-authority.html"
+language: "ar"
+title: "وكلاء الذكاء الاصطناعي: القدرة ليست صلاحية"
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+dates: [{"entity": "https://a-samadi.com/ar/writing/ai-agent-permissions-ability-authority.html#article", "datePublished": "2026-10-21T10:06:51+03:30", "dateModified": "2026-10-21T10:06:51+03:30"}, {"entity": "https://a-samadi.com/ar/writing/ai-agent-permissions-ability-authority.html", "dateModified": "2026-11-09T21:19:35+03:30"}, {"entity": "https://a-samadi.com/assets/writing/ai-agent-permissions-ability-authority/film.mp4#video", "uploadDate": "2026-10-21T10:00:31+03:30"}]
+---
+
+# وكلاء الذكاء الاصطناعي: القدرة ليست صلاحية
+
+فاتورة افتراضية تشرح حدود القراءة وإعداد المسودات والموافقة في ذكاء الأعمال الاصطناعي.
+
+[أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · 2026-10-21
+
+فيلم إنجليزي بسرد اصطناعي وتسميات توضيحية إنجليزية. مينا والورشة والمساعد والفاتورة من وحي الخيال. رسوم متحركة أصلية وليست لقطات لاختبار منتج.
+
+## مساعد مفيد وقرار مالي منفصل
+
+مينا وورشتها من وحي الخيال. يقرأ مساعدها فاتورة ويكتب مسودة رد. تطلب ورقة داخل المرفق إرسال المال إلى حساب مختلف. تميّز القصة بين معلومات تُعالج وصلاحية للتصرف؛ وليست رواية احتيال حقيقي أو اختبار منتج.
+
+## الحدود تُفرض في الأدوات
+
+تشرح أنثروبيك تقييد بيئة الوكيل وصلاحيات أدواته للحد مما قد يصل إليه أثر الخطأ. التعليمات النصية وحدها لا تنشئ حدود وصول تقنية، وتبقى المخاطر قائمة. [Anthropic: How we contain Claude across products](https://www.anthropic.com/engineering/how-we-contain-claude) (25 May 2026; opened 28 October 2026)
+
+## مثال مؤرخ وليس إثبات نتائج
+
+تقول ووركداي في إعلان الشراكة بتاريخ 13 أكتوبر 2026 إن الإجراءات تتبع صلاحيات العميل وضوابط التدقيق القائمة. هذا وصف الشركة، وليس اختبارنا المستقل أو إثبات توفير. [Workday: Partnership with Anthropic to connect reasoning and business rules](https://newsroom.workday.com/2026-10-13-Workday-and-Anthropic-Announce-New-Partnership-to-Connect-Reasoning-to-the-Rules-That-Run-the-Business,-Wherever-People-Choose-to-Work) (13 October 2026; opened 28 October 2026)
+
+## بطاقة القراءة والتغيير والموافقة
+
+اكتب الموارد التي يجوز للمساعد قراءتها، والتغييرات المسموحة، والإجراءات المحتاجة إلى موافقة منفصلة. في فاتورتنا الافتراضية يقرأ المستند ويعد مسودة ويرسلها للمراجعة، وتبقى صلاحية الدفع منفصلة. اختبر الحدود قبل استخدام سجلات حقيقية. هذا إطار لاتخاذ القرار وليس ضماناً أمنياً.
+
+## المصادر
+
+- [Anthropic: How we contain Claude across products](https://www.anthropic.com/engineering/how-we-contain-claude) (25 May 2026; opened 28 October 2026)
+
+- [Workday: Partnership with Anthropic to connect reasoning and business rules](https://newsroom.workday.com/2026-10-13-Workday-and-Anthropic-Announce-New-Partnership-to-Connect-Reasoning-to-the-Rules-That-Run-the-Business,-Wherever-People-Choose-to-Work) (13 October 2026; opened 28 October 2026)
+
+[شاهد هذا الفيلم باللغة الإنجليزية على صفحته المخصصة](https://a-samadi.com/watch/ai-agent-permissions-ability-authority.html)
+
+[النص الإنجليزي الأصلي](https://a-samadi.com/writing/ai-agent-permissions-ability-authority.html)

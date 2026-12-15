@@ -5,7 +5,7 @@ under Optional. Titles and descriptions are read from the pages themselves, so t
 step with the site. Run with --check to validate both outputs and description lengths.
 """
 from pathlib import Path
-from answer_resources import PAGES, markdown, mirror_path
+from answer_resources import HEAD_LINKS, PAGES, markdown, mirror_path
 from seo_document import Document, public_url
 from html.parser import HTMLParser
 import html
@@ -261,24 +261,29 @@ def catalogue(pages, curated):
         anchor = next((a for a in profile_nodes if a.get('href').rstrip('/') == url.rstrip('/')), None)
         if anchor:
             lines += [f'* [{anchor.text()}]({url})']
-    lines += ['', '## Markdown', '']
-    for path in PAGES:
+    lines += ['', '## Page and Markdown directory', '']
+    linked = set(re.findall(r'\]\((https://a-samadi\.com/[^)]*)\)', '\n'.join(lines)))
+    for path in sorted(PAGES):
         doc = Document(pages[public_url(path)])
         original = path[3:] if path.startswith(('fa/','ar/')) else path
         original_doc = Document(pages[public_url(original)]) if public_url(original) in pages else doc
         label = original_doc.tags('h1')[0].text() or original_doc.tags('title')[0].text()
         if path.startswith(('fa/', 'ar/')):
             label += ' ('+('Persian' if path.startswith('fa/') else 'Arabic')+')'
-        lines += [f'* [{label}]({BASE}{mirror_path(path)})']
+        canonical = public_url(path)
+        if canonical in linked:
+            lines.append(f'* [{label} · Markdown]({BASE}{mirror_path(path)})')
+        else:
+            lines.append(f'* [{label}]({canonical}) · [Markdown]({BASE}{mirror_path(path)})')
     if curated:
         lines += ['', '## Optional', '', f'* [Full site catalogue]({BASE}llms-full.txt)', '']
     else:
         lines += ['', '## Published passages', '']
-        for path in PAGES:
+        for path in HEAD_LINKS:
             if path.startswith(('fa/','ar/')):
                 continue
             # Keep the English catalogue English. Locale mirrors are linked above.
-            excerpt = markdown(pages[public_url(path)], path)
+            excerpt = markdown(pages[public_url(path)], path, metadata=False)
             # Inline links already have an entry in the catalogue. Preserve their visible wording.
             excerpt = re.sub(r'\[([^\]]+)\]\((?:[^()]+|\([^()]*\))*\)', r'\1', excerpt)
             lines += [excerpt.replace('\n- ', '\n• ').strip(), '']

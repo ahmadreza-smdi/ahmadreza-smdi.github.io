@@ -1,3 +1,11 @@
+---
+canonical: "https://a-samadi.com/writing/start-with-the-decision.html"
+language: "en"
+title: "How to pick the decision an AI product should support"
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi"}
+dates: [{"entity": "https://a-samadi.com/writing/start-with-the-decision.html#article", "datePublished": "2026-09-13T13:36:07+03:30", "dateModified": "2026-12-15T02:39:58+03:30"}, {"entity": "https://a-samadi.com/writing/start-with-the-decision.html", "dateModified": "2026-12-15T02:39:58+03:30"}]
+---
+
 Essay · Start with the decision
 
 # Start with the decision, then build the AI

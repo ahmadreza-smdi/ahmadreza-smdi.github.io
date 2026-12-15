@@ -364,6 +364,24 @@ class Exporter:
                               "title": name, "description": description, "date_published": published})
         return resources
 
+    def page_directory(self) -> list[dict]:
+        """Cover the complete public site without changing the homepage search contract."""
+        from answer_resources import mirror_path, public_pages
+        from seo_document import Document as PublicDocument, public_url
+        rows = []
+        for path in sorted(public_pages(self.root)):
+            url = public_url(path)
+            self.check_url(url)
+            doc = PublicDocument(self.read(self.root / path, "canonical directory page"))
+            snapshot = doc.snapshot(path)
+            language = doc.tags("html")[0].get("lang")
+            require(language in LANGUAGES and snapshot["title"] and snapshot["description"],
+                    "Missing page directory metadata: " + path)
+            rows.append({"url": url, "language": language, "title": snapshot["title"],
+                         "description": snapshot["description"], "markdown": BASE + mirror_path(path)})
+        require({r["url"] for r in rows} == self.public_pages, "Incomplete page directory")
+        return rows
+
     def build(self) -> dict:
         self.check_runtime_contract()
         self.load_public_routes()
@@ -373,7 +391,7 @@ class Exporter:
         require(len({len(locale["shortcuts"]) for locale in locales}) == 1,
                 "Homepage link shortcut structure differs across languages")
         data = {"version": 1, "site_url": BASE, "primary_language": "en", "locales": locales,
-                "published_resources": self.published_resources()}
+                "published_resources": self.published_resources(), "page_directory": self.page_directory()}
         encoded = serialize(data)
         emails = set(EMAIL_PATTERN.findall(encoded))
         require(emails == {EMAIL}, f"Unexpected/missing personal email in export: {sorted(emails)}")

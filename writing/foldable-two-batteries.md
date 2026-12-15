@@ -1,3 +1,11 @@
+---
+canonical: "https://a-samadi.com/writing/foldable-two-batteries.html"
+language: "en"
+title: "Do Foldable Phones Have Two Batteries?"
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi"}
+dates: [{"entity": "https://a-samadi.com/writing/foldable-two-batteries.html#article", "datePublished": "2026-10-03", "dateModified": "2026-12-07T17:19:47+03:30"}, {"entity": "https://a-samadi.com/writing/foldable-two-batteries.html", "dateModified": "2026-12-07T17:19:47+03:30"}]
+---
+
 Wait, That’s Tech? · Battery design
 
 # Two batteries, one foldable phone: how the battery reading works

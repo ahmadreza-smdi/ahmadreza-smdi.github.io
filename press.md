@@ -1,3 +1,11 @@
+---
+canonical: "https://a-samadi.com/press.html"
+language: "en"
+title: "Ahmadreza Samadi press kit, biography and founder roles"
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-06T23:02:04+03:30"}]
+---
+
 Ahmadreza Samadi
 
 # Press & media kit

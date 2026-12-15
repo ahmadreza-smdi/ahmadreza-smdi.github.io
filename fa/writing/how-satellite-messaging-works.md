@@ -1,3 +1,11 @@
+---
+canonical: "https://a-samadi.com/fa/writing/how-satellite-messaging-works.html"
+language: "fa"
+title: "وقتی گوشی آنتن ندارد پیام‌رسانی ماهواره‌ای چگونه کار می‌کند؟"
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+dates: [{"entity": "https://a-samadi.com/fa/writing/how-satellite-messaging-works.html#article", "datePublished": "2026-10-04", "dateModified": "2026-12-15T02:44:12+03:30"}, {"entity": "https://a-samadi.com/fa/writing/how-satellite-messaging-works.html", "dateModified": "2026-12-15T02:44:12+03:30"}]
+---
+
 توضیح ساده · فناوری روزمره
 
 # پیام‌رسانی ماهواره‌ای بدون دکل موبایل چگونه کار می‌کند؟

@@ -1,3 +1,11 @@
+---
+canonical: "https://a-samadi.com/ar/work/royal-abraj.html"
+language: "ar"
+title: "دور أحمدرضا صمدي في رويال أبراج بدبي من الطلب إلى المتابعة"
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi"}
+dates: [{"entity": "https://a-samadi.com/ar/work/royal-abraj.html#webpage", "dateModified": "2026-12-15T02:39:58+03:30"}]
+---
+
 العمل المهني
 
 # أحمدرضا صمدي في مجموعة رويال أبراج

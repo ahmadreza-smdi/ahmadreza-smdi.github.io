@@ -1,3 +1,11 @@
+---
+canonical: "https://a-samadi.com/ar/writing/why-phone-stops-charging-at-80.html"
+language: "ar"
+title: "لماذا يتوقف شحن الهاتف عند 80 بالمئة وكيف تعرف السبب؟"
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi"}
+dates: [{"entity": "https://a-samadi.com/ar/writing/why-phone-stops-charging-at-80.html#article", "datePublished": "2026-10-05", "dateModified": "2026-12-07T17:32:16+03:30"}, {"entity": "https://a-samadi.com/ar/writing/why-phone-stops-charging-at-80.html", "dateModified": "2026-12-07T17:32:16+03:30"}, {"entity": "https://a-samadi.com/writing/why-phone-stops-charging-at-80.html#video", "uploadDate": "2026-10-05T19:41:49+03:30"}]
+---
+
 شرح مبسط · التقنية اليومية
 
 # لماذا يتوقف شحن هاتفك عند ٨٠٪؟

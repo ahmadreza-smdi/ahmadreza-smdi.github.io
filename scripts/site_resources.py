@@ -126,6 +126,14 @@ def inventory(root, allowed_path=None, page_seeds=None):
             manifest = json.loads(raw)
             refs.update((item["src"], True) for item in manifest.get("icons", []))
         refs.update((v, False) for v in LITERAL.findall(raw))
+        if origin == "llms-full.txt" and (root / "sitemap.xml").is_file():
+            # A catalogue can add only exact companions to reviewed canonical HTML.
+            from answer_resources import public_pages, mirror_path
+            expected = {mirror_path(p) for p in public_pages(root)}
+            for dest in re.findall(r"\]\(https://a-samadi\.com/([a-z0-9/-]+\.md)\)", raw):
+                if dest not in expected:
+                    raise ValueError("Non-canonical companion: " + dest)
+                refs.add(("/" + dest, True))
         if origin == "robots.txt":
             refs.update(
                 (v, True) for v in re.findall(r"^Sitemap:\s*(\S+)", raw, re.M | re.I)

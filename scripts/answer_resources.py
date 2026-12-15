@@ -3,11 +3,32 @@ import json
 import re
 from pathlib import Path
 from urllib.parse import urljoin
+from xml.etree import ElementTree
+from check_internal_links import protected
 from seo_document import Document, Element, public_url, nodes
 from readiness import MODULES, refine_record, semantics
 
 ROOT = Path(__file__).resolve().parents[1]
-PAGES = tuple(json.loads((ROOT / 'locales/markdown-pages.json').read_text()))
+# These established head links are independent of directory discovery.
+HEAD_LINKS = tuple(json.loads((ROOT / 'locales/markdown-pages.json').read_text()))
+
+
+def public_pages(root):
+    paths = []
+    for el in ElementTree.parse(root / "sitemap.xml").findall("{*}url/{*}loc"):
+        url = el.text or ""
+        rel = url.removeprefix(public_url("index.html"))
+        path = rel + "index.html" if not rel or rel.endswith("/") else rel
+        if (not re.fullmatch(r"(?:[a-z0-9-]+/)*[a-z0-9-]+\.html", path)
+                or protected(path) or public_url(path) != url or path in paths):
+            raise ValueError("Unexpected mirror source: " + path)
+        paths.append(path)
+    return tuple(paths)
+
+
+PAGES = public_pages(ROOT)
+if not set(HEAD_LINKS).issubset(PAGES):
+    raise ValueError("Existing Markdown alternate lost its canonical source")
 REVISIONS = {path: revision['modified'] for revision in json.loads((ROOT / 'locales/page-revisions.json').read_text())
              for path in revision['paths']}
 PERSON = 'https://a-samadi.com/#person'
@@ -57,7 +78,7 @@ def machine_head(text, path):
     if not sep:
         return text
     head = SCHEMA.sub(upgrade, head)
-    if path in PAGES:
+    if path in HEAD_LINKS:
         link = f'<link rel="alternate" type="text/markdown" href="/{mirror_path(path)}">'
         if MARKDOWN_LINK.search(head):
             head = MARKDOWN_LINK.sub(link, head)
@@ -67,7 +88,7 @@ def machine_head(text, path):
         head = MARKDOWN_LINK.sub('', head) if MARKDOWN_LINK.search(head) else head
     return semantics(head+sep+body,path)
 
-def markdown(text, path):
+def markdown(text, path, *, metadata=True):
     """Transcribe main-content blocks and inline links. Exclude private-scope operator material."""
     document = Document(text)
     roots = document.tags('main')
@@ -95,7 +116,8 @@ def markdown(text, path):
     def visit(node):
         if node.tag in SKIP or 'hidden' in node.attrs or node.get('aria-hidden') == 'true' or MODULES.intersection(node.get('class').split()):
             return
-        if node.get('aria-labelledby') == 'raia-title':
+        if (node.get('aria-labelledby') == 'raia-title' or
+                node.tag == 'p' and re.search(r'\braia\b', node.text(), re.I)):
             return
         if node.tag == 'p' and path.endswith('about.html') and any(el.tag == 'a' and ('#raia-title' in el.get('href') or 'build-ai-run-a-business.html' in el.get('href')) for el in descendants(node)):
             return
@@ -108,7 +130,7 @@ def markdown(text, path):
         prefix = '- ' if node.tag == 'li' else ''
         skip_operator = False
         for child in node.children:
-            if path == 'writing/build-ai-run-a-business.html' and isinstance(child,Element):
+            if path.endswith('writing/build-ai-run-a-business.html') and isinstance(child,Element):
                 if child.tag == 'h2':
                     skip_operator = child.get('id') == 'operator'
                 if skip_operator:
@@ -120,7 +142,30 @@ def markdown(text, path):
                 buf.append(inline(child))
         emit(''.join(buf),prefix)
     visit(roots[0])
-    return '\n\n'.join(lines)+'\n'
+    # Keep editorial, web page and media dates distinct. No inferred dates.
+    body = '\n\n'.join(lines) + '\n'
+    if re.search(r'\braia\b', body, re.I):
+        raise ValueError("Unreviewed material in mirror: " + path)
+    if not metadata or not document.links("canonical"):
+        return body
+    record = document.snapshot(path)
+    if record["canonical"] != url or not document.indexable():
+        raise ValueError("Mirror requires a self-canonical public page: " + path)
+    facts = {"canonical": url, "language": document.tags("html")[0].get("lang"),
+             "title": record["title"]}
+    dated = []
+    for block in document.blocks():
+        for item in nodes(json.loads(block)):
+            if item.get("@type") == "Person" and item.get("@id") == PERSON:
+                facts["person"] = {k: item[k] for k in ("@id", "name", "alternateName", "jobTitle")
+                                   if k in item}
+            dates = {k: item[k] for k in ("datePublished", "dateModified", "uploadDate") if item.get(k)}
+            if dates:
+                dated.append({"entity": item.get("@id", item.get("@type")), **dates})
+    if dated:
+        facts["dates"] = dated
+    front = [key + ": " + json.dumps(value, ensure_ascii=False) for key, value in facts.items()]
+    return "---\n" + "\n".join(front) + "\n---\n\n" + body
 
 def descendants(node):
     for child in node.children:
