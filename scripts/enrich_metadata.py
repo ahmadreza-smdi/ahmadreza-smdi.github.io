@@ -816,7 +816,10 @@ def enrich(path, text):
     from answer_resources import machine_head
     from site_structure import add_trail, add_identity
     relative = path.relative_to(ROOT).as_posix()
-    prepared = add_identity(add_trail(text, relative, visible_trail), relative)
+    # Head-only fragments still get metadata checks. Navigation needs a document.
+    prepared = text
+    if re.search(r'<main\b', text, re.I):
+        prepared = add_identity(add_trail(text, relative, visible_trail), relative)
     enriched, changes = enrich_page(path, prepared)
     if prepared != text:
         changes = ['local navigation and identity', *changes]

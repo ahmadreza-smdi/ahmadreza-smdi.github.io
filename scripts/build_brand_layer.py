@@ -8,7 +8,8 @@ from html import escape as esc
 import json
 import re
 import sys
-from enrich_metadata import enrich
+from enrich_metadata import enrich, enrich_page
+from answer_resources import machine_head
 from build_analytics import install
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -26,7 +27,10 @@ def link(url, label):
 
 def store(path, text):
     if path in (ROOT / 'ideas.html', ROOT / 'studies/index.html'):
-        text = install(enrich(path, text)[0])
+        # Reproduce the document head before adding the shared trail and Person.
+        base = enrich_page(path, text)[0]
+        text = install(machine_head(base, path.relative_to(ROOT).as_posix()))
+        text = enrich(path, text)[0]
     old = path.read_text() if path.exists() else None
     if old == text:
         return
