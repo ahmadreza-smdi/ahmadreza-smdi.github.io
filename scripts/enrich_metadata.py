@@ -1044,11 +1044,12 @@ def sitemap(check):
                     known.add(picture)
                     listed_images.add(picture)
                     added += 1
-            if relative.startswith('watch/'):
+            if re.match(r'^(?:(?:fa|ar)/)?watch/', relative):
                 for video in video_nodes(source):
                     for entry in url.findall('{*}video'):
                         if entry.findtext('{*}content_loc') == video.get('contentUrl'):
-                            for field, key in [('thumbnail_loc', 'thumbnailUrl'), ('publication_date', 'uploadDate')]:
+                            for field, key in [('thumbnail_loc', 'thumbnailUrl'), ('publication_date', 'uploadDate'),
+                                               ('title', 'name'), ('description', 'description')]:
                                 item = entry.find('{*}' + field)
                                 if item is not None and item.text != video[key]:
                                     item.text = video[key]

@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="author" content="Ahmadreza Samadi">
-<title>Your thermostat speaks. Who listens? | Ahmadreza Samadi</title><meta name="description" content="Ahmadreza Samadi explains BACnet building integration: identify the devices, data and commands, and who verifies that they work together."><meta name="robots" content="index, follow, max-image-preview:large"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="canonical" href="https://a-samadi.com/writing/bacnet-building-devices-common-language.html"><link rel="alternate" type="application/rss+xml" title="Ahmadreza Samadi: English writing" href="https://a-samadi.com/writing/feed.xml">
+<title>BACnet explained through a thermostat and controller</title><meta name="description" content="Ahmadreza Samadi explains BACnet building integration: identify the devices, data and commands, and who verifies that they work together."><meta name="robots" content="index, follow, max-image-preview:large"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="canonical" href="https://a-samadi.com/writing/bacnet-building-devices-common-language.html"><link rel="alternate" type="application/rss+xml" title="Ahmadreza Samadi: English writing" href="https://a-samadi.com/writing/feed.xml">
 <link rel="alternate" hreflang="en" href="https://a-samadi.com/writing/bacnet-building-devices-common-language.html">
 <link rel="alternate" hreflang="fa" href="https://a-samadi.com/fa/writing/bacnet-building-devices-common-language.html">
 <link rel="alternate" hreflang="ar" href="https://a-samadi.com/ar/writing/bacnet-building-devices-common-language.html">
@@ -8,7 +8,7 @@
 <link rel="icon" type="image/svg+xml" href="/assets/brand/favicon.svg"><link rel="stylesheet" href="/css/site.css?v=20261009-lagoon4">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Ahmadreza Samadi">
-<meta property="og:title" content="Your thermostat speaks. Who listens?">
+<meta property="og:title" content="BACnet explained through a thermostat and controller">
 <meta property="og:description" content="Ahmadreza Samadi explains BACnet building integration: identify the devices, data and commands, and who verifies that they work together.">
 <meta property="og:url" content="https://a-samadi.com/writing/bacnet-building-devices-common-language.html">
 <meta property="og:locale" content="en_US">
@@ -19,7 +19,7 @@
 <meta property="og:locale:alternate" content="fa_IR">
 <meta property="og:locale:alternate" content="ar_AE">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Your thermostat speaks. Who listens?">
+<meta name="twitter:title" content="BACnet explained through a thermostat and controller">
 <meta name="twitter:description" content="Ahmadreza Samadi explains BACnet building integration: identify the devices, data and commands, and who verifies that they work together.">
 <meta name="twitter:image" content="https://a-samadi.com/assets/share/bacnet-building-devices-common-language-og-1200x630.png">
 <meta name="twitter:image:alt" content="Slide 1. Original concept illustration using building network blueprint. Your thermostat speaks. Who listens? Smart building devices need shared rules, not just a cable.">
@@ -30,7 +30,7 @@
     {
       "@type": "Article",
       "@id": "https://a-samadi.com/writing/bacnet-building-devices-common-language.html#article",
-      "headline": "Your thermostat speaks. Who listens?",
+      "headline": "How does a thermostat share data over BACnet?",
       "description": "Ahmadreza Samadi explains BACnet building integration: identify the devices, data and commands, and who verifies that they work together.",
       "url": "https://a-samadi.com/writing/bacnet-building-devices-common-language.html",
       "mainEntityOfPage": {
@@ -49,10 +49,10 @@
         "breadcrumb": {
           "@id": "https://a-samadi.com/writing/bacnet-building-devices-common-language.html#breadcrumbs"
         },
-        "dateModified": "2026-11-13T16:25:17+03:30"
+        "dateModified": "2026-12-15T11:42:09+03:30"
       },
       "datePublished": "2026-10-17T18:00:04+03:30",
-      "dateModified": "2026-10-17T18:00:04+03:30",
+      "dateModified": "2026-12-15T11:42:09+03:30",
       "inLanguage": "en",
       "image": {
         "@type": "ImageObject",
@@ -146,7 +146,8 @@
           "height": 1350,
           "caption": "Slide 6. Original concept illustration using building network blueprint. Check the exact combination. Our checklist: which devices, which data and commands, and who verifies the integration?"
         }
-      ]
+      ],
+      "name": "BACnet explained through a thermostat and controller"
     },
     {
       "@type": "BreadcrumbList",
@@ -237,12 +238,12 @@
 </head>
 <body class="editorial-body"><a class="skip-link" href="#main">Skip to content</a><header class="editorial-header"><a href="/"><img src="/assets/brand/ahmadreza-samadi-mark-azure.svg" alt="" width="44" height="28">Ahmadreza Samadi / Home</a></header>
 <main id="main" class="editorial"><nav class="byline" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/topics/ai-real-estate.html">AI in real estate</a></nav>
-<article><p class="eyebrow">Technology and proptech, explained</p><h1>Your thermostat speaks. Who listens?</h1><p class="lead">Smart building devices need shared rules, not just a cable.</p>
-<p class="byline">By <a href="/about.html" rel="author">Ahmadreza Samadi</a> · <time datetime="2026-10-17T18:00:04+03:30">17 October 2026</time></p>
+<article><p class="eyebrow">Technology and proptech, explained</p><h1>How does a thermostat share data over BACnet?</h1><p class="lead">BACnet defines the messages and formats that building devices use to exchange data, commands and status. In the thermostat example, follow the temperature reading to the controller and check which functions both devices support. <a href="https://bacnet.org/about/">[Source 1]</a></p>
+<p class="byline">By <a href="/about.html" rel="author">Ahmadreza Samadi</a> · <time datetime="2026-10-17T18:00:04+03:30">17 October 2026</time> · Updated <time datetime="2026-12-15T11:42:09+03:30">15 December 2026</time></p>
 <div class="carousel-opening"><figure class="carousel-cover"><img src="/assets/writing/bacnet-building-devices-common-language/slide-01.png" alt="Slide 1. Original concept illustration using building network blueprint. Your thermostat speaks. Who listens? Smart building devices need shared rules, not just a cable." width="1080" height="1350" decoding="async"><figcaption>Original visual explainer. Simplified conceptual diagrams.</figcaption></figure><div class="carousel-summary">
 <div><h2>Your thermostat speaks. Who listens?</h2></div>
 </div></div>
-<section><h2>A common language for building data.</h2><p>BACnet defines messages, formats and rules for exchanging data, commands and status.</p></section>
+<section><h2>A common language for building data.</h2></section>
 <section><h2>Temperature is one message.</h2><p>Our fictional example: a sensor reports a value to a controller. The controller can use that input.</p><p class="carousel-note">Source: <a href="https://bacnet.org/about/" hreflang="en"><bdi>BACnet Committee; background standard overview</bdi></a> · <a href="https://smartbuildingsshow.com/" hreflang="en"><bdi>Smart Buildings Show,14–15October2026; current context</bdi></a></p></section>
 <section><h2>A shared protocol is the starting point.</h2><p>Our buying question: does this exact combination support the functions this building needs?</p><p class="carousel-note">Source: <a href="https://bacnet.org/about/" hreflang="en"><bdi>BACnet Committee; background standard overview</bdi></a> · <a href="https://smartbuildingsshow.com/" hreflang="en"><bdi>Smart Buildings Show,14–15October2026; current context</bdi></a></p></section>
 <section><h2>This week’s practical question.</h2><p>With controls and networks on the Smart Buildings Show agenda, ask for a demonstration of the intended workflow.</p><p class="carousel-note">Source: <a href="https://bacnet.org/about/" hreflang="en"><bdi>BACnet Committee; background standard overview</bdi></a> · <a href="https://smartbuildingsshow.com/" hreflang="en"><bdi>Smart Buildings Show,14–15October2026; current context</bdi></a></p></section>
@@ -259,6 +260,7 @@
 <li><a href="https://bacnet.org/about/" hreflang="en"><bdi>BACnet Committee; background standard overview</bdi></a></li>
 <li><a href="https://smartbuildingsshow.com/" hreflang="en"><bdi>Smart Buildings Show,14–15October2026; current context</bdi></a></li>
 </ul>
+<p class="byline"><a href="/writing/building-leak-alert-response-checklist.html">Who responds to a leak alert?</a></p>
 <!-- article-hubs:start -->
 <aside aria-labelledby="article-related-title"><nav class="article-reading-path" aria-labelledby="article-related-title">
 <p>Part of: <a href="/topics/ai-real-estate.html" data-hub-primary="ai-real-estate">AI in real estate</a></p>

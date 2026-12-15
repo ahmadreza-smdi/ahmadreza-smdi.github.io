@@ -23,6 +23,15 @@ def embedded(source,stem):
     if 'data-share' not in source or 'data-print-inputs' not in source:raise ValueError('Primary calculator lacks sharing controls')
     result=source.replace('class="property-calculator"','class="property-calculator calculator-embed"')
     result=re.sub(r'(<title>)(.*?)(</title>)',lambda m:m[1]+m[2]+' (embed)'+m[3],result,count=1)
+    # Give a stand-alone embed its own preview while keeping the calculator identical.
+    descriptions = {
+        'rental-cash-flow': 'Embedded rental cash flow calculator. Enter annual rent, property expenses, debt payments and invested cash in AED to review a rental scenario.',
+        'valuation-range': 'Embedded valuation range checker. Compare two to five estimates for the same property and review the median, range and spread.',
+        'dubai-purchase-cost': 'Embedded Dubai purchase cost calculator. Review the fees and cash needed for a completed residential purchase using your own transaction details.',
+    }
+    if stem in descriptions:
+        result = re.sub(r'(<meta (?:name|property)="(?:description|og:description|twitter:description)" content=")[^"]*(")',
+                        lambda m: m[1] + html.escape(descriptions[stem], quote=True) + m[2], result)
     if 'calculator-embed' not in result:result=re.sub(r'<body\b([^>]*class=")',r'<body\1calculator-embed ',result,count=1)
     result=re.sub(r'<meta name="robots" content="[^"]*">','<meta name="robots" content="noindex,follow">',result)
     result=re.sub(r'<script src="/js/site-analytics.js[^\"]*" defer></script>','',result)
