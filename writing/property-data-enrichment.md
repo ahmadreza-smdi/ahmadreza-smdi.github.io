@@ -1,0 +1,135 @@
+---
+canonical: "https://a-samadi.com/writing/property-data-enrichment.html"
+language: "en"
+title: "How does property data enrichment connect the right records?"
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+dates: [{"entity": "https://a-samadi.com/writing/property-data-enrichment.html#article", "datePublished": "2026-10-10T20:30:06+03:30", "dateModified": "2026-10-20T21:02:45+03:30"}, {"entity": "https://a-samadi.com/writing/property-data-enrichment.html", "dateModified": "2026-12-06T23:02:04+03:30"}]
+---
+
+Practical guide · Property data
+
+# How does property data enrichment connect the right records?
+
+A property image becomes more useful when a reviewer can connect it to the correct property, inspect supporting records and see what remains uncertain. Property data enrichment brings those pieces together for further research.
+
+## Key points
+
+- Resolve the property identity before merging records.
+
+- Keep capture, event and update dates separate.
+
+- A joined record still needs evidence and human review.
+
+By [Ahmadreza Samadi](https://a-samadi.com/about.html) · 10 October 2026 · Updated 20 October 2026
+
+## What information are we connecting?
+
+An image observation answers a limited question: what appears in that image. A property record may add an identifier, a recorded characteristic or a dated note. The connection is useful when a person can follow each claim back to its source.
+
+I would keep three things together: the property identity, the source of the information and the time it describes. That gives the reviewer a way to distinguish an observation from a recorded statement and decide what needs checking next.
+
+## What do two fictional records show?
+
+Imagine a researcher receives Image A and Record B. Every identifier, date and observation in the table is invented for this teaching example. These are not customer records or an Appraiva result.
+
+Fictional comparison: Image A and Record B
+
+Check
+
+Image A
+
+Record B
+
+Source
+
+An imagery file labelled Image A.
+
+A property record labelled Record B.
+
+Property identity
+
+Label P-17.
+
+Label P-17B; its relationship to P-17 is not supplied.
+
+Evidence date
+
+Image captured 5 March 2024.
+
+A note says roof work was completed 7 April 2025.
+
+Source update date
+
+Upload date not supplied.
+
+Record updated 12 September 2026.
+
+What is visible or recorded
+
+A dark area appears on the roof in the image.
+
+The record contains a statement about completed roof work.
+
+Still unresolved
+
+Which property it shows and what the roof is like now.
+
+Whether it describes the same property and what supports the roof-work statement.
+
+The first task is to establish whether P-17 and P-17B describe the same property. Similar labels alone do not establish that relationship in this example. Until supporting information resolves it, I would keep the records separate and mark the proposed match as unresolved.
+
+## How should the dates change the interpretation?
+
+Suppose a reviewer later confirms that both records refer to the same property. The image still predates the work described in the note. An observation from March 2024 and a statement about April 2025 can describe different moments; they need not be competing accounts of the same condition.
+
+The September 2026 update date does not tell us that the roof was inspected in September. It tells us when this fictional record was updated. I would keep that date separate from the date of the event the note describes.
+
+The dark area is an image observation, not a diagnosis of damage. The roof-work statement is something the record says, not independent confirmation that the work happened. Neither source in this example establishes the roof’s present condition.
+
+## What would a useful combined research note say?
+
+While the identity question remains open, a short research note could preserve the useful information without hiding the gap:
+
+Proposed match: unresolved. Image A is labelled P-17 and was captured on 5 March 2024; a dark area appears on the roof. Record B is labelled P-17B and contains a statement about roof work on 7 April 2025. Its update date is 12 September 2026. Confirm the relationship between the identifiers and inspect the evidence behind the work statement before combining these into one property history.
+
+This is a suggested note format, not a tested matching method. If the relationship is confirmed later, retain the source references and all relevant dates. If it cannot be confirmed, keep that limit visible rather than filling it with a plausible story.
+
+The same principle can guide how results are presented in search: show the source and relevant date beside a claim, with unresolved information visible to the reviewer. This is a design suggestion, not a description of an existing product interface.
+
+### What would I check before using enriched information?
+
+- Resolve the identity. Find supporting information that establishes which property each source describes. Hold an uncertain match for review.
+
+- Read the dates with the claims. Separate image capture, the event described and the record’s update. Ask what information is needed to understand the property now.
+
+- Keep the evidence and the next question. Attach the source reference, state what it supports and record what is still unverified. Choose the next check from that gap.
+
+The useful output is a record someone can inspect and question. Adding more fields alone does not resolve a missing identity link or establish a statement’s accuracy.
+
+### How does this connect to my work?
+
+Co-Founder & Technical Lead, [Appraiva](https://a-samadi.com/work/appraiva.html). Appraiva is a US company in Cleveland, Ohio; he works remotely from Dubai. It builds AI tools that help real estate investors and developers find distressed and off-market properties through imagery analysis and enriched property data.
+
+The fictional records and proposed review steps above illustrate questions around those connections. They do not report a performed company test, a customer outcome or a particular Appraiva feature.
+
+## Practise the next evidence check
+
+Try [Evidence before answers, an offline English practice lab (ZIP)](https://a-samadi.com/assets/resources/evidence-before-answers.zip): six fictional cases, eighteen answer-specific explanations and six review questions. Explore property identity, evidence dates, geographic scope, uncertainty and cost per accepted result. Extract the complete package and open index.html; no account or installation is needed. The invented examples are educational, not a company result, benchmark or professional assessment.
+
+## Continue with the evidence behind a property decision
+
+[What AI home-value estimates miss](https://a-samadi.com/writing/ai-home-value-estimates.html) examines incomplete property facts and uncertainty around an automated estimate. [Where AI should stop in real estate](https://a-samadi.com/writing/ai-human-review-real-estate.html) explains preparation, verification and the client’s decision. The [AI in real estate reading path](https://a-samadi.com/topics/ai-real-estate.html) connects these questions with the broader research workflow.
+
+Continue with the [AI property decisions reference](https://a-samadi.com/writing/ai-human-review-real-estate.html) and the [practical decision tool](https://a-samadi.com/tools/valuation-range.html).
+
+## Primary sources and scope
+
+These three primary sources were opened on 20 October 2026. Access dates do not establish a new source publication date.
+
+- [US Census Bureau: Understanding Geographic Identifiers](https://www.census.gov/programs-surveys/geography/guidance/geo-identifiers.html). US geographic identifiers, not Dubai property identifiers.
+
+- [US Census Bureau: Census Geocoding Services](https://www.census.gov/data/developers/data-sets/Geocoding-services.html). US address-geocoding service documentation.
+
+- [NIST: AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework). AI RMF 1.0 released January 2023.
+
+The examples and proposed methods are editorial teaching work. They are not company results or independently certified findings. Educational, not financial advice.

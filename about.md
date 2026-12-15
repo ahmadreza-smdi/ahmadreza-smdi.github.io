@@ -1,3 +1,11 @@
+---
+canonical: "https://a-samadi.com/about.html"
+language: "en"
+title: "Ahmadreza Samadi | Biography, Appraiva and Royal Abraj Group"
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+dates: [{"entity": "https://a-samadi.com/about.html#profile", "dateModified": "2026-12-15T02:39:58+03:30"}, {"entity": "CreativeWork", "datePublished": "2024-01-12"}]
+---
+
 Biography
 
 # About Ahmadreza Samadi

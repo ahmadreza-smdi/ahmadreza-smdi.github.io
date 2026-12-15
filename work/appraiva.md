@@ -1,3 +1,11 @@
+---
+canonical: "https://a-samadi.com/work/appraiva.html"
+language: "en"
+title: "Ahmadreza Samadi at Appraiva | Property images and search"
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi"}
+dates: [{"entity": "https://a-samadi.com/work/appraiva.html#webpage", "dateModified": "2026-12-15T02:39:58+03:30"}]
+---
+
 Professional work
 
 # Appraiva: turning property imagery into decision support

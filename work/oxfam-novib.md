@@ -1,3 +1,11 @@
+---
+canonical: "https://a-samadi.com/work/oxfam-novib.html"
+language: "en"
+title: "Ahmadreza Samadi at Oxfam Novib | CRM data and analytics"
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi"}
+dates: [{"entity": "https://a-samadi.com/work/oxfam-novib.html#webpage", "dateModified": "2026-12-15T02:39:58+03:30"}]
+---
+
 Professional background
 
 # Oxfam Novib: a data foundation for CRM and analytics

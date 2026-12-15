@@ -1,3 +1,11 @@
+---
+canonical: "https://a-samadi.com/fa/work/royal-abraj.html"
+language: "fa"
+title: "احمدرضا صمدی در رویال ابراج دبی و مسیر پیگیری درخواست مشتری"
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi"}
+dates: [{"entity": "https://a-samadi.com/fa/work/royal-abraj.html#webpage", "dateModified": "2026-12-15T02:39:58+03:30"}]
+---
+
 فعالیت حرفه‌ای
 
 # احمدرضا صمدی در گروه رویال ابراج

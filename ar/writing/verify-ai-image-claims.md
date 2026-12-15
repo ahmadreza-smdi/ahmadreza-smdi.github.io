@@ -1,3 +1,11 @@
+---
+canonical: "https://a-samadi.com/ar/writing/verify-ai-image-claims.html"
+language: "ar"
+title: "كيف تتحقق من مصدر صورة ومن ادعاء صنعها بالذكاء الاصطناعي؟"
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi"}
+dates: [{"entity": "https://a-samadi.com/ar/writing/verify-ai-image-claims.html#article", "datePublished": "2026-10-03", "dateModified": "2026-12-15T02:45:45+03:30"}, {"entity": "https://a-samadi.com/ar/writing/verify-ai-image-claims.html", "dateModified": "2026-12-15T02:45:45+03:30"}]
+---
+
 الثقافة الرقمية · التحقق من الصور
 
 # كيف تتحقق من الادعاء المصاحب لصورة؟

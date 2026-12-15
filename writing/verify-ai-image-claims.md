@@ -1,3 +1,11 @@
+---
+canonical: "https://a-samadi.com/writing/verify-ai-image-claims.html"
+language: "en"
+title: "How to Verify an Image and the Claim Behind It"
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi"}
+dates: [{"entity": "https://a-samadi.com/writing/verify-ai-image-claims.html#article", "datePublished": "2026-10-03", "dateModified": "2026-12-07T17:23:26+03:30"}, {"entity": "https://a-samadi.com/writing/verify-ai-image-claims.html", "dateModified": "2026-12-07T17:23:26+03:30"}]
+---
+
 Wait, That’s Tech? · Digital literacy
 
 # How to check an image claim, AI-made or not

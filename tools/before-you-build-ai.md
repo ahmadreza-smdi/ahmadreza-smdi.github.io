@@ -1,3 +1,11 @@
+---
+canonical: "https://a-samadi.com/tools/before-you-build-ai.html"
+language: "en"
+title: "Before You Build the AI | Ahmadreza Samadi"
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+dates: [{"entity": "https://a-samadi.com/tools/before-you-build-ai.html#app", "dateModified": "2026-10-28T22:56:48+03:30"}]
+---
+
 An interactive tool by Ahmadreza Samadi
 
 # Before you build the AI.

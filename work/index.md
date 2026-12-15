@@ -1,3 +1,11 @@
+---
+canonical: "https://a-samadi.com/work/"
+language: "en"
+title: "AI Products and Business Systems | Ahmadreza Samadi"
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi"}
+dates: [{"entity": "https://a-samadi.com/work/#webpage", "dateModified": "2026-12-15T02:39:58+03:30"}]
+---
+
 # Selected work
 
 Ahmadreza Samadi’s selected work: [building AI products at Appraiva and running Royal Abraj Group in Dubai](https://a-samadi.com/writing/build-ai-run-a-business.html), supported by product engineering, data systems and public tools.

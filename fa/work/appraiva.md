@@ -1,3 +1,11 @@
+---
+canonical: "https://a-samadi.com/fa/work/appraiva.html"
+language: "fa"
+title: "نقش احمدرضا صمدی در Appraiva؛ از تصویر ملک تا جست‌وجو"
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi"}
+dates: [{"entity": "https://a-samadi.com/fa/work/appraiva.html#webpage", "dateModified": "2026-12-15T02:39:58+03:30"}]
+---
+
 فعالیت حرفه‌ای
 
 # Appraiva: از تصویر ملک تا پشتیبانی از تصمیم

@@ -1,3 +1,11 @@
+---
+canonical: "https://a-samadi.com/writing/build-ai-run-a-business.html"
+language: "en"
+title: "I build AI, and I run a business that has to live with it"
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+dates: [{"entity": "https://a-samadi.com/writing/build-ai-run-a-business.html#article", "datePublished": "2026-11-09T02:34:42+03:30", "dateModified": "2026-12-15T11:42:09+03:30"}, {"entity": "https://a-samadi.com/writing/build-ai-run-a-business.html", "dateModified": "2026-12-15T11:42:09+03:30"}]
+---
+
 Essay · Building and operating
 
 # I build AI, and I run a business that has to live with it

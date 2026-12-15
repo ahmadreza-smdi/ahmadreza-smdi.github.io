@@ -424,9 +424,10 @@
   },
   "carousels/dubai-broker-record-check.html": {
     "previous": "Check the official broker record, then separately check the property and transaction.",
-    "description": "Follow a Dubai broker record check through the official listing. See which details identify the broker and which property and transaction facts need separate checks.",
+    "description": "Check a Dubai broker’s record in the official listing. See which details identify the broker and which property and transaction facts need separate checks.",
     "previous_title": "Dubai broker verification: check the record | Ahmadreza Samadi",
-    "title": "How to check a Dubai broker record | Ahmadreza Samadi"
+    "title": "How to check a Dubai broker record | Ahmadreza Samadi",
+    "superseded_description": "Follow a Dubai broker record check through the official listing. See which details identify the broker and which property and transaction facts need separate checks."
   },
   "carousels/dubai-procedure-status-check.html": {
     "previous": "Report the observed procedure status, not the outcome you expected.",
@@ -441,13 +442,15 @@
   },
   "carousels/dubai-rental-index-context.html": {
     "previous": "Keep asking rents, property details and the official index result clearly labelled.",
-    "description": "Compare a Dubai asking rent with an official rental index result. Keep the property details, advertised price and index evidence distinct as you read each slide.",
+    "description": "Compare a Dubai asking rent with an official rental index result. Keep the property details, advertised price and index evidence distinct on each slide.",
     "previous_title": "Dubai rental index: compare the right evidence | Ahmadreza Samadi",
-    "title": "Dubai rental index and asking rents | Ahmadreza Samadi"
+    "title": "Dubai rental index and asking rents | Ahmadreza Samadi",
+    "superseded_description": "Compare a Dubai asking rent with an official rental index result. Keep the property details, advertised price and index evidence distinct as you read each slide."
   },
   "carousels/dubai-valuation-evidence.html": {
     "previous": "Name the evidence type, source and purpose before comparing property values.",
-    "description": "Compare property valuation evidence in Dubai. Identify the type of value, its source and the purpose of the comparison before relying on a figure for a decision."
+    "description": "Compare property valuation evidence in Dubai. Identify the type of value, its source and the purpose of the comparison before using a figure.",
+    "superseded_description": "Compare property valuation evidence in Dubai. Identify the type of value, its source and the purpose of the comparison before relying on a figure for a decision."
   },
   "carousels/tech-trend-ai-usage-not-outcomes.html": {
     "previous": "GitHub has expanded Copilot usage reporting across tools. That helps show activity. It does not measure business results by itself.",
@@ -550,9 +553,10 @@
   },
   "watch/structured-output-source-checks.html": {
     "previous": "Watch the English film: A tidy shape and a true statement are different checks.",
-    "description": "Watch Noor check an AI-generated delivery date against a supplier quote. The English film shows how a correctly formatted response can still contain a false claim.",
+    "description": "Watch Noor check an AI-generated delivery date against a supplier quote. The English film shows how a well-formatted response can still contain a false claim.",
     "previous_title": "Watch: Structured AI output: correct shape is not truth",
-    "title": "Structured AI output | Supplier quote video"
+    "title": "Structured AI output | Supplier quote video",
+    "superseded_description": "Watch Noor check an AI-generated delivery date against a supplier quote. The English film shows how a correctly formatted response can still contain a false claim."
   },
   "writing/agent-workflow-shared-bottlenecks.html": {
     "previous": "In a fictional dispatch library, adding more helpers does not shorten the queue: every independent task waits for the same key. The illustration asks where work must be coordinated and where it can proceed independently.",
@@ -560,7 +564,8 @@
   },
   "writing/ai-research-examination-understanding.html": {
     "previous": "Zara, a fictional research coordinator, receives an AI-generated result. A polished answer alone does not explain which assumptions support it, what was checked, or what its limitations mean.",
-    "description": "Zara reviews an AI-generated research result. Follow her questions about the evidence, assumptions and limitations behind a polished answer in this fictional case."
+    "description": "Zara reviews an AI-generated research result. Follow her questions about the evidence, assumptions and limitations behind the answer in this fictional case.",
+    "superseded_description": "Zara reviews an AI-generated research result. Follow her questions about the evidence, assumptions and limitations behind a polished answer in this fictional case."
   },
   "writing/building-energy-audit-decisions.html": {
     "previous": "A fictional building manager investigates a high energy bill. Follow the audit questions about equipment and daily operation before deciding what to replace.",
@@ -612,11 +617,11 @@
   },
   "ar/about.html": {
     "previous": "السيرة المهنية لأحمدرضا صمدي، رائد أعمال تقني مقيم في دبي، شريك مؤسس وقائد تقني في Appraiva وشريك مؤسس ورئيس تنفيذي لمجموعة رويال أبراج. خبراته وأعماله.",
-    "description": "أحمدرضا صمدي، المعروف أيضا باسم أحمد صمدي، رائد أعمال في مجال التقنية مقيم في دبي. شريك مؤسس وقائد تقني في Appraiva. شريك مؤسس ورئيس تنفيذي في Royal Abraj Group بدبي",
+    "description": "أحمدرضا صمدي، المعروف باسم أحمد صمدي، رائد أعمال في مجال التقنية مقيم في دبي. شريك مؤسس وقائد تقني في Appraiva. شريك مؤسس ورئيس تنفيذي في Royal Abraj Group.",
     "previous_title": "عن أحمدرضا صمدي | السيرة المهنية والخبرات",
     "title": "السيرة المهنية لأحمدرضا صمدي، رائد أعمال في مجال التقنية",
     "superseded_title": "سيرة أحمدرضا صمدي رائد الأعمال التقنية والمؤسس المشارك",
-    "superseded_description": "تعرّف إلى أحمدرضا صمدي، المعروف أيضا باسم أحمد صمدي. يبني منتجات ذكاء اصطناعي بصفته شريكا مؤسسا وقائدا تقنيا في Appraiva، ويدير Royal Abraj Group من دبي."
+    "superseded_description": "أحمدرضا صمدي، المعروف أيضا باسم أحمد صمدي، رائد أعمال في مجال التقنية مقيم في دبي. شريك مؤسس وقائد تقني في Appraiva. شريك مؤسس ورئيس تنفيذي في Royal Abraj Group بدبي"
   },
   "ar/work/appraiva.html": {
     "previous": "أحمدرضا صمدي شريك مؤسس وقائد تقني في Appraiva، ويعمل عن بُعد من دبي في المعلومات العقارية بالذكاء الاصطناعي لدى الشركة الموجودة في كليفلاند، أوهايو.",
@@ -738,9 +743,10 @@
   },
   "fa/writing/ai-agent-safety-boundaries.html": {
     "previous": "وقتی دستیار هوش مصنوعی می‌تواند اقدام کند، چه مرزهایی لازم است؟ توضیح احمدرضا صمدی درباره مجوزها، NVIDIA OpenShell و طرح مرجع Sentry.",
-    "description": "برای عامل هوش مصنوعی مشخص کنید کدام حساب، داده و ابزار را در اختیار دارد. ببینید مجوز کجا اعمال می‌شود، چه اقدامی تأیید انسانی می‌خواهد و دسترسی چگونه لغو می‌شود.",
+    "description": "برای عامل هوش مصنوعی مشخص کنید کدام حساب، داده و ابزار را در اختیار دارد. مجوز کجا اعمال می‌شود، چه اقدامی تأیید انسانی می‌خواهد و دسترسی چگونه لغو می‌شود؟",
     "previous_title": "امنیت عامل‌های هوش مصنوعی: تعیین مرز پیش از اقدام | احمدرضا صمدی",
-    "title": "امنیت عامل هوش مصنوعی؛ تعیین دسترسی ابزارها و تأیید انسانی"
+    "title": "امنیت عامل هوش مصنوعی؛ تعیین دسترسی ابزارها و تأیید انسانی",
+    "superseded_description": "برای عامل هوش مصنوعی مشخص کنید کدام حساب، داده و ابزار را در اختیار دارد. ببینید مجوز کجا اعمال می‌شود، چه اقدامی تأیید انسانی می‌خواهد و دسترسی چگونه لغو می‌شود."
   },
   "fa/writing/ai-home-value-estimates.html": {
     "previous": "در ارزش‌گذاری ملک با هوش مصنوعی، اطلاعات به‌روز، فروش‌های قابل‌مقایسه و عدم‌قطعیت را بررسی کنید و اختلاف برآوردها را با شواهد بسنجید.",
@@ -864,9 +870,10 @@
   },
   "press.html": {
     "previous": "Download biographies and a portrait of Ahmadreza Samadi, who builds AI products at Appraiva and runs Royal Abraj Group in Dubai. Find his roles and public work.",
-    "description": "Find Ahmadreza Samadi’s short and long biographies, portrait and official profiles. Check his Dubai base and his current roles at Appraiva and Royal Abraj Group.",
+    "description": "Find Ahmadreza Samadi’s short and long biographies, portrait and official profiles. Check his Dubai base and his roles at Appraiva and Royal Abraj Group.",
     "previous_title": "Press & media kit | Ahmadreza Samadi",
-    "title": "Ahmadreza Samadi press kit, biography and founder roles"
+    "title": "Ahmadreza Samadi press kit, biography and founder roles",
+    "superseded_description": "Find Ahmadreza Samadi’s short and long biographies, portrait and official profiles. Check his Dubai base and his current roles at Appraiva and Royal Abraj Group."
   },
   "tools/dubai-purchase-cost.html": {
     "previous": "Estimate buyer-paid components for a completed residential purchase using dated fee rules, explicit payer shares and your actual quotes.",
@@ -1289,5 +1296,16 @@
     "description": "Watch the English film: in a fictional hotel, Leila checks an AI meeting-room quote and finds an old price list behind the fluent answer. Check the record.",
     "previous_title": "Watch: RAG: check the record behind an AI answer",
     "title": "RAG and stale records | Hotel quote video"
+  },
+  "watch/ai-confidence.html": {
+    "previous": "By Ahmadreza Samadi. An animated fictional museum example explains confident AI mistakes and how to check evidence. English narration and captions.",
+    "description": "By Ahmadreza Samadi. An animated fictional museum example explains confident AI mistakes and how to check evidence. English narration and captions.",
+    "previous_title": "Watch: Why AI sounds confident when wrong | Ahmadreza Samadi",
+    "title": "Watch: Why AI sounds sure when wrong | Ahmadreza Samadi"
+  },
+  "ar/writing/where-wearable-ai-computation-runs.html": {
+    "previous": "يرسل المستشعر في رسمنا المفاهيمي إشارة إلى معالج قريب. أسئلتنا الأصلية: أي مهمة محلية، وماذا يرسل، وماذا يحدث دون اتصال؟ لا يحدد تشغيل نموذج محلي كل سلوك التطبيق.",
+    "description": "يرسل المستشعر في رسمنا المفاهيمي إشارة إلى معالج قريب. أي مهمة محلية، وماذا يرسل، وماذا يحدث دون اتصال؟ لا يحدد تشغيل نموذج محلي كل سلوك التطبيق.",
+    "superseded_description": "يرسل المستشعر في رسمنا المفاهيمي إشارة إلى معالج قريب. أسئلتنا الأصلية: أي مهمة محلية، وماذا يرسل، وماذا يحدث دون اتصال؟ لا يحدد تشغيل نموذج محلي كل سلوك التطبيق."
   }
 }

@@ -1,3 +1,11 @@
+---
+canonical: "https://a-samadi.com/ar/work/appraiva.html"
+language: "ar"
+title: "كيف يربط أحمدرضا صمدي صور العقارات ببياناتها في Appraiva"
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi"}
+dates: [{"entity": "https://a-samadi.com/ar/work/appraiva.html#webpage", "dateModified": "2026-12-15T02:39:58+03:30"}]
+---
+
 العمل المهني
 
 # Appraiva: من صور العقارات إلى دعم القرار

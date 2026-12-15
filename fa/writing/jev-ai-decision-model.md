@@ -1,3 +1,11 @@
+---
+canonical: "https://a-samadi.com/fa/writing/jev-ai-decision-model.html"
+language: "fa"
+title: "Jev چیست؟ مدل تصمیم‌گیری TypeSafe AI به زبان ساده"
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi"}
+dates: [{"entity": "https://a-samadi.com/fa/writing/jev-ai-decision-model.html#article", "datePublished": "2026-09-25", "dateModified": "2026-12-07T17:30:16+03:30"}, {"entity": "https://a-samadi.com/fa/writing/jev-ai-decision-model.html", "dateModified": "2026-12-07T17:30:16+03:30"}]
+---
+
 تحلیل · مدل‌های تصمیم‌گیر هوش مصنوعی
 
 # Jev: مدل تصمیم‌گیر هوش مصنوعی، نه یک چت‌بات دیگر

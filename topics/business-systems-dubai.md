@@ -1,3 +1,11 @@
+---
+canonical: "https://a-samadi.com/topics/business-systems-dubai.html"
+language: "en"
+title: "AI agent safety and business operations in Dubai"
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+dates: [{"entity": "https://a-samadi.com/topics/business-systems-dubai.html#page", "dateModified": "2026-12-15T11:47:48+03:30"}]
+---
+
 Reading path · AI in business
 
 # AI and business systems

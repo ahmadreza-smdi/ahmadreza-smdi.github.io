@@ -14,6 +14,12 @@ ROOT = Path(__file__).resolve().parent.parent
 from site_structure import localized_source
 html = localized_source((ROOT / 'tools/before-you-build-ai.html').read_text())
 html = re.sub(r'<!-- follow-subscribe:start -->.*?<!-- follow-subscribe:end -->\n?', '', html, flags=re.S)
+# The frozen dictionaries key the four social tags to their earlier English copy.
+for key, value in (('title', 'Before You Build the AI — Ahmadreza Samadi'),
+                   ('description', 'One decision. The evidence behind it. A useful first experiment.')):
+    html = re.sub(r'(<meta (?:property="og:|name="twitter:)' + key + r'" content=")[^"]*',
+                  lambda m: m[1] + value, html)
+
 script = (ROOT / 'js/decision-guide.js').read_text()
 for lang in ('fa', 'ar'):
     data = json.loads((ROOT / f'locales/decision-guide-{lang}.json').read_text())

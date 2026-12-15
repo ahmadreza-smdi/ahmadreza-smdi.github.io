@@ -1,3 +1,11 @@
+---
+canonical: "https://a-samadi.com/ar/"
+language: "ar"
+title: "أحمدرضا صمدي | السيرة المهنية لرائد أعمال تقني في دبي"
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+dates: [{"entity": "https://a-samadi.com/ar/#profile", "dateModified": "2026-11-13T16:25:17+03:30"}, {"entity": "CreativeWork", "datePublished": "2024-01-12"}]
+---
+
 رائد أعمال تقني · دبي، الإمارات
 
 # أحمدرضا صمدي

@@ -1,3 +1,11 @@
+---
+canonical: "https://a-samadi.com/ar/writing/jev-ai-decision-model.html"
+language: "ar"
+title: "ما نموذج Jev لاتخاذ القرارات وكيف يوجّه مهمة في سير العمل؟"
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi"}
+dates: [{"entity": "https://a-samadi.com/ar/writing/jev-ai-decision-model.html#article", "datePublished": "2026-09-25", "dateModified": "2026-12-07T17:32:16+03:30"}, {"entity": "https://a-samadi.com/ar/writing/jev-ai-decision-model.html", "dateModified": "2026-12-07T17:32:16+03:30"}]
+---
+
 تحليل · نماذج القرار بالذكاء الاصطناعي
 
 # Jev: نموذج قرار بالذكاء الاصطناعي وليس روبوت محادثة آخر

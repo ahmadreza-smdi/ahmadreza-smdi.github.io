@@ -1,3 +1,11 @@
+---
+canonical: "https://a-samadi.com/fa/writing/why-full-storage-slows-computer.html"
+language: "fa"
+title: "چرا پر شدن درایو حتی با وجود رم آزاد کامپیوتر را کند می‌کند؟"
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+dates: [{"entity": "https://a-samadi.com/fa/writing/why-full-storage-slows-computer.html#article", "datePublished": "2026-10-09", "dateModified": "2026-12-15T11:21:05+03:30"}, {"entity": "https://a-samadi.com/fa/writing/why-full-storage-slows-computer.html", "dateModified": "2026-12-15T11:21:05+03:30"}]
+---
+
 توضیح ساده · دانش کامپیوتر
 
 # چرا وقتی فضای ذخیره‌سازی تقریباً پر است، کامپیوتر کند می‌شود؟
