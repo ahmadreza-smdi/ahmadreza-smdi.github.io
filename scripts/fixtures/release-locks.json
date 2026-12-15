@@ -1,0 +1,542 @@
+{
+  "about.html": {
+    "until": "2027-02-02",
+    "blob": "888686de8df8af860d8352c32c28870d67294b29"
+  },
+  "ar/index.html": {
+    "until": "2027-01-06",
+    "blob": "fbba59adf3f06b66fc4113fe96ba3722f84d2c8e"
+  },
+  "ar/press.html": {
+    "until": "2027-02-02",
+    "blob": "f495b08406bc0a2a2be4fdf57a15e7746d78c3d2"
+  },
+  "ar/tools/before-you-build-ai.html": {
+    "until": "2027-02-02",
+    "blob": "d8d14e3ef1902d15f272e20baf46da684b85b460"
+  },
+  "ar/topics/ai-real-estate.html": {
+    "until": "2027-02-02",
+    "blob": "d4716721855ca3aa4425f76bae0076758c4193fa"
+  },
+  "ar/work/appraiva.html": {
+    "until": "2027-02-02",
+    "blob": "084c47c38ddaa26ee7b996dbc912f8f0d7fcd21f"
+  },
+  "ar/work/royal-abraj.html": {
+    "until": "2027-02-02",
+    "blob": "70ad070432e494d391af45bcaff6ed4e963f082f"
+  },
+  "ar/writing/ai-agent-safety-boundaries.html": {
+    "until": "2027-01-06",
+    "blob": "79989f1f034aaa5fad9fc6c1b9592ecc6533e79d"
+  },
+  "ar/writing/ai-home-value-estimates.html": {
+    "until": "2027-02-02",
+    "blob": "63285fe8a37f04519407bb2ac7a1a7294ac57284"
+  },
+  "ar/writing/ai-rental-yield-cash-flow.html": {
+    "until": "2027-02-02",
+    "blob": "0c6d6ed6fbbe96ef5ef8c3955373296db0f1eed5"
+  },
+  "ar/writing/building-laser-scans-point-clouds-explained.html": {
+    "until": "2027-02-02",
+    "blob": "ddd664bba04f342b974b82132c92f12026a2531c"
+  },
+  "ar/writing/chatgpt-intelligent-ui-explained.html": {
+    "until": "2027-02-02",
+    "blob": "5f45d5c9c6baf2463dc290f625baa8ace47d2d8d"
+  },
+  "ar/writing/computer-agent-check-result.html": {
+    "until": "2027-02-02",
+    "blob": "5563213f22d64cf72c6fe1c41e17540357e6dd00"
+  },
+  "ar/writing/connected-ai-apps.html": {
+    "until": "2027-02-02",
+    "blob": "948af22e4b61c0cbea5da7eff57e1a7f5dec66ae"
+  },
+  "ar/writing/foldable-two-batteries.html": {
+    "until": "2027-02-02",
+    "blob": "5a6046de0c6e5eb24d8981686fb60296754db831"
+  },
+  "ar/writing/geospatial-ai-map-answer-review.html": {
+    "until": "2027-02-02",
+    "blob": "cd47fafdbb8b573726cf626f4bbcb5cd5fd65cd1"
+  },
+  "ar/writing/how-many-coffees-to-break-even.html": {
+    "until": "2027-02-02",
+    "blob": "dceb38a8a9b0c333b7097c6df92a435c05521288"
+  },
+  "ar/writing/how-photo-text-recognition-works.html": {
+    "until": "2027-02-02",
+    "blob": "e3c99f6077f226deeb72985ce0048bebd9c1d56c"
+  },
+  "ar/writing/how-satellite-messaging-works.html": {
+    "until": "2027-02-02",
+    "blob": "6435af00cf92d9b987e4936c29e9b3eacb8e160a"
+  },
+  "ar/writing/how-zip-files-work.html": {
+    "until": "2027-02-02",
+    "blob": "990be6ad237e37cc450eabc3d4d945f9a1cf448c"
+  },
+  "ar/writing/incognito-private-browsing.html": {
+    "until": "2027-01-06",
+    "blob": "cbb1905e4ee33c6fc810e5b31f5eb1fb7a631bbe"
+  },
+  "ar/writing/index.html": {
+    "until": "2027-02-02",
+    "blob": "9075915d2f4c423b947bd248ee3bd4b5933e04e3"
+  },
+  "ar/writing/iphone-duo-price-per-day.html": {
+    "until": "2027-02-02",
+    "blob": "e33258b004333d42964984d1309ac7f18b461f61"
+  },
+  "ar/writing/jev-ai-decision-model.html": {
+    "until": "2027-01-06",
+    "blob": "3b1559180c3b0d291b07d3302d1f3459f118a357"
+  },
+  "ar/writing/passkeys-face-id.html": {
+    "until": "2027-01-06",
+    "blob": "383da2a125d3df803cdab8f7026f0be50862ae8e"
+  },
+  "ar/writing/small-ai-models-task-routing-explained.html": {
+    "until": "2027-02-02",
+    "blob": "7e44edef3f147e7ce82a0759fa90ef9a43a0f7d1"
+  },
+  "ar/writing/tesla-roadster-flight-claim.html": {
+    "until": "2027-02-02",
+    "blob": "a3be08a15f1db07abd7cb6c96e476ec1b12aaed4"
+  },
+  "ar/writing/verify-ai-image-claims.html": {
+    "until": "2027-02-02",
+    "blob": "4c4e897bfd906a3e1adabc21f52c463c33670e5a"
+  },
+  "ar/writing/what-accept-cookies-means.html": {
+    "until": "2027-02-02",
+    "blob": "81efdb97a980e56f029bd87b4aa2c6cd61ac9dbc"
+  },
+  "ar/writing/why-ai-loses-earlier-chat-context.html": {
+    "until": "2027-02-02",
+    "blob": "cfd04b213dc23e35aeff1dd2308dffba696487ef"
+  },
+  "ar/writing/why-ai-sounds-confident.html": {
+    "until": "2027-02-02",
+    "blob": "e9d728e44dfc35296298fd4d6948b318da602496"
+  },
+  "ar/writing/why-full-storage-slows-computer.html": {
+    "until": "2027-02-02",
+    "blob": "a04feb1329f15360de826c09b82c5ce4ba9c2106"
+  },
+  "ar/writing/why-phone-stops-charging-at-80.html": {
+    "until": "2027-01-06",
+    "blob": "050f7ec87a67f8ead4b097297b163a49693dc94d"
+  },
+  "ar/writing/why-usb-c-cables-differ.html": {
+    "until": "2027-02-02",
+    "blob": "34d0ef10d57618140a8e7638c83ed738755356eb"
+  },
+  "ar/writing/why-wifi-is-slow-with-full-bars.html": {
+    "until": "2027-02-02",
+    "blob": "4b0ab6463dcf88155e72c399d7da03338b1f22b9"
+  },
+  "assets/profile/ahmadreza-samadi-facts.pdf": {
+    "until": "2027-02-02",
+    "blob": "ed9f03f1b5f9ea5b5a85e135bd011f2ff5f0969b"
+  },
+  "assets/writing/ai-data-center-site-readiness/ai-data-center-site-readiness-carousel.pdf": {
+    "until": "2027-02-02",
+    "blob": "7a174e0df11dd853a9a97ef2f27dedd252eee349"
+  },
+  "assets/writing/bacnet-building-devices-common-language/bacnet-building-devices-common-language-carousel.pdf": {
+    "until": "2027-02-02",
+    "blob": "59f4ed48adb24080f918955dc87a9ec5b2022409"
+  },
+  "assets/writing/dubai-property-tokenisation-explained/dubai-property-tokenisation-explained-carousel.pdf": {
+    "until": "2027-02-02",
+    "blob": "1afadd0a26061a9bfa9e413b8dd64d43c1068882"
+  },
+  "assets/writing/on-device-ai-scam-warnings-explained/on-device-ai-scam-warnings-explained-carousel.pdf": {
+    "until": "2027-02-02",
+    "blob": "c1dbe46bc6f453c1178bcb97c494d311d74e51bd"
+  },
+  "carousels/dubai-project-status-check.html": {
+    "until": "2027-02-02",
+    "blob": "44209efda8da35bd7dcee4864ef04616fd59ba53"
+  },
+  "carousels/index.html": {
+    "until": "2027-02-02",
+    "blob": "7769974de6c3ef5fc37e42e7cb133f53d0457fa7"
+  },
+  "fa/about.html": {
+    "until": "2027-02-02",
+    "blob": "8064536f96f988d34d0787c054c53a7a13fe372d"
+  },
+  "fa/index.html": {
+    "until": "2027-01-06",
+    "blob": "f24bd991b129d03548145e7aa78ca29b28778b67"
+  },
+  "fa/now.html": {
+    "until": "2027-02-02",
+    "blob": "357c2daf6d4c90fa39c42dcccd28ba6d18ff23ea"
+  },
+  "fa/press.html": {
+    "until": "2027-02-02",
+    "blob": "7ea23815fc5d6b9991935857ca75e8d1fe9b502b"
+  },
+  "fa/tools/before-you-build-ai.html": {
+    "until": "2027-02-02",
+    "blob": "f70fab38292730d44de45f29df36b25938e4efbd"
+  },
+  "fa/topics/ai-real-estate.html": {
+    "until": "2027-02-02",
+    "blob": "51821aaf02ef4530d9c9f1e931a94e6670ce1409"
+  },
+  "fa/topics/tech-explained.html": {
+    "until": "2027-02-02",
+    "blob": "4262a0b594ca85020d076fa24923bfad25bbdcb8"
+  },
+  "fa/work/appraiva.html": {
+    "until": "2027-02-02",
+    "blob": "207dbd259d94b62bdecc6d6d7fc26be0fec17d3a"
+  },
+  "fa/work/index.html": {
+    "until": "2027-02-02",
+    "blob": "0ed9fee784ea1f66ee7acbea2cf92f577775e022"
+  },
+  "fa/work/oxfam-novib.html": {
+    "until": "2027-02-02",
+    "blob": "b892ddd1005f65243f92f391eb3cc820f5fefe84"
+  },
+  "fa/work/royal-abraj.html": {
+    "until": "2027-02-02",
+    "blob": "ea02395171315dac8eb3da12be369e143003c73e"
+  },
+  "fa/writing/ai-agent-permissions-ability-authority.html": {
+    "until": "2027-02-02",
+    "blob": "632c42b36cff5f5cfd25956b8cdae4cc3a2ff6d0"
+  },
+  "fa/writing/ai-human-review-real-estate.html": {
+    "until": "2027-02-02",
+    "blob": "f7c6abe7ff46ac6bf1710176df4b818eb33f6abb"
+  },
+  "fa/writing/ai-rental-yield-cash-flow.html": {
+    "until": "2027-02-02",
+    "blob": "f4b36869a513230762e48f91387d90a433af2199"
+  },
+  "fa/writing/building-laser-scans-point-clouds-explained.html": {
+    "until": "2027-02-02",
+    "blob": "ca26fbe251bc5e189f25cc931116b4e23b6e8462"
+  },
+  "fa/writing/chatgpt-intelligent-ui-explained.html": {
+    "until": "2027-02-02",
+    "blob": "5f2156760679937ca595c8bfe238645f71814b89"
+  },
+  "fa/writing/dubai-property-tokenisation-explained.html": {
+    "until": "2027-02-02",
+    "blob": "a3d3215387c04c87c12331e3e7d6a7f249fe99f5"
+  },
+  "fa/writing/foldable-two-batteries.html": {
+    "until": "2027-02-02",
+    "blob": "8e8349d2fa3ff7fff91f1d634a508bd98d6c55f5"
+  },
+  "fa/writing/how-contactless-cards-work.html": {
+    "until": "2027-01-06",
+    "blob": "46c85f12ed19abe16d7fbde8f9c6ca99f9e67db7"
+  },
+  "fa/writing/how-many-coffees-to-break-even.html": {
+    "until": "2027-02-02",
+    "blob": "a8eb7755f8f33e15ac2c156649601149b59a0f1f"
+  },
+  "fa/writing/how-photo-text-recognition-works.html": {
+    "until": "2027-02-02",
+    "blob": "feacc74fa79084b18151b5b0ea2ac56af5e3a9b9"
+  },
+  "fa/writing/how-zip-files-work.html": {
+    "until": "2027-01-06",
+    "blob": "d7f3c940179a61f214c59406b3d82b61f8752eeb"
+  },
+  "fa/writing/human-review-property-ai-checklist.html": {
+    "until": "2027-02-02",
+    "blob": "61c518a8f39c9c7194d5247897a9cace06a37bed"
+  },
+  "fa/writing/incognito-private-browsing.html": {
+    "until": "2027-02-02",
+    "blob": "1d36f7367b905634251ae5dc87bc1d8ae6ce42ae"
+  },
+  "fa/writing/index.html": {
+    "until": "2027-02-02",
+    "blob": "6dbaab6638277b89441f6f544f174ae4b313e233"
+  },
+  "fa/writing/iphone-duo-price-per-day.html": {
+    "until": "2027-02-02",
+    "blob": "b069c23671e1f631900b6e604308c332df426902"
+  },
+  "fa/writing/jev-ai-decision-model.html": {
+    "until": "2027-01-06",
+    "blob": "7937544b9bdd1e4f3d02c59b00b8e9719e3741e9"
+  },
+  "fa/writing/on-device-ai-scam-warnings-explained.html": {
+    "until": "2027-02-02",
+    "blob": "8e31930321d6ef9653cede6877c4d6b51ab7b979"
+  },
+  "fa/writing/passkeys-face-id.html": {
+    "until": "2027-01-06",
+    "blob": "5cf1ceb4cd5774d5c1379555a3f2f9dbf9505d22"
+  },
+  "fa/writing/phone-location-across-street.html": {
+    "until": "2027-02-02",
+    "blob": "b7020a033d6f561b945d1cd112327870153074c3"
+  },
+  "fa/writing/property-comparables-evidence.html": {
+    "until": "2027-02-02",
+    "blob": "4f880f6a86caecc094ce7d1936af0da0c0d17d0b"
+  },
+  "fa/writing/property-data-enrichment.html": {
+    "until": "2027-02-02",
+    "blob": "e72d23e7f326e22eec4aabe79022332e7b9e54c2"
+  },
+  "fa/writing/small-ai-models-task-routing-explained.html": {
+    "until": "2027-02-02",
+    "blob": "cda4d849e4d43d6e19df9a862727e8aa35d91286"
+  },
+  "fa/writing/start-with-the-decision.html": {
+    "until": "2027-02-02",
+    "blob": "36128c71fdb931f0409d44c5fa5c081595853b5d"
+  },
+  "fa/writing/tesla-roadster-flight-claim.html": {
+    "until": "2027-02-02",
+    "blob": "0fb72cc0df6ebbcc07b785cb59d9af03c251598b"
+  },
+  "fa/writing/verify-ai-image-claims.html": {
+    "until": "2027-02-02",
+    "blob": "9952c2c4f4988fdc65e0bbe20cc684418a63dfd6"
+  },
+  "fa/writing/what-accept-cookies-means.html": {
+    "until": "2027-01-06",
+    "blob": "21ffd5b59144221813ed0d1f9f79287ccba66964"
+  },
+  "fa/writing/which-dubai-property-source.html": {
+    "until": "2027-02-02",
+    "blob": "980382f722ebc084287f2ee165a5436aaa86cfcd"
+  },
+  "fa/writing/why-ai-sounds-confident.html": {
+    "until": "2027-02-02",
+    "blob": "f06a060626f6e29b9344d7ddc92846de8d302f80"
+  },
+  "fa/writing/why-rent-to-value-is-not-property-yield.html": {
+    "until": "2027-02-02",
+    "blob": "8fcd7f681dc36c365344d0d580791ad8de529789"
+  },
+  "fa/writing/why-wifi-is-slow-with-full-bars.html": {
+    "until": "2027-02-02",
+    "blob": "52067a12e646d0cad870166f6708083d812d1f27"
+  },
+  "index.html": {
+    "until": "2027-01-06",
+    "blob": "6311e13f89a7875fc0b195d6fb74b415467c3159"
+  },
+  "speaking.html": {
+    "until": "2027-02-02",
+    "blob": "666188501e174d2d17c7c7c629ec2c2b4bf19e7c"
+  },
+  "studies/explorer.html": {
+    "until": "2027-01-06",
+    "blob": "039db164e90d4afc6ac7f6598651e902ddc8383c"
+  },
+  "studies/index.html": {
+    "until": "2027-02-02",
+    "blob": "f22128f219623748cb6364d5f6dc7d2f56a46c99"
+  },
+  "studies/rent-burden/index.html": {
+    "until": "2027-02-02",
+    "blob": "efaf6119428e4daa5c12c901169118fcef5dfa20"
+  },
+  "studies/rent-own-2026/embed.html": {
+    "until": "2027-01-06",
+    "blob": "a6c4bd8b7e269734d483d1f7a5d4df1650951e36"
+  },
+  "studies/rent-own-2026/index.html": {
+    "until": "2027-02-02",
+    "blob": "2e664119572fd1f18aec603903356d1afed92464"
+  },
+  "tools/dubai-purchase-cost.html": {
+    "until": "2027-02-02",
+    "blob": "dc13b5941181e7868bda2d6c040abc6f70d222cb"
+  },
+  "tools/dubai-rental-yield.html": {
+    "until": "2027-02-02",
+    "blob": "1360695e015ff601bc4cde37329691307ccff4d0"
+  },
+  "work/appraiva.html": {
+    "until": "2027-02-02",
+    "blob": "b9b40f6532967b92ee024ba0727e96ff5632dd58"
+  },
+  "work/index.html": {
+    "until": "2027-02-02",
+    "blob": "5dc6b614c287c19d51fdd1c959840becb6595e42"
+  },
+  "work/oxfam-novib.html": {
+    "until": "2027-02-02",
+    "blob": "4978e0d29c7486b137fec64940f3d93c7c001b61"
+  },
+  "work/royal-abraj.html": {
+    "until": "2027-02-02",
+    "blob": "26ac76a69b279b06c63af853c48fd044fd9d86e1"
+  },
+  "writing/ai-agent-safety-boundaries.html": {
+    "until": "2027-01-06",
+    "blob": "920ba5d8e3214380ca635846022d079181807d56"
+  },
+  "writing/ai-cost-per-verified-result.html": {
+    "until": "2027-01-06",
+    "blob": "59daed77bcf00213a5e2290b4cb154d7c7b5b584"
+  },
+  "writing/ai-home-value-estimates.html": {
+    "until": "2027-01-06",
+    "blob": "cc0a9a8a3cb2bf0e2f7818e3869765227c9751c6"
+  },
+  "writing/ai-human-review-real-estate.html": {
+    "until": "2027-02-02",
+    "blob": "97b10d33fc30647f179ceffc86ee46209e15c061"
+  },
+  "writing/avm-vs-appraisal.html": {
+    "until": "2027-01-06",
+    "blob": "ba52451a06b000a504a8ab807b1eaf3e12cf8e2c"
+  },
+  "writing/building-digital-twin-data-freshness.html": {
+    "until": "2027-01-06",
+    "blob": "7e203edf172710debf33e31452c98892df9bfa2a"
+  },
+  "writing/building-energy-audit-decisions.html": {
+    "until": "2027-01-06",
+    "blob": "c33419a7d18cc827f321ee03f63177ebcee21c2c"
+  },
+  "writing/cash-conversion-cycle-clocks.html": {
+    "until": "2027-02-02",
+    "blob": "53b7d51c715648a2d09fe3035d8873df774be298"
+  },
+  "writing/chatgpt-intelligent-ui-explained.html": {
+    "until": "2027-02-02",
+    "blob": "23283b7c6f11b6541e90c4bea02a52b0a42de65c"
+  },
+  "writing/connected-ai-apps.html": {
+    "until": "2027-02-02",
+    "blob": "50a22f319a71dd8ac94f23f734382fbaedbb5156"
+  },
+  "writing/dubai-service-charge-same-rent.html": {
+    "until": "2027-02-02",
+    "blob": "9ec174041f044bfecbfef15a68cacf2befc58e7e"
+  },
+  "writing/foldable-two-batteries.html": {
+    "until": "2027-01-06",
+    "blob": "edc3f251c53d4ee63b8d371bc7ff7423e2f20a66"
+  },
+  "writing/how-building-digital-twins-work.html": {
+    "until": "2027-02-02",
+    "blob": "f77f974d63462ce6fe1c1316dac3be61bdfb4790"
+  },
+  "writing/how-contactless-cards-work.html": {
+    "until": "2027-01-06",
+    "blob": "5946617265326f61d7e94476be88cbd82e1459ee"
+  },
+  "writing/how-many-coffees-to-break-even.html": {
+    "until": "2027-02-02",
+    "blob": "573481896c106e609c8e7e652cc75d71811767d4"
+  },
+  "writing/how-photo-text-recognition-works.html": {
+    "until": "2027-02-02",
+    "blob": "8a8d7a24e6678815ebe8909a8519c4a6bcb94832"
+  },
+  "writing/how-satellite-messaging-works.html": {
+    "until": "2027-01-06",
+    "blob": "b9d06c0e646f8502f35a267bc47477ecc7649987"
+  },
+  "writing/how-zip-files-work.html": {
+    "until": "2027-01-06",
+    "blob": "6caa2a5c2ece7ac8d0f42b37a743954afc12d9f4"
+  },
+  "writing/human-review-property-ai-checklist.html": {
+    "until": "2027-02-02",
+    "blob": "e8960fd8c28a2055118d284405152babba9afdd0"
+  },
+  "writing/incognito-private-browsing.html": {
+    "until": "2027-01-06",
+    "blob": "70f52e2cd8c2670780c146abb9a47e303a0b3402"
+  },
+  "writing/index.html": {
+    "until": "2027-02-02",
+    "blob": "4ae0827f0bd2522ba2c73cb6f2fe3a73d4afaf17"
+  },
+  "writing/iphone-duo-price-per-day.html": {
+    "until": "2027-02-02",
+    "blob": "4130849fadc6b427b8710ad6b6d58ce753624923"
+  },
+  "writing/jev-ai-decision-model.html": {
+    "until": "2027-01-06",
+    "blob": "e1abb0f5a6502387bb841b18536ba6abec5eb65a"
+  },
+  "writing/passkeys-face-id.html": {
+    "until": "2027-01-06",
+    "blob": "713360ef378174151303caa309a87f7647dd8495"
+  },
+  "writing/phone-location-across-street.html": {
+    "until": "2027-02-02",
+    "blob": "5d111edd852c138235446297a0f1efc80552dda6"
+  },
+  "writing/property-comparables-evidence.html": {
+    "until": "2027-01-06",
+    "blob": "cf6fc735da2478a48da6f67ecbca61959b916032"
+  },
+  "writing/rent-or-buy-five-numbers.html": {
+    "until": "2027-02-02",
+    "blob": "db1b0765ab9262fa69daa51a96f5ddc0a7f6263a"
+  },
+  "writing/start-with-the-decision.html": {
+    "until": "2027-02-02",
+    "blob": "dcbf7ccceb1a20579cc73c3462e5a6994d74921d"
+  },
+  "writing/tesla-roadster-flight-claim.html": {
+    "until": "2027-02-02",
+    "blob": "1145b8c81fb0d943d4436a8686c9ae8cf55fdf9a"
+  },
+  "writing/verify-ai-image-claims.html": {
+    "until": "2027-01-06",
+    "blob": "75f450de82644a51518392ce7fdd84b849e2ee8a"
+  },
+  "writing/what-accept-cookies-means.html": {
+    "until": "2027-01-06",
+    "blob": "0f2e19887edbb825e2384d15e8ca886ae738465a"
+  },
+  "writing/where-wearable-ai-computation-runs.html": {
+    "until": "2027-02-02",
+    "blob": "75801d802cbac41bb5cd6a09ba1d5a236187cce5"
+  },
+  "writing/which-dubai-property-source.html": {
+    "until": "2027-02-02",
+    "blob": "de7b4a90c8f9e8d00e26017196e566fea08102ff"
+  },
+  "writing/why-ai-loses-earlier-chat-context.html": {
+    "until": "2027-02-02",
+    "blob": "35476da87935606132bd4987bd7e93030e03b25b"
+  },
+  "writing/why-ai-sounds-confident.html": {
+    "until": "2027-02-02",
+    "blob": "623104ea23c9b600cef4bbf390c814176073051f"
+  },
+  "writing/why-full-storage-slows-computer.html": {
+    "until": "2027-01-06",
+    "blob": "9425b6d77c69ff42b20e497e65908423892d9563"
+  },
+  "writing/why-phone-stops-charging-at-80.html": {
+    "until": "2027-01-06",
+    "blob": "abf548eb9f35ff56841f921bed1e4a9e3f665f03"
+  },
+  "writing/why-usb-c-cables-differ.html": {
+    "until": "2027-01-06",
+    "blob": "ef67c10daf3ea2c2279d99afa655a473b187940d"
+  },
+  "writing/why-wifi-is-slow-with-full-bars.html": {
+    "until": "2027-01-06",
+    "blob": "d33162a15eb36b0e903c6376745aec78a2b1ebea"
+  }
+}

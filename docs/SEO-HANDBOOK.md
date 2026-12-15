@@ -58,3 +58,7 @@ Run `python3 scripts/check_readiness.py` through the usual offline suite. The si
 - For sourced edits, read each new claim against its visible citation before updating the prose and passage hashes in `scripts/fixtures/reviewed-sources.json`. The guard detects changes and separated references.
 - `check_template_budgets.py` checks estimated initial bytes against a limit for each template, including the explorer data.
 - Repeat five in-app runs per affected sample after code, style or sampled HTML changes. Update `scripts/fixtures/template-budgets.json` with reviewed fingerprints and measured longest tasks of at most 300 ms per run.
+
+### Published change history
+
+Run `python3 scripts/changes_since.py --since 2026-11-09 --until 2026-12-15` with current local `origin/site` history. Keep its CSV output outside the repository. Both dates include the full Tehran day. Each public URL has one row per affected day. The events column preserves each individual publication, reversal and shared stylesheet or script dependency. The January and February columns use the public file locks. A branch timestamp records publication to Git, not the instant a cache refreshed.

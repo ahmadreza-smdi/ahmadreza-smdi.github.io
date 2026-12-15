@@ -2,7 +2,7 @@
 
 # چرا وقتی فضای ذخیره‌سازی تقریباً پر است، کامپیوتر کند می‌شود؟
 
-حتی با وجود رم آزاد، رایانه برای فایل‌های موقت و نصب به‌روزرسانی‌ها به فضای خالی روی درایو نیاز دارد. درایو SSD هم گاهی برای نوشتن داده‌های تازه، داده‌های قبلی را جابه‌جا می‌کند. کمبود فضا می‌تواند این کارها را کند کند و تنها علت کندی رایانه نیست. [[منبع ۱]](https://support.apple.com/guide/mac-help/if-your-mac-runs-slowly-mchlp1731/mac) [[منبع ۲]](https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/free-up-drive-space-in-windows) [[منبع ۳]](https://support.microsoft.com/en-gb/windows/deployment/updates-lifecycle/free-up-space-for-windows-updates) [[منبع ۴]](https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/introduction-to-the-page-file)
+حتی با وجود رم آزاد، رایانه برای فایل‌های موقت و نصب به‌روزرسانی‌ها به فضای خالی روی درایو نیاز دارد. درایو SSD هم گاهی برای نوشتن داده‌های تازه، داده‌های قبلی را جابه‌جا می‌کند. کمبود فضا می‌تواند این کارها را کند کند و تنها علت کندی رایانه نیست. [[منبع ۱]](https://support.apple.com/guide/mac-help/if-your-mac-runs-slowly-mchlp1731/mac) [[منبع ۲]](https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/free-up-drive-space-in-windows) [[منبع ۳]](https://support.microsoft.com/en-gb/windows/deployment/updates-lifecycle/free-up-space-for-windows-updates) [[منبع ۴]](https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/introduction-to-the-page-file) [[منبع ۵]](https://www.kingston.com/en/blog/servers-and-data-centers/garbage-collection)
 
 نوشتهٔ [احمدرضا صمدی](https://a-samadi.com/fa/about.html) · ۹ اکتبر ۲۰۲۶ · [نسخهٔ انگلیسی](https://a-samadi.com/writing/why-full-storage-slows-computer.html)
 
@@ -38,7 +38,7 @@
 
 ## ۳. چرا SSD هنگام نوشتن دادهٔ جدید ممکن است دادهٔ موجود را جابه‌جا کند؟
 
-SSD محل ذخیره‌سازی بیشتر لپ‌تاپ‌های امروزی است. حافظه فلش داده را در قطعات کوچک می‌نویسد، اما گروه‌های بزرگ‌تری به نام بلوک را پاک می‌کند. برای استفاده دوباره از بلوکی که بخشی از آن اشغال است، ممکن است داده لازم را به جای دیگری ببرد، بلوک قدیمی را پاک کند و دوباره از آن استفاده کند. بلوک‌های آزاد کمتر می‌تواند جابه‌جایی هنگام نوشتن را بیشتر کند.
+حافظهٔ فلش در درایو SSD داده را در قطعات کوچک می‌نویسد، اما گروه‌های بزرگ‌تری به نام بلوک را پاک می‌کند. برای استفاده دوباره از بلوکی که بخشی از آن اشغال است، ممکن است داده لازم را به جای دیگری ببرد، بلوک قدیمی را پاک کند و دوباره از آن استفاده کند. بلوک‌های آزاد کمتر می‌تواند جابه‌جایی هنگام نوشتن را بیشتر کند.
 
 منبع: [Kingston: Garbage collection](https://www.kingston.com/en/blog/servers-and-data-centers/garbage-collection)
 

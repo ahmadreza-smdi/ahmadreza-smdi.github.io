@@ -747,7 +747,7 @@
     }
   },
   "fa/writing/ai-cost-per-verified-result.html": {
-    "prose_sha256": "c91e74cdafa86ffab833477bbfb7946cfe725983b59f6d9cd061141c88204fc4",
+    "prose_sha256": "faefd1b744faa425fef03109135811af16f680e1b9045846dcba8ef7cf90696d",
     "references": [
       "https://github.com/ahmadreza-smdi/ai-workflow-cost",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/v0.1.0"
@@ -766,7 +766,7 @@
         "https://github.com/ahmadreza-smdi/ai-workflow-cost",
         "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/v0.1.0"
       ],
-      "modified": "2026-12-15T02:44:12+03:30",
+      "modified": "2026-12-15T11:21:05+03:30",
       "article_citations": [
         "https://github.com/ahmadreza-smdi/ai-workflow-cost",
         "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/v0.1.0"
@@ -1027,7 +1027,7 @@
     }
   },
   "fa/writing/dubai-property-buying-costs.html": {
-    "prose_sha256": "5c281c952da1d13cb725e25bfda66fb3c794d1d1dd459bedec0dcf1ee8715e8c",
+    "prose_sha256": "e5ed07fb7339686464dbc325fe0e2ce25ac03328b649911c77cbad466881370c",
     "references": [
       "https://dubailand.gov.ae/en/eservices/property-sale-registration",
       "https://dubailand.gov.ae/en/eservices/request-for-mortgage-registration/"
@@ -1048,7 +1048,7 @@
         "https://dubailand.gov.ae/en/eservices/request-for-mortgage-registration/",
         "https://tax.gov.ae/en/faq.aspx?keyword=How+will+real+estate+be+treated%3F"
       ],
-      "modified": "2026-12-15T02:44:12+03:30",
+      "modified": "2026-12-15T11:21:05+03:30",
       "article_citations": [
         "https://dubailand.gov.ae/en/eservices/property-sale-registration",
         "https://dubailand.gov.ae/en/eservices/request-for-mortgage-registration/",
@@ -1707,7 +1707,7 @@
     }
   },
   "fa/writing/why-full-storage-slows-computer.html": {
-    "prose_sha256": "f31f20ed46457a5fd23b15501bf17d6dd25a09f73b0bf086266984683ee9297f",
+    "prose_sha256": "9d71850ee6f7c1887519064bc5261ed32943fd689c7f239be3d0fbd8e7decb30",
     "references": [
       "https://support.apple.com/guide/mac-help/if-your-mac-runs-slowly-mchlp1731/mac",
       "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/free-up-drive-space-in-windows",
@@ -1719,12 +1719,13 @@
     ],
     "passages": [
       {
-        "sha256": "8ddada11129152e6794c0b9f65ce2eda44944b4b687b1a28ec649ddf84aa36fc",
+        "sha256": "8441700c19a2718df5ff06acae0fe728d9eeacfd646ff412c3bec3a8877e1f76",
         "sources": [
           "https://support.apple.com/guide/mac-help/if-your-mac-runs-slowly-mchlp1731/mac",
           "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/free-up-drive-space-in-windows",
           "https://support.microsoft.com/en-gb/windows/deployment/updates-lifecycle/free-up-space-for-windows-updates",
-          "https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/introduction-to-the-page-file"
+          "https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/introduction-to-the-page-file",
+          "https://www.kingston.com/en/blog/servers-and-data-centers/garbage-collection"
         ]
       }
     ],
@@ -1733,9 +1734,10 @@
         "https://support.apple.com/guide/mac-help/if-your-mac-runs-slowly-mchlp1731/mac",
         "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/free-up-drive-space-in-windows",
         "https://support.microsoft.com/en-gb/windows/deployment/updates-lifecycle/free-up-space-for-windows-updates",
-        "https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/introduction-to-the-page-file"
+        "https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/introduction-to-the-page-file",
+        "https://www.kingston.com/en/blog/servers-and-data-centers/garbage-collection"
       ],
-      "modified": "2026-12-15T02:39:58+03:30",
+      "modified": "2026-12-15T11:21:05+03:30",
       "article_citations": [
         "https://support.apple.com/guide/mac-help/if-your-mac-runs-slowly-mchlp1731/mac",
         "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/free-up-drive-space-in-windows",
