@@ -35,7 +35,13 @@ def check(root=ROOT):
         if len(details) != 1 or visible != expected or len(films) != 1 or films[0].get("transcript") != " ".join(expected):
             raise ValueError(f"{path}: transcript or VideoObject differs from the copied source")
         links = {el.get("href") for el in doc.tags("a")}
-        if not {films[0]["sameAs"], films[0]["subjectOf"]["url"]} <= links:
+        expected_links = {films[0]["sameAs"]}
+        if "subjectOf" in films[0]:
+            expected_links.add(films[0]["subjectOf"]["url"])
+        hub = editions[lang].get("hub", ("fa/" if lang == "fa" else "") + "topics/tech-explained.html")
+        if "/" + hub not in links or f'href="/{path}"' not in (root / hub).read_text():
+            raise ValueError(f"{path}: weekly hub link is missing")
+        if not expected_links <= links:
             raise ValueError(f"{path}: public post link is missing")
         if len(editions) > 1:
             targets = {el.get("hreflang"): el.get("href") for el in doc.links("alternate")}

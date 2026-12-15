@@ -116,10 +116,12 @@ def _render(data, hub, language):
                   for code in ("en", "fa", "ar")]
     alternates.append(f'<link rel="alternate" hreflang="x-default" href="{urls["en"]}">')
     weekly = ""
-    if hub["id"] == "tech-explained" and language in {"en", "fa"}:
+    if language in {"en", "fa"}:
         index = ROOT / "locales/weekly-videos.json"
         items = json.loads(index.read_text()) if index.exists() else {}
-        entries = [editions[language] for editions in items.values() if language in editions]
+        default = local_prefix(language) + "topics/tech-explained.html"
+        entries = [editions[language] for editions in items.values() if language in editions
+                   and editions[language].get("hub", default) == hub["paths"][language]]
         if entries:
             heading = "Weekly videos" if language == "en" else "ویدیوهای هفتگی"
             links = "".join(

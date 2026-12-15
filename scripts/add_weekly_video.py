@@ -8,7 +8,8 @@ import re
 import shutil
 import subprocess
 import sys
-from urllib.parse import urlsplit
+import tempfile
+from urllib.parse import parse_qs, urlsplit
 
 from video_moments import (PLAYER, REGISTRY, caption_path, clips, seek_action,
                            sitemap_duration, weekly_captions)
@@ -45,6 +46,10 @@ def render(template, record, lang, title, description, lines, links, hub, dimens
         if fa else ("Home", "Tech explained", "Read the film transcript", "Watch on YouTube", "View on LinkedIn", "Weekly video")
     )
     home, topic, transcript, youtube, linkedin, eyebrow = labels
+    if fa and hub.endswith("business-systems-dubai.html"):
+        topic = "هوش مصنوعی و سامانه‌های کسب‌وکار"
+    about = ('<a href="/fa/about.html">دربارهٔ احمدرضا صمدی</a>' if fa
+             else '<a href="/about.html">About Ahmadreza Samadi</a>')
     main = {
         "@context": "https://schema.org", "@type": "WebPage",
         "@id": url + "#webpage", "url": url, "inLanguage": lang,
@@ -57,7 +62,8 @@ def render(template, record, lang, title, description, lines, links, hub, dimens
         f'<source src="{mp4}" type="video/mp4"><a href="{mp4}">{escape(title)}</a></video></div>'
     )
     link_markup = f'<a href="{escape(record["sameAs"])}">{youtube}</a>'
-    link_markup += f' · <a href="{escape(record["subjectOf"]["url"])}">{linkedin}</a>'
+    if record.get('subjectOf'):
+        link_markup += f' · <a href="{escape(record["subjectOf"]["url"])}">{linkedin}</a>'
     language_link = f'<p><a lang="en" href="{links["en"]}">English</a></p>' if fa else ''
     og = {
         "type": "video.other", "site_name": "Ahmadreza Samadi", "locale": "fa_IR" if fa else "en_US",
@@ -77,27 +83,74 @@ def render(template, record, lang, title, description, lines, links, hub, dimens
         f'<p class="eyebrow">{eyebrow}</p><h1>{escape(title)}</h1><p class="lead">{escape(description)}</p>{player}'
         f'<p class="watch-note">{link_markup}</p>{language_link}'
         f'<details class="watch-transcript"><summary>{transcript}</summary>'
-        + ''.join(f'<p>{escape(line)}</p>' for line in lines) + '</details></main></body></html>\n'
+        + ''.join(f'<p>{escape(line)}</p>' for line in lines) + f'</details><footer class="editorial-footer">{about}</footer></main></body></html>\n'
     )
+
+
+def validate_publication(youtube, posted, linkedin=None):
+    """Validate supplied evidence locally. Never visit a platform or infer a publication."""
+    if not posted or posted > date.today():
+        raise ValueError("Supply the actual, non-future publication date")
+    for value in (youtube, linkedin) if linkedin is not None else (youtube,):
+        if not value or re.search(r"[\s\\]", value):
+            raise ValueError("Pass a public HTTPS post URL")
+        u = urlsplit(value)
+        if u.scheme != "https" or u.netloc != u.hostname:
+            raise ValueError("Use public HTTPS links without user information or ports")
+    u = urlsplit(youtube)
+    video_id = ""
+    if u.hostname == "youtu.be":
+        video_id = u.path.removeprefix("/")
+    elif u.hostname in ("youtube.com", "www.youtube.com", "m.youtube.com"):
+        if u.path == "/watch":
+            video_id, = parse_qs(u.query).get("v", [""])
+        elif u.path.startswith("/shorts/"):
+            video_id = u.path.removeprefix("/shorts/").removesuffix("/")
+    if not re.fullmatch(r"[A-Za-z0-9_-]{11}", video_id):
+        raise ValueError("Use the URL of the public YouTube video or Short")
+    if linkedin:
+        u = urlsplit(linkedin)
+        if u.hostname != "www.linkedin.com" or not re.fullmatch(
+                r"/(?:posts/[a-zA-Z0-9_%.-]+|feed/update/urn:li:activity:[0-9]+)/?", u.path):
+            raise ValueError("Supply a public LinkedIn post or omit --linkedin")
+
+
+def weekly_hub(lang, today):
+    from site_structure import LOCKS
+    normal = ("fa/" if lang == "fa" else "") + TOPIC
+    if normal not in LOCKS or today.isoformat() >= LOCKS[normal]["until"]:
+        return normal
+    alternative = "fa/topics/business-systems-dubai.html"
+    if lang != "fa" or alternative in LOCKS:
+        raise ValueError("A weekly hub would overwrite a held page")
+    return alternative
+
+
+def cue_headings(captions):
+    """Use complete existing cue text in each language, without guessing chapter words."""
+    n = len(captions["en"])
+    if n < 2 or len(captions["fa"]) != n:
+        raise ValueError("Provide matching timed caption tracks with at least two cues")
+    return [dict(cue=i + 1, en=captions["en"][i], fa=captions["fa"][i])
+            for i in (n * k // min(4, n) for k in range(min(4, n)))]
 
 
 def add(args):
     slug = args.folder.name
     if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug):
         raise ValueError("Use a video folder with a lowercase hyphenated name")
-    if (urlsplit(args.youtube).hostname not in {"youtube.com", "www.youtube.com", "youtu.be"}
-            or urlsplit(args.linkedin).hostname != "www.linkedin.com"
-            or any(urlsplit(url).scheme != "https" for url in (args.youtube, args.linkedin))):
-        raise ValueError("Pass public HTTPS YouTube and LinkedIn post URLs")
-    if args.description and not 10 <= len(args.description.split()) <= 30:
+    validate_publication(args.youtube, args.date, args.linkedin)
+    if not 10 <= len(args.description.split()) <= 30:
         raise ValueError("Use a 10–30 word English description for the site catalogue")
-    if args.date > date.today():
-        raise ValueError("Publication date is in the future")
     for title, description in [(args.title, args.description), (args.fa_title, args.fa_description)]:
-        if title and (not 15 <= len(title) <= 60 or not 120 <= len(description) <= 165):
+        if not 15 <= len(title.strip()) <= 60 or not 120 <= len(description.strip()) <= 165:
             raise ValueError("Use a 15–60 character title and a 120–165 character description")
-    source = args.folder / args.video
-    poster = args.folder / args.cover
+    source = caption_path(args.folder, args.video)
+    poster = caption_path(args.folder, args.cover)
+    if source.suffix.lower() != ".mp4" or poster.suffix.lower() not in (".jpg", ".jpeg"):
+        raise ValueError("Supply the final MP4 and JPEG cover")
+    if args.transcript.endswith(".srt") and not args.fa_transcript:
+        raise ValueError("A separate Persian SRT is required with English SRT")
     max_size = max(p.stat().st_size for p in (ROOT / "assets/writing").glob("*/film.mp4"))
     if source.stat().st_size > max_size:
         raise ValueError("Final MP4 exceeds the existing self-hosted film size range")
@@ -107,9 +160,10 @@ def add(args):
     ]))
     dimensions = probe["streams"][0]
     duration = probe["format"]["duration"].rstrip("0").rstrip(".")
-    editions = {"en": (args.title, args.description, args.transcript)}
-    if args.fa_title and args.fa_description:
-        editions["fa"] = (args.fa_title, args.fa_description, args.fa_transcript or args.transcript)
+    editions = {
+        "en": (args.title, args.description, args.transcript),
+        "fa": (args.fa_title, args.fa_description, args.fa_transcript or args.transcript),
+    }
     asset = ROOT / "assets/weekly" / slug
     urls = {lang: ("/fa" if lang == "fa" else "") + f"/watch/weekly-{slug}.html" for lang in editions}
     registry = ROOT / REGISTRY
@@ -117,18 +171,26 @@ def add(args):
     selection = json.loads(args.chapters.read_text()) if args.chapters else []
     if not isinstance(selection, list):
         raise ValueError('Pass a JSON list of reviewed cue headings')
+    tracks = {}
     timings = None
+    for lang, (_, _, transcript) in editions.items():
+        lines, times = weekly_captions(caption_path(args.folder, transcript), lang)
+        if not times or not lines or any(not line.strip() for line in lines):
+            raise ValueError("Use timed English and Persian cues, not social descriptions")
+        if timings is not None and timings != times:
+            raise ValueError("English and Persian timestamps differ")
+        tracks[lang], timings = lines, times
+    if not args.chapters:
+        selection = cue_headings(tracks)
+    if len(selection) < 2:
+        raise ValueError("Select at least two chapter cues")
+    hubs = {lang: weekly_hub(lang, date.today()) for lang in editions}
     pages = {}
     entries = []
     transcripts = {}
     template = (ROOT / "watch/cookie-consent.html").read_text()
     for lang, (title, description, transcript) in editions.items():
-        lines, times = weekly_captions(caption_path(args.folder, transcript), lang)
-        if timings is not None and timings != times:
-            raise ValueError('English and Persian timestamps differ')
-        timings = times
-        if not lines or any(not line.strip() for line in lines):
-            raise ValueError(f"Missing {lang} transcript")
+        lines, times = tracks[lang], timings
         transcripts[lang] = lines
         url = SITE + urls[lang]
         record = {
@@ -137,17 +199,14 @@ def add(args):
             "duration": "PT" + duration + "S", "thumbnailUrl": f"{SITE}/assets/weekly/{slug}/cover.jpg",
             "contentUrl": f"{SITE}/assets/weekly/{slug}/film.mp4", "inLanguage": "en",
             "creator": {"@id": SITE + "/#person"}, "mainEntityOfPage": {"@id": url + "#webpage"},
-            "sameAs": args.youtube, "subjectOf": {"@type": "SocialMediaPosting", "url": args.linkedin},
+            "sameAs": args.youtube,
             "transcript": " ".join(lines),
         }
         record["potentialAction"] = seek_action(url)
-        if times:
-            if not selection:
-                raise ValueError('Timestamped captions require --chapters with reviewed cue numbers and names')
-            record["hasPart"] = clips(url, lang, record["duration"], times, selection)
-        elif selection:
-            raise ValueError('Cannot apply chapter headings without timestamped captions')
-        hub = "/" + (("fa/" if lang == "fa" else "") + TOPIC)
+        if args.linkedin:
+            record["subjectOf"] = {"@type": "SocialMediaPosting", "url": args.linkedin}
+        record["hasPart"] = clips(url, lang, record["duration"], times, selection)
+        hub = "/" + hubs[lang]
         pages[lang] = render(template, record, lang, title, description, lines,
                              urls if len(urls) > 1 else {}, hub, (dimensions["width"], dimensions["height"]))
         entry = f'    <url>\n        <loc>{url}</loc>\n'
@@ -163,8 +222,9 @@ def add(args):
         raise ValueError("This weekly video already has site assets or a sitemap entry")
     if 'weekly-' + slug in moments or any((ROOT / url.lstrip('/')).exists() for url in urls.values()):
         raise ValueError("This film already has chapter evidence or a watch page")
-    moments['weekly-' + slug] = ({"headings": selection, "times": timings} if timings
-                                 else {"reason": "No timestamped captions"})
+    if any((ROOT / path.lstrip("/")).with_suffix(".md").exists() for path in urls.values()):
+        raise ValueError("A corresponding Markdown file already exists")
+    moments['weekly-' + slug] = {"headings": selection, "times": timings}
     asset.mkdir(parents=True)
     shutil.copyfile(source, asset / "film.mp4")
     shutil.copyfile(poster, asset / "cover.jpg")
@@ -177,7 +237,7 @@ def add(args):
     registry.write_text(json.dumps(moments, ensure_ascii=False, indent=2) + "\n")
     index = ROOT / "locales/weekly-videos.json"
     items = json.loads(index.read_text()) if index.exists() else {}
-    items[slug] = {lang: {"path": urls[lang], "title": title, "description": desc}
+    items[slug] = {lang: {"path": urls[lang], "title": title, "description": desc, "hub": hubs[lang]}
                    for lang, (title, desc, _) in editions.items()}
     index.write_text(json.dumps(items, ensure_ascii=False, indent=2) + "\n")
 
@@ -185,25 +245,30 @@ def add(args):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("folder", type=Path)
-    for name in ("youtube", "linkedin", "title", "description", "video", "cover", "transcript"):
+    parser.add_argument("--linkedin", help="Optional public LinkedIn post")
+    parser.add_argument("--video", default="film.mp4")
+    parser.add_argument("--cover", default="cover.jpg")
+    parser.add_argument("--transcript", default="build/cues.json")
+    for name in ("youtube", "title", "description", "fa-title", "fa-description"):
         parser.add_argument("--" + name, required=True)
-    parser.add_argument("--chapters", type=Path, help="Reviewed JSON list of cue (one-based), en and optionally fa headings")
+    parser.add_argument("--chapters", type=Path, help="Reviewed JSON list of cue (one-based), en and fa headings")
     parser.add_argument("--date", required=True, type=date.fromisoformat)
-    for name in ("fa-title", "fa-description", "fa-transcript"):
-        parser.add_argument("--" + name)
+    parser.add_argument("--fa-transcript")
     parser.add_argument("--defer-checks", action="store_true", help="Add several films before rebuilding and checking")
     args = parser.parse_args()
-    if bool(args.fa_title) != bool(args.fa_description):
-        parser.error("Provide both Persian title and description together")
     add(args)
     if not args.defer_checks:
-        for script in ("build_topic_hubs", "build_analytics", "enrich_metadata", "build_answer_resources",
+        with tempfile.TemporaryDirectory(prefix="weekly-hub-") as backup:
+            subprocess.run([sys.executable, "scripts/build_topic_hubs.py", "--backup-root", backup],
+                           cwd=ROOT, check=True)
+        for script in ("build_analytics", "enrich_metadata", "build_answer_resources",
                        "build_llms", "build_ask_index"):
             subprocess.run([sys.executable, f"scripts/{script}.py"], cwd=ROOT, check=True)
         subprocess.run([sys.executable, "scripts/build_film_css.py", "--add-current"], cwd=ROOT, check=True)
         new_paths = [str(path.relative_to(ROOT)) for path in (ROOT / "assets/weekly" / args.folder.name).glob("*")]
         new_paths.extend(str(path.relative_to(ROOT)) for directory in ("watch", "fa/watch")
                          for path in (ROOT / directory).glob(f"weekly-{args.folder.name}.html"))
+        new_paths.extend(str(Path(p).with_suffix(".md")) for p in list(new_paths) if p.endswith(".html"))
         subprocess.run(["git", "add", "--intent-to-add", "--", *new_paths], cwd=ROOT, check=True)
         subprocess.run([sys.executable, "scripts/check_all.py"], cwd=ROOT, check=True)
     print("After reviewing the diff and checks, commit, pull --ff-only, and push main.")

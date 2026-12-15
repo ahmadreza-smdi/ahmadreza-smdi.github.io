@@ -110,7 +110,7 @@
     "code_sha256": "eba19b4d47426043c090304447549d08d8aef281928ad1a417a64e60fd2372b8",
     "samples": {
       "carousels/dubai-broker-record-check.html": {
-        "html_sha256": "8fd927bcda33caa1137f218e99a4913d3ac43144f260b1fc5c93736f27b80717",
+        "html_sha256": "ced46bac763f5f20540da9432c6d7667f7f866f79703bd26f003ecc1e9430150",
         "longest_task_ms": [
           0,
           0,
@@ -178,7 +178,7 @@
     "code_sha256": "a4e48bd6a509b1b33673bc96c370bb36c0544de04a65b269c2a14caee66f58c7",
     "samples": {
       "watch/charging-80.html": {
-        "html_sha256": "021631600e0d4811ace7c569495d2dea5627aebaaf5c81f7c473ce2845a34593",
+        "html_sha256": "91074ed8c7117a3dc87ef48c00de7ff6a907405f2701cfeccad829775efacd04",
         "longest_task_ms": [
           0,
           0,
@@ -205,7 +205,7 @@
     "code_sha256": "db264ab5f82ca2905507fc8c7efcd60c386577b1aa963e4ed427687761de04db",
     "samples": {
       "watch/embed/charging-80.html": {
-        "html_sha256": "77458c9696c0a838a53ae80b365000d46568fc891ba066c4fb4682b215052ae8",
+        "html_sha256": "0fd6584a63f7833fc6ce84919cc942532b3fcb2ab9d98c876dd3e50a98c437b3",
         "longest_task_ms": [
           0,
           0,
@@ -239,7 +239,7 @@
     "code_sha256": "45049a2371ae20d21926e46907fb1e820fca0755e11d9ef19c6cf16eac2208f3",
     "samples": {
       "ideas.html": {
-        "html_sha256": "cc75c26a8ad995d6aee722bcf2aa8a2be84f599c9545056480fc3f7736fc5e46",
+        "html_sha256": "1e39bd23c385338dea3ae559ab4847600de62010489ea6f379d88615a9b876cd",
         "longest_task_ms": [
           0,
           0,
@@ -307,7 +307,7 @@
     "code_sha256": "21e11187a6dbbc7f16be3d708b46d25c8c0796b6c340c160bdaa0c9c9f0ab3cd",
     "samples": {
       "fa/speaking.html": {
-        "html_sha256": "750f6d412001bfaf9ecd7c4e52aa81aeeb66a8951a3095e5a265db1a7a657833",
+        "html_sha256": "d86d65bd4538d85e36d28414ffbaeffa78433db58cc05a7a91586d839b28d98e",
         "longest_task_ms": [
           0,
           0,
@@ -399,10 +399,10 @@
   "weekly film": {
     "max_bytes": 442368,
     "max_task_ms": 300,
-    "code_sha256": "e4bd0fa9f288db7e6a67abdc6e631d7a500cc4be4b8df97ae98355012323f29e",
+    "code_sha256": "6966d58daeee3de4747b0b03a4cf500732b4b23b06e92804909cf7cb8b25bfeb",
     "samples": {
       "fa/watch/weekly-encryption-explained.html": {
-        "html_sha256": "4b0837b3a7c5b00bd5784dafc08f56893cb00542193444577bcdab4dcc05b9cf",
+        "html_sha256": "ffefdf5054a4fe854e2fde1632a33cc8096d33da05727c51c64860516967d52c",
         "longest_task_ms": [
           0,
           0,
