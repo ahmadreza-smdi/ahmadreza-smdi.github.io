@@ -173,6 +173,13 @@ def render(data, page, language):
               f'<p class="eyebrow">{escape(labels["name"])}</p>',
               f'<h1>{escape(copy["heading"])}</h1>', f'<p class="lead">{mixed(copy["lead"], language)}</p>',
               f'<p class="byline">{escape(labels["updated"])} <time datetime="{modified}">{display_date(instant, language)}</time></p>']
+    if copy.get("identity_line"):
+        # These two localized pages reuse the reviewed homepage text verbatim.
+        at = parts.index(f'<p class="lead">{mixed(copy["lead"], language)}</p>')
+        statement = escape(copy["identity_line"])
+        roles = mixed(copy["role_line"], language).replace(
+            "Royal Abraj Group", '<bdi lang="en">Royal Abraj Group</bdi>')
+        parts[at:at] = [f'<p>{statement}</p>', f'<p class="byline">{roles}</p>']
     for section in copy["sections"]:
         parts += [f'<section aria-labelledby="{section["id"]}">',
                   f'<h2 id="{section["id"]}">{mixed(section["heading"], language)}</h2>']

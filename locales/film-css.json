@@ -780,17 +780,17 @@
       ]
     },
     "fa/watch/weekly-ai-crypto-news.html": {
-      "original_sha256": "9d8f70f6675bf1bee19f307c0ca9422c7cecaf3dea71b943051e9cda828820bf",
-      "output_sha256": "3791bb59c462e37c648441ad8bde2d1877e19e2856d309df84191859279ea4fe",
+      "original_sha256": "23f824248bee58e6b0dd9327e701390bed2aacc99d7a3e44beb7a8a639941d20",
+      "output_sha256": "36683f30f7b711723543762b434d9c39975cd2f672c3370835f28e8d01391d22",
       "sheets": [
         {
           "source": "css/site.css",
           "original_link": "<link rel=\"stylesheet\" href=\"/css/site.css\">",
           "source_sha256": "0621a253d94023e2862125372f5968e891fe87b3022c08dab4f1fdd7f90e0c1d",
-          "inline_sha256": "b6bc84de32a14ec1a93eda1a6e7fae735fd825f068866f211f6ff522733ff9cf",
+          "inline_sha256": "6902fe30519982b37d2602f96b252ce3717bdf68d4d4177849288dfea3541e23",
           "rules": {
-            "kept": 82,
-            "dropped": 615
+            "kept": 85,
+            "dropped": 612
           },
           "conservative_selectors": [
             ".agent-run:not([data-phase]) .scan-box,.agent-run:is([data-phase=\"1\"],[data-phase=\"2\"],[data-phase=\"3\"],[data-phase=\"4\"]) .box-roof,.agent-run:is([data-phase=\"2\"],[data-phase=\"3\"],[data-phase=\"4\"]) .box-window,.agent-run:is([data-phase=\"3\"],[data-phase=\"4\"]) .box-garage",
@@ -817,17 +817,17 @@
       ]
     },
     "fa/watch/weekly-anthropic-ipo-news.html": {
-      "original_sha256": "a4345c20682551acfcddd0d08a244ab0fe747f7b2eb81de46477693dea151895",
-      "output_sha256": "f97578a51f99edb3cb3fd53de99038a043a62c0f8685670613eaffd2475d8447",
+      "original_sha256": "b0e6c68a91c146c70e3adbabb9b522a4767671bbaf79853d0e1494eb6ffaf211",
+      "output_sha256": "5d91dbf9c8ac627009c94a288072c313d14e307d65b3449d47db536d0e17577d",
       "sheets": [
         {
           "source": "css/site.css",
           "original_link": "<link rel=\"stylesheet\" href=\"/css/site.css\">",
           "source_sha256": "0621a253d94023e2862125372f5968e891fe87b3022c08dab4f1fdd7f90e0c1d",
-          "inline_sha256": "b6bc84de32a14ec1a93eda1a6e7fae735fd825f068866f211f6ff522733ff9cf",
+          "inline_sha256": "6902fe30519982b37d2602f96b252ce3717bdf68d4d4177849288dfea3541e23",
           "rules": {
-            "kept": 82,
-            "dropped": 615
+            "kept": 85,
+            "dropped": 612
           },
           "conservative_selectors": [
             ".agent-run:not([data-phase]) .scan-box,.agent-run:is([data-phase=\"1\"],[data-phase=\"2\"],[data-phase=\"3\"],[data-phase=\"4\"]) .box-roof,.agent-run:is([data-phase=\"2\"],[data-phase=\"3\"],[data-phase=\"4\"]) .box-window,.agent-run:is([data-phase=\"3\"],[data-phase=\"4\"]) .box-garage",
@@ -854,17 +854,17 @@
       ]
     },
     "fa/watch/weekly-embeddings-explained.html": {
-      "original_sha256": "136fbfa9dfc50bbf4ffa1d8b34992bc37a2d7d683c4d5e89635da9ba76c81538",
-      "output_sha256": "843922c94449efe098bc12dd05ee108e48c707881e95f9a1154da10aceebac86",
+      "original_sha256": "2a312b062d6d1b4cc386e144344113fbc9ed10a5c7713e5826461e6f56c3339f",
+      "output_sha256": "4c2cf712b9cb29779b1fcf48b3357792c13dccf3e395cbe62a7ed8856886d82c",
       "sheets": [
         {
           "source": "css/site.css",
           "original_link": "<link rel=\"stylesheet\" href=\"/css/site.css\">",
           "source_sha256": "0621a253d94023e2862125372f5968e891fe87b3022c08dab4f1fdd7f90e0c1d",
-          "inline_sha256": "b6bc84de32a14ec1a93eda1a6e7fae735fd825f068866f211f6ff522733ff9cf",
+          "inline_sha256": "6902fe30519982b37d2602f96b252ce3717bdf68d4d4177849288dfea3541e23",
           "rules": {
-            "kept": 82,
-            "dropped": 615
+            "kept": 85,
+            "dropped": 612
           },
           "conservative_selectors": [
             ".agent-run:not([data-phase]) .scan-box,.agent-run:is([data-phase=\"1\"],[data-phase=\"2\"],[data-phase=\"3\"],[data-phase=\"4\"]) .box-roof,.agent-run:is([data-phase=\"2\"],[data-phase=\"3\"],[data-phase=\"4\"]) .box-window,.agent-run:is([data-phase=\"3\"],[data-phase=\"4\"]) .box-garage",
@@ -891,17 +891,17 @@
       ]
     },
     "fa/watch/weekly-encryption-explained.html": {
-      "original_sha256": "3711a7e2844e68a9db198a8bb6f59dea1c8f5fc3b84e8287ef9e781fb6dcadd2",
-      "output_sha256": "a5dcff8cb97af8936298169fce3294818f334f404d1058d361fc9705860054f3",
+      "original_sha256": "079456e9157edb42af160c8f7f4a175e2596f96132da9de353c6aa47a0d74e4d",
+      "output_sha256": "ffefdf5054a4fe854e2fde1632a33cc8096d33da05727c51c64860516967d52c",
       "sheets": [
         {
           "source": "css/site.css",
           "original_link": "<link rel=\"stylesheet\" href=\"/css/site.css\">",
           "source_sha256": "0621a253d94023e2862125372f5968e891fe87b3022c08dab4f1fdd7f90e0c1d",
-          "inline_sha256": "b6bc84de32a14ec1a93eda1a6e7fae735fd825f068866f211f6ff522733ff9cf",
+          "inline_sha256": "6902fe30519982b37d2602f96b252ce3717bdf68d4d4177849288dfea3541e23",
           "rules": {
-            "kept": 82,
-            "dropped": 615
+            "kept": 85,
+            "dropped": 612
           },
           "conservative_selectors": [
             ".agent-run:not([data-phase]) .scan-box,.agent-run:is([data-phase=\"1\"],[data-phase=\"2\"],[data-phase=\"3\"],[data-phase=\"4\"]) .box-roof,.agent-run:is([data-phase=\"2\"],[data-phase=\"3\"],[data-phase=\"4\"]) .box-window,.agent-run:is([data-phase=\"3\"],[data-phase=\"4\"]) .box-garage",
@@ -928,17 +928,17 @@
       ]
     },
     "fa/watch/weekly-first-video-apple-touch-screen.html": {
-      "original_sha256": "546ad8ed04d446dc0ee0cc2ab3ca133290d1b600538b8d0fb761e2019dae7110",
-      "output_sha256": "09251b88c3a90c849b8629dd06bb501c51d768c2ad450ff785cb5b2f5b441e47",
+      "original_sha256": "2a5117ef8d47ae219906373cf7010fde22a100056a84f2c2094fc01988b13465",
+      "output_sha256": "2e56df5db73dbb3efd43520e5f5dbef4a6022f5dd6c1b2fbc785df419c274198",
       "sheets": [
         {
           "source": "css/site.css",
           "original_link": "<link rel=\"stylesheet\" href=\"/css/site.css\">",
           "source_sha256": "0621a253d94023e2862125372f5968e891fe87b3022c08dab4f1fdd7f90e0c1d",
-          "inline_sha256": "b6bc84de32a14ec1a93eda1a6e7fae735fd825f068866f211f6ff522733ff9cf",
+          "inline_sha256": "6902fe30519982b37d2602f96b252ce3717bdf68d4d4177849288dfea3541e23",
           "rules": {
-            "kept": 82,
-            "dropped": 615
+            "kept": 85,
+            "dropped": 612
           },
           "conservative_selectors": [
             ".agent-run:not([data-phase]) .scan-box,.agent-run:is([data-phase=\"1\"],[data-phase=\"2\"],[data-phase=\"3\"],[data-phase=\"4\"]) .box-roof,.agent-run:is([data-phase=\"2\"],[data-phase=\"3\"],[data-phase=\"4\"]) .box-window,.agent-run:is([data-phase=\"3\"],[data-phase=\"4\"]) .box-garage",
@@ -965,17 +965,17 @@
       ]
     },
     "fa/watch/weekly-llm-explained.html": {
-      "original_sha256": "49a9cddeec37ce5532672a3701647f9a9631ba1326da83e2a1c376c8e71a6eb9",
-      "output_sha256": "25dc809aeb454623d71834c7ed6d3a553b84c482f82f07379461ce26d59212d5",
+      "original_sha256": "4a9dc1e436f09ac875128e1548ac34e7d3860a44b1d11063289787e941607576",
+      "output_sha256": "df9b8803f1a236348908979970f9c1c0e4bd6477d4b4fc23e30056bdabe96885",
       "sheets": [
         {
           "source": "css/site.css",
           "original_link": "<link rel=\"stylesheet\" href=\"/css/site.css\">",
           "source_sha256": "0621a253d94023e2862125372f5968e891fe87b3022c08dab4f1fdd7f90e0c1d",
-          "inline_sha256": "b6bc84de32a14ec1a93eda1a6e7fae735fd825f068866f211f6ff522733ff9cf",
+          "inline_sha256": "6902fe30519982b37d2602f96b252ce3717bdf68d4d4177849288dfea3541e23",
           "rules": {
-            "kept": 82,
-            "dropped": 615
+            "kept": 85,
+            "dropped": 612
           },
           "conservative_selectors": [
             ".agent-run:not([data-phase]) .scan-box,.agent-run:is([data-phase=\"1\"],[data-phase=\"2\"],[data-phase=\"3\"],[data-phase=\"4\"]) .box-roof,.agent-run:is([data-phase=\"2\"],[data-phase=\"3\"],[data-phase=\"4\"]) .box-window,.agent-run:is([data-phase=\"3\"],[data-phase=\"4\"]) .box-garage",
@@ -2601,17 +2601,17 @@
       ]
     },
     "watch/weekly-ai-crypto-news.html": {
-      "original_sha256": "42d7b9d2e257e2c15a712596a77130602efadff49e810e777d19530bb3a1a36c",
-      "output_sha256": "e7290067c1700d0c52977e20963d3e9ba2530771126b3315cdbebcd3626577db",
+      "original_sha256": "067bedc249efcaa766e2daacffa92979872b14ee9fdbb62161d5286b80951afc",
+      "output_sha256": "1dafbf108c48c13712f5de3db9a2ed4b088d4bab18b59a2fe2327e0880f37107",
       "sheets": [
         {
           "source": "css/site.css",
           "original_link": "<link rel=\"stylesheet\" href=\"/css/site.css\">",
           "source_sha256": "0621a253d94023e2862125372f5968e891fe87b3022c08dab4f1fdd7f90e0c1d",
-          "inline_sha256": "43785f890c3f6ba7b222b590fd999c8284ac8ead6482b92dad2903129237cce3",
+          "inline_sha256": "fa8439dcf45d3ff9fe023780d0f164e477cc87de1ad2b4c6aeb33490353fba80",
           "rules": {
-            "kept": 79,
-            "dropped": 618
+            "kept": 82,
+            "dropped": 615
           },
           "conservative_selectors": [
             ".agent-run:not([data-phase]) .scan-box,.agent-run:is([data-phase=\"1\"],[data-phase=\"2\"],[data-phase=\"3\"],[data-phase=\"4\"]) .box-roof,.agent-run:is([data-phase=\"2\"],[data-phase=\"3\"],[data-phase=\"4\"]) .box-window,.agent-run:is([data-phase=\"3\"],[data-phase=\"4\"]) .box-garage",
@@ -2627,17 +2627,17 @@
       ]
     },
     "watch/weekly-anthropic-ipo-news.html": {
-      "original_sha256": "c1d19f353bfd982855a67e50a53c43fd12463f27c641b6bcce7180d657f007a5",
-      "output_sha256": "39de92cad6d9ba4dd792510aef22f3a981172eb0ffb194bac09072e01e0f4a43",
+      "original_sha256": "d6faf66e9b5f9ce3e7dd6de2d0c8eac6dc2997305b4e7b317b180c84cba56512",
+      "output_sha256": "c467062166c81d8e959865a39692e5e636f4d103571a7217539111fec704527e",
       "sheets": [
         {
           "source": "css/site.css",
           "original_link": "<link rel=\"stylesheet\" href=\"/css/site.css\">",
           "source_sha256": "0621a253d94023e2862125372f5968e891fe87b3022c08dab4f1fdd7f90e0c1d",
-          "inline_sha256": "43785f890c3f6ba7b222b590fd999c8284ac8ead6482b92dad2903129237cce3",
+          "inline_sha256": "fa8439dcf45d3ff9fe023780d0f164e477cc87de1ad2b4c6aeb33490353fba80",
           "rules": {
-            "kept": 79,
-            "dropped": 618
+            "kept": 82,
+            "dropped": 615
           },
           "conservative_selectors": [
             ".agent-run:not([data-phase]) .scan-box,.agent-run:is([data-phase=\"1\"],[data-phase=\"2\"],[data-phase=\"3\"],[data-phase=\"4\"]) .box-roof,.agent-run:is([data-phase=\"2\"],[data-phase=\"3\"],[data-phase=\"4\"]) .box-window,.agent-run:is([data-phase=\"3\"],[data-phase=\"4\"]) .box-garage",
@@ -2653,17 +2653,17 @@
       ]
     },
     "watch/weekly-embeddings-explained.html": {
-      "original_sha256": "59949c2d8f9cea9c5209705736f381e5f99a0540591776b3fbb35db0f12c5f3a",
-      "output_sha256": "930cfb71732f1f6578b9b9f1ed9a93c2b6eed0f38928ee65cb2aa35adab559a4",
+      "original_sha256": "34a7aa7a9e52e6fdb6d25a0bb238e1c0bb0feb296de81c8f87d19de3311c1b3d",
+      "output_sha256": "5abf6d5c1881844f05997cfc4abc86451b1d33f3168c8b09e60bf4f736cf1679",
       "sheets": [
         {
           "source": "css/site.css",
           "original_link": "<link rel=\"stylesheet\" href=\"/css/site.css\">",
           "source_sha256": "0621a253d94023e2862125372f5968e891fe87b3022c08dab4f1fdd7f90e0c1d",
-          "inline_sha256": "43785f890c3f6ba7b222b590fd999c8284ac8ead6482b92dad2903129237cce3",
+          "inline_sha256": "fa8439dcf45d3ff9fe023780d0f164e477cc87de1ad2b4c6aeb33490353fba80",
           "rules": {
-            "kept": 79,
-            "dropped": 618
+            "kept": 82,
+            "dropped": 615
           },
           "conservative_selectors": [
             ".agent-run:not([data-phase]) .scan-box,.agent-run:is([data-phase=\"1\"],[data-phase=\"2\"],[data-phase=\"3\"],[data-phase=\"4\"]) .box-roof,.agent-run:is([data-phase=\"2\"],[data-phase=\"3\"],[data-phase=\"4\"]) .box-window,.agent-run:is([data-phase=\"3\"],[data-phase=\"4\"]) .box-garage",
@@ -2679,17 +2679,17 @@
       ]
     },
     "watch/weekly-encryption-explained.html": {
-      "original_sha256": "13f4ce1c25a6ae714e3cee8d7fcfeb91f0ca16f4bdc20e7ffa41d0517a2c7238",
-      "output_sha256": "6e0efea69d9ee95e871fe5ec2d3d2a1dd5681e5206d0fa4db979cf53333ba234",
+      "original_sha256": "4d84a0fa38703573f06a605ebc3c6fadbc557c5f893e117253c7ffdc44108d7d",
+      "output_sha256": "a4ffb5c9093a6e633edc5cbe96e094a5850ad265374910ca532e3d81aba8d326",
       "sheets": [
         {
           "source": "css/site.css",
           "original_link": "<link rel=\"stylesheet\" href=\"/css/site.css\">",
           "source_sha256": "0621a253d94023e2862125372f5968e891fe87b3022c08dab4f1fdd7f90e0c1d",
-          "inline_sha256": "43785f890c3f6ba7b222b590fd999c8284ac8ead6482b92dad2903129237cce3",
+          "inline_sha256": "fa8439dcf45d3ff9fe023780d0f164e477cc87de1ad2b4c6aeb33490353fba80",
           "rules": {
-            "kept": 79,
-            "dropped": 618
+            "kept": 82,
+            "dropped": 615
           },
           "conservative_selectors": [
             ".agent-run:not([data-phase]) .scan-box,.agent-run:is([data-phase=\"1\"],[data-phase=\"2\"],[data-phase=\"3\"],[data-phase=\"4\"]) .box-roof,.agent-run:is([data-phase=\"2\"],[data-phase=\"3\"],[data-phase=\"4\"]) .box-window,.agent-run:is([data-phase=\"3\"],[data-phase=\"4\"]) .box-garage",
@@ -2705,17 +2705,17 @@
       ]
     },
     "watch/weekly-first-video-apple-touch-screen.html": {
-      "original_sha256": "37dd344d8147b6af8b0f78800e7c233721452f01a4e6422e05bfeb3365202d8d",
-      "output_sha256": "dfb3efe74f7b4b3a7d1a0db34490f3ed2155a77b9757e150048143f3cee8c054",
+      "original_sha256": "145dbd841b919c89935eb81aef1414313ee3f51fdc72484d1b20c9d8a5644ea8",
+      "output_sha256": "3badff2477b095406ee17778e7a030610e7592d8154c0a4bd43f7a793f101adb",
       "sheets": [
         {
           "source": "css/site.css",
           "original_link": "<link rel=\"stylesheet\" href=\"/css/site.css\">",
           "source_sha256": "0621a253d94023e2862125372f5968e891fe87b3022c08dab4f1fdd7f90e0c1d",
-          "inline_sha256": "43785f890c3f6ba7b222b590fd999c8284ac8ead6482b92dad2903129237cce3",
+          "inline_sha256": "fa8439dcf45d3ff9fe023780d0f164e477cc87de1ad2b4c6aeb33490353fba80",
           "rules": {
-            "kept": 79,
-            "dropped": 618
+            "kept": 82,
+            "dropped": 615
           },
           "conservative_selectors": [
             ".agent-run:not([data-phase]) .scan-box,.agent-run:is([data-phase=\"1\"],[data-phase=\"2\"],[data-phase=\"3\"],[data-phase=\"4\"]) .box-roof,.agent-run:is([data-phase=\"2\"],[data-phase=\"3\"],[data-phase=\"4\"]) .box-window,.agent-run:is([data-phase=\"3\"],[data-phase=\"4\"]) .box-garage",
@@ -2731,17 +2731,17 @@
       ]
     },
     "watch/weekly-llm-explained.html": {
-      "original_sha256": "4cb259364580eb7b03014cd3d7c291c78df11069e6cadf2a48299e680db8ec55",
-      "output_sha256": "81ce224799eb9a842368cdad2c522a1a91f9aa6b67af8e1a9f39ce3fba5bcb1a",
+      "original_sha256": "90f5ca4b208614382cbe3fca72a7e813274dc4a4696e69417e17446be6fca2d0",
+      "output_sha256": "17784c001f8702f4e8556d3a83da1369b859e09c977bd736964a87b08d3ee6df",
       "sheets": [
         {
           "source": "css/site.css",
           "original_link": "<link rel=\"stylesheet\" href=\"/css/site.css\">",
           "source_sha256": "0621a253d94023e2862125372f5968e891fe87b3022c08dab4f1fdd7f90e0c1d",
-          "inline_sha256": "43785f890c3f6ba7b222b590fd999c8284ac8ead6482b92dad2903129237cce3",
+          "inline_sha256": "fa8439dcf45d3ff9fe023780d0f164e477cc87de1ad2b4c6aeb33490353fba80",
           "rules": {
-            "kept": 79,
-            "dropped": 618
+            "kept": 82,
+            "dropped": 615
           },
           "conservative_selectors": [
             ".agent-run:not([data-phase]) .scan-box,.agent-run:is([data-phase=\"1\"],[data-phase=\"2\"],[data-phase=\"3\"],[data-phase=\"4\"]) .box-roof,.agent-run:is([data-phase=\"2\"],[data-phase=\"3\"],[data-phase=\"4\"]) .box-window,.agent-run:is([data-phase=\"3\"],[data-phase=\"4\"]) .box-garage",
