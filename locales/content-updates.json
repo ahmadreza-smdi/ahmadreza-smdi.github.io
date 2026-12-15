@@ -23,8 +23,9 @@
     "reason": "Revised the biography heading and introduction with the current roles and verified profile links."
   },
   "ar/about.html": {
-    "dateModified": "2026-11-09T17:13:23+03:30",
-    "reason": "Revised the biography heading and introduction with the current roles and verified profile links."
+    "dateModified": "2026-12-06T00:21:07+03:30",
+    "sourceCommit": "27eaa04f07816722cac61b1e1100fef478f3cb09",
+    "reason": "Match the last recorded change in the visible page content."
   },
   "work/appraiva.html": {
     "dateModified": "2026-10-28T23:01:34+03:30",
@@ -57,9 +58,9 @@
     "reason": "Revised the visible explanation or reading links using the existing page and its sources."
   },
   "press.html": {
-    "dateModified": "2026-10-28T21:13:31+03:30",
-    "sourceCommit": "833879b9f90d169570bf4d6ae253f23a2bdb1a9b",
-    "reason": "Added the sourced personal background passage; approved bios retained."
+    "dateModified": "2026-12-06T23:02:04+03:30",
+    "sourceCommit": "097e3fbaa2012f4b6cf8fdf01071b11a3b75669f",
+    "reason": "Match the last recorded change in the visible page content."
   },
   "fa/press.html": {
     "dateModified": "2026-10-28T21:13:31+03:30",
@@ -107,14 +108,14 @@
     "reason": "Added static findings from the published study data."
   },
   "fa/studies/rent-own-2026/index.html": {
-    "dateModified": "2026-10-28T21:17:53+03:30",
-    "sourceCommit": "f4c029ef0a0df525938dae4af95e2c84b1619f74",
-    "reason": "Added static findings from the published study data."
+    "dateModified": "2026-11-03T18:42:56+03:30",
+    "sourceCommit": "c2703c60bcfbb3ed0eb5e98f3eaa301bfe9a4441",
+    "reason": "Match the last recorded change in the visible page content."
   },
   "ar/studies/rent-own-2026/index.html": {
-    "dateModified": "2026-10-28T21:17:53+03:30",
-    "sourceCommit": "f4c029ef0a0df525938dae4af95e2c84b1619f74",
-    "reason": "Added static findings from the published study data."
+    "dateModified": "2026-11-03T18:42:56+03:30",
+    "sourceCommit": "c2703c60bcfbb3ed0eb5e98f3eaa301bfe9a4441",
+    "reason": "Match the last recorded change in the visible page content."
   },
   "writing/dubai-service-charge-same-rent.html": {
     "dateModified": "2026-12-15T02:39:58+03:30",
@@ -216,5 +217,10 @@
     "source": "https://smartbuildingsshow.com/",
     "reason": "Revised the visible explanation or reading links using the existing page and its sources.",
     "sourceCommit": "885f2d4a4d6ad5a703fcaff0e416db502ecc7c27"
+  },
+  "tools/before-you-build-ai.html": {
+    "dateModified": "2026-10-28T22:56:48+03:30",
+    "sourceCommit": "c0e9ddb6f1dcb12a146e1b80f977a06eac5e6de1",
+    "reason": "Match the last recorded change in the visible page content."
   }
 }

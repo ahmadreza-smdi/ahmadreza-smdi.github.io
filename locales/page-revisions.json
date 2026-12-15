@@ -726,5 +726,174 @@
       "topics/business-systems-dubai.html",
       "topics/tech-explained.html"
     ]
+  },
+  {
+    "source_commit": "3fe5950e94ef34f7ebc4b1e341113e9b0fb39e37",
+    "modified": "2026-10-18T21:01:02+03:30",
+    "paths": [
+      "watch/phone-location-across-street.html"
+    ]
+  },
+  {
+    "source_commit": "0981f832e7bc6b37a9761ffc6b15b295e794ccc0",
+    "modified": "2026-10-19T10:47:16+03:30",
+    "paths": [
+      "watch/ai-confidence.html",
+      "watch/charging-80.html",
+      "watch/cookie-consent.html",
+      "watch/iphone-duo.html"
+    ]
+  },
+  {
+    "source_commit": "4d1dc3409451b9c793aad8533c45711d23b3b664",
+    "modified": "2026-10-19T21:26:17+03:30",
+    "paths": [
+      "watch/tesla-roadster-flight-claim.html"
+    ]
+  },
+  {
+    "source_commit": "fcb2135981564e664c28bc34872357e2f88a22df",
+    "modified": "2026-10-21T21:21:31+03:30",
+    "paths": [
+      "watch/dubai-service-charge-same-rent.html"
+    ]
+  },
+  {
+    "source_commit": "5c346ed21933f74964658ee76c957e9a5cd9155d",
+    "modified": "2026-10-28T21:16:21+03:30",
+    "paths": [
+      "fa/work/mci.html"
+    ]
+  },
+  {
+    "source_commit": "c0e9ddb6f1dcb12a146e1b80f977a06eac5e6de1",
+    "modified": "2026-10-28T22:56:48+03:30",
+    "paths": [
+      "tools/before-you-build-ai.html"
+    ]
+  },
+  {
+    "source_commit": "4aa118af1252d0f1a4b5fdd40f7e732ad6182f13",
+    "modified": "2026-10-28T23:01:34+03:30",
+    "paths": [
+      "tools/valuation-range.html"
+    ]
+  },
+  {
+    "source_commit": "3acaddc0b1441dcbe2d56dc0a187e15dbd80e97e",
+    "modified": "2026-11-03T19:11:33+03:30",
+    "paths": [
+      "watch/cash-conversion-cycle-clocks.html"
+    ]
+  },
+  {
+    "source_commit": "c2703c60bcfbb3ed0eb5e98f3eaa301bfe9a4441",
+    "modified": "2026-11-03T18:42:56+03:30",
+    "paths": [
+      "ar/studies/rent-own-2026/index.html",
+      "fa/studies/rent-own-2026/index.html"
+    ]
+  },
+  {
+    "source_commit": "b29a05dc55e5ef37ba3241d6ba562ced8d25d6bb",
+    "modified": "2026-11-09T13:25:25+03:30",
+    "paths": [
+      "ar/speaking.html"
+    ]
+  },
+  {
+    "source_commit": "14b1fb8b6d345a0d3b79c95613cffcdf2a354ea3",
+    "modified": "2026-11-09T17:18:38+03:30",
+    "paths": [
+      "ar/work/index.html",
+      "ideas.html"
+    ]
+  },
+  {
+    "source_commit": "dfd3ac32a192daa1847b252e726074aec66eefbb",
+    "modified": "2026-11-09T18:45:24+03:30",
+    "paths": [
+      "fa/writing/agent-workflow-shared-bottlenecks.html",
+      "fa/writing/building-energy-audit-decisions.html",
+      "fa/writing/cash-conversion-cycle-clocks.html",
+      "fa/writing/computer-agent-check-result.html",
+      "fa/writing/dubai-project-escrow-controls.html",
+      "fa/writing/profitable-but-out-of-cash.html",
+      "fa/writing/structured-output-source-checks.html"
+    ]
+  },
+  {
+    "source_commit": "8ee710ac5688c5d4e913b03cf6c56ef7e4136920",
+    "modified": "2026-11-09T18:52:49+03:30",
+    "paths": [
+      "ar/writing/avm-vs-appraisal.html",
+      "ar/writing/dubai-property-buying-costs.html",
+      "fa/writing/dubai-service-charge-same-rent.html",
+      "fa/writing/rent-or-buy-five-numbers.html"
+    ]
+  },
+  {
+    "source_commit": "b753882835f6aa570eea963c513b6b7156c9308d",
+    "modified": "2026-11-09T21:19:35+03:30",
+    "paths": [
+      "ar/writing/agent-workflow-shared-bottlenecks.html",
+      "ar/writing/ai-agent-permissions-ability-authority.html",
+      "ar/writing/ai-agents-shared-notebook.html",
+      "ar/writing/ai-cost-per-verified-result.html",
+      "ar/writing/ai-document-review-claim-evidence-checklist.html",
+      "ar/writing/ai-research-examination-understanding.html",
+      "ar/writing/building-energy-audit-decisions.html",
+      "ar/writing/business-ai-evaluation-cases.html",
+      "ar/writing/cash-conversion-cycle-clocks.html",
+      "ar/writing/dubai-project-escrow-controls.html",
+      "ar/writing/dubai-property-tokenisation-explained.html",
+      "ar/writing/heat-pump-moves-heat-explained.html",
+      "ar/writing/how-noise-cancellation-works.html",
+      "ar/writing/humanoid-robots-at-home.html",
+      "ar/writing/phone-location-across-street.html",
+      "ar/writing/profitable-but-out-of-cash.html",
+      "ar/writing/prompt-injection-layered-controls.html",
+      "ar/writing/rag-check-business-records.html",
+      "ar/writing/structured-output-source-checks.html",
+      "ar/writing/virtual-machine-device-sharing-explained.html",
+      "ar/writing/which-dubai-property-source.html"
+    ]
+  },
+  {
+    "source_commit": "27eaa04f07816722cac61b1e1100fef478f3cb09",
+    "modified": "2026-12-06T00:21:07+03:30",
+    "paths": [
+      "ar/about.html"
+    ]
+  },
+  {
+    "source_commit": "097e3fbaa2012f4b6cf8fdf01071b11a3b75669f",
+    "modified": "2026-12-06T23:02:04+03:30",
+    "paths": [
+      "carousels/ai-property-brief-evidence.html",
+      "carousels/dubai-broker-record-check.html",
+      "carousels/dubai-procedure-status-check.html",
+      "carousels/dubai-rental-index-context.html",
+      "carousels/dubai-valuation-evidence.html",
+      "carousels/tech-trend-ai-factory-observability.html",
+      "carousels/tech-trend-ai-usage-not-outcomes.html",
+      "carousels/tech-trend-assisted-permissions.html",
+      "carousels/tech-trend-gemini-business-hub.html",
+      "carousels/tech-trend-notification-to-reviewed-fix.html",
+      "carousels/tech-trend-world-models-real-tests.html",
+      "press.html",
+      "tools/rental-cash-flow.html",
+      "watch/weekly-anthropic-ipo-news.html",
+      "watch/weekly-embeddings-explained.html",
+      "watch/weekly-first-video-apple-touch-screen.html",
+      "watch/weekly-llm-explained.html",
+      "writing/business-ai-evaluation-cases.html",
+      "writing/dubai-project-escrow-controls.html",
+      "writing/heat-pump-moves-heat-explained.html",
+      "writing/how-noise-cancellation-works.html",
+      "writing/prompt-injection-layered-controls.html",
+      "writing/property-data-enrichment.html",
+      "writing/virtual-machine-device-sharing-explained.html"
+    ]
   }
 ]

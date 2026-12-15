@@ -50,6 +50,8 @@ def localized_source(source):
         graph = json.loads(match[2])
         changed = False
         for node in nodes(graph):
+            if node.get("@type") == "WebApplication":
+                changed |= node.pop("dateModified", None) is not None
             if node.get("@type") == "Person" and node.get("@id") == PERSON_ID:
                 for key in identity():
                     changed |= node.pop(key, None) is not None

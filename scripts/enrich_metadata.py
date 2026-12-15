@@ -1,6 +1,6 @@
 """Complete the social and search metadata on every page, in its own language.
 
-Adds only what is missing, so it is safe to run again after pages change:
+Fills missing tags and synchronizes unlocked page previews with the reviewed title and summary:
 og:site_name, og:locale, og:locale:alternate (from the page's hreflang cluster), og:image:alt,
 twitter:title, twitter:description, twitter:image, twitter:image:alt and a robots meta tag.
 English is the original: each English page's main structured-data item names its Persian and
@@ -932,7 +932,11 @@ def enrich_page(path, text):
     image = value(head, 'og:image')
     default_card = PORTRAIT_CARD
     mapped = SHARE_IMAGES.get(image.removeprefix(BASE)) if image else None
-    if (not mapped and local_image_dimensions(image) != (1200, 630)
+    relative = path.relative_to(ROOT).as_posix()
+    from site_structure import LOCKS
+    sync_preview = relative not in LOCKS and '<main' in rest and 'noindex' not in (value(head, 'robots') or '')
+    weekly = sync_preview and re.fullmatch(r'(?:fa/)?watch/weekly-[a-z0-9-]+\.html', relative)
+    if (not weekly and not mapped and local_image_dimensions(image) != (1200, 630)
             and 'noindex' not in (value(head, 'robots') or '')
             and local_image_dimensions(default_card) == (1200, 630)):
         default_alt = PORTRAIT_ALT[lang]
@@ -987,6 +991,35 @@ def enrich_page(path, text):
                 match = find(head, key)
                 head = head[:match.start(1)] + html.escape(old_alt.replace('founder and technical executive', 'technology entrepreneur').replace('technical executive', 'technology entrepreneur'), quote=True) + head[match.end(1):]
                 added.append(key + ' identity wording')
+    if sync_preview:
+        title = re.search(r'<title>([^<]+)</title>', head)
+        tags = {}
+        if title:
+            page_title = html.unescape(title[1])
+            for network in ('og:', 'twitter:'):
+                tags[network + 'title'] = page_title
+                tags[network + 'description'] = value(head, 'description')
+            if weekly:
+                # A Short's own cover is the primary image in both languages.
+                poster = Document(rest).tags('video')[0].get('poster')
+                if not poster.startswith('/assets/weekly/'):
+                    raise ValueError('Missing weekly cover on ' + relative)
+                cover = urljoin(BASE, poster)
+                width, height = local_image_dimensions(cover)
+                tags.update({'og:image': cover, 'twitter:image': cover,
+                             'og:image:width': str(width), 'og:image:height': str(height),
+                             'og:image:alt': page_title, 'twitter:image:alt': page_title})
+        if find(head, 'article:modified_time'):
+            for node in schema_nodes([json.loads(b[2]) for b in LD.finditer(head)]):
+                if node.get('@type') in ARTICLE_TYPES and node.get('dateModified'):
+                    tags['article:modified_time'] = node['dateModified']
+                    break
+        for key, content in tags.items():
+            match = find(head, key)
+            if content and match and html.unescape(match[1]) != content:
+                head = head[:match.start(1)] + html.escape(content, quote=True) + head[match.end(1):]
+                added.append(key + ' aligned')
+
     # Persian and Arabic text is set in Vazirmatn; fetch it with the stylesheet instead of after layout.
     if re.search(r'<html[^>]*\sdir="rtl"', head) and not re.search(r'<link[^>]+rel="preload"[^>]+vazirmatn', head):
         sheet = re.search(r'<link\s+rel="stylesheet"[^>]*>', head)
