@@ -62,3 +62,16 @@ Run `python3 scripts/check_readiness.py` through the usual offline suite. The si
 ### Published change history
 
 Run `python3 scripts/changes_since.py --since 2026-11-09 --until 2026-12-15` with current local `origin/site` history. Keep its CSV output outside the repository. Both dates include the full Tehran day. Each public URL has one row per affected day. The events column preserves each individual publication, reversal and shared stylesheet or script dependency. The January and February columns use the public file locks. A branch timestamp records publication to Git, not the instant a cache refreshed.
+
+## Release coverage
+
+Run `python3 scripts/check_coverage.py` and `python3 scripts/test_coverage.py` locally or use the complete check suite.
+
+- Breadcrumbs must follow the displayed route, resolve to published HTML and have consecutive positions, with unchanged held omissions deferred.
+- Each translated family must link to itself, every canonical sibling and its English default. The separate live check verifies actual HTTP 200 responses.
+- Person and employer identifiers must agree with the reviewed graph, including Appraiva before Royal Abraj Group.
+- Every sitemap page must have its exact public Markdown transcription, including source dates and roles where supplied. Regenerate the mirrors, Ask directory and both catalogues together.
+- A dateModified change after the December source audit requires an actual main-content edit in the same revision. Changing only a timestamp or the head fails.
+- Hold each recorded blob until its Tehran release day. A proven factual correction requires the path, old and corrected hashes, date, public source and corrected fact in `scripts/fixtures/factual-corrections.json`.
+
+See [the weekly video routine](WEEKLY-VIDEO.md) for caption inputs, local checks and publication.
