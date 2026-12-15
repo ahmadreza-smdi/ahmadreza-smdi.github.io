@@ -21,6 +21,8 @@ def outbound_links(text):
     return re.sub(r'<a\b[^>]*>',replace,text)
 def embedded(source,stem):
     if 'data-share' not in source or 'data-print-inputs' not in source:raise ValueError('Primary calculator lacks sharing controls')
+    from site_structure import GENERATED, TRAIL
+    source = GENERATED.sub("", TRAIL.sub("", source))
     result=source.replace('class="property-calculator"','class="property-calculator calculator-embed"')
     result=re.sub(r'(<title>)(.*?)(</title>)',lambda m:m[1]+m[2]+' (embed)'+m[3],result,count=1)
     # Give a stand-alone embed its own preview while keeping the calculator identical.
@@ -37,7 +39,9 @@ def embedded(source,stem):
     result=re.sub(r'<script src="/js/site-analytics.js[^\"]*" defer></script>','',result)
     result=result.replace('</main>',f'<p class="embed-attribution">Calculator by <a href="/about.html">Ahmadreza Samadi</a> · <a href="/tools/{stem}.html">Full calculator and sources</a>. Your inputs are not independently verified facts or quotes.</p></main>',1)
     if 'site-analytics.js' in result or 'data-cf-beacon' in result:raise ValueError('Embed must not contain analytics')
-    return outbound_links(result)
+    from enrich_metadata import enrich
+    path = ROOT / 'tools' / 'embed' / (stem + '.html')
+    return enrich(path, outbound_links(result))[0]
 def main():
     check='--check' in sys.argv;changed=[]
     for stem in ['rental-cash-flow','dubai-purchase-cost','valuation-range']:

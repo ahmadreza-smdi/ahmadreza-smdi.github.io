@@ -727,7 +727,7 @@ def align_public_entities(path, text, trail):
                 node['url'] = BASE + 'about.html'
                 if 'mainEntityOfPage' in node:
                     node['mainEntityOfPage'] = {'@id': BASE + 'about.html#profile'}
-                if 'worksFor' in node:
+                if 'worksFor' in node and 'givenName' in node:
                     node['alternateName'] = ['Ahmad Samadi']
                     node['email'] = 'ahmadreza.smdi@gmail.com'
             elif kind == 'ImageObject' and identity == BASE + '#portrait':
@@ -746,7 +746,13 @@ def align_public_entities(path, text, trail):
                 if kind == 'ProfilePage':
                     node.setdefault('mainEntity', person.copy())
                 if trail and kind in ('WebPage', 'ProfilePage', 'CollectionPage'):
-                    node['breadcrumb'] = {'@id': url + '#breadcrumbs'}
+                    if path.parent.name == 'embed':
+                        # The embed has its own trail. Its canonical page is a separate entity.
+                        node.pop('breadcrumb', None)
+                    else:
+                        node['breadcrumb'] = {'@id': url + '#breadcrumbs'}
+                if kind == 'WebPage' and path.parent == ROOT / 'watch':
+                    node.setdefault('author', person.copy())
                 image = node.get('primaryImageOfPage')
                 if isinstance(image, dict) and image.get('url'):
                     size = local_image_dimensions(image['url'])
@@ -808,8 +814,12 @@ def preserve_public_contact(text):
 
 def enrich(path, text):
     from answer_resources import machine_head
-    enriched, changes = enrich_page(path, text)
+    from site_structure import add_trail, add_identity
     relative = path.relative_to(ROOT).as_posix()
+    prepared = add_identity(add_trail(text, relative, visible_trail), relative)
+    enriched, changes = enrich_page(path, prepared)
+    if prepared != text:
+        changes = ['local navigation and identity', *changes]
     result = machine_head(enriched, relative)
     if result == text:
         return result, []

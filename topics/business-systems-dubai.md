@@ -56,7 +56,7 @@ Follow one fictional order through supplier and customer payment dates. Profit a
 
 - [How can a smaller AI model fit a useful task?](https://a-samadi.com/writing/small-ai-models-task-routing-explained.html)
 
-- [Who checks the AI’s homework?](https://a-samadi.com/writing/ai-document-review-claim-evidence-checklist.html)
+- [What supports each claim in an AI document review?](https://a-samadi.com/writing/ai-document-review-claim-evidence-checklist.html)
 
 - [The confident answer from the old price list](https://a-samadi.com/writing/rag-check-business-records.html)
 
