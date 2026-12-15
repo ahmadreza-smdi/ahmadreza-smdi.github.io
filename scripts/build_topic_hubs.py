@@ -144,6 +144,23 @@ def _render(data, hub, language):
         names[card["resource"]] = destinations[card["resource"]]["title"]
     for key in hub.get("additional_resources", []):
         names[key] = destinations[key]["title"]
+    # Mirror the visible curated path, including localized article order.
+    # Weekly videos have their own registry and a separate navigation section.
+    film_key = copy["film"]["resource"]
+    names[film_key] = copy["film"]["label"]
+    additional_keys = [key for key in hub.get("additional_resources", []) if key != film_key]
+    featured = copy.get("featured", [])
+    if not set(featured) <= set(additional_keys):
+        raise ValueError("A featured entry is missing from the hub")
+    additional_keys = featured + [key for key in additional_keys if key not in featured]
+    for key in additional_keys:
+        if language != "en" and destinations[key]["language"] == "en":
+            names[key] += " (" + ("انگلیسی" if language == "fa" else "بالإنجليزية") + ")"
+    reading = [copy["case_study"]["resource"],
+               *(card["resource"] for card in copy["reading_path"]),
+               *additional_keys, film_key, copy["apply"]["resource"]]
+    if len(set(reading)) != len(reading) or set(reading) != set(hub["ordered_resources"]):
+        raise ValueError("The visible reading path must cover every resource exactly once")
     page = {
         "@type": "CollectionPage", "@id": canonical + "#page", "url": canonical,
         "name": copy["title"], "description": copy["description"], "inLanguage": language,
@@ -157,11 +174,11 @@ def _render(data, hub, language):
         "mainEntity": {
             "@type": "ItemList", "@id": canonical + "#reading-path",
             "itemListOrder": "https://schema.org/ItemListOrderAscending",
-            "numberOfItems": len(hub["ordered_resources"]),
+            "numberOfItems": len(reading),
             "itemListElement": [
                 {"@type": "ListItem", "position": index,
                  "url": destinations[key]["url"], "name": names[key]}
-                for index, key in enumerate(hub["ordered_resources"], 1)
+                for index, key in enumerate(reading, 1)
             ],
         },
     }
@@ -214,11 +231,9 @@ def _render(data, hub, language):
     if hub.get("additional_resources"):
         heading = hub["all_articles_heading"][language]
         links = []
-        for key in hub["additional_resources"]:
+        for key in additional_keys:
             destination = destinations[key]
-            label = destination["title"]
-            if language != "en" and destination["language"] == "en":
-                label += " (" + ("انگلیسی" if language == "fa" else "بالإنجليزية") + ")"
+            label = names[key]
             links.append("<li>" + tagged_link(destination, key, label) + "</li>")
         additional = '<section aria-labelledby="topic-complete-heading"><h2 id="topic-complete-heading">' + escape(heading) + '</h2><ul>' + "\n".join(links) + '</ul></section>'
     other_topics = []

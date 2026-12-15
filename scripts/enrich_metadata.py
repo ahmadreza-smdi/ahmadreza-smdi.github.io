@@ -1019,26 +1019,6 @@ def sitemap(check):
     tree = ElementTree.parse(path)
     image_ns = '{http://www.google.com/schemas/sitemap-image/1.1}'
     listed_images = {n.text for n in tree.iter(image_ns + 'loc')}
-    html_images = set()
-    for entry in tree.getroot().findall(f'{{{namespace}}}url'):
-        entry_url = entry.findtext(f'{{{namespace}}}loc')
-        source_page = page_for(entry_url)
-        if not source_page.is_file():
-            continue
-        doc = Document(source_page.read_text())
-        for tag in doc.elements:
-            refs = []
-            if tag.tag == 'img':
-                refs.append(tag.get('src'))
-            if tag.tag == 'video':
-                refs.append(tag.get('poster'))
-            if tag.tag == 'link' and tag.get('as') == 'image':
-                refs.append(tag.get('href'))
-            if tag.tag == 'meta' and (tag.get('property') == 'og:image' or tag.get('name') == 'twitter:image'):
-                refs.append(tag.get('content'))
-            if tag.tag in ('img', 'source'):
-                refs.extend(item.split()[0] for item in tag.get('srcset').split(',') if item.strip())
-            html_images.update(urljoin(entry_url, ref) for ref in refs if ref)
     order = {'en': 0, 'fa': 1, 'ar': 2, 'x-default': 3}
     added = 0
     for url in tree.getroot().findall(f'{{{namespace}}}url'):
@@ -1050,13 +1030,19 @@ def sitemap(check):
             _, node = main_node(source)
             if node and node.get('@type') in ARTICLE_TYPES:
                 added += repair_article_cover(url, node, source, listed_images)
-            if relative.startswith('writing/') and node and node.get('@type') in ARTICLE_TYPES:
+                # Image discovery belongs to the page, including translated
+                # editions that share an image with the original article.
+                known = {loc.text for loc in url.findall(image_ns + 'image/' + image_ns + 'loc')}
                 primary = image_url(node.get('image'))
-                if (primary and primary.startswith(BASE + 'assets/share/') and
-                        primary not in html_images and primary not in listed_images and local_image_dimensions(primary)):
+                share = value(source.split('</head>', 1)[0], 'og:image')
+                for picture in (primary, share):
+                    if (not picture or picture == PORTRAIT_CARD or picture in known
+                            or not picture.startswith(BASE + 'assets/') or not local_image_dimensions(picture)):
+                        continue
                     image_entry = ElementTree.SubElement(url, image_ns + 'image')
-                    ElementTree.SubElement(image_entry, image_ns + 'loc').text = primary
-                    listed_images.add(primary)
+                    ElementTree.SubElement(image_entry, image_ns + 'loc').text = picture
+                    known.add(picture)
+                    listed_images.add(picture)
                     added += 1
             if relative.startswith('watch/'):
                 for video in video_nodes(source):
@@ -1078,12 +1064,12 @@ def sitemap(check):
                                   if v.findtext(ns + 'content_loc') == film['contentUrl']), None)
                     if entry is None:
                         entry = ElementTree.SubElement(url, ns + 'video')
-                    for field, value in fields.items():
+                    for field, expected_text in fields.items():
                         item = entry.find(ns + field)
                         if item is None:
                             item = ElementTree.SubElement(entry, ns + field)
-                        if item.text != value:
-                            item.text = value
+                        if item.text != expected_text:
+                            item.text = expected_text
                             added += 1
             from answer_resources import REVISIONS
             modified = REVISIONS.get(relative) or (node.get('dateModified') if node else None)

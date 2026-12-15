@@ -111,11 +111,13 @@ def render(data, page, language):
     labels = LABELS[language]
     canonical = BASE + route(page["id"], language)
     urls = {code: BASE + route(page["id"], code) for code in LANGUAGES}
-    instant = datetime.fromisoformat(page["updated_at"])
+    from answer_resources import REVISIONS
+    modified = REVISIONS.get(route(page["id"], language), page["updated_at"])
+    instant = datetime.fromisoformat(modified)
     page_schema = {
         "@type": "WebPage", "@id": canonical + "#page", "url": canonical,
         "name": copy["title"], "description": copy["description"], "inLanguage": language,
-        "dateModified": page["updated_at"],
+        "dateModified": modified,
         "author": {"@type": "Person", "@id": BASE + "#person", "name": "Ahmadreza Samadi", "url": BASE + "about.html"},
         "about": {"@id": BASE + "#person"}, "isPartOf": {"@id": BASE + "#website"},
         "image": {"@id": BASE + "#portrait"}, "primaryImageOfPage": {"@id": BASE + "#portrait"},
@@ -170,7 +172,7 @@ def render(data, page, language):
               '<main id="main" class="editorial">',
               f'<p class="eyebrow">{escape(labels["name"])}</p>',
               f'<h1>{escape(copy["heading"])}</h1>', f'<p class="lead">{mixed(copy["lead"], language)}</p>',
-              f'<p class="byline">{escape(labels["updated"])} <time datetime="{page["updated_at"]}">{display_date(instant, language)}</time></p>']
+              f'<p class="byline">{escape(labels["updated"])} <time datetime="{modified}">{display_date(instant, language)}</time></p>']
     for section in copy["sections"]:
         parts += [f'<section aria-labelledby="{section["id"]}">',
                   f'<h2 id="{section["id"]}">{mixed(section["heading"], language)}</h2>']
