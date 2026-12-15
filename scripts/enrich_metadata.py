@@ -727,7 +727,7 @@ def align_public_entities(path, text, trail):
                 node['url'] = BASE + 'about.html'
                 if 'mainEntityOfPage' in node:
                     node['mainEntityOfPage'] = {'@id': BASE + 'about.html#profile'}
-                if 'worksFor' in node:
+                if 'worksFor' in node and 'givenName' in node:
                     node['alternateName'] = ['Ahmad Samadi']
                     node['email'] = 'ahmadreza.smdi@gmail.com'
             elif kind == 'ImageObject' and identity == BASE + '#portrait':
@@ -746,7 +746,13 @@ def align_public_entities(path, text, trail):
                 if kind == 'ProfilePage':
                     node.setdefault('mainEntity', person.copy())
                 if trail and kind in ('WebPage', 'ProfilePage', 'CollectionPage'):
-                    node['breadcrumb'] = {'@id': url + '#breadcrumbs'}
+                    if path.parent.name == 'embed':
+                        # The embed has its own trail. Its canonical page is a separate entity.
+                        node.pop('breadcrumb', None)
+                    else:
+                        node['breadcrumb'] = {'@id': url + '#breadcrumbs'}
+                if kind == 'WebPage' and path.parent == ROOT / 'watch':
+                    node.setdefault('author', person.copy())
                 image = node.get('primaryImageOfPage')
                 if isinstance(image, dict) and image.get('url'):
                     size = local_image_dimensions(image['url'])
@@ -808,8 +814,15 @@ def preserve_public_contact(text):
 
 def enrich(path, text):
     from answer_resources import machine_head
-    enriched, changes = enrich_page(path, text)
+    from site_structure import add_trail, add_identity
     relative = path.relative_to(ROOT).as_posix()
+    # Head-only fragments still get metadata checks. Navigation needs a document.
+    prepared = text
+    if re.search(r'<main\b', text, re.I):
+        prepared = add_identity(add_trail(text, relative, visible_trail), relative)
+    enriched, changes = enrich_page(path, prepared)
+    if prepared != text:
+        changes = ['local navigation and identity', *changes]
     result = machine_head(enriched, relative)
     if result == text:
         return result, []
@@ -1044,11 +1057,12 @@ def sitemap(check):
                     known.add(picture)
                     listed_images.add(picture)
                     added += 1
-            if relative.startswith('watch/'):
+            if re.match(r'^(?:(?:fa|ar)/)?watch/', relative):
                 for video in video_nodes(source):
                     for entry in url.findall('{*}video'):
                         if entry.findtext('{*}content_loc') == video.get('contentUrl'):
-                            for field, key in [('thumbnail_loc', 'thumbnailUrl'), ('publication_date', 'uploadDate')]:
+                            for field, key in [('thumbnail_loc', 'thumbnailUrl'), ('publication_date', 'uploadDate'),
+                                               ('title', 'name'), ('description', 'description')]:
                                 item = entry.find('{*}' + field)
                                 if item is not None and item.text != video[key]:
                                     item.text = video[key]

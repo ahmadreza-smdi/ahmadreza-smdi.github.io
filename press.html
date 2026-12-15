@@ -61,6 +61,9 @@
         "contentUrl": "https://a-samadi.com/assets/img/ahmadreza-samadi-hero.jpg"
       },
       "image": "https://a-samadi.com/assets/img/ahmadreza-samadi-hero.jpg",
+      "breadcrumb": {
+        "@id": "https://a-samadi.com/press.html#breadcrumbs"
+      },
       "workTranslation": [
         {
           "@id": "https://a-samadi.com/fa/press.html#press"
@@ -72,10 +75,65 @@
       "dateModified": "2026-11-13T16:25:17+03:30"
     },
     {
+      "@type": "BreadcrumbList",
+      "@id": "https://a-samadi.com/press.html#breadcrumbs",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://a-samadi.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Press",
+          "item": "https://a-samadi.com/press.html"
+        }
+      ]
+    },
+    {
       "@type": "Person",
       "@id": "https://a-samadi.com/#person",
       "name": "Ahmadreza Samadi",
       "url": "https://a-samadi.com/about.html",
+      "alternateName": [
+        "Ahmad Samadi"
+      ],
+      "sameAs": [
+        "https://dev.to/ahmadreza_smdi",
+        "https://github.com/ahmadreza-smdi",
+        "https://peerlist.io/ahmadrezasmdi",
+        "https://wellfound.com/u/ahmadreza-samadi",
+        "https://www.crunchbase.com/person/ahmadreza-samadi",
+        "https://www.instagram.com/ahmadreza.samadi/",
+        "https://www.linkedin.com/in/ahmadreza-samadi/",
+        "https://www.producthunt.com/@ahmadreza_samadi",
+        "https://www.threads.com/@ahmadreza.samadi",
+        "https://www.youtube.com/@ahmadreza-samadi"
+      ],
+      "jobTitle": [
+        "Co-Founder & Technical Lead, Appraiva",
+        "Co-Founder & CEO, Royal Abraj Group"
+      ],
+      "worksFor": [
+        {
+          "@type": "OrganizationRole",
+          "roleName": "Co-Founder & Technical Lead",
+          "startDate": "2023-10",
+          "worksFor": {
+            "@id": "https://a-samadi.com/#appraiva"
+          }
+        },
+        {
+          "@type": "OrganizationRole",
+          "roleName": "Co-Founder & CEO",
+          "startDate": "2022",
+          "worksFor": {
+            "@id": "https://a-samadi.com/#royal-abraj"
+          }
+        }
+      ],
       "image": {
         "@type": "ImageObject",
         "@id": "https://a-samadi.com/#portrait",
@@ -110,7 +168,7 @@
 <body class="editorial-body press-page">
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="editorial-header"><a href="/"><img src="/assets/brand/ahmadreza-samadi-mark-azure.svg" alt="" width="44" height="28">Ahmadreza Samadi / Home</a></header>
-<main id="main" class="editorial">
+<main id="main" class="editorial"><!-- path:start --><nav class="byline" aria-label="Breadcrumb"><a href="/">Home</a> / Press</nav><!-- path:end -->
 <div class="press-intro"><div>
 <p class="eyebrow">Ahmadreza Samadi</p>
 <h1>Press &amp; media kit</h1>

@@ -108,7 +108,11 @@ def build_feed():
         for field in ("headline", "description", "datePublished"):
             if not isinstance(article.get(field), str) or not article[field].strip():
                 raise ValueError(f"Missing {field}: {canonical}")
-        if article.get("author") != hub.get("author"):
+        # The frozen hub carries the shorter declaration. Require its entire
+        # author record and permit only the exact expanded role/profile set.
+        from site_structure import identity
+        author = hub["author"]
+        if article.get("author") not in (author, {**author, **identity()}):
             raise ValueError(f"Inconsistent existing author: {canonical}")
         related = sorted({films[r["contentUrl"]] for r in metadata.records
                           if r.get("@type") == "VideoObject" and r.get("contentUrl") in films})

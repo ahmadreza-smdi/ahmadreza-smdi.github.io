@@ -77,7 +77,7 @@
       "description": "Follow Noor as she checks a delivery date against a supplier quote. A fictional example shows how an AI response can fit its schema and still get a fact wrong.",
       "inLanguage": "en",
       "datePublished": "2026-11-03T19:07:36+03:30",
-      "dateModified": "2026-11-03T19:07:36+03:30",
+      "dateModified": "2026-12-15T11:42:09+03:30",
       "author": {
         "@type": "Person",
         "@id": "https://a-samadi.com/#person",
@@ -93,7 +93,44 @@
           "width": 900,
           "height": 1200
         },
-        "disambiguatingDescription": "Dubai-based technology entrepreneur who builds AI products around real business problems as Co-Founder & Technical Lead of Appraiva and leads Royal Abraj Group as Co-Founder & CEO."
+        "disambiguatingDescription": "Dubai-based technology entrepreneur who builds AI products around real business problems as Co-Founder & Technical Lead of Appraiva and leads Royal Abraj Group as Co-Founder & CEO.",
+        "alternateName": [
+          "Ahmad Samadi"
+        ],
+        "sameAs": [
+          "https://dev.to/ahmadreza_smdi",
+          "https://github.com/ahmadreza-smdi",
+          "https://peerlist.io/ahmadrezasmdi",
+          "https://wellfound.com/u/ahmadreza-samadi",
+          "https://www.crunchbase.com/person/ahmadreza-samadi",
+          "https://www.instagram.com/ahmadreza.samadi/",
+          "https://www.linkedin.com/in/ahmadreza-samadi/",
+          "https://www.producthunt.com/@ahmadreza_samadi",
+          "https://www.threads.com/@ahmadreza.samadi",
+          "https://www.youtube.com/@ahmadreza-samadi"
+        ],
+        "jobTitle": [
+          "Co-Founder & Technical Lead, Appraiva",
+          "Co-Founder & CEO, Royal Abraj Group"
+        ],
+        "worksFor": [
+          {
+            "@type": "OrganizationRole",
+            "roleName": "Co-Founder & Technical Lead",
+            "startDate": "2023-10",
+            "worksFor": {
+              "@id": "https://a-samadi.com/#appraiva"
+            }
+          },
+          {
+            "@type": "OrganizationRole",
+            "roleName": "Co-Founder & CEO",
+            "startDate": "2022",
+            "worksFor": {
+              "@id": "https://a-samadi.com/#royal-abraj"
+            }
+          }
+        ]
       },
       "publisher": {
         "@id": "https://a-samadi.com/#person"
@@ -122,7 +159,7 @@
         "breadcrumb": {
           "@id": "https://a-samadi.com/writing/structured-output-source-checks.html#breadcrumbs"
         },
-        "dateModified": "2026-11-13T16:25:17+03:30"
+        "dateModified": "2026-12-15T11:42:09+03:30"
       },
       "citation": [
         "https://developers.openai.com/api/docs/guides/structured-outputs"
@@ -145,7 +182,7 @@
     {
       "@type": "VideoObject",
       "@id": "https://a-samadi.com/assets/writing/structured-output-source-checks/film.mp4#video",
-      "name": "The form was perfect. The answer was wrong.",
+      "name": "Watch Noor check a delivery date against a quote",
       "description": "Watch Noor check an AI-generated delivery date against a supplier quote. The English film shows how a correctly formatted response can still contain a false claim.",
       "thumbnailUrl": "https://a-samadi.com/assets/writing/structured-output-source-checks/cover-poster.jpg",
       "contentUrl": "https://a-samadi.com/assets/writing/structured-output-source-checks/film.mp4",
@@ -184,7 +221,8 @@
 </script><style>.film-wrap{max-width:420px;margin:2rem auto}.film-wrap video{width:100%;height:auto;display:block;border-radius:20px;background:var(--ink)}</style>
 <script src="/js/site-analytics.js?v=20261009-analytics1" defer></script>
 </head>
-<body class="editorial-body"><a class="skip-link" href="#main">Skip to content</a><header class="editorial-header"><a href="/"><img src="/assets/brand/ahmadreza-samadi-mark-azure.svg" width="44" height="28" alt="">Ahmadreza Samadi</a></header><main id="main" class="editorial"><article><h1>The form was perfect. The answer was wrong.</h1><p class="lead">A tidy shape and a true statement are different checks.</p><p class="byline"><a href="/about.html" rel="author">Ahmadreza Samadi</a> · <time datetime="2026-11-03T19:07:36+03:30">2026-11-03</time></p><div class="film-wrap"><video controls playsinline preload="none" poster="/assets/writing/structured-output-source-checks/cover-poster.jpg" width="1080" height="1920"><source src="/assets/writing/structured-output-source-checks/film.mp4" type="video/mp4"><track kind="captions" src="/assets/writing/structured-output-source-checks/captions-en.vtt" srclang="en" label="English"></video></div><p>Original English animated explainer with synthetic-voice narration, English captions and the AS+a-samadi.com watermark. Noor, the studio, the supplier quote and the unsupported delivery date are fictional teaching devices, not a product demonstration or a measured model failure. Schema adherence is not a guarantee of factual accuracy; source and business-rule checks remain separate. Features, refusals and incomplete outputs require handling in the actual system.</p><section><h2>The situation</h2><p>Noor, a fictional business owner, receives a neatly organised extraction from a document. Every field fits the form. One value has no support in the source. A tidy shape and a true statement are different checks.</p></section><section><h2>What the source supports</h2><p>OpenAI documents Structured Outputs as a feature that makes model responses adhere to a supplied JSON Schema, using a supported subset of JSON Schema. It also states that outputs can still contain mistakes and that refusals or incomplete responses need handling. Support and schema constraints vary. <a href="https://developers.openai.com/api/docs/guides/structured-outputs" hreflang="en"><bdi>[OASTRUCT]</bdi></a></p></section><section><h2>Practical questions</h2><p>Our original three gates are format → source → business rule. First check that the response completed in the expected form. Then match each important value to the actual document. Finally check the business requirement separately. Make room for unknown or missing data instead of forcing a guess into a required answer.</p></section><section><h2>Limits and disclosure</h2><p>Noor pauses the unsupported value for review. This fictional resolution illustrates a control; it is not a tested application or a claim that schema enforcement certifies facts. No actual document, benchmark or accuracy result is represented. This explainer was prepared with machine assistance and source checks.</p></section><section><h2>About the author</h2><p>Ahmadreza Samadi — https://a-samadi.com</p></section><h2>Sources</h2><ul><li><a href="https://developers.openai.com/api/docs/guides/structured-outputs" hreflang="en"><bdi>OASTRUCT</bdi></a></li></ul><!-- article-hubs:start -->
+<body class="editorial-body"><a class="skip-link" href="#main">Skip to content</a><header class="editorial-header"><a href="/"><img src="/assets/brand/ahmadreza-samadi-mark-azure.svg" width="44" height="28" alt="">Ahmadreza Samadi</a></header><main id="main" class="editorial"><article><h1>The form was perfect. The answer was wrong.</h1><p class="lead">A tidy shape and a true statement are different checks.</p><p class="byline"><a href="/about.html" rel="author">Ahmadreza Samadi</a> · <time datetime="2026-11-03T19:07:36+03:30">2026-11-03</time> · Updated <time datetime="2026-12-15T11:42:09+03:30">15 December 2026</time></p><div class="film-wrap"><video controls playsinline preload="none" poster="/assets/writing/structured-output-source-checks/cover-poster.jpg" width="1080" height="1920"><source src="/assets/writing/structured-output-source-checks/film.mp4" type="video/mp4"><track kind="captions" src="/assets/writing/structured-output-source-checks/captions-en.vtt" srclang="en" label="English"></video></div><p>Original English animated explainer with synthetic-voice narration, English captions and the AS+a-samadi.com watermark. Noor, the studio, the supplier quote and the unsupported delivery date are fictional teaching devices, not a product demonstration or a measured model failure. Schema adherence is not a guarantee of factual accuracy; source and business-rule checks remain separate. Features, refusals and incomplete outputs require handling in the actual system.</p><section><h2>The situation</h2><p>Noor, a fictional business owner, receives a neatly organised extraction from a document. Every field fits the form. One value has no support in the source. A tidy shape and a true statement are different checks.</p></section><section><h2>What the source supports</h2><p>OpenAI documents Structured Outputs as a feature that makes model responses adhere to a supplied JSON Schema, using a supported subset of JSON Schema. It also states that outputs can still contain mistakes and that refusals or incomplete responses need handling. Support and schema constraints vary. <a href="https://developers.openai.com/api/docs/guides/structured-outputs" hreflang="en"><bdi>[OASTRUCT]</bdi></a></p></section><section><h2>Practical questions</h2><p>Our original three gates are format → source → business rule. First check that the response completed in the expected form. Then match each important value to the actual document. Finally check the business requirement separately. Make room for unknown or missing data instead of forcing a guess into a required answer.</p></section><section><h2>Limits and disclosure</h2><p>Noor pauses the unsupported value for review. This fictional resolution illustrates a control; it is not a tested application or a claim that schema enforcement certifies facts. No actual document, benchmark or accuracy result is represented. This explainer was prepared with machine assistance and source checks.</p></section><section><h2>About the author</h2><p>Ahmadreza Samadi — https://a-samadi.com</p></section><h2>Sources</h2><ul><li><a href="https://developers.openai.com/api/docs/guides/structured-outputs" hreflang="en"><bdi>OASTRUCT</bdi></a></li></ul><p class="byline"><a href="/watch/rag-check-business-records.html">Watch the hotel quote and version check</a> · <a href="/writing/ai-document-review-claim-evidence-checklist.html">Check the evidence behind a document claim</a></p>
+<!-- article-hubs:start -->
 <aside aria-labelledby="article-related-title"><nav class="article-reading-path" aria-labelledby="article-related-title">
 <p><span role="navigation" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/topics/business-systems-dubai.html" data-hub-primary="business-systems-dubai">AI and business systems</a></span></p>
 <p><a href="/watch/structured-output-source-checks.html" hreflang="en">Watch the accompanying film (English)</a></p>

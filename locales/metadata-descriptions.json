@@ -204,7 +204,9 @@
   },
   "writing/ai-document-review-claim-evidence-checklist.html": {
     "previous": "Our checklist: write the claim, locate its support, then resolve the gap or keep it visible.",
-    "description": "A document-review checklist by Ahmadreza Samadi: write the claim, locate its supporting evidence, then resolve the gap or keep it visible."
+    "description": "A document-review checklist by Ahmadreza Samadi: write the claim, locate its supporting evidence, then resolve the gap or keep it visible.",
+    "previous_title": "Who checks the AI’s homework? | Ahmadreza Samadi",
+    "title": "How to check evidence in an AI document review"
   },
   "writing/where-wearable-ai-computation-runs.html": {
     "previous": "Which task runs locally? What is sent out? What happens without a connection?",
@@ -215,15 +217,21 @@
   },
   "writing/on-device-ai-scam-warnings-explained.html": {
     "previous": "Our framework: stop the rushed action, use a trusted separate contact route, keep uncertainty visible.",
-    "description": "Ahmadreza Samadi explains AI scam warnings: stop a rushed action, verify through a trusted separate contact route and keep uncertainty visible."
+    "description": "Ahmadreza Samadi explains AI scam warnings: stop a rushed action, verify through a trusted separate contact route and keep uncertainty visible.",
+    "previous_title": "The message looks convincing. | Ahmadreza Samadi",
+    "title": "How on-device AI scam warnings work"
   },
   "writing/bacnet-building-devices-common-language.html": {
     "previous": "Our checklist: which devices, which data and commands, and who verifies the integration?",
-    "description": "Ahmadreza Samadi explains BACnet building integration: identify the devices, data and commands, and who verifies that they work together."
+    "description": "Ahmadreza Samadi explains BACnet building integration: identify the devices, data and commands, and who verifies that they work together.",
+    "previous_title": "Your thermostat speaks. Who listens? | Ahmadreza Samadi",
+    "title": "BACnet explained through a thermostat and controller"
   },
   "writing/geospatial-ai-map-answer-review.html": {
     "previous": "Which boundary? Which date? Which source and assumptions? Keep unsupported conclusions open.",
-    "description": "Ahmadreza Samadi’s geospatial AI checklist: check the boundary, date, source and assumptions behind a map answer; keep unsupported conclusions open."
+    "description": "Ahmadreza Samadi’s geospatial AI checklist: check the boundary, date, source and assumptions behind a map answer; keep unsupported conclusions open.",
+    "previous_title": "A map answer. The right place? | Ahmadreza Samadi",
+    "title": "Checking AI map answers by place, date and source"
   },
   "ar/writing/phone-location-across-street.html": {
     "previous": "يوضح موعد ركوب خيالي انعكاس إشارات الأقمار وعدم يقين نقطة الخريطة وطريقة عملية للاتفاق على مكان اللقاء.",
@@ -243,7 +251,9 @@
   },
   "watch/ai-agents-shared-notebook.html": {
     "previous": "Watch the English animated film about shared agent knowledge, context checks and a fictional repair workshop.",
-    "description": "Watch Ahmadreza Samadi’s English film: a fictional repair workshop explains shared agent knowledge, context checks and private project information."
+    "description": "Watch Ahmadreza Samadi’s English film: a fictional repair workshop explains shared agent knowledge, context checks and private project information.",
+    "previous_title": "Watch: AI agents need shared notes, and a way to check them",
+    "title": "Shared memory for AI agents | Workshop film"
   },
   "writing/tesla-roadster-flight-claim.html": {
     "previous": "An illustrated hangar explains thrust and separates a manufacturer claim from availability and public-road approval.",
@@ -287,7 +297,9 @@
   },
   "watch/heat-pump-moves-heat-explained.html": {
     "previous": "Watch the English film: A fictional home and an illustrative energy balance explain how a heat pump moves heat.",
-    "description": "Watch Ahmadreza Samadi’s English animated film: a fictional home and an illustrative energy balance explain how a heat pump transfers heat."
+    "description": "Watch Ahmadreza Samadi’s English animated film: a fictional home and an illustrative energy balance explain how a heat pump transfers heat.",
+    "previous_title": "Watch: How cold outdoor air can help warm a home",
+    "title": "Heat pumps in winter | Animated walkthrough"
   },
   "writing/ai-agent-permissions-ability-authority.html": {
     "previous": "A fictional invoice explains reading, drafting and approval boundaries in business AI.",
@@ -304,7 +316,9 @@
   },
   "watch/ai-agent-permissions-ability-authority.html": {
     "previous": "Watch the English film: A fictional invoice explains reading, drafting and approval boundaries in business AI.",
-    "description": "Watch Ahmadreza Samadi’s English film: a fictional invoice explains the boundaries between reading, drafting and approval in business AI."
+    "description": "Watch Ahmadreza Samadi’s English film: a fictional invoice explains the boundaries between reading, drafting and approval in business AI.",
+    "previous_title": "Watch: AI agents: ability is not authority",
+    "title": "AI agent permissions | The invoice film"
   },
   "writing/dubai-service-charge-same-rent.html": {
     "previous": "A fictional Dubai property comparison separates advertised rent from cash remaining after one recurring cost.",
@@ -332,7 +346,9 @@
   },
   "watch/business-ai-evaluation-cases.html": {
     "previous": "Watch the English film: A polished demonstration does not establish reliability for the actual task.",
-    "description": "Watch Ahmadreza Samadi’s English film about AI evaluation: a polished demo is not proof of task reliability; choose cases that reflect the work."
+    "description": "Watch Ahmadreza Samadi’s English film about AI evaluation: a polished demo is not proof of task reliability; choose cases that reflect the work.",
+    "previous_title": "Watch: AI evaluations: test the task, not just the demo",
+    "title": "Testing business AI | Bakery order video"
   },
   "index.html": {
     "previous": "Ahmadreza Samadi builds AI and runs a business that has to live with it. Explore his work at Appraiva, Royal Abraj Group in Dubai and his decision guides.",
@@ -507,13 +523,16 @@
   },
   "watch/agent-workflow-shared-bottlenecks.html": {
     "previous": "Watch the English film: In a fictional dispatch library, adding more helpers does not shorten the queue: every independent task waits for the same key. The illustration asks where work must be coordinated and where it can proceed independently.",
-    "description": "Watch what happens when several helpers share a single key. An English film uses a fictional dispatch library to explain bottlenecks in multi-agent workflows."
+    "description": "Watch what happens when several helpers share a single key. An English film uses a fictional dispatch library to explain bottlenecks in multi-agent workflows.",
+    "previous_title": "Watch: More AI agents can expose a shared bottleneck",
+    "title": "AI agents in a queue | Dispatch library film"
   },
   "watch/ai-research-examination-understanding.html": {
     "previous": "Watch the English film: Zara, a fictional research coordinator, receives an AI-generated result. A polished answer alone does not explain which assumptions support it, what was checked, or what its limitations mean.",
     "description": "Watch Zara examine an AI-generated research result. The English film follows her questions about assumptions, supporting evidence and what the result can show.",
     "previous_title": "Watch: AI research output needs examination and understanding",
-    "title": "Watch how to check the evidence behind AI research"
+    "title": "Checking AI research | A manuscript on film",
+    "superseded_title": "Watch how to check the evidence behind AI research"
   },
   "watch/building-energy-audit-decisions.html": {
     "previous": "Watch the English film: Mira, a fictional building manager, sees a high energy bill and wants new equipment. Instead of choosing a machine from one number, she asks for the building assets and operations to be assessed.",
@@ -531,7 +550,9 @@
   },
   "watch/structured-output-source-checks.html": {
     "previous": "Watch the English film: A tidy shape and a true statement are different checks.",
-    "description": "Watch Noor check an AI-generated delivery date against a supplier quote. The English film shows how a correctly formatted response can still contain a false claim."
+    "description": "Watch Noor check an AI-generated delivery date against a supplier quote. The English film shows how a correctly formatted response can still contain a false claim.",
+    "previous_title": "Watch: Structured AI output: correct shape is not truth",
+    "title": "Structured AI output | Supplier quote video"
   },
   "writing/agent-workflow-shared-bottlenecks.html": {
     "previous": "In a fictional dispatch library, adding more helpers does not shorten the queue: every independent task waits for the same key. The illustration asks where work must be coordinated and where it can proceed independently.",
@@ -1230,5 +1251,43 @@
     "title": "هوش مصنوعی در املاک و بررسی قیمت ملک | احمدرضا صمدی",
     "previous_title": "هوش مصنوعی در املاک: از شواهد تا تصمیم | احمدرضا صمدی",
     "superseded_title": "هوش مصنوعی در املاک: از شواهد تا تصمیم | احمدرضا صمدی"
+  },
+  "tools/rental-cash-flow.html": {
+    "previous": "Separate annual rent, property costs, debt cash payments and upfront invested cash using your own AED inputs. Blank values remain unknown.",
+    "description": "Calculate annual rental cash flow in AED. Compare operating income with debt payments and see how much cash remains against your initial investment."
+  },
+  "tools/valuation-range.html": {
+    "previous": "Compare two to five property estimates: median, range, spread and transparent review flags. Your inputs stay in your browser.",
+    "description": "Compare two to five estimates for one property. Check the spread between them and review the valuation date, currency and ownership interest."
+  },
+  "writing/building-leak-alert-response-checklist.html": {
+    "previous": "A fictional building leak alert shows why a named responder, a location check and a recorded outcome matter. Three questions to ask before buying a sensor.",
+    "description": "A fictional building leak alert shows why a named responder, a location check and a recorded outcome matter. Three questions to ask before buying a sensor.",
+    "previous_title": "Your building sent an alert. | Ahmadreza Samadi",
+    "title": "Building leak alerts and the response checklist"
+  },
+  "watch/computer-agent-check-result.html": {
+    "previous": "Watch the English film: in a fictional parcel studio, an AI clicks after a panel moves. The cursor moves, but the label is missing. Check the result.",
+    "description": "Watch the English film: in a fictional parcel studio, an AI clicks after a panel moves. The cursor moves, but the label is missing. Check the result.",
+    "previous_title": "Watch: AI computer use: check the result, not just the click",
+    "title": "Checking an AI click | Shipping label video"
+  },
+  "watch/dubai-project-escrow-controls.html": {
+    "previous": "Watch the English film: fictional buyer Rami asks which records support a Dubai project’s payment instructions. No real project or account is shown.",
+    "description": "Watch the English film: fictional buyer Rami asks which records support a Dubai project’s payment instructions. No real project or account is shown.",
+    "previous_title": "Watch: Dubai project escrow: control is not a guarantee",
+    "title": "Dubai project escrow | Off-plan purchase film"
+  },
+  "watch/prompt-injection-layered-controls.html": {
+    "previous": "Watch the English film: a fictional theatre shows why documents need limited power over an AI assistant, with fewer tools, checks and human approval.",
+    "description": "Watch the English film: a fictional theatre shows why documents need limited power over an AI assistant, with fewer tools, checks and human approval.",
+    "previous_title": "Watch: Prompt injection: give documents less power",
+    "title": "Prompt injection | The hidden note on film"
+  },
+  "watch/rag-check-business-records.html": {
+    "previous": "Watch the English film: in a fictional hotel, Leila checks an AI meeting-room quote and finds an old price list behind the fluent answer. Check the record.",
+    "description": "Watch the English film: in a fictional hotel, Leila checks an AI meeting-room quote and finds an old price list behind the fluent answer. Check the record.",
+    "previous_title": "Watch: RAG: check the record behind an AI answer",
+    "title": "RAG and stale records | Hotel quote video"
   }
 }

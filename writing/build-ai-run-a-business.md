@@ -2,7 +2,7 @@ Essay · Building and operating
 
 # I build AI, and I run a business that has to live with it
 
-By [Ahmadreza Samadi](https://a-samadi.com/about.html) · 9 November 2026
+By [Ahmadreza Samadi](https://a-samadi.com/about.html) · 9 November 2026 · Updated 15 December 2026
 
 Running a business changed how I build AI products. I’m Ahmadreza Samadi. At Appraiva, I start with the decision the product should improve. At Royal Abraj, I ask who will check the answer and what an accepted result costs once review and corrections are included.
 
@@ -45,3 +45,5 @@ AI is worth it where it shortens the path to a decision that a person still owns
 Most writing about AI comes from people who sell it or people who study it. I write from the place where it is built and then has to work inside a real business, with real customers and a team that answers for it. That is the question I keep returning to at a-samadi.com: where does AI earn its place in a business, and where must it stop?
 
 More: [Appraiva case study](https://a-samadi.com/work/appraiva.html) · [Royal Abraj Group case study](https://a-samadi.com/work/royal-abraj.html) · [AI and business systems: lessons from Dubai](https://a-samadi.com/topics/business-systems-dubai.html)
+
+[Ahmadreza Samadi’s current work](https://a-samadi.com/now.html) · [Machine learning work at MCI](https://a-samadi.com/work/mci.html)

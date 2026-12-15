@@ -52,9 +52,9 @@
     "reason": "Restore source-supported translation detail and qualifications."
   },
   "ar/work/oxfam-novib.html": {
-    "dateModified": "2026-10-29T14:03:28+03:30",
-    "sourceCommit": "6d99405602c89bca4e01b74ae5b59e41c50de164",
-    "reason": "Restore source-supported translation detail and qualifications."
+    "dateModified": "2026-12-15T11:42:09+03:30",
+    "sourceCommit": "885f2d4a4d6ad5a703fcaff0e416db502ecc7c27",
+    "reason": "Revised the visible explanation or reading links using the existing page and its sources."
   },
   "press.html": {
     "dateModified": "2026-10-28T21:13:31+03:30",
@@ -72,9 +72,9 @@
     "reason": "Added the sourced personal background passage; approved bios retained."
   },
   "work/mci.html": {
-    "dateModified": "2026-10-28T21:16:21+03:30",
-    "sourceCommit": "5c346ed21933f74964658ee76c957e9a5cd9155d",
-    "reason": "Expanded supported case-study responsibilities and role history."
+    "dateModified": "2026-12-15T11:42:09+03:30",
+    "sourceCommit": "885f2d4a4d6ad5a703fcaff0e416db502ecc7c27",
+    "reason": "Revised the visible explanation or reading links using the existing page and its sources."
   },
   "fa/work/mci.html": {
     "dateModified": "2026-10-28T21:16:21+03:30",
@@ -82,9 +82,9 @@
     "reason": "Expanded supported case-study responsibilities and role history."
   },
   "ar/work/mci.html": {
-    "dateModified": "2026-10-28T21:16:21+03:30",
-    "sourceCommit": "5c346ed21933f74964658ee76c957e9a5cd9155d",
-    "reason": "Expanded supported case-study responsibilities and role history."
+    "dateModified": "2026-12-15T11:42:09+03:30",
+    "sourceCommit": "885f2d4a4d6ad5a703fcaff0e416db502ecc7c27",
+    "reason": "Revised the visible explanation or reading links using the existing page and its sources."
   },
   "work/royal-abraj.html": {
     "dateModified": "2026-10-28T21:16:21+03:30",
@@ -127,9 +127,9 @@
     "reason": "Added the sourced DLD service-charge definition."
   },
   "ar/writing/dubai-service-charge-same-rent.html": {
-    "dateModified": "2026-10-28T23:01:34+03:30",
-    "sourceCommit": "4aa118af1252d0f1a4b5fdd40f7e732ad6182f13",
-    "reason": "Added the sourced DLD service-charge definition."
+    "dateModified": "2026-12-15T11:42:09+03:30",
+    "sourceCommit": "885f2d4a4d6ad5a703fcaff0e416db502ecc7c27",
+    "reason": "Revised the visible explanation or reading links using the existing page and its sources."
   },
   "ar/writing/ai-document-review-claim-evidence-checklist.html": {
     "dateModified": "2026-10-29T14:03:28+03:30",
@@ -142,24 +142,25 @@
     "reason": "Persian copy and numerical typography reviewed against the original sources."
   },
   "ar/writing/building-leak-alert-response-checklist.html": {
-    "dateModified": "2026-11-09T23:01:31+03:30",
+    "dateModified": "2026-12-15T11:42:09+03:30",
     "source": "https://smartbuildingsshow.com/",
-    "reason": "Replace a relative event date with the October 2026 programme date."
+    "reason": "Revised the visible explanation or reading links using the existing page and its sources.",
+    "sourceCommit": "885f2d4a4d6ad5a703fcaff0e416db502ecc7c27"
   },
   "ar/writing/where-wearable-ai-computation-runs.html": {
-    "dateModified": "2026-10-29T14:03:28+03:30",
-    "sourceCommit": "6d99405602c89bca4e01b74ae5b59e41c50de164",
-    "reason": "Restore source-supported translation detail and qualifications."
+    "dateModified": "2026-12-15T11:42:09+03:30",
+    "sourceCommit": "885f2d4a4d6ad5a703fcaff0e416db502ecc7c27",
+    "reason": "Revised the visible explanation or reading links using the existing page and its sources."
   },
   "ar/writing/on-device-ai-scam-warnings-explained.html": {
-    "dateModified": "2026-10-29T14:03:28+03:30",
-    "sourceCommit": "6d99405602c89bca4e01b74ae5b59e41c50de164",
-    "reason": "Restore source-supported translation detail and qualifications."
+    "dateModified": "2026-12-15T11:42:09+03:30",
+    "sourceCommit": "885f2d4a4d6ad5a703fcaff0e416db502ecc7c27",
+    "reason": "Revised the visible explanation or reading links using the existing page and its sources."
   },
   "ar/writing/bacnet-building-devices-common-language.html": {
-    "dateModified": "2026-10-29T14:03:28+03:30",
-    "sourceCommit": "6d99405602c89bca4e01b74ae5b59e41c50de164",
-    "reason": "Restore source-supported translation detail and qualifications."
+    "dateModified": "2026-12-15T11:42:09+03:30",
+    "sourceCommit": "885f2d4a4d6ad5a703fcaff0e416db502ecc7c27",
+    "reason": "Revised the visible explanation or reading links using the existing page and its sources."
   },
   "ar/writing/geospatial-ai-map-answer-review.html": {
     "dateModified": "2026-12-15T02:39:58+03:30",
@@ -167,9 +168,9 @@
     "reason": "Reviewed the opening, source links and description while preserving the publication date."
   },
   "fa/writing/geospatial-ai-map-answer-review.html": {
-    "dateModified": "2026-12-15T02:44:12+03:30",
-    "sourceCommit": "ea2adc81748b9f665d91f1ceec94231e1659007d",
-    "reason": "Persian copy and numerical typography reviewed against the original sources."
+    "dateModified": "2026-12-15T11:42:09+03:30",
+    "sourceCommit": "885f2d4a4d6ad5a703fcaff0e416db502ecc7c27",
+    "reason": "Revised the visible explanation or reading links using the existing page and its sources."
   },
   "studies/index.html": {
     "dateModified": "2026-11-02T19:56:00+03:30",
@@ -187,30 +188,33 @@
     "reason": "Clarified scope using observed UAE query wording and linked related Dubai calculations; formulas, sources and fee assumptions unchanged."
   },
   "writing/building-leak-alert-response-checklist.html": {
-    "dateModified": "2026-11-09T23:01:31+03:30",
+    "dateModified": "2026-12-15T11:42:09+03:30",
     "source": "https://smartbuildingsshow.com/",
-    "reason": "Replace a relative event date with the October 2026 programme date."
+    "reason": "Revised the visible explanation or reading links using the existing page and its sources.",
+    "sourceCommit": "885f2d4a4d6ad5a703fcaff0e416db502ecc7c27"
   },
   "fa/writing/building-leak-alert-response-checklist.html": {
-    "dateModified": "2026-12-15T02:44:12+03:30",
+    "dateModified": "2026-12-15T11:42:09+03:30",
     "source": "https://smartbuildingsshow.com/",
-    "reason": "Persian copy and numerical typography reviewed against the original sources.",
-    "sourceCommit": "ea2adc81748b9f665d91f1ceec94231e1659007d"
+    "reason": "Revised the visible explanation or reading links using the existing page and its sources.",
+    "sourceCommit": "885f2d4a4d6ad5a703fcaff0e416db502ecc7c27"
   },
   "writing/why-occupancy-sensor-lights-switch-off.html": {
-    "dateModified": "2026-11-09T23:01:31+03:30",
+    "dateModified": "2026-12-15T11:42:09+03:30",
     "source": "https://smartbuildingsshow.com/",
-    "reason": "Replace a relative event date with the October 2026 programme date."
+    "reason": "Revised the visible explanation or reading links using the existing page and its sources.",
+    "sourceCommit": "885f2d4a4d6ad5a703fcaff0e416db502ecc7c27"
   },
   "fa/writing/why-occupancy-sensor-lights-switch-off.html": {
-    "dateModified": "2026-12-15T02:44:12+03:30",
+    "dateModified": "2026-12-15T11:42:09+03:30",
     "source": "https://smartbuildingsshow.com/",
-    "reason": "Persian copy and numerical typography reviewed against the original sources.",
-    "sourceCommit": "ea2adc81748b9f665d91f1ceec94231e1659007d"
+    "reason": "Revised the visible explanation or reading links using the existing page and its sources.",
+    "sourceCommit": "885f2d4a4d6ad5a703fcaff0e416db502ecc7c27"
   },
   "ar/writing/why-occupancy-sensor-lights-switch-off.html": {
-    "dateModified": "2026-11-09T23:01:31+03:30",
+    "dateModified": "2026-12-15T11:42:09+03:30",
     "source": "https://smartbuildingsshow.com/",
-    "reason": "Replace a relative event date with the October 2026 programme date."
+    "reason": "Revised the visible explanation or reading links using the existing page and its sources.",
+    "sourceCommit": "885f2d4a4d6ad5a703fcaff0e416db502ecc7c27"
   }
 }

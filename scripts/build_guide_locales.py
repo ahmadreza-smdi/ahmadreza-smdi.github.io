@@ -11,7 +11,8 @@ from follow_blocks import enrich_follow
 from enrich_metadata import enrich  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
-html = (ROOT / 'tools/before-you-build-ai.html').read_text()
+from site_structure import localized_source
+html = localized_source((ROOT / 'tools/before-you-build-ai.html').read_text())
 html = re.sub(r'<!-- follow-subscribe:start -->.*?<!-- follow-subscribe:end -->\n?', '', html, flags=re.S)
 script = (ROOT / 'js/decision-guide.js').read_text()
 for lang in ('fa', 'ar'):
