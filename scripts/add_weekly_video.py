@@ -145,6 +145,17 @@ def add(args):
     for title, description in [(args.title, args.description), (args.fa_title, args.fa_description)]:
         if not 15 <= len(title.strip()) <= 60 or not 120 <= len(description.strip()) <= 165:
             raise ValueError("Use a 15–60 character title and a 120–165 character description")
+    # Fail before copying media if a previous release already has this preview.
+    from answer_resources import PAGES
+    from seo_document import Document
+    titles = {args.title.strip(), args.fa_title.strip()}
+    summaries = {args.description.strip(), args.fa_description.strip()}
+    if len(titles) != 2 or len(summaries) != 2:
+        raise ValueError("Use distinct English and Persian titles and descriptions")
+    for page in PAGES:
+        doc = Document((ROOT / page).read_text()).snapshot(page)
+        if doc["title"] in titles or doc["description"] in summaries:
+            raise ValueError("Weekly title or description already in use on " + page)
     source = caption_path(args.folder, args.video)
     poster = caption_path(args.folder, args.cover)
     if source.suffix.lower() != ".mp4" or poster.suffix.lower() not in (".jpg", ".jpeg"):
