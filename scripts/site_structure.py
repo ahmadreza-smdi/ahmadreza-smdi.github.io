@@ -122,6 +122,9 @@ def add_trail(text, path, visible_trail):
             if not main:
                 raise ValueError("No main element in " + path)
             start = end = main.end()
+            if path in ("tools/rental-cash-flow.html", "tools/before-you-build-ai.html"):
+                # These two layouts render links in the surrounding text weight.
+                crumbs[0] = '<a href="/" style="text-decoration:underline">Home</a>'
             if base.startswith("watch/weekly-"):
                 parent = re.match(r'\s*<nav class="byline"[^>]*>(<a href="[^"]+">.+?</a>)</nav>',
                                   text[start:])
