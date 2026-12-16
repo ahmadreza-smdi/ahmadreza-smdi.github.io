@@ -35,3 +35,5 @@ All examples are fictional and no actual AI test was run. No accuracy percentage
 - [OpenAI: Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices) (opened 28 October 2026)
 
 [Watch this film on its dedicated page](https://a-samadi.com/watch/business-ai-evaluation-cases.html)
+
+[Compare AI use and reported barriers by industry or firm size](https://a-samadi.com/studies/business-ai-adoption/)

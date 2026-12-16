@@ -338,7 +338,7 @@
   "study": {
     "max_bytes": 311296,
     "max_task_ms": 300,
-    "code_sha256": "6b18d52fed1a9a43c7821b70362511245f8b6468d0d73b9fc1f2bc7fd9fe8cbe",
+    "code_sha256": "92bcc3dc9b00f84a9ab8a326cedcf334fd2aea1150eeb11f4de31ebeb1406687",
     "samples": {
       "studies/rent-burden/index.html": {
         "html_sha256": "27079516cc69e8f383501f9a8e2298838e6df30d3da79b55706a205dcb300416",
@@ -352,6 +352,26 @@
       },
       "studies/rent-own-2026/index.html": {
         "html_sha256": "37056a1ed594ad08738f39888da8c590bfce1eddeb253173aa8b3d0f5a937a56",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "studies/business-ai-adoption/index.html": {
+        "html_sha256": "ac8f3c0114be70340077f9759b293c82cf81f0cd18819e52efc3b5922d0f4a80",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fa/studies/business-ai-adoption/index.html": {
+        "html_sha256": "8a94a3782fc48827f6f6ff107a187bff101a9c00f43420fd6b7db4df899ae9c1",
         "longest_task_ms": [
           0,
           0,

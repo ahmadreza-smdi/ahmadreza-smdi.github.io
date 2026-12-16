@@ -38,4 +38,6 @@ dates: [{"entity": "https://a-samadi.com/fa/writing/business-ai-evaluation-cases
 
 [تجربهٔ مهندسی یادگیری ماشین در همراه اول](https://a-samadi.com/fa/work/mci.html)
 
+[مقایسهٔ کاربردها و موانع هوش مصنوعی بر اساس صنعت یا اندازهٔ بنگاه](https://a-samadi.com/fa/studies/business-ai-adoption/)
+
 [نسخهٔ اصلی انگلیسی](https://a-samadi.com/writing/business-ai-evaluation-cases.html)

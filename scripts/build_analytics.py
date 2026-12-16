@@ -41,6 +41,12 @@ class Head(HTMLParser):
                 self.direct_beacons.append(values)
 
 
+# The research comparison runs offline. Enforce the owner's no-tracking requirement
+# even if the installer is run again after a future sitemap refresh.
+PRIVATE_COMPARISONS = {'studies/business-ai-adoption/index.html',
+                       'fa/studies/business-ai-adoption/index.html'}
+
+
 def public_pages():
     pages = {}
     for item in ElementTree.parse(ROOT / 'sitemap.xml').findall('s:url/s:loc', NS):
@@ -88,6 +94,11 @@ def main():
             raise ValueError(f'{path}: duplicate analytics loaders')
         if head.analytics and len(LOADER.findall(original)) != 1:
             raise ValueError(f'{path}: analytics must use the local deferred loader')
+        if path.relative_to(ROOT).as_posix() in PRIVATE_COMPARISONS:
+            scripts = re.findall(r'<script\b[^>]*\bsrc="([^"]+)"', original, re.I)
+            if head.analytics or len(scripts) != 1 or (path.parent / scripts[0]).resolve() != ROOT / 'studies/business-ai-adoption/compare.js':
+                raise ValueError(f'{path}: comparison pages must load only the local comparison script')
+            continue
         updated = install(original)
         if updated != original:
             changed += 1
