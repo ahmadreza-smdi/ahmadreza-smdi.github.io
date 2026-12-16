@@ -1,0 +1,147 @@
+dimension,code,label
+acqn,AI_DEV_EPROV,AI software/systems developed by external providers
+acqn,AI_DEV_SAL,AI software/systems developed by employees
+acqn,CSAI_USE,Closed-source AI software used free of charge or for a fee
+acqn,OSAI_CSAI_USE,Open-source or closed-source AI software used free of charge or for a fee
+acqn,OSAI_USE,Open-source AI software used free of charge or for a fee
+ai_act,BIAS,Measures for biases checking towards individuals in AI generated results
+ai_act,PDI,Processing data on individuals using AI technologies
+ai_tech,ANY,Any of the AI technologies
+ai_tech,AR,"Enabling physical movement of machines via autonomous decisions based on observation of surroundings (autonomous robots, self-driving vehicles, autonomous drones)"
+ai_tech,ASR,Converting spoken language into machine-readable format (automatic speech recognition)
+ai_tech,GE2,At least two of the AI technologies
+ai_tech,GE3,At least three of the AI technologies
+ai_tech,IR,"Identifying objects or persons based on images (image recognition, image processing)"
+ai_tech,ML,Machine learning (e.g. deep learning) for data analysis
+ai_tech,NLG,Generating written or spoken language (natural language generation)
+ai_tech,PVSG,"Generating pictures, videos, sound/audio"
+ai_tech,RPA,Automating different workflows or assisting in decision making (AI based software robotic process automation)
+ai_tech,TM,Performing analysis of written language (text mining)
+freq,A,Annual
+geo,AL,Albania
+geo,AT,Austria
+geo,BA,Bosnia and Herzegovina
+geo,BE,Belgium
+geo,BG,Bulgaria
+geo,CY,Cyprus
+geo,CZ,Czechia
+geo,DE,Germany
+geo,DK,Denmark
+geo,EA,"Euro area (EA11-1999, EA12-2001, EA13-2007, EA15-2008, EA16-2009, EA17-2011, EA18-2014, EA19-2015, EA20-2023, EA21-2026)"
+geo,EE,Estonia
+geo,EL,Greece
+geo,ES,Spain
+geo,EU27_2020,European Union - 27 countries (from 2020)
+geo,FI,Finland
+geo,FR,France
+geo,HR,Croatia
+geo,HU,Hungary
+geo,IE,Ireland
+geo,IT,Italy
+geo,LT,Lithuania
+geo,LU,Luxembourg
+geo,LV,Latvia
+geo,MD,Moldova
+geo,ME,Montenegro
+geo,MK,North Macedonia
+geo,MT,Malta
+geo,NL,Netherlands
+geo,NO,Norway
+geo,PL,Poland
+geo,PT,Portugal
+geo,RO,Romania
+geo,RS,Serbia
+geo,SE,Sweden
+geo,SI,Slovenia
+geo,SK,Slovakia
+geo,TR,Türkiye
+nace_r2_1,C,Manufacturing
+nace_r2_1,C-E,"Manufacturing, electricity, gas, steam and air conditioning; water supply, sewerage, waste management and remediation activities"
+nace_r2_1,C-F,"Manufacturing, electricity, gas, steam and air conditioning supply; water supply and construction"
+nace_r2_1,C10-C12,Manufacture of food products; beverages and tobacco products
+nace_r2_1,C10-C18,"Manufacture of products based on: food, beverages, tobacco, textile, leather, wood, pulp and paper; publishing and printing"
+nace_r2_1,C10-T951_X_L,"All activities (except agriculture, forestry and fishing, and mining and quarrying), without financial sector"
+nace_r2_1,C13-C15,"Manufacture of textiles, wearing apparel, leather and related products"
+nace_r2_1,C16-C18,"Manufacture of wood, paper, printing and reproduction"
+nace_r2_1,C19,Manufacture of coke and refined petroleum products
+nace_r2_1,C19-C23,"Manufacture of coke, refined petroleum, chemical and basic pharmaceutical products, rubber and plastics, other non-metallic mineral products"
+nace_r2_1,C20,Manufacture of chemicals and chemical products
+nace_r2_1,C21,Manufacture of basic pharmaceutical products and pharmaceutical preparations
+nace_r2_1,C22_C23,Manufacture of rubber and plastic products and other non-metallic mineral products
+nace_r2_1,C24_C25,"Manufacture of basic metals and fabricated metal products, except machinery and equipment"
+nace_r2_1,C26,"Manufacture of computer, electronic and optical products"
+nace_r2_1,C26-C33,"Manufacture of computers, electric and optical products, electrical equipment, machinery and equipment n.e.c, motor vehicles, other transport equipment, furniture, other manufacturing, repair and installation of machinery and equipment"
+nace_r2_1,C27,Manufacture of electrical equipment
+nace_r2_1,C27_C28,"Manufacture of electrical equipment, machinery and equipment n.e.c."
+nace_r2_1,C28,Manufacture of machinery and equipment n.e.c.
+nace_r2_1,C29_C30,"Manufacture of motor vehicles, trailers, semi-trailers and of other transport equipment"
+nace_r2_1,C31-C33,Manufacture of furniture; other manufacturing; repair and installation of machinery and equipment
+nace_r2_1,D,"Electricity, gas, steam and air conditioning supply"
+nace_r2_1,D_E,"Electricity, gas, steam and air conditioning supply; water supply; sewerage, waste management and remediation activities"
+nace_r2_1,E,"Water supply; sewerage, waste management and remediation activities"
+nace_r2_1,F,Construction
+nace_r2_1,G,Wholesale and retail trade
+nace_r2_1,G46,Wholesale trade
+nace_r2_1,G46-T951_X_L,"Services, without financial sector"
+nace_r2_1,G47,Retail trade
+nace_r2_1,H,Transportation and storage
+nace_r2_1,I,Accommodation and food service activities
+nace_r2_1,I55,Accommodation
+nace_r2_1,ICT,Information and Communication Technology - total
+nace_r2_1,J,"Publishing, broadcasting, and content production and distribution activities"
+nace_r2_1,K,"Telecommunication, computer programming, consulting, computing infrastructure and other information service activities"
+nace_r2_1,K61,Telecommunication
+nace_r2_1,K62_K63,"Computer programming, consultancy and related activities; computing infrastructure, data processing, hosting and other information service activities"
+nace_r2_1,M,Real estate activities
+nace_r2_1,M_N,"Real estate activities; professional, scientific and technical activities"
+nace_r2_1,N,"Professional, scientific and technical activities"
+nace_r2_1,N69-N71,Legal and accounting activities; activities of head offices and management consultancy; architectural and engineering activities; technical testing and analysis
+nace_r2_1,N72,Scientific research and development
+nace_r2_1,N73-N75,"Advertising and market research; other professional, scientific and technical activities; veterinary activities"
+nace_r2_1,O,Administrative and support service activities
+nace_r2_1,O77-O82_X_O79,"Activities for rental and leasing, employment, security and investigation, services to buildings and landscape, office administrative, office support and other business support"
+nace_r2_1,O79,"Travel agency, tour operator and other reservation service and related activities"
+nace_r2_1,T951,Repair and maintenance of computers and communication equipment
+purpose,ANY,Any of the purposes
+purpose,FIN,Financial reasons
+purpose,GE2,At least two of the purposes
+purpose,GE3,At least three of the purposes
+purpose,ICT_SECU,ICT security
+purpose,LOG,Logistics
+purpose,MKTG_SLS,Marketing or sales
+purpose,ORG_BAM,Organisation of business administration processes or management
+purpose,PRD,Production processes
+purpose,RND_INN_ACT,Research and development (R&D) or innovation activity
+reason,CNC_VL_DPR,Concerns regarding violation of data protection and privacy
+reason,DIF_AVL_QUAL,Difficulties with availability or quality of the necessary data
+reason,ETH,Ethical considerations
+reason,HCOST,High costs
+reason,INCOMP_ESS,"Incompatibility with existing equipment, software or systems"
+reason,LCLRY_LEG,Lack of clarity about the legal consequences
+reason,LEXPT_RLV,Lack of relevant expertise
+reason,NUSE,Not useful
+reason,TOTAL,Total
+sizeclas,10-249,From 10 to 249 employees
+sizeclas,10-49,From 10 to 49 employees
+sizeclas,50-249,From 50 to 249 employees
+sizeclas,GE10,10 employees or more
+sizeclas,GE250,250 employees or more
+status,b,break in time series
+status,be,"break in time series, estimated"
+status,bn,"break in time series, not significant"
+status,bu,"break in time series, low reliability"
+status,e,estimated
+status,n,not significant
+status,u,low reliability
+status,|C,|confidential
+time,2021,2021
+time,2023,2023
+time,2024,2024
+time,2025,2025
+time,2026,2026
+unit,PC_ENT,Percentage of enterprises
+unit,PC_ENT_AI_EC,Percentage of the enterprises which ever considered to use any of the AI technologies
+unit,PC_ENT_AI_PDI,Percentage of the enterprises which process data on individuals using AI technologies
+unit,PC_ENT_AI_TANY,Percentage of the enterprises using at least one AI technologies
+unit,PC_ENT_AI_TX,Percentage of the enterprises using no AI technologies
+unit,PC_ENT_IUSE,Percentage of enterprises where persons employed have access to the internet

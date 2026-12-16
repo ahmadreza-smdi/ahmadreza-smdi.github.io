@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite the study and Eurostat December 2026 enterprise AI tables listed in sources.json. Cite UK DSIT separately for Figure 1."
+title: "Business AI in Europe · 2026"
+type: dataset
+authors:
+  - family-names: Samadi
+    given-names: Ahmadreza
+version: "2.0.0"
+url: "https://a-samadi.com/studies/business-ai-adoption/"
+abstract: "Matched EU country comparisons and a business AI explorer using five enterprise survey waves. Analysis prepared with AI assistance."
