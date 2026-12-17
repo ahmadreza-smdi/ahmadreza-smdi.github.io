@@ -35,6 +35,15 @@ PERSON = 'https://a-samadi.com/#person'
 PORTRAIT = 'https://a-samadi.com/assets/img/ahmadreza-samadi-hero.jpg'
 DESCRIPTION = 'Dubai-based technology entrepreneur who builds AI products around real business problems as Co-Founder & Technical Lead of Appraiva and leads Royal Abraj Group as Co-Founder & CEO.'
 NAME = 'Ahmadreza Samadi'
+
+
+def author_description(path):
+    from site_structure import DOCUMENT_DECISION_PAGES
+    if path in DOCUMENT_DECISION_PAGES:
+        return None
+    return DESCRIPTION
+
+
 MARKDOWN_LINK = re.compile(r'<link rel="alternate" type="text/markdown" href="[^"]+"\s*/?>')
 SCHEMA = re.compile(r'(<script\b[^>]*type=["\']application/ld\+json["\'][^>]*>)(.*?)(</script>)', re.S)
 BLOCKS = set('address article aside blockquote dd details div dl dt fieldset figcaption figure form legend label h1 h2 h3 h4 h5 h6 header li main ol p pre section summary table tbody td th thead tr ul'.split())
@@ -66,9 +75,12 @@ def machine_head(text, path):
             fields = {'@type':'ImageObject','@id':'https://a-samadi.com/#portrait','url':PORTRAIT,
                       'contentUrl':PORTRAIT,'name':NAME,'caption':'Ahmadreza Samadi in a dark suit',
                       'width':900,'height':1200}
-            if any(image.get(k) != v for k,v in fields.items()) or node.get('disambiguatingDescription') != DESCRIPTION:
+            if any(image.get(k) != v for k,v in fields.items()) or node.get('disambiguatingDescription') != author_description(path):
                 node['image'] = {**image, **fields}
-                node['disambiguatingDescription'] = DESCRIPTION
+                if author_description(path) is None:
+                    node.pop('disambiguatingDescription', None)
+                else:
+                    node['disambiguatingDescription'] = author_description(path)
                 changed = True
         if not changed:
             return match[0]

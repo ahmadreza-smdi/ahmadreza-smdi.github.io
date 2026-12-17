@@ -36,7 +36,7 @@
   "article": {
     "max_bytes": 475136,
     "max_task_ms": 300,
-    "code_sha256": "8a9e0b1a246df64836afe9fffbc579a9acfb8aeee3a5064a10712cf4e88fe944",
+    "code_sha256": "cd8ae4e935f22d843e17782bdc180bb68518e72f95f56bd39fee9d98cda7f972",
     "samples": {
       "writing/why-phone-stops-charging-at-80.html": {
         "html_sha256": "f0c82c5507d55e8b3f427e15608d0ef4d631de982b2abdee0da4017fc32d7f73",
@@ -67,16 +67,46 @@
           0,
           0
         ]
+      },
+      "writing/buying-ai-document-tools/index.html": {
+        "html_sha256": "e7773d2e4597cea4b93773a006d38b484bfd86bc3869bfd908c81a284ad0bbff",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
       }
     }
   },
   "calculator": {
     "max_bytes": 278528,
     "max_task_ms": 300,
-    "code_sha256": "bce589c9c21e18d6b5f455149850528196db51ca259bb7cab8543d4680797931",
+    "code_sha256": "860ab015cda388d4ca1a7594c648c45bf14b57c87487267a91c8042602ca52b4",
     "samples": {
       "tools/dubai-purchase-cost.html": {
         "html_sha256": "19f4850bd360bb626380993def2ad4115c3ccd6767a3407d3c28361aa34299d5",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fa/tools/ai-document-test/index.html": {
+        "html_sha256": "ba3c22800752684a198b9dd2c8edf2e1637f213b094052af426ef2b869098238",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "tools/ai-document-test/index.html": {
+        "html_sha256": "25063dcccee768217b45b63472ee7b5fec7359cc0cab26cc5a78d955a99b2cce",
         "longest_task_ms": [
           0,
           0,
@@ -338,7 +368,7 @@
   "study": {
     "max_bytes": 311296,
     "max_task_ms": 300,
-    "code_sha256": "92bcc3dc9b00f84a9ab8a326cedcf334fd2aea1150eeb11f4de31ebeb1406687",
+    "code_sha256": "3cc5b95b668e7cc540bef9b2948b8127e9d339499761ca0249cd1246fc5882a8",
     "samples": {
       "studies/rent-burden/index.html": {
         "html_sha256": "27079516cc69e8f383501f9a8e2298838e6df30d3da79b55706a205dcb300416",
@@ -372,6 +402,26 @@
       },
       "fa/studies/business-ai-adoption/index.html": {
         "html_sha256": "8a94a3782fc48827f6f6ff107a187bff101a9c00f43420fd6b7db4df899ae9c1",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fa/studies/ai-document-conflicts/index.html": {
+        "html_sha256": "f3af123cb4294027499591c64ff7936826e923468b0506300b48bd6e4f5f10c2",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "studies/ai-document-conflicts/index.html": {
+        "html_sha256": "b1eb7727564cf765d0906f073c0ac8ff3923e2be4f6fdc59bc7881958f661f54",
         "longest_task_ms": [
           0,
           0,

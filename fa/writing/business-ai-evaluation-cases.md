@@ -40,4 +40,6 @@ dates: [{"entity": "https://a-samadi.com/fa/writing/business-ai-evaluation-cases
 
 [مقایسهٔ کاربردها و موانع هوش مصنوعی بر اساس صنعت یا اندازهٔ بنگاه](https://a-samadi.com/fa/studies/business-ai-adoption/)
 
+[ببینید سه مدل با اختلاف میان سندها چه کردند](https://a-samadi.com/fa/studies/ai-document-conflicts/)
+
 [نسخهٔ اصلی انگلیسی](https://a-samadi.com/writing/business-ai-evaluation-cases.html)
