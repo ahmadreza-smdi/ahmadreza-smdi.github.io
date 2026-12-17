@@ -1,16 +1,16 @@
 ---
 canonical: "https://a-samadi.com/fa/writing/agent-workflow-shared-bottlenecks.html"
 language: "fa"
-title: "عامل‌های بیشتر می‌توانند گلوگاه مشترک را آشکار کنند"
+title: "چرا با چند ایجنت هوش مصنوعی کار سریع‌تر نمی‌شود؟"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/writing/agent-workflow-shared-bottlenecks.html#article", "datePublished": "2026-11-03T19:07:36+03:30", "dateModified": "2026-11-03T19:07:36+03:30"}, {"entity": "https://a-samadi.com/fa/writing/agent-workflow-shared-bottlenecks.html", "dateModified": "2026-11-09T18:45:24+03:30"}, {"entity": "https://a-samadi.com/assets/writing/agent-workflow-shared-bottlenecks/film.mp4#video", "uploadDate": "2026-11-01T21:00:17+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/writing/agent-workflow-shared-bottlenecks.html#article", "datePublished": "2026-11-03T19:07:36+03:30", "dateModified": "2026-12-17T14:55:59+03:30"}, {"entity": "https://a-samadi.com/fa/writing/agent-workflow-shared-bottlenecks.html", "dateModified": "2026-12-17T14:55:59+03:30"}, {"entity": "https://a-samadi.com/assets/writing/agent-workflow-shared-bottlenecks/film.mp4#video", "uploadDate": "2026-11-01T21:00:17+03:30"}]
 ---
 
-# عامل‌های بیشتر؛ همان صف
+# چرا با چند ایجنت هوش مصنوعی کار سریع‌تر نمی‌شود؟
 
-در کتابخانهٔ ارسال خیالی، اضافه‌کردن دستیار صف را کوتاه نمی‌کند؛ هر کار مستقل منتظر همان کلید است. این مثال می‌پرسد کجا هماهنگی لازم است و کجا کارها می‌توانند مستقل پیش بروند.
+وقتی همهٔ ایجنت‌های هوش مصنوعی به یک مرحلهٔ مشترک وابسته‌اند، سرعت کل کار به ظرفیت همان مرحله بستگی دارد. قبل از خرید دستیار بیشتر، زمان انتظار و تعداد کارهای تأییدشده در ساعت را اندازه بگیرید.
 
-[احمدرضا صمدی](https://a-samadi.com/fa/about.html) · 2026-11-03
+[احمدرضا صمدی](https://a-samadi.com/fa/about.html) · 2026-11-03 · به‌روزرسانی ۱۷ دسامبر ۲۰۲۶
 
 پویانمایی خیالی اصیل با گویندگی مصنوعی انگلیسی و زیرنویس انگلیسی. گویندگی، صدای ضبط‌شدهٔ احمدرضا صمدی نیست. کتابخانه، افراد و دستیارها یک تشبیه‌اند، نه رابط گیت‌هاب یا آزمون اندازه‌گیری‌شدهٔ عملکرد.
 
@@ -33,6 +33,14 @@ dates: [{"entity": "https://a-samadi.com/fa/writing/agent-workflow-shared-bottle
 ## دربارهٔ نویسنده
 
 Ahmadreza Samadi — https://a-samadi.com
+
+## اگر فقط یک نفر پرونده‌ها را تأیید کند چه می‌شود؟
+
+در یک دفتر فرضی، دو دستیار هر کدام ساعتی شش پرونده آماده می‌کنند. بازبین فقط هشت پرونده را می‌تواند تأیید کند. هر ساعت چهار پرونده به صف اضافه می‌شود. با دستیار سوم ورودی به هجده می‌رسد و حالا صف ساعتی ده پرونده بلندتر می‌شود. پیشنهاد احمدرضا صمدی این است که هزینه را با تعداد کارهای تمام‌شده بسنجید. اول ببینید کدام نقص باعث برگشت پرونده می‌شود و آیا می‌توانید همان مرحله را کوتاه کنید.
+
+[هزینهٔ واقعی هر نتیجه را حساب کنید](https://a-samadi.com/fa/writing/ai-cost-per-verified-result.html)
+
+بازنگری ۱۷ دسامبر ۲۰۲۶ با کمک هوش مصنوعی.
 
 ## منابع
 

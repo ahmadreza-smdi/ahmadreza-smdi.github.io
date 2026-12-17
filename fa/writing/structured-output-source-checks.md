@@ -1,16 +1,16 @@
 ---
 canonical: "https://a-samadi.com/fa/writing/structured-output-source-checks.html"
 language: "fa"
-title: "خروجی ساختاریافتهٔ هوش مصنوعی؛ قالب، حقیقت نیست"
+title: "چطور خروجی ساختاریافتهٔ هوش مصنوعی را بررسی کنیم؟"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/writing/structured-output-source-checks.html#article", "datePublished": "2026-11-03T19:07:36+03:30", "dateModified": "2026-11-03T19:07:36+03:30"}, {"entity": "https://a-samadi.com/fa/writing/structured-output-source-checks.html", "dateModified": "2026-11-09T18:45:24+03:30"}, {"entity": "https://a-samadi.com/assets/writing/structured-output-source-checks/film.mp4#video", "uploadDate": "2026-10-30T21:00:23+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/writing/structured-output-source-checks.html#article", "datePublished": "2026-11-03T19:07:36+03:30", "dateModified": "2026-12-17T14:55:59+03:30"}, {"entity": "https://a-samadi.com/fa/writing/structured-output-source-checks.html", "dateModified": "2026-12-17T14:55:59+03:30"}, {"entity": "https://a-samadi.com/assets/writing/structured-output-source-checks/film.mp4#video", "uploadDate": "2026-10-30T21:00:23+03:30"}]
 ---
 
-# فرم بی‌نقص بود؛ پاسخ غلط بود
+# چطور خروجی ساختاریافتهٔ هوش مصنوعی را بررسی کنیم؟
 
-شکل مرتب و جملهٔ درست دو بررسی متفاوت‌اند.
+برای بررسی خروجی ساختاریافتهٔ هوش مصنوعی، مقدار هر خانه را در سند اصلی پیدا کنید و ببینید برای این استفاده معتبر است یا خیر. تاریخ ممکن است درست نوشته شده باشد و در هیچ جای سند نیامده باشد.
 
-[احمدرضا صمدی](https://a-samadi.com/fa/about.html) · 2026-11-03
+[احمدرضا صمدی](https://a-samadi.com/fa/about.html) · 2026-11-03 · به‌روزرسانی ۱۷ دسامبر ۲۰۲۶
 
 فیلم توضیحی پویانمایی‌شدهٔ اصیل به زبان انگلیسی، با گویندگی مصنوعی، زیرنویس انگلیسی و نشان AS+a-samadi.com. نور، استودیو، پیشنهاد قیمت تأمین‌کننده و تاریخ تحویل بدون پشتوانه، ابزارهای آموزشی خیالی‌اند؛ نمایش محصول یا خطای اندازه‌گیری‌شدهٔ یک مدل نیستند. انطباق با شِما تضمین درستیِ اطلاعات نیست؛ بررسی منبع و قواعد کسب‌وکار همچنان جداگانه لازم است. قابلیت‌ها، امتناع‌ها و خروجی‌های ناقص باید در سامانهٔ واقعی مدیریت شوند.
 
@@ -33,6 +33,14 @@ dates: [{"entity": "https://a-samadi.com/fa/writing/structured-output-source-che
 ## دربارهٔ نویسنده
 
 Ahmadreza Samadi — https://a-samadi.com
+
+## اگر تاریخ تحویل را نداده‌اند چه بنویسیم؟
+
+در یک پیش‌فاکتور فرضی نوشته‌اند «پنج روز کاری پس از تأیید». هنوز زمان تأیید معلوم نیست. اگر فرم فقط تاریخ بپذیرد، ممکن است دستیار یک روز مشخص بنویسد و فرم هم آن را قبول کند. گزینهٔ «در انتظار تأیید» بگذارید و ثبت وعده را به دریافت پاسخ فروشنده وابسته کنید. احمدرضا صمدی برای سنجش هر خانه سه بررسی پیشنهاد می‌کند. قالب را ببینید، عبارت پشتیبان را پیدا کنید و بعد قاعدهٔ ثبت را بسنجید.
+
+[چه وقت به پاسخ هوش مصنوعی اعتماد نکنیم؟](https://a-samadi.com/fa/writing/why-ai-sounds-confident.html)
+
+بازنگری ۱۷ دسامبر ۲۰۲۶ با کمک هوش مصنوعی.
 
 ## منابع
 

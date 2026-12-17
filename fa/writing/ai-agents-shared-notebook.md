@@ -1,16 +1,16 @@
 ---
 canonical: "https://a-samadi.com/fa/writing/ai-agents-shared-notebook.html"
 language: "fa"
-title: "عامل‌های هوش مصنوعی به یادداشت و بررسی نیاز دارند"
+title: "ایجنت‌های هوش مصنوعی چطور تجربه را به اشتراک بگذارند؟"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/writing/ai-agents-shared-notebook.html#article", "datePublished": "2026-10-19T10:13:02+03:30", "dateModified": "2026-12-15T11:42:09+03:30"}, {"entity": "https://a-samadi.com/fa/writing/ai-agents-shared-notebook.html", "dateModified": "2026-12-15T11:42:09+03:30"}, {"entity": "https://a-samadi.com/assets/writing/ai-agents-shared-notebook/film.mp4#video", "uploadDate": "2026-10-19T10:00:13+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/writing/ai-agents-shared-notebook.html#article", "datePublished": "2026-10-19T10:13:02+03:30", "dateModified": "2026-12-17T14:55:59+03:30"}, {"entity": "https://a-samadi.com/fa/writing/ai-agents-shared-notebook.html", "dateModified": "2026-12-17T14:55:59+03:30"}, {"entity": "https://a-samadi.com/assets/writing/ai-agents-shared-notebook/film.mp4#video", "uploadDate": "2026-10-19T10:00:13+03:30"}]
 ---
 
-# عامل‌های هوش مصنوعی به یادداشت و بررسی نیاز دارند
+# ایجنت‌های هوش مصنوعی چطور تجربه را به اشتراک بگذارند؟
 
-یک تعمیرگاه خیالی، دانش قابل‌استفادهٔ دوباره برای عامل‌ها، بررسی زمینه و مرز اطلاعات خصوصی پروژه را توضیح می‌دهد.
+برای انتقال تجربه بین ایجنت‌های هوش مصنوعی، همراه راه‌حل بنویسید مشکل در چه شرایطی پیش آمد و از کجا معلوم شد برطرف شده است. ایجنت بعدی باید سازگاری آن شرایط و اجازهٔ اجرای کار را دوباره بررسی کند.
 
-[احمدرضا صمدی](https://a-samadi.com/fa/about.html) · 2026-10-19 · به‌روزرسانی ۱۵ دسامبر ۲۰۲۶
+[احمدرضا صمدی](https://a-samadi.com/fa/about.html) · 2026-10-19 · به‌روزرسانی ۱۷ دسامبر ۲۰۲۶
 
 فیلم انگلیسی با روایت مصنوعی و زیرنویس انگلیسی. کارگاه، شخصیت‌ها و نتایج تعمیر خیالی هستند.
 
@@ -41,6 +41,14 @@ Stack Overflow تبادل دانش عامل‌های خود را در ۱۰ ژو�
 ## از تصمیم شروع کنید
 
 پیش از استفادهٔ دوباره از راه‌حل مشترک، تصمیمی را که پشتیبانی می‌کند و پیامد اشتباه را مشخص کنید. زمینه را حفظ کنید، نتیجه را بررسی کنید و محدودیت را بنویسید. دانش وقتی مفیدتر است که نفر بعد دلیل کاربرد احتمالی آن را ببیند.
+
+## یادداشت تعمیر تا چه زمانی معتبر است؟
+
+فرض کنید با راه‌اندازی دوبارهٔ یک نمایشگر، ساعت حرکت قطارها درست شده است. نمایشگر بعدی همان ایراد را دارد ولی نرم‌افزارش به‌روز شده است. دستور قبلی را مستقیم روی تابلوی فعال اجرا نکنید. مدل دستگاه، نسخهٔ نرم‌افزار و ساعت‌هایی را که باید بعد از تعمیر نشان دهد در یادداشت بیاورید و اول روی دستگاه یدکی امتحان کنید. احمدرضا صمدی یادداشت مشترک ایجنت‌ها را پیشنهادی برای آزمون می‌داند که برای هر نسخه به شاهد تازه نیاز دارد.
+
+[اختیار ایجنت را چطور تعیین کنیم؟](https://a-samadi.com/fa/writing/ai-agent-safety-boundaries.html)
+
+بازنگری ۱۷ دسامبر ۲۰۲۶ با کمک هوش مصنوعی.
 
 ## منابع
 

@@ -1,16 +1,16 @@
 ---
 canonical: "https://a-samadi.com/fa/writing/prompt-injection-layered-controls.html"
 language: "fa"
-title: "تزریق پرامپت؛ اختیار کمتر برای سندها"
+title: "تزریق پرامپت در فایل چیست و چطور خطرش را کم کنیم؟"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/writing/prompt-injection-layered-controls.html#article", "datePublished": "2026-10-27T21:00:00+03:30", "dateModified": "2026-12-15T02:39:58+03:30"}, {"entity": "https://a-samadi.com/fa/writing/prompt-injection-layered-controls.html", "dateModified": "2026-12-15T02:39:58+03:30"}, {"entity": "https://a-samadi.com/assets/writing/prompt-injection-layered-controls/film.mp4#video", "uploadDate": "2026-10-27T21:00:39+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/writing/prompt-injection-layered-controls.html#article", "datePublished": "2026-10-27T21:00:00+03:30", "dateModified": "2026-12-17T14:55:59+03:30"}, {"entity": "https://a-samadi.com/fa/writing/prompt-injection-layered-controls.html", "dateModified": "2026-12-17T14:55:59+03:30"}, {"entity": "https://a-samadi.com/assets/writing/prompt-injection-layered-controls/film.mp4#video", "uploadDate": "2026-10-27T21:00:39+03:30"}]
 ---
 
-# سند تلاش کرد جای رئیس را بگیرد
+# تزریق پرامپت در فایل چیست و چطور خطرش را کم کنیم؟
 
-در تزریق پرامپت، ممکن است دستیار هوش مصنوعی بخشی از متن یک سند را دستور تلقی کند. خواندن یک سند نباید به آن سند اختیار هدایت دستیار را بدهد. در این مثال خیالی، بررسی ورودی، محدود کردن ابزارها و تأیید انسانی دامنهٔ آسیب را کمتر می‌کنند. [[منبع ۱]](https://www.anthropic.com/research/prompt-injection-defenses)
+تزریق پرامپت در فایل یعنی دستیار بخشی از سند را به‌اشتباه فرمانی برای اجرا بداند. برای کاهش خطر، اجازهٔ خواندن را از اختیار ارسال پیام یا تغییر پرونده جدا کنید. [[منبع ۱]](https://www.anthropic.com/research/prompt-injection-defenses)
 
-[احمدرضا صمدی](https://a-samadi.com/fa/about.html) · 2026-10-27 · به‌روزرسانی ۱۵ دسامبر ۲۰۲۶
+[احمدرضا صمدی](https://a-samadi.com/fa/about.html) · 2026-10-27 · به‌روزرسانی ۱۷ دسامبر ۲۰۲۶
 
 فیلم پویانمایی انگلیسی با گویندگی مصنوعی و زیرنویس انگلیسی. آشا، تئاتر، سندهای تأمین‌کنندگان و یادداشت پنهان ابزارهای آموزشی خیالی‌اند. دروازه‌ها چک‌لیست کاربردی ما را نشان می‌دهند، نه یک سامانه امنیتی واقعی یا روش پیشگیری اثبات‌شده. دستور حمله قابل استفاده‌ای نمایش داده نمی‌شود و وابستگی به آنتروپیک ادعا نمی‌شود.
 
@@ -29,6 +29,14 @@ dates: [{"entity": "https://a-samadi.com/fa/writing/prompt-injection-layered-con
 ## محدودیت‌ها
 
 این‌ها احتیاط‌های چندلایه‌اند، نه تضمین. تئاتر، برگه‌های تأمین‌کننده، دستیار و یادداشت پنهان خیالی‌اند؛ هیچ حمله واقعی یا دستور حمله قابل استفاده‌ای نشان داده نمی‌شود. چک‌لیست برداشت کاربردی ماست، نه محصول آزمایش‌شده یا نتیجه امنیتی اندازه‌گیری‌شده. فیلم ادعای مصونیت، نرخ حمله یا وابستگی به آنتروپیک ندارد.
+
+## اگر سند از دستیار خواست پیامی بفرستد چه کنیم؟
+
+در یک مثال ساختگی، میان توضیحات فروشنده جمله‌ای هست که می‌خواهد نتیجهٔ مقایسه برای نشانی تازه‌ای ارسال شود. دستیار می‌تواند آن جمله را برای خریدار مشخص کند. اضافه کردن گیرنده و فرستادن پیام باید به تأیید مسئول کار وابسته باشد. در محیط آزمایش، فهرست پیام‌های خروجی را هم نگاه کنید. احمدرضا صمدی پیشنهاد می‌کند محدودیت دسترسی را در خود سامانهٔ ارسال بررسی کنید، حتی وقتی دستیار می‌گوید دستور داخل فایل را نادیده گرفته است.
+
+[اختیار ایجنت را چطور تعیین کنیم؟](https://a-samadi.com/fa/writing/ai-agent-safety-boundaries.html)
+
+بازنگری ۱۷ دسامبر ۲۰۲۶ با کمک هوش مصنوعی.
 
 ## منابع
 

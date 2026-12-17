@@ -138,9 +138,9 @@
     "reason": "Restore source-supported translation detail and qualifications."
   },
   "fa/writing/ai-document-review-claim-evidence-checklist.html": {
-    "dateModified": "2026-12-15T02:44:12+03:30",
-    "sourceCommit": "ea2adc81748b9f665d91f1ceec94231e1659007d",
-    "reason": "Persian copy and numerical typography reviewed against the original sources."
+    "dateModified": "2026-12-17T14:55:59+03:30",
+    "sourceCommit": "a640d6aee273361cbd9f0e0d99c638ceae8159be",
+    "reason": "Direct answer, decision example and related guide for a workplace question."
   },
   "ar/writing/building-leak-alert-response-checklist.html": {
     "dateModified": "2026-12-15T11:42:09+03:30",
@@ -267,5 +267,90 @@
     "dateModified": "2026-12-17T14:38:20+03:30",
     "sourceCommit": "9aaf2ca85a4e7ae79c131eb7f1a9108d0a24b312",
     "reason": "New worked example, direct answer and decision criteria for business use of AI."
+  },
+  "writing/computer-agent-check-result.html": {
+    "dateModified": "2026-12-17T14:55:59+03:30",
+    "sourceCommit": "a640d6aee273361cbd9f0e0d99c638ceae8159be",
+    "reason": "Direct answer, decision example and related guide for a workplace question."
+  },
+  "fa/writing/computer-agent-check-result.html": {
+    "dateModified": "2026-12-17T14:55:59+03:30",
+    "sourceCommit": "a640d6aee273361cbd9f0e0d99c638ceae8159be",
+    "reason": "Direct answer, decision example and related guide for a workplace question."
+  },
+  "writing/structured-output-source-checks.html": {
+    "dateModified": "2026-12-17T14:55:59+03:30",
+    "sourceCommit": "a640d6aee273361cbd9f0e0d99c638ceae8159be",
+    "reason": "Direct answer, decision example and related guide for a workplace question."
+  },
+  "fa/writing/structured-output-source-checks.html": {
+    "dateModified": "2026-12-17T14:55:59+03:30",
+    "sourceCommit": "a640d6aee273361cbd9f0e0d99c638ceae8159be",
+    "reason": "Direct answer, decision example and related guide for a workplace question."
+  },
+  "writing/rag-check-business-records.html": {
+    "dateModified": "2026-12-17T14:55:59+03:30",
+    "sourceCommit": "a640d6aee273361cbd9f0e0d99c638ceae8159be",
+    "reason": "Direct answer, decision example and related guide for a workplace question."
+  },
+  "fa/writing/rag-check-business-records.html": {
+    "dateModified": "2026-12-17T14:55:59+03:30",
+    "sourceCommit": "a640d6aee273361cbd9f0e0d99c638ceae8159be",
+    "reason": "Direct answer, decision example and related guide for a workplace question."
+  },
+  "writing/ai-document-review-claim-evidence-checklist.html": {
+    "dateModified": "2026-12-17T14:55:59+03:30",
+    "sourceCommit": "a640d6aee273361cbd9f0e0d99c638ceae8159be",
+    "reason": "Direct answer, decision example and related guide for a workplace question."
+  },
+  "writing/business-ai-evaluation-cases.html": {
+    "dateModified": "2026-12-17T14:55:59+03:30",
+    "sourceCommit": "a640d6aee273361cbd9f0e0d99c638ceae8159be",
+    "reason": "Direct answer, decision example and related guide for a workplace question."
+  },
+  "fa/writing/business-ai-evaluation-cases.html": {
+    "dateModified": "2026-12-17T14:55:59+03:30",
+    "sourceCommit": "a640d6aee273361cbd9f0e0d99c638ceae8159be",
+    "reason": "Direct answer, decision example and related guide for a workplace question."
+  },
+  "writing/ai-research-examination-understanding.html": {
+    "dateModified": "2026-12-17T14:55:59+03:30",
+    "sourceCommit": "a640d6aee273361cbd9f0e0d99c638ceae8159be",
+    "reason": "Direct answer, decision example and related guide for a workplace question."
+  },
+  "fa/writing/ai-research-examination-understanding.html": {
+    "dateModified": "2026-12-17T14:55:59+03:30",
+    "sourceCommit": "a640d6aee273361cbd9f0e0d99c638ceae8159be",
+    "reason": "Direct answer, decision example and related guide for a workplace question."
+  },
+  "writing/prompt-injection-layered-controls.html": {
+    "dateModified": "2026-12-17T14:55:59+03:30",
+    "sourceCommit": "a640d6aee273361cbd9f0e0d99c638ceae8159be",
+    "reason": "Direct answer, decision example and related guide for a workplace question."
+  },
+  "fa/writing/prompt-injection-layered-controls.html": {
+    "dateModified": "2026-12-17T14:55:59+03:30",
+    "sourceCommit": "a640d6aee273361cbd9f0e0d99c638ceae8159be",
+    "reason": "Direct answer, decision example and related guide for a workplace question."
+  },
+  "writing/ai-agents-shared-notebook.html": {
+    "dateModified": "2026-12-17T14:55:59+03:30",
+    "sourceCommit": "a640d6aee273361cbd9f0e0d99c638ceae8159be",
+    "reason": "Direct answer, decision example and related guide for a workplace question."
+  },
+  "fa/writing/ai-agents-shared-notebook.html": {
+    "dateModified": "2026-12-17T14:55:59+03:30",
+    "sourceCommit": "a640d6aee273361cbd9f0e0d99c638ceae8159be",
+    "reason": "Direct answer, decision example and related guide for a workplace question."
+  },
+  "writing/agent-workflow-shared-bottlenecks.html": {
+    "dateModified": "2026-12-17T14:55:59+03:30",
+    "sourceCommit": "a640d6aee273361cbd9f0e0d99c638ceae8159be",
+    "reason": "Direct answer, decision example and related guide for a workplace question."
+  },
+  "fa/writing/agent-workflow-shared-bottlenecks.html": {
+    "dateModified": "2026-12-17T14:55:59+03:30",
+    "sourceCommit": "a640d6aee273361cbd9f0e0d99c638ceae8159be",
+    "reason": "Direct answer, decision example and related guide for a workplace question."
   }
 }

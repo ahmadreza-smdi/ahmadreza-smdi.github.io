@@ -1,16 +1,16 @@
 ---
 canonical: "https://a-samadi.com/fa/writing/rag-check-business-records.html"
 language: "fa"
-title: "RAG؛ منبع پاسخ هوش مصنوعی را بررسی کنید"
+title: "چرا چت‌بات با روش RAG قیمت قدیمی می‌دهد؟"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/writing/rag-check-business-records.html#article", "datePublished": "2026-10-22T10:01:41+03:30", "dateModified": "2026-12-15T02:39:58+03:30"}, {"entity": "https://a-samadi.com/fa/writing/rag-check-business-records.html", "dateModified": "2026-12-15T02:39:58+03:30"}, {"entity": "https://a-samadi.com/assets/writing/rag-check-business-records/film.mp4#video", "uploadDate": "2026-10-22T10:00:22+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/writing/rag-check-business-records.html#article", "datePublished": "2026-10-22T10:01:41+03:30", "dateModified": "2026-12-17T14:55:59+03:30"}, {"entity": "https://a-samadi.com/fa/writing/rag-check-business-records.html", "dateModified": "2026-12-17T14:55:59+03:30"}, {"entity": "https://a-samadi.com/assets/writing/rag-check-business-records/film.mp4#video", "uploadDate": "2026-10-22T10:00:22+03:30"}]
 ---
 
-# پاسخی مطمئن از فهرست قیمت قدیمی
+# چرا چت‌بات با روش RAG قیمت قدیمی می‌دهد؟
 
-در روش RAG، دستیار برای پاسخ به پرسش شما از اطلاعاتی استفاده می‌کند که بازیابی کرده است. قبل از ارسال پاسخ، متن و تاریخ منبع را ببینید. در این مثال خیالی، لیلا متوجه می‌شود قیمت سالن هتل از برگه‌ای قدیمی آمده است. [[منبع ۱]](https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation) [[منبع ۲]](https://www.anthropic.com/research/contextual-retrieval)
+در روش RAG ممکن است دستیار فهرست قیمت مربوط به همان کالا را پیدا کند، ولی دورهٔ اعتبار آن گذشته باشد. پیش از اعلام مبلغ، متن بازیابی‌شده، تاریخ اجرا و مرجع تأیید قیمت را ببینید. [[منبع ۱]](https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation) [[منبع ۲]](https://www.anthropic.com/research/contextual-retrieval)
 
-[احمدرضا صمدی](https://a-samadi.com/fa/about.html) · 2026-10-22 · به‌روزرسانی ۱۵ دسامبر ۲۰۲۶
+[احمدرضا صمدی](https://a-samadi.com/fa/about.html) · 2026-10-22 · به‌روزرسانی ۱۷ دسامبر ۲۰۲۶
 
 فیلم انگلیسی با روایت مصنوعی و زیرنویس انگلیسی. لیلا، هتل، دستیار و اسناد خیالی‌اند. این پویانمایی اصیل است، نه تصویر هتلی واقعی، آزمون محصول یا اعلام قیمت واقعی.
 
@@ -29,6 +29,14 @@ dates: [{"entity": "https://a-samadi.com/fa/writing/rag-check-business-records.h
 ## محدودیت‌ها
 
 این چارچوب یک ابزار تصمیم‌گیری تحریری است، نه معیار سنجش یا تضمین امنیت. ارجاع، راه رسیدن به مدرک است، نه اثبات تمام جمله‌های تولیدشده. این مقاله با کمک ماشین تهیه و منابعش بررسی شده است؛ ادعای راستی‌آزمایی انسانی ندارد.
+
+## برای رزرو، تاریخ درخواست مهم است یا روز مراسم؟
+
+فرض کنید مهمان در خرداد برای مرداد سالن گرفته و تعرفه از تیر تغییر کرده است. اول ببینید در مصوبه، تاریخ رزرو ملاک است یا روز استفاده از سالن. فایلی که دیروز در سامانه گذاشته‌اند شاید فقط نسخهٔ اصلاح‌شدهٔ فهرست قبلی باشد. پیشنهاد احمدرضا صمدی این است که اعتبار زمانی سند را پیش از ارسال مبلغ از طرف چت‌بات بررسی کنید. اگر مصوبه در این باره ساکت است، از مسئول فروش بپرسید.
+
+[چه وقت به پاسخ هوش مصنوعی اعتماد نکنیم؟](https://a-samadi.com/fa/writing/why-ai-sounds-confident.html)
+
+بازنگری ۱۷ دسامبر ۲۰۲۶ با کمک هوش مصنوعی.
 
 ## منابع
 

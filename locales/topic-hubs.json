@@ -1065,7 +1065,16 @@
           "method": [
             "https://airc.nist.gov/airmf-resources/playbook/",
             "NIST guidance on mapping and measuring risk"
-          ]
+          ],
+          "link_labels": {
+            "article_ai_document_review_claim_evidence_checklist": "What supports each claim in an AI document review?",
+            "article_rag_check_business_records": "The confident answer from the old price list",
+            "article_computer_agent_check_result": "The button moved. The AI did not notice.",
+            "article_prompt_injection_layered_controls": "The document tried to become the boss",
+            "article_business_ai_evaluation_cases": "The AI demo passed. The real work did not.",
+            "article_structured_output_source_checks": "The form was perfect. The answer was wrong.",
+            "article_agent_workflow_shared_bottlenecks": "More agents. The same queue."
+          }
         },
         "fa": {
           "title": "کاربرد هوش مصنوعی برای مدیران کسب و کار در دبی",
@@ -1145,7 +1154,16 @@
           "method": [
             "https://airc.nist.gov/airmf-resources/playbook/",
             "راهنمای سنجش ریسک مؤسسهٔ ملی استاندارد و فناوری"
-          ]
+          ],
+          "link_labels": {
+            "article_ai_document_review_claim_evidence_checklist": "بررسی سند با هوش مصنوعی و شواهد",
+            "article_rag_check_business_records": "پاسخی مطمئن از فهرست قیمت قدیمی",
+            "article_computer_agent_check_result": "دکمه جابه‌جا شد؛ هوش مصنوعی متوجه نشد",
+            "article_prompt_injection_layered_controls": "سند تلاش کرد جای رئیس را بگیرد",
+            "article_business_ai_evaluation_cases": "نمایش هوش مصنوعی موفق بود؛ کار واقعی نه",
+            "article_structured_output_source_checks": "فرم بی‌نقص بود؛ پاسخ غلط بود",
+            "article_agent_workflow_shared_bottlenecks": "عامل‌های بیشتر؛ همان صف"
+          }
         },
         "ar": {
           "title": "الذكاء الاصطناعي وأنظمة الأعمال: دروس من دبي | أحمدرضا صمدي",
@@ -1402,7 +1420,9 @@
             "article_how_satellite_messaging_works"
           ],
           "link_labels": {
-            "decision_first": "Start with the decision, then build the AI"
+            "decision_first": "Start with the decision, then build the AI",
+            "article_ai_agents_shared_notebook": "AI agents need shared notes, and a way to check them",
+            "article_ai_research_examination_understanding": "AI wrote the result. People still need to understand it."
           }
         },
         "fa": {
@@ -1459,7 +1479,9 @@
           "link_labels": {
             "decision_first": "از تصمیم شروع کنید، سپس هوش مصنوعی را بسازید",
             "decision_guide": "پیش از ساختسامانه هوش مصنوعی",
-            "article_why_ai_sounds_confident": "چرا هوش مصنوعی وقتی اشتباه می‌کند این‌قدر مطمئن به نظر می‌رسد؟"
+            "article_why_ai_sounds_confident": "چرا هوش مصنوعی وقتی اشتباه می‌کند این‌قدر مطمئن به نظر می‌رسد؟",
+            "article_ai_agents_shared_notebook": "عامل‌های هوش مصنوعی به یادداشت و بررسی نیاز دارند",
+            "article_ai_research_examination_understanding": "هوش مصنوعی نتیجه را نوشت؛ انسان‌ها هنوز باید آن را بفهمند"
           }
         },
         "ar": {
