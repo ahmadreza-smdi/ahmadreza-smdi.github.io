@@ -747,14 +747,14 @@
     }
   },
   "fa/writing/ai-cost-per-verified-result.html": {
-    "prose_sha256": "faefd1b744faa425fef03109135811af16f680e1b9045846dcba8ef7cf90696d",
+    "prose_sha256": "e93e89bfe1e82d0fbb0c9eefc6b90254418e4b3ffeeea103fbe945855b9aaa76",
     "references": [
       "https://github.com/ahmadreza-smdi/ai-workflow-cost",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/v0.1.0"
     ],
     "passages": [
       {
-        "sha256": "edd280d9a1b1e9bdbed5966a6947e24256bcbbf5c72bf2e803068926fbbf9044",
+        "sha256": "dd73cf019230563363f10fa886ba8f5e39f8328f6294279377e5d624eb137db7",
         "sources": [
           "https://github.com/ahmadreza-smdi/ai-workflow-cost",
           "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/v0.1.0"
@@ -766,7 +766,7 @@
         "https://github.com/ahmadreza-smdi/ai-workflow-cost",
         "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/v0.1.0"
       ],
-      "modified": "2026-12-15T11:21:05+03:30",
+      "modified": "2026-12-17T14:38:20+03:30",
       "article_citations": [
         "https://github.com/ahmadreza-smdi/ai-workflow-cost",
         "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/v0.1.0"
@@ -1531,14 +1531,14 @@
     }
   },
   "fa/writing/start-with-the-decision.html": {
-    "prose_sha256": "48e0aedb62dde822ed5672bb627d6577a9d62be007012ba014c43016f1ddec83",
+    "prose_sha256": "2ab14d148c28f8e9c3274e654340f0482ac4c7723d02cd3bb22bfc99c1e20a77",
     "references": [
       "https://developers.google.com/machine-learning/guides/rules-of-ml",
       "https://www.nist.gov/itl/ai-risk-management-framework"
     ],
     "passages": [
       {
-        "sha256": "1d4d0b40bad1064c1df9b91ab5b901341c71a7adf7767fbe92d098cfc58b5f92",
+        "sha256": "0a364b7089e95248ac1a8b9d86864c86494eed4214b2346b6a55e92d491eb622",
         "sources": [
           "https://developers.google.com/machine-learning/guides/rules-of-ml",
           "https://www.nist.gov/itl/ai-risk-management-framework"
@@ -1550,7 +1550,7 @@
         "https://developers.google.com/machine-learning/guides/rules-of-ml",
         "https://www.nist.gov/itl/ai-risk-management-framework"
       ],
-      "modified": "2026-12-15T02:39:58+03:30",
+      "modified": "2026-12-17T14:38:20+03:30",
       "article_citations": [
         "https://developers.google.com/machine-learning/guides/rules-of-ml",
         "https://www.nist.gov/itl/ai-risk-management-framework"
@@ -1678,7 +1678,7 @@
     }
   },
   "fa/writing/why-ai-sounds-confident.html": {
-    "prose_sha256": "8fea566d0856c2b0ca97311026c406834e16b2e538d27ab9a427243352a5d6d5",
+    "prose_sha256": "e4818fca6b8f7e8bd8685197dfd9704841024ae78cd92c6a96740bb6db151a1f",
     "references": [
       "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
       "https://arxiv.org/abs/2509.04664",
@@ -1686,7 +1686,7 @@
     ],
     "passages": [
       {
-        "sha256": "4641aa7708046f7d909beef2d52224c8d95b04c9015e7ab70de3344222b31e3c",
+        "sha256": "2053068ba14d065c5f39ea4a9c566eec3004d82b0cf84aea7d546bcfc8ddf56f",
         "sources": [
           "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
           "https://arxiv.org/abs/2509.04664"
@@ -1698,7 +1698,7 @@
         "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
         "https://arxiv.org/abs/2509.04664"
       ],
-      "modified": "2026-12-15T02:39:58+03:30",
+      "modified": "2026-12-17T14:38:20+03:30",
       "article_citations": [
         "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
         "https://arxiv.org/abs/2509.04664",
@@ -2253,7 +2253,7 @@
     }
   },
   "writing/start-with-the-decision.html": {
-    "prose_sha256": "73c5d914e7432391e66b1cd2b1c926f917ee90928254c897c2942d14f3c5b11f",
+    "prose_sha256": "0ea2988c45b091de2ce76c9c701b60b2a5f0c21127fca080e5976ded2087c51d",
     "references": [
       "https://developers.google.com/machine-learning/guides/rules-of-ml",
       "https://www.nist.gov/itl/ai-risk-management-framework",
@@ -2261,7 +2261,7 @@
     ],
     "passages": [
       {
-        "sha256": "b1fbd0df5e0c4691c41e0a46380cb949635f0722fd584eaa6aac99fe65a88b11",
+        "sha256": "ecb65f7605f49a87fac0e5db3a95727636593688386e869fe504dcf50fe7c87e",
         "sources": [
           "https://developers.google.com/machine-learning/guides/rules-of-ml",
           "https://www.nist.gov/itl/ai-risk-management-framework"
@@ -2273,7 +2273,7 @@
         "https://developers.google.com/machine-learning/guides/rules-of-ml",
         "https://www.nist.gov/itl/ai-risk-management-framework"
       ],
-      "modified": "2026-12-15T02:39:58+03:30",
+      "modified": "2026-12-17T14:38:20+03:30",
       "article_citations": [
         "https://developers.google.com/machine-learning/guides/rules-of-ml",
         "https://www.nist.gov/itl/ai-risk-management-framework",

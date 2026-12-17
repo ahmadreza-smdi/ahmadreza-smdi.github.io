@@ -17,7 +17,7 @@ from site_structure import COMPANIES, LOCKS, PERSON_ID, identity
 
 ROOT = Path(__file__).resolve().parents[1]
 BASELINE = "270ba5364bcc737a7f57063e0c7f42a97a395eda"
-LOCK_DIGEST = "088815f1384bbf1415d0f91bb735bd9e0fe1c5cbcac03a4a0b34dedba90ee582"
+LOCK_DIGEST = "40187ad07400a483d557b7e90da6437824446b3cd4b24a5e7e4ae23ade384876"
 HOMES = {"index.html", "fa/index.html", "ar/index.html"}
 COMPANY_IDS = {name: SITE + "#" + slug for name, slug, *_ in COMPANIES}
 

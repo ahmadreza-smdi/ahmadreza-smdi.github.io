@@ -1,15 +1,15 @@
 ---
 canonical: "https://a-samadi.com/fa/tools/before-you-build-ai.html"
 language: "fa"
-title: "پیش از ساخت هوش مصنوعی | احمدرضا صمدی"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi"}
+title: "برنامه‌ریزی اولین پروژه هوش مصنوعی برای کسب و کار"
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 ---
 
 ابزاری تعاملی از احمدرضا صمدی
 
-# پیش از ساخت سامانه هوش مصنوعی
+# برنامه‌ریزی اولین پروژه هوش مصنوعی برای کسب و کار
 
-تصمیمی را مشخص کنید که کمک‌کردن به آن ارزش داشته باشد.
+برای برنامه‌ریزی اولین پروژه هوش مصنوعی برای کسب و کار، یک تصمیم مشخص را در این فرم بنویسید و بگویید چه کسی آن را تأیید می‌کند. بعد شواهد لازم، روش فعلی و شرط توقف را تعیین کنید تا در پایان یک برگهٔ آزمایش قابل استفاده داشته باشید.
 
 از یک اقدام واقعی شروع کنید و به شواهد لازم برای آن برسید. یک صورت‌مسئله متمرکز و آزمایش اولیه طراحی کنید که پیش از تعهد به ساخت محصول کامل قابل اجرا باشد.
 
@@ -89,17 +89,27 @@ The evidence supports the intended action, failures have a clear fallback, and t
 
 کمکی ساختاریافته برای فکرکردن، نه ارزیابی هوش مصنوعی یا امتیاز آمادگی. راهنمایی بر اساس انتخاب‌های شماست و شواهد را اعتبارسنجی نمی‌کند.
 
-Keep a working copy
+## نمونه‌ای برای پر کردن فرم
 
-## A one-page experiment card.
+فرض کنید مدیر یک فروشگاه می‌خواهد زمان پاسخ به استعلام موجودی را کم کند. به‌جای «بهبود فروش» بنویسید «مسئول فروش تصمیم می‌گیرد برای کدام سفارش می‌تواند تحویل فردا را تأیید کند». مدرک او موجودی آزاد همان شعبه و ساعت آخرین ارسال است. اگر موجودی دیروز باشد، کار باید به مسئول انبار برگردد.
 
-Prefer a fixed worksheet? Download the blank English PDF with 10 editable fields for your decision, evidence, baseline, acceptance criterion, review rules, test and observed result. It complements the full interactive brief above.
+در نمونهٔ فرضی، بررسی ده استعلام ۴۰ دقیقه وقت می‌گیرد. اگر خواندن و اصلاح پیش‌نویس‌ها ۲۵ دقیقه طول بکشد، ۱۵ دقیقه برای آماده‌سازی و پیگیری باقی می‌ماند تا دو روش هم‌هزینه شوند. زمان راه‌اندازی را هم ثبت کنید. با اولین وعدهٔ بدون مدرک آزمایش را متوقف کنید، حتی اگر میانگین زمان پایین آمده باشد.
 
-[Download the fillable experiment card (PDF, English) →](https://a-samadi.com/assets/downloads/decision-first-ai-experiment.pdf)
+در برگهٔ آزمایش احمدرضا صمدی، معیار موفقیت پروژهٔ هوش مصنوعی باید پیش از دیدن خروجی نوشته شود. این فرم برای طراحی آزمون است و نتیجهٔ کار را پیش‌بینی نمی‌کند. برای انتخاب معیار از [راهنمای سنجش ریسک](https://airc.nist.gov/airmf-resources/playbook/) کمک بگیرید. اگر هنوز بین دو کار مردد هستید، [روش انتخاب اولین کاربرد](https://a-samadi.com/fa/writing/start-with-the-decision.html) را بخوانید.
 
-See a [completed fictional planning example (PDF, English)](https://a-samadi.com/assets/downloads/decision-first-ai-fictional-example.pdf) and [reading notes (plain text, English)](https://a-samadi.com/assets/downloads/decision-first-ai-fictional-example-notes.txt). The proposed pilot has not run; no results or savings are claimed. Start real work from the blank card.
+۱۷ دسامبر ۲۰۲۶ · با کمک هوش مصنوعی.
 
-A thinking aid by احمدرضا صمدی, not a validated assessment. Complete the form in a PDF reader that supports editable fields and save a local copy; the download is not connected to this page's entries.
+نسخه‌ای برای کار خودتان
+
+## برگهٔ یک‌صفحه‌ای آزمایش
+
+اگر فرم ثابت را ترجیح می‌دهید، نسخهٔ انگلیسی را بگیرید. ده خانهٔ قابل ویرایش دارد تا تصمیم، مدرک، روش فعلی، معیار پذیرش، شیوهٔ بازبینی، آزمایش و نتیجه را ثبت کنید.
+
+[دریافت فرم انگلیسی قابل ویرایش (PDF)](https://a-samadi.com/assets/downloads/decision-first-ai-experiment.pdf)
+
+برای آشنایی با روش کار، [نمونهٔ تکمیل‌شدهٔ فرضی (PDF انگلیسی)](https://a-samadi.com/assets/downloads/decision-first-ai-fictional-example.pdf) و [یادداشت راهنما (متن انگلیسی)](https://a-samadi.com/assets/downloads/decision-first-ai-fictional-example-notes.txt) را ببینید. این طرح اجرا نشده و نتیجه یا صرفه‌جویی واقعی گزارش نمی‌کند. برای کار خودتان از فرم خالی شروع کنید.
+
+این کاربرگ احمدرضا صمدی برای برنامه‌ریزی است. آن را در برنامه‌ای که از فرم قابل ویرایش پشتیبانی می‌کند پر کنید و نسخه‌ای روی دستگاه خودتان نگه دارید. اطلاعات این صفحه وارد کاربرگ نمی‌شود.
 
 منطق پشت ابزار
 

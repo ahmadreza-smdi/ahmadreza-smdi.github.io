@@ -6,3 +6,5 @@
 [dir=rtl] .brief-section ol{padding-left:0;padding-right:20px}
 [dir=rtl] .input-panel input,[dir=rtl] .input-panel textarea{direction:rtl;text-align:start}
 @media print{[lang=fa] .brief-top:before{content:'پیش از ساخت هوش مصنوعی · احمدرضا صمدی'}[lang=ar] .brief-top:before{content:'قبل بناء الذكاء الاصطناعي · أحمدرضا صمدي'}[lang=fa] .brief-note:after{content:' https://a-samadi.com/fa/tools/before-you-build-ai.html'}[lang=ar] .brief-note:after{content:' https://a-samadi.com/ar/tools/before-you-build-ai.html'}}
+
+html[lang="fa"] .guide-shell nav.byline a,html[lang="fa"] .guide-outro a{text-decoration:underline;text-underline-offset:4px}

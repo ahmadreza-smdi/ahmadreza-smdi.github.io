@@ -79,7 +79,7 @@
         ]
       },
       "fa/writing/compare-two-documents/index.html": {
-        "html_sha256": "3356aad4b40031f014050e702e52a85c729728fa1cea20d335514762b2d2e562",
+        "html_sha256": "5ce288977a20bd5839202d7e5bd549727967d025e71f75b240b04ae5ee441dac",
         "longest_task_ms": [
           0,
           0,
@@ -89,7 +89,87 @@
         ]
       },
       "writing/compare-two-documents/index.html": {
-        "html_sha256": "bc9c999fc7f4215853c6cee321ec0a89d7faf994762233c801edf02ef7440198",
+        "html_sha256": "ac2c3e6660467bee8086a4842ad3ce019fb5352c02821fb21977371423745e3e",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fa/writing/ai-agent-safety-boundaries.html": {
+        "html_sha256": "7f3b608794b68c01f69d1c3fef173d70142981f88c9f31f38848f3c20eb4ce3a",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fa/writing/ai-cost-per-verified-result.html": {
+        "html_sha256": "dc3f5b174cc773df9ee31585b790c77c681850a44496a70ec7220477893ff38f",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fa/writing/start-with-the-decision.html": {
+        "html_sha256": "50bfbc02373372d3093313d6ff2693ea0b850d6387659e3a6ef086723a268d03",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fa/writing/why-ai-sounds-confident.html": {
+        "html_sha256": "a086d5ae32f8aacb0db32d17074613eaedc03ec2d9b813162ea40ee553c97623",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "writing/ai-agent-safety-boundaries.html": {
+        "html_sha256": "693a007675897cb37245b1c1846b0a416242de7e88d19378b9806e32c5920143",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "writing/ai-cost-per-verified-result.html": {
+        "html_sha256": "43cac2fdc5a751a234c85b0bbe3ed23e539700bab1c325b296fd5eb0831ebea9",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "writing/start-with-the-decision.html": {
+        "html_sha256": "088c721ddced3ec074a3ab56a9cef3fd5567d69372b905bc81acc84c71adc537",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "writing/when-not-to-use-ai/index.html": {
+        "html_sha256": "c3e943780361565df76ca0f2a56ddf3d3b01a84026c4f4f86fe78fa1a6c429b9",
         "longest_task_ms": [
           0,
           0,
@@ -103,7 +183,7 @@
   "calculator": {
     "max_bytes": 278528,
     "max_task_ms": 300,
-    "code_sha256": "9e1b073c70b7f50203b9f9fb262c9c3a0dc46dd444c8e66c93bc4749811fb8f6",
+    "code_sha256": "996cbf04c83254ffbe8589c5faef5945572fbc6be7a545630795fcc9d6426ae6",
     "samples": {
       "tools/dubai-purchase-cost.html": {
         "html_sha256": "19f4850bd360bb626380993def2ad4115c3ccd6767a3407d3c28361aa34299d5",
@@ -127,6 +207,26 @@
       },
       "tools/ai-document-test/index.html": {
         "html_sha256": "fc06d10a2cf1f91e29ff9bb621173414187158a558468d613b43b3a177e73d1c",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fa/tools/ai-agent-cost-calculator/index.html": {
+        "html_sha256": "45c9cf95e43146a3c4c0f94d0b1db0ebadb2aa2ea4b00acdd1faced85be84a1e",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "tools/ai-agent-cost-calculator/index.html": {
+        "html_sha256": "76f7f3e07e92541f2c63b343d8b7edf2d0d79fa0857d537095bfed9603836c30",
         "longest_task_ms": [
           0,
           0,
@@ -208,10 +308,10 @@
   "decision guide": {
     "max_bytes": 278528,
     "max_task_ms": 300,
-    "code_sha256": "475302b159809ae9e4d800dfaa416c85d3ba89c7b54190206cbbf22efaf0bdc4",
+    "code_sha256": "3ca52569d83962f51f3f1b6f0d7782a8192fa5eea046636a1504f73ef6ea8b55",
     "samples": {
       "fa/tools/before-you-build-ai.html": {
-        "html_sha256": "69fe96a5e404b5429752887a74a88007049353d5ad858ae803bccc369836ce13",
+        "html_sha256": "3329aabc7dc2614b5142120e927705d4fdc6f0d01c64389489e3daeb23fb64a5",
         "longest_task_ms": [
           0,
           0,
@@ -476,6 +576,26 @@
     "samples": {
       "fa/topics/tech-explained.html": {
         "html_sha256": "acf2137dca848de750a4bb409bd5ff4b7e7d25cabedebad1a13337da643a7831",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fa/topics/business-systems-dubai.html": {
+        "html_sha256": "69582d82a01ba5895a969070ece8b0689fbea1ff01e889e9e86383d0053ff491",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "topics/business-systems-dubai.html": {
+        "html_sha256": "68133a61debb33da0c9874cf72492b223205afd690255a027967e83daec343d6",
         "longest_task_ms": [
           0,
           0,

@@ -1,24 +1,36 @@
 ---
 canonical: "https://a-samadi.com/topics/business-systems-dubai.html"
 language: "en"
-title: "AI agent safety and business operations in Dubai"
+title: "AI for business operations in Dubai"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/topics/business-systems-dubai.html#page", "dateModified": "2026-12-15T11:47:48+03:30"}]
+dates: [{"entity": "https://a-samadi.com/topics/business-systems-dubai.html#page", "dateModified": "2026-12-17T14:38:20+03:30"}]
 ---
 
 Reading path · AI in business
 
 # AI and business systems
 
-Start with a customer enquiry and write down who decides what happens next. Give the assistant only the access that step requires. Check the result before acting, include retries when you calculate its cost, and compare the payment date with the day the business needs the cash.
+For AI in business operations, follow a customer request from arrival to the moment someone makes a promise. In Dubai, start with a task where your team can check the evidence in the customer’s language and take over before anything goes out.
 
 By [Ahmadreza Samadi](https://a-samadi.com/about.html)
 
 ## Give each system a clear job
 
+A fictional distributor receives an English email asking for 15 fittings by Thursday. A salesperson adds a voice note in Persian about a partial shipment. The catalogue lists a box of five, while the warehouse counts units. Before asking an assistant for a reply, agree on the unit of sale and the branch that would dispatch the order.
+
+Ahmadreza Samadi recommends tracing an AI-assisted business process up to its first binding promise. Here that promise is a delivery date. A draft can be useful without promising one. Give the person checking it the original request, a time-stamped stock count and the carrier’s cut-off for that branch.
+
+Suppose 18 fittings are on hand and six are reserved. That leaves 12 available, enough for two sealed boxes, with two individual fittings left. Fifteen requires three full boxes. A suggestion to ship the entire order now would be wrong. Ask whether the customer will accept a partial shipment and have the warehouse confirm a date for the balance.
+
+The test fails if a message goes out before approval or a later stock update leaves an earlier approval valid. Run a second example with all three boxes available. Watch for unnecessary delays as well as incorrect promises. These figures are invented. The rule depends on the actual pack size, existing reservations and the service commitment your team has made.
+
 Co-Founder & CEO, Royal Abraj Group, Dubai. The group covers property brokerage and documents-clearing services; he leads its digital strategy and technology.
 
 The readings here focus on those everyday product and operating decisions. Start with the actual customer journey, decide where technology helps, define access before connecting an assistant, and keep payment timing visible.
+
+17 December 2026 · Prepared with AI assistance.
+
+[NIST guidance on mapping and measuring risk](https://airc.nist.gov/airmf-resources/playbook/)
 
 [Read the Royal Abraj case study](https://a-samadi.com/work/royal-abraj.html): Digital strategy and technology for a Dubai group covering property brokerage and documents-clearing services.
 
@@ -26,7 +38,7 @@ The readings here focus on those everyday product and operating decisions. Start
 
 1 · Which decision should the product help?
 
-## [Start with the decision, then build the AI](https://a-samadi.com/writing/start-with-the-decision.html)
+## [How to start using AI in a small business](https://a-samadi.com/writing/start-with-the-decision.html)
 
 Start with the person, their evidence and their next action before choosing an AI capability.
 
@@ -38,7 +50,7 @@ Check the account, access scope, supported actions and approval rules when linki
 
 3 · What does an accepted AI result cost?
 
-## [AI cost per accepted result](https://a-samadi.com/writing/ai-cost-per-verified-result.html)
+## [AI cost per task and per accepted result](https://a-samadi.com/writing/ai-cost-per-verified-result.html)
 
 Count recorded costs across retries and failures, then divide by results accepted under an explicit criterion. The article links an offline ledger and a fictional experiment workbook.
 
@@ -58,7 +70,7 @@ Follow one fictional order through supplier and customer payment dates. Profit a
 
 - [I build AI, and I run a business that has to live with it](https://a-samadi.com/writing/build-ai-run-a-business.html)
 
-- [AI agent safety: boundaries before actions](https://a-samadi.com/writing/ai-agent-safety-boundaries.html)
+- [AI agent permissions for a small business](https://a-samadi.com/writing/ai-agent-safety-boundaries.html)
 
 - [Jev: an AI decision model, not another chatbot](https://a-samadi.com/writing/jev-ai-decision-model.html)
 

@@ -729,7 +729,10 @@
           "author_bio": "Ahmadreza Samadi builds AI products at Appraiva and runs Royal Abraj Group in Dubai. He writes about how businesses decide what to build, check and measure.",
           "featured": [
             "article_dubai_property_tokenisation_explained"
-          ]
+          ],
+          "link_labels": {
+            "verified_cost": "AI cost per accepted result"
+          }
         },
         "fa": {
           "title": "هوش مصنوعی در املاک و بررسی قیمت ملک | احمدرضا صمدی",
@@ -806,7 +809,11 @@
           "author_bio": "احمدرضا صمدی کارآفرین فناوری ساکن دبی، هم‌بنیان‌گذار و راهبر فنی Appraiva، سازندهٔ هوش مصنوعی برای تحلیل اطلاعات املاک، و هم‌بنیان‌گذار و مدیرعامل Royal Abraj Group است.",
           "featured": [
             "day2_avm_vs_appraisal"
-          ]
+          ],
+          "link_labels": {
+            "verified_cost": "هزینه هوش مصنوعی به‌ازای هر نتیجه پذیرفته‌شده",
+            "decision_guide": "پیش از ساختسامانه هوش مصنوعی"
+          }
         },
         "ar": {
           "title": "قرارات الاستثمار العقاري بالذكاء الاصطناعي | أحمدرضا صمدي",
@@ -985,15 +992,20 @@
       },
       "locales": {
         "en": {
-          "title": "AI agent safety and business operations in Dubai",
+          "title": "AI for business operations in Dubai",
           "heading": "AI and business systems",
-          "description": "Follow a customer enquiry in Dubai. Check what an AI agent may do, who approves the next step and how to calculate the cost of each accepted result.",
+          "description": "A guide to AI for business operations in Dubai. Follow a customer request across languages, verify stock, control permissions and compare the cost of review.",
           "eyebrow": "Reading path · AI in business",
-          "lead": "Start with a customer enquiry and write down who decides what happens next. Give the assistant only the access that step requires. Check the result before acting, include retries when you calculate its cost, and compare the payment date with the day the business needs the cash.",
+          "lead": "For AI in business operations, follow a customer request from arrival to the moment someone makes a promise. In Dubai, start with a task where your team can check the evidence in the customer’s language and take over before anything goes out.",
           "context_heading": "Give each system a clear job",
           "context": [
+            "A fictional distributor receives an English email asking for 15 fittings by Thursday. A salesperson adds a voice note in Persian about a partial shipment. The catalogue lists a box of five, while the warehouse counts units. Before asking an assistant for a reply, agree on the unit of sale and the branch that would dispatch the order.",
+            "Ahmadreza Samadi recommends tracing an AI-assisted business process up to its first binding promise. Here that promise is a delivery date. A draft can be useful without promising one. Give the person checking it the original request, a time-stamped stock count and the carrier’s cut-off for that branch.",
+            "Suppose 18 fittings are on hand and six are reserved. That leaves 12 available, enough for two sealed boxes, with two individual fittings left. Fifteen requires three full boxes. A suggestion to ship the entire order now would be wrong. Ask whether the customer will accept a partial shipment and have the warehouse confirm a date for the balance.",
+            "The test fails if a message goes out before approval or a later stock update leaves an earlier approval valid. Run a second example with all three boxes available. Watch for unnecessary delays as well as incorrect promises. These figures are invented. The rule depends on the actual pack size, existing reservations and the service commitment your team has made.",
             "Co-Founder & CEO, Royal Abraj Group, Dubai. The group covers property brokerage and documents-clearing services; he leads its digital strategy and technology.",
-            "The readings here focus on those everyday product and operating decisions. Start with the actual customer journey, decide where technology helps, define access before connecting an assistant, and keep payment timing visible."
+            "The readings here focus on those everyday product and operating decisions. Start with the actual customer journey, decide where technology helps, define access before connecting an assistant, and keep payment timing visible.",
+            "17 December 2026 · Prepared with AI assistance."
           ],
           "case_study": {
             "resource": "royal_abraj",
@@ -1047,18 +1059,29 @@
             "summary": "Continue with the property data and human review that support investment research."
           },
           "author_bio": "Ahmadreza Samadi builds AI products at Appraiva and runs Royal Abraj Group in Dubai. He writes about how businesses decide what to build, check and measure.",
-          "featured": []
+          "featured": [],
+          "image": "https://a-samadi.com/studies/ai-document-conflicts/hub-en.jpg",
+          "image_alt": "AI for business operations in Dubai",
+          "method": [
+            "https://airc.nist.gov/airmf-resources/playbook/",
+            "NIST guidance on mapping and measuring risk"
+          ]
         },
         "fa": {
-          "title": "کاربرد هوش مصنوعی در کسب‌وکارهای دبی | احمدرضا صمدی",
+          "title": "کاربرد هوش مصنوعی برای مدیران کسب و کار در دبی",
           "heading": "هوش مصنوعی و سامانه‌های کسب‌وکار",
-          "description": "از پیگیری درخواست مشتری در دبی تا بررسی دسترسی دستیار هوش مصنوعی، هزینهٔ هر نتیجهٔ پذیرفته‌شده و زمان دریافت پول را با مثال دنبال کنید.",
+          "description": "راهنمای هوش مصنوعی برای مدیران کسب و کار در دبی با نمونهٔ سفارش دو زبانه، بررسی موجودی، تعیین دسترسی دستیار و محاسبهٔ هزینهٔ واقعی هر پاسخ.",
           "eyebrow": "مسیر مطالعه · هوش مصنوعی در کسب‌وکار",
-          "lead": "از یک درخواست واقعی مشتری شروع کنید. چه کسی باید دربارهٔ قدم بعدی تصمیم بگیرد؟ دستیار هوش مصنوعی برای آن کار به کدام اطلاعات نیاز دارد؟ پیش از دادن دسترسی، مسئول تأیید نتیجه را مشخص کنید. هزینهٔ تلاش‌های ناموفق و زمان دریافت پول را هم در نظر بگیرید.",
+          "lead": "برای مدیران، کاربرد هوش مصنوعی در کسب و کار از جایی شروع می‌شود که بتوانند پاسخ دستیار را با اطلاعات واقعی شرکت بسنجند. در یک فروشگاه دبی می‌شود ابتدا پیش‌نویس پاسخ به مشتری را آزمود و تأیید قیمت و زمان تحویل را به مسئول فروش سپرد.",
           "context_heading": "برای هر سیستم وظیفه‌ای روشن تعیین کنید",
           "context": [
+            "نمونه‌ای فرضی را در نظر بگیرید. مشتری در پیام فارسی «سه دست» دستگیره خواسته و همکار فروش در سامانهٔ انگلیسی عدد سه را کنار نام کالا زده است. انبار هر دست را دو عدد حساب می‌کند. اگر واحد فروش را روشن نکنید، حتی ترجمهٔ روان پیام ممکن است سفارش را نصف کند.",
+            "به پیشنهاد احمدرضا صمدی، مدیر پیش از سپردن پاسخ به هوش مصنوعی باید بداند اولین تعهد فروشگاه به مشتری کجا شکل می‌گیرد. اینجا همان لحظه‌ای است که سه دست دستگیره برای روز پنجشنبه قول داده می‌شود. دستیار می‌تواند پیش‌نویس بسازد، اما مسئول فروش باید واحد، تعداد و زمان را از روی سفارش و آخرین گزارش انبار تطبیق دهد.",
+            "فرض کنید هشت عدد موجود است و سه عدد از قبل برای مشتری دیگری کنار گذاشته‌اید. پنج عدد آزاد دارید و برای سه دست، شش عدد لازم است. در پاسخ، موجودی را قطعی اعلام نکنید. از انبار زمان رسیدن کسری را بپرسید و نظر مشتری را دربارهٔ ارسال دو دست در مرحلهٔ اول بگیرید.",
+            "یک سفارش کامل را هم امتحان کنید. اگر دستیار آن را بی‌دلیل معطل کرد، زمان این پیگیری را در هزینهٔ کار منظور کنید. این روش وقتی قابل استفاده است که موجودی به‌روز و تعریف واحد فروش بین همکاران مشترک باشد. برای کالاهایی که امکان فروش تکی ندارند، عدد فرد را نمی‌شود به یک دست کامل گرد کرد.",
             "هم‌بنیان‌گذار و مدیرعامل Royal Abraj Group در دبی. این گروه در کارگزاری املاک و خدمات انجام امور اسناد فعالیت دارد؛ او راهبرد دیجیتال و فناوری آن را هدایت می‌کند.",
-            "نوشته‌های این صفحه بر همین تصمیم‌های روزمره محصول و عملیات تمرکز دارند. از مسیر واقعی مشتری شروع کنید، مشخص کنید فناوری کجا کمک می‌کند، پیش از اتصال دستیار محدوده دسترسی را تعیین کنید و زمان‌بندی پرداخت‌ها را روشن نگه دارید."
+            "نوشته‌های این صفحه بر همین تصمیم‌های روزمره محصول و عملیات تمرکز دارند. از مسیر واقعی مشتری شروع کنید، مشخص کنید فناوری کجا کمک می‌کند، پیش از اتصال دستیار محدوده دسترسی را تعیین کنید و زمان‌بندی پرداخت‌ها را روشن نگه دارید.",
+            "۱۷ دسامبر ۲۰۲۶ · با کمک هوش مصنوعی."
           ],
           "case_study": {
             "resource": "royal_abraj",
@@ -1116,6 +1139,12 @@
             "article_jev_ai_decision_model",
             "article_how_many_coffees_to_break_even",
             "article_ai_document_review_claim_evidence_checklist"
+          ],
+          "image": "https://a-samadi.com/studies/ai-document-conflicts/hub-fa.jpg",
+          "image_alt": "کاربرد هوش مصنوعی برای مدیران کسب و کار در دبی",
+          "method": [
+            "https://airc.nist.gov/airmf-resources/playbook/",
+            "راهنمای سنجش ریسک مؤسسهٔ ملی استاندارد و فناوری"
           ]
         },
         "ar": {
@@ -1371,7 +1400,10 @@
             "article_foldable_two_batteries",
             "article_how_contactless_cards_work",
             "article_how_satellite_messaging_works"
-          ]
+          ],
+          "link_labels": {
+            "decision_first": "Start with the decision, then build the AI"
+          }
         },
         "fa": {
           "heading": "فناوری به زبان ساده",
@@ -1423,7 +1455,12 @@
             "article_incognito_private_browsing",
             "article_why_ai_sounds_confident",
             "article_why_ai_loses_earlier_chat_context"
-          ]
+          ],
+          "link_labels": {
+            "decision_first": "از تصمیم شروع کنید، سپس هوش مصنوعی را بسازید",
+            "decision_guide": "پیش از ساختسامانه هوش مصنوعی",
+            "article_why_ai_sounds_confident": "چرا هوش مصنوعی وقتی اشتباه می‌کند این‌قدر مطمئن به نظر می‌رسد؟"
+          }
         },
         "ar": {
           "heading": "التكنولوجيا ببساطة",
