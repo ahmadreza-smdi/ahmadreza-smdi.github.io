@@ -10,7 +10,7 @@ dates: [{"entity": "https://a-samadi.com/writing/business-ai-evaluation-cases.ht
 
 Test an AI tool on the decisions your business actually makes, including cases where the right response is to wait. Write down the correct action and the supporting record before you see the result.
 
-[Ahmadreza Samadi](https://a-samadi.com/about.html) · 2026-10-28
+[Ahmadreza Samadi](https://a-samadi.com/about.html) · 2026-10-28 · Updated 17 December 2026
 
 Original English animated explainer with synthetic narration, English captions and a continuous AS+a-samadi.com watermark. Lina, the bakery, AI assistant and test cases are fictional teaching devices. No customer data, actual AI test, measured accuracy or product endorsement is represented.
 

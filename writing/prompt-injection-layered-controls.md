@@ -10,7 +10,7 @@ dates: [{"entity": "https://a-samadi.com/writing/prompt-injection-layered-contro
 
 Limit indirect prompt injection by keeping file contents separate from permissions. Give a document reader only the tools it needs and require independent approval before it can send data or change a record.
 
-[Ahmadreza Samadi](https://a-samadi.com/about.html) · 2026-10-27
+[Ahmadreza Samadi](https://a-samadi.com/about.html) · 2026-10-27 · Updated 17 December 2026
 
 English animated explainer with synthetic narration and English captions. Asha, the theatre, supplier documents and hidden note are fictional teaching devices. The gates illustrate our practical checklist, not a real security deployment or a proven prevention system. No usable attack instructions are shown and no Anthropic affiliation is claimed.
 
