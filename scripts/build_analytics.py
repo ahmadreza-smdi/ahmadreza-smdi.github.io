@@ -43,8 +43,15 @@ class Head(HTMLParser):
 
 # The research comparison runs offline. Enforce the owner's no-tracking requirement
 # even if the installer is run again after a future sitemap refresh.
-PRIVATE_COMPARISONS = {'studies/business-ai-adoption/index.html',
-                       'fa/studies/business-ai-adoption/index.html'}
+PRIVATE_COMPARISONS = {
+    prefix + folder + '/index.html': (ROOT / folder / script).resolve()
+    for prefix in ('', 'fa/')
+    for folder, script in (
+        ('studies/business-ai-adoption', 'compare.js'),
+        ('writing/compare-two-documents', '../../studies/ai-document-conflicts/copy.js'),
+        ('tools/ai-document-test', '../../studies/ai-document-conflicts/test.js'),
+    )
+}
 
 
 def public_pages():
@@ -94,9 +101,16 @@ def main():
             raise ValueError(f'{path}: duplicate analytics loaders')
         if head.analytics and len(LOADER.findall(original)) != 1:
             raise ValueError(f'{path}: analytics must use the local deferred loader')
+        if path.relative_to(ROOT).as_posix() in {
+            "studies/ai-document-conflicts/index.html", "fa/studies/ai-document-conflicts/index.html",
+            "writing/buying-ai-document-tools/index.html",
+        }:
+            if head.analytics or re.search(r'<script\b[^>]*\bsrc=', original, re.I):
+                raise ValueError(f'{path}: unexpected script on a static research page')
+            continue
         if path.relative_to(ROOT).as_posix() in PRIVATE_COMPARISONS:
             scripts = re.findall(r'<script\b[^>]*\bsrc="([^"]+)"', original, re.I)
-            if head.analytics or len(scripts) != 1 or (path.parent / scripts[0]).resolve() != ROOT / 'studies/business-ai-adoption/compare.js':
+            if head.analytics or len(scripts) != 1 or (path.parent / scripts[0]).resolve() != PRIVATE_COMPARISONS[path.relative_to(ROOT).as_posix()]:
                 raise ValueError(f'{path}: comparison pages must load only the local comparison script')
             continue
         updated = install(original)

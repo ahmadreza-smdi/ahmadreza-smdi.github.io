@@ -37,3 +37,5 @@ All examples are fictional and no actual AI test was run. No accuracy percentage
 [Watch this film on its dedicated page](https://a-samadi.com/watch/business-ai-evaluation-cases.html)
 
 [Compare AI use and reported barriers by industry or firm size](https://a-samadi.com/studies/business-ai-adoption/)
+
+[See how three models handled conflicting business records](https://a-samadi.com/studies/ai-document-conflicts/)

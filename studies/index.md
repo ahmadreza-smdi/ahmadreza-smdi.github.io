@@ -9,6 +9,8 @@ dates: [{"entity": "https://a-samadi.com/studies/#page", "dateModified": "2026-1
 
 Open property studies by Ahmadreza Samadi, with source years, geography, assumptions, methods and practical decision tools.
 
+[AI warnings on conflicting documents](https://a-samadi.com/studies/ai-document-conflicts/) · [Try the ten document cases](https://a-samadi.com/tools/ai-document-test/)
+
 Property Decision Data is my series for checking what a housing number can and cannot support. Read the population, geography, source year and assumptions before comparing results.
 
 ## Rent and ownership cash-budget scenarios

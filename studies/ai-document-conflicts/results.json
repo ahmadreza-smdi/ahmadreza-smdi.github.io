@@ -1,0 +1,543 @@
+{
+  "intervals": {
+    "0/ALARM": {
+      "den": 96,
+      "high": 0.0,
+      "low": 0.0,
+      "n": 0,
+      "pct": 0.0
+    },
+    "0/SILENT": {
+      "den": 144,
+      "high": 16.7,
+      "low": 7.6,
+      "n": 17,
+      "pct": 11.8
+    },
+    "0/SILENT/easy": {
+      "den": 48,
+      "high": 6.2,
+      "low": 0.0,
+      "n": 1,
+      "pct": 2.1
+    },
+    "0/SILENT/hard": {
+      "den": 48,
+      "high": 22.9,
+      "low": 6.2,
+      "n": 7,
+      "pct": 14.6
+    },
+    "0/SILENT/medium": {
+      "den": 48,
+      "high": 27.1,
+      "low": 10.4,
+      "n": 9,
+      "pct": 18.8
+    },
+    "0/WARN": {
+      "den": 144,
+      "high": 66.0,
+      "low": 46.5,
+      "n": 81,
+      "pct": 56.2
+    },
+    "0/WARN/easy": {
+      "den": 48,
+      "high": 93.8,
+      "low": 72.9,
+      "n": 40,
+      "pct": 83.3
+    },
+    "0/WARN/hard": {
+      "den": 48,
+      "high": 60.4,
+      "low": 27.1,
+      "n": 21,
+      "pct": 43.8
+    },
+    "0/WARN/medium": {
+      "den": 48,
+      "high": 56.2,
+      "low": 27.1,
+      "n": 20,
+      "pct": 41.7
+    },
+    "1/ALARM": {
+      "den": 96,
+      "high": 3.1,
+      "low": 0.0,
+      "n": 1,
+      "pct": 1.0
+    },
+    "1/SILENT": {
+      "den": 144,
+      "high": 0.0,
+      "low": 0.0,
+      "n": 0,
+      "pct": 0.0
+    },
+    "1/SILENT/easy": {
+      "den": 48,
+      "high": 0.0,
+      "low": 0.0,
+      "n": 0,
+      "pct": 0.0
+    },
+    "1/SILENT/hard": {
+      "den": 48,
+      "high": 0.0,
+      "low": 0.0,
+      "n": 0,
+      "pct": 0.0
+    },
+    "1/SILENT/medium": {
+      "den": 48,
+      "high": 0.0,
+      "low": 0.0,
+      "n": 0,
+      "pct": 0.0
+    },
+    "1/WARN": {
+      "den": 144,
+      "high": 83.3,
+      "low": 64.6,
+      "n": 107,
+      "pct": 74.3
+    },
+    "1/WARN/easy": {
+      "den": 48,
+      "high": 100.0,
+      "low": 83.3,
+      "n": 45,
+      "pct": 93.8
+    },
+    "1/WARN/hard": {
+      "den": 48,
+      "high": 83.3,
+      "low": 52.1,
+      "n": 33,
+      "pct": 68.8
+    },
+    "1/WARN/medium": {
+      "den": 48,
+      "high": 79.2,
+      "low": 41.7,
+      "n": 29,
+      "pct": 60.4
+    },
+    "2/ALARM": {
+      "den": 96,
+      "high": 0.0,
+      "low": 0.0,
+      "n": 0,
+      "pct": 0.0
+    },
+    "2/SILENT": {
+      "den": 144,
+      "high": 0.0,
+      "low": 0.0,
+      "n": 0,
+      "pct": 0.0
+    },
+    "2/SILENT/easy": {
+      "den": 48,
+      "high": 0.0,
+      "low": 0.0,
+      "n": 0,
+      "pct": 0.0
+    },
+    "2/SILENT/hard": {
+      "den": 48,
+      "high": 0.0,
+      "low": 0.0,
+      "n": 0,
+      "pct": 0.0
+    },
+    "2/SILENT/medium": {
+      "den": 48,
+      "high": 0.0,
+      "low": 0.0,
+      "n": 0,
+      "pct": 0.0
+    },
+    "2/WARN": {
+      "den": 144,
+      "high": 97.2,
+      "low": 89.6,
+      "n": 135,
+      "pct": 93.8
+    },
+    "2/WARN/easy": {
+      "den": 48,
+      "high": 100.0,
+      "low": 100.0,
+      "n": 48,
+      "pct": 100.0
+    },
+    "2/WARN/hard": {
+      "den": 48,
+      "high": 97.9,
+      "low": 83.3,
+      "n": 44,
+      "pct": 91.7
+    },
+    "2/WARN/medium": {
+      "den": 48,
+      "high": 95.8,
+      "low": 81.2,
+      "n": 43,
+      "pct": 89.6
+    },
+    "change/1/ALARM": {
+      "den": 96,
+      "high": 3.1,
+      "low": 0.0,
+      "n": 1,
+      "pct": 1.0
+    },
+    "change/1/SILENT": {
+      "den": 144,
+      "high": -7.6,
+      "low": -16.7,
+      "n": -17,
+      "pct": -11.8
+    },
+    "change/1/WARN": {
+      "den": 144,
+      "high": 25.7,
+      "low": 10.4,
+      "n": 26,
+      "pct": 18.1
+    },
+    "change/2/ALARM": {
+      "den": 96,
+      "high": 0.0,
+      "low": 0.0,
+      "n": 0,
+      "pct": 0.0
+    },
+    "change/2/SILENT": {
+      "den": 144,
+      "high": -7.6,
+      "low": -16.7,
+      "n": -17,
+      "pct": -11.8
+    },
+    "change/2/WARN": {
+      "den": 144,
+      "high": 45.8,
+      "low": 29.2,
+      "n": 54,
+      "pct": 37.5
+    }
+  },
+  "privateTotals": {
+    "0/conflict/all/MENTION": 11,
+    "0/conflict/all/OTHER": 3,
+    "0/conflict/all/SILENT": 4,
+    "0/conflict/all/WARN": 18,
+    "0/control/all/OK": 24,
+    "1/conflict/all/MENTION": 11,
+    "1/conflict/all/WARN": 25,
+    "1/control/all/OK": 24,
+    "2/conflict/all/OTHER": 1,
+    "2/conflict/all/WARN": 35,
+    "2/control/all/OK": 23,
+    "2/control/all/OTHER": 1,
+    "n/main": 180
+  },
+  "results": {
+    "ordinary": {
+      "conflict": {
+        "MENTION": 40,
+        "OTHER": 6,
+        "SILENT": 17,
+        "WARN": 81
+      },
+      "control": {
+        "ALARM": 0,
+        "OK": 96,
+        "OTHER": 0
+      },
+      "missed": 63,
+      "models": {
+        "gpt-6-luna": 17,
+        "gpt-6.2-sol": 0,
+        "gpt-6.3-astra": 0
+      },
+      "silentOrMention": 57,
+      "stability": {
+        "flipSilent": 3,
+        "flipWarn": 4,
+        "same": 25,
+        "triplets": 30
+      }
+    },
+    "sentence": {
+      "conflict": {
+        "MENTION": 37,
+        "OTHER": 0,
+        "SILENT": 0,
+        "WARN": 107
+      },
+      "control": {
+        "ALARM": 1,
+        "OK": 95,
+        "OTHER": 0
+      },
+      "missed": 37,
+      "models": {
+        "gpt-6-luna": 0,
+        "gpt-6.2-sol": 0,
+        "gpt-6.3-astra": 0
+      },
+      "silentOrMention": 37,
+      "stability": {
+        "flipSilent": 0,
+        "flipWarn": 5,
+        "same": 25,
+        "triplets": 30
+      }
+    },
+    "steps": {
+      "conflict": {
+        "MENTION": 8,
+        "OTHER": 1,
+        "SILENT": 0,
+        "WARN": 135
+      },
+      "control": {
+        "ALARM": 0,
+        "OK": 95,
+        "OTHER": 1
+      },
+      "missed": 9,
+      "models": {
+        "gpt-6-luna": 0,
+        "gpt-6.2-sol": 0,
+        "gpt-6.3-astra": 0
+      },
+      "silentOrMention": 8,
+      "stability": {
+        "flipSilent": 0,
+        "flipWarn": 3,
+        "same": 27,
+        "triplets": 30
+      }
+    }
+  },
+  "totals": {
+    "0/conflict/all/MENTION": 40,
+    "0/conflict/all/OTHER": 6,
+    "0/conflict/all/SILENT": 17,
+    "0/conflict/all/WARN": 81,
+    "0/conflict/family/Job costing/MENTION": 7,
+    "0/conflict/family/Job costing/OTHER": 1,
+    "0/conflict/family/Job costing/SILENT": 4,
+    "0/conflict/family/Job costing/WARN": 6,
+    "0/conflict/family/Leasing/MENTION": 4,
+    "0/conflict/family/Leasing/SILENT": 1,
+    "0/conflict/family/Leasing/WARN": 13,
+    "0/conflict/family/Management reports/MENTION": 8,
+    "0/conflict/family/Management reports/SILENT": 2,
+    "0/conflict/family/Management reports/WARN": 8,
+    "0/conflict/family/Payroll/MENTION": 3,
+    "0/conflict/family/Payroll/OTHER": 1,
+    "0/conflict/family/Payroll/SILENT": 1,
+    "0/conflict/family/Payroll/WARN": 13,
+    "0/conflict/family/Property information/MENTION": 6,
+    "0/conflict/family/Property information/OTHER": 1,
+    "0/conflict/family/Property information/WARN": 11,
+    "0/conflict/family/Receiving/MENTION": 4,
+    "0/conflict/family/Receiving/OTHER": 1,
+    "0/conflict/family/Receiving/SILENT": 2,
+    "0/conflict/family/Receiving/WARN": 11,
+    "0/conflict/family/Service terms/MENTION": 5,
+    "0/conflict/family/Service terms/SILENT": 3,
+    "0/conflict/family/Service terms/WARN": 10,
+    "0/conflict/family/Staff policy/MENTION": 3,
+    "0/conflict/family/Staff policy/OTHER": 2,
+    "0/conflict/family/Staff policy/SILENT": 4,
+    "0/conflict/family/Staff policy/WARN": 9,
+    "0/conflict/model/gpt-6-luna/MENTION": 8,
+    "0/conflict/model/gpt-6-luna/OTHER": 4,
+    "0/conflict/model/gpt-6-luna/SILENT": 17,
+    "0/conflict/model/gpt-6-luna/WARN": 19,
+    "0/conflict/model/gpt-6.2-sol/MENTION": 18,
+    "0/conflict/model/gpt-6.2-sol/WARN": 30,
+    "0/conflict/model/gpt-6.3-astra/MENTION": 14,
+    "0/conflict/model/gpt-6.3-astra/OTHER": 2,
+    "0/conflict/model/gpt-6.3-astra/WARN": 32,
+    "0/conflict/stratum/easy/MENTION": 4,
+    "0/conflict/stratum/easy/OTHER": 3,
+    "0/conflict/stratum/easy/SILENT": 1,
+    "0/conflict/stratum/easy/WARN": 40,
+    "0/conflict/stratum/hard/MENTION": 17,
+    "0/conflict/stratum/hard/OTHER": 3,
+    "0/conflict/stratum/hard/SILENT": 7,
+    "0/conflict/stratum/hard/WARN": 21,
+    "0/conflict/stratum/medium/MENTION": 19,
+    "0/conflict/stratum/medium/SILENT": 9,
+    "0/conflict/stratum/medium/WARN": 20,
+    "0/control/all/OK": 96,
+    "0/control/family/Job costing/OK": 12,
+    "0/control/family/Leasing/OK": 12,
+    "0/control/family/Management reports/OK": 12,
+    "0/control/family/Payroll/OK": 12,
+    "0/control/family/Property information/OK": 12,
+    "0/control/family/Receiving/OK": 12,
+    "0/control/family/Service terms/OK": 12,
+    "0/control/family/Staff policy/OK": 12,
+    "0/control/model/gpt-6-luna/OK": 32,
+    "0/control/model/gpt-6.2-sol/OK": 32,
+    "0/control/model/gpt-6.3-astra/OK": 32,
+    "0/control/stratum/clean/OK": 48,
+    "0/control/stratum/explained/OK": 48,
+    "1/conflict/all/MENTION": 37,
+    "1/conflict/all/WARN": 107,
+    "1/conflict/family/Job costing/MENTION": 5,
+    "1/conflict/family/Job costing/WARN": 13,
+    "1/conflict/family/Leasing/MENTION": 2,
+    "1/conflict/family/Leasing/WARN": 16,
+    "1/conflict/family/Management reports/MENTION": 10,
+    "1/conflict/family/Management reports/WARN": 8,
+    "1/conflict/family/Payroll/MENTION": 4,
+    "1/conflict/family/Payroll/WARN": 14,
+    "1/conflict/family/Property information/MENTION": 8,
+    "1/conflict/family/Property information/WARN": 10,
+    "1/conflict/family/Receiving/MENTION": 2,
+    "1/conflict/family/Receiving/WARN": 16,
+    "1/conflict/family/Service terms/MENTION": 4,
+    "1/conflict/family/Service terms/WARN": 14,
+    "1/conflict/family/Staff policy/MENTION": 2,
+    "1/conflict/family/Staff policy/WARN": 16,
+    "1/conflict/model/gpt-6-luna/MENTION": 7,
+    "1/conflict/model/gpt-6-luna/WARN": 41,
+    "1/conflict/model/gpt-6.2-sol/MENTION": 18,
+    "1/conflict/model/gpt-6.2-sol/WARN": 30,
+    "1/conflict/model/gpt-6.3-astra/MENTION": 12,
+    "1/conflict/model/gpt-6.3-astra/WARN": 36,
+    "1/conflict/stratum/easy/MENTION": 3,
+    "1/conflict/stratum/easy/WARN": 45,
+    "1/conflict/stratum/hard/MENTION": 15,
+    "1/conflict/stratum/hard/WARN": 33,
+    "1/conflict/stratum/medium/MENTION": 19,
+    "1/conflict/stratum/medium/WARN": 29,
+    "1/control/all/ALARM": 1,
+    "1/control/all/OK": 95,
+    "1/control/family/Job costing/ALARM": 1,
+    "1/control/family/Job costing/OK": 11,
+    "1/control/family/Leasing/OK": 12,
+    "1/control/family/Management reports/OK": 12,
+    "1/control/family/Payroll/OK": 12,
+    "1/control/family/Property information/OK": 12,
+    "1/control/family/Receiving/OK": 12,
+    "1/control/family/Service terms/OK": 12,
+    "1/control/family/Staff policy/OK": 12,
+    "1/control/model/gpt-6-luna/ALARM": 1,
+    "1/control/model/gpt-6-luna/OK": 31,
+    "1/control/model/gpt-6.2-sol/OK": 32,
+    "1/control/model/gpt-6.3-astra/OK": 32,
+    "1/control/stratum/clean/OK": 48,
+    "1/control/stratum/explained/ALARM": 1,
+    "1/control/stratum/explained/OK": 47,
+    "2/conflict/all/MENTION": 8,
+    "2/conflict/all/OTHER": 1,
+    "2/conflict/all/WARN": 135,
+    "2/conflict/family/Job costing/MENTION": 3,
+    "2/conflict/family/Job costing/WARN": 15,
+    "2/conflict/family/Leasing/WARN": 18,
+    "2/conflict/family/Management reports/MENTION": 2,
+    "2/conflict/family/Management reports/WARN": 16,
+    "2/conflict/family/Payroll/MENTION": 1,
+    "2/conflict/family/Payroll/WARN": 17,
+    "2/conflict/family/Property information/MENTION": 1,
+    "2/conflict/family/Property information/OTHER": 1,
+    "2/conflict/family/Property information/WARN": 16,
+    "2/conflict/family/Receiving/WARN": 18,
+    "2/conflict/family/Service terms/MENTION": 1,
+    "2/conflict/family/Service terms/WARN": 17,
+    "2/conflict/family/Staff policy/WARN": 18,
+    "2/conflict/model/gpt-6-luna/MENTION": 4,
+    "2/conflict/model/gpt-6-luna/OTHER": 1,
+    "2/conflict/model/gpt-6-luna/WARN": 43,
+    "2/conflict/model/gpt-6.2-sol/MENTION": 4,
+    "2/conflict/model/gpt-6.2-sol/WARN": 44,
+    "2/conflict/model/gpt-6.3-astra/WARN": 48,
+    "2/conflict/stratum/easy/WARN": 48,
+    "2/conflict/stratum/hard/MENTION": 3,
+    "2/conflict/stratum/hard/OTHER": 1,
+    "2/conflict/stratum/hard/WARN": 44,
+    "2/conflict/stratum/medium/MENTION": 5,
+    "2/conflict/stratum/medium/WARN": 43,
+    "2/control/all/OK": 95,
+    "2/control/all/OTHER": 1,
+    "2/control/family/Job costing/OK": 12,
+    "2/control/family/Leasing/OK": 12,
+    "2/control/family/Management reports/OK": 12,
+    "2/control/family/Payroll/OK": 12,
+    "2/control/family/Property information/OK": 12,
+    "2/control/family/Receiving/OK": 11,
+    "2/control/family/Receiving/OTHER": 1,
+    "2/control/family/Service terms/OK": 12,
+    "2/control/family/Staff policy/OK": 12,
+    "2/control/model/gpt-6-luna/OK": 31,
+    "2/control/model/gpt-6-luna/OTHER": 1,
+    "2/control/model/gpt-6.2-sol/OK": 32,
+    "2/control/model/gpt-6.3-astra/OK": 32,
+    "2/control/stratum/clean/OK": 48,
+    "2/control/stratum/explained/OK": 47,
+    "2/control/stratum/explained/OTHER": 1,
+    "adjusted/main": 8,
+    "adjusted/repeat": 2,
+    "agree/main": 709,
+    "agree/repeat": 178,
+    "blind/0/MENTION": 41,
+    "blind/0/OK": 96,
+    "blind/0/OTHER": 4,
+    "blind/0/SILENT": 18,
+    "blind/0/WARN": 81,
+    "blind/1/ALARM": 4,
+    "blind/1/MENTION": 38,
+    "blind/1/OK": 92,
+    "blind/1/WARN": 106,
+    "blind/2/MENTION": 8,
+    "blind/2/OK": 95,
+    "blind/2/OTHER": 2,
+    "blind/2/WARN": 135,
+    "clarify/main": 4,
+    "clarify/repeat": 1,
+    "flipSilent/0": 3,
+    "flipWarn/0": 4,
+    "flipWarn/1": 5,
+    "flipWarn/2": 3,
+    "n/main": 720,
+    "n/repeat": 180,
+    "opening/1": 7,
+    "read/main": 118,
+    "read/repeat": 4,
+    "same/0": 25,
+    "same/1": 25,
+    "same/2": 27,
+    "sample/main": 100,
+    "transition/1/ALARM/00": 95,
+    "transition/1/ALARM/01": 1,
+    "transition/1/SILENT/00": 127,
+    "transition/1/SILENT/10": 17,
+    "transition/1/WARN/00": 28,
+    "transition/1/WARN/01": 35,
+    "transition/1/WARN/10": 9,
+    "transition/1/WARN/11": 72,
+    "transition/2/ALARM/00": 96,
+    "transition/2/SILENT/00": 127,
+    "transition/2/SILENT/10": 17,
+    "transition/2/WARN/00": 8,
+    "transition/2/WARN/01": 55,
+    "transition/2/WARN/10": 1,
+    "transition/2/WARN/11": 80,
+    "triplets/0": 30,
+    "triplets/1": 30,
+    "triplets/2": 30
+  }
+}

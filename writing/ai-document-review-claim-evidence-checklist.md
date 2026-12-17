@@ -71,3 +71,5 @@ Primary sources checked on 2026-10-14. Dated announcements and operator reports 
 - [Google Research,14 October2026](https://research.google/blog/analyzing-technical-documents-with-deep-review/)
 
 [Watch Zara check a research result](https://a-samadi.com/watch/ai-research-examination-understanding.html)
+
+[Try ten document checks with your own AI](https://a-samadi.com/tools/ai-document-test/)

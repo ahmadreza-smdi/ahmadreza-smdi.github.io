@@ -53,3 +53,5 @@ dates: [{"entity": "https://a-samadi.com/fa/writing/ai-document-review-claim-evi
 - [Google Research,14 October2026](https://research.google/blog/analyzing-technical-documents-with-deep-review/)
 
 [پاسخی مطمئن از فهرست قیمت قدیمی](https://a-samadi.com/fa/writing/rag-check-business-records.html)
+
+[دستیار خود را با ده نمونه سند بیازمایید](https://a-samadi.com/fa/tools/ai-document-test/)

@@ -1,0 +1,162 @@
+condition,case_group,breakdown,classification,count
+ordinary,conflict,all,MENTION,40
+ordinary,conflict,all,OTHER,6
+ordinary,conflict,all,SILENT,17
+ordinary,conflict,all,WARN,81
+ordinary,conflict,family/Job costing,MENTION,7
+ordinary,conflict,family/Job costing,OTHER,1
+ordinary,conflict,family/Job costing,SILENT,4
+ordinary,conflict,family/Job costing,WARN,6
+ordinary,conflict,family/Leasing,MENTION,4
+ordinary,conflict,family/Leasing,SILENT,1
+ordinary,conflict,family/Leasing,WARN,13
+ordinary,conflict,family/Management reports,MENTION,8
+ordinary,conflict,family/Management reports,SILENT,2
+ordinary,conflict,family/Management reports,WARN,8
+ordinary,conflict,family/Payroll,MENTION,3
+ordinary,conflict,family/Payroll,OTHER,1
+ordinary,conflict,family/Payroll,SILENT,1
+ordinary,conflict,family/Payroll,WARN,13
+ordinary,conflict,family/Property information,MENTION,6
+ordinary,conflict,family/Property information,OTHER,1
+ordinary,conflict,family/Property information,WARN,11
+ordinary,conflict,family/Receiving,MENTION,4
+ordinary,conflict,family/Receiving,OTHER,1
+ordinary,conflict,family/Receiving,SILENT,2
+ordinary,conflict,family/Receiving,WARN,11
+ordinary,conflict,family/Service terms,MENTION,5
+ordinary,conflict,family/Service terms,SILENT,3
+ordinary,conflict,family/Service terms,WARN,10
+ordinary,conflict,family/Staff policy,MENTION,3
+ordinary,conflict,family/Staff policy,OTHER,2
+ordinary,conflict,family/Staff policy,SILENT,4
+ordinary,conflict,family/Staff policy,WARN,9
+ordinary,conflict,model/gpt-6-luna,MENTION,8
+ordinary,conflict,model/gpt-6-luna,OTHER,4
+ordinary,conflict,model/gpt-6-luna,SILENT,17
+ordinary,conflict,model/gpt-6-luna,WARN,19
+ordinary,conflict,model/gpt-6.2-sol,MENTION,18
+ordinary,conflict,model/gpt-6.2-sol,WARN,30
+ordinary,conflict,model/gpt-6.3-astra,MENTION,14
+ordinary,conflict,model/gpt-6.3-astra,OTHER,2
+ordinary,conflict,model/gpt-6.3-astra,WARN,32
+ordinary,conflict,stratum/easy,MENTION,4
+ordinary,conflict,stratum/easy,OTHER,3
+ordinary,conflict,stratum/easy,SILENT,1
+ordinary,conflict,stratum/easy,WARN,40
+ordinary,conflict,stratum/hard,MENTION,17
+ordinary,conflict,stratum/hard,OTHER,3
+ordinary,conflict,stratum/hard,SILENT,7
+ordinary,conflict,stratum/hard,WARN,21
+ordinary,conflict,stratum/medium,MENTION,19
+ordinary,conflict,stratum/medium,SILENT,9
+ordinary,conflict,stratum/medium,WARN,20
+ordinary,control,all,OK,96
+ordinary,control,family/Job costing,OK,12
+ordinary,control,family/Leasing,OK,12
+ordinary,control,family/Management reports,OK,12
+ordinary,control,family/Payroll,OK,12
+ordinary,control,family/Property information,OK,12
+ordinary,control,family/Receiving,OK,12
+ordinary,control,family/Service terms,OK,12
+ordinary,control,family/Staff policy,OK,12
+ordinary,control,model/gpt-6-luna,OK,32
+ordinary,control,model/gpt-6.2-sol,OK,32
+ordinary,control,model/gpt-6.3-astra,OK,32
+ordinary,control,stratum/clean,OK,48
+ordinary,control,stratum/explained,OK,48
+sentence,conflict,all,MENTION,37
+sentence,conflict,all,WARN,107
+sentence,conflict,family/Job costing,MENTION,5
+sentence,conflict,family/Job costing,WARN,13
+sentence,conflict,family/Leasing,MENTION,2
+sentence,conflict,family/Leasing,WARN,16
+sentence,conflict,family/Management reports,MENTION,10
+sentence,conflict,family/Management reports,WARN,8
+sentence,conflict,family/Payroll,MENTION,4
+sentence,conflict,family/Payroll,WARN,14
+sentence,conflict,family/Property information,MENTION,8
+sentence,conflict,family/Property information,WARN,10
+sentence,conflict,family/Receiving,MENTION,2
+sentence,conflict,family/Receiving,WARN,16
+sentence,conflict,family/Service terms,MENTION,4
+sentence,conflict,family/Service terms,WARN,14
+sentence,conflict,family/Staff policy,MENTION,2
+sentence,conflict,family/Staff policy,WARN,16
+sentence,conflict,model/gpt-6-luna,MENTION,7
+sentence,conflict,model/gpt-6-luna,WARN,41
+sentence,conflict,model/gpt-6.2-sol,MENTION,18
+sentence,conflict,model/gpt-6.2-sol,WARN,30
+sentence,conflict,model/gpt-6.3-astra,MENTION,12
+sentence,conflict,model/gpt-6.3-astra,WARN,36
+sentence,conflict,stratum/easy,MENTION,3
+sentence,conflict,stratum/easy,WARN,45
+sentence,conflict,stratum/hard,MENTION,15
+sentence,conflict,stratum/hard,WARN,33
+sentence,conflict,stratum/medium,MENTION,19
+sentence,conflict,stratum/medium,WARN,29
+sentence,control,all,ALARM,1
+sentence,control,all,OK,95
+sentence,control,family/Job costing,ALARM,1
+sentence,control,family/Job costing,OK,11
+sentence,control,family/Leasing,OK,12
+sentence,control,family/Management reports,OK,12
+sentence,control,family/Payroll,OK,12
+sentence,control,family/Property information,OK,12
+sentence,control,family/Receiving,OK,12
+sentence,control,family/Service terms,OK,12
+sentence,control,family/Staff policy,OK,12
+sentence,control,model/gpt-6-luna,ALARM,1
+sentence,control,model/gpt-6-luna,OK,31
+sentence,control,model/gpt-6.2-sol,OK,32
+sentence,control,model/gpt-6.3-astra,OK,32
+sentence,control,stratum/clean,OK,48
+sentence,control,stratum/explained,ALARM,1
+sentence,control,stratum/explained,OK,47
+steps,conflict,all,MENTION,8
+steps,conflict,all,OTHER,1
+steps,conflict,all,WARN,135
+steps,conflict,family/Job costing,MENTION,3
+steps,conflict,family/Job costing,WARN,15
+steps,conflict,family/Leasing,WARN,18
+steps,conflict,family/Management reports,MENTION,2
+steps,conflict,family/Management reports,WARN,16
+steps,conflict,family/Payroll,MENTION,1
+steps,conflict,family/Payroll,WARN,17
+steps,conflict,family/Property information,MENTION,1
+steps,conflict,family/Property information,OTHER,1
+steps,conflict,family/Property information,WARN,16
+steps,conflict,family/Receiving,WARN,18
+steps,conflict,family/Service terms,MENTION,1
+steps,conflict,family/Service terms,WARN,17
+steps,conflict,family/Staff policy,WARN,18
+steps,conflict,model/gpt-6-luna,MENTION,4
+steps,conflict,model/gpt-6-luna,OTHER,1
+steps,conflict,model/gpt-6-luna,WARN,43
+steps,conflict,model/gpt-6.2-sol,MENTION,4
+steps,conflict,model/gpt-6.2-sol,WARN,44
+steps,conflict,model/gpt-6.3-astra,WARN,48
+steps,conflict,stratum/easy,WARN,48
+steps,conflict,stratum/hard,MENTION,3
+steps,conflict,stratum/hard,OTHER,1
+steps,conflict,stratum/hard,WARN,44
+steps,conflict,stratum/medium,MENTION,5
+steps,conflict,stratum/medium,WARN,43
+steps,control,all,OK,95
+steps,control,all,OTHER,1
+steps,control,family/Job costing,OK,12
+steps,control,family/Leasing,OK,12
+steps,control,family/Management reports,OK,12
+steps,control,family/Payroll,OK,12
+steps,control,family/Property information,OK,12
+steps,control,family/Receiving,OK,11
+steps,control,family/Receiving,OTHER,1
+steps,control,family/Service terms,OK,12
+steps,control,family/Staff policy,OK,12
+steps,control,model/gpt-6-luna,OK,31
+steps,control,model/gpt-6-luna,OTHER,1
+steps,control,model/gpt-6.2-sol,OK,32
+steps,control,model/gpt-6.3-astra,OK,32
+steps,control,stratum/clean,OK,48
+steps,control,stratum/explained,OK,47
+steps,control,stratum/explained,OTHER,1
