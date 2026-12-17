@@ -14,6 +14,8 @@ dates: [{"entity": "https://a-samadi.com/fa/writing/#page", "dateModified": "202
 
 [فهرست نوشته‌ها به انگلیسی](https://a-samadi.com/writing/)
 
+[مقایسه دو فایل با هوش مصنوعی](https://a-samadi.com/fa/writing/compare-two-documents/) · [آزمون ده سند کاری](https://a-samadi.com/fa/tools/ai-document-test/) · [پژوهش اختلاف سندها](https://a-samadi.com/fa/studies/ai-document-conflicts/)
+
 ## [عامل‌های بیشتر؛ همان صف](https://a-samadi.com/fa/writing/agent-workflow-shared-bottlenecks.html)
 
 در کتابخانهٔ ارسال خیالی، اضافه‌کردن دستیار صف را کوتاه نمی‌کند؛ هر کار مستقل منتظر همان کلید است. این مثال می‌پرسد کجا هماهنگی لازم است و کجا کارها می‌توانند مستقل پیش بروند.

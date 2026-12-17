@@ -104,6 +104,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 - [What a Building Energy Audit Checks Before You Buy](https://a-samadi.com/writing/building-energy-audit-decisions.html): Follow a fictional building manager from a high energy bill to an audit of equipment and operating patterns before she decides what to replace.
 - [More AI agents can expose a shared bottleneck](https://a-samadi.com/writing/agent-workflow-shared-bottlenecks.html): In a fictional dispatch library, every helper needs the same key. Follow the queue to see which tasks an extra agent can take on and which still have to wait.
 - [How to test an AI document tool before you buy](https://a-samadi.com/writing/buying-ai-document-tools/): Run a supplier demonstration with conflicting invoices and legitimate exceptions. See who can stop a payment, correct a record and approve the next step.
+- [ChatGPT prompt to compare two documents for differences](https://a-samadi.com/writing/compare-two-documents/): A ChatGPT prompt to compare two documents, a worked invoice example and a check for differences the answer may miss.
 
 ## Topics
 
@@ -118,7 +119,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 - [Rent burden across 386 US metros | 2024 ACS thresholds](https://a-samadi.com/studies/rent-burden/): In 386 US metros, what share of renter households spend at least 30% or 50% of income on rent? See how the 2024 ACS denominator and exclusions affect the results.
 - [Property studies explorer](https://a-samadi.com/studies/explorer.html): Search US metro rent-burden estimates and illustrative ownership budgets. Keep data years, assumptions and geography limits visible.
 - [Business AI in Europe · 2026](https://a-samadi.com/studies/business-ai-adoption/): Compare AI use at European firms by size and industry in 2026. See where cost and privacy concerns changed among firms that considered AI but did not use it.
-- [When do AI assistants flag conflicting documents?](https://a-samadi.com/studies/ai-document-conflicts/): Three models answered 80 fictional business requests. A three-step instruction raised clear warnings from 81 to 135 in 144 replies to conflicting documents.
+- [When do AI assistants flag conflicting documents?](https://a-samadi.com/studies/ai-document-conflicts/): Three models read short, conflicting documents. Clear warnings rose from 81 to 135 in 144 replies per condition when the prompt asked for a comparison.
 
 ## Films
 
@@ -293,7 +294,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Now (Persian)](https://a-samadi.com/fa/now.html) · [Markdown](https://a-samadi.com/fa/now.md)
 * [Press & media kit (Persian)](https://a-samadi.com/fa/press.html) · [Markdown](https://a-samadi.com/fa/press.md)
 * [Writing topics (Persian)](https://a-samadi.com/fa/speaking.html) · [Markdown](https://a-samadi.com/fa/speaking.md)
-* [A three-step check raised clear warnings from 81 to 135 in 144 replies (Persian)](https://a-samadi.com/fa/studies/ai-document-conflicts/) · [Markdown](https://a-samadi.com/fa/studies/ai-document-conflicts/index.md)
+* [In our test, a short prompt raised clear warnings from 56% to 94% (Persian)](https://a-samadi.com/fa/studies/ai-document-conflicts/) · [Markdown](https://a-samadi.com/fa/studies/ai-document-conflicts/index.md)
 * [AI use rose from 19.9% to 32.5% in a year among EU firms with 10+ people (Persian)](https://a-samadi.com/fa/studies/business-ai-adoption/) · [Markdown](https://a-samadi.com/fa/studies/business-ai-adoption/index.md)
 * [Rent vs owning: what do the cash-budget scenarios show? (Persian)](https://a-samadi.com/fa/studies/rent-own-2026/) · [Markdown](https://a-samadi.com/fa/studies/rent-own-2026/index.md)
 * [Does your AI speak up? (Persian)](https://a-samadi.com/fa/tools/ai-document-test/) · [Markdown](https://a-samadi.com/fa/tools/ai-document-test/index.md)
@@ -334,6 +335,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [The AI demo passed. The real work did not. (Persian)](https://a-samadi.com/fa/writing/business-ai-evaluation-cases.html) · [Markdown](https://a-samadi.com/fa/writing/business-ai-evaluation-cases.md)
 * [The sale happened. The cash is still on its way. (Persian)](https://a-samadi.com/fa/writing/cash-conversion-cycle-clocks.html) · [Markdown](https://a-samadi.com/fa/writing/cash-conversion-cycle-clocks.md)
 * [How does ChatGPT's Intelligent UI work? (Persian)](https://a-samadi.com/fa/writing/chatgpt-intelligent-ui-explained.html) · [Markdown](https://a-samadi.com/fa/writing/chatgpt-intelligent-ui-explained.md)
+* [ChatGPT prompt to compare two documents for differences (Persian)](https://a-samadi.com/fa/writing/compare-two-documents/) · [Markdown](https://a-samadi.com/fa/writing/compare-two-documents/index.md)
 * [The button moved. The AI did not notice. (Persian)](https://a-samadi.com/fa/writing/computer-agent-check-result.html) · [Markdown](https://a-samadi.com/fa/writing/computer-agent-check-result.md)
 * [Connected AI apps: access, scope and approval (Persian)](https://a-samadi.com/fa/writing/connected-ai-apps.html) · [Markdown](https://a-samadi.com/fa/writing/connected-ai-apps.md)
 * [The money has a project name (Persian)](https://a-samadi.com/fa/writing/dubai-project-escrow-controls.html) · [Markdown](https://a-samadi.com/fa/writing/dubai-project-escrow-controls.md)
@@ -388,7 +390,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Now · Markdown](https://a-samadi.com/now.md)
 * [Press & media kit · Markdown](https://a-samadi.com/press.md)
 * [Writing topics · Markdown](https://a-samadi.com/speaking.md)
-* [A three-step check raised clear warnings from 81 to 135 in 144 replies · Markdown](https://a-samadi.com/studies/ai-document-conflicts/index.md)
+* [In our test, a short prompt raised clear warnings from 56% to 94% · Markdown](https://a-samadi.com/studies/ai-document-conflicts/index.md)
 * [AI use rose from 19.9% to 32.5% in a year among EU firms with 10+ people · Markdown](https://a-samadi.com/studies/business-ai-adoption/index.md)
 * [Start with the place.Keep the evidence in view. · Markdown](https://a-samadi.com/studies/explorer.md)
 * [Property Decision Data · Markdown](https://a-samadi.com/studies/index.md)
@@ -461,6 +463,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [How to test an AI document tool before you buy · Markdown](https://a-samadi.com/writing/buying-ai-document-tools/index.md)
 * [The sale happened. The cash is still on its way. · Markdown](https://a-samadi.com/writing/cash-conversion-cycle-clocks.md)
 * [How does ChatGPT's Intelligent UI work? · Markdown](https://a-samadi.com/writing/chatgpt-intelligent-ui-explained.md)
+* [ChatGPT prompt to compare two documents for differences · Markdown](https://a-samadi.com/writing/compare-two-documents/index.md)
 * [The button moved. The AI did not notice. · Markdown](https://a-samadi.com/writing/computer-agent-check-result.md)
 * [Connected AI apps: access, scope and approval · Markdown](https://a-samadi.com/writing/connected-ai-apps.md)
 * [The money has a project name · Markdown](https://a-samadi.com/writing/dubai-project-escrow-controls.md)

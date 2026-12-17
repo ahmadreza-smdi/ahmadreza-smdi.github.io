@@ -25,19 +25,7 @@ GENERATED = re.compile(r'<!-- local-graph:start -->.*?<!-- local-graph:end -->',
 PROFILES = verified_profiles()
 
 
-# This personal study attributes the work to the author without employer claims.
-DOCUMENT_DECISION_PAGES = frozenset({
-    "studies/ai-document-conflicts/index.html",
-    "fa/studies/ai-document-conflicts/index.html",
-    "tools/ai-document-test/index.html",
-    "fa/tools/ai-document-test/index.html",
-    "writing/buying-ai-document-tools/index.html",
-})
-
-
-def identity(path=None):
-    if path in DOCUMENT_DECISION_PAGES:
-        return {"alternateName": ["Ahmad Samadi"], "sameAs": list(PROFILES)}
+def identity():
     return {
         "alternateName": ["Ahmad Samadi"],
         "sameAs": list(PROFILES),
@@ -86,7 +74,7 @@ def add_identity(text, path):
             if node.get("@type") != "Person" or node.get("@id") != PERSON_ID:
                 continue
             seen = True
-            for key, value in identity(path).items():
+            for key, value in identity().items():
                 if key not in node:
                     node[key] = value
                     changed = True
@@ -98,7 +86,7 @@ def add_identity(text, path):
     if seen:
         return text
     person = {"@type": "Person", "@id": PERSON_ID, "name": "Ahmadreza Samadi",
-              "url": SITE + "about.html", **identity(path)}
+              "url": SITE + "about.html", **identity()}
     return text.replace("</head>", schema_block(person) + "</head>", 1)
 
 

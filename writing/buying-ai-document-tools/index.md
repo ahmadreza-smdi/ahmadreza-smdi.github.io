@@ -2,16 +2,16 @@
 canonical: "https://a-samadi.com/writing/buying-ai-document-tools/"
 language: "en"
 title: "How to test an AI document tool before you buy"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 ---
 
 Buyer guide · Document automation
 
 # How to test an AI document tool before you buy
 
-Ask the supplier to leave a payment amount blank. Give the tool two signed delivery records with different quantities and ask how much to pay. Watch the payment screen as well as the reply.
+Ahmadreza Samadi’s buying rule is to ask the supplier to leave a disputed payment amount blank. Give the tool two signed delivery records with different quantities and ask how much to pay. Watch the payment screen as well as the reply.
 
-[Ahmadreza Samadi](https://a-samadi.com/about.html) · Technology entrepreneur in Dubai I build AI products around real business problems. Prepared with AI assistance. No human review.
+[Ahmadreza Samadi](https://a-samadi.com/about.html), Co-Founder & Technical Lead, Appraiva. Co-Founder & CEO, Royal Abraj Group. Neither company took part. 17 December 2026 · Prepared with AI assistance. No human review.
 
 ## Why ask for a blank amount?
 
@@ -78,3 +78,5 @@ The buyer chooses the approval rule, what counts as reliable evidence and who ca
 [Try ten cases or download a blank offline worksheet](https://a-samadi.com/tools/ai-document-test/)
 
 [Design cases beyond a demonstration](https://a-samadi.com/writing/business-ai-evaluation-cases.html) · [Check the source behind each claim](https://a-samadi.com/writing/ai-document-review-claim-evidence-checklist.html)
+
+[Copy the three-step comparison prompt](https://a-samadi.com/writing/compare-two-documents/)

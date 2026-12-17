@@ -48,6 +48,7 @@ PRIVATE_COMPARISONS = {
     for prefix in ('', 'fa/')
     for folder, script in (
         ('studies/business-ai-adoption', 'compare.js'),
+        ('writing/compare-two-documents', '../../studies/ai-document-conflicts/copy.js'),
         ('tools/ai-document-test', '../../studies/ai-document-conflicts/test.js'),
     )
 }

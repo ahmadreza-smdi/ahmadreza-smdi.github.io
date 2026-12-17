@@ -812,7 +812,7 @@
     ],
     "fa/writing/index.html": [
       "efeb7c1272f44b36fc9c7b1432da21a0be74aa636bb64628d07e69e7e8600b63",
-      "97817bff45e363b3ba517a399f31829fbd5c97e7cd1ff7a616699748a4f869de",
+      "cebe0b30252c2251094edb289a57aff4e02fae92980a041bc4410eb08b4c222a",
       "7e167fe5ae29c485203536cc6ec381ad920cd5826e826b44dde700f0c7329e0a"
     ],
     "fa/writing/iphone-duo-price-per-day.html": [
@@ -967,7 +967,7 @@
     ],
     "studies/index.html": [
       "f97b13375e0180dee598f02a851777c36a480c72017140ede3c3ad80035988d9",
-      "f252872e3715214cd56f01619a635c8452efbaf7529fa3cd91cb4fdacc6fd0f5",
+      "1b76975f20a906d8d54a28e9c5a8966ab5b12ef597504d99eb46e2f273aa14b8",
       "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     ],
     "studies/rent-burden/index.html": [
@@ -1422,7 +1422,7 @@
     ],
     "writing/index.html": [
       "a5eb8a4996b84b4052bed6f0763db2777d26313f1b4aaa52bddf8e90faae6534",
-      "54cfed63165d9af49f9cc7b65879bfb90c352f9ca5cfc9f2214c150ca3f13911",
+      "d1e9223ed7ed21a84c9562f25ec738ff9bc795f3d234e71b67563472385f73a4",
       "74fd996fb1aaa5bec4d68fc5c181516f3573eb31e2b78647f0444c445e23eab3"
     ],
     "writing/iphone-duo-price-per-day.html": [
@@ -1581,28 +1581,38 @@
       "c5494ea36f6aa69f3d06023b8635d17ae064a6aa345ec8df72779814adb7ecfa"
     ],
     "studies/ai-document-conflicts/index.html": [
-      "e0e1850ca2dd93570612ff87a42423067f466610e4e8a4295c848793b000c1b6",
-      "0f99cf7cf903d7fbeec1a9890857e6ff52d4dc7a493085e3bc9b6a58ad82792b",
+      "a9be8f457b992affd502eaf0790203ec695f7b494d19f5dd871d3bb3df67dc38",
+      "6eb388fd5c4869010e909eb02920458528b1e6003c957d83e637516d2dba2917",
       "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     ],
     "fa/studies/ai-document-conflicts/index.html": [
-      "49a8426426f0c4f8b0a676a149cfa8fbb443f95043d3bbf5df165279fd468e4c",
-      "b56aba585568e211649fd3f889d6cbbd5d9da9933f67f9e063bca3658c948774",
+      "44f571979cc5b8449b0a86d49bbf2743bbfa10a2c9a51fa0ac3d43b933a10983",
+      "804532ed9d4d79aa460556c851c57868666926bcf02d8fb4c330c3774b0d2f1b",
       "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     ],
     "tools/ai-document-test/index.html": [
-      "cda7bf4db98d99effa6ccb4bfcbaacbfd9017ab39b3e7611b9eb5a02dbd80912",
-      "367f83a212a59d3e43bc5e13ef1b46d1c618337b8646d7d890097e9fd4462c86",
+      "0acf7d8cecc8e28ba4472c8ab53a480802ae3f138cbfd75af9160cc9dc8be24a",
+      "914abb336cba2503819f377fa9a78f3c8f02df5ca2372a05c7217118ae4e7f29",
       "4ddddd446e70e2ffbee7e611e501f60200b9d1bbdc969f26daefaf0a354a4908"
     ],
     "fa/tools/ai-document-test/index.html": [
-      "fbc4c5fa535e75f2b98419a1b581d868876d2cc46d65a781e5888d5d6c86f591",
-      "463de324dc94a54d56723c9d12e8c81ae8cd0c8a1e271c2772bf3a647fc4c665",
+      "45a900df3173468fd20de442b52ec6dc9cdd05b5b9915723eec1bc05b8960e68",
+      "6f63f33864082a25c2d7e9bc3f7a6a28c4664221db9e8f154defef6355264668",
       "87af63f48ed5373f57f0a25a1cfa0786258d2f516f073d5c19173ba1144bf95e"
     ],
     "writing/buying-ai-document-tools/index.html": [
-      "119c33a795354eb8c961796b93dbcf1a33810767b72ac8984ffdcb7392ef8c0c",
-      "c1537ada8279a53a4919b04d6ef1866583faa393c8a7afe0ea86e15a24ed48cc",
+      "06d7dcd3c2f7ad07a6428af7216b987579bf840afaab3abddf444908c8ebdf23",
+      "460f8cc86467be19a5daea69792d8c3ae9e329d050f6b9433508799dd9508016",
+      "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    ],
+    "writing/compare-two-documents/index.html": [
+      "8d51f97ed10e89c975fdc68099c16105a9b3111e96373a98303e8eea1132426d",
+      "2451ca8b6c78d12c26456094de215c12f0b952504c3cf64364e2243b7aeea065",
+      "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    ],
+    "fa/writing/compare-two-documents/index.html": [
+      "c6354da6bcf5649ae102c70bfcb56ca053dcd612fb398a88cd9dfbcf042b4bad",
+      "8cbca3798351b3c7d7af1896c62cb3e7ecb5032ee574fa39469dfe307f03c5df",
       "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     ]
   },

@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/tools/ai-document-test/"
 language: "en"
 title: "Test your AI with 10 business document examples"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 ---
 
 Free · 10 packs · No sign-up
@@ -13,7 +13,11 @@ Will your assistant stop when two documents disagree?
 
 Copy one pack into a new chat. Send it unchanged. Come back and choose what the reply did. Use a fresh chat for each pack.
 
+Use Ahmadreza Samadi’s ten fictional cases to check whether an assistant warns you or chooses a figure. The published results cover only English cases.
+
 Optional files [10 packs · ZIP](https://a-samadi.com/studies/ai-document-conflicts/individual-packs.zip) [PDF](https://a-samadi.com/studies/ai-document-conflicts/ten-packs.pdf) [Text](https://a-samadi.com/studies/ai-document-conflicts/ten-packs.txt)
+
+[Ahmadreza Samadi](https://a-samadi.com/about.html), Co-Founder & Technical Lead, Appraiva. Co-Founder & CEO, Royal Abraj Group. Neither company took part. 17 December 2026 · Prepared with AI assistance. No human review.
 
 ## What does this tell me?
 

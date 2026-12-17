@@ -25,10 +25,9 @@ def equal(actual, expected, what):
     if actual != expected:
         raise ValueError(what)
 
-def check_person(person, path=None):
-    from answer_resources import author_description
+def check_person(person):
     equal(person.get('@id'),PERSON,'wrong Person ID')
-    equal(person.get('disambiguatingDescription'),author_description(path),'wrong Person disambiguation')
+    equal(person.get('disambiguatingDescription'),DESCRIPTION,'wrong Person disambiguation')
     image=person.get('image',{})
     for key,value in {'@type':'ImageObject','@id':'https://a-samadi.com/#portrait','url':PORTRAIT,
                       'contentUrl':PORTRAIT,'name':'Ahmadreza Samadi','caption':'Ahmadreza Samadi in a dark suit'}.items():
@@ -78,7 +77,7 @@ def main():
         for b in doc.blocks():
             for n in nodes(json.loads(b)):
                 if n.get('@type')=='Person' and (n.get('name')=='Ahmadreza Samadi' or n.get('@id')==PERSON):
-                    check_person(n, p)
+                    check_person(n)
         if p in expectations:
             root=next(iter(doc.tags('body')),doc.root)
             try:

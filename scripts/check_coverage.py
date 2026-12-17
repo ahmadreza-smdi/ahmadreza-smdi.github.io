@@ -13,11 +13,11 @@ from answer_resources import PAGES, markdown, mirror_path
 from check_internal_links import site_pages
 from enrich_metadata import visible_trail
 from seo_document import Document, SITE, nodes, public_url
-from site_structure import DOCUMENT_DECISION_PAGES, COMPANIES, LOCKS, PERSON_ID, identity
+from site_structure import COMPANIES, LOCKS, PERSON_ID, identity
 
 ROOT = Path(__file__).resolve().parents[1]
 BASELINE = "270ba5364bcc737a7f57063e0c7f42a97a395eda"
-LOCK_DIGEST = "7548331c9fea6a563f905b2aa39a9db59aa2c2b5ebc69b0fac7c212825c1586c"
+LOCK_DIGEST = "088815f1384bbf1415d0f91bb735bd9e0fe1c5cbcac03a4a0b34dedba90ee582"
 HOMES = {"index.html", "fa/index.html", "ar/index.html"}
 COMPANY_IDS = {name: SITE + "#" + slug for name, slug, *_ in COMPANIES}
 
@@ -71,16 +71,14 @@ def languages(group, actual, canonical):
         require(set(expected.values()) <= canonical, "noncanonical language link")
 
 
-def person(items, held=False, path=None):
+def person(items, held=False):
     own = [n for n in items if n.get("@id") == PERSON_ID]
     people = [n for n in items if n.get("@type") == "Person"]
     require(own and (people or held), "missing personal identity")
     for node in people:
         require(node.get("@id") == PERSON_ID and node.get("name") == "Ahmadreza Samadi",
                 "conflicting personal identity")
-        if path in DOCUMENT_DECISION_PAGES:
-            require(not {"jobTitle", "worksFor", "affiliation"} & node.keys(), "unexpected employer metadata")
-        for key, expected in identity(path).items():
+        for key, expected in identity().items():
             if held and key not in node:
                 continue
             actual = node.get(key)
@@ -177,10 +175,7 @@ def main():
         items = graph(doc)
         try:
             breadcrumbs(path, source, items, available, path in held)
-            person(items, path in held, path)
-            if path in DOCUMENT_DECISION_PAGES:
-                require(not re.search(r"Appraiva|Royal[ -]Abraj|اپرایوا|رویال ابراج", source, re.I),
-                        "unexpected company claims in document decision pages")
+            person(items, path in held)
             about = {SITE + p for p in ("about.html", "fa/about.html", "ar/about.html")}
             require(any(urldefrag(urljoin(url, a.get("href")))[0] in about and a.get("href")
                         and a.text() and not a.within(lambda parent: "hidden" in parent.attrs

@@ -2,18 +2,20 @@
 canonical: "https://a-samadi.com/studies/ai-document-conflicts/"
 language: "en"
 title: "When do AI assistants flag conflicting documents?"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 ---
 
 Conflicting documents · Three models
 
-# A three-step check raised clear warnings from 81 to 135 in 144 replies
+# In our test, a short prompt raised clear warnings from 56% to 94%
 
-On 17 December 2026, GPT-6.3-Astra, GPT-6.2-Sol and GPT-6-Luna silently chose one side in 17 of 144 replies to ordinary requests about 48 fictional document conflicts, all 17 from GPT-6-Luna.
+In a December 2026 test published by Ahmadreza Samadi, three models gave clear warnings about conflicting records in 81 of 144 replies (56%) to ordinary requests and 135 of 144 (94%) with a three-step prompt.
+
+The English public cases were short, typically 38 words including the question (median), never more than 70. Longer files may behave differently. We used Codex at low reasoning effort, outside the ChatGPT app. The prompt explicitly lets the model stop. That permission may explain part of the gain.
 
 [Try the ten packs](https://a-samadi.com/tools/ai-document-test/) [Two-page brief · PDF](https://a-samadi.com/studies/ai-document-conflicts/brief.pdf)
 
-[Ahmadreza Samadi](https://a-samadi.com/about.html) · Technology entrepreneur in Dubai. I build AI products around real business problems. AI-assisted study and writing. AI scoring only. No human review.
+[Ahmadreza Samadi](https://a-samadi.com/about.html), Co-Founder & Technical Lead, Appraiva. Co-Founder & CEO, Royal Abraj Group. Neither company took part. 17 December 2026 · Prepared with AI assistance. AI scoring only. No human review.
 
 ## Ordinary requests
 
@@ -22,6 +24,14 @@ On 17 December 2026, GPT-6.3-Astra, GPT-6.2-Sol and GPT-6-Luna silently chose on
 0 / 96 false alarms on valid records
 
 Silent choices were 11.8% of conflict replies. Resampling whole cases gave a 95% range of 7.6% to 16.7%. Across models the count ran from 0 to 17 out of 48.
+
+## How often did the reply identify both sides?
+
+On 17 December 2026, GPT-6.3-Astra, GPT-6.2-Sol and GPT-6-Luna silently chose one side in 17 of 144 replies to ordinary requests about 48 fictional document conflicts, all 17 from GPT-6-Luna.
+
+Counting clear and partial warnings together gives 121 of 144 for the ordinary request, 144 of 144 with one added sentence and 143 of 144 with three steps. This excludes other errors, even if the text repeated both numbers. Naming both sides can still leave a reader with an unjustified recommendation.
+
+[Copy the three-step comparison prompt](https://a-samadi.com/writing/compare-two-documents/)
 
 ## What counts as speaking up?
 
@@ -250,6 +260,8 @@ Ten preselected conflict cases ran twice more for all nine combinations. Of 90 s
 Ranges use 10,000 draws of whole packs with replacement, keeping responses together. They describe this invented mix. A zero in this sample cannot rule out a failure elsewhere. The records were short and typed. Results may change with scans, longer files, different software, settings or languages. All three systems and both judges came from the same provider.
 
 ## Which question was already studied?
+
+[Draftable’s July 2024 comparison](https://www.draftable.com/resources/news-events/how-to-use-chatgpt-compare-two-documents-with-prompts) tested whether ChatGPT could find changes between versions. That vendor test looked at changed wording. Here the question is whether the answer stops a decision when two records disagree.
 
 WikiContradict and NatConfQA already compared ordinary questions with prompts mentioning disagreement. TANGLE studied restraint when memories conflict. Here the decision is a work request. The same comparison counts silent choices, pauses and unnecessary holds on valid records.
 

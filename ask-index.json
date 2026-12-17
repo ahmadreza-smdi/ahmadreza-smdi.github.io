@@ -3396,7 +3396,7 @@
       "url": "https://a-samadi.com/fa/studies/ai-document-conflicts/",
       "language": "fa",
       "title": "هوش مصنوعی چه وقت اختلاف سندها را گزارش می‌دهد؟",
-      "description": "سه مدل به ۸۰ درخواست کاری ساختگی پاسخ دادند. دستور سه‌مرحله‌ای در ۱۴۴ پاسخ به سندهای متناقض، تعداد هشدارهای روشن را از ۸۱ به ۱۳۵ رساند.",
+      "description": "سه مدل سندهای کوتاه و ناسازگار را خواندند. در هر حالت ۱۴۴ پاسخ داشتیم. با درخواست مقایسه، شمار هشدارهای روشن از ۸۱ به ۱۳۵ رسید.",
       "markdown": "https://a-samadi.com/fa/studies/ai-document-conflicts/index.md"
     },
     {
@@ -3678,6 +3678,13 @@
       "title": "رابط هوشمند ChatGPT چطور پاسخ را به ابزار تعاملی بدل می‌کند؟",
       "description": "رابط هوشمند ChatGPT می‌تواند نمودار و دکمه را داخل پاسخ نمایش دهد. با تغییر یک ورودی، نتیجه را ببینید و بررسی کنید کدام فرض‌ها ثابت مانده‌اند.",
       "markdown": "https://a-samadi.com/fa/writing/chatgpt-intelligent-ui-explained.md"
+    },
+    {
+      "url": "https://a-samadi.com/fa/writing/compare-two-documents/",
+      "language": "fa",
+      "title": "مقایسه دو فایل با هوش مصنوعی و چت جی پی تی",
+      "description": "روش مقایسه دو فایل با هوش مصنوعی، متن آماده برای چت جی پی تی و نمونهٔ محاسبهٔ مبلغ یک سفارش بر اساس پیش‌فاکتور و رسید.",
+      "markdown": "https://a-samadi.com/fa/writing/compare-two-documents/index.md"
     },
     {
       "url": "https://a-samadi.com/fa/writing/computer-agent-check-result.html",
@@ -4061,7 +4068,7 @@
       "url": "https://a-samadi.com/studies/ai-document-conflicts/",
       "language": "en",
       "title": "When do AI assistants flag conflicting documents?",
-      "description": "Three models answered 80 fictional business requests. A three-step instruction raised clear warnings from 81 to 135 in 144 replies to conflicting documents.",
+      "description": "Three models read short, conflicting documents. Clear warnings rose from 81 to 135 in 144 replies per condition when the prompt asked for a comparison.",
       "markdown": "https://a-samadi.com/studies/ai-document-conflicts/index.md"
     },
     {
@@ -4567,6 +4574,13 @@
       "title": "How ChatGPT’s intelligent UI turns answers into tools",
       "description": "An interactive ChatGPT answer can let you change an input and inspect a chart. See which assumptions to check before acting on the result.",
       "markdown": "https://a-samadi.com/writing/chatgpt-intelligent-ui-explained.md"
+    },
+    {
+      "url": "https://a-samadi.com/writing/compare-two-documents/",
+      "language": "en",
+      "title": "ChatGPT prompt to compare two documents for differences",
+      "description": "A ChatGPT prompt to compare two documents, a worked invoice example and a check for differences the answer may miss.",
+      "markdown": "https://a-samadi.com/writing/compare-two-documents/index.md"
     },
     {
       "url": "https://a-samadi.com/writing/computer-agent-check-result.html",

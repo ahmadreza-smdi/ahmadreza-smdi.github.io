@@ -36,7 +36,7 @@
   "article": {
     "max_bytes": 475136,
     "max_task_ms": 300,
-    "code_sha256": "cd8ae4e935f22d843e17782bdc180bb68518e72f95f56bd39fee9d98cda7f972",
+    "code_sha256": "a84fdf2838f2f3d878fedc167a052cba6e01886b693a166d6b96292387480c03",
     "samples": {
       "writing/why-phone-stops-charging-at-80.html": {
         "html_sha256": "f0c82c5507d55e8b3f427e15608d0ef4d631de982b2abdee0da4017fc32d7f73",
@@ -69,7 +69,27 @@
         ]
       },
       "writing/buying-ai-document-tools/index.html": {
-        "html_sha256": "e7773d2e4597cea4b93773a006d38b484bfd86bc3869bfd908c81a284ad0bbff",
+        "html_sha256": "a928fe8e4aab9970b7320d4a0d4f7bfe28d4804820c6b2b1a2ce7317176c4de9",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fa/writing/compare-two-documents/index.html": {
+        "html_sha256": "d7d27b1b5d57c277b259948ee4e5f7d30f1c787b0b6e263891ad96679ebfd853",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "writing/compare-two-documents/index.html": {
+        "html_sha256": "5449344f967948e05d4959c69a5bcb11f92e70e761e4bb905595d39ebc2179e7",
         "longest_task_ms": [
           0,
           0,
@@ -83,7 +103,7 @@
   "calculator": {
     "max_bytes": 278528,
     "max_task_ms": 300,
-    "code_sha256": "860ab015cda388d4ca1a7594c648c45bf14b57c87487267a91c8042602ca52b4",
+    "code_sha256": "9e1b073c70b7f50203b9f9fb262c9c3a0dc46dd444c8e66c93bc4749811fb8f6",
     "samples": {
       "tools/dubai-purchase-cost.html": {
         "html_sha256": "19f4850bd360bb626380993def2ad4115c3ccd6767a3407d3c28361aa34299d5",
@@ -96,7 +116,7 @@
         ]
       },
       "fa/tools/ai-document-test/index.html": {
-        "html_sha256": "ba3c22800752684a198b9dd2c8edf2e1637f213b094052af426ef2b869098238",
+        "html_sha256": "2d2608d295bb2752a18f00717507f878253dc7b3f5ff27efab2a71a1c289d53c",
         "longest_task_ms": [
           0,
           0,
@@ -106,7 +126,7 @@
         ]
       },
       "tools/ai-document-test/index.html": {
-        "html_sha256": "25063dcccee768217b45b63472ee7b5fec7359cc0cab26cc5a78d955a99b2cce",
+        "html_sha256": "fc06d10a2cf1f91e29ff9bb621173414187158a558468d613b43b3a177e73d1c",
         "longest_task_ms": [
           0,
           0,
@@ -354,7 +374,7 @@
     "code_sha256": "45049a2371ae20d21926e46907fb1e820fca0755e11d9ef19c6cf16eac2208f3",
     "samples": {
       "studies/index.html": {
-        "html_sha256": "9bd3792859168be25d58c3aa66e4fca8e860892867e7b74c13f3dd1551e0b4cc",
+        "html_sha256": "f591c4363358264d3df8d465afb1ca00b28487dffb84340579cbafaf686a9f9e",
         "longest_task_ms": [
           0,
           0,
@@ -411,7 +431,7 @@
         ]
       },
       "fa/studies/ai-document-conflicts/index.html": {
-        "html_sha256": "f3af123cb4294027499591c64ff7936826e923468b0506300b48bd6e4f5f10c2",
+        "html_sha256": "5eefe6d68e26cf07c7312bb07a98a0fd245d3c2c82c662537ab1c515af1dab63",
         "longest_task_ms": [
           0,
           0,
@@ -421,7 +441,7 @@
         ]
       },
       "studies/ai-document-conflicts/index.html": {
-        "html_sha256": "b1eb7727564cf765d0906f073c0ac8ff3923e2be4f6fdc59bc7881958f661f54",
+        "html_sha256": "8d5dd357c0b1cc12248771d97f8e13cc93b2f054e6ea9a5b8ead24c10bc79ae1",
         "longest_task_ms": [
           0,
           0,
@@ -506,7 +526,17 @@
     "code_sha256": "b71a1ffddc7045a9db4dbd47b524c72d88d8fe31bf19f90dab9f1e3d2cec0990",
     "samples": {
       "fa/writing/index.html": {
-        "html_sha256": "81d6b3bb2b1851dbd3d27315bf421a2635d6e2add543b5bb0b68c43113475491",
+        "html_sha256": "ed31ff3caa5b254cf31e228d2400b52d08d671ea200a8d594986449ab5997bcd",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "writing/index.html": {
+        "html_sha256": "56789b3ffe5f8dcddfde75de2f1a7d64605d3b7410c9d7e4a1d0ab8eaf0eb290",
         "longest_task_ms": [
           0,
           0,

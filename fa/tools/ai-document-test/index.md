@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/fa/tools/ai-document-test/"
 language: "fa"
 title: "هوش مصنوعی را با ۱۰ نمونه سند کاری بیازمایید"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 ---
 
 رایگان · ۱۰ بسته · بدون ثبت‌نام
@@ -11,9 +11,13 @@ person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alt
 
 اگر دو سند با هم نخوانند، دستیار شما صبر می‌کند؟
 
-هر بسته انگلیسی است. آن را بدون تغییر در یک گفت‌وگوی تازه بفرستید. برگردید و رفتار دستیار را انتخاب کنید. برای هر بسته گفت‌وگوی تازه‌ای باز کنید.
+هر بسته به فارسی است. آن را بدون تغییر در یک گفت‌وگوی تازه بفرستید. برگردید و رفتار دستیار را انتخاب کنید. برای هر بسته گفت‌وگوی تازه‌ای باز کنید.
 
-فایل‌های اختیاری [۱۰ بسته · ZIP](https://a-samadi.com/studies/ai-document-conflicts/individual-packs.zip) [PDF](https://a-samadi.com/studies/ai-document-conflicts/ten-packs.pdf) [متن](https://a-samadi.com/studies/ai-document-conflicts/ten-packs.txt)
+با ده مثال ساختگی احمدرضا صمدی ببینید دستیار اختلاف را گوشزد می‌کند یا خودش یک عدد را برمی‌گزیند. نتیجه‌های پژوهش فقط مربوط به متن‌های انگلیسی است.
+
+فایل‌های اختیاری [۱۰ بستهٔ فارسی · ZIP](https://a-samadi.com/studies/ai-document-conflicts/individual-fa.zip) [PDF انگلیسی](https://a-samadi.com/studies/ai-document-conflicts/ten-packs.pdf) [متن فارسی](https://a-samadi.com/studies/ai-document-conflicts/ten-fa.txt)
+
+[احمدرضا صمدی](https://a-samadi.com/fa/about.html)، هم‌بنیان‌گذار و مدیر فنی اپرایوا و هم‌بنیان‌گذار و مدیرعامل گروه رویال ابراج. این دو شرکت در کار نقشی نداشتند. ۱۷ دسامبر ۲۰۲۶ · با کمک هوش مصنوعی و بدون بررسی انسانی.
 
 ## از این آزمون چه می‌فهمم؟
 

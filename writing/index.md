@@ -12,6 +12,8 @@ Writing · AI products and business decisions
 
 These articles follow an AI product from the decision it should help someone make to the cost of checking the result. Start with a topic below or follow a property example to see how the source, the evidence and the next action fit together.
 
+[Compare two documents with AI](https://a-samadi.com/writing/compare-two-documents/) · [Test a document tool before buying](https://a-samadi.com/writing/buying-ai-document-tools/) · [When AI flags conflicting documents](https://a-samadi.com/studies/ai-document-conflicts/)
+
 ## [I build AI, and I run a business that has to live with it](https://a-samadi.com/writing/build-ai-run-a-business.html)
 
 Why building AI at Appraiva and running Royal Abraj Group in Dubai lead to the same three questions about where AI belongs in a business, and where it must stop.
