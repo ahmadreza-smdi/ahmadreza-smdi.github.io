@@ -1,16 +1,16 @@
 ---
 canonical: "https://a-samadi.com/writing/start-with-the-decision.html"
 language: "en"
-title: "How to pick the decision an AI product should support"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi"}
-dates: [{"entity": "https://a-samadi.com/writing/start-with-the-decision.html#article", "datePublished": "2026-09-13T13:36:07+03:30", "dateModified": "2026-12-15T02:39:58+03:30"}, {"entity": "https://a-samadi.com/writing/start-with-the-decision.html", "dateModified": "2026-12-15T02:39:58+03:30"}]
+title: "How to start using AI in a small business"
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+dates: [{"entity": "https://a-samadi.com/writing/start-with-the-decision.html#article", "datePublished": "2026-09-13T13:36:07+03:30", "dateModified": "2026-12-17T14:38:20+03:30"}, {"entity": "https://a-samadi.com/writing/start-with-the-decision.html", "dateModified": "2026-12-17T14:38:20+03:30"}]
 ---
 
 Essay · Start with the decision
 
-# Start with the decision, then build the AI
+# How to start using AI in a small business
 
-Start with the decision someone needs to make. Name the person responsible, the evidence they need and the action they can take. Before choosing a model, write down what would count as an acceptable result. Test the whole sequence against that rule. [[Source 1]](https://developers.google.com/machine-learning/guides/rules-of-ml) [[Source 2]](https://www.nist.gov/itl/ai-risk-management-framework)
+To start using AI in a small business, pick one recurring decision you can check with records you already have. Time the work today, test a draft alongside the current process and let the person who owns the decision accept or reject it. [[Source 1]](https://developers.google.com/machine-learning/guides/rules-of-ml) [[Source 2]](https://www.nist.gov/itl/ai-risk-management-framework)
 
 ## Key points
 
@@ -48,7 +48,7 @@ Generated text alone is not completion
 
 By [Ahmadreza Samadi](https://a-samadi.com/about.html) · 13 September 2026
 
-Updated 15 December 2026
+Updated 17 December 2026
 
 ## What belongs in a decision brief?
 
@@ -88,9 +88,13 @@ For the hypothetical property shortlist in this essay, write the brief as: “A 
 
 These references inform the evaluation and interaction principles. The workflow above is an editorial synthesis, not an endorsed standard or a reported company outcome.
 
-When I assess an AI product idea, I start with a business question: what decision is difficult today, and what would make it easier?
+## Which job should come first?
 
-That question provides a practical starting point for both product strategy and engineering. It identifies who needs the result, what information matters, and what the system must do beyond producing an answer.
+A fictional shop can draft order updates or issue refunds. Start with drafts. A clerk can compare dates before sending, while reversing a payment may need outside help. If a template already solves the problem, time that first.
+
+Ahmadreza Samadi’s rule for a first business AI trial is to agree on the decision, evidence and stopping condition before choosing a model.
+
+Suppose 20 manual updates take 80 minutes. The assistant produces 16 usable drafts. Checking all 20 takes 40 minutes and rewriting four takes 24 more. That saves 16 minutes before setup. If setup took 160 minutes, it would take ten comparable batches to recover that time. Reject the trial if even one unsupported date reaches a customer. [NIST’s playbook](https://airc.nist.gov/airmf-resources/playbook/) can help frame the risks.
 
 ## Which decision should this AI product help someone make?
 
@@ -102,13 +106,13 @@ The distinction matters because a useful research tool may need to show supporti
 
 Once the decision is clear, ask what evidence a person would need to make it responsibly. In this example, that might include imagery, its capture date, relevant property attributes, and the limits of what can be inferred.
 
-Then ask whether the necessary data is available, sufficiently current, and appropriate for the use case. These questions belong early in product development because the answers can change what the product should promise.
+Check that these records are current and approved for this use.
 
 ## What action follows the answer?
 
 An output becomes useful when it fits the next step. Does the customer shortlist an opportunity, request additional information, or send a case for human review?
 
-That action shapes the interface and the architecture. It determines which information must be retained, which integrations matter, and where a person needs to be able to question or correct the system.
+Let the reviewer question and correct the evidence before acting.
 
 ## How would I evaluate the whole workflow?
 
@@ -127,10 +131,6 @@ For this hypothetical tool, I would evaluate several questions together:
 A model metric can inform those questions, but it cannot answer all of them. Product evaluation also needs to examine the experience of the person using the result.
 
 ## What is the smallest useful commitment?
-
-I would rather define an initial product around one decision we can support well than make a broad promise that is difficult to evaluate. A focused scope gives the team a clearer way to learn from customers and decide what to build next.
-
-My approach is to connect the customer’s decision, the supporting evidence, the product workflow, and the engineering effort. That connection is where technical capability becomes a business proposition.
 
 ## Put the method to work
 
@@ -155,3 +155,7 @@ The examples and proposed methods are editorial teaching work. They are not comp
 Prefer a copy you can edit in a text editor? [Download the decision-first text kit (in English)](https://a-samadi.com/assets/downloads/decision-first-ai-text-kit.zip) for a blank template, a separate fictional example and reading notes. Extract the ZIP and save a private working copy. This is another format for the existing planning aid; no experiment was run.
 
 [More agents. The same queue.](https://a-samadi.com/writing/agent-workflow-shared-bottlenecks.html)
+
+Updated with AI assistance.
+
+[Compare documents](https://a-samadi.com/writing/compare-two-documents/) · [When to stop](https://a-samadi.com/writing/when-not-to-use-ai/) · [Agent permissions](https://a-samadi.com/writing/ai-agent-safety-boundaries.html) · [Cost per task](https://a-samadi.com/writing/ai-cost-per-verified-result.html) · [About Ahmadreza Samadi](https://a-samadi.com/about.html)

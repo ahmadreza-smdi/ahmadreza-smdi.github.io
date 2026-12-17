@@ -139,6 +139,8 @@ def _render(data, hub, language):
         for code in ("en", "fa", "ar") if code != language)
 
     destinations = {key: resource(data, key, language) for key in hub["ordered_resources"]}
+    for key, label in copy.get("link_labels", {}).items():
+        destinations[key]["title"] = label
     names = {copy["case_study"]["resource"]: copy["case_study"]["label"],
              copy["film"]["resource"]: copy["film"]["label"],
              copy["apply"]["resource"]: copy["apply"]["label"]}
@@ -198,6 +200,9 @@ def _render(data, hub, language):
 
     case = copy["case_study"]
     context = "\n".join(f'<p>{escape(paragraph)}</p>' for paragraph in copy["context"])
+    if "method" in copy:
+        href, label = copy["method"]
+        context += f'<p><a href="{escape(href, quote=True)}">{escape(label)}</a></p>'
     questions = "\n".join(f'<li>{escape(question)}</li>' for question in copy["questions"])
     cards = []
     numerals = "0123456789" if language == "en" else ("۰۱۲۳۴۵۶۷۸۹" if language == "fa" else "٠١٢٣٤٥٦٧٨٩")
@@ -270,11 +275,11 @@ def _render(data, hub, language):
 <meta property="og:description" content="{escape(copy["description"], quote=True)}">
 <meta property="og:url" content="{canonical}"><meta property="og:locale" content="{LOCALES[language]}">
 {other_locales}
-<meta property="og:image" content="{IMAGE}"><meta property="og:image:alt" content="{escape(labels["image_alt"], quote=True)}">
+<meta property="og:image" content="{copy.get('image', IMAGE)}"><meta property="og:image:alt" content="{escape(copy.get("image_alt", labels["image_alt"]), quote=True)}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{escape(copy["title"], quote=True)}">
 <meta name="twitter:description" content="{escape(copy["description"], quote=True)}">
-<meta name="twitter:image" content="{IMAGE}"><meta name="twitter:image:alt" content="{escape(labels["image_alt"], quote=True)}">
+<meta name="twitter:image" content="{copy.get('image', IMAGE)}"><meta name="twitter:image:alt" content="{escape(copy.get("image_alt", labels["image_alt"]), quote=True)}">
 <script type="application/ld+json">{json.dumps(schema, ensure_ascii=False, indent=2)}</script>
 <script src="/js/site-analytics.js?v=20261009-analytics1" defer></script>
 </head>

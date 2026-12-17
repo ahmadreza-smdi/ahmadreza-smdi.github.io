@@ -73,6 +73,15 @@ for lang in ('fa', 'ar'):
     # Social metadata copied from the English page is rebuilt in this page's language.
     for key in ('og:site_name', 'og:locale:alternate', 'og:locale', 'og:image:alt', 'twitter:title', 'twitter:description', 'twitter:image:alt'):
         page = re.sub(r'<meta\s+(?:property|name)="' + re.escape(key) + r'"\s+content="[^"]*"\s*/?>\n?', '', page)
+    if "planning" in data:
+        item = data["planning"]
+        page = page.replace("decision-guide-rtl.css?v=1", "decision-guide-rtl.css?v=2")
+        page = re.sub(r'(<h1 id="tool-title">).*?</h1>', lambda m: m[1] + item["heading"] + '</h1>', page)
+        page = re.sub(r'(<p class="guide-lead">).*?</p>', lambda m: m[1] + item["lead"] + '</p>', page)
+        page = re.sub(r'<section class="guide-outro" aria-labelledby="offline-card-heading">.*?</section>',
+                      lambda m: item["worked_example"] + item["offline"], page, flags=re.S)
+        page = re.sub(r'(<meta (?:property|name)="(?:og|twitter):image" content=")[^"]*',
+                      lambda m: m[1] + item["image"], page)
     page, _ = enrich(destination, page)
     outputs = {destination: enrich_follow(page), ROOT / f'js/decision-guide-{lang}.js': js}
     for path, rendered in outputs.items():

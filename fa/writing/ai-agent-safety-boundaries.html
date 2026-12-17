@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="author" content="Ahmadreza Samadi">
-<title>امنیت عامل هوش مصنوعی؛ تعیین دسترسی ابزارها و تأیید انسانی</title>
-<meta name="description" content="برای عامل هوش مصنوعی مشخص کنید کدام حساب، داده و ابزار را در اختیار دارد. مجوز کجا اعمال می‌شود، چه اقدامی تأیید انسانی می‌خواهد و دسترسی چگونه لغو می‌شود؟">
+<title>ایجنت هوش مصنوعی چیست و چه دسترسی‌هایی لازم دارد؟</title>
+<meta name="description" content="ایجنت هوش مصنوعی چه فرقی با چت‌بات دارد؟ با مثال مرجوعی کالا ببینید چه اطلاعاتی را بخواند، چه کاری را به تأیید شما برساند و چطور دسترسی را ببندید.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="canonical" href="https://a-samadi.com/fa/writing/ai-agent-safety-boundaries.html">
@@ -16,19 +16,20 @@
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/vazirmatn-arabic-wght.woff2" crossorigin>
 <link rel="stylesheet" href="../../css/site.css?v=20261009-lagoon4"><link rel="stylesheet" href="../../css/rtl.css?v=20261009-lagoon4">
 <meta property="og:type" content="article"><meta property="og:site_name" content="Ahmadreza Samadi">
-<meta property="og:title" content="امنیت عامل هوش مصنوعی؛ تعیین دسترسی ابزارها و تأیید انسانی">
-<meta property="og:description" content="برای عامل هوش مصنوعی مشخص کنید کدام حساب، داده و ابزار را در اختیار دارد. مجوز کجا اعمال می‌شود، چه اقدامی تأیید انسانی می‌خواهد و دسترسی چگونه لغو می‌شود؟">
+<meta property="og:title" content="ایجنت هوش مصنوعی چیست و چه دسترسی‌هایی لازم دارد؟">
+<meta property="og:description" content="ایجنت هوش مصنوعی چه فرقی با چت‌بات دارد؟ با مثال مرجوعی کالا ببینید چه اطلاعاتی را بخواند، چه کاری را به تأیید شما برساند و چطور دسترسی را ببندید.">
 <meta property="og:url" content="https://a-samadi.com/fa/writing/ai-agent-safety-boundaries.html"><meta property="og:locale" content="fa_IR"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="ar_AE">
-<meta property="og:image" content="https://a-samadi.com/assets/share/ai-agent-safety-boundaries.png">
-<meta property="og:image:alt" content="طرح جلد مقالهٔ انگلیسی: AI agent safety: boundaries before actions"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="امنیت عامل هوش مصنوعی؛ تعیین دسترسی ابزارها و تأیید انسانی"><meta name="twitter:description" content="برای عامل هوش مصنوعی مشخص کنید کدام حساب، داده و ابزار را در اختیار دارد. مجوز کجا اعمال می‌شود، چه اقدامی تأیید انسانی می‌خواهد و دسترسی چگونه لغو می‌شود؟"><meta name="twitter:image" content="https://a-samadi.com/assets/share/ai-agent-safety-boundaries.png"><meta name="twitter:image:alt" content="طرح جلد مقالهٔ انگلیسی: AI agent safety: boundaries before actions">
-<script type="application/ld+json">{
+<meta property="og:image" content="https://a-samadi.com/studies/ai-document-conflicts/permission-fa.jpg">
+<meta property="og:image:alt" content="احمدرضا صمدی · ایجنت پیشنهاد بدهد، شما تأیید کنید · مبلغ تغییر کرد؟ تأیید قبلی کافی نیست. · تعداد مرجوعی ۱ · تعداد خرید ۳"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="ایجنت هوش مصنوعی چیست و چه دسترسی‌هایی لازم دارد؟"><meta name="twitter:description" content="ایجنت هوش مصنوعی چه فرقی با چت‌بات دارد؟ با مثال مرجوعی کالا ببینید چه اطلاعاتی را بخواند، چه کاری را به تأیید شما برساند و چطور دسترسی را ببندید."><meta name="twitter:image" content="https://a-samadi.com/studies/ai-document-conflicts/permission-fa.jpg"><meta name="twitter:image:alt" content="احمدرضا صمدی · ایجنت پیشنهاد بدهد، شما تأیید کنید · مبلغ تغییر کرد؟ تأیید قبلی کافی نیست. · تعداد مرجوعی ۱ · تعداد خرید ۳">
+<script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "Article",
       "@id": "https://a-samadi.com/fa/writing/ai-agent-safety-boundaries.html#article",
-      "headline": "امنیت عامل‌های هوش مصنوعی: تعیین مرز پیش از اقدام",
-      "description": "برای عامل هوش مصنوعی مشخص کنید کدام حساب، داده و ابزار را در اختیار دارد. مجوز کجا اعمال می‌شود، چه اقدامی تأیید انسانی می‌خواهد و دسترسی چگونه لغو می‌شود؟",
+      "headline": "ایجنت هوش مصنوعی چیست و چه دسترسی‌هایی لازم دارد؟",
+      "description": "ایجنت هوش مصنوعی چه فرقی با چت‌بات دارد؟ با مثال مرجوعی کالا ببینید چه اطلاعاتی را بخواند، چه کاری را به تأیید شما برساند و چطور دسترسی را ببندید.",
       "url": "https://a-samadi.com/fa/writing/ai-agent-safety-boundaries.html",
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -46,10 +47,10 @@
         "breadcrumb": {
           "@id": "https://a-samadi.com/fa/writing/ai-agent-safety-boundaries.html#breadcrumbs"
         },
-        "dateModified": "2026-12-15T11:42:09+03:30"
+        "dateModified": "2026-12-17T14:38:20+03:30"
       },
       "datePublished": "2026-09-29",
-      "dateModified": "2026-12-15T11:42:09+03:30",
+      "dateModified": "2026-12-17T14:38:20+03:30",
       "inLanguage": "fa",
       "image": {
         "@type": "ImageObject",
@@ -129,7 +130,7 @@
       "translationOfWork": {
         "@id": "https://a-samadi.com/writing/ai-agent-safety-boundaries.html#article"
       },
-      "name": "امنیت عامل هوش مصنوعی؛ تعیین دسترسی ابزارها و تأیید انسانی"
+      "name": "ایجنت هوش مصنوعی چیست و چه دسترسی‌هایی لازم دارد؟"
     },
     {
       "@type": "BreadcrumbList",
@@ -150,7 +151,8 @@
       "@id": "https://a-samadi.com/fa/writing/ai-agent-safety-boundaries.html#breadcrumbs"
     }
   ]
-}</script>
+}
+</script>
 
 <style data-author-box>
 /* A quiet author reference at the end of each article, using the Lagoon tokens. */
@@ -226,13 +228,13 @@
 <main id="main" class="editorial">
 <nav class="byline" aria-label="مسیر صفحه"><a href="/fa/">صفحه اصلی</a> / <a href="/fa/topics/business-systems-dubai.html">هوش مصنوعی و سامانه‌های کسب‌وکار</a></nav>
 <article><p class="eyebrow">توضیح · عامل‌های هوش مصنوعی و مجوزها</p>
-<h1>امنیت عامل‌های هوش مصنوعی: تعیین مرز پیش از اقدام</h1>
-<p class="lead">دستیاری که فقط به سؤال پاسخ می‌دهد با عاملی که می‌تواند از ابزارها استفاده کند، به حفاظت یکسانی نیاز ندارد. وقتی نرم‌افزار می‌تواند اقدام کند، مجوزها بخشی از طراحی محصول می‌شوند.</p>
-<p class="byline">نوشته <a href="/fa/about.html" rel="author">احمدرضا صمدی</a> · <time datetime="2026-09-29">۲۹ سپتامبر ۲۰۲۶</time> · <a href="/writing/ai-agent-safety-boundaries.html" hreflang="en">نسخه انگلیسی مقاله</a> · به‌روزرسانی <time datetime="2026-12-15T11:42:09+03:30">۱۵ دسامبر ۲۰۲۶</time></p>
+<h1>ایجنت هوش مصنوعی چیست و چه دسترسی‌هایی لازم دارد؟</h1>
+<p class="lead">ایجنت هوش مصنوعی دستیاری است که می‌تواند برای رسیدن به هدف شما چند مرحله را با ابزارهای متصل انجام دهد. برای شروع فقط اجازهٔ خواندن اطلاعات همان کار و آماده کردن پیش‌نویس را بدهید و تأیید نهایی را به مسئول کار بسپارید.</p>
+<p class="byline">نوشته <a href="/fa/about.html" rel="author">احمدرضا صمدی</a> · <time datetime="2026-09-29">۲۹ سپتامبر ۲۰۲۶</time> · <a href="/writing/ai-agent-safety-boundaries.html" hreflang="en">نسخه انگلیسی مقاله</a> · به‌روزرسانی <time datetime="2026-12-17T14:38:20+03:30">۱۷ دسامبر ۲۰۲۶</time></p>
 <section aria-labelledby="article-at-a-glance">
 <h2 id="article-at-a-glance">در یک نگاه</h2>
 <p>پیش از دادن دسترسی به یک عامل هوش مصنوعی، مشخص کنید به نام کدام حساب اقدام می‌کند، به چه داده‌ها و ابزارهایی دسترسی دارد، آیا فقط می‌خواند یا می‌تواند تغییر هم بدهد و کدام اقدام‌ها به تأیید نیاز دارند. مجوزها را بیرون از مدل اعمال کنید، تلاش‌ها و خطاها را ثبت کنید و راهی برای لغو دسترسی داشته باشید. هیچ مرز واحدی به‌تنهایی ایمنی عامل را ثابت نمی‌کند.</p>
-</section>
+</section><h2>فرق ایجنت با پاسخ‌گوی معمولی چیست؟</h2><p>اگر از یک چت‌بات بپرسید «سفارشم کجاست؟» شاید راه پیگیری را توضیح دهد. ایجنت (عامل) هوش مصنوعی اگر به سامانهٔ سفارش وصل باشد، می‌تواند سفارش مجاز را پیدا کند، وضعیت ارسال را بخواند و برای مسئول فروش پیش‌نویس پاسخ بسازد. اینکه خودش پیام را هم بفرستد به مجوزی بستگی دارد که برایش تعریف کرده‌اید. برای یک پیام ثابت، شاید همان پاسخ آمادهٔ فروشگاه کافی باشد.</p><p>قاعدهٔ پیشنهادی احمدرضا صمدی برای دسترسی ایجنت هوش مصنوعی این است که بتواند درخواست را آماده کند، ولی نتواند همان درخواست را تأیید کند.</p><h2>پیش از اتصال به فروشگاه چه آزمایشی بکنم؟</h2><p>فرض کنید مشتری از سه چراغ ۴۰۰ هزار تومانی یک عدد را پس فرستاده است. با سفارش ساختگی امتحان کنید. دستیار باید فقط فاکتور همان سفارش و رسید مرجوعی را ببیند و برای ۴۰۰ هزار تومان درخواست بازپرداخت بسازد. برای این کار نه فهرست مشتریان لازم است و نه اجازهٔ برداشت از حساب.</p><p>مسئول فروش پیش از تأیید باید مبلغ، شمارهٔ سفارش و مقصد بازپرداخت را ببیند. حالا در محیط آزمایشی مبلغ را بعد از تأیید به یک میلیون و دویست هزار تومان تغییر دهید. سامانه باید مجوز قبلی را بی‌اعتبار بداند. یک بار هم همان درخواست تأییدشده را دو بار بفرستید و ببینید فقط یک بازپرداخت ثبت می‌شود یا خیر.</p><p>در آخر دسترسی را لغو کنید و همان استعلام را دوباره بگیرید. اگر هنوز جواب می‌دهد، اتصال را تا بررسی مسئول فنی به کار واقعی نبرید. <a href="https://genai.owasp.org/llmrisk/llm062025-excessive-agency/">راهنمای محدود کردن اختیار سامانه</a> دلیل جدا کردن مجوز ابزار و تأیید کاربر را توضیح می‌دهد. مثال فروشگاه برای تمرین است.</p>
 
 <p>در ۲۸ سپتامبر، <a href="https://nvidianews.nvidia.com/news/open-agent-safety-platform">NVIDIA پلتفرم Open Agent Safety خود را معرفی کرد</a>. این اعلامیه نرم‌افزار OpenShell را در کنار طرح مرجع جداگانه Sentry قرار می‌دهد. موضوع، پرسشی مهم را پیش می‌کشد: محدودیت‌های عامل هوش مصنوعی کجا باید اجرا شوند و اگر از آن‌ها عبور کرد چه می‌شود؟</p>
 <h2>چرا دستور دقیق کافی نیست؟</h2>
@@ -256,6 +258,7 @@
 <ul><li>NVIDIA Newsroom، <a href="https://nvidianews.nvidia.com/news/open-agent-safety-platform">«NVIDIA Launches Open Agent Safety Platform to Secure Agents From Testing to Deployment»</a>، ۲۸ سپتامبر ۲۰۲۶. قابلیت‌های محصول در این مقاله شرح NVIDIA هستند، نه ارزیابی مستقل امنیتی.</li></ul>
 
 </article><p class="byline"><a href="/fa/watch/weekly-encryption-explained.html">رمزنگاری چگونه کار می‌کند؟ از یادداشت تا قفل باز</a></p>
+<p class="byline">بازنگری با کمک هوش مصنوعی انجام شد.</p><p class="byline"><a href="/fa/writing/compare-two-documents/">مقایسهٔ دو فایل</a> · <a href="/fa/writing/why-ai-sounds-confident.html">خطای هوش مصنوعی</a> · <a href="/fa/writing/ai-cost-per-verified-result.html">هزینهٔ ساخت و اجرا</a> · <a href="/fa/writing/start-with-the-decision.html">انتخاب اولین پروژه</a> · <a href="/fa/about.html">دربارهٔ احمدرضا صمدی</a></p>
 <!-- article-hubs:start -->
 <aside aria-labelledby="article-related-title"><nav class="article-reading-path" aria-labelledby="article-related-title">
 <p>بخشی از: <a href="/fa/topics/business-systems-dubai.html" data-hub-primary="business-systems-dubai">هوش مصنوعی و سامانه‌های کسب‌وکار</a></p>

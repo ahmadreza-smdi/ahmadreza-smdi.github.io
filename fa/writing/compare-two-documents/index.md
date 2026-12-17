@@ -52,3 +52,5 @@ person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alt
 [راهنمای بارگذاری فایل](https://help.openai.com/en/articles/8555545-file-uploads-faq) امکانات مقایسه را توضیح می‌دهد. [آزمون سال ۲۰۲۴ شرکت درفتبل](https://www.draftable.com/resources/news-events/how-to-use-chatgpt-compare-two-documents-with-prompts) دربارهٔ تشخیص تغییرات متن بود. در [گزارش این پژوهش](https://a-samadi.com/fa/studies/ai-document-conflicts/) می‌توانید پاسخ‌های اصلی و شیوهٔ ارزیابی را بخوانید.
 
 برای شروع، [ده نمونهٔ فارسی را با دستیار خودتان امتحان کنید](https://a-samadi.com/fa/tools/ai-document-test/). ببینید کجا اختلاف مهمی را جا می‌اندازد و کجا بی‌دلیل از شما می‌خواهد دست نگه دارید.
+
+[خطای هوش مصنوعی](https://a-samadi.com/fa/writing/why-ai-sounds-confident.html) · [اختیار ایجنت](https://a-samadi.com/fa/writing/ai-agent-safety-boundaries.html) · [هزینهٔ ساخت و اجرا](https://a-samadi.com/fa/writing/ai-cost-per-verified-result.html) · [انتخاب اولین پروژه](https://a-samadi.com/fa/writing/start-with-the-decision.html) · [دربارهٔ احمدرضا صمدی](https://a-samadi.com/fa/about.html)

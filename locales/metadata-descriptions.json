@@ -30,8 +30,11 @@
   },
   "fa/tools/before-you-build-ai.html": {
     "previous": "ایده هوش مصنوعی را به یک تصمیم، برنامه شواهد و آزمایشی کوچک تبدیل کنید؛ راهنمای تعاملی رایگان احمدرضا صمدی.",
-    "description": "پیش از ساخت محصول هوش مصنوعی، تصمیم، شواهد لازم و مسئول بازبینی را مشخص کنید. با این راهنمای تعاملی یک آزمایش کوچک و معیار پذیرش نتیجه را بنویسید.",
-    "superseded_description": "ایدهٔ هوش مصنوعی را به یک تصمیم روشن، برنامهٔ شواهد و آزمایشی کوچک تبدیل کنید؛ راهنمای تعاملی احمدرضا صمدی با معیار پذیرش و بررسی انسانی."
+    "description": "با فرم فارسی برنامه‌ریزی پروژه هوش مصنوعی برای کسب و کار، مسئول تصمیم، مدرک لازم، روش فعلی و معیار پذیرش را بنویسید و برگهٔ آزمایش بگیرید.",
+    "superseded_description": "پیش از ساخت محصول هوش مصنوعی، تصمیم، شواهد لازم و مسئول بازبینی را مشخص کنید. با این راهنمای تعاملی یک آزمایش کوچک و معیار پذیرش نتیجه را بنویسید.",
+    "previous_title": "پیش از ساخت هوش مصنوعی | احمدرضا صمدی",
+    "superseded_title": "پیش از ساخت هوش مصنوعی | احمدرضا صمدی",
+    "title": "برنامه‌ریزی اولین پروژه هوش مصنوعی برای کسب و کار"
   },
   "ar/tools/before-you-build-ai.html": {
     "previous": "حوّل فكرة ذكاء اصطناعي إلى قرار وخطة أدلة وتجربة أولى صغيرة. دليل تفاعلي مجاني من أحمدرضا صمدي.",
@@ -472,11 +475,11 @@
   },
   "fa/topics/business-systems-dubai.html": {
     "previous": "مسیر مطالعه‌ای از کار احمدرضا صمدی در رویال ابراج تا فرایند مشتری، طراحی محصول بر پایه تصمیم، مجوز اپ‌های متصل و زمان‌بندی جریان نقدی.",
-    "description": "از پیگیری درخواست مشتری در دبی تا بررسی دسترسی دستیار هوش مصنوعی، هزینهٔ هر نتیجهٔ پذیرفته‌شده و زمان دریافت پول را با مثال دنبال کنید.",
+    "description": "راهنمای هوش مصنوعی برای مدیران کسب و کار در دبی با نمونهٔ سفارش دو زبانه، بررسی موجودی، تعیین دسترسی دستیار و محاسبهٔ هزینهٔ واقعی هر پاسخ.",
     "previous_title": "هوش مصنوعی و سیستم‌های کسب‌وکار: درس‌هایی از دبی | احمدرضا صمدی",
-    "title": "کاربرد هوش مصنوعی در کسب‌وکارهای دبی | احمدرضا صمدی",
-    "superseded_title": "هوش مصنوعی و سیستم‌های کسب‌وکار در دبی | احمدرضا صمدی",
-    "superseded_description": "مسیر مطالعه‌ای از کار احمدرضا صمدی در رویال ابراج تا فرایند مشتری، طراحی محصول بر پایه تصمیم، مجوز اپ‌های متصل و زمان‌بندی جریان نقدی."
+    "title": "کاربرد هوش مصنوعی برای مدیران کسب و کار در دبی",
+    "superseded_title": "کاربرد هوش مصنوعی در کسب‌وکارهای دبی | احمدرضا صمدی",
+    "superseded_description": "از پیگیری درخواست مشتری در دبی تا بررسی دسترسی دستیار هوش مصنوعی، هزینهٔ هر نتیجهٔ پذیرفته‌شده و زمان دریافت پول را با مثال دنبال کنید."
   },
   "fa/writing/agent-workflow-shared-bottlenecks.html": {
     "previous": "در کتابخانهٔ ارسال خیالی، اضافه‌کردن دستیار صف را کوتاه نمی‌کند؛ هر کار مستقل منتظر همان کلید است. این مثال می‌پرسد کجا هماهنگی لازم است و کجا کارها می‌توانند مستقل پیش بروند.",
@@ -518,11 +521,11 @@
   },
   "topics/business-systems-dubai.html": {
     "previous": "Follow a customer enquiry at Royal Abraj Group in Dubai, then explore how to assess an AI assistant’s access, review steps and cost per accepted result.",
-    "description": "Follow a customer enquiry in Dubai. Check what an AI agent may do, who approves the next step and how to calculate the cost of each accepted result.",
+    "description": "A guide to AI for business operations in Dubai. Follow a customer request across languages, verify stock, control permissions and compare the cost of review.",
     "previous_title": "AI and business systems: lessons from Dubai | Ahmadreza Samadi",
-    "title": "AI agent safety and business operations in Dubai",
-    "superseded_title": "Business AI and operations in Dubai | Ahmadreza Samadi",
-    "superseded_description": "Follow a customer enquiry at Royal Abraj Group in Dubai, then explore how to assess an AI assistant’s access, review steps and cost per accepted result."
+    "title": "AI for business operations in Dubai",
+    "superseded_title": "AI agent safety and business operations in Dubai",
+    "superseded_description": "Follow a customer enquiry in Dubai. Check what an AI agent may do, who approves the next step and how to calculate the cost of each accepted result."
   },
   "watch/agent-workflow-shared-bottlenecks.html": {
     "previous": "Watch the English film: In a fictional dispatch library, adding more helpers does not shorten the queue: every independent task waits for the same key. The illustration asks where work must be coordinated and where it can proceed independently.",
@@ -743,10 +746,11 @@
   },
   "fa/writing/ai-agent-safety-boundaries.html": {
     "previous": "وقتی دستیار هوش مصنوعی می‌تواند اقدام کند، چه مرزهایی لازم است؟ توضیح احمدرضا صمدی درباره مجوزها، NVIDIA OpenShell و طرح مرجع Sentry.",
-    "description": "برای عامل هوش مصنوعی مشخص کنید کدام حساب، داده و ابزار را در اختیار دارد. مجوز کجا اعمال می‌شود، چه اقدامی تأیید انسانی می‌خواهد و دسترسی چگونه لغو می‌شود؟",
+    "description": "ایجنت هوش مصنوعی چه فرقی با چت‌بات دارد؟ با مثال مرجوعی کالا ببینید چه اطلاعاتی را بخواند، چه کاری را به تأیید شما برساند و چطور دسترسی را ببندید.",
     "previous_title": "امنیت عامل‌های هوش مصنوعی: تعیین مرز پیش از اقدام | احمدرضا صمدی",
-    "title": "امنیت عامل هوش مصنوعی؛ تعیین دسترسی ابزارها و تأیید انسانی",
-    "superseded_description": "برای عامل هوش مصنوعی مشخص کنید کدام حساب، داده و ابزار را در اختیار دارد. ببینید مجوز کجا اعمال می‌شود، چه اقدامی تأیید انسانی می‌خواهد و دسترسی چگونه لغو می‌شود."
+    "title": "ایجنت هوش مصنوعی چیست و چه دسترسی‌هایی لازم دارد؟",
+    "superseded_description": "برای عامل هوش مصنوعی مشخص کنید کدام حساب، داده و ابزار را در اختیار دارد. مجوز کجا اعمال می‌شود، چه اقدامی تأیید انسانی می‌خواهد و دسترسی چگونه لغو می‌شود؟",
+    "superseded_title": "امنیت عامل هوش مصنوعی؛ تعیین دسترسی ابزارها و تأیید انسانی"
   },
   "fa/writing/ai-home-value-estimates.html": {
     "previous": "در ارزش‌گذاری ملک با هوش مصنوعی، اطلاعات به‌روز، فروش‌های قابل‌مقایسه و عدم‌قطعیت را بررسی کنید و اختلاف برآوردها را با شواهد بسنجید.",
@@ -891,9 +895,11 @@
   },
   "writing/ai-agent-safety-boundaries.html": {
     "previous": "Define which accounts, data and tools an AI agent can access. See where permissions are enforced, when a person approves an action and how to revoke access.",
-    "description": "Define what an AI agent can read or change, where a person must approve an action and how to revoke access. Use a checklist to plan the boundaries.",
+    "description": "Choose what an AI agent can read, draft or change. Test a customer refund, a modified amount and a revoked permission before granting access.",
     "previous_title": "AI agent safety policy for accounts, tools and approvals",
-    "title": "AI Agent Safety: What Access Should an Agent Have?"
+    "title": "AI agent permissions for a small business",
+    "superseded_title": "AI Agent Safety: What Access Should an Agent Have?",
+    "superseded_description": "Define what an AI agent can read or change, where a person must approve an action and how to revoke access. Use a checklist to plan the boundaries."
   },
   "writing/ai-home-value-estimates.html": {
     "previous": "When two AI estimates disagree on a home's value, start with the facts each used. Review the sale dates, comparable homes and uncertainty before relying on a figure.",
@@ -1031,9 +1037,11 @@
   },
   "writing/ai-cost-per-verified-result.html": {
     "previous": "A practical framework for measuring AI workflow cost: include tokens, tools, retries and human review, then divide by results that pass verification.",
-    "description": "Count failed attempts, retries, tools and human review, then divide by the distinct results you accept. See what to record before the test starts.",
+    "description": "Calculate AI cost per task with setup, model fees, retries and review time. See how to compare an AI agent with manual work on the same decisions.",
     "previous_title": "AI cost per accepted result",
-    "title": "How to Measure AI Cost per Accepted Result"
+    "title": "AI cost per task and per accepted result",
+    "superseded_title": "How to Measure AI Cost per Accepted Result",
+    "superseded_description": "Count failed attempts, retries, tools and human review, then divide by the distinct results you accept. See what to record before the test starts."
   },
   "writing/property-comparables-evidence.html": {
     "previous": "Fictional buyer Mina compares neighbouring flats: one asking price and one older agreed sale. Nearby doors do not make them identical valuation evidence.",
@@ -1091,9 +1099,11 @@
   },
   "writing/start-with-the-decision.html": {
     "previous": "A practical approach to AI product decisions: start with the customer’s decision, assess the evidence, and evaluate the whole workflow.",
-    "description": "Name the person making the decision, the evidence they need and the action that follows. Use a short decision brief to test an AI product from start to finish.",
+    "description": "Choose a first AI project for a small business, run a measured trial alongside current work and decide when to stop, change or expand it.",
     "previous_title": "Start with the decision, then build the AI",
-    "title": "How to pick the decision an AI product should support"
+    "title": "How to start using AI in a small business",
+    "superseded_title": "How to pick the decision an AI product should support",
+    "superseded_description": "Name the person making the decision, the evidence they need and the action that follows. Use a short decision brief to test an AI product from start to finish."
   },
   "writing/rent-or-buy-five-numbers.html": {
     "previous": "Compare rent and ownership using matched housing, running costs, upfront cash, time and net exit proceeds. Keep cash affordability separate from wealth.",
@@ -1127,7 +1137,11 @@
   },
   "fa/writing/why-ai-sounds-confident.html": {
     "previous": "احمدرضا صمدی با یک مثال ساختگی از موزه و فیلم کوتاه توضیح می‌دهد چرا پاسخ مطمئن هوش مصنوعی ممکن است اشتباه باشد و چطور آن را بررسی کنیم.",
-    "description": "چرا یک پاسخ روان هوش مصنوعی ممکن است هم اطلاعات درست داشته باشد و هم اشتباه؟ هر ادعا را جدا کنید و ببینید منبع دقیقاً کدام بخش را تأیید می‌کند."
+    "description": "چرا هوش مصنوعی اشتباه جواب می‌دهد و با اطمینان حرف می‌زند؟ با نمونهٔ فاکتور ببینید چطور توهم هوش مصنوعی را تشخیص دهید و نرخ خطا را برای کار خودتان بسنجید.",
+    "previous_title": "چرا هوش مصنوعی با اطمینان اشتباه می‌کند؟ | احمدرضا صمدی",
+    "superseded_title": "چرا هوش مصنوعی با اطمینان اشتباه می‌کند؟ | احمدرضا صمدی",
+    "superseded_description": "چرا یک پاسخ روان هوش مصنوعی ممکن است هم اطلاعات درست داشته باشد و هم اشتباه؟ هر ادعا را جدا کنید و ببینید منبع دقیقاً کدام بخش را تأیید می‌کند.",
+    "title": "چرا هوش مصنوعی اشتباه جواب می‌دهد؟"
   },
   "ar/writing/ai-rental-yield-cash-flow.html": {
     "previous": "قد يكون حساب عائد الإيجار صحيحًا، ومع ذلك يحتاج المالك إلى تغطية عجز نقدي. تابع منزلًا افتراضيًا من الرقم الأول إلى المال المتبقي بعد التكاليف والقرض.",
@@ -1139,7 +1153,11 @@
   },
   "fa/writing/start-with-the-decision.html": {
     "previous": "رویکردی کاربردی به تصمیم‌های محصول هوش مصنوعی: از تصمیم مشتری شروع کنید، شواهد لازم را بسنجید و کل فرایند کار را ارزیابی کنید.",
-    "description": "پیش از انتخاب مدل هوش مصنوعی، روشن کنید چه کسی با چه شواهدی تصمیم می‌گیرد و بعد چه کاری انجام می‌دهد. نتیجه را از ابتدا تا پایان کار بسنجید."
+    "description": "برای استفاده از هوش مصنوعی در کسب و کار، اولین کار را چطور انتخاب کنیم؟ با نمونهٔ فروشگاه زمان بازبینی، خطای قابل قبول و شرط ادامهٔ کار را تعیین کنید.",
+    "previous_title": "از تصمیم شروع کنید، سپس هوش مصنوعی را بسازید | احمدرضا صمدی",
+    "superseded_title": "از تصمیم شروع کنید، سپس هوش مصنوعی را بسازید | احمدرضا صمدی",
+    "superseded_description": "پیش از انتخاب مدل هوش مصنوعی، روشن کنید چه کسی با چه شواهدی تصمیم می‌گیرد و بعد چه کاری انجام می‌دهد. نتیجه را از ابتدا تا پایان کار بسنجید.",
+    "title": "هوش مصنوعی در کسب و کار را از کجا شروع کنیم؟"
   },
   "writing/why-ai-sounds-confident.html": {
     "previous": "Ahmadreza Samadi explains confident AI mistakes with a fictional museum example, an animated film and a simple way to check claims against evidence.",
@@ -1185,7 +1203,11 @@
   },
   "fa/writing/ai-cost-per-verified-result.html": {
     "previous": "چارچوبی کاربردی برای سنجش هزینه واقعی کار با هوش مصنوعی: هزینه مدل، ابزارها، تلاش‌های دوباره و بازبینی انسانی را بر تعداد نتایج پذیرفته‌شده تقسیم کنید.",
-    "description": "برای محاسبهٔ هزینهٔ هوش مصنوعی، هزینهٔ همهٔ تلاش‌ها و بازبینی‌ها را جمع کنید. ببینید چرا تعداد پاسخ‌های پذیرفته‌شده از تعداد فراخوانی‌ها مهم‌تر است."
+    "description": "هزینه ساخت ایجنت هوش مصنوعی را با مثال یک فروشگاه حساب کنید. هزینهٔ اتصال و پشتیبانی، قیمت مدل، تلاش دوباره و وقت بازبینی در برآورد می‌آیند.",
+    "previous_title": "هزینه هوش مصنوعی به‌ازای هر نتیجه پذیرفته‌شده | احمدرضا صمدی",
+    "superseded_title": "هزینه هوش مصنوعی به‌ازای هر نتیجه پذیرفته‌شده | احمدرضا صمدی",
+    "superseded_description": "برای محاسبهٔ هزینهٔ هوش مصنوعی، هزینهٔ همهٔ تلاش‌ها و بازبینی‌ها را جمع کنید. ببینید چرا تعداد پاسخ‌های پذیرفته‌شده از تعداد فراخوانی‌ها مهم‌تر است.",
+    "title": "هزینه ساخت ایجنت هوش مصنوعی چقدر است؟"
   },
   "fa/writing/dubai-property-buying-costs.html": {
     "previous": "با هزینه‌های رسمی ثبت، مخارج وام مسکن و برآوردهای هزینه‌ای، بودجه‌بندی دقیق و به‌روز برای خرید ملک در دبی تهیه کنید. مجموع هزینه‌ها را از سهم خریدار تفکیک کنید.",

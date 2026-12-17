@@ -2115,8 +2115,8 @@
       "url": "https://a-samadi.com/writing/ai-agent-safety-boundaries.html",
       "language": "en",
       "type": "Article",
-      "title": "AI agent safety: boundaries before actions",
-      "description": "Define what an AI agent can read or change, where a person must approve an action and how to revoke access. Use a checklist to plan the boundaries.",
+      "title": "AI agent permissions for a small business",
+      "description": "Choose what an AI agent can read, draft or change. Test a customer refund, a modified amount and a revoked permission before granting access.",
       "date_published": "2026-09-29"
     },
     {
@@ -2131,8 +2131,8 @@
       "url": "https://a-samadi.com/writing/ai-cost-per-verified-result.html",
       "language": "en",
       "type": "Article",
-      "title": "AI cost per accepted result",
-      "description": "Count failed attempts, retries, tools and human review, then divide by the distinct results you accept. See what to record before the test starts.",
+      "title": "AI cost per task and per accepted result",
+      "description": "Calculate AI cost per task with setup, model fees, retries and review time. See how to compare an AI agent with manual work on the same decisions.",
       "date_published": "2026-09-24"
     },
     {
@@ -2523,8 +2523,8 @@
       "url": "https://a-samadi.com/writing/start-with-the-decision.html",
       "language": "en",
       "type": "Article",
-      "title": "Start with the decision, then build the AI",
-      "description": "Name the person making the decision, the evidence they need and the action that follows. Use a short decision brief to test an AI product from start to finish.",
+      "title": "How to start using AI in a small business",
+      "description": "Choose a first AI project for a small business, run a measured trial alongside current work and decide when to stop, change or expand it.",
       "date_published": "2026-09-13T13:36:07+03:30"
     },
     {
@@ -3414,6 +3414,13 @@
       "markdown": "https://a-samadi.com/fa/studies/rent-own-2026/index.md"
     },
     {
+      "url": "https://a-samadi.com/fa/tools/ai-agent-cost-calculator/",
+      "language": "fa",
+      "title": "ماشین حساب هزینه ایجنت هوش مصنوعی برای هر نتیجه",
+      "description": "با ماشین حساب هزینه ایجنت هوش مصنوعی، بهای هر نتیجهٔ قابل استفاده را با احتساب زمان بازبینی و تلاش‌های ناموفق حساب کنید و اثر تغییر هر عدد را ببینید.",
+      "markdown": "https://a-samadi.com/fa/tools/ai-agent-cost-calculator/index.md"
+    },
+    {
       "url": "https://a-samadi.com/fa/tools/ai-document-test/",
       "language": "fa",
       "title": "هوش مصنوعی را با ۱۰ نمونه سند کاری بیازمایید",
@@ -3423,8 +3430,8 @@
     {
       "url": "https://a-samadi.com/fa/tools/before-you-build-ai.html",
       "language": "fa",
-      "title": "پیش از ساخت هوش مصنوعی | احمدرضا صمدی",
-      "description": "پیش از ساخت محصول هوش مصنوعی، تصمیم، شواهد لازم و مسئول بازبینی را مشخص کنید. با این راهنمای تعاملی یک آزمایش کوچک و معیار پذیرش نتیجه را بنویسید.",
+      "title": "برنامه‌ریزی اولین پروژه هوش مصنوعی برای کسب و کار",
+      "description": "با فرم فارسی برنامه‌ریزی پروژه هوش مصنوعی برای کسب و کار، مسئول تصمیم، مدرک لازم، روش فعلی و معیار پذیرش را بنویسید و برگهٔ آزمایش بگیرید.",
       "markdown": "https://a-samadi.com/fa/tools/before-you-build-ai.md"
     },
     {
@@ -3437,8 +3444,8 @@
     {
       "url": "https://a-samadi.com/fa/topics/business-systems-dubai.html",
       "language": "fa",
-      "title": "کاربرد هوش مصنوعی در کسب‌وکارهای دبی | احمدرضا صمدی",
-      "description": "از پیگیری درخواست مشتری در دبی تا بررسی دسترسی دستیار هوش مصنوعی، هزینهٔ هر نتیجهٔ پذیرفته‌شده و زمان دریافت پول را با مثال دنبال کنید.",
+      "title": "کاربرد هوش مصنوعی برای مدیران کسب و کار در دبی",
+      "description": "راهنمای هوش مصنوعی برای مدیران کسب و کار در دبی با نمونهٔ سفارش دو زبانه، بررسی موجودی، تعیین دسترسی دستیار و محاسبهٔ هزینهٔ واقعی هر پاسخ.",
       "markdown": "https://a-samadi.com/fa/topics/business-systems-dubai.md"
     },
     {
@@ -3542,8 +3549,8 @@
     {
       "url": "https://a-samadi.com/fa/writing/ai-agent-safety-boundaries.html",
       "language": "fa",
-      "title": "امنیت عامل هوش مصنوعی؛ تعیین دسترسی ابزارها و تأیید انسانی",
-      "description": "برای عامل هوش مصنوعی مشخص کنید کدام حساب، داده و ابزار را در اختیار دارد. مجوز کجا اعمال می‌شود، چه اقدامی تأیید انسانی می‌خواهد و دسترسی چگونه لغو می‌شود؟",
+      "title": "ایجنت هوش مصنوعی چیست و چه دسترسی‌هایی لازم دارد؟",
+      "description": "ایجنت هوش مصنوعی چه فرقی با چت‌بات دارد؟ با مثال مرجوعی کالا ببینید چه اطلاعاتی را بخواند، چه کاری را به تأیید شما برساند و چطور دسترسی را ببندید.",
       "markdown": "https://a-samadi.com/fa/writing/ai-agent-safety-boundaries.md"
     },
     {
@@ -3556,8 +3563,8 @@
     {
       "url": "https://a-samadi.com/fa/writing/ai-cost-per-verified-result.html",
       "language": "fa",
-      "title": "هزینه هوش مصنوعی به‌ازای هر نتیجه پذیرفته‌شده | احمدرضا صمدی",
-      "description": "برای محاسبهٔ هزینهٔ هوش مصنوعی، هزینهٔ همهٔ تلاش‌ها و بازبینی‌ها را جمع کنید. ببینید چرا تعداد پاسخ‌های پذیرفته‌شده از تعداد فراخوانی‌ها مهم‌تر است.",
+      "title": "هزینه ساخت ایجنت هوش مصنوعی چقدر است؟",
+      "description": "هزینه ساخت ایجنت هوش مصنوعی را با مثال یک فروشگاه حساب کنید. هزینهٔ اتصال و پشتیبانی، قیمت مدل، تلاش دوباره و وقت بازبینی در برآورد می‌آیند.",
       "markdown": "https://a-samadi.com/fa/writing/ai-cost-per-verified-result.md"
     },
     {
@@ -3913,8 +3920,8 @@
     {
       "url": "https://a-samadi.com/fa/writing/start-with-the-decision.html",
       "language": "fa",
-      "title": "از تصمیم شروع کنید، سپس هوش مصنوعی را بسازید | احمدرضا صمدی",
-      "description": "پیش از انتخاب مدل هوش مصنوعی، روشن کنید چه کسی با چه شواهدی تصمیم می‌گیرد و بعد چه کاری انجام می‌دهد. نتیجه را از ابتدا تا پایان کار بسنجید.",
+      "title": "هوش مصنوعی در کسب و کار را از کجا شروع کنیم؟",
+      "description": "برای استفاده از هوش مصنوعی در کسب و کار، اولین کار را چطور انتخاب کنیم؟ با نمونهٔ فروشگاه زمان بازبینی، خطای قابل قبول و شرط ادامهٔ کار را تعیین کنید.",
       "markdown": "https://a-samadi.com/fa/writing/start-with-the-decision.md"
     },
     {
@@ -3976,8 +3983,8 @@
     {
       "url": "https://a-samadi.com/fa/writing/why-ai-sounds-confident.html",
       "language": "fa",
-      "title": "چرا هوش مصنوعی با اطمینان اشتباه می‌کند؟ | احمدرضا صمدی",
-      "description": "چرا یک پاسخ روان هوش مصنوعی ممکن است هم اطلاعات درست داشته باشد و هم اشتباه؟ هر ادعا را جدا کنید و ببینید منبع دقیقاً کدام بخش را تأیید می‌کند.",
+      "title": "چرا هوش مصنوعی اشتباه جواب می‌دهد؟",
+      "description": "چرا هوش مصنوعی اشتباه جواب می‌دهد و با اطمینان حرف می‌زند؟ با نمونهٔ فاکتور ببینید چطور توهم هوش مصنوعی را تشخیص دهید و نرخ خطا را برای کار خودتان بسنجید.",
       "markdown": "https://a-samadi.com/fa/writing/why-ai-sounds-confident.md"
     },
     {
@@ -4107,6 +4114,13 @@
       "markdown": "https://a-samadi.com/studies/rent-own-2026/index.md"
     },
     {
+      "url": "https://a-samadi.com/tools/ai-agent-cost-calculator/",
+      "language": "en",
+      "title": "AI agent cost calculator for accepted results",
+      "description": "Use this AI agent cost calculator to include retries and human review, see cost per accepted result and test which input changes your estimate most.",
+      "markdown": "https://a-samadi.com/tools/ai-agent-cost-calculator/index.md"
+    },
+    {
       "url": "https://a-samadi.com/tools/ai-document-test/",
       "language": "en",
       "title": "Test your AI with 10 business document examples",
@@ -4158,8 +4172,8 @@
     {
       "url": "https://a-samadi.com/topics/business-systems-dubai.html",
       "language": "en",
-      "title": "AI agent safety and business operations in Dubai",
-      "description": "Follow a customer enquiry in Dubai. Check what an AI agent may do, who approves the next step and how to calculate the cost of each accepted result.",
+      "title": "AI for business operations in Dubai",
+      "description": "A guide to AI for business operations in Dubai. Follow a customer request across languages, verify stock, control permissions and compare the cost of review.",
       "markdown": "https://a-samadi.com/topics/business-systems-dubai.md"
     },
     {
@@ -4431,8 +4445,8 @@
     {
       "url": "https://a-samadi.com/writing/ai-agent-safety-boundaries.html",
       "language": "en",
-      "title": "AI Agent Safety: What Access Should an Agent Have?",
-      "description": "Define what an AI agent can read or change, where a person must approve an action and how to revoke access. Use a checklist to plan the boundaries.",
+      "title": "AI agent permissions for a small business",
+      "description": "Choose what an AI agent can read, draft or change. Test a customer refund, a modified amount and a revoked permission before granting access.",
       "markdown": "https://a-samadi.com/writing/ai-agent-safety-boundaries.md"
     },
     {
@@ -4445,8 +4459,8 @@
     {
       "url": "https://a-samadi.com/writing/ai-cost-per-verified-result.html",
       "language": "en",
-      "title": "How to Measure AI Cost per Accepted Result",
-      "description": "Count failed attempts, retries, tools and human review, then divide by the distinct results you accept. See what to record before the test starts.",
+      "title": "AI cost per task and per accepted result",
+      "description": "Calculate AI cost per task with setup, model fees, retries and review time. See how to compare an AI agent with manual work on the same decisions.",
       "markdown": "https://a-samadi.com/writing/ai-cost-per-verified-result.md"
     },
     {
@@ -4809,8 +4823,8 @@
     {
       "url": "https://a-samadi.com/writing/start-with-the-decision.html",
       "language": "en",
-      "title": "How to pick the decision an AI product should support",
-      "description": "Name the person making the decision, the evidence they need and the action that follows. Use a short decision brief to test an AI product from start to finish.",
+      "title": "How to start using AI in a small business",
+      "description": "Choose a first AI project for a small business, run a measured trial alongside current work and decide when to stop, change or expand it.",
       "markdown": "https://a-samadi.com/writing/start-with-the-decision.md"
     },
     {
@@ -4847,6 +4861,13 @@
       "title": "What Happens When You Accept Cookies?",
       "description": "See what accepting optional cookies can allow, from analytics to advertising, and how that differs from cookies that keep a shopping basket working.",
       "markdown": "https://a-samadi.com/writing/what-accept-cookies-means.md"
+    },
+    {
+      "url": "https://a-samadi.com/writing/when-not-to-use-ai/",
+      "language": "en",
+      "title": "When not to use AI at work",
+      "description": "When not to use AI at work, how to spot an unsupported answer and how to put a human in the loop before an invoice is approved.",
+      "markdown": "https://a-samadi.com/writing/when-not-to-use-ai/index.md"
     },
     {
       "url": "https://a-samadi.com/writing/where-wearable-ai-computation-runs.html",

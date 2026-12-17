@@ -49,6 +49,7 @@ PRIVATE_COMPARISONS = {
     for folder, script in (
         ('studies/business-ai-adoption', 'compare.js'),
         ('writing/compare-two-documents', '../../studies/ai-document-conflicts/copy.js'),
+        ('tools/ai-agent-cost-calculator', '../ai-agent-cost-calculator/cost.js'),
         ('tools/ai-document-test', '../../studies/ai-document-conflicts/test.js'),
     )
 }
@@ -103,7 +104,7 @@ def main():
             raise ValueError(f'{path}: analytics must use the local deferred loader')
         if path.relative_to(ROOT).as_posix() in {
             "studies/ai-document-conflicts/index.html", "fa/studies/ai-document-conflicts/index.html",
-            "writing/buying-ai-document-tools/index.html",
+            "writing/buying-ai-document-tools/index.html", "writing/when-not-to-use-ai/index.html",
         }:
             if head.analytics or re.search(r'<script\b[^>]*\bsrc=', original, re.I):
                 raise ValueError(f'{path}: unexpected script on a static research page')

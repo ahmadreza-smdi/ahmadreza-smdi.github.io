@@ -54,3 +54,5 @@ For a revised agreement, read the clause that says when the change takes effect.
 The [file upload guide](https://help.openai.com/en/articles/8555545-file-uploads-faq) describes comparing attachments. [Draftable’s July 2024 test](https://www.draftable.com/resources/news-events/how-to-use-chatgpt-compare-two-documents-with-prompts) examined edit detection in earlier ChatGPT versions. See the [document conflict study](https://a-samadi.com/studies/ai-document-conflicts/) for the full replies and limits behind the warning counts.
 
 [Try ten fictional decisions](https://a-samadi.com/tools/ai-document-test/) before using your own files. If you are choosing software, take the [supplier demonstration](https://a-samadi.com/writing/buying-ai-document-tools/) into the meeting.
+
+[When to stop](https://a-samadi.com/writing/when-not-to-use-ai/) · [Agent permissions](https://a-samadi.com/writing/ai-agent-safety-boundaries.html) · [Cost per task](https://a-samadi.com/writing/ai-cost-per-verified-result.html) · [First project](https://a-samadi.com/writing/start-with-the-decision.html) · [About Ahmadreza Samadi](https://a-samadi.com/about.html)

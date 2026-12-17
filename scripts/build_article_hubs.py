@@ -35,7 +35,7 @@ def resource(relative):
     title = ' '.join(unescape(re.sub(r'<[^>]+>', ' ', match[1])).split())
     return '/' + relative, title
 
-def render(family, language, hubs, membership=None, trail=None):
+def render(family, language, hubs, membership=None, trail=None, navigation_labels=None):
     labels = LABELS[language]
     hub = next(h for h in hubs if h['id'] == family['hub'])
     target = hub['paths'][language]
@@ -61,6 +61,7 @@ def render(family, language, hubs, membership=None, trail=None):
         destinations.add(relative)
         pillars.add(related['pillar'])
         related_href, related_title = resource(relative)
+        related_title = (navigation_labels or {}).get(relative, related_title)
         links.append(f'<li><a href="{escape(related_href, quote=True)}" data-related-pillar="{escape(related["pillar"], quote=True)}">{escape(related_title)}</a></li>')
     allowed_pillars = (
         {'property-decisions', 'decision-first-ai', 'tech-explained'},
@@ -166,7 +167,7 @@ def main():
             current = path.read_text()
             memberships = [h for h in topic_data['hubs'] if any(topic_data['resources'][k]['paths'].get(language) == relative for k in h['ordered_resources'])]
             text, trail = align_trail(current, relative, language, hub)
-            expected_text = install(text, render(family, language, topic_data['hubs'], memberships, trail))
+            expected_text = install(text, render(family, language, topic_data['hubs'], memberships, trail, data.get('navigation_labels')))
             snapshots.append((path, current, expected_text))
     stale = [row for row in snapshots if row[1] != row[2]]
     if args.check:

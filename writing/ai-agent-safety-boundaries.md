@@ -1,26 +1,40 @@
 ---
 canonical: "https://a-samadi.com/writing/ai-agent-safety-boundaries.html"
 language: "en"
-title: "AI Agent Safety: What Access Should an Agent Have?"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi"}
-dates: [{"entity": "https://a-samadi.com/writing/ai-agent-safety-boundaries.html#article", "datePublished": "2026-09-29", "dateModified": "2026-12-07T17:23:26+03:30"}, {"entity": "https://a-samadi.com/writing/ai-agent-safety-boundaries.html", "dateModified": "2026-12-07T17:23:26+03:30"}]
+title: "AI agent permissions for a small business"
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+dates: [{"entity": "https://a-samadi.com/writing/ai-agent-safety-boundaries.html#article", "datePublished": "2026-09-29", "dateModified": "2026-12-17T14:38:20+03:30"}, {"entity": "https://a-samadi.com/writing/ai-agent-safety-boundaries.html", "dateModified": "2026-12-17T14:38:20+03:30"}]
 ---
 
 Explainer · AI agents and permissions
 
-# AI agent safety: boundaries before actions
+# AI agent permissions for a small business
 
-Give an AI agent only the access needed for a specific task. Define its account, the data and tools it can reach, what it may change and when a person must approve an action. Enforce those permissions outside the model, record attempts and keep a way to revoke access. [[Source 1]](https://nvidianews.nvidia.com/news/open-agent-safety-platform)
+Set AI agent permissions for one job at a time. Allow the agent to read the minimum records it needs and draft a proposed change, then require a separate authorised person to release anything that spends money, changes access or makes a promise. [[Source 1]](https://nvidianews.nvidia.com/news/open-agent-safety-platform)
 
 Continue reading: [AI for property decisions](https://a-samadi.com/topics/ai-real-estate.html) · [Signature ideas](https://a-samadi.com/ideas.html)
 
 By [Ahmadreza Samadi](https://a-samadi.com/about.html) · 29 September 2026
 
-Updated 7 December 2026
+Updated 17 December 2026
 
 ## At a glance
 
 Before giving an AI agent access, define which account it acts as, what data and tools it can reach, whether it can read or change things, and which actions need approval. Enforce permissions outside the model, log attempts and failures, and keep a way to revoke access. No single boundary proves an agent safe.
+
+## What should an agent be allowed to do?
+
+An agent can use tools to carry out steps, so the answer depends on what the connected system will accept. A refund assistant can read a return without needing a complete customer export. Use a separate identity with a short lifetime. Limit records to the current shop and order. Leave payment credentials and unrelated accounts out of reach.
+
+Ahmadreza Samadi’s rule for AI agent permissions is to give the assistant a way to propose a change and test that it cannot approve its own proposal.
+
+## A fictional refund rehearsal
+
+A shop takes an order for three lamps at 40 each. One arrives damaged. The agent can look up this order, read the damage report and draft a 40 refund. Let the order service reject a request for another customer’s receipt even if the message quotes the right order number. A failed lookup must leave the case pending.
+
+The person reviewing the proposal should see the item, original price, refund history and destination. Bind approval to the exact order, amount and destination. Change 40 to 120 after approval in the test environment. The payment service should reject the change and ask for a new decision. Repeat the original request twice. Check the ledger for one refund, then revoke access and confirm even the original read fails.
+
+Give each attempt an identifier. Record the requested action, reviewer, result and any reversal. If the test fails, disable the connection before expanding access. A small daily ceiling limits repeated mistakes but will not fix an incorrect recipient. [OWASP’s guidance on excessive agency](https://genai.owasp.org/llmrisk/llm062025-excessive-agency/) explains how to limit tools, permissions and autonomy. The refund checks are my proposed acceptance test.
 
 On 28 September, [NVIDIA announced its Open Agent Safety Platform](https://nvidianews.nvidia.com/news/open-agent-safety-platform). The announcement combines OpenShell software with a separate Sentry reference system design. It is a useful prompt to ask where an AI agent’s limits should live—and what happens if it tries to cross them.
 
@@ -57,3 +71,7 @@ The [seven-slide Instagram carousel](https://www.instagram.com/p/Dd2G3aRCgIF/) e
 ## Source
 
 - NVIDIA Newsroom, [“NVIDIA Launches Open Agent Safety Platform to Secure Agents From Testing to Deployment”](https://nvidianews.nvidia.com/news/open-agent-safety-platform), 28 September 2026. Product capabilities above are NVIDIA’s descriptions, not an independent security evaluation.
+
+Updated with AI assistance.
+
+[Compare documents](https://a-samadi.com/writing/compare-two-documents/) · [When to stop](https://a-samadi.com/writing/when-not-to-use-ai/) · [Cost per task](https://a-samadi.com/writing/ai-cost-per-verified-result.html) · [First project](https://a-samadi.com/writing/start-with-the-decision.html) · [About Ahmadreza Samadi](https://a-samadi.com/about.html)
