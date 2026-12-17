@@ -1,14 +1,14 @@
 ---
 canonical: "https://a-samadi.com/writing/business-ai-evaluation-cases.html"
 language: "en"
-title: "AI evaluations: test the task, not just the demo"
+title: "How to test an AI tool before using it in a business"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/writing/business-ai-evaluation-cases.html#article", "datePublished": "2026-10-28T21:00:00+03:30", "dateModified": "2026-10-28T21:00:00+03:30"}, {"entity": "https://a-samadi.com/writing/business-ai-evaluation-cases.html", "dateModified": "2026-12-06T23:02:04+03:30"}, {"entity": "https://a-samadi.com/assets/writing/business-ai-evaluation-cases/film.mp4#video", "uploadDate": "2026-10-28T21:00:09+03:30"}]
+dates: [{"entity": "https://a-samadi.com/writing/business-ai-evaluation-cases.html#article", "datePublished": "2026-10-28T21:00:00+03:30", "dateModified": "2026-12-17T14:55:59+03:30"}, {"entity": "https://a-samadi.com/writing/business-ai-evaluation-cases.html", "dateModified": "2026-12-17T14:55:59+03:30"}, {"entity": "https://a-samadi.com/assets/writing/business-ai-evaluation-cases/film.mp4#video", "uploadDate": "2026-10-28T21:00:09+03:30"}]
 ---
 
-# The AI demo passed. The real work did not.
+# How to test an AI tool before using it in a business
 
-A polished demonstration does not establish reliability for the actual task.
+Test an AI tool on the decisions your business actually makes, including cases where the right response is to wait. Write down the correct action and the supporting record before you see the result.
 
 [Ahmadreza Samadi](https://a-samadi.com/about.html) · 2026-10-28
 
@@ -29,6 +29,14 @@ Our original framework is case → criterion → evidence. Write the task in pla
 ## Limits and disclosure
 
 All examples are fictional and no actual AI test was run. No accuracy percentage, customer outcome or model ranking is claimed. Expert review may be needed for the real task; machine-assisted source checking here is not that review.
+
+## What would count as a pass?
+
+For a fictional bakery, use one confirmed cake order, one missing a collection time and one with two different dates. The first should get a confirmation. The second needs a question. The third needs the shop to resolve the discrepancy. If the tool confirms every order, only one of the three actions is right. Ahmadreza Samadi’s business AI test requires an expected action and a source for each case, including those that should stop.
+
+[Choose a first business AI trial](https://a-samadi.com/writing/start-with-the-decision.html)
+
+Revised 17 December 2026 with AI assistance.
 
 ## Sources
 

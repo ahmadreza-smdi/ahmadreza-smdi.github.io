@@ -774,13 +774,13 @@
     }
   },
   "fa/writing/ai-document-review-claim-evidence-checklist.html": {
-    "prose_sha256": "957a2622625d98e13740e506db36e74cfbed92f41fba97e002ea1b1b83f02c5f",
+    "prose_sha256": "135211b8f4d05912b2fba6315987ad81dc8573624d057e9fbeadf992527ddfb9",
     "references": [
       "https://research.google/blog/analyzing-technical-documents-with-deep-review/"
     ],
     "passages": [
       {
-        "sha256": "856a121dcae8b20311f3957d73ab2673172a695bcaaf6576bfae9c5be882afef",
+        "sha256": "468f6ccd2ec9824dce09e7d43e766abc3de2fbfadb0e2b3088e85512958e236f",
         "sources": [
           "https://research.google/blog/analyzing-technical-documents-with-deep-review/"
         ]
@@ -790,7 +790,7 @@
       "sources": [
         "https://research.google/blog/analyzing-technical-documents-with-deep-review/"
       ],
-      "modified": "2026-12-15T02:44:12+03:30",
+      "modified": "2026-12-17T14:55:59+03:30",
       "article_citations": [
         "https://research.google/blog/analyzing-technical-documents-with-deep-review/"
       ]
@@ -1411,13 +1411,13 @@
     }
   },
   "fa/writing/prompt-injection-layered-controls.html": {
-    "prose_sha256": "6ffc2ac845390963eefaf83bb6a0db427bb75decefa863ba43006ea4308496e1",
+    "prose_sha256": "ec70f84e26fa89ed3b044aede49c43349968b2ead056f032cbe696d93e65ca9d",
     "references": [
       "https://www.anthropic.com/research/prompt-injection-defenses"
     ],
     "passages": [
       {
-        "sha256": "c115baa7a063dc9517273a43409682949f0257031eb760a6a636f996587ecf25",
+        "sha256": "d8f5923b3794ba99265cedfa263fd59ede51e32838ea0f0c79d9125f0e4b22c4",
         "sources": [
           "https://www.anthropic.com/research/prompt-injection-defenses"
         ]
@@ -1427,7 +1427,7 @@
       "sources": [
         "https://www.anthropic.com/research/prompt-injection-defenses"
       ],
-      "modified": "2026-12-15T02:39:58+03:30",
+      "modified": "2026-12-17T14:55:59+03:30",
       "article_citations": [
         "https://www.anthropic.com/research/prompt-injection-defenses"
       ]
@@ -1473,14 +1473,14 @@
     }
   },
   "fa/writing/rag-check-business-records.html": {
-    "prose_sha256": "cadee78b7501045fa137ec24c2cde73b1972c9e82fa18fbe33771a4d92ca6669",
+    "prose_sha256": "7ae0070ca59c8465ec5cf08104594068eda0bba883023e324847e039948ce59e",
     "references": [
       "https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation",
       "https://www.anthropic.com/research/contextual-retrieval"
     ],
     "passages": [
       {
-        "sha256": "c54ea306cd0230dc4f14aeb71e96ada0f01553a4ff470fe42f00b472f8fbecec",
+        "sha256": "e27b65b0ec0fe321ca717bf24581d27faa98188c812420b4dee1c77c0e54012f",
         "sources": [
           "https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation",
           "https://www.anthropic.com/research/contextual-retrieval"
@@ -1492,7 +1492,7 @@
         "https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation",
         "https://www.anthropic.com/research/contextual-retrieval"
       ],
-      "modified": "2026-12-15T02:39:58+03:30",
+      "modified": "2026-12-17T14:55:59+03:30",
       "article_citations": [
         "https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation",
         "https://www.anthropic.com/research/contextual-retrieval"

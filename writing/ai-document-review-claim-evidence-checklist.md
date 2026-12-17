@@ -1,18 +1,18 @@
 ---
 canonical: "https://a-samadi.com/writing/ai-document-review-claim-evidence-checklist.html"
 language: "en"
-title: "How to check evidence in an AI document review"
+title: "AI document review checklist for checking claims"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/writing/ai-document-review-claim-evidence-checklist.html#article", "datePublished": "2026-10-16T23:41:04+03:30", "dateModified": "2026-12-15T11:42:09+03:30"}, {"entity": "https://a-samadi.com/writing/ai-document-review-claim-evidence-checklist.html", "dateModified": "2026-12-15T11:42:09+03:30"}]
+dates: [{"entity": "https://a-samadi.com/writing/ai-document-review-claim-evidence-checklist.html#article", "datePublished": "2026-10-16T23:41:04+03:30", "dateModified": "2026-12-17T14:55:59+03:30"}, {"entity": "https://a-samadi.com/writing/ai-document-review-claim-evidence-checklist.html", "dateModified": "2026-12-17T14:55:59+03:30"}]
 ---
 
 Technology and proptech, explained
 
-# What supports each claim in an AI document review?
+# AI document review checklist for checking claims
 
-Pick one claim in the document and find the passage it depends on. Check what that passage actually supports, which assumptions it uses and what is still missing. Apply the same check to a comment from an AI reviewer.
+Start an AI document review with one claim and the exact passage that could support it. Recalculate the figure, check the comparison period and mark any conclusion the passage cannot justify.
 
-By [Ahmadreza Samadi](https://a-samadi.com/about.html) · 16 October 2026 · Updated 15 December 2026
+By [Ahmadreza Samadi](https://a-samadi.com/about.html) · 16 October 2026 · Updated 17 December 2026
 
 Original visual explainer. Simplified conceptual diagrams.
 
@@ -63,6 +63,14 @@ Slide 5 / 6
 Slide 6 / 6
 
 [Download the English carousel PDF](https://a-samadi.com/assets/writing/ai-document-review-claim-evidence-checklist/ai-document-review-claim-evidence-checklist-carousel.pdf)
+
+## Does a shorter draft mean faster work?
+
+Suppose a proposal says drafting time fell from ten minutes to six. That is four minutes saved on drafting. If checking now takes five minutes instead of one, the whole job still takes eleven. Attach the timing records for both steps and change the claim before approving the proposal. Ahmadreza Samadi’s document review checklist asks readers to trace the claim, reproduce the comparison and narrow the conclusion to the evidence available.
+
+[Compare two documents with a three-step prompt](https://a-samadi.com/writing/compare-two-documents/)
+
+Revised 17 December 2026 with AI assistance.
 
 ## Sources
 

@@ -1,16 +1,16 @@
 ---
 canonical: "https://a-samadi.com/writing/ai-agents-shared-notebook.html"
 language: "en"
-title: "AI agents need shared notes, and a way to check them"
+title: "How AI agents can share knowledge without repeating errors"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/writing/ai-agents-shared-notebook.html#article", "datePublished": "2026-10-19T10:13:02+03:30", "dateModified": "2026-12-15T11:42:09+03:30"}, {"entity": "https://a-samadi.com/writing/ai-agents-shared-notebook.html", "dateModified": "2026-12-15T11:42:09+03:30"}, {"entity": "https://a-samadi.com/assets/writing/ai-agents-shared-notebook/film.mp4#video", "uploadDate": "2026-10-19T10:00:13+03:30"}]
+dates: [{"entity": "https://a-samadi.com/writing/ai-agents-shared-notebook.html#article", "datePublished": "2026-10-19T10:13:02+03:30", "dateModified": "2026-12-17T14:55:59+03:30"}, {"entity": "https://a-samadi.com/writing/ai-agents-shared-notebook.html", "dateModified": "2026-12-17T14:55:59+03:30"}, {"entity": "https://a-samadi.com/assets/writing/ai-agents-shared-notebook/film.mp4#video", "uploadDate": "2026-10-19T10:00:13+03:30"}]
 ---
 
-# AI agents need shared notes, and a way to check them
+# How AI agents can share knowledge without repeating errors
 
-A fictional repair workshop explains reusable agent knowledge, context checks and a boundary for private project information.
+AI agents can share knowledge by recording the problem, the conditions of a fix and the evidence that it worked. Before reusing a note, check that the current case matches and that the new agent has permission to act.
 
-[Ahmadreza Samadi](https://a-samadi.com/about.html) · 2026-10-19 · Updated 15 December 2026
+[Ahmadreza Samadi](https://a-samadi.com/about.html) · 2026-10-19 · Updated 17 December 2026
 
 English film with synthetic narration and English captions. Fictional workshop, characters and repair results.
 
@@ -41,6 +41,14 @@ The September update describes playbooks, publication controls and a read-only o
 ## Start with the decision
 
 Before reusing a shared fix, identify the decision it supports and the consequence of being wrong. Preserve context, check the outcome and record the limit. Knowledge becomes more useful when the next person can see why it might apply.
+
+## When does a shared note expire?
+
+In a fictional workshop, one assistant records that restarting a display restores the timetable. Another finds the same symptom after a software update. Copying the old instruction could interrupt a live display. Record the model number, software version and a way to confirm the correct departures are showing. Recheck on a spare display before acting. Ahmadreza Samadi recommends treating a note shared by AI agents as a proposed fix until its conditions and result have been verified again.
+
+[Decide what an AI agent may do](https://a-samadi.com/writing/ai-agent-safety-boundaries.html)
+
+Revised 17 December 2026 with AI assistance.
 
 ## Sources
 

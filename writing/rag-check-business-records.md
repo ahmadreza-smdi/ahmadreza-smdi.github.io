@@ -1,16 +1,16 @@
 ---
 canonical: "https://a-samadi.com/writing/rag-check-business-records.html"
 language: "en"
-title: "RAG: check the record behind an AI answer"
+title: "Why a RAG chatbot can quote an outdated price"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/writing/rag-check-business-records.html#article", "datePublished": "2026-10-22T10:01:41+03:30", "dateModified": "2026-12-15T11:42:09+03:30"}, {"entity": "https://a-samadi.com/writing/rag-check-business-records.html", "dateModified": "2026-12-15T11:42:09+03:30"}, {"entity": "https://a-samadi.com/assets/writing/rag-check-business-records/film.mp4#video", "uploadDate": "2026-10-22T10:00:22+03:30"}]
+dates: [{"entity": "https://a-samadi.com/writing/rag-check-business-records.html#article", "datePublished": "2026-10-22T10:01:41+03:30", "dateModified": "2026-12-17T14:55:59+03:30"}, {"entity": "https://a-samadi.com/writing/rag-check-business-records.html", "dateModified": "2026-12-17T14:55:59+03:30"}, {"entity": "https://a-samadi.com/assets/writing/rag-check-business-records/film.mp4#video", "uploadDate": "2026-10-22T10:00:22+03:30"}]
 ---
 
-# The confident answer from the old price list
+# Why a RAG chatbot can quote an outdated price
 
-In a fictional hotel, Leila asks an AI assistant for a meeting-room quote. A fluent answer appears. Before sending it, she spots the problem: its supporting sheet is an old version. This is a teaching scenario, not a report of an actual hotel or product test.
+A RAG chatbot can give an outdated price when it retrieves a relevant document from the wrong period. Open the cited record and check which approved version covers the customer’s transaction date.
 
-[Ahmadreza Samadi](https://a-samadi.com/about.html) · 2026-10-22 · Updated 15 December 2026
+[Ahmadreza Samadi](https://a-samadi.com/about.html) · 2026-10-22 · Updated 17 December 2026
 
 English film with synthetic narration and English captions. Leila, the hotel, the helper and the documents are fictional. Original animation, not footage of a real hotel, a product test or a real price quotation.
 
@@ -29,6 +29,14 @@ For the fictional hotel, a useful response names the approved sheet and relevant
 ## Limits
 
 This framework is an editorial decision aid, not a benchmark or a security guarantee. A citation is a route to evidence, not proof of every generated sentence. This machine-assisted article has source checks; it does not claim human fact-checking.
+
+## Which date should you check?
+
+Suppose a hotel updates room prices in June for bookings made from July. A guest books in June for an August meeting. Look up whether the tariff follows the booking date or the date of the event. The newest file by upload time might be a corrected copy of January’s sheet. Ahmadreza Samadi recommends checking the effective period of the retrieved record before letting a RAG answer become a customer quote. If neither version says which date controls, ask the rate owner.
+
+[When to stop a workplace AI decision](https://a-samadi.com/writing/when-not-to-use-ai/)
+
+Revised 17 December 2026 with AI assistance.
 
 ## Sources
 

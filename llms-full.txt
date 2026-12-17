@@ -35,7 +35,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 
 - [AI products, property data and business](https://a-samadi.com/writing/): Articles by Ahmadreza Samadi on AI products and property technology. Start with a business decision, check the evidence and measure the cost of human review.
 - [How to start using AI in a small business](https://a-samadi.com/writing/start-with-the-decision.html): Choose a first AI project for a small business, run a measured trial alongside current work and decide when to stop, change or expand it.
-- [AI evaluations: test the task, not just the demo](https://a-samadi.com/writing/business-ai-evaluation-cases.html): Ahmadreza Samadi explains why a polished AI demonstration does not establish reliability for the real task: choose evaluation cases from the work.
+- [How to test an AI tool before using it in a business](https://a-samadi.com/writing/business-ai-evaluation-cases.html): Test an AI tool on normal, incomplete and conflicting orders. Define a passing answer before the demonstration and count the mistakes that matter.
 - [AI cost per task and per accepted result](https://a-samadi.com/writing/ai-cost-per-verified-result.html): Calculate AI cost per task with setup, model fees, retries and review time. See how to compare an AI agent with manual work on the same decisions.
 - [AI in real estate decisions: where AI should stop](https://a-samadi.com/writing/ai-human-review-real-estate.html): An AI draft can organise a property file. Find out who should check the original records, explain uncertainty and decide whether a report can go to a client.
 - [AI agent permissions for a small business](https://a-samadi.com/writing/ai-agent-safety-boundaries.html): Choose what an AI agent can read, draft or change. Test a customer refund, a modified amount and a revoked permission before granting access.
@@ -78,14 +78,14 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 - [Why rent divided by home value is not property yield](https://a-samadi.com/writing/why-rent-to-value-is-not-property-yield.html): Why a metro rent-to-value ratio is not an observed property yield. A fictional cash budget shows the difference and the next evidence to check.
 - [Why did the lights go out while you were there?](https://a-samadi.com/writing/why-occupancy-sensor-lights-switch-off.html): Why occupancy sensors can miss a seated person: check their view, movement detection and timeout before asking the facilities team to investigate.
 - [How a virtual PC can use your real printer](https://a-samadi.com/writing/virtual-machine-device-sharing-explained.html): Our original checklist: Which virtual PC? Which resources? Do I need each one? The film is conceptual, not product footage or a tested setup.
-- [How to check evidence in an AI document review](https://a-samadi.com/writing/ai-document-review-claim-evidence-checklist.html): A document-review checklist by Ahmadreza Samadi: write the claim, locate its supporting evidence, then resolve the gap or keep it visible.
+- [AI document review checklist for checking claims](https://a-samadi.com/writing/ai-document-review-claim-evidence-checklist.html): Use this AI document review checklist to match a claim to its evidence, reproduce a calculation and flag what a reviewer still needs to decide.
 - [Building leak alerts and the response checklist](https://a-samadi.com/writing/building-leak-alert-response-checklist.html): A fictional building leak alert shows why a named responder, a location check and a recorded outcome matter. Three questions to ask before buying a sensor.
 - [Where wearable AI runs, from the sensor to the cloud](https://a-samadi.com/writing/where-wearable-ai-computation-runs.html): A wearable can process a signal near its sensor and still rely on a cloud service. Check which tasks run locally and what works without a connection.
 - [How on-device AI scam warnings work](https://a-samadi.com/writing/on-device-ai-scam-warnings-explained.html): Ahmadreza Samadi explains AI scam warnings: stop a rushed action, verify through a trusted separate contact route and keep uncertainty visible.
 - [BACnet explained through a thermostat and controller](https://a-samadi.com/writing/bacnet-building-devices-common-language.html): Ahmadreza Samadi explains BACnet building integration: identify the devices, data and commands, and who verifies that they work together.
 - [Checking AI map answers by place, date and source](https://a-samadi.com/writing/geospatial-ai-map-answer-review.html): Ahmadreza Samadi’s geospatial AI checklist: check the boundary, date, source and assumptions behind a map answer; keep unsupported conclusions open.
 - [Why your phone puts you across the street](https://a-samadi.com/writing/phone-location-across-street.html): Tall buildings can reflect satellite signals and move the dot on your phone’s map. See how a rider and driver can agree on the right side of the street.
-- [AI agents need shared notes, and a way to check them](https://a-samadi.com/writing/ai-agents-shared-notebook.html): A fictional repair workshop explains reusable agent knowledge, context checks and a boundary for private project information.
+- [How AI agents can share knowledge without repeating errors](https://a-samadi.com/writing/ai-agents-shared-notebook.html): Before an AI agent reuses a previous fix, check the version, test conditions and evidence of success. Keep shared notes separate from permission to act.
 - [Tesla says Roadster can fly: three questions to ask](https://a-samadi.com/writing/tesla-roadster-flight-claim.html): What did Tesla claim about the Roadster, who could get it and where could it be used? Separate the company’s October description from evidence of approval.
 - [Rent or buy a home? Five numbers for the comparison](https://a-samadi.com/writing/rent-or-buy-five-numbers.html): Compare rent, ownership payments, upfront cash, years in the home and net sale proceeds. A three-year example shows why you should count principal only once.
 - [Human review of property AI results before sign-off](https://a-samadi.com/writing/human-review-property-ai-checklist.html): Use this property checklist to match a claim to the right unit, inspect the source and record who can stop the action. Includes the scope of NIST AI 600-1.
@@ -93,17 +93,17 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 - [How cold outdoor air can help warm a home](https://a-samadi.com/writing/heat-pump-moves-heat-explained.html): Ahmadreza Samadi explains how a heat pump moves heat through a fictional home and an illustrative energy balance, with an English animated film.
 - [AI agents: ability is not authority](https://a-samadi.com/writing/ai-agent-permissions-ability-authority.html): Ahmadreza Samadi uses a fictional invoice to explain business AI permissions: the boundaries between reading, drafting and approving an action.
 - [How Dubai service charges change what an owner keeps](https://a-samadi.com/writing/dubai-service-charge-same-rent.html): Two fictional Dubai apartments each rent for AED 80,000 a year. Compare their service charges and see why one leaves AED 8,000 less before other costs.
-- [RAG: check the record behind an AI answer](https://a-samadi.com/writing/rag-check-business-records.html): In a fictional hotel, Leila asks an AI assistant for a meeting-room quote. Before sending its fluent answer, she checks the source and finds an old price list.
+- [Why a RAG chatbot can quote an outdated price](https://a-samadi.com/writing/rag-check-business-records.html): A retrieval system can find a real price list that no longer applies. Verify the source, approval and effective date before quoting a customer.
 - [Dubai project escrow: control is not a guarantee](https://a-samadi.com/writing/dubai-project-escrow-controls.html): Fictional buyer Rami sees a model of an unfinished building and asks which records support its payment instructions. No real project or account is represented.
-- [AI computer use: check the result, not just the click](https://a-samadi.com/writing/computer-agent-check-result.html): In a fictional parcel studio, Nora asks an AI helper for a label. A panel moves before the click arrives: the cursor moves, but the label is still missing.
+- [How to check whether an AI agent completed a task](https://a-samadi.com/writing/computer-agent-check-result.html): A computer agent can click the right place and still miss the intended result. Learn how to check for a saved shipping label before trying again.
 - [Property Comparables: Checking the Source of Each Price](https://a-samadi.com/writing/property-comparables-evidence.html): A nearby asking price and an older agreed sale can represent different evidence. Check the source, date and property details before comparing the figures.
 - [How to Check Data Freshness in a Building Digital Twin](https://a-samadi.com/writing/building-digital-twin-data-freshness.html): Check what equipment the data describes, when it was observed and whether the feed is updating. Follow an example with an old building reading.
-- [Prompt injection: give documents less power](https://a-samadi.com/writing/prompt-injection-layered-controls.html): A fictional theatre shows why a document should not control an AI assistant. Fewer tools, content checks and human approval can limit misleading instructions.
-- [AI research output needs examination and understanding](https://a-samadi.com/writing/ai-research-examination-understanding.html): Zara reviews an AI-generated research result. Follow her questions about the evidence, assumptions and limitations behind the answer in this fictional case.
+- [How to limit prompt injection from uploaded documents](https://a-samadi.com/writing/prompt-injection-layered-controls.html): An uploaded document can contain instructions aimed at an AI assistant. Limit access, separate reading from sending and test the approval step.
+- [How to verify AI research before using the result](https://a-samadi.com/writing/ai-research-examination-understanding.html): Check the source data, reproduce a key step and explain what could change an AI research result before relying on it for a business decision.
 - [Cash conversion cycle: follow the three clocks](https://a-samadi.com/writing/cash-conversion-cycle-clocks.html): Add inventory days to collection days and subtract supplier payment days. A fictional lamp workshop shows what a 35-day cash conversion cycle means.
-- [Structured AI output: correct shape is not truth](https://a-samadi.com/writing/structured-output-source-checks.html): Follow Noor as she checks a delivery date against a supplier quote. A fictional example shows how an AI response can fit its schema and still get a fact wrong.
+- [How to verify structured AI output against the source](https://a-samadi.com/writing/structured-output-source-checks.html): A valid JSON response can still contain a made-up delivery date. Check the format, the supporting passage and the business rule before using it.
 - [What a Building Energy Audit Checks Before You Buy](https://a-samadi.com/writing/building-energy-audit-decisions.html): Follow a fictional building manager from a high energy bill to an audit of equipment and operating patterns before she decides what to replace.
-- [More AI agents can expose a shared bottleneck](https://a-samadi.com/writing/agent-workflow-shared-bottlenecks.html): In a fictional dispatch library, every helper needs the same key. Follow the queue to see which tasks an extra agent can take on and which still have to wait.
+- [Why adding more AI agents can leave a workflow slow](https://a-samadi.com/writing/agent-workflow-shared-bottlenecks.html): Measure where a task waits before adding more AI agents. A shared approval queue can cap completed work even when agents produce drafts faster.
 - [How to test an AI document tool before you buy](https://a-samadi.com/writing/buying-ai-document-tools/): Run a supplier demonstration with conflicting invoices and legitimate exceptions. See who can stop a payment, correct a record and approve the next step.
 - [ChatGPT prompt to compare two documents for differences](https://a-samadi.com/writing/compare-two-documents/): A ChatGPT prompt to compare two documents, a worked invoice example and a check for differences the answer may miss before you approve a payment.
 - [When not to use AI at work](https://a-samadi.com/writing/when-not-to-use-ai/): When not to use AI at work, how to spot an unsupported answer and how to put a human in the loop before an invoice is approved.
@@ -207,18 +207,18 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Hamrah e Aval (MCI) (Arabic)](https://a-samadi.com/ar/work/mci.html) · [Markdown](https://a-samadi.com/ar/work/mci.md)
 * [Oxfam Novib: a data foundation for CRM and analytics (Arabic)](https://a-samadi.com/ar/work/oxfam-novib.html) · [Markdown](https://a-samadi.com/ar/work/oxfam-novib.md)
 * [Ahmadreza Samadi at Royal Abraj Group (Arabic)](https://a-samadi.com/ar/work/royal-abraj.html) · [Markdown](https://a-samadi.com/ar/work/royal-abraj.md)
-* [More agents. The same queue. (Arabic)](https://a-samadi.com/ar/writing/agent-workflow-shared-bottlenecks.html) · [Markdown](https://a-samadi.com/ar/writing/agent-workflow-shared-bottlenecks.md)
+* [Why adding more AI agents can leave a workflow slow (Arabic)](https://a-samadi.com/ar/writing/agent-workflow-shared-bottlenecks.html) · [Markdown](https://a-samadi.com/ar/writing/agent-workflow-shared-bottlenecks.md)
 * [AI agents: ability is not authority (Arabic)](https://a-samadi.com/ar/writing/ai-agent-permissions-ability-authority.html) · [Markdown](https://a-samadi.com/ar/writing/ai-agent-permissions-ability-authority.md)
 * [AI agent permissions for a small business (Arabic)](https://a-samadi.com/ar/writing/ai-agent-safety-boundaries.html) · [Markdown](https://a-samadi.com/ar/writing/ai-agent-safety-boundaries.md)
-* [AI agents need shared notes, and a way to check them (Arabic)](https://a-samadi.com/ar/writing/ai-agents-shared-notebook.html) · [Markdown](https://a-samadi.com/ar/writing/ai-agents-shared-notebook.md)
+* [How AI agents can share knowledge without repeating errors (Arabic)](https://a-samadi.com/ar/writing/ai-agents-shared-notebook.html) · [Markdown](https://a-samadi.com/ar/writing/ai-agents-shared-notebook.md)
 * [AI cost per task and per accepted result (Arabic)](https://a-samadi.com/ar/writing/ai-cost-per-verified-result.html) · [Markdown](https://a-samadi.com/ar/writing/ai-cost-per-verified-result.md)
 * [What makes a building ready for AI data centers? (Arabic)](https://a-samadi.com/ar/writing/ai-data-center-site-readiness.html) · [Markdown](https://a-samadi.com/ar/writing/ai-data-center-site-readiness.md)
-* [What supports each claim in an AI document review? (Arabic)](https://a-samadi.com/ar/writing/ai-document-review-claim-evidence-checklist.html) · [Markdown](https://a-samadi.com/ar/writing/ai-document-review-claim-evidence-checklist.md)
+* [AI document review checklist for checking claims (Arabic)](https://a-samadi.com/ar/writing/ai-document-review-claim-evidence-checklist.html) · [Markdown](https://a-samadi.com/ar/writing/ai-document-review-claim-evidence-checklist.md)
 * [AI property valuation: what an estimate misses (Arabic)](https://a-samadi.com/ar/writing/ai-home-value-estimates.html) · [Markdown](https://a-samadi.com/ar/writing/ai-home-value-estimates.md)
 * [AI in real estate decisions: where AI should stop (Arabic)](https://a-samadi.com/ar/writing/ai-human-review-real-estate.html) · [Markdown](https://a-samadi.com/ar/writing/ai-human-review-real-estate.md)
 * [Why does moving data matter for AI chips? (Arabic)](https://a-samadi.com/ar/writing/ai-inference-memory-movement-explained.html) · [Markdown](https://a-samadi.com/ar/writing/ai-inference-memory-movement-explained.md)
 * [Why can 8% rental yield still leave a cash shortfall? (Arabic)](https://a-samadi.com/ar/writing/ai-rental-yield-cash-flow.html) · [Markdown](https://a-samadi.com/ar/writing/ai-rental-yield-cash-flow.md)
-* [AI wrote the result. People still need to understand it. (Arabic)](https://a-samadi.com/ar/writing/ai-research-examination-understanding.html) · [Markdown](https://a-samadi.com/ar/writing/ai-research-examination-understanding.md)
+* [How to verify AI research before using the result (Arabic)](https://a-samadi.com/ar/writing/ai-research-examination-understanding.html) · [Markdown](https://a-samadi.com/ar/writing/ai-research-examination-understanding.md)
 * [AVM vs appraisal: which fits your decision? (Arabic)](https://a-samadi.com/ar/writing/avm-vs-appraisal.html) · [Markdown](https://a-samadi.com/ar/writing/avm-vs-appraisal.md)
 * [How does a thermostat share data over BACnet? (Arabic)](https://a-samadi.com/ar/writing/bacnet-building-devices-common-language.html) · [Markdown](https://a-samadi.com/ar/writing/bacnet-building-devices-common-language.md)
 * [I build AI, and I run a business that has to live with it (Arabic)](https://a-samadi.com/ar/writing/build-ai-run-a-business.html) · [Markdown](https://a-samadi.com/ar/writing/build-ai-run-a-business.md)
@@ -226,10 +226,10 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Before buying a new machine, find where the energy goes (Arabic)](https://a-samadi.com/ar/writing/building-energy-audit-decisions.html) · [Markdown](https://a-samadi.com/ar/writing/building-energy-audit-decisions.md)
 * [How does a laser scan become a building record? (Arabic)](https://a-samadi.com/ar/writing/building-laser-scans-point-clouds-explained.html) · [Markdown](https://a-samadi.com/ar/writing/building-laser-scans-point-clouds-explained.md)
 * [Who follows up when a building reports a leak? (Arabic)](https://a-samadi.com/ar/writing/building-leak-alert-response-checklist.html) · [Markdown](https://a-samadi.com/ar/writing/building-leak-alert-response-checklist.md)
-* [The AI demo passed. The real work did not. (Arabic)](https://a-samadi.com/ar/writing/business-ai-evaluation-cases.html) · [Markdown](https://a-samadi.com/ar/writing/business-ai-evaluation-cases.md)
+* [How to test an AI tool before using it in a business (Arabic)](https://a-samadi.com/ar/writing/business-ai-evaluation-cases.html) · [Markdown](https://a-samadi.com/ar/writing/business-ai-evaluation-cases.md)
 * [The sale happened. The cash is still on its way. (Arabic)](https://a-samadi.com/ar/writing/cash-conversion-cycle-clocks.html) · [Markdown](https://a-samadi.com/ar/writing/cash-conversion-cycle-clocks.md)
 * [How does ChatGPT's Intelligent UI work? (Arabic)](https://a-samadi.com/ar/writing/chatgpt-intelligent-ui-explained.html) · [Markdown](https://a-samadi.com/ar/writing/chatgpt-intelligent-ui-explained.md)
-* [The button moved. The AI did not notice. (Arabic)](https://a-samadi.com/ar/writing/computer-agent-check-result.html) · [Markdown](https://a-samadi.com/ar/writing/computer-agent-check-result.md)
+* [How to check whether an AI agent completed a task (Arabic)](https://a-samadi.com/ar/writing/computer-agent-check-result.html) · [Markdown](https://a-samadi.com/ar/writing/computer-agent-check-result.md)
 * [Connected AI apps: access, scope and approval (Arabic)](https://a-samadi.com/ar/writing/connected-ai-apps.html) · [Markdown](https://a-samadi.com/ar/writing/connected-ai-apps.md)
 * [The money has a project name (Arabic)](https://a-samadi.com/ar/writing/dubai-project-escrow-controls.html) · [Markdown](https://a-samadi.com/ar/writing/dubai-project-escrow-controls.md)
 * [Dubai property buying costs, item by item (Arabic)](https://a-samadi.com/ar/writing/dubai-property-buying-costs.html) · [Markdown](https://a-samadi.com/ar/writing/dubai-property-buying-costs.md)
@@ -255,14 +255,14 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [How passkeys work: why Face ID is not your password (Arabic)](https://a-samadi.com/ar/writing/passkeys-face-id.html) · [Markdown](https://a-samadi.com/ar/writing/passkeys-face-id.md)
 * [Why your phone puts you across the street (Arabic)](https://a-samadi.com/ar/writing/phone-location-across-street.html) · [Markdown](https://a-samadi.com/ar/writing/phone-location-across-street.md)
 * [How can a profitable business run out of cash? (Arabic)](https://a-samadi.com/ar/writing/profitable-but-out-of-cash.html) · [Markdown](https://a-samadi.com/ar/writing/profitable-but-out-of-cash.md)
-* [The document tried to become the boss (Arabic)](https://a-samadi.com/ar/writing/prompt-injection-layered-controls.html) · [Markdown](https://a-samadi.com/ar/writing/prompt-injection-layered-controls.md)
+* [How to limit prompt injection from uploaded documents (Arabic)](https://a-samadi.com/ar/writing/prompt-injection-layered-controls.html) · [Markdown](https://a-samadi.com/ar/writing/prompt-injection-layered-controls.md)
 * [Next door is not always comparable (Arabic)](https://a-samadi.com/ar/writing/property-comparables-evidence.html) · [Markdown](https://a-samadi.com/ar/writing/property-comparables-evidence.md)
 * [How does property data enrichment connect the right records? (Arabic)](https://a-samadi.com/ar/writing/property-data-enrichment.html) · [Markdown](https://a-samadi.com/ar/writing/property-data-enrichment.md)
-* [The confident answer from the old price list (Arabic)](https://a-samadi.com/ar/writing/rag-check-business-records.html) · [Markdown](https://a-samadi.com/ar/writing/rag-check-business-records.md)
+* [Why a RAG chatbot can quote an outdated price (Arabic)](https://a-samadi.com/ar/writing/rag-check-business-records.html) · [Markdown](https://a-samadi.com/ar/writing/rag-check-business-records.md)
 * [Rent or buy: the five numbers that decide it (Arabic)](https://a-samadi.com/ar/writing/rent-or-buy-five-numbers.html) · [Markdown](https://a-samadi.com/ar/writing/rent-or-buy-five-numbers.md)
 * [How can a smaller AI model fit a useful task? (Arabic)](https://a-samadi.com/ar/writing/small-ai-models-task-routing-explained.html) · [Markdown](https://a-samadi.com/ar/writing/small-ai-models-task-routing-explained.md)
 * [How to start using AI in a small business (Arabic)](https://a-samadi.com/ar/writing/start-with-the-decision.html) · [Markdown](https://a-samadi.com/ar/writing/start-with-the-decision.md)
-* [The form was perfect. The answer was wrong. (Arabic)](https://a-samadi.com/ar/writing/structured-output-source-checks.html) · [Markdown](https://a-samadi.com/ar/writing/structured-output-source-checks.md)
+* [How to verify structured AI output against the source (Arabic)](https://a-samadi.com/ar/writing/structured-output-source-checks.html) · [Markdown](https://a-samadi.com/ar/writing/structured-output-source-checks.md)
 * [Tesla says Roadster can fly: three questions to ask (Arabic)](https://a-samadi.com/ar/writing/tesla-roadster-flight-claim.html) · [Markdown](https://a-samadi.com/ar/writing/tesla-roadster-flight-claim.md)
 * [How to check an image claim, AI-made or not (Arabic)](https://a-samadi.com/ar/writing/verify-ai-image-claims.html) · [Markdown](https://a-samadi.com/ar/writing/verify-ai-image-claims.md)
 * [How a virtual PC can use your real printer (Arabic)](https://a-samadi.com/ar/writing/virtual-machine-device-sharing-explained.html) · [Markdown](https://a-samadi.com/ar/writing/virtual-machine-device-sharing-explained.md)
@@ -316,18 +316,18 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Hamrah e Aval (MCI) (Persian)](https://a-samadi.com/fa/work/mci.html) · [Markdown](https://a-samadi.com/fa/work/mci.md)
 * [Oxfam Novib: a data foundation for CRM and analytics (Persian)](https://a-samadi.com/fa/work/oxfam-novib.html) · [Markdown](https://a-samadi.com/fa/work/oxfam-novib.md)
 * [Ahmadreza Samadi at Royal Abraj Group (Persian)](https://a-samadi.com/fa/work/royal-abraj.html) · [Markdown](https://a-samadi.com/fa/work/royal-abraj.md)
-* [More agents. The same queue. (Persian)](https://a-samadi.com/fa/writing/agent-workflow-shared-bottlenecks.html) · [Markdown](https://a-samadi.com/fa/writing/agent-workflow-shared-bottlenecks.md)
+* [Why adding more AI agents can leave a workflow slow (Persian)](https://a-samadi.com/fa/writing/agent-workflow-shared-bottlenecks.html) · [Markdown](https://a-samadi.com/fa/writing/agent-workflow-shared-bottlenecks.md)
 * [AI agents: ability is not authority (Persian)](https://a-samadi.com/fa/writing/ai-agent-permissions-ability-authority.html) · [Markdown](https://a-samadi.com/fa/writing/ai-agent-permissions-ability-authority.md)
 * [AI agent permissions for a small business (Persian)](https://a-samadi.com/fa/writing/ai-agent-safety-boundaries.html) · [Markdown](https://a-samadi.com/fa/writing/ai-agent-safety-boundaries.md)
-* [AI agents need shared notes, and a way to check them (Persian)](https://a-samadi.com/fa/writing/ai-agents-shared-notebook.html) · [Markdown](https://a-samadi.com/fa/writing/ai-agents-shared-notebook.md)
+* [How AI agents can share knowledge without repeating errors (Persian)](https://a-samadi.com/fa/writing/ai-agents-shared-notebook.html) · [Markdown](https://a-samadi.com/fa/writing/ai-agents-shared-notebook.md)
 * [AI cost per task and per accepted result (Persian)](https://a-samadi.com/fa/writing/ai-cost-per-verified-result.html) · [Markdown](https://a-samadi.com/fa/writing/ai-cost-per-verified-result.md)
 * [What makes a building ready for AI data centers? (Persian)](https://a-samadi.com/fa/writing/ai-data-center-site-readiness.html) · [Markdown](https://a-samadi.com/fa/writing/ai-data-center-site-readiness.md)
-* [What supports each claim in an AI document review? (Persian)](https://a-samadi.com/fa/writing/ai-document-review-claim-evidence-checklist.html) · [Markdown](https://a-samadi.com/fa/writing/ai-document-review-claim-evidence-checklist.md)
+* [AI document review checklist for checking claims (Persian)](https://a-samadi.com/fa/writing/ai-document-review-claim-evidence-checklist.html) · [Markdown](https://a-samadi.com/fa/writing/ai-document-review-claim-evidence-checklist.md)
 * [AI property valuation: what an estimate misses (Persian)](https://a-samadi.com/fa/writing/ai-home-value-estimates.html) · [Markdown](https://a-samadi.com/fa/writing/ai-home-value-estimates.md)
 * [AI in real estate decisions: where AI should stop (Persian)](https://a-samadi.com/fa/writing/ai-human-review-real-estate.html) · [Markdown](https://a-samadi.com/fa/writing/ai-human-review-real-estate.md)
 * [Why does moving data matter for AI chips? (Persian)](https://a-samadi.com/fa/writing/ai-inference-memory-movement-explained.html) · [Markdown](https://a-samadi.com/fa/writing/ai-inference-memory-movement-explained.md)
 * [Why can 8% rental yield still leave a cash shortfall? (Persian)](https://a-samadi.com/fa/writing/ai-rental-yield-cash-flow.html) · [Markdown](https://a-samadi.com/fa/writing/ai-rental-yield-cash-flow.md)
-* [AI wrote the result. People still need to understand it. (Persian)](https://a-samadi.com/fa/writing/ai-research-examination-understanding.html) · [Markdown](https://a-samadi.com/fa/writing/ai-research-examination-understanding.md)
+* [How to verify AI research before using the result (Persian)](https://a-samadi.com/fa/writing/ai-research-examination-understanding.html) · [Markdown](https://a-samadi.com/fa/writing/ai-research-examination-understanding.md)
 * [AVM vs appraisal: which fits your decision? (Persian)](https://a-samadi.com/fa/writing/avm-vs-appraisal.html) · [Markdown](https://a-samadi.com/fa/writing/avm-vs-appraisal.md)
 * [How does a thermostat share data over BACnet? (Persian)](https://a-samadi.com/fa/writing/bacnet-building-devices-common-language.html) · [Markdown](https://a-samadi.com/fa/writing/bacnet-building-devices-common-language.md)
 * [I build AI, and I run a business that has to live with it (Persian)](https://a-samadi.com/fa/writing/build-ai-run-a-business.html) · [Markdown](https://a-samadi.com/fa/writing/build-ai-run-a-business.md)
@@ -335,11 +335,11 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Before buying a new machine, find where the energy goes (Persian)](https://a-samadi.com/fa/writing/building-energy-audit-decisions.html) · [Markdown](https://a-samadi.com/fa/writing/building-energy-audit-decisions.md)
 * [How does a laser scan become a building record? (Persian)](https://a-samadi.com/fa/writing/building-laser-scans-point-clouds-explained.html) · [Markdown](https://a-samadi.com/fa/writing/building-laser-scans-point-clouds-explained.md)
 * [Who follows up when a building reports a leak? (Persian)](https://a-samadi.com/fa/writing/building-leak-alert-response-checklist.html) · [Markdown](https://a-samadi.com/fa/writing/building-leak-alert-response-checklist.md)
-* [The AI demo passed. The real work did not. (Persian)](https://a-samadi.com/fa/writing/business-ai-evaluation-cases.html) · [Markdown](https://a-samadi.com/fa/writing/business-ai-evaluation-cases.md)
+* [How to test an AI tool before using it in a business (Persian)](https://a-samadi.com/fa/writing/business-ai-evaluation-cases.html) · [Markdown](https://a-samadi.com/fa/writing/business-ai-evaluation-cases.md)
 * [The sale happened. The cash is still on its way. (Persian)](https://a-samadi.com/fa/writing/cash-conversion-cycle-clocks.html) · [Markdown](https://a-samadi.com/fa/writing/cash-conversion-cycle-clocks.md)
 * [How does ChatGPT's Intelligent UI work? (Persian)](https://a-samadi.com/fa/writing/chatgpt-intelligent-ui-explained.html) · [Markdown](https://a-samadi.com/fa/writing/chatgpt-intelligent-ui-explained.md)
 * [ChatGPT prompt to compare two documents for differences (Persian)](https://a-samadi.com/fa/writing/compare-two-documents/) · [Markdown](https://a-samadi.com/fa/writing/compare-two-documents/index.md)
-* [The button moved. The AI did not notice. (Persian)](https://a-samadi.com/fa/writing/computer-agent-check-result.html) · [Markdown](https://a-samadi.com/fa/writing/computer-agent-check-result.md)
+* [How to check whether an AI agent completed a task (Persian)](https://a-samadi.com/fa/writing/computer-agent-check-result.html) · [Markdown](https://a-samadi.com/fa/writing/computer-agent-check-result.md)
 * [Connected AI apps: access, scope and approval (Persian)](https://a-samadi.com/fa/writing/connected-ai-apps.html) · [Markdown](https://a-samadi.com/fa/writing/connected-ai-apps.md)
 * [The money has a project name (Persian)](https://a-samadi.com/fa/writing/dubai-project-escrow-controls.html) · [Markdown](https://a-samadi.com/fa/writing/dubai-project-escrow-controls.md)
 * [Dubai property buying costs, item by item (Persian)](https://a-samadi.com/fa/writing/dubai-property-buying-costs.html) · [Markdown](https://a-samadi.com/fa/writing/dubai-property-buying-costs.md)
@@ -365,14 +365,14 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [How passkeys work: why Face ID is not your password (Persian)](https://a-samadi.com/fa/writing/passkeys-face-id.html) · [Markdown](https://a-samadi.com/fa/writing/passkeys-face-id.md)
 * [Why your phone puts you across the street (Persian)](https://a-samadi.com/fa/writing/phone-location-across-street.html) · [Markdown](https://a-samadi.com/fa/writing/phone-location-across-street.md)
 * [How can a profitable business run out of cash? (Persian)](https://a-samadi.com/fa/writing/profitable-but-out-of-cash.html) · [Markdown](https://a-samadi.com/fa/writing/profitable-but-out-of-cash.md)
-* [The document tried to become the boss (Persian)](https://a-samadi.com/fa/writing/prompt-injection-layered-controls.html) · [Markdown](https://a-samadi.com/fa/writing/prompt-injection-layered-controls.md)
+* [How to limit prompt injection from uploaded documents (Persian)](https://a-samadi.com/fa/writing/prompt-injection-layered-controls.html) · [Markdown](https://a-samadi.com/fa/writing/prompt-injection-layered-controls.md)
 * [Next door is not always comparable (Persian)](https://a-samadi.com/fa/writing/property-comparables-evidence.html) · [Markdown](https://a-samadi.com/fa/writing/property-comparables-evidence.md)
 * [How does property data enrichment connect the right records? (Persian)](https://a-samadi.com/fa/writing/property-data-enrichment.html) · [Markdown](https://a-samadi.com/fa/writing/property-data-enrichment.md)
-* [The confident answer from the old price list (Persian)](https://a-samadi.com/fa/writing/rag-check-business-records.html) · [Markdown](https://a-samadi.com/fa/writing/rag-check-business-records.md)
+* [Why a RAG chatbot can quote an outdated price (Persian)](https://a-samadi.com/fa/writing/rag-check-business-records.html) · [Markdown](https://a-samadi.com/fa/writing/rag-check-business-records.md)
 * [Rent or buy: the five numbers that decide it (Persian)](https://a-samadi.com/fa/writing/rent-or-buy-five-numbers.html) · [Markdown](https://a-samadi.com/fa/writing/rent-or-buy-five-numbers.md)
 * [How can a smaller AI model fit a useful task? (Persian)](https://a-samadi.com/fa/writing/small-ai-models-task-routing-explained.html) · [Markdown](https://a-samadi.com/fa/writing/small-ai-models-task-routing-explained.md)
 * [How to start using AI in a small business (Persian)](https://a-samadi.com/fa/writing/start-with-the-decision.html) · [Markdown](https://a-samadi.com/fa/writing/start-with-the-decision.md)
-* [The form was perfect. The answer was wrong. (Persian)](https://a-samadi.com/fa/writing/structured-output-source-checks.html) · [Markdown](https://a-samadi.com/fa/writing/structured-output-source-checks.md)
+* [How to verify structured AI output against the source (Persian)](https://a-samadi.com/fa/writing/structured-output-source-checks.html) · [Markdown](https://a-samadi.com/fa/writing/structured-output-source-checks.md)
 * [Tesla says Roadster can fly: three questions to ask (Persian)](https://a-samadi.com/fa/writing/tesla-roadster-flight-claim.html) · [Markdown](https://a-samadi.com/fa/writing/tesla-roadster-flight-claim.md)
 * [How to check an image claim, AI-made or not (Persian)](https://a-samadi.com/fa/writing/verify-ai-image-claims.html) · [Markdown](https://a-samadi.com/fa/writing/verify-ai-image-claims.md)
 * [How a virtual PC can use your real printer (Persian)](https://a-samadi.com/fa/writing/virtual-machine-device-sharing-explained.html) · [Markdown](https://a-samadi.com/fa/writing/virtual-machine-device-sharing-explained.md)
@@ -444,18 +444,18 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Hamrah e Aval (MCI) · Markdown](https://a-samadi.com/work/mci.md)
 * [Oxfam Novib: a data foundation for CRM and analytics · Markdown](https://a-samadi.com/work/oxfam-novib.md)
 * [Ahmadreza Samadi at Royal Abraj Group · Markdown](https://a-samadi.com/work/royal-abraj.md)
-* [More agents. The same queue. · Markdown](https://a-samadi.com/writing/agent-workflow-shared-bottlenecks.md)
+* [Why adding more AI agents can leave a workflow slow · Markdown](https://a-samadi.com/writing/agent-workflow-shared-bottlenecks.md)
 * [AI agents: ability is not authority · Markdown](https://a-samadi.com/writing/ai-agent-permissions-ability-authority.md)
 * [AI agent permissions for a small business · Markdown](https://a-samadi.com/writing/ai-agent-safety-boundaries.md)
-* [AI agents need shared notes, and a way to check them · Markdown](https://a-samadi.com/writing/ai-agents-shared-notebook.md)
+* [How AI agents can share knowledge without repeating errors · Markdown](https://a-samadi.com/writing/ai-agents-shared-notebook.md)
 * [AI cost per task and per accepted result · Markdown](https://a-samadi.com/writing/ai-cost-per-verified-result.md)
 * [What makes a building ready for AI data centers? · Markdown](https://a-samadi.com/writing/ai-data-center-site-readiness.md)
-* [What supports each claim in an AI document review? · Markdown](https://a-samadi.com/writing/ai-document-review-claim-evidence-checklist.md)
+* [AI document review checklist for checking claims · Markdown](https://a-samadi.com/writing/ai-document-review-claim-evidence-checklist.md)
 * [AI property valuation: what an estimate misses · Markdown](https://a-samadi.com/writing/ai-home-value-estimates.md)
 * [AI in real estate decisions: where AI should stop · Markdown](https://a-samadi.com/writing/ai-human-review-real-estate.md)
 * [Why does moving data matter for AI chips? · Markdown](https://a-samadi.com/writing/ai-inference-memory-movement-explained.md)
 * [Why can 8% rental yield still leave a cash shortfall? · Markdown](https://a-samadi.com/writing/ai-rental-yield-cash-flow.md)
-* [AI wrote the result. People still need to understand it. · Markdown](https://a-samadi.com/writing/ai-research-examination-understanding.md)
+* [How to verify AI research before using the result · Markdown](https://a-samadi.com/writing/ai-research-examination-understanding.md)
 * [AVM vs appraisal: which fits your decision? · Markdown](https://a-samadi.com/writing/avm-vs-appraisal.md)
 * [How does a thermostat share data over BACnet? · Markdown](https://a-samadi.com/writing/bacnet-building-devices-common-language.md)
 * [I build AI, and I run a business that has to live with it · Markdown](https://a-samadi.com/writing/build-ai-run-a-business.md)
@@ -463,12 +463,12 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Before buying a new machine, find where the energy goes · Markdown](https://a-samadi.com/writing/building-energy-audit-decisions.md)
 * [How does a laser scan become a building record? · Markdown](https://a-samadi.com/writing/building-laser-scans-point-clouds-explained.md)
 * [Who follows up when a building reports a leak? · Markdown](https://a-samadi.com/writing/building-leak-alert-response-checklist.md)
-* [The AI demo passed. The real work did not. · Markdown](https://a-samadi.com/writing/business-ai-evaluation-cases.md)
+* [How to test an AI tool before using it in a business · Markdown](https://a-samadi.com/writing/business-ai-evaluation-cases.md)
 * [How to test an AI document tool before you buy · Markdown](https://a-samadi.com/writing/buying-ai-document-tools/index.md)
 * [The sale happened. The cash is still on its way. · Markdown](https://a-samadi.com/writing/cash-conversion-cycle-clocks.md)
 * [How does ChatGPT's Intelligent UI work? · Markdown](https://a-samadi.com/writing/chatgpt-intelligent-ui-explained.md)
 * [ChatGPT prompt to compare two documents for differences · Markdown](https://a-samadi.com/writing/compare-two-documents/index.md)
-* [The button moved. The AI did not notice. · Markdown](https://a-samadi.com/writing/computer-agent-check-result.md)
+* [How to check whether an AI agent completed a task · Markdown](https://a-samadi.com/writing/computer-agent-check-result.md)
 * [Connected AI apps: access, scope and approval · Markdown](https://a-samadi.com/writing/connected-ai-apps.md)
 * [The money has a project name · Markdown](https://a-samadi.com/writing/dubai-project-escrow-controls.md)
 * [Dubai property buying costs, item by item · Markdown](https://a-samadi.com/writing/dubai-property-buying-costs.md)
@@ -494,14 +494,14 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [How passkeys work: why Face ID is not your password · Markdown](https://a-samadi.com/writing/passkeys-face-id.md)
 * [Why your phone puts you across the street · Markdown](https://a-samadi.com/writing/phone-location-across-street.md)
 * [How can a profitable business run out of cash? · Markdown](https://a-samadi.com/writing/profitable-but-out-of-cash.md)
-* [The document tried to become the boss · Markdown](https://a-samadi.com/writing/prompt-injection-layered-controls.md)
+* [How to limit prompt injection from uploaded documents · Markdown](https://a-samadi.com/writing/prompt-injection-layered-controls.md)
 * [Next door is not always comparable · Markdown](https://a-samadi.com/writing/property-comparables-evidence.md)
 * [How does property data enrichment connect the right records? · Markdown](https://a-samadi.com/writing/property-data-enrichment.md)
-* [The confident answer from the old price list · Markdown](https://a-samadi.com/writing/rag-check-business-records.md)
+* [Why a RAG chatbot can quote an outdated price · Markdown](https://a-samadi.com/writing/rag-check-business-records.md)
 * [Rent or buy: the five numbers that decide it · Markdown](https://a-samadi.com/writing/rent-or-buy-five-numbers.md)
 * [How can a smaller AI model fit a useful task? · Markdown](https://a-samadi.com/writing/small-ai-models-task-routing-explained.md)
 * [How to start using AI in a small business · Markdown](https://a-samadi.com/writing/start-with-the-decision.md)
-* [The form was perfect. The answer was wrong. · Markdown](https://a-samadi.com/writing/structured-output-source-checks.md)
+* [How to verify structured AI output against the source · Markdown](https://a-samadi.com/writing/structured-output-source-checks.md)
 * [Tesla says Roadster can fly: three questions to ask · Markdown](https://a-samadi.com/writing/tesla-roadster-flight-claim.md)
 * [How to check an image claim, AI-made or not · Markdown](https://a-samadi.com/writing/verify-ai-image-claims.md)
 * [How a virtual PC can use your real printer · Markdown](https://a-samadi.com/writing/virtual-machine-device-sharing-explained.md)

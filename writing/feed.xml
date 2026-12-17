@@ -96,9 +96,9 @@
       <guid isPermaLink="true">https://a-samadi.com/carousels/tech-trend-world-models-real-tests.html</guid>
     </item>
     <item>
-      <title>More agents. The same queue.</title>
+      <title>Why adding more AI agents can leave a workflow slow</title>
       <link>https://a-samadi.com/writing/agent-workflow-shared-bottlenecks.html</link>
-      <description>In a fictional dispatch library, every helper needs the same key. Follow the queue to see which tasks an extra agent can take on and which still have to wait.</description>
+      <description>Measure where a task waits before adding more AI agents. A shared approval queue can cap completed work even when agents produce drafts faster.</description>
       <dc:creator>Ahmadreza Samadi</dc:creator>
       <pubDate>Tue, 03 Nov 2026 15:37:36 GMT</pubDate>
       <guid isPermaLink="true">https://a-samadi.com/writing/agent-workflow-shared-bottlenecks.html</guid>
@@ -123,18 +123,18 @@
       <atom:link href="https://a-samadi.com/watch/cash-conversion-cycle-clocks.html" rel="related" type="text/html" />
     </item>
     <item>
-      <title>The form was perfect. The answer was wrong.</title>
+      <title>How to verify structured AI output against the source</title>
       <link>https://a-samadi.com/writing/structured-output-source-checks.html</link>
-      <description>Follow Noor as she checks a delivery date against a supplier quote. A fictional example shows how an AI response can fit its schema and still get a fact wrong.</description>
+      <description>A valid JSON response can still contain a made-up delivery date. Check the format, the supporting passage and the business rule before using it.</description>
       <dc:creator>Ahmadreza Samadi</dc:creator>
       <pubDate>Tue, 03 Nov 2026 15:37:36 GMT</pubDate>
       <guid isPermaLink="true">https://a-samadi.com/writing/structured-output-source-checks.html</guid>
       <atom:link href="https://a-samadi.com/watch/structured-output-source-checks.html" rel="related" type="text/html" />
     </item>
     <item>
-      <title>AI wrote the result. People still need to understand it.</title>
+      <title>How to verify AI research before using the result</title>
       <link>https://a-samadi.com/writing/ai-research-examination-understanding.html</link>
-      <description>Zara reviews an AI-generated research result. Follow her questions about the evidence, assumptions and limitations behind the answer in this fictional case.</description>
+      <description>Check the source data, reproduce a key step and explain what could change an AI research result before relying on it for a business decision.</description>
       <dc:creator>Ahmadreza Samadi</dc:creator>
       <pubDate>Mon, 02 Nov 2026 17:30:00 GMT</pubDate>
       <guid isPermaLink="true">https://a-samadi.com/writing/ai-research-examination-understanding.html</guid>
@@ -149,9 +149,9 @@
       <guid isPermaLink="true">https://a-samadi.com/carousels/tech-trend-ai-usage-not-outcomes.html</guid>
     </item>
     <item>
-      <title>The AI demo passed. The real work did not.</title>
+      <title>How to test an AI tool before using it in a business</title>
       <link>https://a-samadi.com/writing/business-ai-evaluation-cases.html</link>
-      <description>Ahmadreza Samadi explains why a polished AI demonstration does not establish reliability for the real task: choose evaluation cases from the work.</description>
+      <description>Test an AI tool on normal, incomplete and conflicting orders. Define a passing answer before the demonstration and count the mistakes that matter.</description>
       <dc:creator>Ahmadreza Samadi</dc:creator>
       <pubDate>Wed, 28 Oct 2026 17:30:00 GMT</pubDate>
       <guid isPermaLink="true">https://a-samadi.com/writing/business-ai-evaluation-cases.html</guid>
@@ -166,9 +166,9 @@
       <guid isPermaLink="true">https://a-samadi.com/carousels/tech-trend-assisted-permissions.html</guid>
     </item>
     <item>
-      <title>The document tried to become the boss</title>
+      <title>How to limit prompt injection from uploaded documents</title>
       <link>https://a-samadi.com/writing/prompt-injection-layered-controls.html</link>
-      <description>A fictional theatre shows why a document should not control an AI assistant. Fewer tools, content checks and human approval can limit misleading instructions.</description>
+      <description>An uploaded document can contain instructions aimed at an AI assistant. Limit access, separate reading from sending and test the approval step.</description>
       <dc:creator>Ahmadreza Samadi</dc:creator>
       <pubDate>Tue, 27 Oct 2026 17:30:00 GMT</pubDate>
       <guid isPermaLink="true">https://a-samadi.com/writing/prompt-injection-layered-controls.html</guid>
@@ -193,9 +193,9 @@
       <atom:link href="https://a-samadi.com/watch/property-comparables-evidence.html" rel="related" type="text/html" />
     </item>
     <item>
-      <title>The button moved. The AI did not notice.</title>
+      <title>How to check whether an AI agent completed a task</title>
       <link>https://a-samadi.com/writing/computer-agent-check-result.html</link>
-      <description>In a fictional parcel studio, Nora asks an AI helper for a label. A panel moves before the click arrives: the cursor moves, but the label is still missing.</description>
+      <description>A computer agent can click the right place and still miss the intended result. Learn how to check for a saved shipping label before trying again.</description>
       <dc:creator>Ahmadreza Samadi</dc:creator>
       <pubDate>Sat, 24 Oct 2026 22:00:44 GMT</pubDate>
       <guid isPermaLink="true">https://a-samadi.com/writing/computer-agent-check-result.html</guid>
@@ -211,9 +211,9 @@
       <atom:link href="https://a-samadi.com/watch/dubai-project-escrow-controls.html" rel="related" type="text/html" />
     </item>
     <item>
-      <title>The confident answer from the old price list</title>
+      <title>Why a RAG chatbot can quote an outdated price</title>
       <link>https://a-samadi.com/writing/rag-check-business-records.html</link>
-      <description>In a fictional hotel, Leila asks an AI assistant for a meeting-room quote. Before sending its fluent answer, she checks the source and finds an old price list.</description>
+      <description>A retrieval system can find a real price list that no longer applies. Verify the source, approval and effective date before quoting a customer.</description>
       <dc:creator>Ahmadreza Samadi</dc:creator>
       <pubDate>Thu, 22 Oct 2026 06:31:41 GMT</pubDate>
       <guid isPermaLink="true">https://a-samadi.com/writing/rag-check-business-records.html</guid>
@@ -288,9 +288,9 @@
       <atom:link href="https://a-samadi.com/watch/tesla-roadster-flight-claim.html" rel="related" type="text/html" />
     </item>
     <item>
-      <title>AI agents need shared notes, and a way to check them</title>
+      <title>How AI agents can share knowledge without repeating errors</title>
       <link>https://a-samadi.com/writing/ai-agents-shared-notebook.html</link>
-      <description>A fictional repair workshop explains reusable agent knowledge, context checks and a boundary for private project information.</description>
+      <description>Before an AI agent reuses a previous fix, check the version, test conditions and evidence of success. Keep shared notes separate from permission to act.</description>
       <dc:creator>Ahmadreza Samadi</dc:creator>
       <pubDate>Mon, 19 Oct 2026 06:43:02 GMT</pubDate>
       <guid isPermaLink="true">https://a-samadi.com/writing/ai-agents-shared-notebook.html</guid>
@@ -354,9 +354,9 @@
       <guid isPermaLink="true">https://a-samadi.com/writing/building-leak-alert-response-checklist.html</guid>
     </item>
     <item>
-      <title>What supports each claim in an AI document review?</title>
+      <title>AI document review checklist for checking claims</title>
       <link>https://a-samadi.com/writing/ai-document-review-claim-evidence-checklist.html</link>
-      <description>A document-review checklist by Ahmadreza Samadi: write the claim, locate its supporting evidence, then resolve the gap or keep it visible.</description>
+      <description>Use this AI document review checklist to match a claim to its evidence, reproduce a calculation and flag what a reviewer still needs to decide.</description>
       <dc:creator>Ahmadreza Samadi</dc:creator>
       <pubDate>Fri, 16 Oct 2026 20:11:04 GMT</pubDate>
       <guid isPermaLink="true">https://a-samadi.com/writing/ai-document-review-claim-evidence-checklist.html</guid>

@@ -1,16 +1,16 @@
 ---
 canonical: "https://a-samadi.com/fa/writing/business-ai-evaluation-cases.html"
 language: "fa"
-title: "ارزیابی هوش مصنوعی کسب‌وکار؛ کار واقعی را بسنجید"
+title: "چطور ابزار هوش مصنوعی را پیش از خرید آزمایش کنیم؟"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/writing/business-ai-evaluation-cases.html#article", "datePublished": "2026-10-28T21:00:00+03:30", "dateModified": "2026-12-15T11:42:09+03:30"}, {"entity": "https://a-samadi.com/fa/writing/business-ai-evaluation-cases.html", "dateModified": "2026-12-15T11:42:09+03:30"}, {"entity": "https://a-samadi.com/assets/writing/business-ai-evaluation-cases/film.mp4#video", "uploadDate": "2026-10-28T21:00:09+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/writing/business-ai-evaluation-cases.html#article", "datePublished": "2026-10-28T21:00:00+03:30", "dateModified": "2026-12-17T14:55:59+03:30"}, {"entity": "https://a-samadi.com/fa/writing/business-ai-evaluation-cases.html", "dateModified": "2026-12-17T14:55:59+03:30"}, {"entity": "https://a-samadi.com/assets/writing/business-ai-evaluation-cases/film.mp4#video", "uploadDate": "2026-10-28T21:00:09+03:30"}]
 ---
 
-# نمایش هوش مصنوعی موفق بود؛ کار واقعی نه
+# چطور ابزار هوش مصنوعی را پیش از خرید آزمایش کنیم؟
 
-نمایش جذاب، قابل‌اعتمادبودن در کار واقعی را ثابت نمی‌کند.
+برای آزمایش ابزار هوش مصنوعی، کاری از کسب و کار خودتان را با اطلاعات ساختگی بازسازی کنید. یک نمونهٔ کامل، یک مورد ناقص و یک مورد دارای اختلاف بدهید و نتیجه را با تصمیمی بسنجید که از قبل نوشته‌اید.
 
-[احمدرضا صمدی](https://a-samadi.com/fa/about.html) · 2026-10-28 · به‌روزرسانی ۱۵ دسامبر ۲۰۲۶
+[احمدرضا صمدی](https://a-samadi.com/fa/about.html) · 2026-10-28 · به‌روزرسانی ۱۷ دسامبر ۲۰۲۶
 
 توضیح‌گر پویانمایی انگلیسیِ اصیل با روایت مصنوعی، زیرنویس انگلیسی و نشان پیوستهٔ AS+a-samadi.com. لینا، نانوایی، دستیار هوش مصنوعی و موارد آزمون ابزارهای آموزشی خیالی‌اند. دادهٔ مشتری، آزمون واقعی هوش مصنوعی، دقت اندازه‌گیری‌شده یا تأیید محصول نمایش داده نمی‌شود.
 
@@ -29,6 +29,14 @@ dates: [{"entity": "https://a-samadi.com/fa/writing/business-ai-evaluation-cases
 ## محدودیت‌ها و توضیحات
 
 مثال‌ها خیالی‌اند و هیچ آزمون واقعی هوش مصنوعی اجرا نشده است. درصد دقت، نتیجهٔ مشتری یا رتبه‌بندی مدل ادعا نمی‌شود. کار واقعی ممکن است به بررسی متخصص نیاز داشته باشد؛ بررسی ماشینی منابع در اینجا همان بازبینی نیست.
+
+## از بین سه سفارش چند مورد را می‌شود تأیید کرد؟
+
+در مثال فرضی قنادی، سفارش اول زمان و تاریخ قطعی دارد. در دومی ساعت تحویل را ننوشته‌اند. برای سومی دو تاریخ مختلف ثبت شده است. در مورد دوم باید ساعت را از مشتری بپرسید و در مورد سوم اول تکلیف تاریخ را روشن کنید. اگر ابزار هر سه را تأیید کند، فقط یک تصمیم درست گرفته است. احمدرضا صمدی پیشنهاد می‌کند پیش از نمایش ابزار هوش مصنوعی، اقدام درست و سند هر سفارش را ثبت کنید.
+
+[انتخاب اولین کاربرد هوش مصنوعی در کسب و کار](https://a-samadi.com/fa/writing/start-with-the-decision.html)
+
+بازنگری ۱۷ دسامبر ۲۰۲۶ با کمک هوش مصنوعی.
 
 ## منابع
 

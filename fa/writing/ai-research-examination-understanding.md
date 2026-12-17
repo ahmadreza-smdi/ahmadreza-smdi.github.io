@@ -1,16 +1,16 @@
 ---
 canonical: "https://a-samadi.com/fa/writing/ai-research-examination-understanding.html"
 language: "fa"
-title: "خروجی پژوهشی هوش مصنوعی همچنان به بررسی و فهم نیاز دارد"
+title: "چطور نتیجهٔ تحقیق هوش مصنوعی را راستی‌آزمایی کنیم؟"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/writing/ai-research-examination-understanding.html#article", "datePublished": "2026-11-02T21:00:00+03:30", "dateModified": "2026-12-15T11:42:09+03:30"}, {"entity": "https://a-samadi.com/fa/writing/ai-research-examination-understanding.html", "dateModified": "2026-12-15T11:42:09+03:30"}, {"entity": "https://a-samadi.com/assets/writing/ai-research-examination-understanding/film.mp4#video", "uploadDate": "2026-11-02T21:00:16+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/writing/ai-research-examination-understanding.html#article", "datePublished": "2026-11-02T21:00:00+03:30", "dateModified": "2026-12-17T14:55:59+03:30"}, {"entity": "https://a-samadi.com/fa/writing/ai-research-examination-understanding.html", "dateModified": "2026-12-17T14:55:59+03:30"}, {"entity": "https://a-samadi.com/assets/writing/ai-research-examination-understanding/film.mp4#video", "uploadDate": "2026-11-02T21:00:16+03:30"}]
 ---
 
-# هوش مصنوعی نتیجه را نوشت؛ انسان‌ها هنوز باید آن را بفهمند
+# چطور نتیجهٔ تحقیق هوش مصنوعی را راستی‌آزمایی کنیم؟
 
-زارا، هماهنگ‌کنندهٔ پژوهش خیالی، نتیجه‌ای تولیدشده با هوش مصنوعی دریافت می‌کند. پاسخ آراسته به‌تنهایی نمی‌گوید چه فرض‌هایی پشت آن است، چه چیزی بررسی شده یا محدودیت‌ها چه معنایی دارند.
+برای راستی‌آزمایی تحقیق هوش مصنوعی، جدول یا مدرک اصلی را باز کنید و مرحله‌ای را تکرار کنید که روی تصمیم اثر دارد. از مسئول بررسی بخواهید بگوید با تغییر کدام فرض نتیجه عوض می‌شود.
 
-[احمدرضا صمدی](https://a-samadi.com/fa/about.html) · 2026-11-02 · به‌روزرسانی ۱۵ دسامبر ۲۰۲۶
+[احمدرضا صمدی](https://a-samadi.com/fa/about.html) · 2026-11-02 · به‌روزرسانی ۱۷ دسامبر ۲۰۲۶
 
 پویانمایی خیالی اصیل با گویندگی مصنوعی انگلیسی و زیرنویس انگلیسی. گویندگی، صدای ضبط‌شدهٔ احمدرضا صمدی نیست. زارا، گلخانه و نتیجه ابزارهای آموزشی‌اند؛ هیچ نتیجهٔ علمی واقعی، تأیید قضیه یا بررسی مستقل کارشناسی بازنمایی نمی‌شود.
 
@@ -33,6 +33,14 @@ dates: [{"entity": "https://a-samadi.com/fa/writing/ai-research-examination-unde
 ## دربارهٔ نویسنده
 
 Ahmadreza Samadi — https://a-samadi.com
+
+## کدام فروشگاه شکایت بیشتری داشته؟
+
+در یک گزارش فرضی، شعبهٔ اول با ۶۰۰ سفارش ۱۲ شکایت داشته و شعبهٔ دوم با ۳۰۰ سفارش ۹ شکایت. تعداد شکایت‌های شعبهٔ اول بیشتر است ولی نرخ شکایت آن ۲ درصد است و شعبهٔ دوم ۳ درصد. پیش از مقایسه مطمئن شوید هر دو شعبه سفارش و شکایت را یکسان تعریف کرده‌اند و بازهٔ گزارش یکی است. برای بررسی پژوهش با هوش مصنوعی، احمدرضا صمدی پیشنهاد می‌کند محاسبهٔ تعیین‌کننده را دوباره انجام دهید و فرضی را پیدا کنید که نتیجه را عوض می‌کند.
+
+[چه وقت به پاسخ هوش مصنوعی اعتماد نکنیم؟](https://a-samadi.com/fa/writing/why-ai-sounds-confident.html)
+
+بازنگری ۱۷ دسامبر ۲۰۲۶ با کمک هوش مصنوعی.
 
 ## منابع
 

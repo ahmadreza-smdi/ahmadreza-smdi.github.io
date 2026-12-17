@@ -1,14 +1,14 @@
 ---
 canonical: "https://a-samadi.com/fa/writing/computer-agent-check-result.html"
 language: "fa"
-title: "کار با رایانه توسط هوش مصنوعی؛ نتیجه را بررسی کنید"
+title: "از کجا بفهمیم ایجنت هوش مصنوعی کار را انجام داده؟"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/writing/computer-agent-check-result.html#article", "datePublished": "2026-10-25T01:30:44+03:30", "dateModified": "2026-10-25T01:30:44+03:30"}, {"entity": "https://a-samadi.com/fa/writing/computer-agent-check-result.html", "dateModified": "2026-11-09T18:45:24+03:30"}, {"entity": "https://a-samadi.com/assets/writing/computer-agent-check-result/film.mp4#video", "uploadDate": "2026-10-24T21:00:08+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/writing/computer-agent-check-result.html#article", "datePublished": "2026-10-25T01:30:44+03:30", "dateModified": "2026-12-17T14:55:59+03:30"}, {"entity": "https://a-samadi.com/fa/writing/computer-agent-check-result.html", "dateModified": "2026-12-17T14:55:59+03:30"}, {"entity": "https://a-samadi.com/assets/writing/computer-agent-check-result/film.mp4#video", "uploadDate": "2026-10-24T21:00:08+03:30"}]
 ---
 
-# دکمه جابه‌جا شد؛ هوش مصنوعی متوجه نشد
+# از کجا بفهمیم ایجنت هوش مصنوعی کار را انجام داده؟
 
-در کارگاه خیالی بسته‌بندی، نورا از دستیار هوش مصنوعی می‌خواهد برچسبی آماده کند. پیش از رسیدن کلیک، پنلی جابه‌جا می‌شود. نشانگر حرکت می‌کند، اما برچسب هنوز آماده نیست. این مثال یک احتمال خطاست، نه محمولهٔ مشاهده‌شده یا آزمون محصول.
+برای اطمینان از انجام کار، نتیجه را در خود سامانه پیدا کنید. اگر دستیار می‌گوید برچسب آماده شده، شمارهٔ رهگیری و برچسب ذخیره‌شده را در همان سفارش ببینید و بعد تصمیم بگیرید دوباره تلاش کنید یا خیر.
 
 [احمدرضا صمدی](https://a-samadi.com/fa/about.html) · 2026-10-25
 
@@ -29,6 +29,14 @@ dates: [{"entity": "https://a-samadi.com/fa/writing/computer-agent-check-result.
 ## محدودیت‌ها
 
 شخصیت‌ها و رابط خیالی‌اند. این توضیح با کمک ماشین و بررسی منابع تهیه شده و ادعای قابلیت اطمینان اندازه‌گیری‌شده، راستی‌آزمایی انسانی یا بررسی گویشور بومی ندارد. این یک محمولهٔ مشاهده‌شده یا آزمون محصول نیست.
+
+## اگر جای دکمه عوض شده باشد چه کنیم؟
+
+در مثال فرضی کارگاه بسته‌بندی، نورا از دستیار می‌خواهد برچسب بسازد. پیش از کلیک، پنجره جابه‌جا می‌شود. شاید برچسب در پرونده ثبت شده باشد و فقط روی صفحه نبینید. اول سابقهٔ سفارش را باز کنید. اگر شمارهٔ رهگیری موجود است همان برچسب را چاپ کنید. اگر وضعیت هنوز روشن نیست، دست نگه دارید. به پیشنهاد احمدرضا صمدی، تکرار کار ایجنت باید به وضعیت ثبت‌شدهٔ سفارش بستگی داشته باشد.
+
+[اختیار ایجنت را چطور تعیین کنیم؟](https://a-samadi.com/fa/writing/ai-agent-safety-boundaries.html)
+
+بازنگری ۱۷ دسامبر ۲۰۲۶ با کمک هوش مصنوعی.
 
 ## منابع
 
