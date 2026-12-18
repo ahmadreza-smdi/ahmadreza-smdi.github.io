@@ -110,6 +110,8 @@ dates: [{"entity": "https://a-samadi.com/ar/topics/tech-explained.html#page", "d
 
 [افتح دليل «قبل أن تبني نظام الذكاء الاصطناعي»](https://a-samadi.com/ar/tools/before-you-build-ai.html)
 
+[هل وصل آخر توجيه إلى المساعد؟ جرّب المهمة نفسها بثلاث نسخ من المحادثة.](https://a-samadi.com/ar/studies/ai-instruction-test/)
+
 ## تابع القراءة
 
 [الذكاء الاصطناعي في العقارات](https://a-samadi.com/ar/topics/ai-real-estate.html): تابع مع معلومات العقارات والمراجعة البشرية والذكاء الاصطناعي الذي يبدأ بالقرار.

@@ -46,6 +46,8 @@ class Catalogues(unittest.TestCase):
                           '23 of 60 fictional cases', 'It does not measure AI accuracy.',
                           'the 26 EU countries with unflagged estimates', 'the gap widened in percentage points',
                           '20 extra minutes of review', 'four fewer accepted results',
+                          'the last three messages contain the deciding instruction', 'No model was scored.',
+                          'The guessing rule missed one explicit stop.', 'These are scripted replies.',
                           'Four pairs of answers cited exactly the same set of links', 'five of the 24 pairs look more similar'):
                 self.assertIn(claim, section)
             for path in catalog.BUSINESS_PATHS:

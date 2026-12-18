@@ -678,7 +678,7 @@
   "study": {
     "max_bytes": 311296,
     "max_task_ms": 300,
-    "code_sha256": "3b0c3d52398df96de67d635d9a243726d149c7228d897ae513dba6619c882e80",
+    "code_sha256": "cb5f932a10bf01af94cb13792bd5cdea045975f581c1e609f370a7b2453e30d3",
     "samples": {
       "studies/rent-burden/index.html": {
         "html_sha256": "27079516cc69e8f383501f9a8e2298838e6df30d3da79b55706a205dcb300416",
@@ -782,6 +782,56 @@
       },
       "fa/studies/business-ai/index.html": {
         "html_sha256": "64b067f1b814ed29ef55a3ff0322f43ffde83168d13b6f986959bcfaf5857087",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "studies/ai-instruction-test/index.html": {
+        "html_sha256": "777b901199697c1523c04ba64c04e1b45685c5b9b189acf93cff5da66c66cd58",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fa/studies/ai-instruction-test/index.html": {
+        "html_sha256": "a87265bedd09071d1b3992815f0e3e04e9b9e5bcdbf7e255b60ab799f6e3a189",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "ar/studies/ai-instruction-test/index.html": {
+        "html_sha256": "98679c756276e2158141a125196ab1234315240fd7014437c00f3b8bd79c9ad2",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "studies/ai-summary-missing-clauses/index.html": {
+        "html_sha256": "bc34f078d3fce1db0b8eea4846600d4dd16153962015657f19e64cb8749f618e",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fa/studies/ai-summary-missing-clauses/index.html": {
+        "html_sha256": "ec2125333a297644027322a3256348151ec623e553eb29e076eec10c6c511872",
         "longest_task_ms": [
           0,
           0,

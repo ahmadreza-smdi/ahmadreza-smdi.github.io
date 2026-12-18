@@ -228,6 +228,18 @@ def _render(data, hub, language):
                          + '" hreflang="en"><bdi>' + escape(playlist["title"])
                          + ' · YouTube</bdi></a></p>')
     apply = copy["apply"]
+    exercise_html = ""
+    if "exercise" in apply:
+        exercise = apply["exercise"]
+        relative = exercise["path"]
+        if relative != prefix + "studies/ai-instruction-test/index.html":
+            raise ValueError(f"Unexpected exercise path: {relative}")
+        source = Heading((ROOT / relative).read_text())
+        url = BASE + relative[:-10]
+        if source.canonical != url or not source.title or not exercise["label"].strip():
+            raise ValueError(f"Invalid exercise destination: {relative}")
+        exercise_html = (f'\n<p><a href="{escape(url, quote=True)}">'
+                         f'{escape(exercise["label"])}</a></p>')
     other_hub = next(item for item in data["hubs"] if item["id"] == copy["cross_hub"]["hub"])
     cross = copy["cross_hub"]
     original_link = ""
@@ -312,7 +324,7 @@ def _render(data, hub, language):
 <section aria-labelledby="topic-apply-heading">
 <h2 id="topic-apply-heading">{escape(apply["heading"])}</h2>
 <p>{escape(apply["summary"])}</p>
-<p>{tagged_link(destinations[apply["resource"]], apply["resource"], apply["label"])}</p>
+<p>{tagged_link(destinations[apply["resource"]], apply["resource"], apply["label"])}</p>{exercise_html}
 </section>
 <section aria-labelledby="topic-next-heading">
 <h2 id="topic-next-heading">{escape(labels["next"])}</h2>

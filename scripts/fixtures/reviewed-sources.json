@@ -1654,12 +1654,13 @@
     }
   },
   "fa/writing/why-ai-loses-earlier-chat-context.html": {
-    "prose_sha256": "3df1901c43ef48bad9e8e8ffefe6fbcee98b444e8debd37dc01c060f8312e6a9",
+    "prose_sha256": "32a8cb577bd75536fe5077f4e415e0fee569ff98f8e9e853205a056de9982a54",
     "references": [
       "https://platform.claude.com/docs/en/build-with-claude/context-windows",
       "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
       "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context",
-      "https://www.ibm.com/think/topics/ai-inference"
+      "https://www.ibm.com/think/topics/ai-inference",
+      "https://a-samadi.com/fa/studies/ai-instruction-test/"
     ],
     "passages": [
       {
@@ -1667,6 +1668,12 @@
         "sources": [
           "https://platform.claude.com/docs/en/build-with-claude/context-windows",
           "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents"
+        ]
+      },
+      {
+        "sha256": "c52d17f0e2086afbb852943d91a5d19cfcc388373602ca60d0ad7abd041c06fc",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-instruction-test/"
         ]
       }
     ],
@@ -2456,7 +2463,8 @@
       "https://a-samadi.com/studies/ai-document-conflicts/",
       "https://a-samadi.com/studies/ai-document-conflicts/rebuild.zip",
       "https://a-samadi.com/writing/why-ai-loses-earlier-chat-context.html",
-      "https://a-samadi.com/studies/business-ai/"
+      "https://a-samadi.com/studies/business-ai/",
+      "https://a-samadi.com/studies/ai-instruction-test/"
     ],
     "passages": [
       {
@@ -2495,9 +2503,15 @@
         "sources": [
           "https://a-samadi.com/studies/business-ai/"
         ]
+      },
+      {
+        "sha256": "cb0d01a6f6cfa891d071014c9482967e79b1eb5bc2ab56292c88ea8da887346a",
+        "sources": [
+          "https://a-samadi.com/studies/ai-instruction-test/"
+        ]
       }
     ],
-    "prose_sha256": "b95206aa8820fc41842a9b337c3e9a31df24c831745319804ba304c19f1e4b4f"
+    "prose_sha256": "9bba00c49d1d584dc1737b48b1e0b93e4fd424bcb1c0a4e92d993a157568b257"
   },
   "fa/studies/ai-summary-missing-clauses/index.html": {
     "references": [
@@ -2509,7 +2523,8 @@
       "https://a-samadi.com/fa/studies/ai-document-conflicts/",
       "https://a-samadi.com/studies/ai-document-conflicts/rebuild.zip",
       "https://a-samadi.com/fa/writing/why-ai-loses-earlier-chat-context.html",
-      "https://a-samadi.com/fa/studies/business-ai/"
+      "https://a-samadi.com/fa/studies/business-ai/",
+      "https://a-samadi.com/fa/studies/ai-instruction-test/"
     ],
     "passages": [
       {
@@ -2548,9 +2563,15 @@
         "sources": [
           "https://a-samadi.com/fa/studies/business-ai/"
         ]
+      },
+      {
+        "sha256": "2e71e02986b0089012faaccadb99e0a50dfafdd490bf897ef6ffcfccd3c86f6b",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-instruction-test/"
+        ]
       }
     ],
-    "prose_sha256": "0c3fffa8b1f16bcfd33bec0e631f94b34269430bd7db121744786e6f6e1395a4"
+    "prose_sha256": "56bf2eac2612d22e82fe1deff315bd17a991932626e6d355dc2d4417845eea8d"
   },
   "studies/ai-adoption-gap/index.html": {
     "references": [
@@ -2960,5 +2981,116 @@
       }
     ],
     "prose_sha256": "ee524a062c0a3b4bdad9e3e77da63221736e5b46b6a874ad079c1dc023db498a"
+  },
+  "studies/ai-instruction-test/index.html": {
+    "references": [
+      "https://a-samadi.com/studies/ai-instruction-test/handoff-test.zip",
+      "https://a-samadi.com/studies/ai-instruction-test/scoring-example.zip",
+      "https://a-samadi.com/studies/ai-instruction-test/answers-en.csv",
+      "https://a-samadi.com/about.html",
+      "https://a-samadi.com/writing/why-ai-loses-earlier-chat-context.html",
+      "https://a-samadi.com/studies/ai-instruction-test/"
+    ],
+    "passages": [
+      {
+        "sha256": "c08604e2f133886cb8b180ee579d34a71eac183a4249534f4159e256c54887b2",
+        "sources": [
+          "https://a-samadi.com/about.html"
+        ]
+      },
+      {
+        "sha256": "4e982781454809667382ee26619be4bfd8ceb33e7c2c5f15b5aa719338a3bf68",
+        "sources": [
+          "https://a-samadi.com/studies/ai-instruction-test/scoring-example.zip"
+        ]
+      },
+      {
+        "sha256": "62c9a86221baed39bc677acdea98b6eb8a72e413df9319205aae27b37fb8086c",
+        "sources": [
+          "https://a-samadi.com/writing/why-ai-loses-earlier-chat-context.html"
+        ]
+      },
+      {
+        "sha256": "15edac71e57404bac7d88e437a044c9f7b02bd3c921fe92d0186e7ada83f76a0",
+        "sources": [
+          "https://a-samadi.com/studies/ai-instruction-test/"
+        ]
+      }
+    ],
+    "prose_sha256": "99bc28f4b85206c64788ce9316bc67e84dec977dd0dab48a349793116df979f5"
+  },
+  "fa/studies/ai-instruction-test/index.html": {
+    "references": [
+      "https://a-samadi.com/studies/ai-instruction-test/handoff-test.zip",
+      "https://a-samadi.com/studies/ai-instruction-test/scoring-example.zip",
+      "https://a-samadi.com/studies/ai-instruction-test/answers-fa.csv",
+      "https://a-samadi.com/fa/about.html",
+      "https://a-samadi.com/fa/writing/why-ai-loses-earlier-chat-context.html",
+      "https://a-samadi.com/fa/studies/ai-instruction-test/"
+    ],
+    "passages": [
+      {
+        "sha256": "96538e27ecd256cb8faccefb253a716829638bf7491f386255e75e7803c2fc6c",
+        "sources": [
+          "https://a-samadi.com/fa/about.html"
+        ]
+      },
+      {
+        "sha256": "4b70d68ee0a8863d45c07d5f6fa4b07456e95ef3a4546cc514a300fac6a30cba",
+        "sources": [
+          "https://a-samadi.com/studies/ai-instruction-test/scoring-example.zip"
+        ]
+      },
+      {
+        "sha256": "518fb3af53f76dd10790526cf19d4a65e7388531dd9e168443e18d13b37fe90e",
+        "sources": [
+          "https://a-samadi.com/fa/writing/why-ai-loses-earlier-chat-context.html"
+        ]
+      },
+      {
+        "sha256": "d1f72ca6209061befb7f2f7ca135691da02fb5a99941b29f4ba820cad85b3e00",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-instruction-test/"
+        ]
+      }
+    ],
+    "prose_sha256": "95d2259505a4944370791b5dfd126ec0fec9bea2c837cfcd772366bc7528a289"
+  },
+  "ar/studies/ai-instruction-test/index.html": {
+    "references": [
+      "https://a-samadi.com/studies/ai-instruction-test/handoff-test.zip",
+      "https://a-samadi.com/studies/ai-instruction-test/scoring-example.zip",
+      "https://a-samadi.com/studies/ai-instruction-test/answers-ar.csv",
+      "https://a-samadi.com/ar/about.html",
+      "https://a-samadi.com/ar/writing/why-ai-loses-earlier-chat-context.html",
+      "https://a-samadi.com/ar/studies/ai-instruction-test/"
+    ],
+    "passages": [
+      {
+        "sha256": "3a52dcf67790a3b73e133df6f37a3d63e1b259b47a998b30f8edbfda0e3c2be4",
+        "sources": [
+          "https://a-samadi.com/ar/about.html"
+        ]
+      },
+      {
+        "sha256": "dac99dce758aa24dc5c5118232ba4136d3db45c818106316a81252cf68bf380b",
+        "sources": [
+          "https://a-samadi.com/studies/ai-instruction-test/scoring-example.zip"
+        ]
+      },
+      {
+        "sha256": "b7b3cacedbea8fddd0c6589e0c4863882203a34178b1f7b9b67b6ab85a3a8c77",
+        "sources": [
+          "https://a-samadi.com/ar/writing/why-ai-loses-earlier-chat-context.html"
+        ]
+      },
+      {
+        "sha256": "3d42d0af442afede8dfcb41fdb592ca43d9fe8007e544565fb898dcf5a506ab4",
+        "sources": [
+          "https://a-samadi.com/ar/studies/ai-instruction-test/"
+        ]
+      }
+    ],
+    "prose_sha256": "949bb6f69f71d072978a8eb01d925a3ad5af29df94b3d05caefdf051fcdf52fd"
   }
 }

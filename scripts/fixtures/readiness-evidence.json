@@ -82,7 +82,7 @@
     ],
     "ar/topics/tech-explained.html": [
       "fcaf61f996275445fd5cf9cb17f3b8dd665b2a640f063975624355ea29b73c79",
-      "252e40230248e028ba6b472b3c1b76478c20068efbcf81fe28fc5170788050ba",
+      "5137e1ec3403bbd1697bd5eb59dce9957add31b0b868c8f48215e16e04e5c787",
       "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     ],
     "ar/work/appraiva.html": [
@@ -917,7 +917,7 @@
     ],
     "fa/writing/why-ai-loses-earlier-chat-context.html": [
       "98fd59a0e49158dcb316e7adb7d69406ce5bc64e04dd2adc6ebf94fa42de3628",
-      "9e81b6a91047f79e51a6136bf0c9d501a45846e396f186c36a9385c943e1fdf5",
+      "f04e45368c2ed93cf7236f7cc0314138839f60f009fb73cdb334750f01456f62",
       "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     ],
     "fa/writing/why-ai-sounds-confident.html": [
@@ -1037,7 +1037,7 @@
     ],
     "topics/tech-explained.html": [
       "fe728c640e01948e04478203cad8f8cf151833435598b8770cffb9b9859074c3",
-      "178b8493bef475cd6a66b19e795521e81d27011702b3b73614556774277db618",
+      "bbf27c47eee3baf265a7c996f85ab7301b2089bd053d582c8209c9ec4d0b3ac5",
       "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     ],
     "watch/agent-workflow-shared-bottlenecks.html": [
@@ -1637,12 +1637,12 @@
     ],
     "studies/ai-summary-missing-clauses/index.html": [
       "89211b26165cc447c9b3389cc4fe2aa82fdc1138b60fb884a1285036830daf21",
-      "269089653c52db9bbba4e933831ceeaa237da0cea23c084ceb8ee2a242bb8fde",
+      "3c256dddef2be0f6613c33d0b0c2c25f9bf212c59c15bcbec1f614980d00c6ba",
       "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     ],
     "fa/studies/ai-summary-missing-clauses/index.html": [
       "133663fc73c34d5ef238e2f9b793949d6db124e647ecaab6680f769a0cfc717c",
-      "4e3b380d0c26a786bd3fbeceb962cf5a778cac740cb46988a9225f82e493ce8f",
+      "9344ffaae9d57841c4094a5b604b9da7555273a1426d0598915b51bcd5a97b1d",
       "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     ],
     "studies/ai-adoption-gap/index.html": [
@@ -1679,6 +1679,21 @@
       "a5fedb65e27393d53751d3efd4471a4f53ec8ad8d03b60d8eb47409ab572d52e",
       "5edd69c24ebfa20d9bae44718901a7cb790e42c213e1140fc4d888c1b6d60536",
       "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    ],
+    "studies/ai-instruction-test/index.html": [
+      "588ed7a1a803af66d4b22970055116b84d8ddce367929cec60a4365fea0a9ad0",
+      "06dcd5ae7137990e6143c016de45e4f1126629ba94f603964b2b90a17a63b243",
+      "45e9dfc294bbd94c06c97aa977bd11475b2dc50991a9208fb2fbf18e2b046edf"
+    ],
+    "fa/studies/ai-instruction-test/index.html": [
+      "528f781b55c57978edb4718801726a5da2b2086d7c64fa6d0f5d2fb91bcd7cf4",
+      "0eb1402b5a9b7e7260fc767f811a45a41e2d206453501e41310c053ea7e47251",
+      "8211e50b6140cd0f1b19ed08b9b6f6ade69dbf8d53f986a18f54948a66c413ee"
+    ],
+    "ar/studies/ai-instruction-test/index.html": [
+      "a8d3b7ce71b60063b57966494cf3665950602e5feb980b042dbec27d37fbdaad",
+      "7d8900ca60687dd72a3bd0249b7b141c74cb6e589e350010f146561cc159feb8",
+      "428b2c5d5b538b4babe594bdb46167dd56aa87f440123259b09937fba74c7ac4"
     ]
   },
   "styles": {
