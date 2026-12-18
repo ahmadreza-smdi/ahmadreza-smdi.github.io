@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/business-ai/"
 language: "fa"
 title: "پژوهش و ابزارهای هوش مصنوعی در کسب‌وکار | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/business-ai/#page", "dateModified": "2026-12-18T20:03:32+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/business-ai/#page", "dateModified": "2026-12-18T22:22:14+03:30"}]
 ---
 
 راهنمای خرید · دسامبر ۲۰۲۶
@@ -98,6 +98,8 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/business-ai/#page", "dateMod
 
 [هشت کار را بیازمایید و دو روش امتیازدهی را مقایسه کنید](https://a-samadi.com/fa/studies/ai-instruction-test/#scoring)
 
+از هر یک از هشت سفارش فرضی فقط سه پیام آخر را به فروشنده بدهید. آیا می‌توان با یک قاعدهٔ ثابت به ۹۰ درصد پاسخ درست رسید؟ [ابزار آفلاین را امتحان کنید](https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/README.fa.md). در بعضی سفارش‌ها پیام‌ها یکسان‌اند اما تصمیم درست فرق می‌کند. حداکثر پنج تصمیم از هشت تصمیم می‌تواند درست باشد. به هیچ مدلی امتیاز داده نشده است.
+
 ### آیا هر دو پاسخ به همان صفحه ارجاع دادند؟
 
 ممکن است راهنمای فروشنده و شرایط بازپرداخت در یک وب‌سایت باشند. کدام صفحه مهلت را مشخص می‌کند؟ سؤال را دو بار بپرسید و نشانی دقیق صفحه و عبارت پشتیبان هر پاسخ را ذخیره کنید.
@@ -120,6 +122,14 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/business-ai/#page", "dateMod
 
 احمدرضا صمدی (۲۰۲۶). [پژوهش و ابزارهای هوش مصنوعی در کسب‌وکار](https://a-samadi.com/fa/studies/business-ai/).
 
-[دریافت محاسبات و فایل‌های ارجاع RIS](https://a-samadi.com/studies/business-ai/research.zip)
+### چطور به یک یافته ارجاع بدهم؟
+
+احمدرضا صمدی با تنظیمات یکسان جست‌وجو، ۲۴ پرسش کاری را هر کدام دو بار مطرح کرد. در چهار جفت پاسخ، مجموعهٔ لینک‌ها یکسان بود. این مقایسه تکرار لینک‌ها را سنجید و درستی پاسخ‌ها را بررسی نکرد.
+
+احمدرضا صمدی (۲۰۲۶). [آیا هوش مصنوعی همان لینک‌ها را تکرار می‌کند؟](https://a-samadi.com/fa/studies/ai-citation-stability/)
+
+برای هر زبان فقط یکی از قالب‌ها را وارد کنید. فایل فشرده شامل نسخهٔ CSL JSON و یادداشتی دربارهٔ محدودهٔ هر منبع هم هست.
+
+[۸ منبع فارسی · RIS](https://a-samadi.com/studies/business-ai/sources-fa.ris) [دریافت محاسبات و فایل‌های ارجاع RIS](https://a-samadi.com/studies/business-ai/research.zip)
 
 اسناد و قیمت‌های مثال‌ها فرضی‌اند. نتایج واقعی شرکت یا مشتری در آن‌ها به کار نرفته است. در تدوین، ترجمه و بررسی راهنما از هوش مصنوعی کمک گرفته شد. بازبینی انسانی مستقل انجام نشده است.

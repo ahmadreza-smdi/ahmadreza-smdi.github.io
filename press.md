@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/press.html"
 language: "en"
 title: "Ahmadreza Samadi press kit, biography and founder roles"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-06T23:02:04+03:30"}]
+dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-18T22:22:14+03:30"}]
 ---
 
 Ahmadreza Samadi
@@ -73,6 +73,14 @@ Use the supplied selected portraits and AS mark to identify Ahmadreza Samadi. Ke
 Cite Ahmadreza Samadi, the study title, release or edition, source-data year and exact study URL. Keep geography, assumptions and limitations with any quoted figure. These two study counts cover different populations and are not directly comparable.
 
 [Signature ideas](https://a-samadi.com/ideas.html) · [Property Decision Data](https://a-samadi.com/studies/)
+
+### How to cite a business AI finding
+
+In Ahmadreza Samadi’s comparison, four of 24 pairs of answers cited exactly the same set of links. Each business question ran twice in one search setup. The comparison did not assess accuracy.
+
+Ahmadreza Samadi (2026). [Do AI answers cite the same links twice?](https://a-samadi.com/studies/ai-citation-stability/)
+
+[How to cite the cost example](https://a-samadi.com/studies/business-ai/#cite) · [8 English references · RIS](https://a-samadi.com/studies/business-ai/sources-en.ris)
 
 ## Facts for introductions
 

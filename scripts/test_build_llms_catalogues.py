@@ -36,6 +36,7 @@ class Catalogues(unittest.TestCase):
             intro, section = output.split('## Business AI in practice\n')
             section = section.split('\n## ', 1)[0]
             self.assertIn('Ahmadreza Samadi', intro)
+            self.assertEqual(1, section.count(catalog.BASE + 'studies/business-ai/sources-en.ris'))
             self.assertNotIn('## Page and Markdown directory', intro)
             self.assertEqual([catalog.BASE + path for path in catalog.BUSINESS_PATHS],
                              re.findall(r'^- \[.*?\]\(([^)]+)\)', section, re.M))

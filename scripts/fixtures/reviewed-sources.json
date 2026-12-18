@@ -2717,6 +2717,7 @@
     "references": [
       "https://a-samadi.com/studies/business-ai/review-limits.csv",
       "https://a-samadi.com/studies/business-ai/research.zip",
+      "https://a-samadi.com/studies/business-ai/sources-en.ris",
       "https://a-samadi.com/about.html",
       "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/changes/Samadi-One-Minute.pdf",
       "https://a-samadi.com/studies/ai-document-conflicts/",
@@ -2724,6 +2725,7 @@
       "https://a-samadi.com/studies/ai-summary-missing-clauses/",
       "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/changes/README.md",
       "https://a-samadi.com/studies/ai-instruction-test/#scoring",
+      "https://github.com/ahmadreza-smdi/ai-decision-check",
       "https://a-samadi.com/studies/ai-citation-stability/",
       "https://a-samadi.com/studies/business-ai-adoption/",
       "https://a-samadi.com/studies/ai-adoption-gap/",
@@ -2763,6 +2765,12 @@
         ]
       },
       {
+        "sha256": "0df5657624bb15898f7edd195cbd75c7f4c537a85eab96ecd337565b76588f08",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check"
+        ]
+      },
+      {
         "sha256": "e5407ab71a18ad970cdc7fb49d6e0dd1168f0c2d2f6d03f2f81f25cc948fe9df",
         "sources": [
           "https://a-samadi.com/studies/ai-citation-stability/"
@@ -2780,14 +2788,21 @@
         "sources": [
           "https://a-samadi.com/studies/business-ai/"
         ]
+      },
+      {
+        "sha256": "3e2432dfb6f924ec9e0bcd9cb4131d086a8998d77a5373c2eca98f7c72302a28",
+        "sources": [
+          "https://a-samadi.com/studies/ai-citation-stability/"
+        ]
       }
     ],
-    "prose_sha256": "1a26555859e9b207628caefd9aa01a0682bcb3a0cab12950ba48352f8bb05c80"
+    "prose_sha256": "962a54970b708250d055ed18a81c3757d20b3a29dd30e798b702bfd47894b637"
   },
   "fa/studies/business-ai/index.html": {
     "references": [
       "https://a-samadi.com/studies/business-ai/review-limits.csv",
       "https://a-samadi.com/studies/business-ai/research.zip",
+      "https://a-samadi.com/studies/business-ai/sources-fa.ris",
       "https://a-samadi.com/fa/about.html",
       "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/changes/Samadi-One-Minute.pdf",
       "https://a-samadi.com/fa/studies/ai-document-conflicts/",
@@ -2795,6 +2810,7 @@
       "https://a-samadi.com/fa/studies/ai-summary-missing-clauses/",
       "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/changes/fa.md",
       "https://a-samadi.com/fa/studies/ai-instruction-test/#scoring",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/README.fa.md",
       "https://a-samadi.com/fa/studies/ai-citation-stability/",
       "https://a-samadi.com/fa/studies/business-ai-adoption/",
       "https://a-samadi.com/fa/studies/ai-adoption-gap/",
@@ -2834,6 +2850,12 @@
         ]
       },
       {
+        "sha256": "e32c1a92c206ce284f11420b021bfa308a5a6bd323ef2889d51fbc860f255416",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/README.fa.md"
+        ]
+      },
+      {
         "sha256": "842b9367822b48cc561188070f8c4b90159d6c4eddff525554bbd5d702b027a5",
         "sources": [
           "https://a-samadi.com/fa/studies/ai-citation-stability/"
@@ -2851,9 +2873,15 @@
         "sources": [
           "https://a-samadi.com/fa/studies/business-ai/"
         ]
+      },
+      {
+        "sha256": "648f39826bc4c436c08cb0a3f41d59cf1d895fa7a63a955bd0a0308ef0942eb3",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-citation-stability/"
+        ]
       }
     ],
-    "prose_sha256": "b2020dd12b88d896bbaa37f4eb311d23cade9f7c04c60a7d3b56162e5bc51c64"
+    "prose_sha256": "d73b317208611bffdac2b3d825ff74cbc1700e5ac9bd699bfacb37b47aa1c09a"
   },
   "studies/ai-citation-stability/index.html": {
     "references": [
@@ -3143,6 +3171,7 @@
     "references": [
       "https://a-samadi.com/studies/business-ai/review-limits.csv",
       "https://a-samadi.com/studies/business-ai/research.zip",
+      "https://a-samadi.com/studies/business-ai/sources-ar.ris",
       "https://a-samadi.com/ar/about.html",
       "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/changes/Samadi-One-Minute.pdf",
       "https://a-samadi.com/studies/ai-document-conflicts/",
@@ -3150,6 +3179,7 @@
       "https://a-samadi.com/studies/ai-summary-missing-clauses/",
       "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/changes/README.md",
       "https://a-samadi.com/ar/studies/ai-instruction-test/#scoring",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/README.ar.md",
       "https://a-samadi.com/ar/studies/ai-citation-stability/",
       "https://a-samadi.com/studies/business-ai-adoption/",
       "https://a-samadi.com/studies/ai-adoption-gap/",
@@ -3189,6 +3219,12 @@
         ]
       },
       {
+        "sha256": "a5300e79ad8ff34b6a7d231ab9c974eca8072d18ca90e5854849a42b540e0638",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/README.ar.md"
+        ]
+      },
+      {
         "sha256": "7e65fedd61d835084bffba04e2412ddabb0906573a290716a65f0d9fe665cc4a",
         "sources": [
           "https://a-samadi.com/ar/studies/ai-citation-stability/"
@@ -3206,8 +3242,14 @@
         "sources": [
           "https://a-samadi.com/ar/studies/business-ai/"
         ]
+      },
+      {
+        "sha256": "6573d40bc6cec3a26f65a6389e20bdd3cfbc1bb4c139cb55ce414be8e12eea62",
+        "sources": [
+          "https://a-samadi.com/ar/studies/ai-citation-stability/"
+        ]
       }
     ],
-    "prose_sha256": "4b129f1b646cfac19281a9e339b86f7a8c43f09e94ef2ec50c6d679a57109ff2"
+    "prose_sha256": "d6405d5e3db0e984797ede822ca229a9b649cd26eadccdc37072bb38e97e37b1"
   }
 }
