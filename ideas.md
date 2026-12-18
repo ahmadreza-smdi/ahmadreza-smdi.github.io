@@ -76,6 +76,8 @@ A decision workflow for where the ai must stop.
 
 - [Check the property identity and source](https://a-samadi.com/writing/property-data-enrichment.html)
 
+- [Review three AI replies against the original records](https://a-samadi.com/tools/review-ai-answers/)
+
 ### Use it tomorrow
 
 - Identify the error that could affect the decision.

@@ -51,6 +51,7 @@ BUSINESS_PATHS = (
     'writing/build-ai-run-a-business.html',
     'studies/ai-document-conflicts/',
     'tools/ai-document-test/',
+    'tools/review-ai-answers/',
     'writing/compare-two-documents/',
     'writing/connected-ai-apps.html',
     'writing/ai-agent-safety-boundaries.html',
@@ -60,6 +61,10 @@ BUSINESS_PATHS = (
 # Keep findings, scope and caveats together. Check every sentence against visible
 # source copy. A missing qualification needs review, never silent removal.
 SOURCE_NOTES = {
+    'tools/review-ai-answers/': (
+        'In my document study, two AI judges gave the same initial label to 709 of 720 public replies. A later consistency check changed seven of those shared judgments.',
+        'The later check happened after the totals were visible. The judges and assistants came from one provider. No human independently validated the labels. These changes cannot establish a general error rate.',
+    ),
     'studies/ai-document-conflicts/': (
         '48 fictional document conflicts',
         'short English records',

@@ -363,7 +363,7 @@
   "calculator": {
     "max_bytes": 278528,
     "max_task_ms": 300,
-    "code_sha256": "996cbf04c83254ffbe8589c5faef5945572fbc6be7a545630795fcc9d6426ae6",
+    "code_sha256": "719f1a13e88e9257a9a1a1837cd296fbf94ab6e5e0fd23c638cbc9d4f78a5127",
     "samples": {
       "tools/dubai-purchase-cost.html": {
         "html_sha256": "19f4850bd360bb626380993def2ad4115c3ccd6767a3407d3c28361aa34299d5",
@@ -407,6 +407,16 @@
       },
       "tools/ai-agent-cost-calculator/index.html": {
         "html_sha256": "6ab986103b52f8e3c58f27dadcb45b7b2caf55b15b816c0ba729829ada020f5b",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "tools/review-ai-answers/index.html": {
+        "html_sha256": "edc7ccb83ce052ed3aef722b9a8b7c8d90fbe935aa499ce6745ef3d6059d543f",
         "longest_task_ms": [
           0,
           0,
@@ -569,7 +579,7 @@
     "code_sha256": "45049a2371ae20d21926e46907fb1e820fca0755e11d9ef19c6cf16eac2208f3",
     "samples": {
       "ideas.html": {
-        "html_sha256": "1e39bd23c385338dea3ae559ab4847600de62010489ea6f379d88615a9b876cd",
+        "html_sha256": "c807fddce46197d80a1a3e7043cf857f75e98bdc1476ac42b86f189ac5e9d9b1",
         "longest_task_ms": [
           0,
           0,
