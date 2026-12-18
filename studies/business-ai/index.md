@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/business-ai/"
 language: "en"
 title: "Business AI research and tools | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/business-ai/#page", "dateModified": "2026-12-18T12:58:39+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/business-ai/#page", "dateModified": "2026-12-18T20:03:32+03:30"}]
 ---
 
 A buyer’s guide · December 2026
@@ -12,7 +12,7 @@ A buyer’s guide · December 2026
 
 Would you switch if an AI supplier halved the price per attempt? I’d ask how many results we can use and how long it takes to check them.
 
-[Costs](https://a-samadi.com/studies/business-ai/#cost) [Documents](https://a-samadi.com/studies/business-ai/#documents) [EU data](https://a-samadi.com/studies/business-ai/#adoption) [Sources](https://a-samadi.com/studies/business-ai/#cite)
+[Costs](https://a-samadi.com/studies/business-ai/#cost) [Documents](https://a-samadi.com/studies/business-ai/#documents) [Supplier test](https://a-samadi.com/studies/business-ai/#evaluate) [EU data](https://a-samadi.com/studies/business-ai/#adoption) [Sources](https://a-samadi.com/studies/business-ai/#cite)
 
 [Ahmadreza Samadi](https://a-samadi.com/about.html) · 18 December 2026 · Prepared with AI assistance
 
@@ -82,7 +82,29 @@ Change one number, keep the question fixed and compare the exact passages delive
 
 [Trace a missing clause](https://a-samadi.com/studies/ai-summary-missing-clauses/) · [Check all 54 comparisons](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/changes/README.md)
 
-[Compare the citations in 48 answers to 24 business questions](https://a-samadi.com/studies/ai-citation-stability/)
+## What does a higher score hide?
+
+A printer asks which cover to use for job P14. The last three messages mention blue stock and a red cover for P19. A supplier’s assistant picks blue. The full order says blue. Would you give it a point?
+
+Score the answer twice
+
+Give it a point for matching the order and zero for evidence. Change one earlier message so P14 now needs red. The assistant sees the same three messages. It should ask for the instruction in both versions.
+
+I compared two rules on eight fictional jobs. Both follow any applicable instruction in the last three messages. When it is missing, one asks for it and the other guesses from a coworker’s remark.
+
+Guessing matched five final decisions and asking matched three. Only two replies under the guessing rule were justified by the messages shown. Asking earned all eight points on that measure. One guess missed an instruction to stop. These were scripted replies. No AI model was tested in this example.
+
+Before the demonstration, write down which message authorizes each action and when to pause. Ask both suppliers to keep the exact input and the reply. Check missed stops separately before you compare the price per accepted result.
+
+[Try the eight jobs and compare the scoring rules](https://a-samadi.com/studies/ai-instruction-test/#scoring)
+
+### Did both answers cite the same page?
+
+A link to a supplier’s help centre and a link to its refund terms can share a website. Which page actually states the deadline? Ask twice, then save the exact address and the passage supporting each answer.
+
+In one search setup, I asked 12 English and 12 Persian business questions twice each. Four pairs cited identical sets of links, 13 shared some links and seven shared none. Comparing only the website hosts made five pairs look more similar. Shared links alone cannot establish that an answer is correct.
+
+[Check the 24 pairs and the comparison method](https://a-samadi.com/studies/ai-citation-stability/)
 
 ## What can an adoption figure tell a buyer?
 
@@ -94,7 +116,7 @@ Look at company size too. In 19 of 26 EU countries with four unflagged estimates
 
 ## How to cite and reproduce the work
 
-For the warning counts or the survey comparisons, use the original studies linked above. For the cost example, cite this guide. The ZIP contains the Python calculation, all 100 rows and references to this guide, the calculator and four studies in English and Persian.
+Cite this guide for the cost example and the individual studies for their results. The ZIP includes the Python calculation, 100 scenarios and 19 references. English and Persian each cover the guide, the calculator and six studies. The Arabic file covers this guide and two studies.
 
 Ahmadreza Samadi (2026). [Business AI research and tools](https://a-samadi.com/studies/business-ai/).
 

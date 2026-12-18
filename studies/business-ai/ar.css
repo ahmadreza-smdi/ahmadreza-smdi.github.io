@@ -1,0 +1,6 @@
+html[lang=ar]{--head:Vazir,Sora,sans-serif;font:18px/1.92 var(--head)}
+:lang(ar):is(.eyebrow,.kicker,h1,h2,h3,header b){letter-spacing:0;line-height:1.56}
+html[lang=ar] h1{font-size:clamp(1.7rem,2.75vw,2.25rem)}
+@media(max-width:570px){html[lang=ar] .hero h1{font-size:1.42rem}figure{padding:15px}figure table{font-size:.84rem}figure td,figure th{padding:8px 3px}}
+@media(max-width:570px){header{align-items:flex-start;flex-direction:column;gap:6px;padding-block:13px}header nav{font-size:.79rem;column-gap:14px;row-gap:5px}header b{line-height:1.4}}
+@media print{html[lang=ar]{font-size:10pt;line-height:1.43}}

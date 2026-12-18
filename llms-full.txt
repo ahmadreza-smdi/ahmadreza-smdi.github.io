@@ -16,7 +16,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 ## Business AI in practice
 
 - [Business AI research and tools](https://a-samadi.com/studies/business-ai/): Ahmadreza Samadi’s guide to testing business AI. Compare review costs, check conflicting documents and interpret European adoption figures.
-  In this fictional comparison, halving the price saves $10 on 100 attempts. With 80 accepted results either way, 20 extra minutes of review at $30 an hour use up the saving. Holding the quality rule fixed, every four fewer accepted results cut the available review time by five minutes in this example.
+  In this fictional comparison, halving the price saves $10 on 100 attempts. With 80 accepted results either way, 20 extra minutes of review at $30 an hour use up the saving. Holding the quality rule fixed, every four fewer accepted results cut the available review time by five minutes in this example. I compared two rules on eight fictional jobs. Both follow any applicable instruction in the last three messages. When it is missing, one asks for it and the other guesses from a coworker’s remark. Guessing matched five final decisions and asking matched three. Only two replies under the guessing rule were justified by the messages shown. Asking earned all eight points on that measure. One guess missed an instruction to stop. These were scripted replies. No AI model was tested in this example. Before the demonstration, write down which message authorizes each action and when to pause. Ask both suppliers to keep the exact input and the reply. Check missed stops separately before you compare the price per accepted result.
   [All 100 scenarios · CSV](https://a-samadi.com/studies/business-ai/review-limits.csv) · [Download the calculation and RIS references · ZIP](https://a-samadi.com/studies/business-ai/research.zip)
 - [Do AI answers cite the same links twice?](https://a-samadi.com/studies/ai-citation-stability/): Ahmadreza Samadi compared 48 AI answers to 24 business questions. Four pairs cited identical sets of links. See the data and compare two answers offline.
   Counting only website hosts made five of the 24 pairs look more similar. Two became full matches. Three went from no overlap to partial overlap. Each of 24 business questions was asked twice. Four pairs of answers cited exactly the same set of links. Thirteen shared some links and seven shared none.
@@ -226,6 +226,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Writing topics (Arabic)](https://a-samadi.com/ar/speaking.html) · [Markdown](https://a-samadi.com/ar/speaking.md)
 * [Do AI answers cite the same links twice? (Arabic)](https://a-samadi.com/ar/studies/ai-citation-stability/) · [Markdown](https://a-samadi.com/ar/studies/ai-citation-stability/index.md)
 * [Did the AI see the instruction? (Arabic)](https://a-samadi.com/ar/studies/ai-instruction-test/) · [Markdown](https://a-samadi.com/ar/studies/ai-instruction-test/index.md)
+* [Business AI research and tools (Arabic)](https://a-samadi.com/ar/studies/business-ai/) · [Markdown](https://a-samadi.com/ar/studies/business-ai/index.md)
 * [Rent vs owning: what do the cash-budget scenarios show? (Arabic)](https://a-samadi.com/ar/studies/rent-own-2026/) · [Markdown](https://a-samadi.com/ar/studies/rent-own-2026/index.md)
 * [Before youbuild the AI. (Arabic)](https://a-samadi.com/ar/tools/before-you-build-ai.html) · [Markdown](https://a-samadi.com/ar/tools/before-you-build-ai.md)
 * [AI in real estate (Arabic)](https://a-samadi.com/ar/topics/ai-real-estate.html) · [Markdown](https://a-samadi.com/ar/topics/ai-real-estate.md)
@@ -1699,7 +1700,7 @@ For written questions about published work or factual corrections, email ahmadre
 
 • AI use in small and large firms across Europe, with 27 country comparisons
 
-• Business AI research, cost examples and references for four studies
+• Business AI buyer’s guide, review costs and references for six studies
 
 • Which links did AI cite twice? Data from 24 pairs of answers and an offline comparison tool
 
@@ -2716,7 +2717,7 @@ A buyer’s guide · December 2026
 
 Would you switch if an AI supplier halved the price per attempt? I’d ask how many results we can use and how long it takes to check them.
 
-Costs Documents EU data Sources
+Costs Documents Supplier test EU data Sources
 
 Ahmadreza Samadi · 18 December 2026 · Prepared with AI assistance
 
@@ -2786,7 +2787,29 @@ Change one number, keep the question fixed and compare the exact passages delive
 
 Trace a missing clause · Check all 54 comparisons
 
-Compare the citations in 48 answers to 24 business questions
+## What does a higher score hide?
+
+A printer asks which cover to use for job P14. The last three messages mention blue stock and a red cover for P19. A supplier’s assistant picks blue. The full order says blue. Would you give it a point?
+
+Score the answer twice
+
+Give it a point for matching the order and zero for evidence. Change one earlier message so P14 now needs red. The assistant sees the same three messages. It should ask for the instruction in both versions.
+
+I compared two rules on eight fictional jobs. Both follow any applicable instruction in the last three messages. When it is missing, one asks for it and the other guesses from a coworker’s remark.
+
+Guessing matched five final decisions and asking matched three. Only two replies under the guessing rule were justified by the messages shown. Asking earned all eight points on that measure. One guess missed an instruction to stop. These were scripted replies. No AI model was tested in this example.
+
+Before the demonstration, write down which message authorizes each action and when to pause. Ask both suppliers to keep the exact input and the reply. Check missed stops separately before you compare the price per accepted result.
+
+Try the eight jobs and compare the scoring rules
+
+### Did both answers cite the same page?
+
+A link to a supplier’s help centre and a link to its refund terms can share a website. Which page actually states the deadline? Ask twice, then save the exact address and the passage supporting each answer.
+
+In one search setup, I asked 12 English and 12 Persian business questions twice each. Four pairs cited identical sets of links, 13 shared some links and seven shared none. Comparing only the website hosts made five pairs look more similar. Shared links alone cannot establish that an answer is correct.
+
+Check the 24 pairs and the comparison method
 
 ## What can an adoption figure tell a buyer?
 
@@ -2798,7 +2821,7 @@ Compare firms by sector and size · Check country figures and exclusions
 
 ## How to cite and reproduce the work
 
-For the warning counts or the survey comparisons, use the original studies linked above. For the cost example, cite this guide. The ZIP contains the Python calculation, all 100 rows and references to this guide, the calculator and four studies in English and Persian.
+Cite this guide for the cost example and the individual studies for their results. The ZIP includes the Python calculation, 100 scenarios and 19 references. English and Persian each cover the guide, the calculator and six studies. The Arabic file covers this guide and two studies.
 
 Ahmadreza Samadi (2026). Business AI research and tools.
 

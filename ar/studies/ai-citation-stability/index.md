@@ -87,6 +87,8 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-citation-stability/#page"
 
 تتيح الرموز إعادة حساب الأعداد. لم تُنشر الأسئلة والإجابات والعناوين الأصلية، لذا لا يمكن التحقّق من استخراج البيانات أو محتوى المصادر بالرموز وحدها.
 
+[كيف تراجع دليل المورّد وتحسب تكلفة كل نتيجة مقبولة؟](https://a-samadi.com/ar/studies/business-ai/)
+
 ### توثيق المقارنة
 
 أحمدرضا صمدي (2026). [هل يستشهد الذكاء الاصطناعي بالروابط نفسها مرتين؟](https://a-samadi.com/ar/studies/ai-citation-stability/)
