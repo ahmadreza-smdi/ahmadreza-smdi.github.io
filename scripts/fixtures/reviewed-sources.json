@@ -2523,5 +2523,113 @@
       }
     ],
     "prose_sha256": "4a40dfc8f557068892601c0de736f23af8b708dfe252ac56813643f87237aff6"
+  },
+  "studies/ai-adoption-gap/index.html": {
+    "references": [
+      "https://a-samadi.com/studies/ai-adoption-gap/countries.csv",
+      "https://a-samadi.com/studies/ai-adoption-gap/reproduce.zip",
+      "https://a-samadi.com/about.html",
+      "https://a-samadi.com/writing/ai-cost-per-verified-result.html",
+      "https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20261215-2",
+      "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en",
+      "https://a-samadi.com/studies/ai-adoption-gap/",
+      "https://a-samadi.com/studies/business-ai-adoption/",
+      "https://a-samadi.com/studies/business-ai-adoption/reproduce.zip"
+    ],
+    "passages": [
+      {
+        "sha256": "ab7bbb9683c8c4964b1ec15c9481a968098c588d3e9b7563acd8aa2a9db54959",
+        "sources": [
+          "https://a-samadi.com/about.html"
+        ]
+      },
+      {
+        "sha256": "b054674dbdedaeba349ce0eaa91e78c50964606dc4395898e49195e81328fe8e",
+        "sources": [
+          "https://a-samadi.com/writing/ai-cost-per-verified-result.html"
+        ]
+      },
+      {
+        "sha256": "b38e7581409fb78eb287a62879bc781be89590770d77da96bf6a4c9e03f0bc86",
+        "sources": [
+          "https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20261215-2"
+        ]
+      },
+      {
+        "sha256": "9af8e6afe422f0a8ff1e651a910e83a90559f0fcd1d02d272fedf98e027c805e",
+        "sources": [
+          "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en"
+        ]
+      },
+      {
+        "sha256": "a44cdbd7ef283ebf21c80f2aad1d30424b8bf3dd59726b4c076cb7fae9303c81",
+        "sources": [
+          "https://a-samadi.com/studies/ai-adoption-gap/"
+        ]
+      },
+      {
+        "sha256": "e7ce255427876daf50c6abd27eb3c8ae0ee155857ae6ffd27a6c243173d1486d",
+        "sources": [
+          "https://a-samadi.com/studies/business-ai-adoption/",
+          "https://a-samadi.com/studies/business-ai-adoption/reproduce.zip",
+          "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en"
+        ]
+      }
+    ],
+    "prose_sha256": "a763d330432991c0109fc246136ad05969f02780b543cd76492e564f0bf70634"
+  },
+  "fa/studies/ai-adoption-gap/index.html": {
+    "references": [
+      "https://a-samadi.com/studies/ai-adoption-gap/countries.csv",
+      "https://a-samadi.com/studies/ai-adoption-gap/reproduce.zip",
+      "https://a-samadi.com/fa/about.html",
+      "https://a-samadi.com/fa/writing/ai-cost-per-verified-result.html",
+      "https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20261215-2",
+      "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en",
+      "https://a-samadi.com/fa/studies/ai-adoption-gap/",
+      "https://a-samadi.com/fa/studies/business-ai-adoption/",
+      "https://a-samadi.com/studies/business-ai-adoption/reproduce.zip"
+    ],
+    "passages": [
+      {
+        "sha256": "3b53395284fbd99878ee40e766cb83b08ce42592a16cc4532cc815367dbe0d35",
+        "sources": [
+          "https://a-samadi.com/fa/about.html"
+        ]
+      },
+      {
+        "sha256": "4d2b3b0d1656139b313e26886e457e153b794cd42a53930942f356cf5605e612",
+        "sources": [
+          "https://a-samadi.com/fa/writing/ai-cost-per-verified-result.html"
+        ]
+      },
+      {
+        "sha256": "24169b228fb871db7450b256faafc9f16b03835203f6bf3a9671abd496b9b2b0",
+        "sources": [
+          "https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20261215-2"
+        ]
+      },
+      {
+        "sha256": "9af8e6afe422f0a8ff1e651a910e83a90559f0fcd1d02d272fedf98e027c805e",
+        "sources": [
+          "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en"
+        ]
+      },
+      {
+        "sha256": "164f90e751457278e2d5ad62ed986bd7af73e79a2504f50f5bb730b9a5dbcc32",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-adoption-gap/"
+        ]
+      },
+      {
+        "sha256": "b50d03d5101ac52ce45f88182ac1583bf34a320cef1ffbe9ac28e8d3ec75e7ba",
+        "sources": [
+          "https://a-samadi.com/fa/studies/business-ai-adoption/",
+          "https://a-samadi.com/studies/business-ai-adoption/reproduce.zip",
+          "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en"
+        ]
+      }
+    ],
+    "prose_sha256": "4ff839563b197e0d9aa9898dcdcbe467034aa292a71ec2c6a77cee6fbf8c66ae"
   }
 }

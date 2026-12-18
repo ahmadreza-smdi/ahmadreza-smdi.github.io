@@ -187,3 +187,5 @@ For written questions about published work or factual corrections, email [ahmadr
 - [How to review AI answers and check the seven changed judgments](https://a-samadi.com/tools/review-ai-answers/)
 
 - [Why an AI summary can miss a clause, with a 60-case source check](https://a-samadi.com/studies/ai-summary-missing-clauses/)
+
+- [AI use in small and large firms across Europe, with 27 country comparisons](https://a-samadi.com/studies/ai-adoption-gap/)

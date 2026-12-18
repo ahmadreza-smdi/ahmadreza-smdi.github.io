@@ -58,6 +58,7 @@ BUSINESS_PATHS = (
     'tools/ai-agent-cost-calculator/',
     'studies/business-ai-adoption/',
     'studies/ai-summary-missing-clauses/',
+    'studies/ai-adoption-gap/',
 )
 # Keep findings, scope and caveats together. Check every sentence against visible
 # source copy. A missing qualification needs review, never silent removal.
@@ -88,6 +89,10 @@ SOURCE_NOTES = {
         'With a two-document limit, 23 of 60 fictional cases were missing at least one source cited in the answer key.',
         'This is a calculation about source coverage. It does not measure AI accuracy.',
     ),
+    'studies/ai-adoption-gap/': (
+        'The gap in reported AI use narrowed in seven of the 26 EU countries with unflagged estimates for 2025 and 2026. In the other 19, the gap widened in percentage points. Relative to its starting level, the share of small firms using AI grew faster than the large-firm share in all 26.',
+        'Eurostat covers selected industries. Small firms have 10–49 people and large firms have 250 or more. Use means reporting at least one listed AI technology. This comparison measures adoption. It cannot establish productivity or profit.',
+    ),
     'studies/business-ai-adoption/': (
         'Eurostat’s 2025 and 2026 surveys cover selected industries. '
         'Among non-users who had considered AI, a larger share cited privacy in 2026 than in 2021 in all 12 countries with complete, unflagged answers.',
@@ -96,6 +101,7 @@ SOURCE_NOTES = {
 STUDY_FILES = {
     'studies/ai-document-conflicts/': ('breakdown.csv', 'rebuild.zip'),
     'studies/business-ai-adoption/': ('report.pdf', 'reproduce.zip'),
+    'studies/ai-adoption-gap/': ('countries.csv', 'reproduce.zip'),
     'studies/ai-summary-missing-clauses/': ('limits.csv', 'reproduce.zip', 'inputs.zip'),
 }
 GROUPS = ('Profile', 'Business AI in practice', 'Work', 'Tools', 'Writing', 'Topics', 'Studies', 'Films', 'Explainers')

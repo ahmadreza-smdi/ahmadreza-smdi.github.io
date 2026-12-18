@@ -835,6 +835,8 @@ A firm counted as a user if it reported any listed technology. Reading text auto
 
 For a useful comparison, start with the size of your team. Then check the industry separately. The survey cannot tell you how many small property firms use AI in a particular country. Combining a national size figure with an industry figure would invent an answer.
 
+[Did small firms catch up? Compare the AI adoption gap in 27 EU countries](https://a-samadi.com/studies/ai-adoption-gap/)
+
 Figure 2 · Eurostat
 
 ### Large firms reported more than twice the rate of small firms

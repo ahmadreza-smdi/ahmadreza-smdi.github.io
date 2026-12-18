@@ -1,0 +1,29 @@
+geo,name,unit,first,last,role,flags,small_start,small_end,large_start,large_end,small_points,large_points,small_growth_pct,large_growth_pct,gap_start,gap_end,gap_change,faster,direction
+EU27_2020,European Union - 27 countries (from 2020),PC_ENT,2025,2026,EU,,17.0,28.8,55.0,70.8,11.8,15.8,69.4,28.7,38.0,42.0,4.0,small,wider
+AT,Austria,PC_ENT,2025,2026,country,,26.2,44.0,68.3,84.6,17.8,16.3,67.9,23.9,42.1,40.6,-1.5,small,narrower
+BE,Belgium,PC_ENT,2025,2026,country,,28.8,45.2,76.4,89.6,16.4,13.2,56.9,17.3,47.6,44.4,-3.2,small,narrower
+BG,Bulgaria,PC_ENT,2025,2026,country,,7.2,15.2,26.2,42.7,8.0,16.5,111.1,63.0,19.0,27.5,8.5,small,wider
+CY,Cyprus,PC_ENT,2025,2026,country,,7.7,18.3,35.1,44.9,10.6,9.8,137.7,27.9,27.4,26.6,-0.8,small,narrower
+CZ,Czechia,PC_ENT,2025,2026,country,,13.4,30.4,54.1,73.8,17.0,19.7,126.9,36.4,40.7,43.4,2.7,small,wider
+DE,Germany,PC_ENT,2025,2026,country,,23.1,33.5,57.0,72.6,10.4,15.6,45.0,27.4,33.9,39.1,5.2,small,wider
+DK,Denmark,PC_ENT,2025,2026,country,,37.5,54.8,74.5,87.8,17.3,13.3,46.1,17.9,37.0,33.0,-4.0,small,narrower
+EE,Estonia,PC_ENT,2025,2026,country,,20.7,30.4,52.9,65.8,9.7,12.9,46.9,24.4,32.2,35.4,3.2,small,wider
+EL,Greece,PC_ENT,2025,2026,country,,7.3,16.1,37.6,53.6,8.8,16.0,120.5,42.6,30.3,37.5,7.2,small,wider
+ES,Spain,PC_ENT,2025,2026,country,,17.2,28.6,57.5,74.4,11.4,16.9,66.3,29.4,40.3,45.8,5.5,small,wider
+FI,Finland,PC_ENT,2025,2026,country,,33.5,50.1,79.4,92.5,16.6,13.1,49.6,16.5,45.9,42.4,-3.5,small,narrower
+FR,France,PC_ENT,2025,2026,country,,15.0,27.5,58.0,73.0,12.5,15.0,83.3,25.9,43.0,45.5,2.5,small,wider
+HR,Croatia,PC_ENT,2025,2026,country,,12.8,20.7,39.6,55.5,7.9,15.9,61.7,40.2,26.8,34.8,8.0,small,wider
+HU,Hungary,PC_ENT,2025,2026,country,,8.7,15.1,40.0,56.8,6.4,16.8,73.6,42.0,31.3,41.7,10.4,small,wider
+IE,Ireland,PC_ENT,2025,2026,country,,16.7,24.9,57.3,71.0,8.2,13.7,49.1,23.9,40.6,46.1,5.5,small,wider
+IT,Italy,PC_ENT,2025,2026,country,,14.2,26.8,53.1,68.0,12.6,14.9,88.7,28.1,38.9,41.2,2.3,small,wider
+LT,Lithuania,PC_ENT,2025,2026,country,,18.1,30.8,51.8,71.6,12.7,19.8,70.2,38.2,33.7,40.8,7.1,small,wider
+LU,Luxembourg,PC_ENT,2025,2026,country,,30.5,46.2,58.0,74.1,15.7,16.1,51.5,27.8,27.5,27.9,0.4,small,wider
+LV,Latvia,PC_ENT,2025,2026,country,,9.8,15.3,47.1,62.9,5.5,15.8,56.1,33.5,37.3,47.6,10.3,small,wider
+MT,Malta,PC_ENT,2025,2026,country,,18.0,27.7,51.7,66.2,9.7,14.5,53.9,28.0,33.7,38.5,4.8,small,wider
+NL,Netherlands,PC_ENT,2025,2026,flagged,10-49 2025 b,28.8,54.1,67.6,87.6,25.3,20.0,87.8,29.6,38.8,33.5,-5.3,small,narrower
+PL,Poland,PC_ENT,2025,2026,country,,5.8,13.3,45.8,62.6,7.5,16.8,129.3,36.7,40.0,49.3,9.3,small,wider
+PT,Portugal,PC_ENT,2025,2026,country,,9.4,16.3,49.1,65.5,6.9,16.4,73.4,33.4,39.7,49.2,9.5,small,wider
+RO,Romania,PC_ENT,2025,2026,country,,4.1,10.1,20.8,34.3,6.0,13.5,146.3,64.9,16.7,24.2,7.5,small,wider
+SE,Sweden,PC_ENT,2025,2026,country,,30.7,44.4,71.9,84.1,13.7,12.2,44.6,17.0,41.2,39.7,-1.5,small,narrower
+SI,Slovenia,PC_ENT,2025,2026,country,,18.3,33.6,71.7,82.6,15.3,10.9,83.6,15.2,53.4,49.0,-4.4,small,narrower
+SK,Slovakia,PC_ENT,2025,2026,country,,15.6,23.9,43.7,59.6,8.3,15.9,53.2,36.4,28.1,35.7,7.6,small,wider
