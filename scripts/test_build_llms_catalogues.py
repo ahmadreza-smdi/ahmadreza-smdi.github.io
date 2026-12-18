@@ -43,7 +43,8 @@ class Catalogues(unittest.TestCase):
                           'AI scoring only. No human review.', 'same provider',
                           'The starting figures are invented.', '0.625 per accepted result',
                           'Among non-users who had considered AI', '12 countries',
-                          '23 of 60 fictional cases', 'It does not measure AI accuracy.'):
+                          '23 of 60 fictional cases', 'It does not measure AI accuracy.',
+                          'the 26 EU countries with unflagged estimates', 'the gap widened in percentage points'):
                 self.assertIn(claim, section)
             for path in catalog.BUSINESS_PATHS:
                 url = catalog.BASE + path
