@@ -782,7 +782,7 @@ def declaration_field(node, key, page_language):
 
 
 def audit(root, baseline, with_downloads=True):
-    from brand_downloads import downloads, documents
+    from brand_downloads import PROFILE_KIT, check_profile_kit, downloads, documents
 
     hubs = expected_hubs(root)
     snapshots = {}
@@ -937,6 +937,11 @@ def audit(root, baseline, with_downloads=True):
                     )
                 )
     if with_downloads:
+        try:
+            check_profile_kit(root, IDENTITY_LEADS["en"])
+        except Exception as exc:
+            message = str(exc) if isinstance(exc, ValueError) else type(exc).__name__
+            out.append(finding("BR-PROFILE-KIT", PROFILE_KIT, "archive", message, message))
         for path, p in downloads(root):
             try:
                 for name, text in documents(path, p.read_bytes()):

@@ -33,7 +33,7 @@ class DiscoveryTests(unittest.TestCase):
         xml, _ = feed.build_feed()
         linked = set()
         for item in ET.fromstring(xml).findall('./channel/item'):
-            source = feed.ROOT / item.findtext('link').removeprefix(feed.BASE)
+            source = llms.page_for(item.findtext('link'))
             media = {r['contentUrl'] for r in feed.PageMetadata(source).records
                      if r.get('@type') == 'VideoObject'}
             for related in item.findall('{%s}link' % feed.ATOM):
@@ -54,13 +54,57 @@ class DiscoveryTests(unittest.TestCase):
         expected = {url for url in exporter.public_pages
                     if url.startswith(tuple(feed.BASE + p for p in ('writing/', 'watch/', 'carousels/')))
                     and url.endswith('.html') and not url.endswith('/index.html')}
+        expected.update(url for url in exporter.public_pages
+                        if url.startswith(feed.BASE + 'writing/') and url.endswith('/')
+                        and url != feed.BASE + 'writing/')
         self.assertEqual({r['url'] for r in data['published_resources']}, expected)
+        self.assertEqual(len(data['published_resources']), len(expected))
         for resource in data['published_resources']:
-            metadata = feed.PageMetadata(feed.ROOT / resource['url'].removeprefix(feed.BASE))
+            metadata = feed.PageMetadata(llms.page_for(resource['url']))
             record = [r for r in metadata.records if r.get('@type') == resource['type']][0]
+            if resource['url'] in feed.FIRST_RELEASE:
+                self.assertEqual(resource['title'], record['headline'])
+                self.assertEqual(resource['date_published'], feed.FIRST_RELEASE[resource['url']])
+                self.assertEqual(resource['description'], record['description'])
+                continue
             self.assertEqual(resource['description'], record['description'])
             self.assertEqual(resource['date_published'], record.get('datePublished', record.get('uploadDate')))
         exporter.ensure_unchanged()
+
+    def test_directory_articles_have_verified_dates_without_feed_distribution(self):
+        expected = {
+            'buying-ai-document-tools': 'Thu, 17 Dec 2026 10:58:31 GMT',
+            'compare-two-documents': 'Thu, 17 Dec 2026 10:58:31 GMT',
+            'when-not-to-use-ai': 'Thu, 17 Dec 2026 11:57:12 GMT',
+        }
+        items = ET.fromstring(feed.build_feed()[0]).findall('./channel/item')
+        by_url = {item.findtext('link'): item for item in items}
+        self.assertNotIn(feed.BASE + 'writing/', by_url)
+        self.assertEqual(set(feed.FIRST_RELEASE), {feed.BASE + 'writing/' + slug + '/'
+                                                   for slug in expected})
+        for slug, published in expected.items():
+            url = feed.BASE + 'writing/' + slug + '/'
+            record = feed.PageMetadata(llms.page_for(url)).record('Article', url, require_feed=False)
+            self.assertNotIn(url, by_url)
+            published_record = feed.PageMetadata(llms.page_for(url)).published_article(url)
+            self.assertEqual(published_record['headline'], record['headline'])
+            self.assertEqual(published_record['description'], record['description'])
+            self.assertEqual(published_record['author']['name'], 'Ahmadreza Samadi')
+            when = feed.publication_time(published_record['datePublished'])
+            self.assertEqual(feed.format_datetime(when, usegmt=True), published)
+            self.assertNotEqual(feed.publication_time(record['dateCreated']), when)
+
+    def test_directory_article_rejects_conflicts_and_unknown_publication(self):
+        url = feed.BASE + 'writing/compare-two-documents/'
+        metadata = feed.PageMetadata(llms.page_for(url))
+        for change in ({'dateCreated': '2030-01-01'}, {'datePublished': '2020-01-01'},
+                       {'author': {'@id': feed.BASE + '#someone-else'}}):
+            with self.subTest(change=change), self.assertRaises(ValueError):
+                other = copy.deepcopy(metadata)
+                next(x for x in other.records if x.get('@type') == 'Article').update(change)
+                other.published_article(url)
+        with patch.object(feed, 'FIRST_RELEASE', {}), self.assertRaises(ValueError):
+            metadata.published_article(url)
 
     def test_curated_recent_companions_use_publication_date_not_input_order(self):
         def page(day, kind='Article'):

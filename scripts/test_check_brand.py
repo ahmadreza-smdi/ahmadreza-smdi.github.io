@@ -2,8 +2,12 @@
 
 import json
 from pathlib import Path
+import shutil
 import tempfile
 import unittest
+import warnings
+import zipfile
+from brand_downloads import PROFILE_BIO, PROFILE_CARD, PROFILE_KIT, check_profile_kit
 from check_brand import audit, review, inspect_page, document_findings, PROFILES
 from check_brand import IDENTITY_LEADS
 from seo_document import public_url
@@ -38,6 +42,69 @@ def graph(data):
         + json.dumps(data, ensure_ascii=False)
         + "</script>"
     )
+
+
+class ProfileKit(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.root = Path(tmp.name).resolve()
+        site = Path(__file__).resolve().parents[1]
+        self.archive = self.root / PROFILE_KIT
+        self.archive.parent.mkdir(parents=True)
+        self.bio = self.archive.parent / PROFILE_BIO
+        mark = self.root / "assets/brand/ahmadreza-samadi-mark-azure.svg"
+        mark.parent.mkdir()
+        for target in [self.archive, self.bio, self.archive.parent / PROFILE_CARD, mark]:
+            shutil.copyfile(site / target.relative_to(self.root), target)
+        with zipfile.ZipFile(self.archive) as kit:
+            self.good = {name: kit.read(name) for name in kit.namelist()}
+
+    def repack(self, files):
+        with zipfile.ZipFile(self.archive, "w") as kit:
+            for name, data in files:
+                kit.writestr(name, data)
+
+    def test_current_kit_and_equal_length_mismatch(self):
+        check_profile_kit(self.root, IDENTITY_LEADS["en"])
+        bad = self.good[PROFILE_BIO].replace(b"Dubai", b"Paris", 1)
+        self.assertNotEqual(bad, self.good[PROFILE_BIO])
+        self.repack({**self.good, PROFILE_BIO: bad}.items())
+        with self.assertRaisesRegex(ValueError, "standalone"):
+            check_profile_kit(self.root, IDENTITY_LEADS["en"])
+        sitemap(self.root, [])
+        hits = [i for i in audit(self.root, None)[1] if i.rule == "BR-PROFILE-KIT"]
+        self.assertEqual(len(hits), 1)
+        self.assertEqual(review(hits, [])[0]["status"], "FAIL")
+
+    def test_both_versions_need_the_approved_line(self):
+        bad = self.good[PROFILE_BIO].replace(IDENTITY_LEADS["en"].encode(), b"Old lead.")
+        self.bio.write_bytes(bad)
+        self.repack({**self.good, PROFILE_BIO: bad}.items())
+        with self.assertRaisesRegex(ValueError, "brand line"):
+            check_profile_kit(self.root, IDENTITY_LEADS["en"])
+
+    def test_changed_card_or_artwork(self):
+        for name, data in self.good.items():
+            if name == PROFILE_BIO:
+                continue
+            with self.subTest(name=name):
+                self.repack({**self.good, name: data + b"!"}.items())
+                with self.assertRaises(ValueError):
+                    check_profile_kit(self.root, IDENTITY_LEADS["en"])
+
+    def test_missing_duplicate_extra_and_link(self):
+        files = list(self.good.items())
+        link = zipfile.ZipInfo(PROFILE_CARD)
+        link.external_attr = 0o120777 << 16
+        others = [item for item in files if item[0] != PROFILE_CARD]
+        for altered in [files[:-1], files + [("notes.txt", b"")],
+                        files[:-1] + [files[0]], others + [(link, self.good[PROFILE_CARD])]]:
+            with warnings.catch_warnings():
+                warnings.filterwarnings("ignore", message="Duplicate name:")
+                self.repack(altered)
+            with self.assertRaises(ValueError):
+                check_profile_kit(self.root, IDENTITY_LEADS["en"])
 
 
 class BrandRules(unittest.TestCase):

@@ -11,6 +11,24 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 - [Ahmadreza Samadi press kit, biography and founder roles](https://a-samadi.com/press.html): Find Ahmadreza Samadi’s short and long biographies, portrait and official profiles. Check his Dubai base and his roles at Appraiva and Royal Abraj Group.
 - [Where AI belongs in a business](https://a-samadi.com/ideas.html): Three questions to ask before using AI in a business. Which decision will it improve, who will check the result, and what does each accepted result cost?
 
+## Business AI in practice
+
+- [I build AI, and I run a business that has to live with it](https://a-samadi.com/writing/build-ai-run-a-business.html): Ahmadreza Samadi builds AI at Appraiva and runs Royal Abraj Group in Dubai. Three questions for deciding where AI belongs in a business, and where it must stop.
+- [When do AI assistants flag conflicting documents?](https://a-samadi.com/studies/ai-document-conflicts/): Three models read short, conflicting documents. Clear warnings rose from 81 to 135 in 144 replies per condition when the prompt asked for a comparison.
+  48 fictional document conflicts · short English records. The prompt explicitly lets the model stop. That permission may explain part of the gain. All three systems and both judges came from the same provider. AI scoring only. No human review.
+  [Counts by model, difficulty and situation · CSV](https://a-samadi.com/studies/ai-document-conflicts/breakdown.csv) · [Public replies and two counters · ZIP](https://a-samadi.com/studies/ai-document-conflicts/rebuild.zip)
+- [Test your AI with 10 business document examples](https://a-samadi.com/tools/ai-document-test/): Try ten fictional document packs in your own AI. Check missed conflicts and false alarms in your browser. Free, with text and PDF files and no sign-up.
+  The published results cover only English cases.
+- [ChatGPT prompt to compare two documents for differences](https://a-samadi.com/writing/compare-two-documents/): A ChatGPT prompt to compare two documents, a worked invoice example and a check for differences the answer may miss before you approve a payment.
+- [What can a connected AI app read or change?](https://a-samadi.com/writing/connected-ai-apps.html): Finding a calendar entry and creating one need different permissions. Check the account, available actions and approval steps in ChatGPT or Gemini.
+- [AI agent permissions for a small business](https://a-samadi.com/writing/ai-agent-safety-boundaries.html): Choose what an AI agent can read, draft or change. Test a customer refund, a modified amount and a revoked permission before granting access.
+  Ahmadreza Samadi’s rule for AI agent permissions is to give the assistant a way to propose a change and test that it cannot approve its own proposal.
+- [AI agent cost calculator for accepted results](https://a-samadi.com/tools/ai-agent-cost-calculator/): Use this AI agent cost calculator to include retries and human review, see cost per accepted result and test which input changes your estimate most.
+  The starting figures are invented. One hundred attempts cost 0.20 each. That makes 20 before review. Sixty minutes at 30 an hour adds 30. Eighty accepted results share the entire cost of 50. The answer is 0.625 per accepted result, compared with 0.50 per attempt including review.
+- [Business AI in Europe · 2026](https://a-samadi.com/studies/business-ai-adoption/): Compare AI use at European firms by size and industry in 2026. See where cost and privacy concerns changed among firms that considered AI but did not use it.
+  Eurostat’s 2025 and 2026 surveys cover selected industries. Among non-users who had considered AI, a larger share cited privacy in 2026 than in 2021 in all 12 countries with complete, unflagged answers.
+  [Research report · PDF](https://a-samadi.com/studies/business-ai-adoption/report.pdf) · [Reproduce the study · data, code and tests](https://a-samadi.com/studies/business-ai-adoption/reproduce.zip)
+
 ## Work
 
 - [AI Products and Business Systems](https://a-samadi.com/work/): Ahmadreza Samadi builds AI products at Appraiva and leads Royal Abraj Group in Dubai. Explore the projects, public studies and tools behind his writing.
@@ -32,15 +50,14 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 - [AI products, property data and business](https://a-samadi.com/writing/): Articles by Ahmadreza Samadi on AI products and property technology. Start with a business decision, check the evidence and measure the cost of human review.
 - [How to start using AI in a small business](https://a-samadi.com/writing/start-with-the-decision.html): Choose a first AI project for a small business, run a measured trial alongside current work and decide when to stop, change or expand it.
 - [How to test an AI tool before using it in a business](https://a-samadi.com/writing/business-ai-evaluation-cases.html) (article + [film](https://a-samadi.com/watch/business-ai-evaluation-cases.html)): Test an AI tool on normal, incomplete and conflicting orders. Define a passing answer before the demonstration and count the mistakes that matter.
-- [AI cost per task and per accepted result](https://a-samadi.com/writing/ai-cost-per-verified-result.html) (article + [film](https://a-samadi.com/watch/business-ai-evaluation-cases.html)): Calculate AI cost per task with setup, model fees, retries and review time. See how to compare an AI agent with manual work on the same decisions.
+- [AI cost per task and per accepted result](https://a-samadi.com/writing/ai-cost-per-verified-result.html): Calculate AI cost per task with setup, model fees, retries and review time. See how to compare an AI agent with manual work on the same decisions.
 - [AI in real estate decisions: where AI should stop](https://a-samadi.com/writing/ai-human-review-real-estate.html): An AI draft can organise a property file. Find out who should check the original records, explain uncertainty and decide whether a report can go to a client.
-- [AI agent permissions for a small business](https://a-samadi.com/writing/ai-agent-safety-boundaries.html): Choose what an AI agent can read, draft or change. Test a customer refund, a modified amount and a revoked permission before granting access.
 - [What AI Home Value Estimates Can Tell You](https://a-samadi.com/writing/ai-home-value-estimates.html): See how an automated estimate such as Zestimate uses available property and market data, and what to check before relying on the figure for a decision.
 - [Dubai property costs and data: choose the right source](https://a-samadi.com/writing/which-dubai-property-source.html): Dubai Land Department publishes price indices, valuation services and registration fees separately. Find the source that fits the property question you have.
 - [AVM vs Appraisal When Comparable Sales Are Limited](https://a-samadi.com/writing/avm-vs-appraisal.html): Compare an automated estimate with the valuation your lender requires. Check the comparable sales, condition, valuation date and purpose behind each number.
 - [How does property data enrichment connect the right records?](https://a-samadi.com/writing/property-data-enrichment.html): A fictional image-and-record comparison shows how to check property identity, source dates and unresolved claims before combining property information.
 - [What a Building Energy Audit Checks Before You Buy](https://a-samadi.com/writing/building-energy-audit-decisions.html) (article + [film](https://a-samadi.com/watch/building-energy-audit-decisions.html)): Follow a fictional building manager from a high energy bill to an audit of equipment and operating patterns before she decides what to replace.
-- [Why adding more AI agents can leave a workflow slow](https://a-samadi.com/writing/agent-workflow-shared-bottlenecks.html) (article + [film](https://a-samadi.com/watch/ai-agents-shared-notebook.html)): Measure where a task waits before adding more AI agents. A shared approval queue can cap completed work even when agents produce drafts faster.
+- [Why adding more AI agents can leave a workflow slow](https://a-samadi.com/writing/agent-workflow-shared-bottlenecks.html) (article + [film](https://a-samadi.com/watch/agent-workflow-shared-bottlenecks.html)): Measure where a task waits before adding more AI agents. A shared approval queue can cap completed work even when agents produce drafts faster.
 
 ## Topics
 
@@ -292,14 +309,14 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Now](https://a-samadi.com/now.html) · [Markdown](https://a-samadi.com/now.md)
 * [Press & media kit · Markdown](https://a-samadi.com/press.md)
 * [Writing topics](https://a-samadi.com/speaking.html) · [Markdown](https://a-samadi.com/speaking.md)
-* [In our test, a short prompt raised clear warnings from 56% to 94%](https://a-samadi.com/studies/ai-document-conflicts/) · [Markdown](https://a-samadi.com/studies/ai-document-conflicts/index.md)
-* [AI use rose from 19.9% to 32.5% in a year among EU firms with 10+ people](https://a-samadi.com/studies/business-ai-adoption/) · [Markdown](https://a-samadi.com/studies/business-ai-adoption/index.md)
+* [In our test, a short prompt raised clear warnings from 56% to 94% · Markdown](https://a-samadi.com/studies/ai-document-conflicts/index.md)
+* [AI use rose from 19.9% to 32.5% in a year among EU firms with 10+ people · Markdown](https://a-samadi.com/studies/business-ai-adoption/index.md)
 * [Start with the place.Keep the evidence in view.](https://a-samadi.com/studies/explorer.html) · [Markdown](https://a-samadi.com/studies/explorer.md)
 * [Property Decision Data · Markdown](https://a-samadi.com/studies/index.md)
 * [How much income goes to gross rent? · Markdown](https://a-samadi.com/studies/rent-burden/index.md)
 * [Rent vs owning: what do the cash-budget scenarios show? · Markdown](https://a-samadi.com/studies/rent-own-2026/index.md)
-* [AI agent cost calculator for accepted results](https://a-samadi.com/tools/ai-agent-cost-calculator/) · [Markdown](https://a-samadi.com/tools/ai-agent-cost-calculator/index.md)
-* [Does your AI speak up?](https://a-samadi.com/tools/ai-document-test/) · [Markdown](https://a-samadi.com/tools/ai-document-test/index.md)
+* [AI agent cost calculator for accepted results · Markdown](https://a-samadi.com/tools/ai-agent-cost-calculator/index.md)
+* [Does your AI speak up? · Markdown](https://a-samadi.com/tools/ai-document-test/index.md)
 * [Before youbuild the AI. · Markdown](https://a-samadi.com/tools/before-you-build-ai.md)
 * [Dubai purchase-cost calculator:what cash does the purchase require? · Markdown](https://a-samadi.com/tools/dubai-purchase-cost.md)
 * [Dubai rental yield:what remains after costs? · Markdown](https://a-samadi.com/tools/dubai-rental-yield.md)
@@ -308,9 +325,9 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [AI in real estate · Markdown](https://a-samadi.com/topics/ai-real-estate.md)
 * [AI and business systems · Markdown](https://a-samadi.com/topics/business-systems-dubai.md)
 * [Tech, explained · Markdown](https://a-samadi.com/topics/tech-explained.md)
-* [Watch Mina’s AI helpers wait for one key](https://a-samadi.com/watch/agent-workflow-shared-bottlenecks.html) · [Markdown](https://a-samadi.com/watch/agent-workflow-shared-bottlenecks.md)
+* [Watch Mina’s AI helpers wait for one key · Markdown](https://a-samadi.com/watch/agent-workflow-shared-bottlenecks.md)
 * [Watch an AI assistant read a supplier invoice](https://a-samadi.com/watch/ai-agent-permissions-ability-authority.html) · [Markdown](https://a-samadi.com/watch/ai-agent-permissions-ability-authority.md)
-* [Watch two AI assistants share a repair note · Markdown](https://a-samadi.com/watch/ai-agents-shared-notebook.md)
+* [Watch two AI assistants share a repair note](https://a-samadi.com/watch/ai-agents-shared-notebook.html) · [Markdown](https://a-samadi.com/watch/ai-agents-shared-notebook.md)
 * [Why does AI sound so confident when it is wrong?](https://a-samadi.com/watch/ai-confidence.html) · [Markdown](https://a-samadi.com/watch/ai-confidence.md)
 * [Watch Zara examine an AI research result](https://a-samadi.com/watch/ai-research-examination-understanding.html) · [Markdown](https://a-samadi.com/watch/ai-research-examination-understanding.md)
 * [A beautiful building model can still be out of date](https://a-samadi.com/watch/building-digital-twin-data-freshness.html) · [Markdown](https://a-samadi.com/watch/building-digital-twin-data-freshness.md)
@@ -357,7 +374,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [How to verify AI research before using the result](https://a-samadi.com/writing/ai-research-examination-understanding.html) · [Markdown](https://a-samadi.com/writing/ai-research-examination-understanding.md)
 * [AVM vs appraisal: which fits your decision? · Markdown](https://a-samadi.com/writing/avm-vs-appraisal.md)
 * [How does a thermostat share data over BACnet?](https://a-samadi.com/writing/bacnet-building-devices-common-language.html) · [Markdown](https://a-samadi.com/writing/bacnet-building-devices-common-language.md)
-* [I build AI, and I run a business that has to live with it](https://a-samadi.com/writing/build-ai-run-a-business.html) · [Markdown](https://a-samadi.com/writing/build-ai-run-a-business.md)
+* [I build AI, and I run a business that has to live with it · Markdown](https://a-samadi.com/writing/build-ai-run-a-business.md)
 * [A beautiful building model can still be out of date](https://a-samadi.com/writing/building-digital-twin-data-freshness.html) · [Markdown](https://a-samadi.com/writing/building-digital-twin-data-freshness.md)
 * [Before buying a new machine, find where the energy goes · Markdown](https://a-samadi.com/writing/building-energy-audit-decisions.md)
 * [How does a laser scan become a building record?](https://a-samadi.com/writing/building-laser-scans-point-clouds-explained.html) · [Markdown](https://a-samadi.com/writing/building-laser-scans-point-clouds-explained.md)
@@ -366,9 +383,9 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [How to test an AI document tool before you buy](https://a-samadi.com/writing/buying-ai-document-tools/) · [Markdown](https://a-samadi.com/writing/buying-ai-document-tools/index.md)
 * [The sale happened. The cash is still on its way.](https://a-samadi.com/writing/cash-conversion-cycle-clocks.html) · [Markdown](https://a-samadi.com/writing/cash-conversion-cycle-clocks.md)
 * [How does ChatGPT's Intelligent UI work?](https://a-samadi.com/writing/chatgpt-intelligent-ui-explained.html) · [Markdown](https://a-samadi.com/writing/chatgpt-intelligent-ui-explained.md)
-* [ChatGPT prompt to compare two documents for differences](https://a-samadi.com/writing/compare-two-documents/) · [Markdown](https://a-samadi.com/writing/compare-two-documents/index.md)
+* [ChatGPT prompt to compare two documents for differences · Markdown](https://a-samadi.com/writing/compare-two-documents/index.md)
 * [How to check whether an AI agent completed a task](https://a-samadi.com/writing/computer-agent-check-result.html) · [Markdown](https://a-samadi.com/writing/computer-agent-check-result.md)
-* [Connected AI apps: access, scope and approval](https://a-samadi.com/writing/connected-ai-apps.html) · [Markdown](https://a-samadi.com/writing/connected-ai-apps.md)
+* [Connected AI apps: access, scope and approval · Markdown](https://a-samadi.com/writing/connected-ai-apps.md)
 * [The money has a project name](https://a-samadi.com/writing/dubai-project-escrow-controls.html) · [Markdown](https://a-samadi.com/writing/dubai-project-escrow-controls.md)
 * [Dubai property buying costs, item by item](https://a-samadi.com/writing/dubai-property-buying-costs.html) · [Markdown](https://a-samadi.com/writing/dubai-property-buying-costs.md)
 * [How do property tokens work, and can you sell them?](https://a-samadi.com/writing/dubai-property-tokenisation-explained.html) · [Markdown](https://a-samadi.com/writing/dubai-property-tokenisation-explained.md)
