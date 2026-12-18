@@ -5,6 +5,7 @@ remain unmeasured. The loader itself permits only a-samadi.com and www.a-samadi.
 so local previews and the direct GitHub hostname cannot report visits. Run --check before
 publication; this script does not change Cloudflare account settings or collect test visits.
 """
+from hashlib import sha256
 from html.parser import HTMLParser
 from pathlib import Path
 from check_internal_links import site_pages
@@ -112,7 +113,18 @@ def main():
             continue
         if path.relative_to(ROOT).as_posix() in PRIVATE_COMPARISONS:
             scripts = re.findall(r'<script\b[^>]*\bsrc="([^"]+)"', original, re.I)
-            if head.analytics or len(scripts) != 1 or (path.parent / scripts[0]).resolve() != PRIVATE_COMPARISONS[path.relative_to(ROOT).as_posix()]:
+            expected = PRIVATE_COMPARISONS[path.relative_to(ROOT).as_posix()]
+            if head.analytics or len(scripts) != 1:
+                raise ValueError(f'{path}: comparison pages must load only the local comparison script')
+            src = scripts[0]
+            # Both localized calculators share a cached script. Require the
+            # published URL to match the current bytes on every release.
+            if expected == ROOT / 'tools/ai-agent-cost-calculator/cost.js':
+                version = sha256(expected.read_bytes()).hexdigest()[:12]
+                src, _, query = src.partition('?')
+                if query != 'v=' + version:
+                    raise ValueError(f'{path}: update cost.js?v={version}')
+            if (path.parent / src).resolve() != expected:
                 raise ValueError(f'{path}: comparison pages must load only the local comparison script')
             continue
         updated = install(original)
