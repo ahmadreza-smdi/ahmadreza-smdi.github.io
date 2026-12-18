@@ -48,6 +48,7 @@ CORE_PATHS = (
 )
 # An ordered reading path through the work, with one primary entry per page.
 BUSINESS_PATHS = (
+    'studies/business-ai/',
     'writing/build-ai-run-a-business.html',
     'studies/ai-document-conflicts/',
     'tools/ai-document-test/',
@@ -93,6 +94,10 @@ SOURCE_NOTES = {
         'The gap in reported AI use narrowed in seven of the 26 EU countries with unflagged estimates for 2025 and 2026. In the other 19, the gap widened in percentage points. Relative to its starting level, the share of small firms using AI grew faster than the large-firm share in all 26.',
         'Eurostat covers selected industries. Small firms have 10–49 people and large firms have 250 or more. Use means reporting at least one listed AI technology. This comparison measures adoption. It cannot establish productivity or profit.',
     ),
+    'studies/business-ai/': (
+        'In this fictional comparison, halving the price saves $10 on 100 attempts. With 80 accepted results either way, 20 extra minutes of review at $30 an hour use up the saving.',
+        'Holding the quality rule fixed, every four fewer accepted results cut the available review time by five minutes in this example.',
+    ),
     'studies/business-ai-adoption/': (
         'Eurostat’s 2025 and 2026 surveys cover selected industries. '
         'Among non-users who had considered AI, a larger share cited privacy in 2026 than in 2021 in all 12 countries with complete, unflagged answers.',
@@ -101,6 +106,7 @@ SOURCE_NOTES = {
 STUDY_FILES = {
     'studies/ai-document-conflicts/': ('breakdown.csv', 'rebuild.zip'),
     'studies/business-ai-adoption/': ('report.pdf', 'reproduce.zip'),
+    'studies/business-ai/': ('review-limits.csv', 'research.zip'),
     'studies/ai-adoption-gap/': ('countries.csv', 'reproduce.zip'),
     'studies/ai-summary-missing-clauses/': ('limits.csv', 'reproduce.zip', 'inputs.zip'),
 }

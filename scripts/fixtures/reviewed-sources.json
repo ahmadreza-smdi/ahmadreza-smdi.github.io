@@ -797,11 +797,12 @@
     }
   },
   "fa/writing/ai-home-value-estimates.html": {
-    "prose_sha256": "ae86cccb41bc585b360816e60502bebf9aed62ca88413cffdfff0e6be89687a8",
+    "prose_sha256": "dc500d920c6e10233f7d7a7f86d21aae104e061dd69e74f7a28ecdf9188bdb27",
     "references": [
       "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
       "https://www.zillow.com/zestimate/",
-      "https://www.urban.org/sites/default/files/2025-10/Final_AVMs_Perpetuate_Long-Standing_Racial_Disparities_in_Home_Values_0.pdf"
+      "https://www.urban.org/sites/default/files/2025-10/Final_AVMs_Perpetuate_Long-Standing_Racial_Disparities_in_Home_Values_0.pdf",
+      "https://a-samadi.com/fa/studies/business-ai/"
     ],
     "passages": [
       {
@@ -809,6 +810,12 @@
         "sources": [
           "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
           "https://www.zillow.com/zestimate/"
+        ]
+      },
+      {
+        "sha256": "bf23b06dbf85cdcf72fbb6060c7247e0a69f7c780fef7739e7dfbf13f7d3f0c8",
+        "sources": [
+          "https://a-samadi.com/fa/studies/business-ai/"
         ]
       }
     ],
@@ -2441,7 +2448,8 @@
       "https://a-samadi.com/studies/ai-summary-missing-clauses/",
       "https://a-samadi.com/studies/ai-document-conflicts/",
       "https://a-samadi.com/studies/ai-document-conflicts/rebuild.zip",
-      "https://a-samadi.com/writing/why-ai-loses-earlier-chat-context.html"
+      "https://a-samadi.com/writing/why-ai-loses-earlier-chat-context.html",
+      "https://a-samadi.com/studies/business-ai/"
     ],
     "passages": [
       {
@@ -2474,9 +2482,15 @@
         "sources": [
           "https://a-samadi.com/writing/why-ai-loses-earlier-chat-context.html"
         ]
+      },
+      {
+        "sha256": "b8935e4ddfcefa964e65e64e2897219ef05b9b49526baccb7d67031a79ead7c1",
+        "sources": [
+          "https://a-samadi.com/studies/business-ai/"
+        ]
       }
     ],
-    "prose_sha256": "d5a682e40b7c9a52af4c9cc74b6d761679bdc69ab4bfc064d31c2dd925f06d0f"
+    "prose_sha256": "b95206aa8820fc41842a9b337c3e9a31df24c831745319804ba304c19f1e4b4f"
   },
   "fa/studies/ai-summary-missing-clauses/index.html": {
     "references": [
@@ -2487,7 +2501,8 @@
       "https://a-samadi.com/fa/studies/ai-summary-missing-clauses/",
       "https://a-samadi.com/fa/studies/ai-document-conflicts/",
       "https://a-samadi.com/studies/ai-document-conflicts/rebuild.zip",
-      "https://a-samadi.com/fa/writing/why-ai-loses-earlier-chat-context.html"
+      "https://a-samadi.com/fa/writing/why-ai-loses-earlier-chat-context.html",
+      "https://a-samadi.com/fa/studies/business-ai/"
     ],
     "passages": [
       {
@@ -2520,9 +2535,15 @@
         "sources": [
           "https://a-samadi.com/fa/writing/why-ai-loses-earlier-chat-context.html"
         ]
+      },
+      {
+        "sha256": "616269c2666d3976f26973b1e14c9656ab4317d70a8003cb97157eb6e95200a3",
+        "sources": [
+          "https://a-samadi.com/fa/studies/business-ai/"
+        ]
       }
     ],
-    "prose_sha256": "4a40dfc8f557068892601c0de736f23af8b708dfe252ac56813643f87237aff6"
+    "prose_sha256": "0c3fffa8b1f16bcfd33bec0e631f94b34269430bd7db121744786e6f6e1395a4"
   },
   "studies/ai-adoption-gap/index.html": {
     "references": [
@@ -2534,7 +2555,8 @@
       "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en",
       "https://a-samadi.com/studies/ai-adoption-gap/",
       "https://a-samadi.com/studies/business-ai-adoption/",
-      "https://a-samadi.com/studies/business-ai-adoption/reproduce.zip"
+      "https://a-samadi.com/studies/business-ai-adoption/reproduce.zip",
+      "https://a-samadi.com/studies/business-ai/"
     ],
     "passages": [
       {
@@ -2574,9 +2596,15 @@
           "https://a-samadi.com/studies/business-ai-adoption/reproduce.zip",
           "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en"
         ]
+      },
+      {
+        "sha256": "16adc90c277159bf3f0c86244e2d71530ebd3226fdc3aad491d592af186dc909",
+        "sources": [
+          "https://a-samadi.com/studies/business-ai/"
+        ]
       }
     ],
-    "prose_sha256": "a763d330432991c0109fc246136ad05969f02780b543cd76492e564f0bf70634"
+    "prose_sha256": "03b2002b031536bc87e204ad774fe90a5d4635a862663561e362eb221e71827f"
   },
   "fa/studies/ai-adoption-gap/index.html": {
     "references": [
@@ -2588,7 +2616,8 @@
       "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en",
       "https://a-samadi.com/fa/studies/ai-adoption-gap/",
       "https://a-samadi.com/fa/studies/business-ai-adoption/",
-      "https://a-samadi.com/studies/business-ai-adoption/reproduce.zip"
+      "https://a-samadi.com/studies/business-ai-adoption/reproduce.zip",
+      "https://a-samadi.com/fa/studies/business-ai/"
     ],
     "passages": [
       {
@@ -2628,8 +2657,128 @@
           "https://a-samadi.com/studies/business-ai-adoption/reproduce.zip",
           "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en"
         ]
+      },
+      {
+        "sha256": "4289f893735ded08db2487a3a3f12515827b4ae9abce62715f82fa152f2a5231",
+        "sources": [
+          "https://a-samadi.com/fa/studies/business-ai/"
+        ]
       }
     ],
-    "prose_sha256": "4ff839563b197e0d9aa9898dcdcbe467034aa292a71ec2c6a77cee6fbf8c66ae"
+    "prose_sha256": "6d64de25a2dee39918c986aec3847c3c9d3859e93893f9cd7b7abd7637a3754c"
+  },
+  "studies/business-ai/index.html": {
+    "references": [
+      "https://a-samadi.com/studies/business-ai/review-limits.csv",
+      "https://a-samadi.com/studies/business-ai/research.zip",
+      "https://a-samadi.com/about.html",
+      "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/changes/Samadi-One-Minute.pdf",
+      "https://a-samadi.com/studies/ai-document-conflicts/",
+      "https://a-samadi.com/tools/ai-document-test/",
+      "https://a-samadi.com/studies/ai-summary-missing-clauses/",
+      "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/changes/README.md",
+      "https://a-samadi.com/studies/business-ai-adoption/",
+      "https://a-samadi.com/studies/ai-adoption-gap/",
+      "https://a-samadi.com/studies/business-ai/"
+    ],
+    "passages": [
+      {
+        "sha256": "c8b61eba717b925b750507f753508cd401b44bbe7f15438246c774dbe699bc52",
+        "sources": [
+          "https://a-samadi.com/about.html"
+        ]
+      },
+      {
+        "sha256": "9e2a0930da5eed35c33742070f6bec140af3c96bfc5875f4842a6fdda1b9d5fc",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/changes/Samadi-One-Minute.pdf"
+        ]
+      },
+      {
+        "sha256": "9496213af9280479e1c84213cb6ddf5b78ec67e74178b82adc4db8fcd655ca05",
+        "sources": [
+          "https://a-samadi.com/studies/ai-document-conflicts/",
+          "https://a-samadi.com/tools/ai-document-test/"
+        ]
+      },
+      {
+        "sha256": "580093dca9d5202217f6130b8c7216cd0e600b29e116fc0f9a7d2da7bff4b243",
+        "sources": [
+          "https://a-samadi.com/studies/ai-summary-missing-clauses/",
+          "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/changes/README.md"
+        ]
+      },
+      {
+        "sha256": "cf7ee2bd06677f3ae8ecfc62a7e598bc331c98d2c72e74075416c8d01eee794a",
+        "sources": [
+          "https://a-samadi.com/studies/business-ai-adoption/",
+          "https://a-samadi.com/studies/ai-adoption-gap/"
+        ]
+      },
+      {
+        "sha256": "40fe38103bba367e39d871cba02894738cf6e768e79aafecd48ee2b91d8502c6",
+        "sources": [
+          "https://a-samadi.com/studies/business-ai/"
+        ]
+      }
+    ],
+    "prose_sha256": "51cb2a5ed78b8bdd85b6b4f313e30cee01f3c5336ee3c7bc534b5b00b7dd2239"
+  },
+  "fa/studies/business-ai/index.html": {
+    "references": [
+      "https://a-samadi.com/studies/business-ai/review-limits.csv",
+      "https://a-samadi.com/studies/business-ai/research.zip",
+      "https://a-samadi.com/fa/about.html",
+      "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/changes/Samadi-One-Minute.pdf",
+      "https://a-samadi.com/fa/studies/ai-document-conflicts/",
+      "https://a-samadi.com/fa/tools/ai-document-test/",
+      "https://a-samadi.com/fa/studies/ai-summary-missing-clauses/",
+      "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/changes/fa.md",
+      "https://a-samadi.com/fa/studies/business-ai-adoption/",
+      "https://a-samadi.com/fa/studies/ai-adoption-gap/",
+      "https://a-samadi.com/fa/studies/business-ai/"
+    ],
+    "passages": [
+      {
+        "sha256": "9abdd380ff959ed19eff55dc13da3ae64a42104be43cadc3fe5121cdbf297277",
+        "sources": [
+          "https://a-samadi.com/fa/about.html"
+        ]
+      },
+      {
+        "sha256": "59b3430984d1a385ad7c766dab175416a4e798b63762744d2e9b0ad015e3cb37",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/changes/Samadi-One-Minute.pdf"
+        ]
+      },
+      {
+        "sha256": "8dce735f53ee68a57bb99eccc1a3298fc64bf0e678451f37cec7db705b8aa888",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-document-conflicts/",
+          "https://a-samadi.com/fa/tools/ai-document-test/"
+        ]
+      },
+      {
+        "sha256": "a537cf31176f27bc14f9c9fb25073952f5bd4d20abcea377f29900080cb3f4dd",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-summary-missing-clauses/",
+          "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/changes/fa.md"
+        ]
+      },
+      {
+        "sha256": "b17c3f695ffb926770d3dd0db141756b66171f05f70dc2a2d8ed5dee4965b358",
+        "sources": [
+          "https://a-samadi.com/fa/studies/business-ai-adoption/",
+          "https://a-samadi.com/fa/studies/ai-adoption-gap/"
+        ]
+      },
+      {
+        "sha256": "0e836031dad4525b36c1f1cdbd9b80e84affefb7c0a762fb2e18fc1248dbb490",
+        "sources": [
+          "https://a-samadi.com/fa/studies/business-ai/"
+        ]
+      }
+    ],
+    "prose_sha256": "3d3b54f8c3ea2cfc5aebdc8a9350e736a91729344a1555b76fdcc2001c648108"
   }
 }
