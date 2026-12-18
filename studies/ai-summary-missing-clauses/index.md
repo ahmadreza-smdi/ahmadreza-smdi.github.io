@@ -119,6 +119,8 @@ The four rows compare limits of one to four documents per case. The archive incl
 
 [Coverage table · CSV](https://a-samadi.com/studies/ai-summary-missing-clauses/limits.csv) [Data and code · ZIP](https://a-samadi.com/studies/ai-summary-missing-clauses/reproduce.zip)
 
+[Check an AI purchase against real decisions and review costs](https://a-samadi.com/studies/business-ai/)
+
 ## How to cite this analysis
 
 Ahmadreza Samadi (2026). [Why did the AI summary miss a key clause?](https://a-samadi.com/studies/ai-summary-missing-clauses/) · Version 1.0.

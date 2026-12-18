@@ -119,6 +119,8 @@ P1108 · P1211 · P1464 · P2556 · P3406 · P4362 · P4683 · P2097
 
 [جدول پوشش منابع · CSV](https://a-samadi.com/studies/ai-summary-missing-clauses/limits.csv) [داده و کد · ZIP](https://a-samadi.com/studies/ai-summary-missing-clauses/reproduce.zip)
 
+[از بررسی اسناد تا حساب کردن هزینهٔ هر نتیجهٔ قابل استفاده](https://a-samadi.com/fa/studies/business-ai/)
+
 ## ارجاع به این تحلیل
 
 احمدرضا صمدی (۲۰۲۶). [چرا یک بند مهم از خلاصهٔ هوش مصنوعی جا می‌افتد؟](https://a-samadi.com/fa/studies/ai-summary-missing-clauses/) · نسخهٔ ۱٫۰.

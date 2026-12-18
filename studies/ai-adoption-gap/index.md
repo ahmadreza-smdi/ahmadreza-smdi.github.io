@@ -306,6 +306,8 @@ The CSV lists all 27 countries and the EU aggregate separately, including the fl
 
 [Country rates and calculations · CSV](https://a-samadi.com/studies/ai-adoption-gap/countries.csv) [Data, code and bilingual country notes · ZIP](https://a-samadi.com/studies/ai-adoption-gap/reproduce.zip)
 
+[How to compare review costs before buying AI](https://a-samadi.com/studies/business-ai/)
+
 ## How to cite this comparison
 
 Ahmadreza Samadi (2026). [Are small firms catching up on AI in Europe?](https://a-samadi.com/studies/ai-adoption-gap/) Business AI in Europe · 2025–26 · v1.0.

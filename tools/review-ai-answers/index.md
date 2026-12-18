@@ -136,6 +136,8 @@ The three practice replies above were written to illustrate the rules. They are 
 
 [Inspect all seven changes and reproduce the count](https://github.com/ahmadreza-smdi/ai-document-conflicts/tree/main/review) · [Download the public calculations (ZIP)](https://a-samadi.com/studies/ai-document-conflicts/rebuild.zip)
 
+[How much extra review would use up a lower AI price?](https://a-samadi.com/studies/business-ai/#cost)
+
 ### Try this with your team
 
 Decide in advance what counts as a warning. Ask two people to review replies separately, with the system names hidden. Check where they differed and a random sample of where they agreed. Keep their first judgments alongside any changes.

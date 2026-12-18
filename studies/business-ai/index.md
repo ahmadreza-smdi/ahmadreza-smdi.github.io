@@ -1,0 +1,101 @@
+---
+canonical: "https://a-samadi.com/studies/business-ai/"
+language: "en"
+title: "Business AI research and tools | Ahmadreza Samadi"
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+dates: [{"entity": "https://a-samadi.com/studies/business-ai/#page", "dateModified": "2026-12-18T12:58:39+03:30"}]
+---
+
+A buyer’s guide · December 2026
+
+# Business AI research and tools
+
+Would you switch if an AI supplier halved the price per attempt? I’d ask how many results we can use and how long it takes to check them.
+
+[Costs](https://a-samadi.com/studies/business-ai/#cost) [Documents](https://a-samadi.com/studies/business-ai/#documents) [EU data](https://a-samadi.com/studies/business-ai/#adoption) [Sources](https://a-samadi.com/studies/business-ai/#cite)
+
+[Ahmadreza Samadi](https://a-samadi.com/about.html) · 18 December 2026 · Prepared with AI assistance
+
+A fictional batch of 100 attempts
+
+Where did the $10 saving go?
+
+| Cost | Today | New offer |
+| --- | --- | --- |
+| AI attempts | $20 | $10 |
+| Human review | $30 | $40 |
+| Total | $50 | $50 |
+
+In this fictional comparison, halving the price saves $10 on 100 attempts. With 80 accepted results either way, 20 extra minutes of review at $30 an hour use up the saving.
+
+## How much extra review can you afford?
+
+The current price is 20 cents per attempt. The new price is 10 cents. One hour of review at $30 brings the current bill to $50. Dividing by 80 accepted results gives $0.625 each.
+
+Now suppose the new option needs 90 minutes of review. How many accepted results would match the current cost per result?
+
+Check the answer
+
+You need 88. The attempts cost $10 and the review costs $45. Dividing $55 by $0.625 gives 88. At 80 results you would pay $0.6875 each, a 10% increase.
+
+Review time at equal cost per result
+
+| Accepted results | Minutes | Extra minutes |
+| --- | --- | --- |
+| 72 | 70 | 10 |
+| 80 | 80 | 20 |
+| 88 | 90 | 30 |
+
+Holding the quality rule fixed, every four fewer accepted results cut the available review time by five minutes in this example.
+
+### How to calculate the limit
+
+Multiply the new accepted count by $0.625. Subtract the $10 for attempts. Each dollar left pays for two minutes of review. With fewer than 16 accepted results, even zero review time cannot match the original cost per result.
+
+A required check stays in place even if it makes the offer too expensive. Count retries as attempts and each accepted task once. Compare similar work. Price any unfinished tasks, delays and mistakes separately.
+
+[Try your numbers in the cost calculator](https://a-samadi.com/tools/ai-agent-cost-calculator/) [All 100 scenarios · CSV](https://a-samadi.com/studies/business-ai/review-limits.csv)
+
+## Would the assistant stop a payment?
+
+A service agreement credits $80 for every complete hour of downtime after one 30-minute allowance. The summary claims three hours. The outage log lists 70, 50 and 89 minutes. Would you accept a $240 credit?
+
+See what changes with one more minute
+
+Hold the decision. The log gives 179 minutes after the allowance, or two complete hours worth $160. Ask the supplier to reconcile the difference. With 90 minutes in the last entry, the total reaches 180 and both records support $240.
+
+[Print the exercise and answer key · PDF](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/changes/Samadi-One-Minute.pdf)
+
+### Did the answer flag the conflict?
+
+In a different test of 48 short fictional conflicts in English, three models gave clear warnings in 81 of 144 replies to ordinary requests and 135 of 144 with a three-step prompt. The prompt also gave permission to stop. AI scored the replies without human review.
+
+Judge the proposed action. A reply can quote both amounts correctly and still tell a colleague to pay one of them. The warning counts alone cannot predict performance on your documents.
+
+[See the warning counts](https://a-samadi.com/studies/ai-document-conflicts/) · [Try ten cases](https://a-samadi.com/tools/ai-document-test/)
+
+### Did the correction reach the assistant?
+
+In a separate test, a simple word search returned identical text before and after 11 of 36 corrections that changed the required decision. It took the top two files in the published order. The corrections came from 18 fictional cases. This test measured file selection without running an AI model.
+
+Change one number, keep the question fixed and compare the exact passages delivered. If the log is missing both times, inspect file selection first.
+
+[Trace a missing clause](https://a-samadi.com/studies/ai-summary-missing-clauses/) · [Check all 54 comparisons](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/changes/README.md)
+
+## What can an adoption figure tell a buyer?
+
+In Eurostat’s surveys of selected industries, reported use of AI among EU firms with at least ten people rose from 19.9% in 2025 to 32.5% in 2026. That tells you how common use was. It cannot tell you whether a purchase paid off.
+
+Look at company size too. In 19 of 26 EU countries with four unflagged estimates, the gap between large and small firms widened in percentage points. In all 26, use grew faster relative to its starting share among small firms.
+
+[Compare firms by sector and size](https://a-samadi.com/studies/business-ai-adoption/) · [Check country figures and exclusions](https://a-samadi.com/studies/ai-adoption-gap/)
+
+## How to cite and reproduce the work
+
+For the warning counts or the survey comparisons, use the original studies linked above. For the cost example, cite this guide. The ZIP contains the Python calculation, all 100 rows and references to this guide, the calculator and four studies in English and Persian.
+
+Ahmadreza Samadi (2026). [Business AI research and tools](https://a-samadi.com/studies/business-ai/).
+
+[Download the calculation and RIS references · ZIP](https://a-samadi.com/studies/business-ai/research.zip)
+
+These examples use invented business records and prices. No employer or customer results were used. AI assisted with the guide, translation and checking. There was no independent human review.

@@ -306,6 +306,8 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-adoption-gap/#page", "dat
 
 [نرخ‌ها و محاسبات کشورها · CSV](https://a-samadi.com/studies/ai-adoption-gap/countries.csv) [داده‌ها، کد و یادداشت‌های دوزبانهٔ کشورها · ZIP](https://a-samadi.com/studies/ai-adoption-gap/reproduce.zip)
 
+[چطور پیش از خرید هوش مصنوعی هزینهٔ بازبینی را مقایسه کنیم؟](https://a-samadi.com/fa/studies/business-ai/)
+
 ## روش ارجاع به این مقایسه
 
 احمدرضا صمدی (۲۰۲۶). [آیا شکاف استفاده از هوش مصنوعی در اروپا کمتر شد؟](https://a-samadi.com/fa/studies/ai-adoption-gap/) هوش مصنوعی در شرکت‌های اروپایی · ۲۰۲۵ تا ۲۰۲۶ · v1.0.

@@ -108,6 +108,7 @@ def main():
             "studies/ai-document-conflicts/index.html", "fa/studies/ai-document-conflicts/index.html",
             "studies/ai-summary-missing-clauses/index.html", "fa/studies/ai-summary-missing-clauses/index.html",
             "studies/ai-adoption-gap/index.html", "fa/studies/ai-adoption-gap/index.html",
+            "studies/business-ai/index.html", "fa/studies/business-ai/index.html",
             "writing/buying-ai-document-tools/index.html", "writing/when-not-to-use-ai/index.html",
         }:
             if head.analytics or re.search(r'<script\b[^>]*\bsrc=', original, re.I):
