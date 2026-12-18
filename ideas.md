@@ -78,6 +78,8 @@ A decision workflow for where the ai must stop.
 
 - [Review three AI replies against the original records](https://a-samadi.com/tools/review-ai-answers/)
 
+- [See how an AI summary can miss a signed amendment](https://a-samadi.com/studies/ai-summary-missing-clauses/)
+
 ### Use it tomorrow
 
 - Identify the error that could affect the decision.

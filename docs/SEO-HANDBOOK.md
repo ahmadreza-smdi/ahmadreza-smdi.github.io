@@ -10,6 +10,12 @@ Run `python3 scripts/check_all.py`. The manual runner discovers each local check
 
 Film, study, source, date and build checks protect structured data and public evidence. The publish-tree builder combines sitemaps, public links, dependencies and reviewed compatibility paths. The private measurement exports and this handbook stay outside the website tree. Previously published compatibility files remain on the site branch until the owner decides their disposition.
 
+### Prepare a bilingual study by hand
+
+Before committing, use `python3 scripts/check_all.py --study-receipt /path/to/Study-Prepared.json` only for a new English and Persian study with matching directory names under `studies/` and `fa/studies/`. Stage and review both index pages. Keep the preparation record outside the checkout. It identifies `kind` as `manual-study`, `status` as `prepared-locally-not-published`, the directory name as `slug`, and the current full commit as `baseHead`. The `ownedHashes` object maps exactly those two relative HTML paths to SHA-256 digests of the reviewed bytes. Set `automatic_daily_exception`, `committed`, `pushed` and `liveVerified` to false.
+
+The title checker requires the matching new pair, checks both canonicals and the 60-character limit, and checks changed existing pages too. It rejects mixed batches. Continue to use the existing daily receipt for daily articles. A preparation record conveys no release permission, human review or automatic exception.
+
 ## Publish or restore
 
 1. Run the full local suite. Review the changed files and commit only the intended work. Pull with `git pull --ff-only` and push the source branch `main`.

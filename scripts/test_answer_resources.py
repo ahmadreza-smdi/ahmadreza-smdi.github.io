@@ -3,6 +3,16 @@ from answer_resources import DESCRIPTION, PERSON, PORTRAIT, markdown, machine_he
 from check_answer_resources import check_date, check_facts, check_person, check_robots, equal
 
 class AnswerResources(unittest.TestCase):
+    def test_marked_table_keeps_units_and_rows(self):
+        sample = ('<main><table data-markdown-table><caption>Coverage</caption>'
+                  '<tr><th>Cap</th><th>Complete</th></tr>'
+                  '<tr><th>2</th><td>37</td></tr></table></main>')
+        self.assertEqual(markdown(sample, 'study.html'),
+                         'Coverage\n\n| Cap | Complete |\n| --- | --- |\n| 2 | 37 |\n')
+        for invalid in ('', '<td hidden>37</td>', '<td colspan="2">37</td>'):
+            with self.assertRaises(ValueError):
+                markdown(sample.replace('<td>37</td>', invalid), 'study.html')
+
     def test_unpublished_catalogue_sentence_fails(self):
         with self.assertRaises(ValueError):
             equal('Published. Invented detail.', 'Published.', 'catalogue drift')

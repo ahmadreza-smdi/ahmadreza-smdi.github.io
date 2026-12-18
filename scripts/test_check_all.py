@@ -55,6 +55,16 @@ class RunnerTests(unittest.TestCase):
             self.assertEqual(args[-3:], ["--live", "--json", str(root / "urls.json")])
             self.assertFalse(reason)
 
+    def test_manual_study_is_separate_from_articles_and_galleries(self):
+        record = Path("Study-Prepared.json")
+        args, reason = next((a, why) for name, a, why in commands(
+            ROOT, False, study_receipt=record) if name == "scripts/check_new_article_titles.py")
+        self.assertFalse(reason)
+        self.assertEqual(args[-2:], ["--study-receipt", str(record)])
+        for key in ("gallery_receipt", "article_receipt"):
+            with self.assertRaises(ValueError):
+                list(commands(ROOT, False, study_receipt=record, **{key: Path("other.json")}))
+
     def test_gallery_must_still_pass_its_own_checker(self):
         steps = {
             name: (args, reason)

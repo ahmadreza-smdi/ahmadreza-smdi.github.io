@@ -12,11 +12,14 @@ ROOT = Path(__file__).resolve().parents[1]
 SUFFIXES = {".py", ".mjs", ".cjs"}
 
 
-def commands(root, live, gallery_receipt=None, article_receipt=None, live_report=None):
+def commands(root, live, gallery_receipt=None, article_receipt=None, live_report=None,
+             study_receipt=None):
     scripts = root / "scripts"
     conventional = root / "Gallery-Prepared.json"
     if gallery_receipt is None and (conventional.exists() or conventional.is_symlink()):
         gallery_receipt = conventional
+    if study_receipt and (gallery_receipt or article_receipt):
+        raise ValueError("Run the manual study review separately from article and gallery batches")
     candidates = set(scripts.rglob("test_*")) | set((root / "tools").rglob("test_*"))
     candidates |= set(scripts.glob("check_*")) | set(scripts.glob("build_*.py"))
     additional = {"enrich_metadata.py", "enrich_study_metadata.py", "follow_blocks.py"}
@@ -47,7 +50,9 @@ def commands(root, live, gallery_receipt=None, article_receipt=None, live_report
                 reason = "network check requires --live"
         if path.name == "check_new_carousel_titles.py" and gallery_receipt:
             args.extend(["--receipt", str(gallery_receipt)])
-        if path.name == "check_new_article_titles.py" and article_receipt:
+        if path.name == "check_new_article_titles.py" and study_receipt:
+            args.extend(["--study-receipt", str(study_receipt)])
+        elif path.name == "check_new_article_titles.py" and article_receipt:
             args.extend(["--release-receipt", str(article_receipt)])
         elif path.name == "check_new_article_titles.py" and gallery_receipt:
             reason = "gallery batch: the strict gallery check validates every new and changed HTML file"
@@ -61,11 +66,12 @@ def run(
     gallery_receipt=None,
     article_receipt=None,
     live_report=None,
+    study_receipt=None,
 ):
     rows = []
     env = dict(os.environ, PYTHONDONTWRITEBYTECODE="1", GIT_TERMINAL_PROMPT="0")
     for rel, args, reason in commands(
-        root, live, gallery_receipt, article_receipt, live_report
+        root, live, gallery_receipt, article_receipt, live_report, study_receipt
     ):
         started = time.monotonic()
         if reason:
@@ -130,6 +136,7 @@ if __name__ == "__main__":
     )
     parser.add_argument("--gallery-receipt", type=Path)
     parser.add_argument("--article-receipt", type=Path)
+    parser.add_argument("--study-receipt", type=Path)
     args = parser.parse_args()
     if args.live_report and not args.live:
         parser.error("--live-report requires --live")
@@ -141,5 +148,6 @@ if __name__ == "__main__":
             args.gallery_receipt,
             args.article_receipt,
             args.live_report,
+            args.study_receipt,
         )
     )

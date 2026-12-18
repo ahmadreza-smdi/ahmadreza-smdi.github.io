@@ -2431,5 +2431,97 @@
         "https://arxiv.org/abs/2304.09848"
       ]
     }
+  },
+  "studies/ai-summary-missing-clauses/index.html": {
+    "references": [
+      "https://a-samadi.com/studies/ai-summary-missing-clauses/limits.csv",
+      "https://a-samadi.com/studies/ai-summary-missing-clauses/reproduce.zip",
+      "https://a-samadi.com/studies/ai-summary-missing-clauses/inputs.zip",
+      "https://a-samadi.com/about.html",
+      "https://a-samadi.com/studies/ai-summary-missing-clauses/",
+      "https://a-samadi.com/studies/ai-document-conflicts/",
+      "https://a-samadi.com/studies/ai-document-conflicts/rebuild.zip",
+      "https://a-samadi.com/writing/why-ai-loses-earlier-chat-context.html"
+    ],
+    "passages": [
+      {
+        "sha256": "d7173d2857623673215c969929501e5ca503b5213015e7e7869723e36a18f37d",
+        "sources": [
+          "https://a-samadi.com/about.html"
+        ]
+      },
+      {
+        "sha256": "896a57124728af48599110d7836ab24cab974d427dd30f2992288d59c2ffe6ce",
+        "sources": [
+          "https://a-samadi.com/studies/ai-summary-missing-clauses/inputs.zip"
+        ]
+      },
+      {
+        "sha256": "a998b169f528b1569bcf08aa2d934fb1044846e40e5c3cab588c39f7f14baec9",
+        "sources": [
+          "https://a-samadi.com/studies/ai-summary-missing-clauses/"
+        ]
+      },
+      {
+        "sha256": "cf3dd426a6f62c9ac265e3f693db63cb38f451e172bdc716cbd4570fd06f2016",
+        "sources": [
+          "https://a-samadi.com/studies/ai-document-conflicts/",
+          "https://a-samadi.com/studies/ai-document-conflicts/rebuild.zip"
+        ]
+      },
+      {
+        "sha256": "17a256bba441ccd0a3e0359aa78182594d6739bc9cd6b20465d2f3f4073a1c1a",
+        "sources": [
+          "https://a-samadi.com/writing/why-ai-loses-earlier-chat-context.html"
+        ]
+      }
+    ],
+    "prose_sha256": "d5a682e40b7c9a52af4c9cc74b6d761679bdc69ab4bfc064d31c2dd925f06d0f"
+  },
+  "fa/studies/ai-summary-missing-clauses/index.html": {
+    "references": [
+      "https://a-samadi.com/studies/ai-summary-missing-clauses/limits.csv",
+      "https://a-samadi.com/studies/ai-summary-missing-clauses/reproduce.zip",
+      "https://a-samadi.com/studies/ai-summary-missing-clauses/inputs.zip",
+      "https://a-samadi.com/fa/about.html",
+      "https://a-samadi.com/fa/studies/ai-summary-missing-clauses/",
+      "https://a-samadi.com/fa/studies/ai-document-conflicts/",
+      "https://a-samadi.com/studies/ai-document-conflicts/rebuild.zip",
+      "https://a-samadi.com/fa/writing/why-ai-loses-earlier-chat-context.html"
+    ],
+    "passages": [
+      {
+        "sha256": "85e52a4658cd174dbc8861da00711a9682761ffb1f8108fc6691ec7bb3f71855",
+        "sources": [
+          "https://a-samadi.com/fa/about.html"
+        ]
+      },
+      {
+        "sha256": "f1b2a9a1ce1677176fc7d5e86694a5469304e62fab42bbf25d2e4b2a90b8d1a5",
+        "sources": [
+          "https://a-samadi.com/studies/ai-summary-missing-clauses/inputs.zip"
+        ]
+      },
+      {
+        "sha256": "1830fa972abf6e0177abdb0b6a042fe761971eee24bf641deb1ea4575fecf254",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-summary-missing-clauses/"
+        ]
+      },
+      {
+        "sha256": "4eca994e2512e4cd80cebfcb78efa157e873f41957bae5f01c584c754e4240f9",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-document-conflicts/",
+          "https://a-samadi.com/studies/ai-document-conflicts/rebuild.zip"
+        ]
+      },
+      {
+        "sha256": "eac24180b39dbc1f322785963b1c23de5d03f2b0418d0a9aa4d0a4014c90e49c",
+        "sources": [
+          "https://a-samadi.com/fa/writing/why-ai-loses-earlier-chat-context.html"
+        ]
+      }
+    ],
+    "prose_sha256": "4a40dfc8f557068892601c0de736f23af8b708dfe252ac56813643f87237aff6"
   }
 }

@@ -30,6 +30,9 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 - [Business AI in Europe · 2026](https://a-samadi.com/studies/business-ai-adoption/): Compare AI use at European firms by size and industry in 2026. See where cost and privacy concerns changed among firms that considered AI but did not use it.
   Eurostat’s 2025 and 2026 surveys cover selected industries. Among non-users who had considered AI, a larger share cited privacy in 2026 than in 2021 in all 12 countries with complete, unflagged answers.
   [Research report · PDF](https://a-samadi.com/studies/business-ai-adoption/report.pdf) · [Reproduce the study · data, code and tests](https://a-samadi.com/studies/business-ai-adoption/reproduce.zip)
+- [Why did the AI summary miss a key clause?](https://a-samadi.com/studies/ai-summary-missing-clauses/): Trace a missing clause from source to summary. Test a change in notice period and check source coverage across 60 fictional cases.
+  With a two-document limit, 23 of 60 fictional cases were missing at least one source cited in the answer key. This is a calculation about source coverage. It does not measure AI accuracy.
+  [Coverage table · CSV](https://a-samadi.com/studies/ai-summary-missing-clauses/limits.csv) · [Data and code · ZIP](https://a-samadi.com/studies/ai-summary-missing-clauses/reproduce.zip) · [Three inputs in English and Persian · ZIP](https://a-samadi.com/studies/ai-summary-missing-clauses/inputs.zip)
 
 ## Work
 
@@ -215,6 +218,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Press & media kit (Persian)](https://a-samadi.com/fa/press.html) · [Markdown](https://a-samadi.com/fa/press.md)
 * [Writing topics (Persian)](https://a-samadi.com/fa/speaking.html) · [Markdown](https://a-samadi.com/fa/speaking.md)
 * [In our test, a short prompt raised clear warnings from 56% to 94% (Persian)](https://a-samadi.com/fa/studies/ai-document-conflicts/) · [Markdown](https://a-samadi.com/fa/studies/ai-document-conflicts/index.md)
+* [Why did the AI summary miss a key clause? (Persian)](https://a-samadi.com/fa/studies/ai-summary-missing-clauses/) · [Markdown](https://a-samadi.com/fa/studies/ai-summary-missing-clauses/index.md)
 * [AI use rose from 19.9% to 32.5% in a year among EU firms with 10+ people (Persian)](https://a-samadi.com/fa/studies/business-ai-adoption/) · [Markdown](https://a-samadi.com/fa/studies/business-ai-adoption/index.md)
 * [Rent vs owning: what do the cash-budget scenarios show? (Persian)](https://a-samadi.com/fa/studies/rent-own-2026/) · [Markdown](https://a-samadi.com/fa/studies/rent-own-2026/index.md)
 * [AI agent cost calculator for accepted results (Persian)](https://a-samadi.com/fa/tools/ai-agent-cost-calculator/) · [Markdown](https://a-samadi.com/fa/tools/ai-agent-cost-calculator/index.md)
@@ -312,6 +316,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Press & media kit · Markdown](https://a-samadi.com/press.md)
 * [Writing topics](https://a-samadi.com/speaking.html) · [Markdown](https://a-samadi.com/speaking.md)
 * [In our test, a short prompt raised clear warnings from 56% to 94% · Markdown](https://a-samadi.com/studies/ai-document-conflicts/index.md)
+* [Why did the AI summary miss a key clause? · Markdown](https://a-samadi.com/studies/ai-summary-missing-clauses/index.md)
 * [AI use rose from 19.9% to 32.5% in a year among EU firms with 10+ people · Markdown](https://a-samadi.com/studies/business-ai-adoption/index.md)
 * [Start with the place.Keep the evidence in view.](https://a-samadi.com/studies/explorer.html) · [Markdown](https://a-samadi.com/studies/explorer.md)
 * [Property Decision Data · Markdown](https://a-samadi.com/studies/index.md)

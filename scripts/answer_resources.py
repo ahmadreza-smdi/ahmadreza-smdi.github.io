@@ -123,6 +123,25 @@ def markdown(text, path, *, metadata=True):
             return
         if path.endswith('work/royal-abraj.html') and node.get('class') == 'lead':
             return
+        if node.tag == 'table' and 'data-markdown-table' in node.attrs:
+            # Only explicit, rectangular, single-header tables support this conversion.
+            rows = []
+            for item in descendants(node):
+                if ('hidden' in item.attrs or item.get('aria-hidden') == 'true'
+                        or 'colspan' in item.attrs or 'rowspan' in item.attrs):
+                    raise ValueError(f'{path}: unsupported table visibility or span')
+                if item.tag == 'caption':
+                    emit(inline(item))
+                if item.tag == 'tr':
+                    cells = [c for c in item.children if isinstance(c, Element) and c.tag in ('td', 'th')]
+                    if not cells or (not rows and any(c.tag != 'th' for c in cells)):
+                        raise ValueError(f'{path}: missing table header or cells')
+                    rows.append([' '.join(inline(c).split()).replace('|', r'\|') for c in cells])
+            if len(rows) < 2 or any(len(row) != len(rows[0]) for row in rows):
+                raise ValueError(f'{path}: nonrectangular or empty table')
+            rows.insert(1, ['---'] * len(rows[0]))
+            lines.append('\n'.join('| ' + ' | '.join(row) + ' |' for row in rows))
+            return
         if node.tag.startswith('h') and node.tag[1:].isdigit():
             emit(inline(node), '#' * int(node.tag[1:])+' ')
             return
