@@ -2724,6 +2724,20 @@
       "markdown": "https://a-samadi.com/ar/speaking.md"
     },
     {
+      "url": "https://a-samadi.com/ar/studies/ai-citation-stability/",
+      "language": "ar",
+      "title": "هل تتكرر الروابط في إجابات الذكاء الاصطناعي؟ | أحمدرضا صمدي",
+      "description": "قارن أحمدرضا صمدي الروابط في 48 إجابة عن 24 سؤالاً في العمل. تطابقت مجموعات الروابط في أربعة أزواج. اطّلع على البيانات وقارن إجابتين دون اتصال.",
+      "markdown": "https://a-samadi.com/ar/studies/ai-citation-stability/index.md"
+    },
+    {
+      "url": "https://a-samadi.com/ar/studies/ai-instruction-test/",
+      "language": "ar",
+      "title": "اختبار نسيان التعليمات في المحادثات | أحمدرضا صمدي",
+      "description": "اختبار مجاني من أحمدرضا صمدي لمعرفة سبب إغفال المساعد للتعليمات. قارن آخر ثلاث رسائل وملخّص التسليم والسجلّ الكامل في ثماني حالات افتراضية.",
+      "markdown": "https://a-samadi.com/ar/studies/ai-instruction-test/index.md"
+    },
+    {
       "url": "https://a-samadi.com/ar/studies/rent-own-2026/",
       "language": "ar",
       "title": "الإيجار مقابل التملّك: سيناريوهات ميزانية 393 منطقة",
@@ -3424,11 +3438,25 @@
       "markdown": "https://a-samadi.com/fa/studies/ai-adoption-gap/index.md"
     },
     {
+      "url": "https://a-samadi.com/fa/studies/ai-citation-stability/",
+      "language": "fa",
+      "title": "آیا هوش مصنوعی همان لینک‌ها را تکرار می‌کند؟ | احمدرضا صمدی",
+      "description": "احمدرضا صمدی ارجاع‌های ۴۸ پاسخ هوش مصنوعی به ۲۴ پرسش کاری را مقایسه کرد. در چهار جفت، مجموعهٔ لینک‌ها یکسان بود. داده‌ها و ابزار آفلاین را ببینید.",
+      "markdown": "https://a-samadi.com/fa/studies/ai-citation-stability/index.md"
+    },
+    {
       "url": "https://a-samadi.com/fa/studies/ai-document-conflicts/",
       "language": "fa",
       "title": "هوش مصنوعی چه وقت اختلاف سندها را گزارش می‌دهد؟",
       "description": "سه مدل سندهای کوتاه و ناسازگار را خواندند. در هر حالت ۱۴۴ پاسخ داشتیم. با درخواست مقایسه، شمار هشدارهای روشن از ۸۱ به ۱۳۵ رسید.",
       "markdown": "https://a-samadi.com/fa/studies/ai-document-conflicts/index.md"
+    },
+    {
+      "url": "https://a-samadi.com/fa/studies/ai-instruction-test/",
+      "language": "fa",
+      "title": "آزمون فراموشی دستور در هوش مصنوعی | احمدرضا صمدی",
+      "description": "آزمون رایگان احمدرضا صمدی برای بررسی فراموشی دستور در هوش مصنوعی. سه پیام آخر، یادداشت انتقال کار و گفت‌وگوی کامل را در هشت مثال مقایسه کنید.",
+      "markdown": "https://a-samadi.com/fa/studies/ai-instruction-test/index.md"
     },
     {
       "url": "https://a-samadi.com/fa/studies/ai-summary-missing-clauses/",
@@ -4124,11 +4152,25 @@
       "markdown": "https://a-samadi.com/studies/ai-adoption-gap/index.md"
     },
     {
+      "url": "https://a-samadi.com/studies/ai-citation-stability/",
+      "language": "en",
+      "title": "Do AI answers cite the same links twice? | Ahmadreza Samadi",
+      "description": "Ahmadreza Samadi compared 48 AI answers to 24 business questions. Four pairs cited identical sets of links. See the data and compare two answers offline.",
+      "markdown": "https://a-samadi.com/studies/ai-citation-stability/index.md"
+    },
+    {
       "url": "https://a-samadi.com/studies/ai-document-conflicts/",
       "language": "en",
       "title": "When do AI assistants flag conflicting documents?",
       "description": "Three models read short, conflicting documents. Clear warnings rose from 81 to 135 in 144 replies per condition when the prompt asked for a comparison.",
       "markdown": "https://a-samadi.com/studies/ai-document-conflicts/index.md"
+    },
+    {
+      "url": "https://a-samadi.com/studies/ai-instruction-test/",
+      "language": "en",
+      "title": "How to test missed AI instructions | Ahmadreza Samadi",
+      "description": "Ahmadreza Samadi’s free test for missed AI instructions. Compare the last three messages, a handoff and a full conversation across eight fictional jobs.",
+      "markdown": "https://a-samadi.com/studies/ai-instruction-test/index.md"
     },
     {
       "url": "https://a-samadi.com/studies/ai-summary-missing-clauses/",

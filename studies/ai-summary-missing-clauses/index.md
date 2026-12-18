@@ -91,6 +91,8 @@ Source coverage across 60 cases
 
 Sent counts documents. Complete and partial count cases. Every case receives at least one cited source at every limit shown.
 
+[Test whether an omitted instruction was in the messages the AI received](https://a-samadi.com/studies/ai-instruction-test/)
+
 In P9245 the claim itself still shows the capped amount of $15 even if the policy drops out. In P2097 the full four records give two balances, $530 and $550. Having every source can still leave a decision unresolved.
 
 ## Which cases are waiting?

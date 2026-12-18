@@ -1404,7 +1404,11 @@
             "resource": "decision_guide",
             "heading": "Turn an explanation into a check",
             "summary": "Use the existing worksheet to name the next action and the evidence required before taking it.",
-            "label": "Open Before You Build the AI"
+            "label": "Open Before You Build the AI",
+            "exercise": {
+              "path": "studies/ai-instruction-test/index.html",
+              "label": "Did the AI see the latest instruction? Try the same job with three versions of the conversation."
+            }
           },
           "cross_hub": {
             "hub": "ai-real-estate",
@@ -1518,7 +1522,11 @@
             "resource": "decision_guide",
             "heading": "حوّل الشرح إلى فحص",
             "summary": "استخدم ورقة العمل الحالية لتحديد الخطوة التالية والأدلة المطلوبة قبل اتخاذها.",
-            "label": "افتح دليل «قبل أن تبني نظام الذكاء الاصطناعي»"
+            "label": "افتح دليل «قبل أن تبني نظام الذكاء الاصطناعي»",
+            "exercise": {
+              "path": "ar/studies/ai-instruction-test/index.html",
+              "label": "هل وصل آخر توجيه إلى المساعد؟ جرّب المهمة نفسها بثلاث نسخ من المحادثة."
+            }
           },
           "cross_hub": {
             "hub": "ai-real-estate",

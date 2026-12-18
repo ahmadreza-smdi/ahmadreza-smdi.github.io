@@ -68,6 +68,8 @@ dates: [{"entity": "https://a-samadi.com/fa/writing/why-ai-sounds-confident.html
 
 اطمینان یک لحن است. شواهد چیزی است که می‌توانید بررسی کنید.
 
+[اگر یک پرسش را دو بار بپرسیم، آیا هوش مصنوعی به همان لینک‌ها ارجاع می‌دهد؟](https://a-samadi.com/fa/studies/ai-citation-stability/)
+
 ## در پلتفرم دلخواه ببینید
 
 [Instagram](https://www.instagram.com/reel/DeHgvHCMswK/) · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7512893891478601729/) · [YouTube Shorts](https://www.youtube.com/shorts/msUc-sLrPng)

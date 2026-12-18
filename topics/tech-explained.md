@@ -124,6 +124,8 @@ Use the existing worksheet to name the next action and the evidence required bef
 
 [Open Before You Build the AI](https://a-samadi.com/tools/before-you-build-ai.html)
 
+[Did the AI see the latest instruction? Try the same job with three versions of the conversation.](https://a-samadi.com/studies/ai-instruction-test/)
+
 ## Continue reading
 
 [AI in real estate](https://a-samadi.com/topics/ai-real-estate.html): Continue with property information, human review and decision-first AI.

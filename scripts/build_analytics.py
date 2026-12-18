@@ -57,6 +57,10 @@ PRIVATE_COMPARISONS = {
 
 PRIVATE_COMPARISONS["tools/review-ai-answers/index.html"] = (ROOT / "tools/review-ai-answers/review.js").resolve()
 
+PRIVATE_COMPARISONS["studies/ai-instruction-test/index.html"] = (ROOT / "studies/ai-instruction-test/test-en.js").resolve()
+PRIVATE_COMPARISONS["fa/studies/ai-instruction-test/index.html"] = (ROOT / "studies/ai-instruction-test/test-fa.js").resolve()
+PRIVATE_COMPARISONS["ar/studies/ai-instruction-test/index.html"] = (ROOT / "studies/ai-instruction-test/test-ar.js").resolve()
+
 def public_pages():
     pages = {}
     for item in ElementTree.parse(ROOT / 'sitemap.xml').findall('s:url/s:loc', NS):
@@ -108,6 +112,7 @@ def main():
             "studies/ai-document-conflicts/index.html", "fa/studies/ai-document-conflicts/index.html",
             "studies/ai-summary-missing-clauses/index.html", "fa/studies/ai-summary-missing-clauses/index.html",
             "studies/ai-adoption-gap/index.html", "fa/studies/ai-adoption-gap/index.html",
+            "studies/ai-citation-stability/index.html", "fa/studies/ai-citation-stability/index.html", "ar/studies/ai-citation-stability/index.html",
             "studies/business-ai/index.html", "fa/studies/business-ai/index.html",
             "writing/buying-ai-document-tools/index.html", "writing/when-not-to-use-ai/index.html",
         }:

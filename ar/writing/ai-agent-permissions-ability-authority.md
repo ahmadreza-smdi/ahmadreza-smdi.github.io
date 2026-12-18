@@ -30,6 +30,8 @@ dates: [{"entity": "https://a-samadi.com/ar/writing/ai-agent-permissions-ability
 
 اكتب الموارد التي يجوز للمساعد قراءتها، والتغييرات المسموحة، والإجراءات المحتاجة إلى موافقة منفصلة. في فاتورتنا الافتراضية يقرأ المستند ويعد مسودة ويرسلها للمراجعة، وتبقى صلاحية الدفع منفصلة. اختبر الحدود قبل استخدام سجلات حقيقية. هذا إطار لاتخاذ القرار وليس ضماناً أمنياً.
 
+[هل تستشهد إجابتان عن صلاحيات الوكيل بالروابط نفسها؟](https://a-samadi.com/ar/studies/ai-citation-stability/)
+
 ## المصادر
 
 - [Anthropic: How we contain Claude across products](https://www.anthropic.com/engineering/how-we-contain-claude) (25 May 2026; opened 28 October 2026)

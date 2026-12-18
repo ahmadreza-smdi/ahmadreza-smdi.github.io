@@ -49,6 +49,8 @@ CORE_PATHS = (
 # An ordered reading path through the work, with one primary entry per page.
 BUSINESS_PATHS = (
     'studies/business-ai/',
+    'studies/ai-citation-stability/',
+    'studies/ai-instruction-test/',
     'writing/build-ai-run-a-business.html',
     'studies/ai-document-conflicts/',
     'tools/ai-document-test/',
@@ -98,6 +100,17 @@ SOURCE_NOTES = {
         'In this fictional comparison, halving the price saves $10 on 100 attempts. With 80 accepted results either way, 20 extra minutes of review at $30 an hour use up the saving.',
         'Holding the quality rule fixed, every four fewer accepted results cut the available review time by five minutes in this example.',
     ),
+    'studies/ai-citation-stability/': (
+        'Counting only website hosts made five of the 24 pairs look more similar. Two became full matches. Three went from no overlap to partial overlap.',
+        'Each of 24 business questions was asked twice. Four pairs of answers cited exactly the same set of links. Thirteen shared some links and seven shared none.',
+    ),
+    'studies/ai-instruction-test/': (
+        'In these eight fictional histories, the last three messages contain the deciding instruction in two cases. A handoff plus those messages covers six. Seven full histories contain an instruction. One job never received a decision.',
+        'These counts describe the messages supplied to the assistant. No model was scored. The short examples cannot measure how much text a system can handle.',
+        'Two fixed rules follow the latest instruction the coordinator gave for that job in the last three messages. If none appears, one asks for evidence and the other guesses from a coworker’s message.',
+        'Across eight fictional jobs, guessing matched five final decisions and asking matched three. When the score required a reply justified by the visible messages, guessing scored two and asking scored eight. The guessing rule missed one explicit stop.',
+        'The coworker’s cue was chosen to illustrate the scoring problem. These are scripted replies. Save the input alongside every reply so a reviewer can check what evidence was available.',
+    ),
     'studies/business-ai-adoption/': (
         'Eurostat’s 2025 and 2026 surveys cover selected industries. '
         'Among non-users who had considered AI, a larger share cited privacy in 2026 than in 2021 in all 12 countries with complete, unflagged answers.',
@@ -106,6 +119,8 @@ SOURCE_NOTES = {
 STUDY_FILES = {
     'studies/ai-document-conflicts/': ('breakdown.csv', 'rebuild.zip'),
     'studies/business-ai-adoption/': ('report.pdf', 'reproduce.zip'),
+    'studies/ai-instruction-test/': ('handoff-test.zip', 'answers-en.csv', 'scoring-example.zip'),
+    'studies/ai-citation-stability/': ('citations.csv', 'study.zip', 'brief.pdf'),
     'studies/business-ai/': ('review-limits.csv', 'research.zip'),
     'studies/ai-adoption-gap/': ('countries.csv', 'reproduce.zip'),
     'studies/ai-summary-missing-clauses/': ('limits.csv', 'reproduce.zip', 'inputs.zip'),

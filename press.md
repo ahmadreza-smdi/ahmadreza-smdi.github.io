@@ -191,3 +191,5 @@ For written questions about published work or factual corrections, email [ahmadr
 - [AI use in small and large firms across Europe, with 27 country comparisons](https://a-samadi.com/studies/ai-adoption-gap/)
 
 - [Business AI research, cost examples and references for four studies](https://a-samadi.com/studies/business-ai/)
+
+- [Which links did AI cite twice? Data from 24 pairs of answers and an offline comparison tool](https://a-samadi.com/studies/ai-citation-stability/)

@@ -30,6 +30,8 @@ In its 13 October 2026 partnership announcement, Workday says actions follow the
 
 List each resource the helper may read, each change it may make, and every action requiring separate authorization. For our fictional invoice: read the document, draft the response, route it to review, and keep payment authority separate. Test the boundary before using real records. This is a decision framework, not a guarantee of security.
 
+[Do two AI answers about agent permissions cite the same links?](https://a-samadi.com/studies/ai-citation-stability/)
+
 ## Sources
 
 - [Anthropic: How we contain Claude across products](https://www.anthropic.com/engineering/how-we-contain-claude) (25 May 2026; opened 28 October 2026)

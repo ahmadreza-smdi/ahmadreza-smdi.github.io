@@ -1,0 +1,9 @@
+html[lang=ar]{--head:Vazir,Sora,sans-serif;font:18px/1.92 var(--head)}
+:lang(ar):is(.eyebrow,.kicker,h1,h2,h3,header b){letter-spacing:0;line-height:1.56}
+html[lang=ar] h1{font-size:clamp(1.7rem,2.75vw,2.25rem)}
+#example td{direction:ltr;unicode-bidi:isolate;font-variant-numeric:tabular-nums}
+@media(max-width:570px){html[lang=ar] .hero h1{font-size:1.42rem}figure{padding:15px}.hero table,#example table{font-size:.84rem}figure td,figure th{padding:8px 3px}}
+.hero .actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:25rem;gap:10px}
+.hero .actions a{display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.45;padding-inline:7px}
+@media(max-width:570px){header{align-items:flex-start;flex-direction:column;gap:6px;padding-block:13px}header nav{font-size:.79rem;column-gap:14px;row-gap:5px}header b{line-height:1.4}}
+@media print{html[lang=ar]{font-size:10pt;line-height:1.43}}

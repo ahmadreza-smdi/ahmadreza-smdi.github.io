@@ -82,6 +82,8 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/business-ai/#page", "dateMod
 
 [ردیابی بند جاافتاده](https://a-samadi.com/fa/studies/ai-summary-missing-clauses/) · [بررسی هر ۵۴ مقایسه](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/changes/fa.md)
 
+[مقایسهٔ ارجاع‌ها در ۴۸ پاسخ به ۲۴ پرسش کاری](https://a-samadi.com/fa/studies/ai-citation-stability/)
+
 ## آمار استفاده از هوش مصنوعی چه کمکی به خریدار می‌کند؟
 
 در پیمایش یورواستات از صنایع منتخب اتحادیهٔ اروپا، سهم شرکت‌های دارای دست‌کم ده نفر که استفاده از هوش مصنوعی را گزارش کردند از ۱۹٫۹ درصد در ۲۰۲۵ به ۳۲٫۵ درصد در ۲۰۲۶ رسید. این آمار رواج استفاده را نشان می‌دهد و از آن نمی‌توان بازده خرید را نتیجه گرفت.

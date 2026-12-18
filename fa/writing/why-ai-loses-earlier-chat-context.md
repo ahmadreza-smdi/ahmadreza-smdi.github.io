@@ -72,6 +72,8 @@ dates: [{"entity": "https://a-samadi.com/fa/writing/why-ai-loses-earlier-chat-co
 
 برای کار طولانی، هدف، محدودیت‌های قطعی و آخرین تصمیم‌ها را یکجا دوباره بنویسید. پیش از پاسخ از دستیار بخواهید محدودیت‌ها را فهرست کند و بعد نتیجه را با آن‌ها مقایسه کنید. این کار ورودی را بهتر می‌کند، اما درستی را تضمین نمی‌کند. نام، تاریخ و عدد مهم را در خروجی نهایی بررسی کنید.
 
+[آیا آخرین دستور به دستیار رسید؟ سه نسخه از یک گفت‌وگو را مقایسه کنید.](https://a-samadi.com/fa/studies/ai-instruction-test/)
+
 منبع: [Anthropic: Context windows](https://platform.claude.com/docs/en/build-with-claude/context-windows) · [Anthropic: Effective context engineering for AI agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)
 
 ## توضیح در اسلایدها
