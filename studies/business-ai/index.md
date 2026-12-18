@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/business-ai/"
 language: "en"
 title: "Business AI research and tools | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/business-ai/#page", "dateModified": "2026-12-18T22:22:14+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/business-ai/#page", "dateModified": "2026-12-19T01:08:59+03:30"}]
 ---
 
 A buyer’s guide · December 2026
@@ -99,6 +99,16 @@ Before the demonstration, write down which message authorizes each action and wh
 [Try the eight jobs and compare the scoring rules](https://a-samadi.com/studies/ai-instruction-test/#scoring)
 
 Give a supplier the last three messages from each of eight fictional jobs. Can a fixed rule get 90% right? [Try the offline checker](https://github.com/ahmadreza-smdi/ai-decision-check). The same messages call for different decisions. At most five of the eight decisions can match. No model was scored.
+
+### Could four correct answers be a lucky guess?
+
+A property portal attaches a photo only when the listing number matches the verified source. For four fictional cases involving properties 357 and 852, suppose a supplier says review, attach, attach, review. All four are right. I keep the listings in place and swap the two source numbers in every row. How many answers stay right?
+
+Check the second score
+
+None. For listing 357, a photo from 852 needs review. Swap its source to 357 and it belongs on the listing. Each of the four decisions flips. A supplier who repeats the same answers goes from four correct to zero.
+
+[Repeat the test with the property scorecard](https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/property/README.md). Use codes 357-852-07 and 357-852-00. Keep the codes private and give the supplier one case at a time.
 
 ### Did both answers cite the same page?
 

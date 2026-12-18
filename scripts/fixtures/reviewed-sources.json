@@ -2729,7 +2729,8 @@
       "https://a-samadi.com/studies/ai-citation-stability/",
       "https://a-samadi.com/studies/business-ai-adoption/",
       "https://a-samadi.com/studies/ai-adoption-gap/",
-      "https://a-samadi.com/studies/business-ai/"
+      "https://a-samadi.com/studies/business-ai/",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/property/README.md"
     ],
     "passages": [
       {
@@ -2794,9 +2795,15 @@
         "sources": [
           "https://a-samadi.com/studies/ai-citation-stability/"
         ]
+      },
+      {
+        "sha256": "f737250db5ae32a9dc67b0dc57e412ff3ff0c9c3ddca991cf70316655e1e395c",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/property/README.md"
+        ]
       }
     ],
-    "prose_sha256": "962a54970b708250d055ed18a81c3757d20b3a29dd30e798b702bfd47894b637"
+    "prose_sha256": "e789178752cf82c475dc50b84679d79b83f404bed1bc79c609ea403a4796860b"
   },
   "fa/studies/business-ai/index.html": {
     "references": [
@@ -2814,7 +2821,8 @@
       "https://a-samadi.com/fa/studies/ai-citation-stability/",
       "https://a-samadi.com/fa/studies/business-ai-adoption/",
       "https://a-samadi.com/fa/studies/ai-adoption-gap/",
-      "https://a-samadi.com/fa/studies/business-ai/"
+      "https://a-samadi.com/fa/studies/business-ai/",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/property/README.fa.md"
     ],
     "passages": [
       {
@@ -2879,9 +2887,15 @@
         "sources": [
           "https://a-samadi.com/fa/studies/ai-citation-stability/"
         ]
+      },
+      {
+        "sha256": "ef8679b588e107d582eff1175b2535a13b0bc8752ad6a615b1c15905902a293b",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/property/README.fa.md"
+        ]
       }
     ],
-    "prose_sha256": "d73b317208611bffdac2b3d825ff74cbc1700e5ac9bd699bfacb37b47aa1c09a"
+    "prose_sha256": "3f8cb476cecd8181c35e9fe84a8e1480ba69c68766a25bb9025b1849dad4bed5"
   },
   "studies/ai-citation-stability/index.html": {
     "references": [
@@ -3183,7 +3197,8 @@
       "https://a-samadi.com/ar/studies/ai-citation-stability/",
       "https://a-samadi.com/studies/business-ai-adoption/",
       "https://a-samadi.com/studies/ai-adoption-gap/",
-      "https://a-samadi.com/ar/studies/business-ai/"
+      "https://a-samadi.com/ar/studies/business-ai/",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/property/README.ar.md"
     ],
     "passages": [
       {
@@ -3248,8 +3263,14 @@
         "sources": [
           "https://a-samadi.com/ar/studies/ai-citation-stability/"
         ]
+      },
+      {
+        "sha256": "84e10565d6d1fcf612ce75dadbb71946e151d491ca8afc0700eaa7447e57aa5f",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/property/README.ar.md"
+        ]
       }
     ],
-    "prose_sha256": "d6405d5e3db0e984797ede822ca229a9b649cd26eadccdc37072bb38e97e37b1"
+    "prose_sha256": "90d92a5d29b381a57001bb7cb96df8e85face2a381944319b46b4b0c590c8950"
   }
 }
