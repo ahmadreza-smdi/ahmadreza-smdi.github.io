@@ -24,6 +24,8 @@
     return BigInt(whole || 0) * scale + BigInt(fraction.padEnd(9, '0'))
   }
   function money(n, d = denominator) {
+    // Do not display a positive recorded cost as zero after rounding.
+    if (n > 0n && n * scale < d) return t('less than 0.000000001', 'کمتر از ۰٫۰۰۰۰۰۰۰۰۱')
     const v = (n * scale * 2n + d) / (2n * d)
     const fraction = String(v % scale).padStart(9, '0').replace(/0+$/, '').padEnd(2, '0')
     return text(String(v / scale) + '.' + fraction)
@@ -59,7 +61,11 @@
     const divisor = denominator * k
     el('unit-cost').textContent = money(total, divisor)
     // Compare equal increases, one at a time. These are rates across repeated batches.
-    const changes = [usage * 11n, usage * 11n, review * 11n, review * 11n, total * 10n]
+    const changes = [usage * 11n, usage * 11n, review * 11n, review * 11n]
+    // Even across repeated batches, accepted results cannot exceed attempts.
+    // Compare the full 10% or omit it. A capped change is a different test.
+    const canRaiseAccepted = 11n * k <= 10n * a
+    if (canRaiseAccepted) changes.push(total * 10n)
     const peak = changes.reduce((a, b) => a > b ? a : b)
     const largest = names.filter((_, i) => changes[i] === peak).join(t(' and ', ' و '))
     el('sensitivity').textContent = total === 0n
@@ -67,8 +73,12 @@
       : t('Largest absolute change at +10% per input', 'بیشترین تغییر با افزایش ۱۰ درصدی هر ورودی') + ' — ' + largest + '. ' +
         t('More attempts or a higher price adds ', 'افزایش تعداد تلاش یا بهای آن، هزینه را به اندازهٔ ') + money(usage, divisor * 10n) +
         t(' per result. More checking time or a higher hourly rate adds ', ' بیشتر می‌کند. افزایش زمان بررسی یا نرخ ساعتی، ') + money(review, divisor * 10n) +
-        t('. More accepted results saves ', ' اضافه می‌کند. افزایش نتایج پذیرفته‌شده، ') + money(total, divisor * 11n) +
-        t(' per result. Each change is separate.', ' از هزینهٔ هر نتیجه کم می‌کند. هر بار فقط یک ورودی تغییر می‌کند.')
+        (canRaiseAccepted
+          ? t('. More accepted results saves ', ' اضافه می‌کند. افزایش نتایج پذیرفته‌شده، ') + money(total, divisor * 11n) +
+            t(' per result.', ' از هزینهٔ هر نتیجه کم می‌کند.')
+          : t('. A 10% rise in accepted results would exceed the number of attempts, so it is excluded.',
+              ' اضافه می‌کند. با افزایش ۱۰ درصدی، تعداد نتایج پذیرفته‌شده از تعداد تلاش‌ها بیشتر می‌شود. این گزینه از مقایسه کنار گذاشته شد.')) +
+        t(' Each change is separate.', ' هر بار فقط یک ورودی تغییر می‌کند.')
   }
   fields.forEach(field => field.addEventListener('input', recalc))
   el('example').addEventListener('click', () => {
