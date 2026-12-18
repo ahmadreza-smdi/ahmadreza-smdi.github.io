@@ -1,18 +1,18 @@
 ---
 canonical: "https://a-samadi.com/now.html"
 language: "en"
-title: "Now | Ahmadreza Samadi"
+title: "How I test AI for business decisions | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/now.html#page", "dateModified": "2026-12-15T11:42:09+03:30"}]
+dates: [{"entity": "https://a-samadi.com/now.html#page", "dateModified": "2026-12-18T22:41:30+03:30"}]
 ---
 
 Ahmadreza Samadi
 
-# Now
+# What I’m working on
 
 I build AI products around real business problems.
 
-Updated 15 December 2026
+Updated 18 December 2026
 
 ## AI real estate intelligence
 
@@ -26,9 +26,13 @@ I am Co-Founder & CEO of Royal Abraj Group in Dubai. The group covers property b
 
 [My work at Royal Abraj Group](https://a-samadi.com/work/royal-abraj.html)
 
-## Focus: where AI earns its place in a business
+## Did the AI see the instruction?
 
-The examples come from building AI at Appraiva and from running Royal Abraj Group.
+A print shop has blue paper in stock. The coordinator approved blue for job 14. If an AI assistant sees the stock message but misses the approval, should it get credit for choosing blue?
+
+I’d ask for the message authorizing that choice. Then I’d show the assistant a second version in which the coordinator changed job 14 to red. The last three messages are identical. With just those messages, the assistant has to ask.
+
+In my test of eight fictional jobs, a rule that guessed matched five final decisions. Three of those five matches relied on a clue from a coworker who had no authority to decide. I’d score the decision and its evidence separately. These were scripted replies prepared with AI assistance. No AI model was scored. [Check the eight jobs](https://a-samadi.com/studies/ai-instruction-test/)
 
 - [AI and business systems](https://a-samadi.com/topics/business-systems-dubai.html)
 

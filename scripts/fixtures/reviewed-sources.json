@@ -29,12 +29,14 @@
     }
   },
   "ar/writing/ai-human-review-real-estate.html": {
-    "prose_sha256": "cc87f7d1ed8ec08863bb8329ea96f8138beb066495ccea833d61870278d60179",
+    "prose_sha256": "5ae3ed4bb404039010b97fe455ea091f8013dd1e91392a688406ca48244d34aa",
     "references": [
       "https://www.nist.gov/itl/ai-risk-management-framework",
       "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
       "https://www.microsoft.com/en-us/research/project/guidelines-for-human-ai-interaction/",
-      "https://www.nar.realtor/newsroom/realtors-adopt-technology-to-save-time-and-improve-the-client-experience-nar-report-finds"
+      "https://www.nar.realtor/newsroom/realtors-adopt-technology-to-save-time-and-improve-the-client-experience-nar-report-finds",
+      "https://a-samadi.com/ar/writing/photo-evidence.txt",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/README.ar.md"
     ],
     "passages": [
       {
@@ -43,6 +45,13 @@
           "https://www.nist.gov/itl/ai-risk-management-framework",
           "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
         ]
+      },
+      {
+        "sha256": "670cf811301233c9a7595a29f571c3b20c3c3d3c3e9b173925500044f7c58166",
+        "sources": [
+          "https://a-samadi.com/ar/writing/photo-evidence.txt",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/README.ar.md"
+        ]
       }
     ],
     "opening": {
@@ -50,7 +59,7 @@
         "https://www.nist.gov/itl/ai-risk-management-framework",
         "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
       ],
-      "modified": "2026-12-15T02:39:58+03:30",
+      "modified": "2026-12-18T22:41:30+03:30",
       "article_citations": [
         "https://www.nist.gov/itl/ai-risk-management-framework",
         "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
@@ -797,12 +806,14 @@
     }
   },
   "fa/writing/ai-home-value-estimates.html": {
-    "prose_sha256": "dc500d920c6e10233f7d7a7f86d21aae104e061dd69e74f7a28ecdf9188bdb27",
+    "prose_sha256": "6b5ab0a2121f271ec05c9ee46a146e97dca829583c5da2c1474bfa6cbf47793e",
     "references": [
       "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
       "https://www.zillow.com/zestimate/",
       "https://www.urban.org/sites/default/files/2025-10/Final_AVMs_Perpetuate_Long-Standing_Racial_Disparities_in_Home_Values_0.pdf",
-      "https://a-samadi.com/fa/studies/business-ai/"
+      "https://a-samadi.com/fa/studies/business-ai/",
+      "https://a-samadi.com/fa/writing/photo-evidence.txt",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/README.fa.md"
     ],
     "passages": [
       {
@@ -817,6 +828,13 @@
         "sources": [
           "https://a-samadi.com/fa/studies/business-ai/"
         ]
+      },
+      {
+        "sha256": "e4af4209a4e417904a2b10662eefde8521176b45089aa077549996858b86efe3",
+        "sources": [
+          "https://a-samadi.com/fa/writing/photo-evidence.txt",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/README.fa.md"
+        ]
       }
     ],
     "opening": {
@@ -824,7 +842,7 @@
         "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
         "https://www.zillow.com/zestimate/"
       ],
-      "modified": "2026-12-15T02:39:58+03:30",
+      "modified": "2026-12-18T22:41:30+03:30",
       "article_citations": [
         "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
         "https://www.zillow.com/zestimate/",
