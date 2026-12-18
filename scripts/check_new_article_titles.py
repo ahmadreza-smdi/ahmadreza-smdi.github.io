@@ -5,9 +5,12 @@ before commit. This checks current titles, not the helper's pre-sync byte hashes
 It grants no publishing authority or human/native review certification. Length
 means Unicode code points after HTML entity decoding and whitespace collapse.
 Without a receipt, check changed existing indexable pages against 65 characters.
-New HTML pages still require the actual daily receipt and the 60-character limit.
+Daily articles still require the real daily receipt. A separate, explicit
+manual study receipt validates two staged study pages and existing edits.
+Both paths cap new titles at 60 characters. Neither authorizes publication.
 """
 import argparse
+import hashlib
 from html.parser import HTMLParser
 import json
 import os
@@ -232,13 +235,53 @@ def check(root, receipt_path):
     return lengths
 
 
-def check_existing(root):
+def check_study(root, receipt_path):
+    """A manually prepared study is a bilingual pair outside the daily article tree."""
+    root = absolute_path(root)
+    receipt_path = absolute_path(receipt_path)
+    if receipt_path.name != 'Study-Prepared.json' or receipt_path.is_relative_to(root):
+        raise ValueError('Use Study-Prepared.json outside the checkout')
+    if Path(os.fsdecode(git(root, 'rev-parse', '--show-toplevel'))) != root:
+        raise ValueError('Use the repository root')
+    raw = read_regular(receipt_path)
+    receipt = json.loads(raw.decode('utf-8'), object_pairs_hook=unique_object)
+    if (not isinstance(receipt, dict) or receipt.get('kind') != 'manual-study'
+            or receipt.get('status') != 'prepared-locally-not-published'
+            or any(receipt.get(k) is not False
+                   for k in ('automatic_daily_exception', 'committed', 'pushed', 'liveVerified'))):
+        raise ValueError('Expected a manual study preparation record')
+    slug = receipt.get('slug')
+    if not isinstance(slug, str) or not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', slug):
+        raise ValueError('Invalid study name')
+    expected = {prefix + 'studies/' + slug + '/index.html' for prefix in ('', 'fa/')}
+    head = git(root, 'rev-parse', 'HEAD').decode('ascii')
+    if head != receipt.get('baseHead') or git(root, 'ls-tree', '-r', head, '--', *expected):
+        raise ValueError('Check the base revision and the two new study pages')
+    pages = receipt.get('ownedHashes')
+    if not isinstance(pages, dict) or set(pages) != expected:
+        raise ValueError('Both study languages must appear in the preparation record')
+    # Verify the index and the actual files independently of the recorded titles.
+    for relative in expected:
+        data = read_regular(root / relative)
+        if (hashlib.sha256(data).hexdigest() != pages[relative]
+                or git(root, 'rev-parse', ':' + relative) != git(root, 'hash-object', '--', relative)):
+            raise ValueError('Stage the exact reviewed study files')
+    lengths = check_existing(root, study_pages=expected)
+    if (not expected.issubset(lengths) or read_regular(receipt_path) != raw
+            or git(root, 'rev-parse', 'HEAD').decode('ascii') != head
+            or any(hashlib.sha256(read_regular(root / p)).hexdigest() != pages[p] for p in expected)):
+        raise ValueError('Missing or changed study inputs')
+    return lengths
+
+
+def check_existing(root, *, study_pages=None):
     """Audit local edits without borrowing or fabricating a daily release receipt."""
     head = git(root, 'rev-parse', 'HEAD')
     paths = git(root, 'diff', '--name-only', '-z', 'HEAD', '--', '*.html')
     untracked = git(root, 'ls-files', '--others', '--exclude-standard', '-z', '--', '*.html')
     from check_weekly_videos import pages as weekly_pages
-    weekly = weekly_pages(root)
+    weekly = weekly_pages(root) if study_pages is None else set()
+    studies = study_pages or set()
     if any(path.decode() not in weekly for path in untracked.split(b'\0') if path):
         raise ValueError('New HTML pages require --release-receipt')
     sources = {}; lengths = {}
@@ -249,7 +292,7 @@ def check_existing(root):
         try:
             git(root, 'cat-file', '-e', head.decode() + ':' + relative)
         except subprocess.CalledProcessError:
-            if relative not in weekly:
+            if relative not in weekly and relative not in studies:
                 raise ValueError('New HTML pages require --release-receipt: ' + relative)
         data = read_regular(root / relative)
         sources[relative] = data
@@ -259,7 +302,8 @@ def check_existing(root):
         parser = HeadTitle(); parser.feed(source); parser.close()
         route = relative[:-10] if relative.endswith('index.html') else relative
         try:
-            lengths[relative] = parser.checked_length('https://a-samadi.com/' + route, max_length=65)
+            lengths[relative] = parser.checked_length(
+                'https://a-samadi.com/' + route, max_length=60 if relative in studies else 65)
         except ValueError as error:
             raise ValueError(relative + ': ' + str(error))
     if (git(root, 'rev-parse', 'HEAD') != head
@@ -272,11 +316,17 @@ def check_existing(root):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--release-receipt', type=Path)
+    receipts = parser.add_mutually_exclusive_group()
+    receipts.add_argument('--release-receipt', type=Path)
+    receipts.add_argument('--study-receipt', type=Path)
     parser.add_argument('--root', type=Path, default=ROOT,
                         help='Website repository top level; defaults to script parent directory')
     args = parser.parse_args()
     try:
+        if args.study_receipt is not None:
+            lengths = check_study(args.root, args.study_receipt)
+            print(f'PASS: two manual study titles and {len(lengths)-2} existing pages')
+            return 0
         if args.release_receipt is None:
             lengths = check_existing(args.root)
             print(f'PASS: existing-page titles ({len(lengths)} changed indexable pages, limit 65); no files changed')

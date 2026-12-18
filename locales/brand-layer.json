@@ -63,6 +63,10 @@
         [
           "/tools/review-ai-answers/",
           "Review three AI replies against the original records"
+        ],
+        [
+          "/studies/ai-summary-missing-clauses/",
+          "See how an AI summary can miss a signed amendment"
         ]
       ],
       "checklist": [

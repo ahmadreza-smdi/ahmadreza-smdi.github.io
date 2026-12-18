@@ -368,5 +368,102 @@ class DailyTitleCLI(unittest.TestCase):
         self.maintenance_check(1)
 
 
+class StudyTitleCLI(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.folder = Path(tmp.name).resolve()
+        self.root = self.folder / 'source'
+        self.root.mkdir()
+        self.git('init', '-q')
+        self.git('config', 'commit.gpgsign', 'false')
+        (self.root / 'ideas.html').write_text(self.page('ideas.html'))
+        self.git('add', 'ideas.html')
+        self.git('commit', '-qm', 'Initial')
+        self.paths = ['studies/source-test/index.html', 'fa/studies/source-test/index.html']
+        for filename in self.paths:
+            (self.root / filename).parent.mkdir(parents=True)
+            (self.root / filename).write_text(self.page(filename))
+        self.file = self.folder / 'Study-Prepared.json'
+        self.record = dict(status='prepared-locally-not-published', kind='manual-study',
+                           automatic_daily_exception=False, committed=False, pushed=False,
+                           liveVerified=False, slug='source-test', baseHead=self.git('rev-parse', 'HEAD'))
+        self.stage()
+
+    def git(self, *args):
+        return subprocess.check_output(['git', *args], cwd=self.root, text=True, env=GIT_ENV).strip()
+
+    def page(self, name, n=60):
+        return ('<!doctype html><html><head><title>' + 'س' * n +
+                '</title><link rel="canonical" href="https://a-samadi.com/' +
+                name.removesuffix('index.html') + '"></head><body></body></html>')
+
+    def stage(self):
+        self.git('add', *self.paths)
+        self.record['ownedHashes'] = {
+            f: hashlib.sha256((self.root / f).read_bytes()).hexdigest() for f in self.paths
+        }
+
+    def audit(self, ok=False, default=False):
+        self.file.write_text(json.dumps(self.record))
+        cli = [sys.executable, '-B', str(SCRIPT), '--root', str(self.root)]
+        if not default:
+            cli += ['--study-receipt', str(self.file)]
+        p = subprocess.run(cli, cwd=self.root, env=GIT_ENV, capture_output=True, text=True)
+        self.assertEqual(p.returncode, 0 if ok else 1, p.stdout + p.stderr)
+        self.assertNotIn('Traceback', p.stderr)
+
+    def test_studies_are_explicit_and_maintenance_is_still_checked(self):
+        self.audit(default=True)
+        self.audit(True)
+        (self.root / 'ideas.html').write_text(self.page('ideas.html', 65))
+        self.audit(True)
+        (self.root / 'ideas.html').write_text(self.page('ideas.html', 66))
+        self.audit()
+
+    def test_both_titles_and_canonical_are_checked(self):
+        for f in self.paths:
+            for page in (self.page(f, 61), self.page('elsewhere.html'),
+                         self.page(f).replace('<title>', '<meta name="robots" content="noindex"><title>')):
+                (self.root / f).write_text(page)
+                self.stage()
+                self.audit()
+            (self.root / f).write_text(self.page(f))
+
+    def test_hash_stage_and_head_all_bind_the_record(self):
+        f = self.paths[0]
+        (self.root / f).write_text(self.page(f, 59))
+        self.audit()
+        self.record['ownedHashes'][f] = hashlib.sha256((self.root / f).read_bytes()).hexdigest()
+        self.audit()
+        self.stage()
+        self.audit(True)
+        self.record['baseHead'] = '0' * 40
+        self.audit()
+
+    def test_daily_and_incomplete_records_cannot_be_used(self):
+        for key, bad in [('slug', '../writing'), ('slug', 'unrelated'),
+                         ('kind', 'daily'), ('automatic_daily_exception', True),
+                         ('liveVerified', True), ('committed', True), ('pushed', True),
+                         ('ownedHashes', {}), ('ownedHashes', {'a': 'b'})]:
+            old = self.record[key]
+            self.record[key] = bad
+            self.audit()
+            self.record[key] = old
+
+    def test_extra_html_not_covered(self):
+        extra = self.root / 'writing' / 'new.html'
+        extra.parent.mkdir()
+        extra.write_text(self.page('writing/new.html'))
+        self.audit()
+        self.git('add', 'writing/new.html')
+        self.audit()
+
+    def test_receipt_cannot_be_a_symlink(self):
+        f = self.file
+        f.symlink_to(self.folder / 'other.json')
+        self.audit()
+
+
 if __name__ == '__main__':
     unittest.main(verbosity=2)

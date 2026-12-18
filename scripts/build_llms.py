@@ -57,6 +57,7 @@ BUSINESS_PATHS = (
     'writing/ai-agent-safety-boundaries.html',
     'tools/ai-agent-cost-calculator/',
     'studies/business-ai-adoption/',
+    'studies/ai-summary-missing-clauses/',
 )
 # Keep findings, scope and caveats together. Check every sentence against visible
 # source copy. A missing qualification needs review, never silent removal.
@@ -83,6 +84,10 @@ SOURCE_NOTES = {
         'Sixty minutes at 30 an hour adds 30. Eighty accepted results share the entire cost of 50. '
         'The answer is 0.625 per accepted result, compared with 0.50 per attempt including review.',
     ),
+    'studies/ai-summary-missing-clauses/': (
+        'With a two-document limit, 23 of 60 fictional cases were missing at least one source cited in the answer key.',
+        'This is a calculation about source coverage. It does not measure AI accuracy.',
+    ),
     'studies/business-ai-adoption/': (
         'Eurostat’s 2025 and 2026 surveys cover selected industries. '
         'Among non-users who had considered AI, a larger share cited privacy in 2026 than in 2021 in all 12 countries with complete, unflagged answers.',
@@ -91,6 +96,7 @@ SOURCE_NOTES = {
 STUDY_FILES = {
     'studies/ai-document-conflicts/': ('breakdown.csv', 'rebuild.zip'),
     'studies/business-ai-adoption/': ('report.pdf', 'reproduce.zip'),
+    'studies/ai-summary-missing-clauses/': ('limits.csv', 'reproduce.zip', 'inputs.zip'),
 }
 GROUPS = ('Profile', 'Business AI in practice', 'Work', 'Tools', 'Writing', 'Topics', 'Studies', 'Films', 'Explainers')
 RESOURCE_DESCRIPTIONS = {

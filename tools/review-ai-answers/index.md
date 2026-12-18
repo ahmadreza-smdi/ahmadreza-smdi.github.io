@@ -142,4 +142,6 @@ Decide in advance what counts as a warning. Ask two people to review replies sep
 
 [Test your own assistant on ten cases](https://a-samadi.com/tools/ai-document-test/) · [Read the original study and its limits](https://a-samadi.com/studies/ai-document-conflicts/)
 
+[Check whether a signed amendment reached the assistant before judging its summary](https://a-samadi.com/studies/ai-summary-missing-clauses/)
+
 [Ahmadreza Samadi](https://a-samadi.com/about.html), Co-Founder & Technical Lead, Appraiva. Co-Founder & CEO, Royal Abraj Group. Neither company took part. Prepared with AI assistance.

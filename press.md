@@ -185,3 +185,5 @@ For written questions about published work or factual corrections, email [ahmadr
 - [Selected work](https://a-samadi.com/work/)
 
 - [How to review AI answers and check the seven changed judgments](https://a-samadi.com/tools/review-ai-answers/)
+
+- [Why an AI summary can miss a clause, with a 60-case source check](https://a-samadi.com/studies/ai-summary-missing-clauses/)
