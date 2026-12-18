@@ -27,7 +27,7 @@
     ],
     "press.html": [
       "295dcd105d4f7762036df4824e369ec56ec6f6686a3e0317ae5f05d53c9d23ef",
-      "bfb807e6844d2c1d7349447f21b5e90a9609a7b54b46247c95bade8007a712fa",
+      "fb6e3b3457e49d49619635542f65a09a4b3fcfa082f15759fd034becc66da1ae",
       "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     ],
     "speaking.html": [
@@ -117,7 +117,7 @@
     ],
     "ar/writing/ai-agent-permissions-ability-authority.html": [
       "74de841607f672420428520c3f268fb9a84596cfdf94077d822589d0607b8d50",
-      "79a020bb17bca8007d7a2caf8a95b26edcc478627995ef81706bcf5db78ec390",
+      "a66df42265697665aa87a2b276b17a813c3850b44ea50bed988682a91c977221",
       "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     ],
     "ar/writing/ai-agent-safety-boundaries.html": [
@@ -922,7 +922,7 @@
     ],
     "fa/writing/why-ai-sounds-confident.html": [
       "03fdc7f2b81ea6781705f87cf4558429d0f9a2261dac561b3658c91258aec6b2",
-      "bdc612b996494eb59363559562fc84f53355cf0000fdedbf6046b6e86f2c9655",
+      "1c452fc6668b498f6dd52d1b54d515ba039ef736734a4c8d69f8624e0eac7d14",
       "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     ],
     "fa/writing/why-ai-weather-models-need-local-observations.html": [
@@ -1222,7 +1222,7 @@
     ],
     "writing/ai-agent-permissions-ability-authority.html": [
       "fa3465058c3567f8896ff39e37a319d818abbaf4c17d39d3381f1111ccefbef3",
-      "8ede255cdf43126d84c901ca5c2258e700d155b147388cfd90078a66ed9d9c48",
+      "37644eb55bbd2e38e16943babbe7f93ff34c735ab87fc20d824396e2509ddd57",
       "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     ],
     "writing/ai-agent-safety-boundaries.html": [
@@ -1657,12 +1657,27 @@
     ],
     "studies/business-ai/index.html": [
       "f8f9968c9f5b80cc9a771d818f9311839aa3baef0ba14dd205ee1a390ee703a2",
-      "edb113d13d4fe157c85ad775bea89e2ff5d244920816ca89583e02d03af05770",
+      "d47bc7a563bf1aea55090b35573c65cb635760801925de83b1133db016c7f7df",
       "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     ],
     "fa/studies/business-ai/index.html": [
       "59b3cefbed81d032c439ebc3f5810fe043d793077c68bb3c7ffcfd4447fd2d5b",
-      "a75344d626c477beee52c3be07b9ee32b98c42aafd73682aea658e0964c995f1",
+      "683efaa7d0e9b3040f9d3c5a1365b3d3f56e11f27bd4e1824bc6015a557f1fe4",
+      "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    ],
+    "studies/ai-citation-stability/index.html": [
+      "07606182cbc23913098bcbde691ac171bf2194c48b32cb8606a68c8cfc0a083d",
+      "abf46ff04c109ca4869d0e643dc8c97a88cbf75fd47e3f282b6c14f4e0a6200e",
+      "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    ],
+    "fa/studies/ai-citation-stability/index.html": [
+      "9d9f2c6b2f398cfba44e0775c05a0d8b49cd16883dc0b26c0822a88c5be68ee9",
+      "bb9267db7e76fca2545cfdbd00183f5422e7a67d3727387af8acf114af990b3b",
+      "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    ],
+    "ar/studies/ai-citation-stability/index.html": [
+      "a5fedb65e27393d53751d3efd4471a4f53ec8ad8d03b60d8eb47409ab572d52e",
+      "5edd69c24ebfa20d9bae44718901a7cb790e42c213e1140fc4d888c1b6d60536",
       "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     ]
   },

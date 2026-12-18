@@ -6,7 +6,7 @@ It grants no publishing authority or human/native review certification. Length
 means Unicode code points after HTML entity decoding and whitespace collapse.
 Without a receipt, check changed existing indexable pages against 65 characters.
 Daily articles still require the real daily receipt. A separate, explicit
-manual study receipt validates two staged study pages and existing edits.
+manual study receipt validates two or three staged translations and existing edits.
 Both paths cap new titles at 60 characters. Neither authorizes publication.
 """
 import argparse
@@ -236,7 +236,7 @@ def check(root, receipt_path):
 
 
 def check_study(root, receipt_path):
-    """A manually prepared study is a bilingual pair outside the daily article tree."""
+    """A manually prepared study has English and Persian pages and may include Arabic outside the daily article tree."""
     root = absolute_path(root)
     receipt_path = absolute_path(receipt_path)
     if receipt_path.name != 'Study-Prepared.json' or receipt_path.is_relative_to(root):
@@ -253,13 +253,17 @@ def check_study(root, receipt_path):
     slug = receipt.get('slug')
     if not isinstance(slug, str) or not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', slug):
         raise ValueError('Invalid study name')
-    expected = {prefix + 'studies/' + slug + '/index.html' for prefix in ('', 'fa/')}
+    languages = receipt.get('languages', ['en', 'fa'])
+    if languages not in (['en', 'fa'], ['en', 'fa', 'ar']):
+        raise ValueError('Expected English, Persian and optionally Arabic')
+    expected = {('' if code == 'en' else code + '/') + 'studies/' + slug + '/index.html'
+                for code in languages}
     head = git(root, 'rev-parse', 'HEAD').decode('ascii')
     if head != receipt.get('baseHead') or git(root, 'ls-tree', '-r', head, '--', *expected):
-        raise ValueError('Check the base revision and the two new study pages')
+        raise ValueError('Check the base revision and the new study pages')
     pages = receipt.get('ownedHashes')
     if not isinstance(pages, dict) or set(pages) != expected:
-        raise ValueError('Both study languages must appear in the preparation record')
+        raise ValueError('All declared study languages must appear in the preparation record')
     # Verify the index and the actual files independently of the recorded titles.
     for relative in expected:
         data = read_regular(root / relative)
@@ -325,7 +329,7 @@ def main():
     try:
         if args.study_receipt is not None:
             lengths = check_study(args.root, args.study_receipt)
-            print(f'PASS: two manual study titles and {len(lengths)-2} existing pages')
+            print(f'PASS: {len(lengths)} titles checked across the manual study and existing pages')
             return 0
         if args.release_receipt is None:
             lengths = check_existing(args.root)

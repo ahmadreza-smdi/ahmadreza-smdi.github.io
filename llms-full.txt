@@ -18,6 +18,9 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 - [Business AI research and tools](https://a-samadi.com/studies/business-ai/): Ahmadreza Samadi’s guide to testing business AI. Compare review costs, check conflicting documents and interpret European adoption figures.
   In this fictional comparison, halving the price saves $10 on 100 attempts. With 80 accepted results either way, 20 extra minutes of review at $30 an hour use up the saving. Holding the quality rule fixed, every four fewer accepted results cut the available review time by five minutes in this example.
   [All 100 scenarios · CSV](https://a-samadi.com/studies/business-ai/review-limits.csv) · [Download the calculation and RIS references · ZIP](https://a-samadi.com/studies/business-ai/research.zip)
+- [Do AI answers cite the same links twice?](https://a-samadi.com/studies/ai-citation-stability/): Ahmadreza Samadi compared 48 AI answers to 24 business questions. Four pairs cited identical sets of links. See the data and compare two answers offline.
+  Counting only website hosts made five of the 24 pairs look more similar. Two became full matches. Three went from no overlap to partial overlap. Each of 24 business questions was asked twice. Four pairs of answers cited exactly the same set of links. Thirteen shared some links and seven shared none.
+  [All 24 pairs · CSV](https://a-samadi.com/studies/ai-citation-stability/citations.csv) · [Study and offline tool · ZIP](https://a-samadi.com/studies/ai-citation-stability/study.zip) · [Print the brief in English, Persian or Arabic · PDF](https://a-samadi.com/studies/ai-citation-stability/brief.pdf)
 - [I build AI, and I run a business that has to live with it](https://a-samadi.com/writing/build-ai-run-a-business.html): Ahmadreza Samadi builds AI at Appraiva and runs Royal Abraj Group in Dubai. Three questions for deciding where AI belongs in a business, and where it must stop.
 - [When do AI assistants flag conflicting documents?](https://a-samadi.com/studies/ai-document-conflicts/): Three models read short, conflicting documents. Clear warnings rose from 81 to 135 in 144 replies per condition when the prompt asked for a comparison.
   48 fictional document conflicts · short English records. The prompt explicitly lets the model stop. That permission may explain part of the gain. All three systems and both judges came from the same provider. AI scoring only. No human review.
@@ -218,6 +221,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Now (Arabic)](https://a-samadi.com/ar/now.html) · [Markdown](https://a-samadi.com/ar/now.md)
 * [Press & media kit (Arabic)](https://a-samadi.com/ar/press.html) · [Markdown](https://a-samadi.com/ar/press.md)
 * [Writing topics (Arabic)](https://a-samadi.com/ar/speaking.html) · [Markdown](https://a-samadi.com/ar/speaking.md)
+* [Do AI answers cite the same links twice? (Arabic)](https://a-samadi.com/ar/studies/ai-citation-stability/) · [Markdown](https://a-samadi.com/ar/studies/ai-citation-stability/index.md)
 * [Rent vs owning: what do the cash-budget scenarios show? (Arabic)](https://a-samadi.com/ar/studies/rent-own-2026/) · [Markdown](https://a-samadi.com/ar/studies/rent-own-2026/index.md)
 * [Before youbuild the AI. (Arabic)](https://a-samadi.com/ar/tools/before-you-build-ai.html) · [Markdown](https://a-samadi.com/ar/tools/before-you-build-ai.md)
 * [AI in real estate (Arabic)](https://a-samadi.com/ar/topics/ai-real-estate.html) · [Markdown](https://a-samadi.com/ar/topics/ai-real-estate.md)
@@ -318,6 +322,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Press & media kit (Persian)](https://a-samadi.com/fa/press.html) · [Markdown](https://a-samadi.com/fa/press.md)
 * [Writing topics (Persian)](https://a-samadi.com/fa/speaking.html) · [Markdown](https://a-samadi.com/fa/speaking.md)
 * [Are small firms catching up on AI in Europe? (Persian)](https://a-samadi.com/fa/studies/ai-adoption-gap/) · [Markdown](https://a-samadi.com/fa/studies/ai-adoption-gap/index.md)
+* [Do AI answers cite the same links twice? (Persian)](https://a-samadi.com/fa/studies/ai-citation-stability/) · [Markdown](https://a-samadi.com/fa/studies/ai-citation-stability/index.md)
 * [In our test, a short prompt raised clear warnings from 56% to 94% (Persian)](https://a-samadi.com/fa/studies/ai-document-conflicts/) · [Markdown](https://a-samadi.com/fa/studies/ai-document-conflicts/index.md)
 * [Why did the AI summary miss a key clause? (Persian)](https://a-samadi.com/fa/studies/ai-summary-missing-clauses/) · [Markdown](https://a-samadi.com/fa/studies/ai-summary-missing-clauses/index.md)
 * [AI use rose from 19.9% to 32.5% in a year among EU firms with 10+ people (Persian)](https://a-samadi.com/fa/studies/business-ai-adoption/) · [Markdown](https://a-samadi.com/fa/studies/business-ai-adoption/index.md)
@@ -418,6 +423,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Press & media kit · Markdown](https://a-samadi.com/press.md)
 * [Writing topics · Markdown](https://a-samadi.com/speaking.md)
 * [Are small firms catching up on AI in Europe? · Markdown](https://a-samadi.com/studies/ai-adoption-gap/index.md)
+* [Do AI answers cite the same links twice? · Markdown](https://a-samadi.com/studies/ai-citation-stability/index.md)
 * [In our test, a short prompt raised clear warnings from 56% to 94% · Markdown](https://a-samadi.com/studies/ai-document-conflicts/index.md)
 * [Why did the AI summary miss a key clause? · Markdown](https://a-samadi.com/studies/ai-summary-missing-clauses/index.md)
 * [AI use rose from 19.9% to 32.5% in a year among EU firms with 10+ people · Markdown](https://a-samadi.com/studies/business-ai-adoption/index.md)
@@ -1689,6 +1695,8 @@ For written questions about published work or factual corrections, email ahmadre
 
 • Business AI research, cost examples and references for four studies
 
+• Which links did AI cite twice? Data from 24 pairs of answers and an offline comparison tool
+
 # Where AI belongs in a business
 
 Three questions to ask before using AI in a business. Which decision will it improve, who will check the result, and what does each accepted result cost?
@@ -2770,6 +2778,8 @@ Change one number, keep the question fixed and compare the exact passages delive
 
 Trace a missing clause · Check all 54 comparisons
 
+Compare the citations in 48 answers to 24 business questions
+
 ## What can an adoption figure tell a buyer?
 
 In Eurostat’s surveys of selected industries, reported use of AI among EU firms with at least ten people rose from 19.9% in 2025 to 32.5% in 2026. That tells you how common use was. It cannot tell you whether a purchase paid off.
@@ -2787,3 +2797,90 @@ Ahmadreza Samadi (2026). Business AI research and tools.
 Download the calculation and RIS references · ZIP
 
 These examples use invented business records and prices. No employer or customer results were used. AI assisted with the guide, translation and checking. There was no independent human review.
+
+Business AI research · 18 December 2026
+
+# Do AI answers cite the same links twice?
+
+Each of 24 business questions was asked twice. Four pairs of answers cited exactly the same set of links. Thirteen shared some links and seven shared none.
+
+Inspect a pair Check a claim How it worked Get the data
+
+Ahmadreza Samadi · AI-assisted analysis and writing
+
+48 answers · one search setup
+
+How many pairs matched?
+
+| Overlap | Exact links | Hosts |
+| --- | --- | --- |
+| Full | 4 | 6 |
+| Partial | 13 | 14 |
+| None | 7 | 4 |
+
+Counting only website hosts made five of the 24 pairs look more similar. Two became full matches. Three went from no overlap to partial overlap.
+
+## Two answers, the same two hosts
+
+Question Q07 concerned permissions for an AI agent. Each answer cited three distinct links. The codes in the table stand for the recorded addresses. Which link changed?
+
+Coded observations on GitHub
+
+Links by host for Q07
+
+| Host | Answer A | Answer B |
+| --- | --- | --- |
+| H01 | E01, E03 | E01, E12 |
+| H02 | E02 | E02 |
+
+Show the changed link
+
+The first answer used E03 and the second used E12. Both addresses belong to H01. The answers shared two of four distinct links and both hosts.
+
+E12 appeared in both search logs. Only the second answer cited it. You cannot tell what search returned by reading the citations alone.
+
+## Would you let the agent send the order?
+
+Try a fictional purchasing decision. A supplier’s help page says the assistant can draft a purchase order. A second page explains how a manager approves it. Both AI answers cite that supplier. Does the evidence show that the assistant can send the order on its own?
+
+Show the decision and the missing evidence
+
+Keep the order in draft. Neither passage gives the assistant permission to send it. Look for the rule that names who can send, the spending limit and any required approval. Save the exact passage, its link and the date you checked it.
+
+When two answers agree, pick one claim that would change your decision. Open the cited page in each answer and mark the sentence that supports the claim. If you cannot find it, record the question as unresolved.
+
+How to set permissions for an AI agent
+
+## What the comparison can tell you
+
+On 17 December 2026, one model using experimental live web search in Codex CLI answered 12 English and 12 Persian business questions. Each question ran in two fresh sessions with identical instructions, about seven to eight minutes apart. Search results could change.
+
+Each answer contributes a set of distinct links. Order and repetition do not matter. The first comparison keeps every character in the address. The second keeps only the host, ignores case and removes trailing dots and a leading www.
+
+Across all 24 pairs, 84 links appeared on only one side of a pair. Of those, 14 appeared in both search logs for that question. This happened in 11 pairs. Each address counts once per pair.
+
+A page can move to another address or change at the same address. The study measures link overlap. It cannot tell whether an answer was correct, whether the model read a page or whether a source supported the claim.
+
+This exploratory analysis used previously collected answers. The questions differed by language, and none were in Arabic. The sample is too small and selective to compare languages or generalize to other assistants.
+
+Read the original study · Counting rules in English
+
+## Compare your own links offline
+
+Unzip the study, open compare.html and choose “Compare your links”. Paste one public address per line from each answer. The tool compares the text locally without opening the links. Leave the search fields blank if you have no logs.
+
+Study and offline tool · ZIP All 24 pairs · CSV
+
+Print the brief in English, Persian or Arabic · PDF
+
+### Citation overlap by exact address and host for 24 pairs of AI answers
+
+In the CSV, filter the last column to 1. Q01 and Q07 match fully by host. Q10, Q12 and Q18 share a host even though they have no exact link in common. The ZIP contains coded observations and the original analysis. The CSV compares the exact and host rows of results.csv for each question.
+
+The codes let you recalculate the counts. The original questions, answers and addresses are withheld, so the codes alone cannot verify the extraction or the content of the sources.
+
+### Cite this comparison
+
+Ahmadreza Samadi (2026). Do AI answers cite the same links twice?
+
+AI assisted with the analysis, checks, writing and translations. No independent human review has been completed.

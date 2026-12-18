@@ -1,0 +1,25 @@
+pair,language,topic_en,topic_fa,urls_a,urls_b,urls_shared,urls_union,url_overlap,hosts_a,hosts_b,hosts_shared,hosts_union,host_overlap,different_category
+Q01,en,Comparing two documents in ChatGPT,مقایسهٔ دو سند با چت‌جی‌پی‌تی,1,2,1,2,partial,1,1,1,1,identical,1
+Q02,en,Writing a comparison prompt in ChatGPT,نوشتن درخواست مقایسه برای چت‌جی‌پی‌تی,1,1,1,1,identical,1,1,1,1,identical,0
+Q03,en,Comparing documents with AI,مقایسهٔ سندها با هوش مصنوعی,2,2,2,2,identical,2,2,2,2,identical,0
+Q04,en,When to avoid AI at work,چه وقت در محل کار از هوش مصنوعی استفاده نکنیم,4,5,1,8,partial,4,5,2,7,partial,0
+Q05,en,Trusting AI with financial data,اعتماد به هوش مصنوعی در کار با داده‌های مالی,3,2,1,4,partial,3,2,1,4,partial,0
+Q06,en,When a person needs to review a result,چه وقت بازبینی انسانی لازم است,5,4,2,7,partial,3,3,2,4,partial,0
+Q07,en,Permissions for an AI agent,سطح دسترسی عامل هوش مصنوعی,3,3,2,4,partial,2,2,2,2,identical,1
+Q08,en,Approval before an agent acts,تأیید پیش از اقدام عامل,2,3,0,5,none,2,3,0,5,none,0
+Q09,en,Cost per task,هزینهٔ هر کار,2,3,2,3,partial,2,3,2,3,partial,0
+Q10,en,Estimating agent costs,برآورد هزینهٔ عامل,3,2,0,5,none,3,1,1,3,partial,1
+Q11,en,Introducing AI in a small business,شروع استفاده از هوش مصنوعی در کسب‌وکار کوچک,3,3,1,5,partial,2,2,1,3,partial,0
+Q12,en,Choosing a first business use,انتخاب اولین کاربرد در کسب‌وکار,3,3,0,6,none,1,2,1,2,partial,1
+Q13,fa,Comparing two files with AI,مقایسهٔ دو فایل با هوش مصنوعی,3,3,0,6,none,2,3,0,5,none,0
+Q14,fa,File comparison in ChatGPT,مقایسهٔ فایل‌ها در چت‌جی‌پی‌تی,2,2,2,2,identical,1,1,1,1,identical,0
+Q15,fa,Prompting for a document comparison,نوشتن درخواست مقایسهٔ سندها,1,1,1,1,identical,1,1,1,1,identical,0
+Q16,fa,Why AI gives wrong answers,علت پاسخ اشتباه هوش مصنوعی,2,2,1,3,partial,2,2,1,3,partial,0
+Q17,fa,AI hallucinations,توهم هوش مصنوعی,2,3,1,4,partial,2,3,1,4,partial,0
+Q18,fa,Trust in AI answers,اعتماد به پاسخ هوش مصنوعی,4,4,0,8,none,3,4,2,5,partial,1
+Q19,fa,Definition of an AI agent,تعریف عامل هوش مصنوعی,2,3,0,5,none,2,2,0,4,none,0
+Q20,fa,What agents do,کاربردهای عامل هوش مصنوعی,4,4,2,6,partial,2,2,1,3,partial,0
+Q21,fa,Cost to build an agent,هزینهٔ ساخت عامل,3,4,1,6,partial,3,3,2,4,partial,0
+Q22,fa,Agent pricing,قیمت عامل,3,4,0,7,none,3,4,0,7,none,0
+Q23,fa,AI in business,هوش مصنوعی در کسب‌وکار,3,2,1,4,partial,1,2,1,2,partial,0
+Q24,fa,AI for managers,هوش مصنوعی برای مدیران,1,3,1,3,partial,1,2,1,2,partial,0

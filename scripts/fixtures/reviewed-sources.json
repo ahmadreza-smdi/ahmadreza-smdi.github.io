@@ -1685,11 +1685,12 @@
     }
   },
   "fa/writing/why-ai-sounds-confident.html": {
-    "prose_sha256": "e4818fca6b8f7e8bd8685197dfd9704841024ae78cd92c6a96740bb6db151a1f",
+    "prose_sha256": "01832b43f02374add05d040c75ccf6862506969e494891e431168daef96ad818",
     "references": [
       "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
       "https://arxiv.org/abs/2509.04664",
-      "https://arxiv.org/abs/2304.09848"
+      "https://arxiv.org/abs/2304.09848",
+      "https://a-samadi.com/fa/studies/ai-citation-stability/"
     ],
     "passages": [
       {
@@ -1697,6 +1698,12 @@
         "sources": [
           "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
           "https://arxiv.org/abs/2509.04664"
+        ]
+      },
+      {
+        "sha256": "b8ecacd81e0b9eb10671c49ccf02261c2b657ad1797874f12b95334ba527c5c6",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-citation-stability/"
         ]
       }
     ],
@@ -2679,7 +2686,8 @@
       "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/changes/README.md",
       "https://a-samadi.com/studies/business-ai-adoption/",
       "https://a-samadi.com/studies/ai-adoption-gap/",
-      "https://a-samadi.com/studies/business-ai/"
+      "https://a-samadi.com/studies/business-ai/",
+      "https://a-samadi.com/studies/ai-citation-stability/"
     ],
     "passages": [
       {
@@ -2720,9 +2728,15 @@
         "sources": [
           "https://a-samadi.com/studies/business-ai/"
         ]
+      },
+      {
+        "sha256": "6cca378ce963a860d3443be47ab6318decaaa1c760b320d252fa6bc15cc5f95b",
+        "sources": [
+          "https://a-samadi.com/studies/ai-citation-stability/"
+        ]
       }
     ],
-    "prose_sha256": "51cb2a5ed78b8bdd85b6b4f313e30cee01f3c5336ee3c7bc534b5b00b7dd2239"
+    "prose_sha256": "9225020742d827491482fdb96a00fd75090ee92da40381f0ffe9d412ab608e19"
   },
   "fa/studies/business-ai/index.html": {
     "references": [
@@ -2736,7 +2750,8 @@
       "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/changes/fa.md",
       "https://a-samadi.com/fa/studies/business-ai-adoption/",
       "https://a-samadi.com/fa/studies/ai-adoption-gap/",
-      "https://a-samadi.com/fa/studies/business-ai/"
+      "https://a-samadi.com/fa/studies/business-ai/",
+      "https://a-samadi.com/fa/studies/ai-citation-stability/"
     ],
     "passages": [
       {
@@ -2777,8 +2792,173 @@
         "sources": [
           "https://a-samadi.com/fa/studies/business-ai/"
         ]
+      },
+      {
+        "sha256": "e876b6385a7fb64cff9a5147d8df805a61b9ec0a7ca3f1927dbb6a28a3775ce4",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-citation-stability/"
+        ]
       }
     ],
-    "prose_sha256": "3d3b54f8c3ea2cfc5aebdc8a9350e736a91729344a1555b76fdcc2001c648108"
+    "prose_sha256": "670be64e637e23a68a792c3c85eb536115adc4f32acff33eddb6a2e0aa60c750"
+  },
+  "studies/ai-citation-stability/index.html": {
+    "references": [
+      "https://a-samadi.com/studies/ai-citation-stability/citations.csv",
+      "https://a-samadi.com/studies/ai-citation-stability/study.zip",
+      "https://a-samadi.com/studies/ai-citation-stability/brief.pdf",
+      "https://a-samadi.com/about.html",
+      "https://github.com/ahmadreza-smdi/ai-citation-stability/blob/be04e1666420ac9dd64000230e02da5e767d6399/observations.csv",
+      "https://a-samadi.com/writing/ai-agent-permissions-ability-authority.html",
+      "https://github.com/ahmadreza-smdi/ai-citation-stability/blob/be04e1666420ac9dd64000230e02da5e767d6399/README.md",
+      "https://github.com/ahmadreza-smdi/ai-citation-stability/blob/be04e1666420ac9dd64000230e02da5e767d6399/METHODS.md",
+      "https://a-samadi.com/studies/ai-citation-stability/"
+    ],
+    "passages": [
+      {
+        "sha256": "ee2f151724376d5a87aa1466fcc33f10f368d36e1bec5634299b2123eec891b1",
+        "sources": [
+          "https://a-samadi.com/about.html"
+        ]
+      },
+      {
+        "sha256": "0ac907d55c847530e5cf00effad8da14c7727612566fa6ebfacdef5355f6cfbb",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-citation-stability/blob/be04e1666420ac9dd64000230e02da5e767d6399/observations.csv"
+        ]
+      },
+      {
+        "sha256": "07226ef8efd38f92acf551c498ae3d58809345a1e4ecf47ca9191f6552744b70",
+        "sources": [
+          "https://a-samadi.com/writing/ai-agent-permissions-ability-authority.html"
+        ]
+      },
+      {
+        "sha256": "928d1d7acddd5aa3c933ae8fd93698e983c168e0380eccebe41351a0a261c499",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-citation-stability/blob/be04e1666420ac9dd64000230e02da5e767d6399/README.md",
+          "https://github.com/ahmadreza-smdi/ai-citation-stability/blob/be04e1666420ac9dd64000230e02da5e767d6399/METHODS.md"
+        ]
+      },
+      {
+        "sha256": "0ed1a53b87f58a33ac6f54bea12af31f810c464f904c5da7d88ea56aa650da46",
+        "sources": [
+          "https://a-samadi.com/studies/ai-citation-stability/brief.pdf"
+        ]
+      },
+      {
+        "sha256": "3e2432dfb6f924ec9e0bcd9cb4131d086a8998d77a5373c2eca98f7c72302a28",
+        "sources": [
+          "https://a-samadi.com/studies/ai-citation-stability/"
+        ]
+      }
+    ],
+    "prose_sha256": "8e2d22683fb12b741ea6cc47b12a1cd16a18451c322e32d8f421185bfdb073b1"
+  },
+  "fa/studies/ai-citation-stability/index.html": {
+    "references": [
+      "https://a-samadi.com/studies/ai-citation-stability/citations.csv",
+      "https://a-samadi.com/studies/ai-citation-stability/study.zip",
+      "https://a-samadi.com/studies/ai-citation-stability/brief.pdf",
+      "https://a-samadi.com/fa/about.html",
+      "https://github.com/ahmadreza-smdi/ai-citation-stability/blob/be04e1666420ac9dd64000230e02da5e767d6399/observations.csv",
+      "https://a-samadi.com/fa/writing/why-ai-sounds-confident.html",
+      "https://github.com/ahmadreza-smdi/ai-citation-stability/blob/be04e1666420ac9dd64000230e02da5e767d6399/README.fa.md",
+      "https://github.com/ahmadreza-smdi/ai-citation-stability/blob/be04e1666420ac9dd64000230e02da5e767d6399/METHODS.md",
+      "https://a-samadi.com/fa/studies/ai-citation-stability/"
+    ],
+    "passages": [
+      {
+        "sha256": "5ece94c8c5ca08eee580f726995766d7b86973add718b3b597dca1a3e9c61ccb",
+        "sources": [
+          "https://a-samadi.com/fa/about.html"
+        ]
+      },
+      {
+        "sha256": "97fbf3e964b3e96a729380466be6af4d3afee2f88cc2642c4ba20b3ce77bc035",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-citation-stability/blob/be04e1666420ac9dd64000230e02da5e767d6399/observations.csv"
+        ]
+      },
+      {
+        "sha256": "0e70ee78ab6ca123018dde22277ecdb812a57721d87c28cf2b3ec0d13046ec93",
+        "sources": [
+          "https://a-samadi.com/fa/writing/why-ai-sounds-confident.html"
+        ]
+      },
+      {
+        "sha256": "75c5663a2c1e4de51d071ce40f64cf0e02dc0a913b14dcf945417397b1f5e7ab",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-citation-stability/blob/be04e1666420ac9dd64000230e02da5e767d6399/README.fa.md",
+          "https://github.com/ahmadreza-smdi/ai-citation-stability/blob/be04e1666420ac9dd64000230e02da5e767d6399/METHODS.md"
+        ]
+      },
+      {
+        "sha256": "d7282a60799834f5ad6fc05d62fccd165d7f900eede71cc7999b58e9cc373417",
+        "sources": [
+          "https://a-samadi.com/studies/ai-citation-stability/brief.pdf"
+        ]
+      },
+      {
+        "sha256": "a27032bd4668d3b1418315c2dee2daff2cf8ca7db8c06cdfd686abd48981671b",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-citation-stability/"
+        ]
+      }
+    ],
+    "prose_sha256": "53f978082e371ff3779462718ca9f898e2a28fb469a3405aab59ac9181319616"
+  },
+  "ar/studies/ai-citation-stability/index.html": {
+    "references": [
+      "https://a-samadi.com/studies/ai-citation-stability/citations.csv",
+      "https://a-samadi.com/studies/ai-citation-stability/study.zip",
+      "https://a-samadi.com/studies/ai-citation-stability/brief.pdf",
+      "https://a-samadi.com/ar/about.html",
+      "https://github.com/ahmadreza-smdi/ai-citation-stability/blob/be04e1666420ac9dd64000230e02da5e767d6399/observations.csv",
+      "https://a-samadi.com/ar/writing/ai-agent-permissions-ability-authority.html",
+      "https://github.com/ahmadreza-smdi/ai-citation-stability/blob/be04e1666420ac9dd64000230e02da5e767d6399/README.ar.md",
+      "https://github.com/ahmadreza-smdi/ai-citation-stability/blob/be04e1666420ac9dd64000230e02da5e767d6399/METHODS.md",
+      "https://a-samadi.com/ar/studies/ai-citation-stability/"
+    ],
+    "passages": [
+      {
+        "sha256": "a48442d75cc73011e9d61c4d6b5099b9ca77f7e44f69f22babfef4a89de1ca4e",
+        "sources": [
+          "https://a-samadi.com/ar/about.html"
+        ]
+      },
+      {
+        "sha256": "0ff2f37f1fe98aef7de8f844c32e240aa5b19091ef3d683e84e9db9790156bf0",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-citation-stability/blob/be04e1666420ac9dd64000230e02da5e767d6399/observations.csv"
+        ]
+      },
+      {
+        "sha256": "57269d8c7ac7fe3e201499b7aaa2abbd279a833c1350f23508215412921ae689",
+        "sources": [
+          "https://a-samadi.com/ar/writing/ai-agent-permissions-ability-authority.html"
+        ]
+      },
+      {
+        "sha256": "aa1558c1ae4931c4346ad46634f1887d89ddc586aacb75acf5ff9fbabe22f25d",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-citation-stability/blob/be04e1666420ac9dd64000230e02da5e767d6399/README.ar.md",
+          "https://github.com/ahmadreza-smdi/ai-citation-stability/blob/be04e1666420ac9dd64000230e02da5e767d6399/METHODS.md"
+        ]
+      },
+      {
+        "sha256": "c28c06674f649bb14265caa47c7bdc33b9c5a77437ed74fe01939bb7406f622e",
+        "sources": [
+          "https://a-samadi.com/studies/ai-citation-stability/brief.pdf"
+        ]
+      },
+      {
+        "sha256": "ca72beaedb85dd771131ef7fe3805043ffc3deba9a9e3f482357139536af24c8",
+        "sources": [
+          "https://a-samadi.com/ar/studies/ai-citation-stability/"
+        ]
+      }
+    ],
+    "prose_sha256": "ee524a062c0a3b4bdad9e3e77da63221736e5b46b6a874ad079c1dc023db498a"
   }
 }

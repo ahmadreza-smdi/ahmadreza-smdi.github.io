@@ -413,6 +413,33 @@ class StudyTitleCLI(unittest.TestCase):
         self.assertEqual(p.returncode, 0 if ok else 1, p.stdout + p.stderr)
         self.assertNotIn('Traceback', p.stderr)
 
+    def test_arabic_requires_declaration_exact_bytes_and_valid_title(self):
+        self.record['languages'] = ['en', 'fa', 'ar']
+        self.audit()  # Declaring a missing page fails.
+        name = 'ar/studies/source-test/index.html'
+        path = self.root / name
+        path.parent.mkdir(parents=True)
+        path.write_text(self.page(name))
+        self.paths.append(name)
+        self.stage()
+        self.audit(True)
+        self.audit(default=True)
+        self.record.pop('languages')
+        self.audit()
+        for invalid in (['en', 'ar'], ['en', 'fa', 'fr'], ['en', 'fa', 'ar', 'ar'], None):
+            self.record['languages'] = invalid
+            self.audit()
+        self.record['languages'] = ['en', 'fa', 'ar']
+        path.write_text(self.page(name, 59))
+        self.audit()
+        self.record['ownedHashes'][name] = hashlib.sha256(path.read_bytes()).hexdigest()
+        self.audit()
+        for changed in (self.page(name, 61), self.page(self.paths[0]),
+                        self.page(name).replace('<title>', '<meta name="robots" content="noindex"><title>')):
+            path.write_text(changed)
+            self.stage()
+            self.audit()
+
     def test_studies_are_explicit_and_maintenance_is_still_checked(self):
         self.audit(default=True)
         self.audit(True)

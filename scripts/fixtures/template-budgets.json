@@ -129,7 +129,7 @@
         ]
       },
       "fa/writing/why-ai-sounds-confident.html": {
-        "html_sha256": "93c40565ce8cf9d901eef117fd38c2fc2bf3ce49d62ff03ba5afc4f41a79756b",
+        "html_sha256": "2df765af7f97110bcdc39e6d1acba45a9852784a0629d32d68d870519b0571af",
         "longest_task_ms": [
           0,
           0,
@@ -678,7 +678,7 @@
   "study": {
     "max_bytes": 311296,
     "max_task_ms": 300,
-    "code_sha256": "3cc5b95b668e7cc540bef9b2948b8127e9d339499761ca0249cd1246fc5882a8",
+    "code_sha256": "3b0c3d52398df96de67d635d9a243726d149c7228d897ae513dba6619c882e80",
     "samples": {
       "studies/rent-burden/index.html": {
         "html_sha256": "27079516cc69e8f383501f9a8e2298838e6df30d3da79b55706a205dcb300416",
@@ -732,6 +732,56 @@
       },
       "studies/ai-document-conflicts/index.html": {
         "html_sha256": "8d5dd357c0b1cc12248771d97f8e13cc93b2f054e6ea9a5b8ead24c10bc79ae1",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "studies/ai-citation-stability/index.html": {
+        "html_sha256": "7d5d9d50835d66c0533f173b4bbd86cf64d5e602dfca41e7c06f77ba64392c8b",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fa/studies/ai-citation-stability/index.html": {
+        "html_sha256": "85316a99e77f7ba3d80fa0801f26e2c1ddff1d3fea903a2f4183befb49af818e",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "ar/studies/ai-citation-stability/index.html": {
+        "html_sha256": "9c2fcc52acaeb2264347dc5e82a70dd70453e5615d1dab136fc814499ac193c9",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "studies/business-ai/index.html": {
+        "html_sha256": "26bccb77ffa279c6db83b142ebf2591a443d1f232cd6d3c7fc1ec5d5b3a561f7",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fa/studies/business-ai/index.html": {
+        "html_sha256": "64b067f1b814ed29ef55a3ff0322f43ffde83168d13b6f986959bcfaf5857087",
         "longest_task_ms": [
           0,
           0,

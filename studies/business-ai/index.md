@@ -82,6 +82,8 @@ Change one number, keep the question fixed and compare the exact passages delive
 
 [Trace a missing clause](https://a-samadi.com/studies/ai-summary-missing-clauses/) · [Check all 54 comparisons](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/changes/README.md)
 
+[Compare the citations in 48 answers to 24 business questions](https://a-samadi.com/studies/ai-citation-stability/)
+
 ## What can an adoption figure tell a buyer?
 
 In Eurostat’s surveys of selected industries, reported use of AI among EU firms with at least ten people rose from 19.9% in 2025 to 32.5% in 2026. That tells you how common use was. It cannot tell you whether a purchase paid off.
