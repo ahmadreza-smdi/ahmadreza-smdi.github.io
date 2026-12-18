@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/business-ai/"
 language: "ar"
 title: "دليل شراء الذكاء الاصطناعي للشركات | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateModified": "2026-12-18T22:22:14+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateModified": "2026-12-19T01:08:59+03:30"}]
 ---
 
 دليل المشتري · ديسمبر 2026
@@ -99,6 +99,16 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateMod
 [جرّب المهام الثماني وقارن قاعدتي التقييم](https://a-samadi.com/ar/studies/ai-instruction-test/#scoring)
 
 أعطِ المورّد آخر ثلاث رسائل من كلّ طلب من ثمانية طلبات افتراضية. هل يمكن لقاعدة ثابتة أن تتخذ القرار الصحيح في 90% من الحالات؟ [جرّب الأداة دون اتصال](https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/README.ar.md). تتطابق الرسائل في بعض الطلبات ويختلف القرار المطلوب. لذا لا يمكن للقاعدة أن تصيب في أكثر من خمس حالات من أصل ثمانٍ. لم يُقيّم أي نموذج.
+
+### هل يمكن أن تصحّ الإجابات الأربع بالمصادفة؟
+
+لا تُرفق المنصّة العقارية الصورة بالإعلان إلا إذا تطابق رقم الإعلان مع رقم العقار المؤكّد في الصورة. لنفترض أنّ المورّد أجاب في أربع حالات افتراضية تخصّ العقارين ٣٥٧ و٨٥٢ بالترتيب «مراجعة، إرفاق، إرفاق، مراجعة». أصاب في الحالات الأربع. أبقيت أرقام الإعلانات كما هي وبدّلت رقم مصدر الصورة بالرقم الآخر في كل صف. كم إجابة بقيت صحيحة؟
+
+اعرض نتيجة الجولة الثانية
+
+لا واحدة. يتطلّب إرفاق صورة العقار ٨٥٢ بالإعلان ٣٥٧ مراجعة. إذا تغيّر مصدر الصورة إلى العقار ٣٥٧، نرفقها بالإعلان. ينعكس القرار في كل صف، فإذا كرّر المورّد إجاباته هبطت نتيجته من أربع إجابات صحيحة إلى صفر.
+
+[أعِد الاختبار بأداة تقييم صور العقارات](https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/property/README.ar.md). استخدم الرمزين 357-852-07 و 357-852-00. احتفظ بالرمزين لنفسك وأرسل للمورّد حالة واحدة في كل مرة.
 
 ### هل استندت الإجابتان إلى الصفحة نفسها؟
 
