@@ -1,14 +1,20 @@
-# Ahmadreza Samadi — personal website
+# Ahmadreza Samadi
 
-Ahmadreza Samadi is a Dubai-based technology entrepreneur who builds AI as Co-Founder & Technical Lead of Appraiva and runs a business that has to live with it as Co-Founder & CEO of Royal Abraj Group.
+**I build AI products around real business problems.**
 
-For readers exploring his work and developers inspecting the public website source.
+I’m a technology entrepreneur based in Dubai. I work remotely as Co-Founder & Technical Lead of Appraiva, based in Cleveland, Ohio. I’m also Co-Founder & CEO of Royal Abraj Group in Dubai.
 
-![Property-decision guide preview in the existing Lagoon design](assets/share/avm-vs-appraisal.png)
+This repository contains the source for [my personal website](https://a-samadi.com/). [Biography and official profiles](https://a-samadi.com/about.html) · [Press kit](https://a-samadi.com/press.html)
 
-Source for his personal website, [a-samadi.com](https://a-samadi.com/).
+## Which amount should go on the expense claim?
 
-The site brings together my professional biography, selected work, writing on AI products and data systems, and an interactive decision guide. English is the primary language, with separate Persian and Arabic pages.
+Two signed copies of one receipt show different amounts. Both are under the spending limit. A person reviewing the claim still needs to know which copy to trust. Can the assistant leave the amount blank and flag the disagreement?
+
+In [my study of conflicting documents](https://a-samadi.com/studies/ai-document-conflicts/), three models faced 48 short fictional English conflicts. Ordinary requests produced 81 clear warnings in 144 replies. A three-step request produced 135 in 144. It also gave the models permission to stop. The test used one provider and AI judges, with no human review. Neither company participated.
+
+- [Try ten fictional cases](https://a-samadi.com/tools/ai-document-test/) before looking at the answers.
+- [Inspect the public replies and calculations](https://a-samadi.com/studies/ai-document-conflicts/rebuild.zip). The archive gives individual replies for 60 public cases, including controls. It uses totals for 20 private cases.
+- [Estimate the cost per accepted result](https://a-samadi.com/tools/ai-agent-cost-calculator/). Include every attempt and the time spent checking the work, even when you reject it.
 
 ## Explore the work
 
@@ -26,6 +32,8 @@ These pages describe my professional roles and background; this repository conta
 - [Biography and official profiles](https://a-samadi.com/about.html) · [Get in touch](https://a-samadi.com/#contact).
 
 ## Try the property-research example
+
+![Property-decision guide preview in the existing Lagoon design](assets/share/avm-vs-appraisal.png)
 
 Open the [live English guide](https://a-samadi.com/tools/before-you-build-ai.html) with JavaScript enabled. **Property research** loads automatically and builds an illustrative brief. You can reload it with the **Property research** button; **Support triage** loads another example, and **Start empty** clears the worksheet.
 

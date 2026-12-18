@@ -341,9 +341,10 @@ class Exporter:
         resources = []
         for url in sorted(self.public_pages):
             relative = url.removeprefix(BASE)
-            if not relative.startswith(("writing/", "watch/", "carousels/")) or not relative.endswith(".html"):
-                continue
-            if relative.endswith("/index.html"):
+            if relative.startswith("writing/") and relative != "writing/" and relative.endswith("/"):
+                relative += "index.html"
+            elif (not relative.startswith(("writing/", "watch/", "carousels/"))
+                  or not relative.endswith(".html") or relative.endswith("/index.html")):
                 continue
             self.check_url(url)
             metadata = PageMetadata.from_text(self.read(self.root / relative, "published resource metadata"))
@@ -352,7 +353,7 @@ class Exporter:
             records = [r for r in metadata.records if r.get("@type") == kind]
             require(metadata.language == "en" and len(records) == 1,
                     "Missing unique English resource metadata: " + relative)
-            record = records[0]
+            record = metadata.published_article(url) if kind == "Article" else records[0]
             name = record.get("headline" if kind == "Article" else "name")
             description = record.get("description")
             published = record.get("uploadDate" if kind == "VideoObject" else "datePublished")

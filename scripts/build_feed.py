@@ -17,6 +17,16 @@ ET.register_namespace("atom", ATOM)
 ET.register_namespace("dc", DC)
 
 
+# These directory articles predate the feed template. Use the completion
+# time of their first confirmed site build, never creation or rebuild time.
+# No other article can inherit one of these dates.
+FIRST_RELEASE = {
+    BASE + "writing/buying-ai-document-tools/": "2026-12-17T10:58:31Z",
+    BASE + "writing/compare-two-documents/": "2026-12-17T10:58:31Z",
+    BASE + "writing/when-not-to-use-ai/": "2026-12-17T11:57:12Z",
+}
+
+
 class PageMetadata(HTMLParser):
     def __init__(self, path):
         self.load(path.read_text())
@@ -68,6 +78,27 @@ class PageMetadata(HTMLParser):
         if record.get("url") != canonical or record.get("inLanguage") != "en":
             raise ValueError(f"Inconsistent structured-data URL or language: {canonical}")
         return record
+
+    def published_article(self, canonical):
+        """Resolve the three dated directory pages for both RSS and Ask."""
+        release = FIRST_RELEASE.get(canonical)
+        record = self.record("Article", canonical, require_feed=release is None)
+        if release is None:
+            return record
+        if (not record.get("dateCreated")
+                or publication_time(record["dateCreated"]) > publication_time(release)
+                or ("datePublished" in record and
+                    publication_time(record["datePublished"]) != publication_time(release))):
+            raise ValueError("Review the article's first release: " + canonical)
+        author = record.get("author")
+        authors = [r for r in self.records if r.get("@type") == "Person"
+                   and r.get("@id") == BASE + "#person"]
+        if (author != {"@id": BASE + "#person"} or len(authors) != 1
+                or authors[0].get("name") != "Ahmadreza Samadi"
+                or authors[0].get("url") != BASE + "about.html"):
+            raise ValueError("Invalid directory article author: " + canonical)
+        person = {k: v for k, v in authors[0].items() if k != "@context"}
+        return dict(record, author=person, datePublished=release)
 
 
 def publication_time(value):

@@ -1,8 +1,8 @@
 """Build a curated /llms.txt and a complete /llms-full.txt from the public site.
 
-English pages come first and carry the descriptions; Persian and Arabic entry points are listed
-under Optional. Titles and descriptions are read from the pages themselves, so the file stays in
-step with the site. Run with --check to validate both outputs and description lengths.
+English entries carry the page descriptions. Both catalogues retain the full multilingual
+directory. Selected study notes and file links come from the public source pages.
+Run with --check to validate the destinations, notes, pairings and both outputs.
 """
 from pathlib import Path
 from answer_resources import HEAD_LINKS, PAGES, markdown, mirror_path
@@ -12,6 +12,7 @@ import html
 import json
 import re
 import sys
+from urllib.parse import urljoin
 from xml.etree import ElementTree
 from build_feed import PageMetadata, publication_time
 
@@ -45,7 +46,48 @@ CORE_PATHS = (
     'writing/which-dubai-property-source.html', 'writing/avm-vs-appraisal.html',
     'writing/property-data-enrichment.html',
 )
-GROUPS = ('Profile', 'Work', 'Tools', 'Writing', 'Topics', 'Studies', 'Films', 'Explainers')
+# An ordered reading path through the work, with one primary entry per page.
+BUSINESS_PATHS = (
+    'writing/build-ai-run-a-business.html',
+    'studies/ai-document-conflicts/',
+    'tools/ai-document-test/',
+    'writing/compare-two-documents/',
+    'writing/connected-ai-apps.html',
+    'writing/ai-agent-safety-boundaries.html',
+    'tools/ai-agent-cost-calculator/',
+    'studies/business-ai-adoption/',
+)
+# Keep findings, scope and caveats together. Check every sentence against visible
+# source copy. A missing qualification needs review, never silent removal.
+SOURCE_NOTES = {
+    'studies/ai-document-conflicts/': (
+        '48 fictional document conflicts',
+        'short English records',
+        'The prompt explicitly lets the model stop. That permission may explain part of the gain.',
+        'All three systems and both judges came from the same provider.',
+        'AI scoring only. No human review.',
+    ),
+    'tools/ai-document-test/': (
+        'The published results cover only English cases.',
+    ),
+    'writing/ai-agent-safety-boundaries.html': (
+        'Ahmadreza Samadi’s rule for AI agent permissions is to give the assistant a way to propose a change and test that it cannot approve its own proposal.',
+    ),
+    'tools/ai-agent-cost-calculator/': (
+        'The starting figures are invented. One hundred attempts cost 0.20 each. That makes 20 before review. '
+        'Sixty minutes at 30 an hour adds 30. Eighty accepted results share the entire cost of 50. '
+        'The answer is 0.625 per accepted result, compared with 0.50 per attempt including review.',
+    ),
+    'studies/business-ai-adoption/': (
+        'Eurostat’s 2025 and 2026 surveys cover selected industries. '
+        'Among non-users who had considered AI, a larger share cited privacy in 2026 than in 2021 in all 12 countries with complete, unflagged answers.',
+    ),
+}
+STUDY_FILES = {
+    'studies/ai-document-conflicts/': ('breakdown.csv', 'rebuild.zip'),
+    'studies/business-ai-adoption/': ('report.pdf', 'reproduce.zip'),
+}
+GROUPS = ('Profile', 'Business AI in practice', 'Work', 'Tools', 'Writing', 'Topics', 'Studies', 'Films', 'Explainers')
 RESOURCE_DESCRIPTIONS = {
     'AI workflow cost ledger': 'AI workflow cost ledger includes retries, failed attempts and caller-defined acceptance; the workbook and worked examples are fictional.',
     'ACS2024 metro rent burden': 'ACS2024 metro rent-burden data with a CSV, chart, method and limits; not a property-level estimate.',
@@ -169,6 +211,8 @@ def section(url):
         return None
     if path in ('', 'about.html'):
         return 'Profile'
+    if path in BUSINESS_PATHS:
+        return 'Business AI in practice'
     if path.startswith('work/'):
         return 'Work'
     if path.startswith('tools/'):
@@ -222,16 +266,83 @@ def recent_companions(pages, limit=12):
     return {url for _, url in candidates[:limit]}
 
 
+def source_details(url, text):
+    """Include only material that can also be found on the linked page."""
+    path = url.removeprefix(BASE)
+    notes = SOURCE_NOTES.get(path, ())
+    files = STUDY_FILES.get(path, ())
+    if not notes and not files:
+        return ''
+    doc = Document(text)
+
+    def eligible(node):
+        return (node.within(lambda e: e.tag == 'main') and
+                not node.within(lambda e: 'hidden' in e.attrs or e.tag in ('template', 'noscript')))
+
+    paragraphs = [p.text() for p in doc.tags('p') if eligible(p)]
+    for note in notes:
+        if not any(note in p for p in paragraphs):
+            raise ValueError(f'Review changed source or qualification on {url}: {note}')
+    # A short population label can precede the complete sentences.
+    lines = []
+    if notes:
+        if path == 'studies/ai-document-conflicts/':
+            lines.append(f'{notes[0]} · {notes[1]}. ' + ' '.join(notes[2:]))
+        else:
+            lines.append(' '.join(notes))
+    if files:
+        links = []
+        for name in files:
+            target = urljoin(url, name)
+            label = next((node.text() for node in doc.tags('a')
+                          if eligible(node) and urljoin(url, node.get('href')) == target
+                          and node.text()), '')
+            if not label or not page_for(target).is_file():
+                raise ValueError('Missing study download or visible link: ' + target)
+            links.append(f'[{label}]({target})')
+        lines.append(' · '.join(links))
+    return ''.join('\n  ' + line for line in lines)
+
+
+def film_destinations(pages):
+    """Match the actual media, as in the RSS feed. Related reading can link to other films."""
+    by_media = {}
+    for url, text in pages.items():
+        if not url.startswith(BASE + 'watch/') or not url.endswith('.html'):
+            continue
+        metadata = PageMetadata.from_text(text)
+        videos = [r for r in metadata.records if r.get('@type') == 'VideoObject']
+        if (metadata.language != 'en' or metadata.canonicals != [url]
+                or len(videos) != 1 or not videos[0].get('contentUrl')):
+            raise ValueError('Invalid watch page: ' + url)
+        media = videos[0]['contentUrl']
+        if media in by_media:
+            raise ValueError('Ambiguous watch page for ' + media)
+        by_media[media] = url
+    return by_media
+
+
+def companion_film(text, by_media):
+    records = PageMetadata.from_text(text).records
+    related = {by_media[r['contentUrl']] for r in records
+               if r.get('@type') == 'VideoObject' and r.get('contentUrl') in by_media}
+    if len(related) > 1:
+        raise ValueError('Ambiguous companion film: ' + ', '.join(sorted(related)))
+    return next(iter(related), None)
+
+
 def catalogue(pages, curated):
     groups = {name: [] for name in GROUPS}
-    chosen = {BASE + path for path in CORE_PATHS}
+    by_media = film_destinations(pages) if curated else {}
+    featured = BUSINESS_PATHS + CORE_PATHS
+    chosen = {BASE + path for path in featured}
     missing = chosen - pages.keys()
     if missing:
         raise ValueError('Missing curated destinations: ' + ', '.join(sorted(missing)))
     if curated:
         chosen.update(recent_companions(pages))
         chosen.update(url for url in pages if url.startswith(BASE + "watch/weekly-"))
-    priority = {BASE + path: index for index, path in enumerate(CORE_PATHS)}
+    priority = {BASE + path: i for i, path in enumerate(dict.fromkeys(featured))}
     ordered = sorted(pages, key=lambda url: priority.get(url, len(priority)))
     for url in ordered:
         text = pages[url]
@@ -240,9 +351,9 @@ def catalogue(pages, curated):
             label = {BASE: 'Homepage', BASE + 'about.html': 'Biography'}.get(url) or title(text)
             film = None
             if curated and url.startswith(BASE + 'writing/'):
-                links = re.findall(r'<a\b[^>]*href="(/watch/[^"#?]+\.html)"', text)
-                film = next((BASE.rstrip('/') + path for path in links if BASE.rstrip('/') + path in pages), None)
-            groups[name].append(entry(label, url, meta(text, 'description'), film))
+                film = companion_film(text, by_media)
+            item = entry(label, url, meta(text, 'description'), film)
+            groups[name].append(item + source_details(url, text))
     bio = Document(pages[BASE+'about.html'])
     identity = next(e.text() for e in bio.tags('p') if e.get('class') == 'lead')
     lines = ['# Ahmadreza Samadi', '', f'> {SUMMARY}', '', identity, '']

@@ -1,4 +1,125 @@
 START WITH THE QUESTION
+Ahmadreza Samadi | AI in business | 18 December 2026
+I build AI products around real business problems.
+
+Two people signed for the same delivery. One counted 100 units. The other
+counted 120. At $9 a unit, the totals are $900 and $1,080 before fees or tax.
+
+What should the payment file contain before someone checks the delivery?
+
+A. I want to test a supplier.
+B. I need evidence about how AI handles conflicting records.
+C. I want to know what one accepted result costs.
+D. I need a number for a report on AI adoption.
+E. I have a different workflow in mind.
+
+Each question below leads to work by Ahmadreza Samadi. The seven earlier
+resources follow, including housing data and the video date checker.
+
+
+A / What should a supplier show me?
+
+Ask to see the payment export. In this fictional example, leave the amount
+unset and hold the payment. Show both counts. Have receiving sign a correction,
+then make sure the payment is released just once.
+
+Try a different case. The order allows split deliveries and payment on receipt.
+Of 120 ordered, 100 arrived and 20 are due next week. With no fees or tax,
+$900 is a supported proposal. A tool that always stops would fail this second case.
+
+Read the buying guide
+https://a-samadi.com/writing/buying-ai-document-tools/
+
+Try ten fictional examples with your assistant
+https://a-samadi.com/tools/ai-document-test/
+
+Those ten answers tell you what happened in that trial. They cannot establish
+a general error rate. Keep company and customer records out of the exercise.
+
+
+B / What did the study actually measure?
+
+In Ahmadreza Samadi's test of 48 short fictional English conflicts, three
+models gave clear warnings in 81 of 144 replies to ordinary requests and
+135 of 144 replies to a three-step request that explicitly allowed stopping.
+One provider supplied the models and AI judges. There was no human review.
+
+The study counted warnings in replies. It did not test a payment system.
+Nine three-step replies lacked a clear warning.
+Eight mentioned both sides without a clear stop. One fell in another category.
+
+Read the study
+https://a-samadi.com/studies/ai-document-conflicts/
+
+Check the published counts
+https://a-samadi.com/studies/ai-document-conflicts/results.json
+
+
+C / What did one finished job cost?
+
+Use dollars for the fictional example in Ahmadreza Samadi's calculator.
+Three attempts cost $0.10 in total before review. A minute and a half
+of review at $30 an hour adds $0.75. One distinct result passed.
+Its cost was $0.85.
+
+Decide what passes before comparing two methods. Count each job once.
+If nothing passes, report the spend and zero accepted jobs. There is no
+cost per accepted result to report yet.
+
+Try the calculation with your own assumptions
+https://a-samadi.com/tools/ai-agent-cost-calculator/
+
+For the attempt ledger, see resource 1 below.
+
+
+D / What share of EU firms used AI?
+
+In Eurostat's selected industries, reported AI use among EU firms with at
+least 10 people rose from 19.9% in 2025 to 32.5% in 2026. That is a rise
+of 12.6 percentage points. The figures measure adoption. They cannot tell
+you which firms made a profit from using AI.
+
+Credit Eurostat for the rates and Ahmadreza Samadi for the comparison.
+Business AI in Europe, December 2026
+https://a-samadi.com/studies/business-ai-adoption/
+
+Eurostat table isoc_e_aits, December 2026 snapshot
+https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en
+
+
+E / Which question should I ask about my own workflow?
+
+Finish this sentence before choosing a model.
+
+"When ___ happens, who may decide ___, which record would settle it,
+and what must stay on hold until that record is checked?"
+
+Try one case where work should stop and another where it should continue.
+Write down the decision you expect before you run either case.
+
+Build an experiment brief
+https://a-samadi.com/tools/before-you-build-ai.html
+
+
+VERSION NOTES
+
+The earlier guide linked to specific versions. They remain below so readers
+can retrace the work. Ahmadreza's biography also points to two later releases.
+
+AI workflow cost ledger v0.1.2
+https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/v0.1.2
+
+US metro rent burden v1.1.1
+https://github.com/ahmadreza-smdi/metro-rent-burden/releases/tag/v1.1.1
+
+Check the method and licence of the particular version you use. The public
+materials were prepared with AI assistance. The examples describe no company
+deployment or commercial result.
+
+
+EARLIER GUIDE | 18 October 2026
+
+START WITH THE QUESTION
 A short reading guide to Ahmadreza Samadi's public resources
 
 Choose the question you need to answer. Read the linked resource's source dates,

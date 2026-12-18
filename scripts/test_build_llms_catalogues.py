@@ -30,6 +30,71 @@ class Catalogues(unittest.TestCase):
         self.assertIn('## Films', outputs['llms-full.txt'])
         self.assertIn('](https://a-samadi.com/llms-full.txt)', primary)
 
+    def test_business_reading_path_keeps_sources_scope_and_directory(self):
+        pages = dict(catalog.entries())
+        for output in catalog.build().values():
+            intro, section = output.split('## Business AI in practice\n')
+            section = section.split('\n## ', 1)[0]
+            self.assertIn('Ahmadreza Samadi', intro)
+            self.assertNotIn('## Page and Markdown directory', intro)
+            self.assertEqual([catalog.BASE + path for path in catalog.BUSINESS_PATHS],
+                             re.findall(r'^- \[.*?\]\(([^)]+)\)', section, re.M))
+            for claim in ('48 fictional document conflicts', 'short English records',
+                          'AI scoring only. No human review.', 'same provider',
+                          'The starting figures are invented.', '0.625 per accepted result',
+                          'Among non-users who had considered AI', '12 countries'):
+                self.assertIn(claim, section)
+            for path in catalog.BUSINESS_PATHS:
+                url = catalog.BASE + path
+                self.assertEqual(output.count('](' + url + ')'), 1)
+                self.assertIn(catalog.meta(pages[url], 'description'), section)
+            # Preserve every HTML and Markdown destination in every language.
+            urls = set(re.findall(r'\]\((https://a-samadi\.com/[^)]*)\)', output))
+            self.assertFalse(set(pages) - urls)
+            self.assertFalse({catalog.BASE + catalog.mirror_path(path)
+                              for path in catalog.PAGES} - urls)
+
+    def test_missing_qualification_or_download_stops_the_builder(self):
+        url = catalog.BASE + 'studies/ai-document-conflicts/'
+        src = catalog.page_for(url).read_text()
+        for phrase in ('No human review.', 'breakdown.csv', 'rebuild.zip'):
+            with self.subTest(phrase=phrase), self.assertRaises(ValueError):
+                catalog.source_details(url, src.replace(phrase, ''))
+        invisible = src.replace('No human review.', '').replace(
+            '</main>', '<p hidden>No human review.</p></main>')
+        with self.assertRaises(ValueError):
+            catalog.source_details(url, invisible)
+
+    def test_companion_uses_video_source_instead_of_first_link(self):
+        pages = dict(catalog.entries())
+        films = catalog.film_destinations(pages)
+        for slug, expected in (('agent-workflow-shared-bottlenecks', True),
+                               ('structured-output-source-checks', True),
+                               ('ai-research-examination-understanding', True),
+                               ('ai-cost-per-verified-result', False)):
+            source = pages[catalog.BASE + 'writing/' + slug + '.html']
+            destination = catalog.BASE + 'watch/' + slug + '.html' if expected else None
+            other = '<a href="/watch/ai-agents-shared-notebook.html">Related film</a>'
+            self.assertEqual(catalog.companion_film(other + source, films), destination)
+        # Two watch URLs must never silently compete for one media file.
+        url = catalog.BASE + 'watch/agent-workflow-shared-bottlenecks.html'
+        second = catalog.BASE + 'watch/duplicate.html'
+        with self.assertRaisesRegex(ValueError, 'Ambiguous watch page'):
+            catalog.film_destinations({url: pages[url], second: pages[url].replace(url, second)})
+
+    def test_article_companions_agree_with_the_published_feed(self):
+        import xml.etree.ElementTree as ET
+        feed = ET.parse(catalog.ROOT / 'writing/feed.xml')
+        pages = dict(catalog.entries())
+        films = catalog.film_destinations(pages)
+        for item in feed.findall('./channel/item'):
+            url = item.findtext('link')
+            if url.startswith(catalog.BASE + 'writing/'):
+                urls = [a.get('href') for a in item.findall('{http://www.w3.org/2005/Atom}link')
+                        if a.get('rel') == 'related']
+                value = catalog.companion_film(pages[url], films)
+                self.assertEqual([value] if value else [], urls, url)
+
     def test_source_qualifications_are_not_silently_truncated(self):
         for value in ('Only nine short words cannot describe this safely yet', 'word ' * 31):
             with self.assertRaises(ValueError):
