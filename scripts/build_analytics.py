@@ -54,6 +54,7 @@ PRIVATE_COMPARISONS = {
     )
 }
 
+PRIVATE_COMPARISONS["tools/review-ai-answers/index.html"] = (ROOT / "tools/review-ai-answers/review.js").resolve()
 
 def public_pages():
     pages = {}

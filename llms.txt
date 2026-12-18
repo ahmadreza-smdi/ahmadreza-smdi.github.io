@@ -19,6 +19,8 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
   [Counts by model, difficulty and situation · CSV](https://a-samadi.com/studies/ai-document-conflicts/breakdown.csv) · [Public replies and two counters · ZIP](https://a-samadi.com/studies/ai-document-conflicts/rebuild.zip)
 - [Test your AI with 10 business document examples](https://a-samadi.com/tools/ai-document-test/): Try ten fictional document packs in your own AI. Check missed conflicts and false alarms in your browser. Free, with text and PDF files and no sign-up.
   The published results cover only English cases.
+- [Check AI answers against records](https://a-samadi.com/tools/review-ai-answers/): Judge three business replies, then check why seven shared judgments changed in Ahmadreza Samadi’s study of conflicting documents. Try it without signing up.
+  In my document study, two AI judges gave the same initial label to 709 of 720 public replies. A later consistency check changed seven of those shared judgments. The later check happened after the totals were visible. The judges and assistants came from one provider. No human independently validated the labels. These changes cannot establish a general error rate.
 - [ChatGPT prompt to compare two documents for differences](https://a-samadi.com/writing/compare-two-documents/): A ChatGPT prompt to compare two documents, a worked invoice example and a check for differences the answer may miss before you approve a payment.
 - [What can a connected AI app read or change?](https://a-samadi.com/writing/connected-ai-apps.html): Finding a calendar entry and creating one need different permissions. Check the account, available actions and approval steps in ChatGPT or Gemini.
 - [AI agent permissions for a small business](https://a-samadi.com/writing/ai-agent-safety-boundaries.html): Choose what an AI agent can read, draft or change. Test a customer refund, a modified amount and a revoked permission before granting access.
@@ -321,6 +323,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Dubai purchase-cost calculator:what cash does the purchase require? · Markdown](https://a-samadi.com/tools/dubai-purchase-cost.md)
 * [Dubai rental yield:what remains after costs? · Markdown](https://a-samadi.com/tools/dubai-rental-yield.md)
 * [Rent is income.Cash flow is what remains. · Markdown](https://a-samadi.com/tools/rental-cash-flow.md)
+* [Can you spot a bad AI answer? · Markdown](https://a-samadi.com/tools/review-ai-answers/index.md)
 * [Valuation range checker:how far apart are the estimates? · Markdown](https://a-samadi.com/tools/valuation-range.md)
 * [AI in real estate · Markdown](https://a-samadi.com/topics/ai-real-estate.md)
 * [AI and business systems · Markdown](https://a-samadi.com/topics/business-systems-dubai.md)
