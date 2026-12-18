@@ -32,6 +32,8 @@ dates: [{"entity": "https://a-samadi.com/ar/writing/ai-agent-permissions-ability
 
 [هل تستشهد إجابتان عن صلاحيات الوكيل بالروابط نفسها؟](https://a-samadi.com/ar/studies/ai-citation-stability/)
 
+[قبل شراء النظام، كيف تختبر متى يتوقّف المساعد وتحسب تكلفة المراجعة؟](https://a-samadi.com/ar/studies/business-ai/)
+
 ## المصادر
 
 - [Anthropic: How we contain Claude across products](https://www.anthropic.com/engineering/how-we-contain-claude) (25 May 2026; opened 28 October 2026)

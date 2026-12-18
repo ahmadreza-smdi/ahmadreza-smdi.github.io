@@ -99,6 +99,9 @@ SOURCE_NOTES = {
     'studies/business-ai/': (
         'In this fictional comparison, halving the price saves $10 on 100 attempts. With 80 accepted results either way, 20 extra minutes of review at $30 an hour use up the saving.',
         'Holding the quality rule fixed, every four fewer accepted results cut the available review time by five minutes in this example.',
+        'I compared two rules on eight fictional jobs. Both follow any applicable instruction in the last three messages. When it is missing, one asks for it and the other guesses from a coworker’s remark.',
+        'Guessing matched five final decisions and asking matched three. Only two replies under the guessing rule were justified by the messages shown. Asking earned all eight points on that measure. One guess missed an instruction to stop. These were scripted replies. No AI model was tested in this example.',
+        'Before the demonstration, write down which message authorizes each action and when to pause. Ask both suppliers to keep the exact input and the reply. Check missed stops separately before you compare the price per accepted result.',
     ),
     'studies/ai-citation-stability/': (
         'Counting only website hosts made five of the 24 pairs look more similar. Two became full matches. Three went from no overlap to partial overlap.',

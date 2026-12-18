@@ -259,7 +259,25 @@ def check_study(root, receipt_path):
     expected = {('' if code == 'en' else code + '/') + 'studies/' + slug + '/index.html'
                 for code in languages}
     head = git(root, 'rev-parse', 'HEAD').decode('ascii')
-    if head != receipt.get('baseHead') or git(root, 'ls-tree', '-r', head, '--', *expected):
+    if head != receipt.get('baseHead'):
+        raise ValueError('Check the base revision and the new study pages')
+    if 'translationBase' in receipt:
+        # A new Arabic edition may accompany updates of both existing editions.
+        # Bind all three pages to this diff and pin the original pair separately.
+        arabic = 'ar/studies/' + slug + '/index.html'
+        pair = expected - {arabic}
+        if (languages != ['en', 'fa', 'ar']
+                or set(git(root, 'ls-tree', '-r', '--name-only', head, '--', *expected)
+                       .decode().splitlines()) != pair
+                or set(git(root, 'diff', '--cached', '--name-only', head, '--', *expected)
+                       .decode().splitlines()) != expected):
+            raise ValueError('Expected two updated editions and one new Arabic translation')
+        original = {p: hashlib.sha256(subprocess.check_output(
+            ['git', '--no-replace-objects', 'show', head + ':' + p], cwd=root)).hexdigest()
+                    for p in pair}
+        if receipt['translationBase'] != original:
+            raise ValueError('Check the two original editions before adding a translation')
+    elif git(root, 'ls-tree', '-r', head, '--', *expected):
         raise ValueError('Check the base revision and the new study pages')
     pages = receipt.get('ownedHashes')
     if not isinstance(pages, dict) or set(pages) != expected:

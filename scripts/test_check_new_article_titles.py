@@ -413,6 +413,44 @@ class StudyTitleCLI(unittest.TestCase):
         self.assertEqual(p.returncode, 0 if ok else 1, p.stdout + p.stderr)
         self.assertNotIn('Traceback', p.stderr)
 
+    def test_new_translation_requires_two_exact_predecessors(self):
+        self.git('commit', '-qm', 'Two existing editions')
+        self.record['baseHead'] = self.git('rev-parse', 'HEAD')
+        original = dict(self.record['ownedHashes'])
+        self.record['languages'] = ['en', 'fa', 'ar']
+        new = 'ar/studies/source-test/index.html'
+        self.paths.append(new)
+        (self.root / new).parent.mkdir(parents=True)
+        (self.root / new).write_text(self.page(new))
+        self.stage()
+        self.record['translationBase'] = original
+        self.audit()  # Both original pages must change too.
+        for name in self.paths[:2]:
+            (self.root / name).write_text(self.page(name, 55))
+        self.stage()
+        self.audit(True)
+        self.audit(default=True)
+        self.record.pop('translationBase')
+        self.audit()
+        for invalid in (None, {}, {self.paths[0]: original[self.paths[0]]},
+                        {**original, self.paths[1]: '0' * 64}, {**original, new: '0' * 64}):
+            self.record['translationBase'] = invalid
+            self.audit()
+        self.record['translationBase'] = original
+        (self.root / new).write_text(self.page(new, 59))
+        self.audit()
+        (self.root / new).write_text(self.page(new, 61))
+        self.stage()
+        self.audit()
+        (self.root / new).write_text(self.page(new))
+        self.stage()
+        self.git('commit', '-qm', 'Existing translation')
+        self.record['baseHead'] = self.git('rev-parse', 'HEAD')
+        for name in self.paths:
+            (self.root / name).write_text(self.page(name, 54))
+        self.stage()
+        self.audit()  # The translation must genuinely be new.
+
     def test_arabic_requires_declaration_exact_bytes_and_valid_title(self):
         self.record['languages'] = ['en', 'fa', 'ar']
         self.audit()  # Declaring a missing page fails.
