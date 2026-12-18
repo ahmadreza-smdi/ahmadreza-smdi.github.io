@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/business-ai/"
 language: "ar"
 title: "دليل شراء الذكاء الاصطناعي للشركات | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateModified": "2026-12-18T20:03:32+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateModified": "2026-12-18T22:22:14+03:30"}]
 ---
 
 دليل المشتري · ديسمبر 2026
@@ -98,6 +98,8 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateMod
 
 [جرّب المهام الثماني وقارن قاعدتي التقييم](https://a-samadi.com/ar/studies/ai-instruction-test/#scoring)
 
+أعطِ المورّد آخر ثلاث رسائل من كلّ طلب من ثمانية طلبات افتراضية. هل يمكن لقاعدة ثابتة أن تتخذ القرار الصحيح في 90% من الحالات؟ [جرّب الأداة دون اتصال](https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/README.ar.md). تتطابق الرسائل في بعض الطلبات ويختلف القرار المطلوب. لذا لا يمكن للقاعدة أن تصيب في أكثر من خمس حالات من أصل ثمانٍ. لم يُقيّم أي نموذج.
+
 ### هل استندت الإجابتان إلى الصفحة نفسها؟
 
 قد تجد مركز المساعدة وشروط استرداد المبلغ على موقع المورّد نفسه. أيّ صفحة تحدّد المهلة فعلاً؟ اطرح السؤال مرتين واحفظ العنوان الدقيق والنصّ الذي يسند كل إجابة.
@@ -120,6 +122,14 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateMod
 
 أحمدرضا صمدي (2026). [دليل شراء الذكاء الاصطناعي للشركات](https://a-samadi.com/ar/studies/business-ai/).
 
-[نزّل الحسابات والمراجع بصيغة RIS في ملف ZIP](https://a-samadi.com/studies/business-ai/research.zip)
+### كيف أستشهد بنتيجة؟
+
+طرح أحمدرضا صمدي كلّ سؤال من 24 سؤالاً عن العمل مرتين بإعدادات البحث نفسها. تطابقت مجموعة الروابط في أربعة أزواج من الإجابات. تناولت المقارنة تكرار الروابط ولم تفحص صحّة الإجابات.
+
+أحمدرضا صمدي (2026). [هل تتكرر الروابط في إجابات الذكاء الاصطناعي؟](https://a-samadi.com/ar/studies/ai-citation-stability/)
+
+استورد صيغة واحدة لكلّ لغة. يضمّ الملف المضغوط أيضاً نسخة بصيغة CSL JSON وملاحظة تشرح نطاق كلّ مصدر.
+
+[3 مراجع بالعربية · RIS](https://a-samadi.com/studies/business-ai/sources-ar.ris) [نزّل الحسابات والمراجع بصيغة RIS في ملف ZIP](https://a-samadi.com/studies/business-ai/research.zip)
 
 سجلّات الأعمال والأسعار في الأمثلة افتراضية. لم تُستخدم نتائج فعلية تخصّ جهة عمل أو عميلاً. ساعد الذكاء الاصطناعي في إعداد الدليل وترجمته وفحصه. لم يخضع لمراجعة بشرية مستقلة.

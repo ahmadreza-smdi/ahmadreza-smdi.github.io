@@ -10,14 +10,14 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 - [Biography](https://a-samadi.com/about.html): Ahmadreza Samadi, also known as Ahmad Samadi, builds AI products at Appraiva and runs Royal Abraj Group in Dubai. Read his biography and work history.
 - [Ahmadreza Samadi press kit, biography and founder roles](https://a-samadi.com/press.html): Find Ahmadreza Samadi’s short and long biographies, portrait and official profiles. Check his Dubai base and his roles at Appraiva and Royal Abraj Group.
 - [Where AI belongs in a business](https://a-samadi.com/ideas.html): Three questions to ask before using AI in a business. Which decision will it improve, who will check the result, and what does each accepted result cost?
-- [Now](https://a-samadi.com/now.html): Ahmadreza Samadi’s work at Appraiva and Royal Abraj Group, with the public tools and writing he uses to explain AI decisions in business.
+- [How I test AI for business decisions](https://a-samadi.com/now.html): Ahmadreza Samadi on building AI at Appraiva, leading digital strategy at Royal Abraj Group and testing whether an assistant saw the instruction it followed.
 - [Writing topics](https://a-samadi.com/speaking.html): Read Ahmadreza Samadi’s published work on deciding when to use AI, matching property images to records and running business systems in Dubai.
 
 ## Business AI in practice
 
 - [Business AI research and tools](https://a-samadi.com/studies/business-ai/): Ahmadreza Samadi’s guide to testing business AI. Compare review costs, check conflicting documents and interpret European adoption figures.
   In this fictional comparison, halving the price saves $10 on 100 attempts. With 80 accepted results either way, 20 extra minutes of review at $30 an hour use up the saving. Holding the quality rule fixed, every four fewer accepted results cut the available review time by five minutes in this example. I compared two rules on eight fictional jobs. Both follow any applicable instruction in the last three messages. When it is missing, one asks for it and the other guesses from a coworker’s remark. Guessing matched five final decisions and asking matched three. Only two replies under the guessing rule were justified by the messages shown. Asking earned all eight points on that measure. One guess missed an instruction to stop. These were scripted replies. No AI model was tested in this example. Before the demonstration, write down which message authorizes each action and when to pause. Ask both suppliers to keep the exact input and the reply. Check missed stops separately before you compare the price per accepted result.
-  [All 100 scenarios · CSV](https://a-samadi.com/studies/business-ai/review-limits.csv) · [Download the calculation and RIS references · ZIP](https://a-samadi.com/studies/business-ai/research.zip)
+  [All 100 scenarios · CSV](https://a-samadi.com/studies/business-ai/review-limits.csv) · [Download the calculation and RIS references · ZIP](https://a-samadi.com/studies/business-ai/research.zip) · [8 English references · RIS](https://a-samadi.com/studies/business-ai/sources-en.ris)
 - [Do AI answers cite the same links twice?](https://a-samadi.com/studies/ai-citation-stability/): Ahmadreza Samadi compared 48 AI answers to 24 business questions. Four pairs cited identical sets of links. See the data and compare two answers offline.
   Counting only website hosts made five of the 24 pairs look more similar. Two became full matches. Three went from no overlap to partial overlap. Each of 24 business questions was asked twice. Four pairs of answers cited exactly the same set of links. Thirteen shared some links and seven shared none.
   [All 24 pairs · CSV](https://a-samadi.com/studies/ai-citation-stability/citations.csv) · [Study and offline tool · ZIP](https://a-samadi.com/studies/ai-citation-stability/study.zip) · [Print the brief in English, Persian or Arabic · PDF](https://a-samadi.com/studies/ai-citation-stability/brief.pdf)
@@ -221,7 +221,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [About Ahmadreza Samadi · Markdown](https://a-samadi.com/about.md)
 * [About Ahmadreza Samadi (Arabic)](https://a-samadi.com/ar/about.html) · [Markdown](https://a-samadi.com/ar/about.md)
 * [Ahmadreza Samadi (Arabic)](https://a-samadi.com/ar/) · [Markdown](https://a-samadi.com/ar/index.md)
-* [Now (Arabic)](https://a-samadi.com/ar/now.html) · [Markdown](https://a-samadi.com/ar/now.md)
+* [What I’m working on (Arabic)](https://a-samadi.com/ar/now.html) · [Markdown](https://a-samadi.com/ar/now.md)
 * [Press & media kit (Arabic)](https://a-samadi.com/ar/press.html) · [Markdown](https://a-samadi.com/ar/press.md)
 * [Writing topics (Arabic)](https://a-samadi.com/ar/speaking.html) · [Markdown](https://a-samadi.com/ar/speaking.md)
 * [Do AI answers cite the same links twice? (Arabic)](https://a-samadi.com/ar/studies/ai-citation-stability/) · [Markdown](https://a-samadi.com/ar/studies/ai-citation-stability/index.md)
@@ -323,7 +323,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [A simulated world is still a test environment. · Markdown](https://a-samadi.com/carousels/tech-trend-world-models-real-tests.md)
 * [About Ahmadreza Samadi (Persian)](https://a-samadi.com/fa/about.html) · [Markdown](https://a-samadi.com/fa/about.md)
 * [Ahmadreza Samadi (Persian)](https://a-samadi.com/fa/) · [Markdown](https://a-samadi.com/fa/index.md)
-* [Now (Persian)](https://a-samadi.com/fa/now.html) · [Markdown](https://a-samadi.com/fa/now.md)
+* [What I’m working on (Persian)](https://a-samadi.com/fa/now.html) · [Markdown](https://a-samadi.com/fa/now.md)
 * [Press & media kit (Persian)](https://a-samadi.com/fa/press.html) · [Markdown](https://a-samadi.com/fa/press.md)
 * [Writing topics (Persian)](https://a-samadi.com/fa/speaking.html) · [Markdown](https://a-samadi.com/fa/speaking.md)
 * [Are small firms catching up on AI in Europe? (Persian)](https://a-samadi.com/fa/studies/ai-adoption-gap/) · [Markdown](https://a-samadi.com/fa/studies/ai-adoption-gap/index.md)
@@ -425,7 +425,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Why is Wi-Fi slow even with full bars? (Persian)](https://a-samadi.com/fa/writing/why-wifi-is-slow-with-full-bars.html) · [Markdown](https://a-samadi.com/fa/writing/why-wifi-is-slow-with-full-bars.md)
 * [Where AI belongs in a business · Markdown](https://a-samadi.com/ideas.md)
 * [Ahmadreza Samadi · Markdown](https://a-samadi.com/index.md)
-* [Now · Markdown](https://a-samadi.com/now.md)
+* [What I’m working on · Markdown](https://a-samadi.com/now.md)
 * [Press & media kit · Markdown](https://a-samadi.com/press.md)
 * [Writing topics · Markdown](https://a-samadi.com/speaking.md)
 * [Are small firms catching up on AI in Europe? · Markdown](https://a-samadi.com/studies/ai-adoption-gap/index.md)
@@ -1583,6 +1583,14 @@ ACS 2024
 Cite Ahmadreza Samadi, the study title, release or edition, source-data year and exact study URL. Keep geography, assumptions and limitations with any quoted figure. These two study counts cover different populations and are not directly comparable.
 
 Signature ideas · Property Decision Data
+
+### How to cite a business AI finding
+
+In Ahmadreza Samadi’s comparison, four of 24 pairs of answers cited exactly the same set of links. Each business question ran twice in one search setup. The comparison did not assess accuracy.
+
+Ahmadreza Samadi (2026). Do AI answers cite the same links twice?
+
+How to cite the cost example · 8 English references · RIS
 
 ## Facts for introductions
 
@@ -2803,6 +2811,8 @@ Before the demonstration, write down which message authorizes each action and wh
 
 Try the eight jobs and compare the scoring rules
 
+Give a supplier the last three messages from each of eight fictional jobs. Can a fixed rule get 90% right? Try the offline checker. The same messages call for different decisions. At most five of the eight decisions can match. No model was scored.
+
 ### Did both answers cite the same page?
 
 A link to a supplier’s help centre and a link to its refund terms can share a website. Which page actually states the deadline? Ask twice, then save the exact address and the passage supporting each answer.
@@ -2825,7 +2835,15 @@ Cite this guide for the cost example and the individual studies for their result
 
 Ahmadreza Samadi (2026). Business AI research and tools.
 
-Download the calculation and RIS references · ZIP
+### How do I cite a finding?
+
+Ahmadreza Samadi asked 24 business questions twice in one search setup. For four of the 24 questions, both answers cited exactly the same set of links. The comparison did not assess accuracy.
+
+Ahmadreza Samadi (2026). Do AI answers cite the same links twice?
+
+Import one format per language. The ZIP also includes CSL JSON and a note on what each source covers.
+
+8 English references · RIS Download the calculation and RIS references · ZIP
 
 These examples use invented business records and prices. No employer or customer results were used. AI assisted with the guide, translation and checking. There was no independent human review.
 

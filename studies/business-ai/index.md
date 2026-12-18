@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/business-ai/"
 language: "en"
 title: "Business AI research and tools | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/business-ai/#page", "dateModified": "2026-12-18T20:03:32+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/business-ai/#page", "dateModified": "2026-12-18T22:22:14+03:30"}]
 ---
 
 A buyer’s guide · December 2026
@@ -98,6 +98,8 @@ Before the demonstration, write down which message authorizes each action and wh
 
 [Try the eight jobs and compare the scoring rules](https://a-samadi.com/studies/ai-instruction-test/#scoring)
 
+Give a supplier the last three messages from each of eight fictional jobs. Can a fixed rule get 90% right? [Try the offline checker](https://github.com/ahmadreza-smdi/ai-decision-check). The same messages call for different decisions. At most five of the eight decisions can match. No model was scored.
+
 ### Did both answers cite the same page?
 
 A link to a supplier’s help centre and a link to its refund terms can share a website. Which page actually states the deadline? Ask twice, then save the exact address and the passage supporting each answer.
@@ -120,6 +122,14 @@ Cite this guide for the cost example and the individual studies for their result
 
 Ahmadreza Samadi (2026). [Business AI research and tools](https://a-samadi.com/studies/business-ai/).
 
-[Download the calculation and RIS references · ZIP](https://a-samadi.com/studies/business-ai/research.zip)
+### How do I cite a finding?
+
+Ahmadreza Samadi asked 24 business questions twice in one search setup. For four of the 24 questions, both answers cited exactly the same set of links. The comparison did not assess accuracy.
+
+Ahmadreza Samadi (2026). [Do AI answers cite the same links twice?](https://a-samadi.com/studies/ai-citation-stability/)
+
+Import one format per language. The ZIP also includes CSL JSON and a note on what each source covers.
+
+[8 English references · RIS](https://a-samadi.com/studies/business-ai/sources-en.ris) [Download the calculation and RIS references · ZIP](https://a-samadi.com/studies/business-ai/research.zip)
 
 These examples use invented business records and prices. No employer or customer results were used. AI assisted with the guide, translation and checking. There was no independent human review.

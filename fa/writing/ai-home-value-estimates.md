@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/writing/ai-home-value-estimates.html"
 language: "fa"
 title: "چطور برآورد هوش مصنوعی از قیمت خانه را با معاملات بسنجیم؟"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/writing/ai-home-value-estimates.html#article", "datePublished": "2026-10-03", "dateModified": "2026-12-15T02:39:58+03:30"}, {"entity": "https://a-samadi.com/fa/writing/ai-home-value-estimates.html", "dateModified": "2026-12-15T02:39:58+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/writing/ai-home-value-estimates.html#article", "datePublished": "2026-10-03", "dateModified": "2026-12-18T22:41:30+03:30"}, {"entity": "https://a-samadi.com/fa/writing/ai-home-value-estimates.html", "dateModified": "2026-12-18T22:41:30+03:30"}]
 ---
 
 تحلیل · هوش مصنوعی در املاک
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/fa/writing/ai-home-value-estimates.html
 
 مدل خودکار با استفاده از اطلاعاتی که دربارهٔ خانه و بازار دارد، قیمت ملک را تخمین می‌زند. زیلو عدد Zestimate را یک برآورد می‌داند. برای سنجش آن، اطلاعات ثبت‌شدهٔ خانه را بررسی کنید و ببینید معاملات مورد مقایسه از چه نظر به همان ملک شبیه‌اند. [[منبع ۱]](https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/) [[منبع ۲]](https://www.zillow.com/zestimate/)
 
-نوشتهٔ [احمدرضا صمدی](https://a-samadi.com/fa/about.html) · ۳ اکتبر ۲۰۲۶ · [نسخهٔ انگلیسی](https://a-samadi.com/writing/ai-home-value-estimates.html) · به‌روزرسانی: ۱۵ دسامبر ۲۰۲۶
+نوشتهٔ [احمدرضا صمدی](https://a-samadi.com/fa/about.html) · ۳ اکتبر ۲۰۲۶ · [نسخهٔ انگلیسی](https://a-samadi.com/writing/ai-home-value-estimates.html) · به‌روزرسانی: ۱۸ دسامبر ۲۰۲۶
 
 ## نکات کلیدی
 
@@ -35,6 +35,14 @@ dates: [{"entity": "https://a-samadi.com/fa/writing/ai-home-value-estimates.html
 تغییر وضعیت فیزیکی و خلأهای سوابق ممکن است در برآورد دیده نشوند.
 
 دو خانه فرضی را در نظر بگیرید که مساحت و تعداد اتاق یکسانی در پرونده دارند. آشپزخانه یکی تازه بازسازی شده، اما سقف دیگری به تعمیر اساسی نیاز دارد. اگر این وضعیت‌ها در داده‌های موجود ثبت نشده باشند، مشخصات مشترک خانه‌ها همه واقعیت را نشان نمی‌دهد. معاملات نامناسب برای مقایسه نیز می‌توانند خطا را بیشتر کنند. پس پیش از تکیه بر برآورد، باید واقعیت‌های ملک و نمونه‌های مقایسه‌ای را بررسی کرد.
+
+### آیا عکس سقف متعلق به همین خانه است؟
+
+فرض کنید در پروندهٔ خانهٔ ۱۴ عکسی از سقف آسیب‌دیده می‌بینید. شمارهٔ ۱۴ روی عکس هم هست، اما کسی هنوز بررسی نکرده که عکس کجا گرفته شده است. من تا روشن شدن منشأ عکس، خرابی سقف را به این خانه نسبت نمی‌دهم.
+
+در این تمرین فرضی فقط وقتی عکس را به پرونده وصل کنید که منشأ آن تأیید شده باشد و شماره‌ها یکی باشند. در دو ردیف از سه ردیف، هر دو شماره ۱۴ هستند ولی تصمیم درست فرق می‌کند. با دیدن شماره‌ها به‌تنهایی، یک قاعدهٔ ثابت حداکثر دو تصمیم را درست تشخیص می‌دهد.
+
+[سه ردیف تمرین را بگیرید](https://a-samadi.com/fa/writing/photo-evidence.txt) و [ابزار آفلاین من](https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/README.fa.md) را اجرا کنید. فایل را در بخش «با داده‌های خودتان بیازمایید» باز کنید. با افزودن وضعیت تأیید، هر سه حالت از هم قابل تشخیص می‌شوند. این تمرین دقت هیچ مدلی را نمی‌سنجد.
 
 یک عدد واحد، عدم‌قطعیت را هم پنهان می‌کند. Zillow در کنار Zestimate بازه‌ای از قیمت فروش احتمالی ارائه می‌کند و می‌گوید قیمت نهایی ممکن است با مذاکره و تغییر بازار فرق کند. خود Zillow نیز تأکید می‌کند که Zestimate ارزیابی رسمی ملک نیست. بازه و شواهد پشت عدد، بخشی از پاسخ‌اند.
 

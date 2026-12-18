@@ -4,12 +4,12 @@
   "pages": [
     {
       "id": "now",
-      "updated_at": "2026-11-08T02:34:03+03:30",
+      "updated_at": "2026-12-18T22:41:30+03:30",
       "locales": {
         "en": {
-          "title": "Now | Ahmadreza Samadi",
-          "description": "Ahmadreza Samadi’s work at Appraiva and Royal Abraj Group, with the public tools and writing he uses to explain AI decisions in business.",
-          "heading": "Now",
+          "title": "How I test AI for business decisions | Ahmadreza Samadi",
+          "description": "Ahmadreza Samadi on building AI at Appraiva, leading digital strategy at Royal Abraj Group and testing whether an assistant saw the instruction it followed.",
+          "heading": "What I’m working on",
           "lead": "I build AI products around real business problems.",
           "sections": [
             {
@@ -40,9 +40,11 @@
             },
             {
               "id": "focus",
-              "heading": "Focus: where AI earns its place in a business",
+              "heading": "Did the AI see the instruction?",
               "paragraphs": [
-                "The examples come from building AI at Appraiva and from running Royal Abraj Group."
+                "A print shop has blue paper in stock. The coordinator approved blue for job 14. If an AI assistant sees the stock message but misses the approval, should it get credit for choosing blue?",
+                "I’d ask for the message authorizing that choice. Then I’d show the assistant a second version in which the coordinator changed job 14 to red. The last three messages are identical. With just those messages, the assistant has to ask.",
+                "In my test of eight fictional jobs, a rule that guessed matched five final decisions. Three of those five matches relied on a clue from a coworker who had no authority to decide. I’d score the decision and its evidence separately. These were scripted replies prepared with AI assistance. No AI model was scored."
               ],
               "links": [
                 {
@@ -53,7 +55,11 @@
                   "path": "tools/before-you-build-ai.html",
                   "label": "Before You Build the AI"
                 }
-              ]
+              ],
+              "study": {
+                "path": "studies/ai-instruction-test/",
+                "label": "Check the eight jobs"
+              }
             },
             {
               "id": "public-tools-data",
@@ -108,6 +114,10 @@
             {
               "path": "speaking.html",
               "label": "Writing topics"
+            },
+            {
+              "path": "studies/business-ai/",
+              "label": "Test a supplier"
             }
           ]
         },
@@ -218,8 +228,8 @@
           ]
         },
         "ar": {
-          "title": "ما أعمل عليه الآن | أحمدرضا صمدي",
-          "description": "ما يعمل عليه أحمدرضا صمدي: بناء الذكاء الاصطناعي في Appraiva، وإدارة مجموعة رويال أبراج، ومقال عن مكان الذكاء الاصطناعي الصحيح في الأعمال.",
+          "title": "كيف أختبر الذكاء الاصطناعي في قرارات العمل | أحمدرضا صمدي",
+          "description": "يشرح أحمدرضا صمدي كيف يختبر مساعد الذكاء الاصطناعي قبل الاعتماد عليه في العمل. هل اطّلع المساعد على التعليمات أم صادف أنّ تخمينه كان صحيحاً؟",
           "heading": "ما أعمل عليه الآن",
           "lead": "أبني منتجات الذكاء الاصطناعي انطلاقاً من مشكلات الأعمال الفعلية.",
           "sections": [
@@ -251,9 +261,11 @@
             },
             {
               "id": "focus",
-              "heading": "التركيز: أين يستحق الذكاء الاصطناعي مكانه في الأعمال",
+              "heading": "هل وصلت التعليمات إلى المساعد؟",
               "paragraphs": [
-                "تأتي الأمثلة من بناء الذكاء الاصطناعي في Appraiva ومن إدارة مجموعة رويال أبراج."
+                "لدى المطبعة ورق أزرق، واعتمد المنسّق اللون الأزرق للطلب ١٤. إذا رأى المساعد رسالة المخزون وغابت عنه الموافقة، فهل تمنحه نقطة لاختياره اللون الأزرق؟",
+                "أطلب منه أن يحدّد الرسالة التي اعتمد فيها المنسّق اللون. ثم أعرض عليه نسخة ثانية غيّر فيها المنسّق لون الطلب ١٤ إلى الأحمر. آخر ثلاث رسائل متطابقة في النسختين. إذا لم يرَ سواها فعليه أن يطلب توضيحاً.",
+                "في اختباري لثماني مهام افتراضية، طابقت قاعدة التخمين خمسة قرارات نهائية. في ثلاث من هذه الحالات الخمس، استند التخمين إلى كلام زميل لا يملك صلاحية القرار. لذلك أقيّم القرار والدليل عليه كلّاً على حدة. أعددتُ الإجابات مسبقاً بمساعدة الذكاء الاصطناعي، ولم أقيّم أيّ نموذج."
               ],
               "links": [
                 {
@@ -264,7 +276,11 @@
                   "path": "tools/before-you-build-ai.html",
                   "label": "قبل أن تبني الذكاء الاصطناعي"
                 }
-              ]
+              ],
+              "study": {
+                "path": "studies/ai-instruction-test/",
+                "label": "راجع المهام الثماني"
+              }
             },
             {
               "id": "public-tools-data",
@@ -319,6 +335,10 @@
             {
               "path": "speaking.html",
               "label": "موضوعات الكتابة"
+            },
+            {
+              "path": "studies/business-ai/",
+              "label": "اختبر المورّد"
             }
           ]
         }

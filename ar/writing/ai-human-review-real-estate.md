@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/writing/ai-human-review-real-estate.html"
 language: "ar"
 title: "الذكاء الاصطناعي في قرارات العقار: متى يتوقف؟"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/writing/ai-human-review-real-estate.html#article", "datePublished": "2026-10-03", "dateModified": "2026-12-15T02:39:58+03:30"}, {"entity": "https://a-samadi.com/ar/writing/ai-human-review-real-estate.html", "dateModified": "2026-12-15T02:39:58+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/writing/ai-human-review-real-estate.html#article", "datePublished": "2026-10-03", "dateModified": "2026-12-18T22:41:30+03:30"}, {"entity": "https://a-samadi.com/ar/writing/ai-human-review-real-estate.html", "dateModified": "2026-12-18T22:41:30+03:30"}]
 ---
 
 تقنيات العقارات · مراجعة بشرية
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/ar/writing/ai-human-review-real-estate.
 
 يرى أحمدرضا صمدي أن الذكاء الاصطناعي يستطيع تنظيم معلومات العقار وإعداد مسودة. قبل النشر أو اتخاذ إجراء، يتحقق المختص من الادعاء بالرجوع إلى المصدر ويوضح للعميل ما بقي غير مؤكد. يحتاج المراجع إلى المصدر وصلاحية إيقاف العملية وطريقة لتسجيل التصحيح. [[المصدر 1]](https://www.nist.gov/itl/ai-risk-management-framework) [[المصدر 2]](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf)
 
-بقلم [أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · ٣ أكتوبر ٢٠٢٦ · حُدّث في ١٥ ديسمبر ٢٠٢٦ · [النسخة الإنجليزية](https://a-samadi.com/writing/ai-human-review-real-estate.html)
+بقلم [أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · ٣ أكتوبر ٢٠٢٦ · حُدّث في ١٨ ديسمبر ٢٠٢٦ · [النسخة الإنجليزية](https://a-samadi.com/writing/ai-human-review-real-estate.html)
 
 ## النقاط الأساسية
 
@@ -57,6 +57,14 @@ dates: [{"entity": "https://a-samadi.com/ar/writing/ai-human-review-real-estate.
 يمكن للمساعد تنظيم بيانات العقار وتلخيص المستندات وصياغة مسودة إعلان أو رسالة متابعة. هذه بداية مفيدة، لكن سلاسة النص لا تثبت صحة تفاصيله. تبقى المستندات الأصلية وسجلات العقار والسياق المحلي أساس التحقق.
 
 لنفترض أن السجل الأصلي يذكر غرفتي نوم، بينما تذكر المسودة المولّدة ثلاثاً. قد تبدو الجملة واثقة، لكنها خاطئة. يجب أن يقارن شخص الادعاء بالمصدر قبل وصوله إلى المشتري. وينطبق ذلك على المساحة والمزايا والتوافر وغيرها من التفاصيل المؤثرة.
+
+### هل الصورة لهذا العقار فعلاً؟
+
+لنفترض أنّ صورة السقف تحمل رقم العقار ١٤ وأنّ الإعلان يخصّ العقار ١٤ أيضاً. لم يتحقّق أحد بعد من مكان التقاط الصورة. أُحيلها إلى المراجع قبل إرفاقها بالإعلان، حتى لو قرأ المساعد الرقم بدقّة.
+
+في هذا التمرين الافتراضي لا تُرفق الصورة إلا إذا تطابق الرقمان وتحقّقت من مصدرها. في حالتين من أصل ثلاث، يحمل كلّ من الإعلان والصورة الرقم ١٤ ويختلف القرار المطلوب. باستخدام الرقمين وحدهما لا يمكن لقاعدة ثابتة أن تصيب في أكثر من حالتين.
+
+[نزّل الحالات الثلاث](https://a-samadi.com/ar/writing/photo-evidence.txt) وافتح [أداتي التي تعمل دون اتصال](https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/README.ar.md). افتح الملف في قسم «جرّب بياناتك». عند إضافة حالة التحقّق يمكن التمييز بين الحالات الثلاث. لا يقيس التمرين دقّة أيّ نموذج.
 
 ## من يُعِدّ، ومن يتحقق، ومن يقرر؟
 

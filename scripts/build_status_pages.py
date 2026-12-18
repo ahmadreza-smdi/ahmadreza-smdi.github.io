@@ -86,6 +86,7 @@ def validate(data):
         if page["id"] == "now" and expected_sections[:2] != ["appraiva", "royal-abraj"]:
             raise ValueError("Now must retain Appraiva first and Royal Abraj second")
         expected_links = [item["path"] for section in page["locales"]["en"]["sections"] for item in section["links"]]
+        cited_studies = {}
         for language, copy in page["locales"].items():
             sections = copy["sections"]
             if [section["id"] for section in sections] != expected_sections or len(set(expected_sections)) != len(sections):
@@ -96,6 +97,22 @@ def validate(data):
                 if not re.fullmatch(r"[a-z0-9-]+", section["id"]):
                     raise ValueError("Invalid section identifier")
             links = [item for section in sections for item in section["links"]] + copy["footer_links"]
+            # Reading lists stay identical. A translated example can also cite
+            # a local study at the point of use. Verify its page in this language.
+            for section in sections:
+                if "study" not in section:
+                    continue
+                study = section["study"]
+                if (page["id"] != "now" or section["id"] != "focus"
+                        or not section["paragraphs"] or not isinstance(study, dict)
+                        or set(study) != {"path", "label"}
+                        or not isinstance(study["label"], str) or not study["label"].strip()
+                        or not isinstance(study["path"], str)
+                        or not re.fullmatch(r"studies/[a-z0-9-]+/", study["path"])):
+                    raise ValueError("Invalid study citation")
+                if cited_studies.setdefault(section["id"], study["path"]) != study["path"]:
+                    raise ValueError("Translated citations must refer to the same study")
+                links.append(study)
             for item in links:
                 relative = item["path"]
                 if not re.fullmatch(r"[a-z0-9/-]+(?:\.html)?", relative) or relative.startswith("/") or ".." in relative:
@@ -184,6 +201,8 @@ def render(data, page, language):
         parts += [f'<section aria-labelledby="{section["id"]}">',
                   f'<h2 id="{section["id"]}">{mixed(section["heading"], language)}</h2>']
         parts.extend(f'<p>{mixed(paragraph, language)}</p>' for paragraph in section["paragraphs"])
+        if "study" in section:
+            parts[-1] = parts[-1].removesuffix("</p>") + " " + link(section["study"], language) + "</p>"
         if len(section["links"]) == 1:
             parts.append('<p>' + link(section["links"][0], language) + '</p>')
         else:

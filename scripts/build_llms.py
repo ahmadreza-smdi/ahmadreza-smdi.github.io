@@ -124,7 +124,7 @@ STUDY_FILES = {
     'studies/business-ai-adoption/': ('report.pdf', 'reproduce.zip'),
     'studies/ai-instruction-test/': ('handoff-test.zip', 'answers-en.csv', 'scoring-example.zip'),
     'studies/ai-citation-stability/': ('citations.csv', 'study.zip', 'brief.pdf'),
-    'studies/business-ai/': ('review-limits.csv', 'research.zip'),
+    'studies/business-ai/': ('review-limits.csv', 'research.zip', 'sources-en.ris'),
     'studies/ai-adoption-gap/': ('countries.csv', 'reproduce.zip'),
     'studies/ai-summary-missing-clauses/': ('limits.csv', 'reproduce.zip', 'inputs.zip'),
 }

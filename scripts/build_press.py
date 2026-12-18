@@ -145,7 +145,16 @@ def brand_identity(data, lang):
         parts.append(f'<li><p><strong>{figure["value"]}</strong> — {mixed(figure["labels"][lang], lang)}</p>'
                      f'<p><a href="{escape(figure["url"], quote=True)}"><bdi lang="en">{escape(figure["source_years"])}</bdi></a></p></li>')
     parts.extend(['</ul></section>', f'<section class="profile-resources" id="how-to-cite"><h2>{escape(labels["cite"])}</h2><p>{mixed(labels["cite_copy"], lang)}</p>',
-                  f'<p><a href="/ideas.html">{escape(labels["idea_link"])}</a> · <a href="/studies/">{escape(labels["data_link"])}</a></p></section>'])
+                  f'<p><a href="/ideas.html">{escape(labels["idea_link"])}</a> · <a href="/studies/">{escape(labels["data_link"])}</a></p>'])
+    if lang == 'en':
+        parts.extend([
+            f'<h3>{escape(labels["research"])}</h3>',
+            f'<p>{escape(labels["cite_result"])}</p>',
+            f'<p>Ahmadreza Samadi (2026). <a href="/studies/ai-citation-stability/">{escape(labels["cite_paper"])}</a></p>',
+            f'<p><a href="/studies/business-ai/#cite">{escape(labels["cite_guide"])}</a> · '
+            f'<a href="/studies/business-ai/sources-en.ris" download>{escape(labels["cite_ris"])}</a></p>',
+        ])
+    parts[-1] += '</section>'
     return parts
 
 
