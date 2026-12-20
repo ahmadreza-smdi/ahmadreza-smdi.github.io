@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/business-ai/"
 language: "fa"
 title: "پژوهش و ابزارهای هوش مصنوعی در کسب‌وکار | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/business-ai/#page", "dateModified": "2026-12-20T20:17:56+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/business-ai/#page", "dateModified": "2026-12-20T20:59:19+03:30"}]
 ---
 
 راهنمای خرید · دسامبر ۲۰۲۶
@@ -130,7 +130,7 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/business-ai/#page", "dateMod
 
 ## روش ارجاع و بازتولید محاسبات
 
-برای مثال هزینه به این راهنما و برای نتایج هر پژوهش به همان پژوهش ارجاع دهید. فایل فشرده شامل کد پایتون، ۱۰۰ حالت و ۱۹ ارجاع است. هر یک از فایل‌های فارسی و انگلیسی به راهنما، ماشین‌حساب و شش پژوهش ارجاع می‌دهند. فایل عربی شامل راهنما و دو پژوهش است.
+برای مثال هزینه به این راهنما و برای نتایج هر پژوهش به همان پژوهش ارجاع دهید. فایل فشرده شامل کد پایتون، ۱۰۰ حالت و ۲۲ ارجاع است. هر یک از فایل‌های فارسی و انگلیسی به راهنما، ماشین‌حساب و هفت پژوهش ارجاع می‌دهند. فایل عربی شامل راهنما و سه پژوهش است.
 
 احمدرضا صمدی (۲۰۲۶). [پژوهش و ابزارهای هوش مصنوعی در کسب‌وکار](https://a-samadi.com/fa/studies/business-ai/).
 
@@ -142,6 +142,6 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/business-ai/#page", "dateMod
 
 برای هر زبان فقط یکی از قالب‌ها را وارد کنید. فایل فشرده شامل نسخهٔ CSL JSON و یادداشتی دربارهٔ محدودهٔ هر منبع هم هست.
 
-[۸ منبع فارسی · RIS](https://a-samadi.com/studies/business-ai/sources-fa.ris) [دریافت محاسبات و فایل‌های ارجاع RIS](https://a-samadi.com/studies/business-ai/research.zip)
+[۹ منبع فارسی · RIS](https://a-samadi.com/studies/business-ai/sources-fa.ris) [دریافت محاسبات و فایل‌های ارجاع RIS](https://a-samadi.com/studies/business-ai/research.zip)
 
 اسناد و قیمت‌های مثال‌ها فرضی‌اند. نتایج واقعی شرکت یا مشتری در آن‌ها به کار نرفته است. در تدوین، ترجمه و بررسی راهنما از هوش مصنوعی کمک گرفته شد. بازبینی انسانی مستقل انجام نشده است.

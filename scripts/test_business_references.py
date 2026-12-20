@@ -7,11 +7,11 @@ import unittest
 from urllib.parse import urljoin
 from zipfile import ZipFile
 
-from seo_document import Document, SITE
+from seo_document import Document, SITE, nodes
 
 ROOT = Path(__file__).resolve().parents[1]
 GUIDE = 'studies/business-ai/'
-CODES = {'en': ('', 8), 'fa': ('fa/', 8), 'ar': ('ar/', 3)}
+CODES = {'en': ('', 9), 'fa': ('fa/', 9), 'ar': ('ar/', 4)}
 
 
 def references(text):
@@ -44,8 +44,8 @@ class BusinessReferences(unittest.TestCase):
             expected.update(f'sources-{lang}.{ext}' for lang in CODES for ext in ('ris', 'json'))
             self.assertCountEqual(archive.namelist(), expected)
             sources = list(DictReader(StringIO(archive.read('sources.csv').decode('utf-8-sig'))))
-            self.assertEqual(19, len(sources))
-            self.assertEqual(19, len({row['url'] for row in sources}))
+            self.assertEqual(22, len(sources))
+            self.assertEqual(22, len({row['url'] for row in sources}))
             for language, (prefix, count) in CODES.items():
                 name = f'sources-{language}.ris'
                 data = archive.read(name)
@@ -54,6 +54,11 @@ class BusinessReferences(unittest.TestCase):
                 ris = references(data.decode())
                 csl = json.loads(archive.read(f'sources-{language}.json'))
                 self.assertEqual([count] * 3, list(map(len, (rows, ris, csl))))
+                study = 'studies/ai-booking-confirmations/'
+                filename = f'samadi-ai-booking-confirmations-{language}.ris'
+                single = references((ROOT / prefix / study / filename).read_text())
+                self.assertEqual(1, len(single))
+                self.assertEqual([r for r in ris if r['UR'] == SITE + prefix + study], single)
                 for row, item, entry in zip(rows, ris, csl):
                     with self.subTest(url=row['url']):
                         url = row['url']
@@ -63,6 +68,10 @@ class BusinessReferences(unittest.TestCase):
                         self.assertEqual([url], [a.get('href') for a in page.tags('link')
                                                  if a.get('rel') == 'canonical'])
                         self.assertEqual(row['title'], page.tags('title')[0].text())
+                        dates = {node['dateModified'][:10]
+                                 for block in page.blocks() for node in nodes(json.loads(block))
+                                 if node.get('dateModified')}
+                        self.assertEqual(dates, {row['updated']} if row['updated'] else set())
                         title = row['title'].split(' | ')[0]
                         self.assertEqual('Ahmadreza Samadi', row['author'])
                         self.assertEqual(item, dict(TY='ELEC', AU='Samadi, Ahmadreza', PY='2026',
@@ -73,7 +82,7 @@ class BusinessReferences(unittest.TestCase):
                         self.assertEqual((entry['title'], entry['language'], entry['URL']),
                                          (title, language, url))
                         ids.add(entry['id'])
-        self.assertEqual(len(ids), 19)
+        self.assertEqual(len(ids), 22)
 
     def test_reader_links(self):
         for lang, (prefix, _) in CODES.items():

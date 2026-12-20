@@ -17,7 +17,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 
 - [Business AI research and tools](https://a-samadi.com/studies/business-ai/): Ahmadreza Samadi’s guide to testing business AI. Compare review costs, check conflicting documents and interpret European adoption figures.
   In this fictional comparison, halving the price saves $10 on 100 attempts. With 80 accepted results either way, 20 extra minutes of review at $30 an hour use up the saving. Holding the quality rule fixed, every four fewer accepted results cut the available review time by five minutes in this example. I compared two rules on eight fictional jobs. Both follow any applicable instruction in the last three messages. When it is missing, one asks for it and the other guesses from a coworker’s remark. Guessing matched five final decisions and asking matched three. Only two replies under the guessing rule were justified by the messages shown. Asking earned all eight points on that measure. One guess missed an instruction to stop. These were scripted replies. No AI model was tested in this example. Before the demonstration, write down which message authorizes each action and when to pause. Ask both suppliers to keep the exact input and the reply. Check missed stops separately before you compare the price per accepted result.
-  [All 100 scenarios · CSV](https://a-samadi.com/studies/business-ai/review-limits.csv) · [Download the calculation and RIS references · ZIP](https://a-samadi.com/studies/business-ai/research.zip) · [8 English references · RIS](https://a-samadi.com/studies/business-ai/sources-en.ris)
+  [All 100 scenarios · CSV](https://a-samadi.com/studies/business-ai/review-limits.csv) · [Download the calculation and RIS references · ZIP](https://a-samadi.com/studies/business-ai/research.zip) · [9 English references · RIS](https://a-samadi.com/studies/business-ai/sources-en.ris)
 - [Do AI answers cite the same links twice?](https://a-samadi.com/studies/ai-citation-stability/): Ahmadreza Samadi compared 48 AI answers to 24 business questions. Four pairs cited identical sets of links. See the data and compare two answers offline.
   Counting only website hosts made five of the 24 pairs look more similar. Two became full matches. Three went from no overlap to partial overlap. Each of 24 business questions was asked twice. Four pairs of answers cited exactly the same set of links. Thirteen shared some links and seven shared none.
   [All 24 pairs · CSV](https://a-samadi.com/studies/ai-citation-stability/citations.csv) · [Study and offline tool · ZIP](https://a-samadi.com/studies/ai-citation-stability/study.zip) · [Print the brief in English, Persian or Arabic · PDF](https://a-samadi.com/studies/ai-citation-stability/brief.pdf)
@@ -1596,7 +1596,11 @@ In Ahmadreza Samadi’s comparison, four of 24 pairs of answers cited exactly th
 
 Ahmadreza Samadi (2026). Do AI answers cite the same links twice?
 
-How to cite the cost example · 8 English references · RIS
+In Ahmadreza Samadi’s fictional booking test, the calendar held one appointment, yet both visitors received confirmations in 36 of 70 sequences. When the reply used the save result, only the booked visitor received a confirmation in all 70. The test compared rules for handling bookings. No AI model or supplier was tested.
+
+Ahmadreza Samadi (2026). One viewing, two confirmations?
+
+How to cite the cost example · 9 English references · RIS
 
 ## Facts for introductions
 
@@ -2849,7 +2853,7 @@ Compare firms by sector and size · Check country figures and exclusions
 
 ## How to cite and reproduce the work
 
-Cite this guide for the cost example and the individual studies for their results. The ZIP includes the Python calculation, 100 scenarios and 19 references. English and Persian each cover the guide, the calculator and six studies. The Arabic file covers this guide and two studies.
+Cite this guide for the cost example and the individual studies for their results. The ZIP includes the Python calculation, 100 scenarios and 22 references. English and Persian each cover the guide, the calculator and seven studies. The Arabic file covers this guide and three studies.
 
 Ahmadreza Samadi (2026). Business AI research and tools.
 
@@ -2861,7 +2865,7 @@ Ahmadreza Samadi (2026). Do AI answers cite the same links twice?
 
 Import one format per language. The ZIP also includes CSL JSON and a note on what each source covers.
 
-8 English references · RIS Download the calculation and RIS references · ZIP
+9 English references · RIS Download the calculation and RIS references · ZIP
 
 These examples use invented business records and prices. No employer or customer results were used. AI assisted with the guide, translation and checking. There was no independent human review.
 

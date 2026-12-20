@@ -151,6 +151,8 @@ def brand_identity(data, lang):
             f'<h3>{escape(labels["research"])}</h3>',
             f'<p>{escape(labels["cite_result"])}</p>',
             f'<p>Ahmadreza Samadi (2026). <a href="/studies/ai-citation-stability/">{escape(labels["cite_paper"])}</a></p>',
+            f'<p>{escape(labels["booking_result"])}</p>',
+            f'<p>Ahmadreza Samadi (2026). <a href="/studies/ai-booking-confirmations/">{escape(labels["booking_paper"])}</a></p>',
             f'<p><a href="/studies/business-ai/#cite">{escape(labels["cite_guide"])}</a> · '
             f'<a href="/studies/business-ai/sources-en.ris" download>{escape(labels["cite_ris"])}</a></p>',
         ])
