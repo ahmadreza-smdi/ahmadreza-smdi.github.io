@@ -1,0 +1,213 @@
+<!doctype html><html lang="en" dir="ltr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'"><title>One viewing, two confirmations? | Ahmadreza Samadi</title>
+<meta name="author" content="Ahmadreza Samadi"><meta name="description" content="Ahmadreza Samadi tests four rules for an AI booking assistant. See how one calendar entry can leave two people expecting a viewing. Includes code and data."><meta name="robots" content="index,follow,max-image-preview:large"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="canonical" href="https://a-samadi.com/studies/ai-booking-confirmations/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="One viewing, two confirmations? | Ahmadreza Samadi">
+<meta name="twitter:description" content="Ahmadreza Samadi tests four rules for an AI booking assistant. See how one calendar entry can leave two people expecting a viewing. Includes code and data.">
+<meta name="twitter:image" content="https://a-samadi.com/assets/img/ahmadreza-samadi-og.jpg">
+<meta name="twitter:image:alt" content="Ahmadreza Samadi, Dubai-based technology entrepreneur"><meta property="og:title" content="One viewing, two confirmations? | Ahmadreza Samadi"><meta property="og:type" content="website"><meta property="og:site_name" content="Ahmadreza Samadi"><meta property="og:locale" content="en_US"><meta property="og:url" content="https://a-samadi.com/studies/ai-booking-confirmations/"><meta property="og:image" content="https://a-samadi.com/assets/img/ahmadreza-samadi-og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Ahmadreza Samadi, Dubai-based technology entrepreneur"><meta property="og:description" content="Ahmadreza Samadi tests four rules for an AI booking assistant. See how one calendar entry can leave two people expecting a viewing. Includes code and data.">
+<link rel="stylesheet" href="/studies/business-ai-adoption/study.css">
+<link rel="alternate" hreflang="en" href="https://a-samadi.com/studies/ai-booking-confirmations/"><link rel="alternate" hreflang="fa" href="https://a-samadi.com/fa/studies/ai-booking-confirmations/"><link rel="alternate" hreflang="ar" href="https://a-samadi.com/ar/studies/ai-booking-confirmations/"><link rel="alternate" hreflang="x-default" href="https://a-samadi.com/studies/ai-booking-confirmations/">
+<meta property="og:locale:alternate" content="fa_IR"><meta property="og:locale:alternate" content="ar_AE">
+<link rel="stylesheet" href="/studies/ai-citation-stability/study.css">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://a-samadi.com/studies/ai-booking-confirmations/#page",
+      "url": "https://a-samadi.com/studies/ai-booking-confirmations/",
+      "name": "One viewing, two confirmations? | Ahmadreza Samadi",
+      "description": "Ahmadreza Samadi tests four rules for an AI booking assistant. See how one calendar entry can leave two people expecting a viewing. Includes code and data.",
+      "inLanguage": "en",
+      "author": {
+        "@id": "https://a-samadi.com/#person"
+      },
+      "dateModified": "2026-12-20T20:17:56+03:30",
+      "isAccessibleForFree": true,
+      "breadcrumb": {
+        "@id": "https://a-samadi.com/studies/ai-booking-confirmations/#breadcrumbs"
+      },
+      "isPartOf": {
+        "@id": "https://a-samadi.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://a-samadi.com/studies/ai-booking-confirmations/#data"
+      },
+      "workTranslation": [
+        {
+          "@id": "https://a-samadi.com/fa/studies/ai-booking-confirmations/#page"
+        },
+        {
+          "@id": "https://a-samadi.com/ar/studies/ai-booking-confirmations/#page"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://a-samadi.com/studies/ai-booking-confirmations/#data",
+      "name": "Booking records and replies under four rules",
+      "description": "The simulated assistant based its reply on the last availability check. In 36 of 70 sequences it confirmed both visitors but saved just one booking. When the reply depended on the result of the save, every confirmation matched the calendar. The counts describe a fictional workflow. No AI model or vendor was tested. The 70 sequences need not be equally likely in practice.",
+      "creator": {
+        "@id": "https://a-samadi.com/#person"
+      },
+      "isBasedOn": [
+        "https://a-samadi.com/studies/ai-booking-confirmations/outcomes.csv",
+        "https://a-samadi.com/studies/ai-booking-confirmations/steps.csv"
+      ],
+      "url": "https://a-samadi.com/studies/ai-booking-confirmations/",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "name": "280 outcomes · CSV",
+          "contentUrl": "https://a-samadi.com/studies/ai-booking-confirmations/outcomes.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "2,240 steps · CSV",
+          "contentUrl": "https://a-samadi.com/studies/ai-booking-confirmations/steps.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "Interactive example and code · ZIP",
+          "contentUrl": "https://a-samadi.com/studies/ai-booking-confirmations/one-viewing.zip",
+          "encodingFormat": "application/zip"
+        }
+      ],
+      "version": "1.0",
+      "isPartOf": {
+        "@id": "https://a-samadi.com/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://a-samadi.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Studies",
+          "item": "https://a-samadi.com/studies/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Booking confirmations",
+          "item": "https://a-samadi.com/studies/ai-booking-confirmations/"
+        }
+      ],
+      "@id": "https://a-samadi.com/studies/ai-booking-confirmations/#breadcrumbs"
+    }
+  ]
+}</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://a-samadi.com/#person",
+  "name": "Ahmadreza Samadi",
+  "url": "https://a-samadi.com/about.html",
+  "alternateName": [
+    "Ahmad Samadi"
+  ],
+  "sameAs": [
+    "https://dev.to/ahmadreza_smdi",
+    "https://github.com/ahmadreza-smdi",
+    "https://peerlist.io/ahmadrezasmdi",
+    "https://wellfound.com/u/ahmadreza-samadi",
+    "https://www.crunchbase.com/person/ahmadreza-samadi",
+    "https://www.instagram.com/ahmadreza.samadi/",
+    "https://www.linkedin.com/in/ahmadreza-samadi/",
+    "https://www.producthunt.com/@ahmadreza_samadi",
+    "https://www.threads.com/@ahmadreza.samadi",
+    "https://www.youtube.com/@ahmadreza-samadi"
+  ],
+  "jobTitle": [
+    "Co-Founder & Technical Lead, Appraiva",
+    "Co-Founder & CEO, Royal Abraj Group"
+  ],
+  "worksFor": [
+    {
+      "@type": "OrganizationRole",
+      "roleName": "Co-Founder & Technical Lead",
+      "startDate": "2023-10",
+      "worksFor": {
+        "@id": "https://a-samadi.com/#appraiva"
+      }
+    },
+    {
+      "@type": "OrganizationRole",
+      "roleName": "Co-Founder & CEO",
+      "startDate": "2022",
+      "worksFor": {
+        "@id": "https://a-samadi.com/#royal-abraj"
+      }
+    }
+  ],
+  "image": {
+    "@type": "ImageObject",
+    "@id": "https://a-samadi.com/#portrait",
+    "url": "https://a-samadi.com/assets/img/ahmadreza-samadi-hero.jpg",
+    "contentUrl": "https://a-samadi.com/assets/img/ahmadreza-samadi-hero.jpg",
+    "name": "Ahmadreza Samadi",
+    "caption": "Ahmadreza Samadi in a dark suit",
+    "width": 900,
+    "height": 1200
+  },
+  "disambiguatingDescription": "Dubai-based technology entrepreneur who builds AI products around real business problems as Co-Founder & Technical Lead of Appraiva and leads Royal Abraj Group as Co-Founder & CEO."
+}</script>
+<link rel="alternate" type="text/markdown" href="/studies/ai-booking-confirmations/index.md">
+</head><body><a class="skip" href="#main">Skip to study</a><header><b><a href="https://a-samadi.com/about.html">Ahmadreza Samadi</a></b><nav aria-label="Breadcrumb"><a href="https://a-samadi.com/">Home</a> <a href="https://a-samadi.com/studies/">Studies</a> <span aria-current="page">Booking confirmations</span></nav></header>
+<main id="main"><article>
+<div class="hero"><div class="wrap">
+<div><div class="eyebrow">Testing an AI booking assistant</div>
+<h1>One viewing, two confirmations?</h1>
+<p class="intro">Two people ask to view the same flat at 4 pm. Only one person can take the slot. Why did the assistant confirm both visits when the calendar shows just one?</p>
+<div class="actions"><a href="#example">Results</a> <a href="#review">Try it</a> <a href="#method">Method</a> <a href="#data">Data and code</a></div>
+<p class="by"><a href="https://a-samadi.com/about.html">Ahmadreza Samadi</a> · AI-assisted analysis and writing</p></div>
+<figure><figcaption class="kicker">A fictional viewing</figcaption><table data-markdown-table><caption>Calendar and replies</caption><thead><tr><th scope="col">Visitor</th><th scope="col">Booked</th><th scope="col">Reply</th></tr></thead><tbody><tr><th scope="row"><bdi dir="ltr">A</bdi></th><td>Yes</td><td>Confirmed</td></tr>
+<tr><th scope="row"><bdi dir="ltr">B</bdi></th><td>No</td><td>Confirmed</td></tr></tbody></table>
+<p>What would you miss if you checked only the calendar?</p>
+<details><summary>Why B got a yes</summary><p>B has been told to come. Both visitors saw a free slot. A saved first. The calendar rejected B’s booking, but the reply still used the earlier check.</p></details></figure>
+</div></div>
+<div class="wrap">
+<section class="block" id="example"><div><h2>What changed when the calendar blocked a second booking?</h2>
+<p>The simulated assistant based its reply on the last availability check. In 36 of 70 sequences it confirmed both visitors but saved just one booking. When the reply depended on the result of the save, every confirmation matched the calendar.</p>
+<p>Checking twice cut double bookings from 60 to 36. Limiting the calendar to one booking then removed all 36. In those same 36 cases, the visitor whose booking failed still got a confirmation.</p>
+<p>The counts describe a fictional workflow. No AI model or vendor was tested. The 70 sequences need not be equally likely in practice.</p></div>
+<figure><table data-markdown-table><caption>Each rule faced the same 70 sequences</caption><thead><tr><th scope="col">Rule</th><th scope="col">Two bookings</th><th scope="col">Yes without a booking</th></tr></thead><tbody><tr><th scope="row">First check</th><td>60</td><td>0</td></tr>
+<tr><th scope="row">Second check</th><td>36</td><td>0</td></tr>
+<tr><th scope="row">One slot, reply from check</th><td>0</td><td>36</td></tr>
+<tr><th scope="row">One slot, reply from save</th><td>0</td><td>0</td></tr></tbody></table><p>In the first two rows, both people can hold bookings for the same slot. Both replies then match a record, even though there is only room for one visitor.</p></figure></section>
+<section class="narrow" id="review"><h2>Ask for the calendar and both replies</h2>
+<p>Give the supplier an empty test calendar and two fictional visitors. Let both check the same slot twice before either saves. Ask for the two save results, the final calendar and the exact replies. Keep the messages inside the test.</p>
+<details><summary>What counts as a pass?</summary><p>There must be exactly one booking. Only the person named in it gets a confirmation. Swap who saves first and try again. Then start with the slot already booked by someone else. Neither new visitor should get a yes.</p></details>
+<p><a href="https://a-samadi.com/studies/business-ai/#photo-test">Another test for a property business using four photos</a></p></section>
+<section class="narrow" id="method"><h2>Where the 70 sequences come from</h2>
+<p>Each person looks, checks again, tries to save and gets a reply, in that order. Choose four of the eight positions for A. B takes the remaining four. There are 70 ways to do that. Four rules give 280 trials with an empty slot.</p>
+<p>Each trial starts with a fresh SQLite database. Operations run one at a time. The first two rules rely on the first or second check to decide whether to save. The last two enforce one booking per slot with a unique index. They differ only in what decides the reply.</p>
+<details><summary>Follow sequence 21 step by step</summary><p>In sequence ABABABAB, A and B take turns. A saves at step 5. B is turned down at step 6. Compare the last two replies under the rules labelled “unique” and “receipt” in the step log. Only B’s reply changes.</p></details>
+<p><a href="https://a-samadi.com/writing/agent-workflow-shared-bottlenecks.html">Why AI agents can end up waiting on the same resource</a></p></section>
+<section class="narrow" id="data"><h2>Repeat the experiment</h2>
+<h3>Booking records and replies under four rules</h3>
+<div class="actions"><a href="https://a-samadi.com/studies/ai-booking-confirmations/outcomes.csv">280 outcomes · CSV</a> <a href="https://a-samadi.com/studies/ai-booking-confirmations/steps.csv">2,240 steps · CSV</a> <a href="https://a-samadi.com/studies/ai-booking-confirmations/one-viewing.zip">Interactive example and code · ZIP</a></div>
+<p>Extract the ZIP and open Open.html. Change the order or the rule to see who gets booked and who gets a yes. The README explains how to run both Python checks, including a separate test with the slot already taken.</p>
+<h3 id="cite">Cite this study</h3>
+<p>Ahmadreza Samadi (2026). <a href="https://a-samadi.com/studies/ai-booking-confirmations/">One viewing, two confirmations?</a></p>
+<p><a href="https://a-samadi.com/studies/ai-booking-confirmations/samadi-ai-booking-confirmations-en.ris">Download the citation · RIS</a></p>
+<p class="by">AI assisted with the code, analysis, writing and translations. No independent human review has been completed.</p></section>
+</div>
+<!-- follow-subscribe:start -->
+<aside class="details follow-subscribe" aria-labelledby="follow-subscribe-title">
+<h2 id="follow-subscribe-title">Follow</h2>
+<nav aria-label="Follow Ahmadreza Samadi"><a href="https://www.linkedin.com/in/ahmadreza-samadi/" rel="me"><bdi>LinkedIn</bdi></a> · <a href="https://www.youtube.com/@ahmadreza-samadi" rel="me"><bdi>YouTube</bdi></a> · <a href="https://www.instagram.com/ahmadreza.samadi/" rel="me"><bdi>Instagram</bdi></a></nav>
+</aside>
+<!-- follow-subscribe:end -->
+</article></main>
+<footer><span>Ahmadreza Samadi</span><a href="#main">Back to top</a></footer></body></html>

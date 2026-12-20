@@ -50,6 +50,7 @@ CORE_PATHS = (
 BUSINESS_PATHS = (
     'studies/business-ai/',
     'studies/ai-citation-stability/',
+    'studies/ai-booking-confirmations/',
     'studies/ai-instruction-test/',
     'writing/build-ai-run-a-business.html',
     'studies/ai-document-conflicts/',
@@ -103,6 +104,10 @@ SOURCE_NOTES = {
         'Guessing matched five final decisions and asking matched three. Only two replies under the guessing rule were justified by the messages shown. Asking earned all eight points on that measure. One guess missed an instruction to stop. These were scripted replies. No AI model was tested in this example.',
         'Before the demonstration, write down which message authorizes each action and when to pause. Ask both suppliers to keep the exact input and the reply. Check missed stops separately before you compare the price per accepted result.',
     ),
+    'studies/ai-booking-confirmations/': (
+        'Two people ask to view the same flat at 4 pm. Only one person can take the slot. Why did the assistant confirm both visits when the calendar shows just one?',
+        'The simulated assistant based its reply on the last availability check. In 36 of 70 sequences it confirmed both visitors but saved just one booking. When the reply depended on the result of the save, every confirmation matched the calendar.',
+    ),
     'studies/ai-citation-stability/': (
         'Counting only website hosts made five of the 24 pairs look more similar. Two became full matches. Three went from no overlap to partial overlap.',
         'Each of 24 business questions was asked twice. Four pairs of answers cited exactly the same set of links. Thirteen shared some links and seven shared none.',
@@ -124,6 +129,7 @@ STUDY_FILES = {
     'studies/business-ai-adoption/': ('report.pdf', 'reproduce.zip'),
     'studies/ai-instruction-test/': ('handoff-test.zip', 'answers-en.csv', 'scoring-example.zip'),
     'studies/ai-citation-stability/': ('citations.csv', 'study.zip', 'brief.pdf'),
+    'studies/ai-booking-confirmations/': ('outcomes.csv', 'steps.csv', 'one-viewing.zip', 'samadi-ai-booking-confirmations-en.ris'),
     'studies/business-ai/': ('review-limits.csv', 'research.zip', 'sources-en.ris'),
     'studies/ai-adoption-gap/': ('countries.csv', 'reproduce.zip'),
     'studies/ai-summary-missing-clauses/': ('limits.csv', 'reproduce.zip', 'inputs.zip'),

@@ -3,14 +3,14 @@ canonical: "https://a-samadi.com/writing/computer-agent-check-result.html"
 language: "en"
 title: "How to check whether an AI agent completed a task"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/writing/computer-agent-check-result.html#article", "datePublished": "2026-10-25T01:30:44+03:30", "dateModified": "2026-12-17T14:55:59+03:30"}, {"entity": "https://a-samadi.com/writing/computer-agent-check-result.html", "dateModified": "2026-12-17T14:55:59+03:30"}, {"entity": "https://a-samadi.com/assets/writing/computer-agent-check-result/film.mp4#video", "uploadDate": "2026-10-24T21:00:08+03:30"}]
+dates: [{"entity": "https://a-samadi.com/writing/computer-agent-check-result.html#article", "datePublished": "2026-10-25T01:30:44+03:30", "dateModified": "2026-12-20T20:17:56+03:30"}, {"entity": "https://a-samadi.com/writing/computer-agent-check-result.html", "dateModified": "2026-12-20T20:17:56+03:30"}, {"entity": "https://a-samadi.com/assets/writing/computer-agent-check-result/film.mp4#video", "uploadDate": "2026-10-24T21:00:08+03:30"}]
 ---
 
 # How to check whether an AI agent completed a task
 
 Check the result in the application before letting an AI agent repeat a step. A click shows what the agent tried to do. Only the saved record or another reliable confirmation tells you whether the job finished.
 
-[Ahmadreza Samadi](https://a-samadi.com/about.html) · 2026-10-25 · Updated 17 December 2026
+[Ahmadreza Samadi](https://a-samadi.com/about.html) · 2026-10-25 · Updated 20 December 2026
 
 English animated explainer with synthetic narration and English captions. Nora, the parcel studio, its characters and interface are fictional. The studio is an analogy for checking computer-agent results, not an actual shipment, live product test or claim of affiliation with Anthropic.
 
@@ -21,6 +21,8 @@ Anthropic describes a computer-use loop: the model requests an action, the appli
 ## Observe, act, verify
 
 Our original check is observe → act → verify. Observe the current state, not an old picture. Act on a clear target. Verify the actual draft and visible status afterwards. A tool saying it ran a click is different evidence from a completed label.
+
+[Check the saved appointment against both replies in this booking example.](https://a-samadi.com/studies/ai-booking-confirmations/)
 
 ## When the result is unclear
 

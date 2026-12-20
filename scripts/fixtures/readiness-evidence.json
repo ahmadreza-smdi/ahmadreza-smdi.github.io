@@ -116,8 +116,8 @@
       "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     ],
     "ar/writing/ai-agent-permissions-ability-authority.html": [
-      "74de841607f672420428520c3f268fb9a84596cfdf94077d822589d0607b8d50",
-      "2db66769eabd21c1aa417eb142e293bcc7759e01ff5bd0b3efdea22d69c24d2d",
+      "837ffb1b3076557398258288a0ad204dfe149c5f149d7f269cc643aae53f0fc8",
+      "a35f73ae79a38bb1e62fa075985285d96abe182b20cd4f584ccf066f3628f57d",
       "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     ],
     "ar/writing/ai-agent-safety-boundaries.html": [
@@ -716,8 +716,8 @@
       "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     ],
     "fa/writing/computer-agent-check-result.html": [
-      "be8313ba1c519bd19eb5c1772b8012b318a4656b1a3064e2f9a75a65653a78cc",
-      "24fd9f6ad6cdff1c23003ef4b1f6d8e59d46a779e3a1e28594f64fe685953b86",
+      "2181330ea6cebd10dd95a00c4184c9ab130fb6015da164dff192b13de110c402",
+      "be15b6e2dbcd4f76a3e883e34268f0f75cc40e4f37555895c0176ebf79b46b32",
       "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     ],
     "fa/writing/connected-ai-apps.html": [
@@ -1326,8 +1326,8 @@
       "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     ],
     "writing/computer-agent-check-result.html": [
-      "2edda0c18b045ff988010f6375738b32a3086dc528013bc91632eddf95e056e6",
-      "b1ed4bfbebb5d8ef8f8c526d5aec8a9d5e9e573f058e59606aa8a54afa7e4c1b",
+      "ef92c74e6a75aff4ee7803941464252edf4027ce48bae7fa0508c39fc5bbeabf",
+      "5cb3e5a89e9ec416f4c7f3f58c773000cd5a81f3c68ae4009c184f6d4638b33e",
       "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     ],
     "writing/connected-ai-apps.html": [
@@ -1656,13 +1656,13 @@
       "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     ],
     "studies/business-ai/index.html": [
-      "faf9289fce62cb6dba3a73ed70dacc3b1786c861fb1fecb2b971a6c1387b6293",
-      "fb533c05c14fbd117f663698063aa142d509c4e74d867687302ebe0aa3bacb23",
+      "dac19fe67d809f92d8632327e8b22024826b8443e6486b8fde31bc1bfd625ccb",
+      "28b48136a64ba3d4a2118a2d21530ac6d4f08e5d464cee209fce14d757691dd1",
       "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     ],
     "fa/studies/business-ai/index.html": [
-      "6e183b04b2e0ad5eaf0cb2e3950f7817940cefa05bb965b932849d8c1bab9755",
-      "11ccdbd0c030fac3668270576258e715175ea53a3bee983e07dc197542a2f312",
+      "c4effba03a5fa060b4207cbc419532a9256177163cfb183ef6b1817188ada11e",
+      "78b6987e4ec05f9fdd176fe85c1314ed136d6f93842d9e54dcef73d530a03928",
       "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     ],
     "studies/ai-citation-stability/index.html": [
@@ -1696,8 +1696,23 @@
       "428b2c5d5b538b4babe594bdb46167dd56aa87f440123259b09937fba74c7ac4"
     ],
     "ar/studies/business-ai/index.html": [
-      "835e537c72b074598e89d5c803e77ee250f591821b8dd5bf7985f8004f23c155",
-      "fda1e698c77315c3e7b887f0b0e030102f51f70956e3ecf2db4cba704ea78d92",
+      "865a15bbbdf1674c529730e1013b524891606423eefeb026b7bb6489244b4e3a",
+      "ba382a53e67712df7e20bfe1fd1fc64882862ea189f6453ec56ae5b2bf2d17e4",
+      "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    ],
+    "studies/ai-booking-confirmations/index.html": [
+      "f2f3e21807f846aec4ad5079a2b3d61bec5091c006380afc694c216c3d10bb04",
+      "0a27789ba1dc0af63d263f3c6b40c30ba0f6eb1a46b80cd0ca1e09ac1f72bff6",
+      "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    ],
+    "fa/studies/ai-booking-confirmations/index.html": [
+      "4cfb780a07c20ecb0e088c619d1ef2164fcbaef8491bc064a473fae919848238",
+      "9a6732363d9d3e9469caf35f5c5d77b2aea3724c9c8ec6978bdf9041656c4666",
+      "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    ],
+    "ar/studies/ai-booking-confirmations/index.html": [
+      "ce5975e950fabe6ebe9debff8efc3c6765bf00d04f68fb157ca909ed1c5cd19a",
+      "84b7b8781e0d24faaa878f2b8566f930a5af0b0b11d1fb69a53776daab349c68",
       "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     ]
   },

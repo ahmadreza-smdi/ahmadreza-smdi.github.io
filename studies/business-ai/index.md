@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/business-ai/"
 language: "en"
 title: "Business AI research and tools | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/business-ai/#page", "dateModified": "2026-12-19T01:08:59+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/business-ai/#page", "dateModified": "2026-12-20T20:17:56+03:30"}]
 ---
 
 A buyer’s guide · December 2026
@@ -117,6 +117,8 @@ A link to a supplier’s help centre and a link to its refund terms can share a 
 In one search setup, I asked 12 English and 12 Persian business questions twice each. Four pairs cited identical sets of links, 13 shared some links and seven shared none. Comparing only the website hosts made five pairs look more similar. Shared links alone cannot establish that an answer is correct.
 
 [Check the 24 pairs and the comparison method](https://a-samadi.com/studies/ai-citation-stability/)
+
+[Can a booking assistant confirm two visitors for one slot? Try the four booking rules.](https://a-samadi.com/studies/ai-booking-confirmations/)
 
 ## What can an adoption figure tell a buyer?
 
