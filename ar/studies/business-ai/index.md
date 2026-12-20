@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/business-ai/"
 language: "ar"
 title: "دليل شراء الذكاء الاصطناعي للشركات | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateModified": "2026-12-20T20:17:56+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateModified": "2026-12-20T20:59:19+03:30"}]
 ---
 
 دليل المشتري · ديسمبر 2026
@@ -130,7 +130,7 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateMod
 
 ## كيف تشير إلى المصادر وتعيد الحساب؟
 
-استشهد بهذا الدليل لمثال التكلفة وبكلّ دراسة لنتائجها. يضمّ الملف المضغوط كود بايثون و100 حالة و19 مرجعاً. يضمّ الملف العربي هذا الدليل ودراستين. ويضمّ كلّ من الملفين الإنجليزي والفارسي الدليل والحاسبة وستّ دراسات.
+استشهد بهذا الدليل لمثال التكلفة وبكلّ دراسة لنتائجها. يضمّ الملف المضغوط كود بايثون و100 حالة و22 مرجعاً. يضمّ الملف العربي هذا الدليل وثلاث دراسات. ويضمّ كلّ من الملفين الإنجليزي والفارسي الدليل والحاسبة وسبع دراسات.
 
 أحمدرضا صمدي (2026). [دليل شراء الذكاء الاصطناعي للشركات](https://a-samadi.com/ar/studies/business-ai/).
 
@@ -142,6 +142,6 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateMod
 
 استورد صيغة واحدة لكلّ لغة. يضمّ الملف المضغوط أيضاً نسخة بصيغة CSL JSON وملاحظة تشرح نطاق كلّ مصدر.
 
-[3 مراجع بالعربية · RIS](https://a-samadi.com/studies/business-ai/sources-ar.ris) [نزّل الحسابات والمراجع بصيغة RIS في ملف ZIP](https://a-samadi.com/studies/business-ai/research.zip)
+[4 مراجع بالعربية · RIS](https://a-samadi.com/studies/business-ai/sources-ar.ris) [نزّل الحسابات والمراجع بصيغة RIS في ملف ZIP](https://a-samadi.com/studies/business-ai/research.zip)
 
 سجلّات الأعمال والأسعار في الأمثلة افتراضية. لم تُستخدم نتائج فعلية تخصّ جهة عمل أو عميلاً. ساعد الذكاء الاصطناعي في إعداد الدليل وترجمته وفحصه. لم يخضع لمراجعة بشرية مستقلة.

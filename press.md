@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/press.html"
 language: "en"
 title: "Ahmadreza Samadi press kit, biography and founder roles"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-18T22:22:14+03:30"}]
+dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-20T20:59:19+03:30"}]
 ---
 
 Ahmadreza Samadi
@@ -80,7 +80,11 @@ In Ahmadreza Samadi’s comparison, four of 24 pairs of answers cited exactly th
 
 Ahmadreza Samadi (2026). [Do AI answers cite the same links twice?](https://a-samadi.com/studies/ai-citation-stability/)
 
-[How to cite the cost example](https://a-samadi.com/studies/business-ai/#cite) · [8 English references · RIS](https://a-samadi.com/studies/business-ai/sources-en.ris)
+In Ahmadreza Samadi’s fictional booking test, the calendar held one appointment, yet both visitors received confirmations in 36 of 70 sequences. When the reply used the save result, only the booked visitor received a confirmation in all 70. The test compared rules for handling bookings. No AI model or supplier was tested.
+
+Ahmadreza Samadi (2026). [One viewing, two confirmations?](https://a-samadi.com/studies/ai-booking-confirmations/)
+
+[How to cite the cost example](https://a-samadi.com/studies/business-ai/#cite) · [9 English references · RIS](https://a-samadi.com/studies/business-ai/sources-en.ris)
 
 ## Facts for introductions
 
