@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/work/appraiva.html"
 language: "ar"
 title: "كيف يربط أحمدرضا صمدي صور العقارات ببياناتها في Appraiva"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi"}
-dates: [{"entity": "https://a-samadi.com/ar/work/appraiva.html#webpage", "dateModified": "2026-12-15T02:39:58+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/work/appraiva.html#webpage", "dateModified": "2026-12-20T19:08:09+03:30"}]
 ---
 
 العمل المهني
@@ -46,7 +46,7 @@ dates: [{"entity": "https://a-samadi.com/ar/work/appraiva.html#webpage", "dateMo
 
 ## ماذا يضيف إثراء البيانات العقارية إلى الصورة؟
 
-يمكن أن توفّر بيانات العقار سياقًا للصورة: أي عقار تصفه، ومتى سُجلت المعلومات، وما الذي لا يزال يحتاج إلى تحقق. ويُعدّ [إعلان Appraiva عن المؤسسين](https://appraiva.com/blog/meet-the-founders-finding-real-estate-deals-for-investors-with-ai-that-can-see) مرجعًا عامًا موجودًا عن الشركة.
+يمكن أن توفّر بيانات العقار سياقًا للصورة: أي عقار تصفه، ومتى سُجلت المعلومات، وما الذي لا يزال يحتاج إلى تحقق.
 
 ## كيف تصبح الملاحظة مفيدة للبحث؟
 
@@ -70,6 +70,6 @@ dates: [{"entity": "https://a-samadi.com/ar/work/appraiva.html#webpage", "dateMo
 
 ## مرجع عام
 
-[إعلان مؤسسي Appraiva وإطلاقها، ١٢ يناير ٢٠٢٤](https://appraiva.com/blog/meet-the-founders-finding-real-estate-deals-for-investors-with-ai-that-can-see)، يعرّف أحمدرضا صمدي بصفته شريكاً مؤسساً وكبير مهندسي بنية البيانات، ويصف النسخة التجريبية المبكرة للمنصة آنذاك. يعود هذا المسمى التاريخي والإشارة إلى النسخة التجريبية إلى يناير ٢٠٢٤؛ ومسمّاه الحالي هو شريك مؤسس وقائد تقني.
+إعلان مؤسسي Appraiva وإطلاقها، ١٢ يناير ٢٠٢٤، يعرّف أحمدرضا صمدي بصفته شريكاً مؤسساً وكبير مهندسي بنية البيانات، ويصف النسخة التجريبية المبكرة للمنصة آنذاك. يعود هذا المسمى التاريخي والإشارة إلى النسخة التجريبية إلى يناير ٢٠٢٤؛ و[مسمّاه الحالي هو شريك مؤسس وقائد تقني](https://royalabrajgroup.com/en/team).
 
 تابع القراءة: [الأفكار الرئيسية (بالإنجليزية)](https://a-samadi.com/ideas.html) · [مسار قراءة مرتبط](https://a-samadi.com/ar/topics/ai-real-estate.html)

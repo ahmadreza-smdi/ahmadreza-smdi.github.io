@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/work/appraiva.html"
 language: "en"
 title: "Ahmadreza Samadi at Appraiva | Property images and search"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi"}
-dates: [{"entity": "https://a-samadi.com/work/appraiva.html#webpage", "dateModified": "2026-12-15T02:39:58+03:30"}]
+dates: [{"entity": "https://a-samadi.com/work/appraiva.html#webpage", "dateModified": "2026-12-20T19:08:09+03:30"}]
 ---
 
 Professional work
@@ -46,7 +46,7 @@ The research example below is fictional; this page does not report investment re
 
 ## What does property data enrichment add to an image?
 
-Property data can provide context for an image: which property it describes, when the information was recorded and what still needs to be checked. [Appraiva’s founder announcement](https://appraiva.com/blog/meet-the-founders-finding-real-estate-deals-for-investors-with-ai-that-can-see) is an existing public reference for the company.
+Property data can provide context for an image: which property it describes, when the information was recorded and what still needs to be checked.
 
 ## How does an observation become useful research?
 
@@ -76,6 +76,6 @@ Samadi explains this approach in [Start with the decision, then build the AI](ht
 
 [Visit Appraiva’s company website](https://appraiva.com/).
 
-[Appraiva’s founder and launch announcement, 12 January 2024](https://appraiva.com/blog/meet-the-founders-finding-real-estate-deals-for-investors-with-ai-that-can-see), identifies Ahmadreza Samadi as Co-Founder & Lead Data Architect and describes the platform’s early beta at that time. The historical title and beta reference belong to January 2024; his current title is Co-Founder & Technical Lead.
+Appraiva’s founder and launch announcement, 12 January 2024, identifies Ahmadreza Samadi as Co-Founder & Lead Data Architect and describes the platform’s early beta at that time. The historical title and beta reference belong to January 2024; [his current title is Co-Founder & Technical Lead](https://royalabrajgroup.com/en/team).
 
 Continue reading: [Signature ideas](https://a-samadi.com/ideas.html) · [Related reading path](https://a-samadi.com/topics/ai-real-estate.html)
