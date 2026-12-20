@@ -3,14 +3,14 @@ canonical: "https://a-samadi.com/fa/writing/computer-agent-check-result.html"
 language: "fa"
 title: "از کجا بفهمیم ایجنت هوش مصنوعی کار را انجام داده؟"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/writing/computer-agent-check-result.html#article", "datePublished": "2026-10-25T01:30:44+03:30", "dateModified": "2026-12-17T14:55:59+03:30"}, {"entity": "https://a-samadi.com/fa/writing/computer-agent-check-result.html", "dateModified": "2026-12-17T14:55:59+03:30"}, {"entity": "https://a-samadi.com/assets/writing/computer-agent-check-result/film.mp4#video", "uploadDate": "2026-10-24T21:00:08+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/writing/computer-agent-check-result.html#article", "datePublished": "2026-10-25T01:30:44+03:30", "dateModified": "2026-12-20T20:17:56+03:30"}, {"entity": "https://a-samadi.com/fa/writing/computer-agent-check-result.html", "dateModified": "2026-12-20T20:17:56+03:30"}, {"entity": "https://a-samadi.com/assets/writing/computer-agent-check-result/film.mp4#video", "uploadDate": "2026-10-24T21:00:08+03:30"}]
 ---
 
 # از کجا بفهمیم ایجنت هوش مصنوعی کار را انجام داده؟
 
 برای اطمینان از انجام کار، نتیجه را در خود سامانه پیدا کنید. اگر دستیار می‌گوید برچسب آماده شده، شمارهٔ رهگیری و برچسب ذخیره‌شده را در همان سفارش ببینید و بعد تصمیم بگیرید دوباره تلاش کنید یا خیر.
 
-[احمدرضا صمدی](https://a-samadi.com/fa/about.html) · 2026-10-25 · به‌روزرسانی ۱۷ دسامبر ۲۰۲۶
+[احمدرضا صمدی](https://a-samadi.com/fa/about.html) · 2026-10-25 · به‌روزرسانی ۲۰ دسامبر ۲۰۲۶
 
 فیلم توضیحی پویانمایی به انگلیسی با گفتار مصنوعی و زیرنویس انگلیسی. نورا، کارگاه بسته‌بندی، شخصیت‌ها و رابط آن خیالی‌اند. کارگاه تمثیلی برای بررسی نتیجهٔ عامل رایانه‌ای است؛ نه محموله‌ای واقعی، آزمون زندهٔ محصول یا ادعای وابستگی به آنتروپیک.
 
@@ -21,6 +21,8 @@ dates: [{"entity": "https://a-samadi.com/fa/writing/computer-agent-check-result.
 ## مشاهده، اقدام، تأیید
 
 چارچوب ما: مشاهده ← اقدام ← تأیید. وضعیت فعلی را ببینید، نه تصویری قدیمی. روی هدفی روشن اقدام کنید. سپس پیش‌نویس واقعی و وضعیت نمایان را بررسی کنید. گزارش اجرای کلیک با مدرک آماده‌شدن برچسب فرق دارد.
+
+[در این نمونه، نوبت ثبت‌شده را با پاسخ‌های هر دو نفر مقایسه کنید.](https://a-samadi.com/fa/studies/ai-booking-confirmations/)
 
 ## وقتی نتیجه روشن نیست
 

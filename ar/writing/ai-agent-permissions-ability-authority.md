@@ -3,14 +3,14 @@ canonical: "https://a-samadi.com/ar/writing/ai-agent-permissions-ability-authori
 language: "ar"
 title: "وكلاء الذكاء الاصطناعي: القدرة ليست صلاحية"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/writing/ai-agent-permissions-ability-authority.html#article", "datePublished": "2026-10-21T10:06:51+03:30", "dateModified": "2026-10-21T10:06:51+03:30"}, {"entity": "https://a-samadi.com/ar/writing/ai-agent-permissions-ability-authority.html", "dateModified": "2026-11-09T21:19:35+03:30"}, {"entity": "https://a-samadi.com/assets/writing/ai-agent-permissions-ability-authority/film.mp4#video", "uploadDate": "2026-10-21T10:00:31+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/writing/ai-agent-permissions-ability-authority.html#article", "datePublished": "2026-10-21T10:06:51+03:30", "dateModified": "2026-12-20T20:17:56+03:30"}, {"entity": "https://a-samadi.com/ar/writing/ai-agent-permissions-ability-authority.html", "dateModified": "2026-12-20T20:17:56+03:30"}, {"entity": "https://a-samadi.com/assets/writing/ai-agent-permissions-ability-authority/film.mp4#video", "uploadDate": "2026-10-21T10:00:31+03:30"}]
 ---
 
 # وكلاء الذكاء الاصطناعي: القدرة ليست صلاحية
 
 فاتورة افتراضية تشرح حدود القراءة وإعداد المسودات والموافقة في ذكاء الأعمال الاصطناعي.
 
-[أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · 2026-10-21
+[أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · 2026-10-21 · تحديث ٢٠ ديسمبر ٢٠٢٦
 
 فيلم إنجليزي بسرد اصطناعي وتسميات توضيحية إنجليزية. مينا والورشة والمساعد والفاتورة من وحي الخيال. رسوم متحركة أصلية وليست لقطات لاختبار منتج.
 
@@ -21,6 +21,8 @@ dates: [{"entity": "https://a-samadi.com/ar/writing/ai-agent-permissions-ability
 ## الحدود تُفرض في الأدوات
 
 تشرح أنثروبيك تقييد بيئة الوكيل وصلاحيات أدواته للحد مما قد يصل إليه أثر الخطأ. التعليمات النصية وحدها لا تنشئ حدود وصول تقنية، وتبقى المخاطر قائمة. [Anthropic: How we contain Claude across products](https://www.anthropic.com/engineering/how-we-contain-claude) (25 May 2026; opened 28 October 2026)
+
+[قد تمنع الأداة الحجز الثاني مع وصول تأكيدين. افحص سجلّ الحجز والردّين.](https://a-samadi.com/ar/studies/ai-booking-confirmations/)
 
 ## مثال مؤرخ وليس إثبات نتائج
 

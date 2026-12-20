@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/business-ai/"
 language: "fa"
 title: "پژوهش و ابزارهای هوش مصنوعی در کسب‌وکار | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/business-ai/#page", "dateModified": "2026-12-19T01:08:59+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/business-ai/#page", "dateModified": "2026-12-20T20:17:56+03:30"}]
 ---
 
 راهنمای خرید · دسامبر ۲۰۲۶
@@ -117,6 +117,8 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/business-ai/#page", "dateMod
 با یک تنظیم ثابت برای جست‌وجو، ۱۲ پرسش انگلیسی و ۱۲ پرسش فارسی دربارهٔ کسب‌وکار را هر کدام دو بار پرسیدم. چهار جفت پاسخ مجموعهٔ یکسانی از پیوندها داشتند، ۱۳ جفت در بخشی از پیوندها مشترک بودند و هفت جفت هیچ پیوند مشترکی نداشتند. مقایسهٔ صرف نام میزبان پنج جفت را شبیه‌تر نشان داد. پیوند مشترک به‌تنهایی درستی پاسخ را ثابت نمی‌کند.
 
 [بررسی ۲۴ جفت پاسخ و روش مقایسه](https://a-samadi.com/fa/studies/ai-citation-stability/)
+
+[آیا دستیار رزرو می‌تواند برای یک نوبت به دو نفر تأیید بدهد؟ چهار قاعدهٔ رزرو را امتحان کنید.](https://a-samadi.com/fa/studies/ai-booking-confirmations/)
 
 ## آمار استفاده از هوش مصنوعی چه کمکی به خریدار می‌کند؟
 

@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/business-ai/"
 language: "ar"
 title: "دليل شراء الذكاء الاصطناعي للشركات | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateModified": "2026-12-19T01:08:59+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateModified": "2026-12-20T20:17:56+03:30"}]
 ---
 
 دليل المشتري · ديسمبر 2026
@@ -117,6 +117,8 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateMod
 باستخدام إعداد واحد للبحث طرحت 12 سؤالاً بالإنجليزية و12 بالفارسية عن الأعمال، كلّ سؤال مرتين. تطابقت مجموعة الروابط في أربعة أزواج من الإجابات، واشترك 13 زوجاً في بعض الروابط، ولم يشترك سبعة أزواج في أي رابط. بدت خمسة أزواج أكثر تشابهاً عند مقارنة أسماء المضيفين وحدها. تشابه الروابط لا يكفي للحكم على صحّة الإجابة.
 
 [راجع الأزواج الـ24 وطريقة المقارنة](https://a-samadi.com/ar/studies/ai-citation-stability/)
+
+[هل يؤكد مساعد الحجز الموعد نفسه لشخصين؟ جرّب قواعد الحجز الأربع.](https://a-samadi.com/ar/studies/ai-booking-confirmations/)
 
 ## ماذا يستفيد المشتري من أرقام انتشار التقنية؟
 

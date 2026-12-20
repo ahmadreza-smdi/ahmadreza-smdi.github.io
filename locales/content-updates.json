@@ -269,14 +269,14 @@
     "reason": "New worked example, direct answer and decision criteria for business use of AI."
   },
   "writing/computer-agent-check-result.html": {
-    "dateModified": "2026-12-17T14:55:59+03:30",
-    "sourceCommit": "a640d6aee273361cbd9f0e0d99c638ceae8159be",
-    "reason": "Direct answer, decision example and related guide for a workplace question."
+    "dateModified": "2026-12-20T20:17:56+03:30",
+    "sourceCommit": "cd15dfb9823622d7ab3c1f40d380b4dfaa53422a",
+    "reason": "Added a booking example showing how to check each reply against the saved appointment."
   },
   "fa/writing/computer-agent-check-result.html": {
-    "dateModified": "2026-12-17T14:55:59+03:30",
-    "sourceCommit": "a640d6aee273361cbd9f0e0d99c638ceae8159be",
-    "reason": "Direct answer, decision example and related guide for a workplace question."
+    "dateModified": "2026-12-20T20:17:56+03:30",
+    "sourceCommit": "cd15dfb9823622d7ab3c1f40d380b4dfaa53422a",
+    "reason": "Added a booking example showing how to check each reply against the saved appointment."
   },
   "writing/structured-output-source-checks.html": {
     "dateModified": "2026-12-17T14:55:59+03:30",
@@ -352,5 +352,10 @@
     "dateModified": "2026-12-17T14:55:59+03:30",
     "sourceCommit": "a640d6aee273361cbd9f0e0d99c638ceae8159be",
     "reason": "Direct answer, decision example and related guide for a workplace question."
+  },
+  "ar/writing/ai-agent-permissions-ability-authority.html": {
+    "dateModified": "2026-12-20T20:17:56+03:30",
+    "sourceCommit": "cd15dfb9823622d7ab3c1f40d380b4dfaa53422a",
+    "reason": "Added a booking example showing how to check each reply against the saved appointment."
   }
 }
