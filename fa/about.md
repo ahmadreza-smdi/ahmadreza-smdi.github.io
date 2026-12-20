@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/about.html"
 language: "fa"
 title: "احمدرضا صمدی کیست؟ بیوگرافی، سوابق کاری و نوشته‌ها"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/about.html#profile", "dateModified": "2026-12-15T02:39:58+03:30"}, {"entity": "CreativeWork", "datePublished": "2024-01-12"}]
+dates: [{"entity": "https://a-samadi.com/fa/about.html#profile", "dateModified": "2026-12-20T19:08:09+03:30"}, {"entity": "CreativeWork", "datePublished": "2024-01-12"}]
 ---
 
 زندگی‌نامه
@@ -184,7 +184,7 @@ Royal Abraj Group
 
 ## منابع عمومی درباره نقش‌های من
 
-[صفحهٔ بنیان‌گذاران Appraiva](https://appraiva.com/blog/meet-the-founders-finding-real-estate-deals-for-investors-with-ai-that-can-see) · [صفحهٔ مدیریت Royal Abraj Group](https://royalabrajgroup.com/en/team) کار شرکت‌ها و نقش‌های اشاره‌شده در این صفحه را معرفی می‌کنند.
+[صفحهٔ مدیریت Royal Abraj Group](https://royalabrajgroup.com/en/team) نقش‌های کنونی احمدرضا صمدی در Appraiva و Royal Abraj Group را معرفی می‌کند.
 
 ## منابع معرفی
 
