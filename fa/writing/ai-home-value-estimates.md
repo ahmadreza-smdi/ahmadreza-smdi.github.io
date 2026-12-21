@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/writing/ai-home-value-estimates.html"
 language: "fa"
 title: "چطور برآورد هوش مصنوعی از قیمت خانه را با معاملات بسنجیم؟"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/writing/ai-home-value-estimates.html#article", "datePublished": "2026-10-03", "dateModified": "2026-12-18T22:41:30+03:30"}, {"entity": "https://a-samadi.com/fa/writing/ai-home-value-estimates.html", "dateModified": "2026-12-18T22:41:30+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/writing/ai-home-value-estimates.html#article", "datePublished": "2026-10-03", "dateModified": "2026-12-21T11:24:11+03:30"}, {"entity": "https://a-samadi.com/fa/writing/ai-home-value-estimates.html", "dateModified": "2026-12-21T11:24:11+03:30"}]
 ---
 
 تحلیل · هوش مصنوعی در املاک
@@ -12,7 +12,9 @@ dates: [{"entity": "https://a-samadi.com/fa/writing/ai-home-value-estimates.html
 
 مدل خودکار با استفاده از اطلاعاتی که دربارهٔ خانه و بازار دارد، قیمت ملک را تخمین می‌زند. زیلو عدد Zestimate را یک برآورد می‌داند. برای سنجش آن، اطلاعات ثبت‌شدهٔ خانه را بررسی کنید و ببینید معاملات مورد مقایسه از چه نظر به همان ملک شبیه‌اند. [[منبع ۱]](https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/) [[منبع ۲]](https://www.zillow.com/zestimate/)
 
-نوشتهٔ [احمدرضا صمدی](https://a-samadi.com/fa/about.html) · ۳ اکتبر ۲۰۲۶ · [نسخهٔ انگلیسی](https://a-samadi.com/writing/ai-home-value-estimates.html) · به‌روزرسانی: ۱۸ دسامبر ۲۰۲۶
+[آیا عکس به همین ملک تعلق دارد؟](https://a-samadi.com/fa/studies/business-ai/#photo-test)
+
+نوشتهٔ [احمدرضا صمدی](https://a-samadi.com/fa/about.html) · ۳ اکتبر ۲۰۲۶ · [نسخهٔ انگلیسی](https://a-samadi.com/writing/ai-home-value-estimates.html) · به‌روزرسانی: ۲۱ دسامبر ۲۰۲۶
 
 ## نکات کلیدی
 

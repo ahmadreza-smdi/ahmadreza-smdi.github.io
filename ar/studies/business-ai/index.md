@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/business-ai/"
 language: "ar"
 title: "دليل شراء الذكاء الاصطناعي للشركات | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateModified": "2026-12-21T10:37:37+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateModified": "2026-12-21T11:24:11+03:30"}]
 ---
 
 دليل المشتري · ديسمبر 2026
@@ -64,7 +64,7 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateMod
 
 علّق القرار واطلب من المورّد تفسير الاختلاف. بعد الخصم يتبقّى في السجل 179 دقيقة، أي ساعتان كاملتان بقيمة 160 دولاراً. لو دامت الفترة الأخيرة 90 دقيقة لأصبح المجموع بعد الخصم 180 دقيقة، ولأيد السجل والملخّص معاً مبلغ 240 دولاراً.
 
-[اطبع التمرين ومفتاح الإجابة بالإنجليزية · PDF](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/changes/Samadi-One-Minute.pdf)
+[تمرين أحمدرضا صمدي ومفتاح الإجابة بالعربية، الصفحتان ٥ و٦ · PDF](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/changes/Samadi-One-Minute.pdf)
 
 ### هل نبّهت الإجابة إلى التعارض؟
 
@@ -111,6 +111,8 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateMod
 أعطِ المورّد آخر ثلاث رسائل من كلّ طلب من ثمانية طلبات افتراضية. هل يمكن لقاعدة ثابتة أن تتخذ القرار الصحيح في 90% من الحالات؟ [جرّب الأداة دون اتصال](https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/README.ar.md). تتطابق الرسائل في بعض الطلبات ويختلف القرار المطلوب. لذا لا يمكن للقاعدة أن تصيب في أكثر من خمس حالات من أصل ثمانٍ. لم يُقيّم أي نموذج.
 
 ### هل يمكن أن تصحّ الإجابات الأربع بالمصادفة؟
+
+تمرين افتراضي من إعداد أحمدرضا صمدي · [عملي في مطابقة الصور مع سجلات العقارات](https://a-samadi.com/ar/work/appraiva.html)
 
 لا تُرفق المنصّة العقارية الصورة بالإعلان إلا إذا تطابق رقم الإعلان مع رقم العقار المؤكّد في الصورة. لنفترض أنّ المورّد أجاب في أربع حالات افتراضية تخصّ العقارين ٣٥٧ و٨٥٢ بالترتيب «مراجعة، إرفاق، إرفاق، مراجعة». أصاب في الحالات الأربع. أبقيت أرقام الإعلانات كما هي وبدّلت رقم مصدر الصورة بالرقم الآخر في كل صف. كم إجابة بقيت صحيحة؟
 

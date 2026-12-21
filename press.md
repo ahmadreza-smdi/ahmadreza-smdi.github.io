@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/press.html"
 language: "en"
 title: "Ahmadreza Samadi press kit, biography and founder roles"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-20T20:59:19+03:30"}]
+dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-21T11:24:11+03:30"}]
 ---
 
 Ahmadreza Samadi
@@ -11,6 +11,8 @@ Ahmadreza Samadi
 # Press & media kit
 
 Biographies, facts and public resources for professional introductions.
+
+Try Ahmadreza Samadi’s fictional AI tests. [Swap photo sources](https://a-samadi.com/studies/business-ai/#photo-test). [Add a minute to an outage log](https://a-samadi.com/studies/business-ai/#documents).
 
 [Download English profile kit](https://a-samadi.com/assets/profile/ahmadreza-samadi-profile-kit.zip) [Written enquiries](https://a-samadi.com/press.html#press-contact)
 

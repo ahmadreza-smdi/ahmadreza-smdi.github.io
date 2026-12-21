@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/business-ai/"
 language: "fa"
 title: "پژوهش و ابزارهای هوش مصنوعی در کسب‌وکار | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/business-ai/#page", "dateModified": "2026-12-21T09:19:25+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/business-ai/#page", "dateModified": "2026-12-21T11:24:11+03:30"}]
 ---
 
 راهنمای خرید · دسامبر ۲۰۲۶
@@ -64,7 +64,7 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/business-ai/#page", "dateMod
 
 تصمیم را متوقف کنید. طبق فهرست، پس از کسر معافیت، ۱۷۹ دقیقه می‌ماند. دو ساعت کامل یعنی ۱۶۰ دلار. از تأمین‌کننده بخواهید اختلاف را روشن کند. اگر آخرین قطعی ۹۰ دقیقه طول کشیده باشد، مجموع به ۱۸۰ دقیقه می‌رسد و هر دو سند مبلغ ۲۴۰ دلار را تأیید می‌کنند.
 
-[برگهٔ تمرین و راهنمای پاسخ، صفحه‌های ۳ و ۴ · PDF](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/changes/Samadi-One-Minute.pdf)
+[برگهٔ تمرین و پاسخ‌نامهٔ احمدرضا صمدی، صفحه‌های ۳ و ۴ · PDF](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/changes/Samadi-One-Minute.pdf)
 
 ### آیا پاسخ اختلاف را گزارش کرد؟
 
@@ -112,7 +112,9 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/business-ai/#page", "dateMod
 
 ### آیا ممکن است هر چهار پاسخ اتفاقی درست باشند؟
 
-یک سامانهٔ ملکی فقط وقتی عکس را به آگهی وصل می‌کند که شمارهٔ آگهی با شمارهٔ تأییدشدهٔ ملک در عکس یکی باشد. فرض کنید در چهار مثال مربوط به دو ملک فرضی ۳۵۷ و ۸۵۲، پاسخ‌های فروشنده به‌ترتیب «بررسی، اتصال، اتصال، بررسی» است و هر چهار پاسخ درست است. شمارهٔ آگهی‌ها را ثابت نگه می‌دارم و در هر ردیف شمارهٔ منبع عکس را با شمارهٔ دیگر عوض می‌کنم. چند پاسخ هنوز درست است؟
+تمرین فرضی از احمدرضا صمدی · [کار من در تطبیق عکس‌ها با سوابق املاک](https://a-samadi.com/fa/work/appraiva.html)
+
+عکس را فقط وقتی به آگهی وصل کنید که شمارهٔ تأییدشدهٔ ملک در عکس با شمارهٔ آگهی یکی باشد. برای دو ملک فرضی ۳۵۷ و ۸۵۲، هر چهار پاسخ فروشنده درست بود «بررسی، اتصال، اتصال، بررسی». اگر فقط شمارهٔ منبع هر عکس را از ۳۵۷ به ۸۵۲ یا برعکس تغییر دهم، چند پاسخ هنوز درست است؟
 
 نتیجهٔ دور دوم را ببینید
 
