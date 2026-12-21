@@ -1,4 +1,21 @@
 {
+  "about.html": {
+    "page": "about.html",
+    "previous": "888686de8df8af860d8352c32c28870d67294b29",
+    "corrected": "d4209225ef672f963d28bc64ea09213ff8121123",
+    "date": "2026-12-21",
+    "source": "https://appraiva.com/blog/meet-the-founders-finding-real-estate-deals-for-investors-with-ai-that-can-see",
+    "fact": "The Appraiva launch URL returned HTTP 404 on 20 December 2026. Royal Abraj Group lists the current Appraiva and Royal Abraj roles.",
+    "current_roles": "https://royalabrajgroup.com/en/team"
+  },
+  "ar/index.html": {
+    "page": "ar/index.html",
+    "previous": "fbba59adf3f06b66fc4113fe96ba3722f84d2c8e",
+    "corrected": "ad8f72d7ad73468b0388da1ec6ac6f88c371c621",
+    "date": "2026-12-21",
+    "source": "https://appraiva.com/blog/meet-the-founders-finding-real-estate-deals-for-investors-with-ai-that-can-see",
+    "fact": "The Appraiva announcement URL listed in structured data returned HTTP 404 on 20 December 2026."
+  },
   "ar/work/appraiva.html": {
     "page": "ar/work/appraiva.html",
     "previous": "084c47c38ddaa26ee7b996dbc912f8f0d7fcd21f",
@@ -11,11 +28,36 @@
   "fa/about.html": {
     "page": "fa/about.html",
     "previous": "8064536f96f988d34d0787c054c53a7a13fe372d",
-    "corrected": "37b03695ab37ed0f0f25cf1b6a8afdd7218027b9",
-    "date": "2026-12-20",
+    "corrected": "af02847f5c9a0fbfc5e881a1b7fb61128823c011",
+    "date": "2026-12-21",
     "source": "https://appraiva.com/blog/meet-the-founders-finding-real-estate-deals-for-investors-with-ai-that-can-see",
     "fact": "The Appraiva launch URL returned HTTP 404 on 20 December 2026. Royal Abraj Group lists the current Appraiva and Royal Abraj roles.",
     "current_roles": "https://royalabrajgroup.com/en/team"
+  },
+  "fa/index.html": {
+    "page": "fa/index.html",
+    "previous": "f24bd991b129d03548145e7aa78ca29b28778b67",
+    "corrected": "fad4ebde47d84cc5d4273d41b67d13bbfa5ed418",
+    "date": "2026-12-21",
+    "source": "https://appraiva.com/blog/meet-the-founders-finding-real-estate-deals-for-investors-with-ai-that-can-see",
+    "fact": "The Appraiva announcement URL listed in structured data returned HTTP 404 on 20 December 2026."
+  },
+  "fa/work/appraiva.html": {
+    "page": "fa/work/appraiva.html",
+    "previous": "207dbd259d94b62bdecc6d6d7fc26be0fec17d3a",
+    "corrected": "f51ae8e58411fa39d723ba38c9a6d8377bcedd73",
+    "date": "2026-12-21",
+    "source": "https://appraiva.com/blog/meet-the-founders-finding-real-estate-deals-for-investors-with-ai-that-can-see",
+    "fact": "The Appraiva launch URL returned HTTP 404 on 20 December 2026. Royal Abraj Group lists the current Appraiva and Royal Abraj roles.",
+    "current_roles": "https://royalabrajgroup.com/en/team"
+  },
+  "index.html": {
+    "page": "index.html",
+    "previous": "6311e13f89a7875fc0b195d6fb74b415467c3159",
+    "corrected": "5eda646c8efb3e11f1b48d12e48e997b463164b5",
+    "date": "2026-12-21",
+    "source": "https://appraiva.com/blog/meet-the-founders-finding-real-estate-deals-for-investors-with-ai-that-can-see",
+    "fact": "The Appraiva announcement URL listed in structured data returned HTTP 404 on 20 December 2026."
   },
   "work/appraiva.html": {
     "page": "work/appraiva.html",
