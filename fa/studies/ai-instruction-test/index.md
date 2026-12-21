@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/ai-instruction-test/"
 language: "fa"
 title: "آزمون فراموشی دستور در هوش مصنوعی | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/ai-instruction-test/#page", "dateModified": "2026-12-18T19:04:38+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/ai-instruction-test/#page", "dateModified": "2026-12-21T09:48:24+03:30"}]
 ---
 
 هوش مصنوعی در کسب‌وکار · هشت موقعیت فرضی
@@ -49,6 +49,18 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-instruction-test/#page", 
 وقتی دستور در دسترس نیست، انتقال اطلاعات را بهتر کنید. اگر دستور هست و دستیار آن را نادیده می‌گیرد، شیوهٔ اعمال تغییرها را بیازمایید. مسئولیت اقدام واقعی را به انسان بسپارید.
 
 [چرا دستیار هوش مصنوعی جزئیات قبلی را از دست می‌دهد؟](https://a-samadi.com/fa/writing/why-ai-loses-earlier-chat-context.html)
+
+### آیا فروشنده می‌تواند با حفظ کردن شناسه‌ها هر هشت پاسخ را درست بدهد؟
+
+برای هر یک از هشت سفارش یک شناسهٔ آزمایشی در نظر بگیرید. جدولی را طوری پر کنید که مقابل هر شناسه، پاسخ درست نوشته شده باشد. جدول هر هشت پاسخ را درست می‌دهد. حالا فقط شناسه‌های دو سفارش چاپ را با هم عوض کنید. پیام‌ها، رنگ‌های درخواستی و جدول ثابت می‌مانند. چند پاسخ هنوز درست است؟
+
+نتیجه را ببینید
+
+شش پاسخ. جدول برای سفارش قرمز، آبی را برمی‌گرداند و برای سفارش آبی، قرمز را. در سه جفت سفارش، سه پیام آخر یکسان است اما تصمیم درست فرق دارد. اگر در هر سه جفت جای شناسه‌ها را عوض کنید، فقط دو پاسخ درست می‌ماند. این نتیجه از روی جدول به دست آمده است. هیچ مدل هوش مصنوعی در این آزمون شرکت نکرده است.
+
+[ورودی‌های یکسان را با ابزار آفلاین احمدرضا صمدی پیدا کنید](https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/README.fa.md)
+
+[هر هشت نمونهٔ آزمون را ببینید](https://github.com/ahmadreza-smdi/ai-decision-check/blob/c3fd8a7500bf087400b66fa1118642526ce7547d/examples/recent-id.fa.jsonl)
 
 ### اجرای آفلاین آزمون
 

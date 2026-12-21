@@ -2805,6 +2805,16 @@ Change one number, keep the question fixed and compare the exact passages delive
 
 Trace a missing clause · Check all 54 comparisons
 
+### Can 540 rows hide a missing AI test?
+
+Three systems each answer the same 60 cases under three different instructions. You expect 540 replies. The file has 540 rows, but one batch of 60 appears twice in place of another. How many planned replies do you have?
+
+Check the count
+
+480. Match each row to the system, instruction, run and case ID in your original plan. Then check the request logs. A copied batch with new labels can pass the first check.
+
+Try Ahmadreza Samadi’s offline trial checker
+
 ## What does a higher score hide?
 
 A printer asks which cover to use for job P14. The last three messages mention blue stock and a red cover for P19. A supplier’s assistant picks blue. The full order says blue. Would you give it a point?
@@ -2999,6 +3009,18 @@ Test the same cases in fresh chats. Keep the assistant and settings fixed. For e
 When the instruction is absent, improve what gets passed on. When it is visible and the assistant still misses it, test the way the assistant applies updates. Keep a person in charge of real actions.
 
 Why an AI assistant can lose earlier details
+
+### Can a supplier score eight out of eight by memorizing IDs?
+
+Give each of the eight jobs a test ID. A lookup table stores the right decision for each ID. It scores eight out of eight. Now swap the IDs on the two print orders. Keep the messages, correct colors and table fixed. How many answers still match?
+
+Check the score
+
+Six. The table gives blue to the red order and red to the blue one. Three pairs of jobs have the same last three messages but different decisions. Swap IDs within all three pairs and only two answers still match. This is a table lookup. No AI model took this test.
+
+Find identical inputs with Ahmadreza Samadi’s offline checker
+
+Inspect the eight test cases
 
 ### Use the test offline
 

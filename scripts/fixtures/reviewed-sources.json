@@ -2731,7 +2731,8 @@
       "https://a-samadi.com/studies/ai-adoption-gap/",
       "https://a-samadi.com/studies/business-ai/",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/property/README.md",
-      "https://a-samadi.com/studies/ai-booking-confirmations/"
+      "https://a-samadi.com/studies/ai-booking-confirmations/",
+      "https://github.com/ahmadreza-smdi/ai-document-conflicts/tree/main/trial"
     ],
     "passages": [
       {
@@ -2808,9 +2809,15 @@
         "sources": [
           "https://a-samadi.com/studies/ai-booking-confirmations/"
         ]
+      },
+      {
+        "sha256": "3c24f04d2eeb02f0af36bbb1fa29dae294c95e7ee1fd00f1336740718100839b",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-document-conflicts/tree/main/trial"
+        ]
       }
     ],
-    "prose_sha256": "9cf57c5f84507fadb05a8594e9086bf0c6b9e817ff158875b4077316fd7fb1e9"
+    "prose_sha256": "59e3abc626f7259ed7f78b58b6273697c50bc7d35428b878e5d815d1e8ba9b42"
   },
   "fa/studies/business-ai/index.html": {
     "references": [
@@ -2830,7 +2837,8 @@
       "https://a-samadi.com/fa/studies/ai-adoption-gap/",
       "https://a-samadi.com/fa/studies/business-ai/",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/property/README.fa.md",
-      "https://a-samadi.com/fa/studies/ai-booking-confirmations/"
+      "https://a-samadi.com/fa/studies/ai-booking-confirmations/",
+      "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/trial/fa.md"
     ],
     "passages": [
       {
@@ -2907,9 +2915,15 @@
         "sources": [
           "https://a-samadi.com/fa/studies/ai-booking-confirmations/"
         ]
+      },
+      {
+        "sha256": "7e16f2a86351adcaea488abd5e52af71a8d5271f4f9a1fd7f80deac82617f321",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/trial/fa.md"
+        ]
       }
     ],
-    "prose_sha256": "6453775f3f4aab72f33e0e144085109cec9d68605ae30bcde6093969e5df91b5"
+    "prose_sha256": "e25dcdf3367fa0efdf5731ae5a5d64846b68d0fbca74f45b8f7425b494ee074b"
   },
   "studies/ai-citation-stability/index.html": {
     "references": [
@@ -3084,7 +3098,9 @@
       "https://a-samadi.com/studies/ai-instruction-test/answers-en.csv",
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/writing/why-ai-loses-earlier-chat-context.html",
-      "https://a-samadi.com/studies/ai-instruction-test/"
+      "https://a-samadi.com/studies/ai-instruction-test/",
+      "https://github.com/ahmadreza-smdi/ai-decision-check",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/c3fd8a7500bf087400b66fa1118642526ce7547d/examples/recent-id.en.jsonl"
     ],
     "passages": [
       {
@@ -3110,9 +3126,21 @@
         "sources": [
           "https://a-samadi.com/studies/ai-instruction-test/"
         ]
+      },
+      {
+        "sha256": "b07ea999dacbd23636ec3dd6198dcceb229f9bb636dd5096d95664cf27f420b1",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check"
+        ]
+      },
+      {
+        "sha256": "fff5a75e90c803e0d22a1dd76e0a3cce744b076582eb2ee3167a3e88951c09c8",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/c3fd8a7500bf087400b66fa1118642526ce7547d/examples/recent-id.en.jsonl"
+        ]
       }
     ],
-    "prose_sha256": "99bc28f4b85206c64788ce9316bc67e84dec977dd0dab48a349793116df979f5"
+    "prose_sha256": "ce9bd5e01df2c60053e726d49981b5d7ff06017d7d33bccf04af7925b26c9f2c"
   },
   "fa/studies/ai-instruction-test/index.html": {
     "references": [
@@ -3121,7 +3149,9 @@
       "https://a-samadi.com/studies/ai-instruction-test/answers-fa.csv",
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/fa/writing/why-ai-loses-earlier-chat-context.html",
-      "https://a-samadi.com/fa/studies/ai-instruction-test/"
+      "https://a-samadi.com/fa/studies/ai-instruction-test/",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/README.fa.md",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/c3fd8a7500bf087400b66fa1118642526ce7547d/examples/recent-id.fa.jsonl"
     ],
     "passages": [
       {
@@ -3147,9 +3177,21 @@
         "sources": [
           "https://a-samadi.com/fa/studies/ai-instruction-test/"
         ]
+      },
+      {
+        "sha256": "15c4d5338f808542a59597252d2564dcf38595822d77026ccf9338dfc6c97f2b",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/README.fa.md"
+        ]
+      },
+      {
+        "sha256": "735718e5a940ddeafadeea390e68c5df109018c3ca32e6eee468eef56d07692d",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/c3fd8a7500bf087400b66fa1118642526ce7547d/examples/recent-id.fa.jsonl"
+        ]
       }
     ],
-    "prose_sha256": "95d2259505a4944370791b5dfd126ec0fec9bea2c837cfcd772366bc7528a289"
+    "prose_sha256": "8352f67fb27f14550e2a23f889010b0955834b27a7a5c234b2e93f9674170306"
   },
   "ar/studies/ai-instruction-test/index.html": {
     "references": [
@@ -3159,7 +3201,9 @@
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/ar/writing/why-ai-loses-earlier-chat-context.html",
       "https://a-samadi.com/ar/studies/ai-instruction-test/",
-      "https://a-samadi.com/ar/studies/business-ai/"
+      "https://a-samadi.com/ar/studies/business-ai/",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/README.ar.md",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/c3fd8a7500bf087400b66fa1118642526ce7547d/examples/recent-id.ar.jsonl"
     ],
     "passages": [
       {
@@ -3191,9 +3235,21 @@
         "sources": [
           "https://a-samadi.com/ar/studies/business-ai/"
         ]
+      },
+      {
+        "sha256": "563f8ee5183cae83166a44186cf706e26ee7ba51abf666d3742b78fa1fbe5436",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/README.ar.md"
+        ]
+      },
+      {
+        "sha256": "1627676ce776c916273fcce2fafe5c9dc9b981d4fe93084d91cdc68c3f4beee2",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/c3fd8a7500bf087400b66fa1118642526ce7547d/examples/recent-id.ar.jsonl"
+        ]
       }
     ],
-    "prose_sha256": "9720d2faa6e70322ec918f380fc8e375322d9b2fe13fd487d544bb5ff4800fc2"
+    "prose_sha256": "720b7bcc15e316307c7ccc769223576b90066309fc18e044748cfce7d1cd05cd"
   },
   "ar/studies/business-ai/index.html": {
     "references": [
@@ -3213,7 +3269,8 @@
       "https://a-samadi.com/studies/ai-adoption-gap/",
       "https://a-samadi.com/ar/studies/business-ai/",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/property/README.ar.md",
-      "https://a-samadi.com/ar/studies/ai-booking-confirmations/"
+      "https://a-samadi.com/ar/studies/ai-booking-confirmations/",
+      "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/trial/ar.md"
     ],
     "passages": [
       {
@@ -3290,9 +3347,15 @@
         "sources": [
           "https://a-samadi.com/ar/studies/ai-booking-confirmations/"
         ]
+      },
+      {
+        "sha256": "87bb0abe60ce6245f888c5f7a6b1b43473bde79269c155ff428dd7a08ba6444c",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/trial/ar.md"
+        ]
       }
     ],
-    "prose_sha256": "dfe33ba76ca9694997d215b688b94cb55f047d8b91cff022ae71a0ce10a08cf1"
+    "prose_sha256": "22f8427c761a6ab22407b1993a6306a96a3d44672a07e7a9e37e28802d2fdfbc"
   },
   "studies/ai-booking-confirmations/index.html": {
     "references": [
