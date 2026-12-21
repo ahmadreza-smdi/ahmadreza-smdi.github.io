@@ -61,6 +61,8 @@ PRIVATE_COMPARISONS["studies/ai-instruction-test/index.html"] = (ROOT / "studies
 PRIVATE_COMPARISONS["fa/studies/ai-instruction-test/index.html"] = (ROOT / "studies/ai-instruction-test/test-fa.js").resolve()
 PRIVATE_COMPARISONS["ar/studies/ai-instruction-test/index.html"] = (ROOT / "studies/ai-instruction-test/test-ar.js").resolve()
 
+PRIVATE_COMPARISONS["ar/tools/compare-ai-offers/index.html"] = (ROOT / "ar/tools/compare-ai-offers/compare.js").resolve()
+
 def public_pages():
     pages = {}
     for item in ElementTree.parse(ROOT / 'sitemap.xml').findall('s:url/s:loc', NS):

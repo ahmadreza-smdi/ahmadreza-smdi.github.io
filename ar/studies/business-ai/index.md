@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/business-ai/"
 language: "ar"
 title: "دليل شراء الذكاء الاصطناعي للشركات | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateModified": "2026-12-21T09:19:25+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateModified": "2026-12-21T10:37:37+03:30"}]
 ---
 
 دليل المشتري · ديسمبر 2026
@@ -54,7 +54,7 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateMod
 
 احتفظ بكل خطوة مراجعة إلزامية حتى لو جعلت العرض مكلفاً. احسب المحاولات المتكررة كلّها، واحسب كل مهمة مقبولة مرة واحدة. قارن مهام متشابهة وقيّم تكلفة العمل المتبقي والتأخير والأخطاء على حدة.
 
-[جرّب أرقامك في حاسبة التكلفة بالإنجليزية](https://a-samadi.com/tools/ai-agent-cost-calculator/) [الحالات المئة بصيغة CSV](https://a-samadi.com/studies/business-ai/review-limits.csv)
+[قارن تكلفة عرضين بالحاسبة العربية](https://a-samadi.com/ar/tools/compare-ai-offers/) [حاسبة عرض واحد بالإنجليزية](https://a-samadi.com/tools/ai-agent-cost-calculator/) [الحالات المئة بصيغة CSV](https://a-samadi.com/studies/business-ai/review-limits.csv)
 
 ## هل يعلّق المساعد قرار الدفع؟
 
