@@ -3,13 +3,20 @@
   <id>https://a-samadi.com/studies/business-ai/feed.xml</id>
   <title>Business AI research · Ahmadreza Samadi</title>
   <subtitle>Studies, tests and a buyer’s guide for teams using AI at work.</subtitle>
-  <updated>2026-12-21T12:03:07Z</updated>
+  <updated>2026-12-21T15:42:05Z</updated>
   <link href="https://a-samadi.com/studies/business-ai/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://a-samadi.com/studies/business-ai/" rel="alternate" type="text/html" />
   <author>
     <name>Ahmadreza Samadi</name>
     <uri>https://a-samadi.com/about.html</uri>
   </author>
+  <entry>
+    <id>https://a-samadi.com/studies/ai-adoption-gap/</id>
+    <title>Are small firms catching up on AI in Europe?</title>
+    <updated>2026-12-21T15:42:05Z</updated>
+    <link href="https://a-samadi.com/studies/ai-adoption-gap/" rel="alternate" type="text/html" hreflang="en" />
+    <summary>AI use grew faster proportionally in small firms in 26 EU countries, yet the gap widened in 19. Check the 2025 and 2026 rates by country and company size.</summary>
+  </entry>
   <entry>
     <id>https://a-samadi.com/studies/ai-citation-stability/</id>
     <title>Do AI answers cite the same links twice?</title>
@@ -37,13 +44,6 @@
     <updated>2026-12-20T16:47:56Z</updated>
     <link href="https://a-samadi.com/studies/ai-booking-confirmations/" rel="alternate" type="text/html" hreflang="en" />
     <summary>Ahmadreza Samadi tests four rules for an AI booking assistant. See how one calendar entry can leave two people expecting a viewing. Includes code and data.</summary>
-  </entry>
-  <entry>
-    <id>https://a-samadi.com/studies/ai-adoption-gap/</id>
-    <title>Are small firms catching up on AI in Europe?</title>
-    <updated>2026-12-18T05:48:17Z</updated>
-    <link href="https://a-samadi.com/studies/ai-adoption-gap/" rel="alternate" type="text/html" hreflang="en" />
-    <summary>AI use grew faster proportionally in small firms in 26 EU countries, yet the gap widened in 19. Check the 2025 and 2026 rates by country and company size.</summary>
   </entry>
   <entry>
     <id>https://a-samadi.com/studies/ai-summary-missing-clauses/</id>
