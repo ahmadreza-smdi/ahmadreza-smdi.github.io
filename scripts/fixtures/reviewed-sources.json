@@ -2772,7 +2772,8 @@
       "https://github.com/ahmadreza-smdi/ai-document-conflicts/tree/main/dashboard",
       "https://a-samadi.com/studies/business-ai/feed.xml",
       "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/v1.0.0/README.md",
-      "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/v1.0.0/CITATION.cff"
+      "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/v1.0.0/CITATION.cff",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/58ae1b281f07b2e48f15d2d6e77ed8816cf37496/examples/retest/README.md"
     ],
     "passages": [
       {
@@ -2880,9 +2881,15 @@
           "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/v1.0.0/README.md",
           "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/v1.0.0/CITATION.cff"
         ]
+      },
+      {
+        "sha256": "3ca6b4528131f114332baaad986f0022650b080de926ca78d3984d285887ab26",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/58ae1b281f07b2e48f15d2d6e77ed8816cf37496/examples/retest/README.md"
+        ]
       }
     ],
-    "prose_sha256": "26306da061849d984c563bf60ad6d2f9f36c6474039b4dfd5d054096f25eb5ff"
+    "prose_sha256": "80b810db8c446509f13c6058701599f9fee79632f60e8b05980993c963edf054"
   },
   "fa/studies/business-ai/index.html": {
     "references": [
@@ -2908,7 +2915,8 @@
       "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/dashboard/fa.md",
       "https://a-samadi.com/fa/studies/business-ai/feed.xml",
       "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/v1.0.0/fa.md",
-      "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/v1.0.0/CITATION.cff"
+      "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/v1.0.0/CITATION.cff",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/58ae1b281f07b2e48f15d2d6e77ed8816cf37496/examples/retest/fa.md"
     ],
     "passages": [
       {
@@ -3016,9 +3024,15 @@
           "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/v1.0.0/fa.md",
           "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/v1.0.0/CITATION.cff"
         ]
+      },
+      {
+        "sha256": "ade78fbf4a48e5ab92d17092edb561be8117886d79897479e9c711141f2626f9",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/58ae1b281f07b2e48f15d2d6e77ed8816cf37496/examples/retest/fa.md"
+        ]
       }
     ],
-    "prose_sha256": "a7296464b310a6c60acbd5ad8733cfd330bb9d63b81711aad3d06cd15ba76bfb"
+    "prose_sha256": "e0d5c53c4f42c6fd6f3366193be9d98ca68938e82cc606860a26c4f3d2c607eb"
   },
   "studies/ai-citation-stability/index.html": {
     "references": [
@@ -3413,7 +3427,8 @@
       "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/dashboard/ar.md",
       "https://a-samadi.com/ar/studies/business-ai/feed.xml",
       "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/v1.0.0/ar.md",
-      "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/v1.0.0/CITATION.cff"
+      "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/v1.0.0/CITATION.cff",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/58ae1b281f07b2e48f15d2d6e77ed8816cf37496/examples/retest/ar.md"
     ],
     "passages": [
       {
@@ -3521,9 +3536,15 @@
           "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/v1.0.0/ar.md",
           "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/v1.0.0/CITATION.cff"
         ]
+      },
+      {
+        "sha256": "192ba3f7261d939807f81d9054d37374acab782929b70e4a72d8362ad7593221",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/58ae1b281f07b2e48f15d2d6e77ed8816cf37496/examples/retest/ar.md"
+        ]
       }
     ],
-    "prose_sha256": "be4f140f838e2c3fd3e06b7bfecea23b3b610a8dae95f8f741e94b8b735b7d43"
+    "prose_sha256": "e0996249e7afd446c07bd984bd6d3b5fd8b9a9031e3c214d8cd526c90a6c2294"
   },
   "studies/ai-booking-confirmations/index.html": {
     "references": [
