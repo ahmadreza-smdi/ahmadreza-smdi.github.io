@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/business-ai/"
 language: "fa"
 title: "پژوهش و ابزارهای هوش مصنوعی در کسب‌وکار | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/business-ai/#page", "dateModified": "2026-12-20T20:59:19+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/business-ai/#page", "dateModified": "2026-12-21T09:19:25+03:30"}]
 ---
 
 راهنمای خرید · دسامبر ۲۰۲۶
@@ -81,6 +81,16 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/business-ai/#page", "dateMod
 یک عدد را تغییر دهید و پرسش را ثابت نگه دارید. متن دقیق ورودی دستیار را در هر دو حالت مقایسه کنید. اگر هر دو بار فهرست قطعی‌ها غایب است، ابتدا شیوهٔ انتخاب فایل را بررسی کنید.
 
 [ردیابی بند جاافتاده](https://a-samadi.com/fa/studies/ai-summary-missing-clauses/) · [بررسی هر ۵۴ مقایسه](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/changes/fa.md)
+
+### چطور ممکن است در فایل ۵۴۰ ردیفی، بخشی از آزمون هوش مصنوعی جا افتاده باشد؟
+
+سه سامانه را با ۶۰ پروندهٔ یکسان می‌آزمایید. برای هر پرونده سه دستور متفاوت می‌دهید. انتظار دارید ۵۴۰ پاسخ بگیرید. فایل ۵۴۰ ردیف دارد، اما یک گروه ۶۰تایی به جای گروهی دیگر دوباره آمده است. چند پاسخ از برنامهٔ آزمون را تحویل گرفته‌اید؟
+
+بررسی تعداد پاسخ‌ها
+
+۴۸۰ پاسخ. نام سامانه، دستور، نوبت اجرا و شناسهٔ پرونده را در هر ردیف با برنامهٔ اولیه تطبیق دهید. سپس سابقهٔ درخواست‌ها را بررسی کنید. اگر برچسب‌های گروه تکراری عوض شده باشند، ممکن است بررسی اول تکرار را نشان ندهد.
+
+[راهنمای فارسی ابزار آفلاین احمدرضا صمدی برای بررسی کامل بودن آزمون](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/trial/fa.md)
 
 ## امتیاز بالاتر چه چیزی را پنهان می‌کند؟
 

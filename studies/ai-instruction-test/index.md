@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-instruction-test/"
 language: "en"
 title: "How to test missed AI instructions | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-instruction-test/#page", "dateModified": "2026-12-18T19:04:38+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-instruction-test/#page", "dateModified": "2026-12-21T09:48:24+03:30"}]
 ---
 
 Business AI · Eight fictional jobs
@@ -49,6 +49,18 @@ Test the same cases in fresh chats. Keep the assistant and settings fixed. For e
 When the instruction is absent, improve what gets passed on. When it is visible and the assistant still misses it, test the way the assistant applies updates. Keep a person in charge of real actions.
 
 [Why an AI assistant can lose earlier details](https://a-samadi.com/writing/why-ai-loses-earlier-chat-context.html)
+
+### Can a supplier score eight out of eight by memorizing IDs?
+
+Give each of the eight jobs a test ID. A lookup table stores the right decision for each ID. It scores eight out of eight. Now swap the IDs on the two print orders. Keep the messages, correct colors and table fixed. How many answers still match?
+
+Check the score
+
+Six. The table gives blue to the red order and red to the blue one. Three pairs of jobs have the same last three messages but different decisions. Swap IDs within all three pairs and only two answers still match. This is a table lookup. No AI model took this test.
+
+[Find identical inputs with Ahmadreza Samadi’s offline checker](https://github.com/ahmadreza-smdi/ai-decision-check)
+
+[Inspect the eight test cases](https://github.com/ahmadreza-smdi/ai-decision-check/blob/c3fd8a7500bf087400b66fa1118642526ce7547d/examples/recent-id.en.jsonl)
 
 ### Use the test offline
 

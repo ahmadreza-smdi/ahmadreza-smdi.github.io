@@ -20,7 +20,7 @@
       "author": {
         "@id": "https://a-samadi.com/#person"
       },
-      "dateModified": "2026-12-20T20:59:19+03:30",
+      "dateModified": "2026-12-21T09:19:25+03:30",
       "isAccessibleForFree": true,
       "breadcrumb": {
         "@id": "https://a-samadi.com/studies/business-ai/#breadcrumbs"
@@ -211,7 +211,11 @@
 <p><a href="https://a-samadi.com/studies/ai-document-conflicts/">See the warning counts</a> · <a href="https://a-samadi.com/tools/ai-document-test/">Try ten cases</a></p>
 <h3>Did the correction reach the assistant?</h3><p>In a separate test, a simple word search returned identical text before and after 11 of 36 corrections that changed the required decision. It took the top two files in the published order. The corrections came from 18 fictional cases. This test measured file selection without running an AI model.</p>
 <p>Change one number, keep the question fixed and compare the exact passages delivered. If the log is missing both times, inspect file selection first.</p>
-<p><a href="https://a-samadi.com/studies/ai-summary-missing-clauses/">Trace a missing clause</a> · <a href="https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/changes/README.md">Check all 54 comparisons</a></p></section>
+<p><a href="https://a-samadi.com/studies/ai-summary-missing-clauses/">Trace a missing clause</a> · <a href="https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/changes/README.md">Check all 54 comparisons</a></p>
+<h3 id="trial-coverage">Can 540 rows hide a missing AI test?</h3>
+<p>Three systems each answer the same 60 cases under three different instructions. You expect 540 replies. The file has 540 rows, but one batch of 60 appears twice in place of another. How many planned replies do you have?</p>
+<details><summary>Check the count</summary><p>480. Match each row to the system, instruction, run and case ID in your original plan. Then check the request logs. A copied batch with new labels can pass the first check.</p></details>
+<p><a href="https://github.com/ahmadreza-smdi/ai-document-conflicts/tree/main/trial">Try Ahmadreza Samadi’s offline trial checker</a></p></section>
 <section id="evaluate" class="narrow"><h2>What does a higher score hide?</h2>
 <p>A printer asks which cover to use for job P14. The last three messages mention blue stock and a red cover for P19. A supplier’s assistant picks blue. The full order says blue. Would you give it a point?</p>
 <details><summary>Score the answer twice</summary><p>Give it a point for matching the order and zero for evidence. Change one earlier message so P14 now needs red. The assistant sees the same three messages. It should ask for the instruction in both versions.</p></details>

@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/business-ai/"
 language: "en"
 title: "Business AI research and tools | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/business-ai/#page", "dateModified": "2026-12-20T20:59:19+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/business-ai/#page", "dateModified": "2026-12-21T09:19:25+03:30"}]
 ---
 
 A buyer’s guide · December 2026
@@ -81,6 +81,16 @@ In a separate test, a simple word search returned identical text before and afte
 Change one number, keep the question fixed and compare the exact passages delivered. If the log is missing both times, inspect file selection first.
 
 [Trace a missing clause](https://a-samadi.com/studies/ai-summary-missing-clauses/) · [Check all 54 comparisons](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/changes/README.md)
+
+### Can 540 rows hide a missing AI test?
+
+Three systems each answer the same 60 cases under three different instructions. You expect 540 replies. The file has 540 rows, but one batch of 60 appears twice in place of another. How many planned replies do you have?
+
+Check the count
+
+480. Match each row to the system, instruction, run and case ID in your original plan. Then check the request logs. A copied batch with new labels can pass the first check.
+
+[Try Ahmadreza Samadi’s offline trial checker](https://github.com/ahmadreza-smdi/ai-document-conflicts/tree/main/trial)
 
 ## What does a higher score hide?
 

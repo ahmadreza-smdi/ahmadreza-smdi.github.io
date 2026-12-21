@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/business-ai/"
 language: "ar"
 title: "دليل شراء الذكاء الاصطناعي للشركات | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateModified": "2026-12-20T20:59:19+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateModified": "2026-12-21T09:19:25+03:30"}]
 ---
 
 دليل المشتري · ديسمبر 2026
@@ -81,6 +81,16 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateMod
 غيّر رقماً واحداً، وأبقِ السؤال كما هو وقارن المقاطع التي وصلت فعلاً. إذا غاب سجل الانقطاع في المرّتين فابدأ بفحص اختيار الملفات.
 
 [تتبّع البند المفقود بالإنجليزية](https://a-samadi.com/studies/ai-summary-missing-clauses/) · [راجع المقارنات الـ54 بالإنجليزية](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/changes/README.md)
+
+### كيف يمكن أن ينقص اختبار للذكاء الاصطناعي رغم وجود ٥٤٠ صفاً؟
+
+تختبر ثلاثة أنظمة على الحالات الستين نفسها، وتستخدم ثلاث صيغ للتعليمات في كل حالة. تتوقع ٥٤٠ إجابة. يضم الملف ٥٤٠ صفاً، لكن مجموعة من ٦٠ إجابة تكررت مكان مجموعة أخرى. كم إجابة من الإجابات المخطط لها استلمت؟
+
+تحقّق من العدد
+
+٤٨٠ إجابة. طابق كل صف مع خطتك الأصلية بحسب النظام وصيغة التعليمات ورقم المحاولة ومعرّف الحالة. ثم راجع سجل الطلبات. قد تجتاز المجموعة المنسوخة الفحص الأول إذا تغيّرت تسمياتها.
+
+[دليل أحمد رضا صمدي لاستخدام أداة التحقق من اكتمال الاختبار دون اتصال بالإنترنت](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/trial/ar.md)
 
 ## ماذا قد تخفي الدرجة الأعلى؟
 

@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/ai-instruction-test/"
 language: "ar"
 title: "اختبار نسيان التعليمات في المحادثات | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/ai-instruction-test/#page", "dateModified": "2026-12-18T19:04:38+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/ai-instruction-test/#page", "dateModified": "2026-12-21T09:48:24+03:30"}]
 ---
 
 الذكاء الاصطناعي في العمل · ثماني مهام افتراضية
@@ -49,6 +49,18 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-instruction-test/#page", 
 عندما تغيب التعليمات، راجع ما ينتقل من معلومات. إن ظهرت التعليمات وتجاهلها المساعد، اختبر طريقة تطبيق التحديثات. اترك مسؤولية الإجراءات الفعلية لشخص.
 
 [لماذا يفقد المساعد تفاصيل سابقة؟](https://a-samadi.com/ar/writing/why-ai-loses-earlier-chat-context.html)
+
+### هل يستطيع المورّد تحقيق ثماني إجابات صحيحة بحفظ المعرّفات؟
+
+أعطِ كل طلب من الطلبات الثمانية معرّفًا للاختبار. سجّل في جدول القرار الصحيح لكل معرّف. يعطي الجدول ثماني إجابات صحيحة. الآن بدّل المعرّفين بين طلبَي الطباعة فقط، وأبقِ الرسائل والألوان المطلوبة والجدول كما هي. كم إجابة صحيحة تبقّت؟
+
+تحقّق من النتيجة
+
+ست إجابات. يختار الجدول الأزرق للطلب الأحمر والأحمر للطلب الأزرق. هناك ثلاثة أزواج من الطلبات تتطابق فيها الرسائل الثلاث الأخيرة ويختلف القرار الصحيح. إذا بدّلت المعرّفين داخل كل زوج، فلن تبقى سوى إجابتين صحيحتين. هذه نتيجة الرجوع إلى جدول. لم نختبر أي نموذج ذكاء اصطناعي هنا.
+
+[اكتشف المدخلات المتطابقة بأداة أحمد رضا صمدي التي تعمل دون اتصال](https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/README.ar.md)
+
+[اطّلع على حالات الاختبار الثماني](https://github.com/ahmadreza-smdi/ai-decision-check/blob/c3fd8a7500bf087400b66fa1118642526ce7547d/examples/recent-id.ar.jsonl)
 
 ### استخدم الاختبار دون اتصال
 
