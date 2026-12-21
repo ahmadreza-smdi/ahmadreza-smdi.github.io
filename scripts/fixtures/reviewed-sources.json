@@ -3270,7 +3270,8 @@
       "https://a-samadi.com/ar/studies/business-ai/",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/property/README.ar.md",
       "https://a-samadi.com/ar/studies/ai-booking-confirmations/",
-      "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/trial/ar.md"
+      "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/trial/ar.md",
+      "https://a-samadi.com/ar/tools/compare-ai-offers/"
     ],
     "passages": [
       {
@@ -3491,5 +3492,20 @@
       }
     ],
     "prose_sha256": "df0bdfbb2356eb39d573cd65bffeacf834501d197f8bab117b4549b3031c4296"
+  },
+  "ar/tools/compare-ai-offers/index.html": {
+    "references": [
+      "https://a-samadi.com/ar/studies/business-ai/#cost",
+      "https://a-samadi.com/studies/business-ai/review-limits.csv"
+    ],
+    "passages": [
+      {
+        "sha256": "fbb4ecab2dfd7a5684bf7cca79d5bacce475abcffe937d343bdae4ab0510524c",
+        "sources": [
+          "https://a-samadi.com/ar/studies/business-ai/#cost"
+        ]
+      }
+    ],
+    "prose_sha256": "259dfd46098ab60adbd1f4330e5532304450fa2bdc44d963b6bd101fd10ad4eb"
   }
 }

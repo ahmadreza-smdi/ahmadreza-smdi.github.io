@@ -3,14 +3,14 @@ canonical: "https://a-samadi.com/ar/writing/ai-agent-permissions-ability-authori
 language: "ar"
 title: "وكلاء الذكاء الاصطناعي: القدرة ليست صلاحية"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/writing/ai-agent-permissions-ability-authority.html#article", "datePublished": "2026-10-21T10:06:51+03:30", "dateModified": "2026-12-20T20:17:56+03:30"}, {"entity": "https://a-samadi.com/ar/writing/ai-agent-permissions-ability-authority.html", "dateModified": "2026-12-20T20:17:56+03:30"}, {"entity": "https://a-samadi.com/assets/writing/ai-agent-permissions-ability-authority/film.mp4#video", "uploadDate": "2026-10-21T10:00:31+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/writing/ai-agent-permissions-ability-authority.html#article", "datePublished": "2026-10-21T10:06:51+03:30", "dateModified": "2026-12-21T10:37:37+03:30"}, {"entity": "https://a-samadi.com/ar/writing/ai-agent-permissions-ability-authority.html", "dateModified": "2026-12-21T10:37:37+03:30"}, {"entity": "https://a-samadi.com/assets/writing/ai-agent-permissions-ability-authority/film.mp4#video", "uploadDate": "2026-10-21T10:00:31+03:30"}]
 ---
 
 # وكلاء الذكاء الاصطناعي: القدرة ليست صلاحية
 
 فاتورة افتراضية تشرح حدود القراءة وإعداد المسودات والموافقة في ذكاء الأعمال الاصطناعي.
 
-[أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · 2026-10-21 · تحديث ٢٠ ديسمبر ٢٠٢٦
+[أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · 2026-10-21 · تحديث ٢١ ديسمبر ٢٠٢٦
 
 فيلم إنجليزي بسرد اصطناعي وتسميات توضيحية إنجليزية. مينا والورشة والمساعد والفاتورة من وحي الخيال. رسوم متحركة أصلية وليست لقطات لاختبار منتج.
 
@@ -35,6 +35,8 @@ dates: [{"entity": "https://a-samadi.com/ar/writing/ai-agent-permissions-ability
 [هل تستشهد إجابتان عن صلاحيات الوكيل بالروابط نفسها؟](https://a-samadi.com/ar/studies/ai-citation-stability/)
 
 [قبل شراء النظام، كيف تختبر متى يتوقّف المساعد وتحسب تكلفة المراجعة؟](https://a-samadi.com/ar/studies/business-ai/)
+
+[قارن تكلفة مراجعة الفواتير في عرضين، مع احتساب المحاولات المكرّرة.](https://a-samadi.com/ar/tools/compare-ai-offers/)
 
 ## المصادر
 

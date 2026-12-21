@@ -116,8 +116,8 @@
       "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     ],
     "ar/writing/ai-agent-permissions-ability-authority.html": [
-      "837ffb1b3076557398258288a0ad204dfe149c5f149d7f269cc643aae53f0fc8",
-      "a35f73ae79a38bb1e62fa075985285d96abe182b20cd4f584ccf066f3628f57d",
+      "a8a8233b0c556dd3a70780ea57d59ee1b43e6e6a54143326d7d664f38e99ccc9",
+      "7a04bc288b2c941d44683b68cb2b7e0123e68043f45ae5d88078a8f1b1ede416",
       "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     ],
     "ar/writing/ai-agent-safety-boundaries.html": [
@@ -1696,8 +1696,8 @@
       "428b2c5d5b538b4babe594bdb46167dd56aa87f440123259b09937fba74c7ac4"
     ],
     "ar/studies/business-ai/index.html": [
-      "5d8b62ed53dc3a9be28682826b821d6ce81896c3410d5f53fe70e2402f0ad195",
-      "59f154c98b65162f7999d3f0b9e0a9d80a44eb444be6484daaba3d9b6bc99f5a",
+      "6dab95883537d70bb29f66462fe72d80fd43485951e515dd8c134fadeb833a61",
+      "ce5c7a583c1c5d7b5e727230f783105e3841462cfb84fe50d3747846e4561368",
       "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     ],
     "studies/ai-booking-confirmations/index.html": [
@@ -1713,6 +1713,11 @@
     "ar/studies/ai-booking-confirmations/index.html": [
       "ce5975e950fabe6ebe9debff8efc3c6765bf00d04f68fb157ca909ed1c5cd19a",
       "84b7b8781e0d24faaa878f2b8566f930a5af0b0b11d1fb69a53776daab349c68",
+      "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    ],
+    "ar/tools/compare-ai-offers/index.html": [
+      "2e9858ae0163a186af74d4d41401e24891d6481a3ebe8056039bfc3ca1b8a0df",
+      "6b4bdd7858b0c20dc635855b0b37d4a1518bf6839e002b2eed73462b435f115e",
       "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     ]
   },
@@ -1730,6 +1735,7 @@
     "css/rtl.css": "384ea3a1bbb8b26591eedd4be5c52518c71bcdf3c9b99f89d2e0c3d572efbe39",
     "css/site.css": "0621a253d94023e2862125372f5968e891fe87b3022c08dab4f1fdd7f90e0c1d",
     "css/styles.css": "e247fbacc01ff4aa220775d5d7b23de71a7ff55965d48dcb9a439d2291b8296d",
-    "css/valuation-range.css": "40950167df9781dd696c1159b26820000e276655cf2ba170386ed9de68b556c4"
+    "css/valuation-range.css": "40950167df9781dd696c1159b26820000e276655cf2ba170386ed9de68b556c4",
+    "ar/tools/compare-ai-offers/compare.css": "11129edd37b151946dfdf3aac855b85ac6e1ae31685c57fa38593d202c21729c"
   }
 }

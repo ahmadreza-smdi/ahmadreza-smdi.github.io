@@ -363,7 +363,7 @@
   "calculator": {
     "max_bytes": 278528,
     "max_task_ms": 300,
-    "code_sha256": "b1e355152c8abb96e05933b9a638e1a7416948bf74031024cc2beb8433105adb",
+    "code_sha256": "37bae331a8f0d1d2ef40b0707ba2039980c836cdefc0efccfe32b5e922f50029",
     "samples": {
       "tools/dubai-purchase-cost.html": {
         "html_sha256": "19f4850bd360bb626380993def2ad4115c3ccd6767a3407d3c28361aa34299d5",
@@ -419,6 +419,16 @@
         "html_sha256": "d685ba1e41e6578a1e34ea3c5c69049119e1aecbf799309f0d6c13b4cbceba50",
         "longest_task_ms": [
           0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "ar/tools/compare-ai-offers/index.html": {
+        "html_sha256": "eeba433c20ea4307b66394f9f82910269d20e37f46584ba3c41db230d0856bd7",
+        "longest_task_ms": [
+          60,
           0,
           0,
           0,
@@ -841,7 +851,7 @@
         ]
       },
       "ar/studies/business-ai/index.html": {
-        "html_sha256": "bfbfce1030ff2d543dd3368be851385ce029fb21777597b26dbd39dba4028d78",
+        "html_sha256": "b48db908740c8a2ad816d51771db9b94d905808789db63a588ae173c2f823ed3",
         "longest_task_ms": [
           0,
           0,
