@@ -112,8 +112,12 @@
           "path": "/studies/ai-adoption-gap/"
         },
         {
-          "label": "Business AI buyer’s guide, review costs and references for six studies",
+          "label": "Business AI buyer’s guide with review costs, supplier tests and study references",
           "path": "/studies/business-ai/"
+        },
+        {
+          "label": "Which questions did a search update get wrong? A fictional help centre test in English, Persian and Arabic",
+          "path": "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/v1.0.0/README.md"
         },
         {
           "label": "Which links did AI cite twice? Data from 24 pairs of answers and an offline comparison tool",

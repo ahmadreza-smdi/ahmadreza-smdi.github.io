@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/press.html"
 language: "en"
 title: "Ahmadreza Samadi press kit, biography and founder roles"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-21T13:13:04+03:30"}]
+dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-21T13:49:30+03:30"}]
 ---
 
 Ahmadreza Samadi
@@ -216,6 +216,8 @@ For written questions about published work or factual corrections, email [ahmadr
 
 - [AI use in small and large firms across Europe, with 27 country comparisons](https://a-samadi.com/studies/ai-adoption-gap/)
 
-- [Business AI buyer’s guide, review costs and references for six studies](https://a-samadi.com/studies/business-ai/)
+- [Business AI buyer’s guide with review costs, supplier tests and study references](https://a-samadi.com/studies/business-ai/)
+
+- [Which questions did a search update get wrong? A fictional help centre test in English, Persian and Arabic](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/v1.0.0/README.md)
 
 - [Which links did AI cite twice? Data from 24 pairs of answers and an offline comparison tool](https://a-samadi.com/studies/ai-citation-stability/)
