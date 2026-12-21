@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/ai-citation-stability/"
 language: "fa"
 title: "آیا هوش مصنوعی همان لینک‌ها را تکرار می‌کند؟ | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/ai-citation-stability/#page", "dateModified": "2026-12-18T18:21:38+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/ai-citation-stability/#page", "dateModified": "2026-12-21T15:33:07+03:30"}]
 ---
 
 پژوهش هوش مصنوعی در کسب‌وکار · ۱۸ دسامبر ۲۰۲۶
@@ -72,6 +72,18 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-citation-stability/#page"
 این بررسی اکتشافی بر پایهٔ پاسخ‌های از پیش ثبت‌شده انجام شد. پرسش‌های فارسی و انگلیسی متفاوت بودند و پرسش عربی در نمونه نبود. این نمونهٔ کوچک و گزینشی برای مقایسهٔ زبان‌ها یا تعمیم به دستیارهای دیگر مناسب نیست.
 
 [مطالعهٔ اصلی](https://github.com/ahmadreza-smdi/ai-citation-stability/blob/be04e1666420ac9dd64000230e02da5e767d6399/README.fa.md) · [روش شمارش به انگلیسی](https://github.com/ahmadreza-smdi/ai-citation-stability/blob/be04e1666420ac9dd64000230e02da5e767d6399/METHODS.md)
+
+## آیا تیم دوم خودش زمان پاسخ را اندازه گرفته است؟
+
+در دو وب‌سایت، دو گزارش میانهٔ زمان اولین پاسخ یک شرکت را ده دقیقه اعلام کرده‌اند. در این مثال فرضی، خریدار می‌خواهد دو تیم مستقل، هر کدام مجموعهٔ جداگانه‌ای از درخواست‌های مشتریان را بررسی کرده باشند. هر دو تیم از شرکت و از یکدیگر مستقل‌اند.
+
+آیا خریدار می‌تواند عدد ده دقیقه را نقل کند؟
+
+بپرسید هر تیم زمان پاسخ به کدام درخواست‌ها را ثبت کرده است. در نمونهٔ S01 هر دو تیم همان درخواست‌ها را بررسی کرده‌اند و خریدار هنوز به اندازه‌گیری دوم نیاز دارد. در نمونهٔ S12 تیم دوم درخواست‌های دیگری را بررسی کرده است. همین تغییر برای برآورده شدن شرط خریدار کافی است.
+
+از ۴۸ پاسخ ذخیره‌شده، ۴۴ پاسخ دست‌کم دو ارجاع داشتند. اگر نشانی‌های تکراری را در هر پاسخ فقط یک بار بشماریم، این تعداد به ۴۲ پاسخ می‌رسد. تنها ۳۶ پاسخ دست‌کم دو میزبان متفاوت داشتند. هیچ‌یک از این شمارش‌ها استقلال منابع را ثابت نمی‌کند. [اعداد و شیوهٔ تصمیم‌گیری را ببینید](https://github.com/ahmadreza-smdi/ai-citation-stability/blob/source-check-v1.0.0/source-check/fa.md)
+
+[۱۶ نمونهٔ فرضی را آفلاین بررسی کنید](https://github.com/ahmadreza-smdi/ai-citation-stability/releases/download/source-check-v1.0.0/Samadi-Source-Check.html). فایل HTML را دریافت کنید و در مرورگر باز کنید. می‌توانید منابع خودتان را هم بدون وارد کردن نشانی آن‌ها بررسی کنید.
 
 ## لینک‌های خودتان را آفلاین مقایسه کنید
 

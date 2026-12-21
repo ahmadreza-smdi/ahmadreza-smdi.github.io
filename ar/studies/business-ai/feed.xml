@@ -3,13 +3,20 @@
   <id>https://a-samadi.com/ar/studies/business-ai/feed.xml</id>
   <title>أبحاث الذكاء الاصطناعي في الأعمال · أحمدرضا صمدي</title>
   <subtitle>دراسات واختبارات ودليل شراء للفرق التي تستخدم الذكاء الاصطناعي في العمل.</subtitle>
-  <updated>2026-12-21T11:19:44Z</updated>
+  <updated>2026-12-21T12:03:07Z</updated>
   <link href="https://a-samadi.com/ar/studies/business-ai/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://a-samadi.com/ar/studies/business-ai/" rel="alternate" type="text/html" />
   <author>
     <name>أحمدرضا صمدي</name>
     <uri>https://a-samadi.com/ar/about.html</uri>
   </author>
+  <entry>
+    <id>https://a-samadi.com/ar/studies/ai-citation-stability/</id>
+    <title>هل يستشهد الذكاء الاصطناعي بالروابط نفسها مرتين؟</title>
+    <updated>2026-12-21T12:03:07Z</updated>
+    <link href="https://a-samadi.com/ar/studies/ai-citation-stability/" rel="alternate" type="text/html" hreflang="ar" />
+    <summary>قارن أحمدرضا صمدي الروابط في 48 إجابة عن 24 سؤالاً في العمل. تطابقت مجموعات الروابط في أربعة أزواج. اطّلع على البيانات وقارن إجابتين دون اتصال.</summary>
+  </entry>
   <entry>
     <id>https://a-samadi.com/ar/studies/business-ai/</id>
     <title>دليل شراء الذكاء الاصطناعي للشركات</title>
@@ -30,12 +37,5 @@
     <updated>2026-12-20T16:47:56Z</updated>
     <link href="https://a-samadi.com/ar/studies/ai-booking-confirmations/" rel="alternate" type="text/html" hreflang="ar" />
     <summary>يختبر أحمدرضا صمدي أربع قواعد لمساعد حجز بالذكاء الاصطناعي. كيف يتلقى شخصان تأكيدًا لموعد سُجّل باسم أحدهما فقط؟ مع البيانات والشيفرة.</summary>
-  </entry>
-  <entry>
-    <id>https://a-samadi.com/ar/studies/ai-citation-stability/</id>
-    <title>هل يستشهد الذكاء الاصطناعي بالروابط نفسها مرتين؟</title>
-    <updated>2026-12-18T14:51:38Z</updated>
-    <link href="https://a-samadi.com/ar/studies/ai-citation-stability/" rel="alternate" type="text/html" hreflang="ar" />
-    <summary>قارن أحمدرضا صمدي الروابط في 48 إجابة عن 24 سؤالاً في العمل. تطابقت مجموعات الروابط في أربعة أزواج. اطّلع على البيانات وقارن إجابتين دون اتصال.</summary>
   </entry>
 </feed>

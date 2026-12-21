@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-citation-stability/"
 language: "en"
 title: "Do AI answers cite the same links twice? | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-citation-stability/#page", "dateModified": "2026-12-18T18:21:38+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-citation-stability/#page", "dateModified": "2026-12-21T15:33:07+03:30"}]
 ---
 
 Business AI research · 18 December 2026
@@ -72,6 +72,18 @@ A page can move to another address or change at the same address. The study meas
 This exploratory analysis used previously collected answers. The questions differed by language, and none were in Arabic. The sample is too small and selective to compare languages or generalize to other assistants.
 
 [Read the original study](https://github.com/ahmadreza-smdi/ai-citation-stability/blob/be04e1666420ac9dd64000230e02da5e767d6399/README.md) · [Counting rules in English](https://github.com/ahmadreza-smdi/ai-citation-stability/blob/be04e1666420ac9dd64000230e02da5e767d6399/METHODS.md)
+
+## Did the second team measure it again?
+
+Two reports on different websites give the same figure for a supplier’s median time to first reply. Both say ten minutes. In this fictional case, the buyer needs two independent teams, each using its own set of customer requests. Both teams are independent of the supplier and each other.
+
+Can the buyer quote ten minutes?
+
+Ask which requests each team timed. In S01 both teams used the same requests, so the buyer still needs a second measurement. In S12 the second team used separate requests. That single change meets the buyer’s rule.
+
+We counted citations within each of the 48 saved answers. At least two citations appeared in 44 answers. Counting distinct URLs reduced that number to 42, and counting distinct hosts reduced it to 36. None of these counts establishes independence. [See the counts and the rule](https://github.com/ahmadreza-smdi/ai-citation-stability/tree/source-check-v1.0.0/source-check)
+
+[Try 16 fictional cases offline](https://github.com/ahmadreza-smdi/ai-citation-stability/releases/download/source-check-v1.0.0/Samadi-Source-Check.html). Download the HTML file and open it in a browser. You can also check your own sources without entering their addresses.
 
 ## Compare your own links offline
 
