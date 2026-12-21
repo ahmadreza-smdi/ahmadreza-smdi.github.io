@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <id>https://a-samadi.com/studies/business-ai/feed.xml</id>
+  <title>Business AI research · Ahmadreza Samadi</title>
+  <subtitle>Studies, tests and a buyer’s guide for teams using AI at work.</subtitle>
+  <updated>2026-12-21T08:56:31Z</updated>
+  <link href="https://a-samadi.com/studies/business-ai/feed.xml" rel="self" type="application/atom+xml" />
+  <link href="https://a-samadi.com/studies/business-ai/" rel="alternate" type="text/html" />
+  <author>
+    <name>Ahmadreza Samadi</name>
+    <uri>https://a-samadi.com/about.html</uri>
+  </author>
+  <entry>
+    <id>https://a-samadi.com/studies/business-ai/</id>
+    <title>Business AI research and tools</title>
+    <updated>2026-12-21T08:56:31Z</updated>
+    <link href="https://a-samadi.com/studies/business-ai/" rel="alternate" type="text/html" hreflang="en" />
+    <summary>Ahmadreza Samadi’s guide to testing business AI. Compare review costs, check conflicting documents and interpret European adoption figures.</summary>
+  </entry>
+  <entry>
+    <id>https://a-samadi.com/studies/ai-instruction-test/</id>
+    <title>Did the AI see the instruction?</title>
+    <updated>2026-12-21T06:18:24Z</updated>
+    <link href="https://a-samadi.com/studies/ai-instruction-test/" rel="alternate" type="text/html" hreflang="en" />
+    <summary>Ahmadreza Samadi’s free test for missed AI instructions. Compare the last three messages, a handoff and a full conversation across eight fictional jobs.</summary>
+  </entry>
+  <entry>
+    <id>https://a-samadi.com/studies/ai-booking-confirmations/</id>
+    <title>One viewing, two confirmations?</title>
+    <updated>2026-12-20T16:47:56Z</updated>
+    <link href="https://a-samadi.com/studies/ai-booking-confirmations/" rel="alternate" type="text/html" hreflang="en" />
+    <summary>Ahmadreza Samadi tests four rules for an AI booking assistant. See how one calendar entry can leave two people expecting a viewing. Includes code and data.</summary>
+  </entry>
+  <entry>
+    <id>https://a-samadi.com/studies/ai-citation-stability/</id>
+    <title>Do AI answers cite the same links twice?</title>
+    <updated>2026-12-18T14:51:38Z</updated>
+    <link href="https://a-samadi.com/studies/ai-citation-stability/" rel="alternate" type="text/html" hreflang="en" />
+    <summary>Ahmadreza Samadi compared 48 AI answers to 24 business questions. Four pairs cited identical sets of links. See the data and compare two answers offline.</summary>
+  </entry>
+  <entry>
+    <id>https://a-samadi.com/studies/ai-adoption-gap/</id>
+    <title>Are small firms catching up on AI in Europe?</title>
+    <updated>2026-12-18T05:48:17Z</updated>
+    <link href="https://a-samadi.com/studies/ai-adoption-gap/" rel="alternate" type="text/html" hreflang="en" />
+    <summary>AI use grew faster proportionally in small firms in 26 EU countries, yet the gap widened in 19. Check the 2025 and 2026 rates by country and company size.</summary>
+  </entry>
+  <entry>
+    <id>https://a-samadi.com/studies/ai-summary-missing-clauses/</id>
+    <title>Why did the AI summary miss a key clause?</title>
+    <updated>2026-12-18T04:14:49Z</updated>
+    <link href="https://a-samadi.com/studies/ai-summary-missing-clauses/" rel="alternate" type="text/html" hreflang="en" />
+    <summary>Trace a missing clause from source to summary. Test a change in notice period and check source coverage across 60 fictional cases.</summary>
+  </entry>
+  <entry>
+    <id>https://a-samadi.com/studies/ai-document-conflicts/</id>
+    <title>In our test, a short prompt raised clear warnings from 56% to 94%</title>
+    <updated>2026-12-17T10:48:55Z</updated>
+    <link href="https://a-samadi.com/studies/ai-document-conflicts/" rel="alternate" type="text/html" hreflang="en" />
+    <summary>Three models read short, conflicting documents. Clear warnings rose from 81 to 135 in 144 replies per condition when the prompt asked for a comparison.</summary>
+  </entry>
+  <entry>
+    <id>https://a-samadi.com/studies/business-ai-adoption/</id>
+    <title>AI use rose from 19.9% to 32.5% in a year among EU firms with 10+ people</title>
+    <updated>2026-12-16T13:43:00Z</updated>
+    <link href="https://a-samadi.com/studies/business-ai-adoption/" rel="alternate" type="text/html" hreflang="en" />
+    <summary>Compare AI use at European firms by size and industry in 2026. See where cost and privacy concerns changed among firms that considered AI but did not use it.</summary>
+  </entry>
+</feed>

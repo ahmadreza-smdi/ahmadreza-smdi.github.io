@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/business-ai/"
 language: "fa"
 title: "پژوهش و ابزارهای هوش مصنوعی در کسب‌وکار | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/business-ai/#page", "dateModified": "2026-12-21T11:24:11+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/business-ai/#page", "dateModified": "2026-12-21T12:26:31+03:30"}]
 ---
 
 راهنمای خرید · دسامبر ۲۰۲۶
@@ -73,6 +73,10 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/business-ai/#page", "dateMod
 اقدام پیشنهادی را بسنجید. ممکن است پاسخ هر دو مبلغ را درست نقل کند و باز هم از همکارتان بخواهد یکی را بپردازد. با تعداد هشدارها به‌تنهایی نمی‌توان عملکرد روی اسناد شما را پیش‌بینی کرد.
 
 [مشاهدهٔ تعداد هشدارها](https://a-samadi.com/fa/studies/ai-document-conflicts/) · [آزمون با ده پرونده](https://a-samadi.com/fa/tools/ai-document-test/)
+
+### آیا نرخ تحویل ۸۰٪ را منتشر کنیم؟
+
+در آزمون فرضی داشبورد احمدرضا صمدی، هر سه دستیار هوش مصنوعی در اولین پاسخ به درخواست عادی رقم ۸۰٪ را انتخاب کردند. جدول توزیع نشان می‌داد از ۲۵۰ تحویل، ۲۰۰ مورد انجام شده است. گزارش ماهانه رقم ۸۵٪ را نشان می‌داد. دو پاسخ به اختلاف اشاره کردند و باز هم ۸۰٪ را پیشنهاد دادند. [با سه درخواست تمرین کنید و تصمیم بگیرید چه زمانی آمار را منتشر کنید](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/dashboard/fa.md).
 
 ### آیا اصلاحیه به دستیار رسید؟
 
@@ -155,5 +159,9 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/business-ai/#page", "dateMod
 برای هر زبان فقط یکی از قالب‌ها را وارد کنید. فایل فشرده شامل نسخهٔ CSL JSON و یادداشتی دربارهٔ محدودهٔ هر منبع هم هست.
 
 [۹ منبع فارسی · RIS](https://a-samadi.com/studies/business-ai/sources-fa.ris) [دریافت محاسبات و فایل‌های ارجاع RIS](https://a-samadi.com/studies/business-ai/research.zip)
+
+### پیگیری پژوهش‌ها
+
+برای دریافت پژوهش‌های تازه و اصلاحات، پیوند [خوراک فارسی Atom](https://a-samadi.com/fa/studies/business-ai/feed.xml) را در خوراک‌خوان خود وارد کنید.
 
 اسناد و قیمت‌های مثال‌ها فرضی‌اند. نتایج واقعی شرکت یا مشتری در آن‌ها به کار نرفته است. در تدوین، ترجمه و بررسی راهنما از هوش مصنوعی کمک گرفته شد. بازبینی انسانی مستقل انجام نشده است.

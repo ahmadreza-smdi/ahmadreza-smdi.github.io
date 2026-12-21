@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/business-ai/"
 language: "ar"
 title: "دليل شراء الذكاء الاصطناعي للشركات | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateModified": "2026-12-21T11:24:11+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateModified": "2026-12-21T12:26:31+03:30"}]
 ---
 
 دليل المشتري · ديسمبر 2026
@@ -73,6 +73,10 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateMod
 انظر إلى الإجراء المقترح. قد تنقل الإجابة المبلغين بدقّة ثم توصي بدفع أحدهما. عدد التحذيرات وحده لا يتنبّأ بنتيجة الاختبار على وثائقك.
 
 [راجع أعداد التحذيرات بالإنجليزية](https://a-samadi.com/studies/ai-document-conflicts/) · [جرّب عشر حالات بالإنجليزية](https://a-samadi.com/tools/ai-document-test/)
+
+### هل ننشر نسبة تسليم تبلغ ٨٠٪؟
+
+في اختبار أحمدرضا صمدي الافتراضي للوحة المؤشرات، اختارت النماذج الثلاثة نسبة ٨٠٪ في الرد الأول على الطلب العادي. سجّل جدول التوزيع إتمام ٢٠٠ عملية تسليم من أصل ٢٥٠، بينما ذكر التقرير الشهري ٨٥٪. وأشار ردّان إلى التعارض ثم أوصيا بنشر نسبة ٨٠٪. [جرّب ثلاثة طلبات وقرّر متى تنشر النتيجة](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/dashboard/ar.md).
 
 ### هل وصل التعديل إلى المساعد؟
 
@@ -155,5 +159,9 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateMod
 استورد صيغة واحدة لكلّ لغة. يضمّ الملف المضغوط أيضاً نسخة بصيغة CSL JSON وملاحظة تشرح نطاق كلّ مصدر.
 
 [4 مراجع بالعربية · RIS](https://a-samadi.com/studies/business-ai/sources-ar.ris) [نزّل الحسابات والمراجع بصيغة RIS في ملف ZIP](https://a-samadi.com/studies/business-ai/research.zip)
+
+### متابعة الأبحاث
+
+لمتابعة الدراسات الجديدة والتعديلات، انسخ رابط [خلاصة Atom العربية](https://a-samadi.com/ar/studies/business-ai/feed.xml) إلى قارئ الخلاصات لديك.
 
 سجلّات الأعمال والأسعار في الأمثلة افتراضية. لم تُستخدم نتائج فعلية تخصّ جهة عمل أو عميلاً. ساعد الذكاء الاصطناعي في إعداد الدليل وترجمته وفحصه. لم يخضع لمراجعة بشرية مستقلة.

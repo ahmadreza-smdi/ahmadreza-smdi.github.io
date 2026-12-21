@@ -2740,7 +2740,9 @@
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/property/README.md",
       "https://a-samadi.com/studies/ai-booking-confirmations/",
       "https://github.com/ahmadreza-smdi/ai-document-conflicts/tree/main/trial",
-      "https://a-samadi.com/work/appraiva.html"
+      "https://a-samadi.com/work/appraiva.html",
+      "https://github.com/ahmadreza-smdi/ai-document-conflicts/tree/main/dashboard",
+      "https://a-samadi.com/studies/business-ai/feed.xml"
     ],
     "passages": [
       {
@@ -2829,9 +2831,21 @@
         "sources": [
           "https://a-samadi.com/work/appraiva.html"
         ]
+      },
+      {
+        "sha256": "30ef68df6b51f87612bd72a34845786a89ab7641d095dece00aafab5e1cbe964",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-document-conflicts/tree/main/dashboard"
+        ]
+      },
+      {
+        "sha256": "b67314c579cb15b8ac25c9bf6e6130269090a2e12db8fed9e96f97853347fc99",
+        "sources": [
+          "https://a-samadi.com/studies/business-ai/feed.xml"
+        ]
       }
     ],
-    "prose_sha256": "bfaf6ccf77eafc513f444615d8197d0c03a11c0d8722afee1d230c3fbd9e376b"
+    "prose_sha256": "07ce9f891de9c3b32f836685bd23d7eadc76f81169e9fa9b0ad3c9c4ac81932e"
   },
   "fa/studies/business-ai/index.html": {
     "references": [
@@ -2853,7 +2867,9 @@
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/property/README.fa.md",
       "https://a-samadi.com/fa/studies/ai-booking-confirmations/",
       "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/trial/fa.md",
-      "https://a-samadi.com/fa/work/appraiva.html"
+      "https://a-samadi.com/fa/work/appraiva.html",
+      "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/dashboard/fa.md",
+      "https://a-samadi.com/fa/studies/business-ai/feed.xml"
     ],
     "passages": [
       {
@@ -2942,9 +2958,21 @@
         "sources": [
           "https://a-samadi.com/fa/work/appraiva.html"
         ]
+      },
+      {
+        "sha256": "16a746460f19382f768c34d16e0aa8a43c0bb36a6144d2e4b6008297cdbc3725",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/dashboard/fa.md"
+        ]
+      },
+      {
+        "sha256": "b821ee911c99a8a61e08f53db7a96270c429d3d4fef9ef1557252fbe9013b4a7",
+        "sources": [
+          "https://a-samadi.com/fa/studies/business-ai/feed.xml"
+        ]
       }
     ],
-    "prose_sha256": "17a1daa79450ab6c9bea38db518e1af93a388c4fb5e1894d82c98c3044767cd6"
+    "prose_sha256": "3e64109e0996f1ceeea8999aaf21b30c8033f7f40f1c40ad7e196bb74a7f9d5d"
   },
   "studies/ai-citation-stability/index.html": {
     "references": [
@@ -3293,7 +3321,9 @@
       "https://a-samadi.com/ar/studies/ai-booking-confirmations/",
       "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/trial/ar.md",
       "https://a-samadi.com/ar/tools/compare-ai-offers/",
-      "https://a-samadi.com/ar/work/appraiva.html"
+      "https://a-samadi.com/ar/work/appraiva.html",
+      "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/dashboard/ar.md",
+      "https://a-samadi.com/ar/studies/business-ai/feed.xml"
     ],
     "passages": [
       {
@@ -3382,9 +3412,21 @@
         "sources": [
           "https://a-samadi.com/ar/work/appraiva.html"
         ]
+      },
+      {
+        "sha256": "4416d187040189f5d3627a044ab5f6ae1626267ad218e9d5cf4191b3b87a166a",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/dashboard/ar.md"
+        ]
+      },
+      {
+        "sha256": "25837389fd6c7e22de8174da1c95020085dbb9d0be166f97b3ba86336b7d3389",
+        "sources": [
+          "https://a-samadi.com/ar/studies/business-ai/feed.xml"
+        ]
       }
     ],
-    "prose_sha256": "026ecfc50b4bd37c896524639154bc46023c0c904ccf18451fabc8181cc74c3a"
+    "prose_sha256": "b530e006326952111694be6322f4b10ee1031550256b70cbd3374b5844190d6e"
   },
   "studies/ai-booking-confirmations/index.html": {
     "references": [
