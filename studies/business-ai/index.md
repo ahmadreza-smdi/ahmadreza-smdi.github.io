@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/business-ai/"
 language: "en"
 title: "Business AI research and tools | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/business-ai/#page", "dateModified": "2026-12-21T14:15:32+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/business-ai/#page", "dateModified": "2026-12-21T14:49:44+03:30"}]
 ---
 
 A buyer’s guide · December 2026
@@ -117,6 +117,8 @@ Give a supplier the last three messages from each of eight fictional jobs. Can a
 ### Can an AI support agent pass twice and still fail?
 
 In one split of the June 2025 τ²-bench telecom simulation, GPT-4.1 passed 42 of 114 tasks on the first try. It passed 30 of those again. On two further checks, 8 of the 30 failed at least once. Ask the supplier to reserve two runs for checking and show which tasks failed after two passes. [Check all 12 splits and the cost of retesting](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/58ae1b281f07b2e48f15d2d6e77ed8816cf37496/examples/retest/README.md)
+
+[Try the support agent retest calculator with your own results](https://a-samadi.com/tools/ai-support-retest/)
 
 ### Which questions did the search update get wrong?
 

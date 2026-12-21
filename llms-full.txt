@@ -66,6 +66,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 - [Dubai property purchase costs and buyer fee calculator](https://a-samadi.com/tools/dubai-purchase-cost.html): Estimate cash due on a completed Dubai home purchase. Enter the buyer’s share of registration and other fees, then compare the total with your written quotes.
 - [Valuation range checker](https://a-samadi.com/tools/valuation-range.html): Compare two to five estimates for one property. Check the spread between them and review the valuation date, currency and ownership interest.
 - [Dubai rental yield calculator for gross and net income](https://a-samadi.com/tools/dubai-rental-yield.html): Enter purchase price, rent, vacancy, service charges and other costs for a Dubai property. Compare gross yield with net operating yield for the same year.
+- [AI support agent retest calculator](https://a-samadi.com/tools/ai-support-retest/): Ahmadreza Samadi’s calculator compares one pass with two for an AI support agent. Use four trials to see which failures a retest catches and how much work it adds.
 
 ## Writing
 
@@ -232,6 +233,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Did the AI see the instruction? (Arabic)](https://a-samadi.com/ar/studies/ai-instruction-test/) · [Markdown](https://a-samadi.com/ar/studies/ai-instruction-test/index.md)
 * [Business AI research and tools (Arabic)](https://a-samadi.com/ar/studies/business-ai/) · [Markdown](https://a-samadi.com/ar/studies/business-ai/index.md)
 * [Rent vs owning: what do the cash-budget scenarios show? (Arabic)](https://a-samadi.com/ar/studies/rent-own-2026/) · [Markdown](https://a-samadi.com/ar/studies/rent-own-2026/index.md)
+* [AI support agent retest calculator (Arabic)](https://a-samadi.com/ar/tools/ai-support-retest/) · [Markdown](https://a-samadi.com/ar/tools/ai-support-retest/index.md)
 * [Before youbuild the AI. (Arabic)](https://a-samadi.com/ar/tools/before-you-build-ai.html) · [Markdown](https://a-samadi.com/ar/tools/before-you-build-ai.md)
 * [حاسبة تكلفة وكيل الذكاء الاصطناعي (Arabic)](https://a-samadi.com/ar/tools/compare-ai-offers/) · [Markdown](https://a-samadi.com/ar/tools/compare-ai-offers/index.md)
 * [AI in real estate (Arabic)](https://a-samadi.com/ar/topics/ai-real-estate.html) · [Markdown](https://a-samadi.com/ar/topics/ai-real-estate.md)
@@ -342,6 +344,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Rent vs owning: what do the cash-budget scenarios show? (Persian)](https://a-samadi.com/fa/studies/rent-own-2026/) · [Markdown](https://a-samadi.com/fa/studies/rent-own-2026/index.md)
 * [AI agent cost calculator for accepted results (Persian)](https://a-samadi.com/fa/tools/ai-agent-cost-calculator/) · [Markdown](https://a-samadi.com/fa/tools/ai-agent-cost-calculator/index.md)
 * [Does your AI speak up? (Persian)](https://a-samadi.com/fa/tools/ai-document-test/) · [Markdown](https://a-samadi.com/fa/tools/ai-document-test/index.md)
+* [AI support agent retest calculator (Persian)](https://a-samadi.com/fa/tools/ai-support-retest/) · [Markdown](https://a-samadi.com/fa/tools/ai-support-retest/index.md)
 * [Before youbuild the AI. (Persian)](https://a-samadi.com/fa/tools/before-you-build-ai.html) · [Markdown](https://a-samadi.com/fa/tools/before-you-build-ai.md)
 * [AI in real estate (Persian)](https://a-samadi.com/fa/topics/ai-real-estate.html) · [Markdown](https://a-samadi.com/fa/topics/ai-real-estate.md)
 * [AI and business systems (Persian)](https://a-samadi.com/fa/topics/business-systems-dubai.html) · [Markdown](https://a-samadi.com/fa/topics/business-systems-dubai.md)
@@ -448,6 +451,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Rent vs owning: what do the cash-budget scenarios show? · Markdown](https://a-samadi.com/studies/rent-own-2026/index.md)
 * [AI agent cost calculator for accepted results · Markdown](https://a-samadi.com/tools/ai-agent-cost-calculator/index.md)
 * [Does your AI speak up? · Markdown](https://a-samadi.com/tools/ai-document-test/index.md)
+* [AI support agent retest calculator · Markdown](https://a-samadi.com/tools/ai-support-retest/index.md)
 * [Before youbuild the AI. · Markdown](https://a-samadi.com/tools/before-you-build-ai.md)
 * [Dubai purchase-cost calculator:what cash does the purchase require? · Markdown](https://a-samadi.com/tools/dubai-purchase-cost.md)
 * [Dubai rental yield:what remains after costs? · Markdown](https://a-samadi.com/tools/dubai-rental-yield.md)
@@ -2862,6 +2866,8 @@ Give a supplier the last three messages from each of eight fictional jobs. Can a
 
 In one split of the June 2025 τ²-bench telecom simulation, GPT-4.1 passed 42 of 114 tasks on the first try. It passed 30 of those again. On two further checks, 8 of the 30 failed at least once. Ask the supplier to reserve two runs for checking and show which tasks failed after two passes. Check all 12 splits and the cost of retesting
 
+Try the support agent retest calculator with your own results
+
 ### Which questions did the search update get wrong?
 
 In my fictional help centre, a customer typed “The machine swallowed my card”. After an edit, the first result changed from a card article to a cash article. English search got 29 of 48 questions right, up from 28. Two fixes hid one new mistake. Ask the supplier for every question that used to find the right page and now misses it. Check the search results in three languages · Cite the study (v1.0.0)
@@ -3160,3 +3166,31 @@ Ahmadreza Samadi (2026). One viewing, two confirmations?
 Download the citation · RIS
 
 AI assisted with the code, analysis, writing and translations. No independent human review has been completed.
+
+# AI support agent retest calculator
+
+A support agent passed the same task twice. Would you let it answer a customer? In one split of a GPT-4.1 simulation, 30 tasks passed twice. Eight of those failed at least one of the two remaining checks. Use four runs per task to see what a second test changes.
+
+Analysis by Ahmadreza Samadi · Prepared with AI assistance. Calculations run in this browser.
+
+## What do 42 extra tests buy?
+
+In one split of the June 2025 τ²-bench telecom simulation, GPT-4.1 passed 42 of 114 tasks on the first run. Of those 42, 17 failed at least one of the two reserved checks. Retesting all 42 left 30 approvals, eight with a failed check. Study, data and citation files
+
+Of the 12 tasks held back, nine failed a check and three passed both. Ask a supplier how much staff time those 12 cases would need. Keep required human reviews in place.
+
+## Why does the calculator show different totals?
+
+The example uses runs 1 and 2 for screening and runs 3 and 4 for checking. The calculator tries every ordered pair of screening runs. Both rules use the same remaining checks. Each percentage divides decisions with a failed check by all approvals under that rule.
+
+Across the 12 choices for this GPT-4.1 simulation, 90 of 354 double passes had a failed check (25.42%). The decisions overlap. The four archived configurations cover the same 114 simulated tasks. These figures cannot predict customer incidents or rank today’s products.
+
+Try the example with one task that passes three times. If its only failure is the retest, both checks pass. If the failure is in a check, the retest passes. Here the extra test screens out no failures.
+
+## Sources and citation
+
+Samadi, Ahmadreza (2026). What does a second test buy for an AI support agent? AI workflow cost ledger, version 0.3.0. RIS · BibTeX
+
+The benchmark team supplied the simulated conversations and scores. Ahmadreza Samadi compared the two decision rules. This analysis has no independent review or endorsement. Original τ²-bench paper by Barres and colleagues
+
+Use this result when comparing suppliers

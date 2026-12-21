@@ -63,6 +63,10 @@ PRIVATE_COMPARISONS["ar/studies/ai-instruction-test/index.html"] = (ROOT / "stud
 
 PRIVATE_COMPARISONS["ar/tools/compare-ai-offers/index.html"] = (ROOT / "ar/tools/compare-ai-offers/compare.js").resolve()
 
+PRIVATE_COMPARISONS["ar/tools/ai-support-retest/index.html"] = (ROOT / "tools/ai-support-retest/screen.js").resolve()
+PRIVATE_COMPARISONS["fa/tools/ai-support-retest/index.html"] = (ROOT / "tools/ai-support-retest/screen.js").resolve()
+PRIVATE_COMPARISONS["tools/ai-support-retest/index.html"] = (ROOT / "tools/ai-support-retest/screen.js").resolve()
+
 def public_pages():
     pages = {}
     for item in ElementTree.parse(ROOT / 'sitemap.xml').findall('s:url/s:loc', NS):

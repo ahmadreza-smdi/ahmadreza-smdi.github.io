@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/business-ai/"
 language: "ar"
 title: "دليل شراء الذكاء الاصطناعي للشركات | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateModified": "2026-12-21T14:15:32+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateModified": "2026-12-21T14:49:44+03:30"}]
 ---
 
 دليل المشتري · ديسمبر 2026
@@ -117,6 +117,8 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateMod
 ### هل يمكن أن ينجح مساعد الدعم مرتين ثم يخفق؟
 
 في أحد تقسيمات نتائج محاكاة دعم عملاء الاتصالات في اختبار τ²-bench في يونيو ٢٠٢٥، نجح نموذج GPT-4.1 في ٤٢ مهمة من أصل ١١٤ في المحاولة الأولى. ونجح في ٣٠ منها مرة ثانية. وفي محاولتين إضافيتين للتحقق، أخفق في ٨ من هذه المهام الثلاثين مرة واحدة على الأقل. اطلب من المورّد تخصيص محاولتين للتحقق وتحديد المهام التي أخفق فيها المساعد بعد نجاحه مرتين. [راجع التقسيمات الاثني عشر وكلفة إعادة الاختبار](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/58ae1b281f07b2e48f15d2d6e77ed8816cf37496/examples/retest/ar.md)
+
+[جرّب حاسبة إعادة اختبار مساعد الدعم بأرقامك](https://a-samadi.com/ar/tools/ai-support-retest/)
 
 ### أيّ الأسئلة خسر إجابته الصحيحة بعد تحديث البحث؟
 
