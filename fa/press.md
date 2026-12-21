@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/press.html"
 language: "fa"
 title: "زندگی‌نامه و عکس رسمی احمدرضا صمدی برای رسانه‌ها و معرفی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi"}
-dates: [{"entity": "https://a-samadi.com/fa/press.html#press", "dateModified": "2026-12-15T02:39:58+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/press.html#press", "dateModified": "2026-12-21T13:13:04+03:30"}]
 ---
 
 احمدرضا صمدی
@@ -158,9 +158,9 @@ Ahmad Samadi
 
 Evidence Note؛ سازندهٔ یادداشت ادعا و منبع
 
-ادعا، تاریخ‌های منبع، شواهدِ ناموجود و بررسی بعدی را ثبت کنید. ابزار آفلاین انگلیسی با خروجی HTML، Markdown و JSON و امکان بازکردن دوبارهٔ فایل JSON. نسبت منبع با ادعا را خود کاربر ثبت می‌کند؛ ابزار صحت را مستقلاً تأیید نمی‌کند. نمونهٔ همراه ساختگی است.
+ادعا، تاریخ‌های منبع، شواهدِ ناموجود و بررسی بعدی را ثبت کنید. ابزار آفلاین انگلیسی با خروجی HTML، Markdown و JSON و امکان بازکردن دوبارهٔ فایل JSON. نسبت منبع با ادعا را خود کاربر ثبت می‌کند؛ ابزار صحت را مستقلاً تأیید نمی‌کند. نمونهٔ همراه ساختگی است. نسخهٔ ۰٫۱٫۱ پیش از جایگزین کردن یادداشت فعلی با نمونه یا فایل ذخیره‌شده، در صورت وجود محتوا از شما تأیید می‌خواهد. پیش از بارگذاری دوبارهٔ صفحه، فایل JSON را ذخیره کنید.
 
-[کد نسخهٔ منتشرشده و راهنما](https://github.com/ahmadreza-smdi/evidence-note/blob/v0.1.0/README.md) · [دانلود ابزار انگلیسی (ZIP)](https://github.com/ahmadreza-smdi/evidence-note/releases/download/v0.1.0/evidence-note-builder.zip) · [اطلاعات استناد](https://github.com/ahmadreza-smdi/evidence-note/blob/v0.1.0/CITATION.cff)
+[کد نسخهٔ منتشرشده و راهنما](https://github.com/ahmadreza-smdi/evidence-note/blob/v0.1.1/README.md) · [دانلود ابزار انگلیسی (ZIP)](https://github.com/ahmadreza-smdi/evidence-note/releases/download/v0.1.1/evidence-note-builder.zip) · [اطلاعات استناد](https://github.com/ahmadreza-smdi/evidence-note/blob/v0.1.1/CITATION.cff)
 
 ## پرسش‌های کتبی
 

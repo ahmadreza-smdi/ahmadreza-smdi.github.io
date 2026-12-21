@@ -67,5 +67,21 @@
     "source": "https://appraiva.com/blog/meet-the-founders-finding-real-estate-deals-for-investors-with-ai-that-can-see",
     "fact": "The Appraiva launch URL returned HTTP 404 on 20 December 2026. Royal Abraj Group lists the current Appraiva and Royal Abraj roles.",
     "current_roles": "https://royalabrajgroup.com/en/team"
+  },
+  "ar/press.html": {
+    "page": "ar/press.html",
+    "previous": "f495b08406bc0a2a2be4fdf57a15e7746d78c3d2",
+    "corrected": "521d4d5e7ff9e1790ac4e3685f8b3b348884b750",
+    "date": "2026-12-21",
+    "source": "https://github.com/ahmadreza-smdi/evidence-note/releases/tag/v0.1.1",
+    "fact": "The Evidence Note download omitted the warning that v0.1.0 immediately replaces a nonempty note on example load or valid JSON import. The corrected download, instructions and citation identify v0.1.1, which asks first."
+  },
+  "fa/press.html": {
+    "page": "fa/press.html",
+    "previous": "7ea23815fc5d6b9991935857ca75e8d1fe9b502b",
+    "corrected": "0a8f736b9fac967d0c7440a5eaa7b9e30c8d0253",
+    "date": "2026-12-21",
+    "source": "https://github.com/ahmadreza-smdi/evidence-note/releases/tag/v0.1.1",
+    "fact": "The Evidence Note download omitted the warning that v0.1.0 immediately replaces a nonempty note on example load or valid JSON import. The corrected download, instructions and citation identify v0.1.1, which asks first."
   }
 }

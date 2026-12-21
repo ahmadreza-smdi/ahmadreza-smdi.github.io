@@ -189,7 +189,7 @@
         },
         "evidence_note": {
           "title": "Evidence Note: a claim/source note editor",
-          "description": "Record one claim, source dates, missing evidence and the next check. Offline English tool with HTML, Markdown and JSON exports and local JSON restore. User-recorded source relationships are not independent verification. The supplied example is fictional.",
+          "description": "Record one claim, source dates, missing evidence and the next check. Offline English tool with HTML, Markdown and JSON exports and local JSON restore. User-recorded source relationships are not independent verification. The supplied example is fictional. Version 0.1.1 asks before replacing a nonempty note with the example or a saved file. Save JSON before reloading.",
           "link_labels": {
             "source": "Versioned source and instructions",
             "download": "Download the English tool (ZIP)",
@@ -377,7 +377,7 @@
         },
         "evidence_note": {
           "title": "Evidence Note؛ سازندهٔ یادداشت ادعا و منبع",
-          "description": "ادعا، تاریخ‌های منبع، شواهدِ ناموجود و بررسی بعدی را ثبت کنید. ابزار آفلاین انگلیسی با خروجی HTML، Markdown و JSON و امکان بازکردن دوبارهٔ فایل JSON. نسبت منبع با ادعا را خود کاربر ثبت می‌کند؛ ابزار صحت را مستقلاً تأیید نمی‌کند. نمونهٔ همراه ساختگی است.",
+          "description": "ادعا، تاریخ‌های منبع، شواهدِ ناموجود و بررسی بعدی را ثبت کنید. ابزار آفلاین انگلیسی با خروجی HTML، Markdown و JSON و امکان بازکردن دوبارهٔ فایل JSON. نسبت منبع با ادعا را خود کاربر ثبت می‌کند؛ ابزار صحت را مستقلاً تأیید نمی‌کند. نمونهٔ همراه ساختگی است. نسخهٔ ۰٫۱٫۱ پیش از جایگزین کردن یادداشت فعلی با نمونه یا فایل ذخیره‌شده، در صورت وجود محتوا از شما تأیید می‌خواهد. پیش از بارگذاری دوبارهٔ صفحه، فایل JSON را ذخیره کنید.",
           "link_labels": {
             "source": "کد نسخهٔ منتشرشده و راهنما",
             "download": "دانلود ابزار انگلیسی (ZIP)",
@@ -555,7 +555,7 @@
         },
         "evidence_note": {
           "title": "Evidence Note: محرّر ملاحظات الادعاء والمصدر",
-          "description": "سجّل ادعاءً واحدًا وتواريخ المصدر والأدلة الناقصة والخطوة التالية للمراجعة. أداة إنجليزية تعمل دون اتصال، وتصدّر HTML وMarkdown وJSON وتعيد فتح ملف JSON محليًا. يسجّل المستخدم علاقة المصدر بالادعاء؛ ولا تمثل تحققًا مستقلًا. المثال المرفق خيالي.",
+          "description": "سجّل ادعاءً واحدًا وتواريخ المصدر والأدلة الناقصة والخطوة التالية للمراجعة. أداة إنجليزية تعمل دون اتصال، وتصدّر HTML وMarkdown وJSON وتعيد فتح ملف JSON محليًا. يسجّل المستخدم علاقة المصدر بالادعاء؛ ولا تمثل تحققًا مستقلًا. المثال المرفق خيالي. يطلب الإصدار ٠٫١٫١ تأكيدك قبل استبدال ملاحظة غير فارغة بالمثال أو بملف محفوظ. احفظ ملف JSON قبل إعادة تحميل الصفحة.",
           "link_labels": {
             "source": "كود الإصدار والتعليمات",
             "download": "تنزيل الأداة الإنجليزية (ZIP)",
@@ -730,15 +730,15 @@
       "links": [
         {
           "id": "source",
-          "url": "https://github.com/ahmadreza-smdi/evidence-note/blob/v0.1.0/README.md"
+          "url": "https://github.com/ahmadreza-smdi/evidence-note/blob/v0.1.1/README.md"
         },
         {
           "id": "download",
-          "url": "https://github.com/ahmadreza-smdi/evidence-note/releases/download/v0.1.0/evidence-note-builder.zip"
+          "url": "https://github.com/ahmadreza-smdi/evidence-note/releases/download/v0.1.1/evidence-note-builder.zip"
         },
         {
           "id": "citation",
-          "url": "https://github.com/ahmadreza-smdi/evidence-note/blob/v0.1.0/CITATION.cff"
+          "url": "https://github.com/ahmadreza-smdi/evidence-note/blob/v0.1.1/CITATION.cff"
         }
       ]
     }
