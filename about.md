@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/about.html"
 language: "en"
 title: "Ahmadreza Samadi | Biography, Appraiva and Royal Abraj Group"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/about.html#profile", "dateModified": "2026-12-15T02:39:58+03:30"}, {"entity": "CreativeWork", "datePublished": "2024-01-12"}]
+dates: [{"entity": "https://a-samadi.com/about.html#profile", "dateModified": "2026-12-21T10:11:02+03:30"}, {"entity": "CreativeWork", "datePublished": "2024-01-12"}]
 ---
 
 Biography
@@ -192,7 +192,7 @@ Start with my [Instagram introduction](https://www.instagram.com/p/Ddox-SLilCX/)
 
 ## Public role sources
 
-[Appraiva’s founder page](https://appraiva.com/blog/meet-the-founders-finding-real-estate-deals-for-investors-with-ai-that-can-see) · [Royal Abraj Group’s leadership page](https://royalabrajgroup.com/en/team) describe the company work and roles referenced here.
+[Royal Abraj Group’s leadership page](https://royalabrajgroup.com/en/team) lists Ahmadreza Samadi’s current roles at Appraiva and Royal Abraj Group.
 
 ## Selected work and writing
 

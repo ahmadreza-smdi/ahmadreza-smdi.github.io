@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/work/appraiva.html"
 language: "fa"
 title: "نقش احمدرضا صمدی در Appraiva؛ از تصویر ملک تا جست‌وجو"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi"}
-dates: [{"entity": "https://a-samadi.com/fa/work/appraiva.html#webpage", "dateModified": "2026-12-15T02:39:58+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/work/appraiva.html#webpage", "dateModified": "2026-12-21T10:11:02+03:30"}]
 ---
 
 فعالیت حرفه‌ای
@@ -46,7 +46,7 @@ dates: [{"entity": "https://a-samadi.com/fa/work/appraiva.html#webpage", "dateMo
 
 ## غنی‌سازی داده‌های ملک چه چیزی به یک تصویر اضافه می‌کند؟
 
-داده‌های ملک می‌توانند زمینهٔ یک تصویر را روشن کنند: تصویر به کدام ملک مربوط است، اطلاعات چه زمانی ثبت شده و چه چیزهایی هنوز نیاز به بررسی دارند. [معرفی بنیان‌گذاران Appraiva](https://appraiva.com/blog/meet-the-founders-finding-real-estate-deals-for-investors-with-ai-that-can-see) یکی از منابع عمومی موجود دربارهٔ شرکت است.
+داده‌های ملک می‌توانند زمینهٔ یک تصویر را روشن کنند: تصویر به کدام ملک مربوط است، اطلاعات چه زمانی ثبت شده و چه چیزهایی هنوز نیاز به بررسی دارند.
 
 ## یک مشاهده چگونه به پژوهشی مفید تبدیل می‌شود؟
 
@@ -70,6 +70,6 @@ dates: [{"entity": "https://a-samadi.com/fa/work/appraiva.html#webpage", "dateMo
 
 ## منبع عمومی
 
-[اعلامیهٔ بنیان‌گذاران و راه‌اندازی Appraiva، ۱۲ ژانویهٔ ۲۰۲۴](https://appraiva.com/blog/meet-the-founders-finding-real-estate-deals-for-investors-with-ai-that-can-see)، احمدرضا صمدی را با عنوان هم‌بنیان‌گذار و معمار ارشد داده معرفی می‌کند و نسخهٔ بتای اولیهٔ پلتفرم در همان زمان را شرح می‌دهد. این عنوان تاریخی و اشاره به بتا مربوط به ژانویهٔ ۲۰۲۴ است؛ عنوان فعلی او هم‌بنیان‌گذار و راهبر فنی است.
+اعلامیهٔ بنیان‌گذاران و راه‌اندازی Appraiva، ۱۲ ژانویهٔ ۲۰۲۴، احمدرضا صمدی را با عنوان هم‌بنیان‌گذار و معمار ارشد داده معرفی می‌کند و نسخهٔ بتای اولیهٔ پلتفرم در همان زمان را شرح می‌دهد. این عنوان تاریخی و اشاره به بتا مربوط به ژانویهٔ ۲۰۲۴ است؛ [عنوان فعلی او هم‌بنیان‌گذار و راهبر فنی است](https://royalabrajgroup.com/en/team).
 
 ادامهٔ مطالعه: [ایده‌های اصلی (انگلیسی)](https://a-samadi.com/ideas.html) · [مسیر مطالعهٔ مرتبط](https://a-samadi.com/fa/topics/ai-real-estate.html)
