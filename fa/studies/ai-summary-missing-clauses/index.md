@@ -127,6 +127,8 @@ P1108 · P1211 · P1464 · P2556 · P3406 · P4362 · P4683 · P2097
 
 احمدرضا صمدی (۲۰۲۶). [چرا یک بند مهم از خلاصهٔ هوش مصنوعی جا می‌افتد؟](https://a-samadi.com/fa/studies/ai-summary-missing-clauses/) · نسخهٔ ۱٫۰.
 
+[دریافت مشخصات این منبع (RIS)](https://a-samadi.com/fa/studies/ai-summary-missing-clauses/samadi-ai-summary-missing-clauses-fa.ris)
+
 این تحلیل از مثال‌ها و پاسخ‌نامهٔ عمومی پژوهش اولیه استفاده می‌کند. پژوهش اولیه پاسخ‌های دستیار را ارزیابی کرد. صف‌های انتظار و سقف سند در اینجا محاسبات جداگانه‌ای هستند.
 
 [پژوهش اصلی اسناد](https://a-samadi.com/fa/studies/ai-document-conflicts/) · [بایگانی عمومی پژوهش اصلی](https://a-samadi.com/studies/ai-document-conflicts/rebuild.zip)

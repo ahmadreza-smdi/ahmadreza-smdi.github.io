@@ -312,6 +312,8 @@ The CSV lists all 27 countries and the EU aggregate separately, including the fl
 
 Ahmadreza Samadi (2026). [Are small firms catching up on AI in Europe?](https://a-samadi.com/studies/ai-adoption-gap/) Business AI in Europe · 2025–26 · v1.0.
 
+[Download this reference (RIS)](https://a-samadi.com/studies/ai-adoption-gap/samadi-ai-adoption-gap-en.ris)
+
 The earlier study reported the EU figures and the widening gap. The relative growth comparison and the count across countries are separate exploratory calculations made after examining those data.
 
 [Business AI in Europe · 2026](https://a-samadi.com/studies/business-ai-adoption/) · [Original study archive · ZIP](https://a-samadi.com/studies/business-ai-adoption/reproduce.zip) · [Eurostat · isoc_e_aits](https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en)

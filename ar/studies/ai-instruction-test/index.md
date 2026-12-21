@@ -74,6 +74,8 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-instruction-test/#page", 
 
 ### توثيق الاختبار
 
-أحمدرضا صمدي (2026). [اختبار نقل التعليمات إلى مساعد الذكاء الاصطناعي](https://a-samadi.com/ar/studies/ai-instruction-test/).
+أحمدرضا صمدي (2026). [اختبار نسيان التعليمات في المحادثات](https://a-samadi.com/ar/studies/ai-instruction-test/).
+
+[تنزيل بيانات هذا المرجع (RIS)](https://a-samadi.com/ar/studies/ai-instruction-test/samadi-ai-instruction-test-ar.ris)
 
 استُخدم الذكاء الاصطناعي في إعداد الأمثلة والترجمة والتحقّق. لم تُجرَ مراجعة بشرية مستقلة.

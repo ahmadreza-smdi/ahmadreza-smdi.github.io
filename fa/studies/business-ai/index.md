@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/business-ai/"
 language: "fa"
 title: "پژوهش و ابزارهای هوش مصنوعی در کسب‌وکار | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/business-ai/#page", "dateModified": "2026-12-21T12:26:31+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/business-ai/#page", "dateModified": "2026-12-21T13:37:07+03:30"}]
 ---
 
 راهنمای خرید · دسامبر ۲۰۲۶
@@ -113,6 +113,10 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/business-ai/#page", "dateMod
 [هشت کار را بیازمایید و دو روش امتیازدهی را مقایسه کنید](https://a-samadi.com/fa/studies/ai-instruction-test/#scoring)
 
 از هر یک از هشت سفارش فرضی فقط سه پیام آخر را به فروشنده بدهید. آیا می‌توان با یک قاعدهٔ ثابت به ۹۰ درصد پاسخ درست رسید؟ [ابزار آفلاین را امتحان کنید](https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/README.fa.md). در بعضی سفارش‌ها پیام‌ها یکسان‌اند اما تصمیم درست فرق می‌کند. حداکثر پنج تصمیم از هشت تصمیم می‌تواند درست باشد. به هیچ مدلی امتیاز داده نشده است.
+
+### بعد از به‌روزرسانی جست‌وجو، کدام سؤال‌ها به صفحهٔ اشتباه می‌رسند؟
+
+در آزمون فرضی‌ام، مشتری نوشت «دستگاه کارتم رو قورت داد». بعد از یک تغییر، به‌جای راهنمای کارتِ گیرکرده در خودپرداز، راهنمای پول نقد در صدر نتایج آمد. از ۴۸ پرسش فارسی، تعداد پاسخ‌های درست از ۲۳ به ۲۴ رسید. دو خطا رفع شد و یک خطای تازه پیش آمد. از تأمین‌کننده فهرست پرسش‌هایی را بخواهید که قبلاً به صفحهٔ درست می‌رسیدند و حالا نمی‌رسند. [بررسی نتایج جست‌وجو در سه زبان](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/v1.0.0/fa.md) · [مشخصات پژوهش برای ارجاع (نسخهٔ ۱٫۰٫۰)](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/v1.0.0/CITATION.cff)
 
 ### آیا ممکن است هر چهار پاسخ اتفاقی درست باشند؟
 

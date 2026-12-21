@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/business-ai/"
 language: "en"
 title: "Business AI research and tools | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/business-ai/#page", "dateModified": "2026-12-21T12:26:31+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/business-ai/#page", "dateModified": "2026-12-21T13:37:07+03:30"}]
 ---
 
 A buyer’s guide · December 2026
@@ -113,6 +113,10 @@ Before the demonstration, write down which message authorizes each action and wh
 [Try the eight jobs and compare the scoring rules](https://a-samadi.com/studies/ai-instruction-test/#scoring)
 
 Give a supplier the last three messages from each of eight fictional jobs. Can a fixed rule get 90% right? [Try the offline checker](https://github.com/ahmadreza-smdi/ai-decision-check). The same messages call for different decisions. At most five of the eight decisions can match. No model was scored.
+
+### Which questions did the search update get wrong?
+
+In my fictional help centre, a customer typed “The machine swallowed my card”. After an edit, the first result changed from a card article to a cash article. English search got 29 of 48 questions right, up from 28. Two fixes hid one new mistake. Ask the supplier for every question that used to find the right page and now misses it. [Check the search results in three languages](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/v1.0.0/README.md) · [Cite the study (v1.0.0)](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/v1.0.0/CITATION.cff)
 
 ### Could four correct answers be a lucky guess?
 

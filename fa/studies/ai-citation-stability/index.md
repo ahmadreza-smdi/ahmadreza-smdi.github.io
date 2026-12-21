@@ -89,6 +89,8 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-citation-stability/#page"
 
 ### ارجاع به این مقایسه
 
-احمدرضا صمدی (۲۰۲۶). [آیا هوش مصنوعی دوباره به همان لینک‌ها ارجاع می‌دهد؟](https://a-samadi.com/fa/studies/ai-citation-stability/)
+احمدرضا صمدی (۲۰۲۶). [آیا هوش مصنوعی همان لینک‌ها را تکرار می‌کند؟](https://a-samadi.com/fa/studies/ai-citation-stability/)
+
+[دریافت مشخصات این منبع (RIS)](https://a-samadi.com/fa/studies/ai-citation-stability/samadi-ai-citation-stability-fa.ris)
 
 در تحلیل، بررسی، نگارش و ترجمه از هوش مصنوعی کمک گرفته شده است. این کار بازبینی انسانی مستقل نداشته است.
