@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/press.html"
 language: "ar"
 title: "السيرة المهنية والصورة الرسمية لأحمدرضا صمدي للصحافة"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi"}
-dates: [{"entity": "https://a-samadi.com/ar/press.html#press", "dateModified": "2026-12-15T02:39:58+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/press.html#press", "dateModified": "2026-12-21T13:13:04+03:30"}]
 ---
 
 أحمدرضا صمدي
@@ -158,9 +158,9 @@ Ahmad Samadi
 
 Evidence Note: محرّر ملاحظات الادعاء والمصدر
 
-سجّل ادعاءً واحدًا وتواريخ المصدر والأدلة الناقصة والخطوة التالية للمراجعة. أداة إنجليزية تعمل دون اتصال، وتصدّر HTML وMarkdown وJSON وتعيد فتح ملف JSON محليًا. يسجّل المستخدم علاقة المصدر بالادعاء؛ ولا تمثل تحققًا مستقلًا. المثال المرفق خيالي.
+سجّل ادعاءً واحدًا وتواريخ المصدر والأدلة الناقصة والخطوة التالية للمراجعة. أداة إنجليزية تعمل دون اتصال، وتصدّر HTML وMarkdown وJSON وتعيد فتح ملف JSON محليًا. يسجّل المستخدم علاقة المصدر بالادعاء؛ ولا تمثل تحققًا مستقلًا. المثال المرفق خيالي. يطلب الإصدار ٠٫١٫١ تأكيدك قبل استبدال ملاحظة غير فارغة بالمثال أو بملف محفوظ. احفظ ملف JSON قبل إعادة تحميل الصفحة.
 
-[كود الإصدار والتعليمات](https://github.com/ahmadreza-smdi/evidence-note/blob/v0.1.0/README.md) · [تنزيل الأداة الإنجليزية (ZIP)](https://github.com/ahmadreza-smdi/evidence-note/releases/download/v0.1.0/evidence-note-builder.zip) · [بيانات الاستشهاد](https://github.com/ahmadreza-smdi/evidence-note/blob/v0.1.0/CITATION.cff)
+[كود الإصدار والتعليمات](https://github.com/ahmadreza-smdi/evidence-note/blob/v0.1.1/README.md) · [تنزيل الأداة الإنجليزية (ZIP)](https://github.com/ahmadreza-smdi/evidence-note/releases/download/v0.1.1/evidence-note-builder.zip) · [بيانات الاستشهاد](https://github.com/ahmadreza-smdi/evidence-note/blob/v0.1.1/CITATION.cff)
 
 ## الاستفسارات المكتوبة
 

@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/press.html"
 language: "en"
 title: "Ahmadreza Samadi press kit, biography and founder roles"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-21T11:51:42+03:30"}]
+dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-21T13:13:04+03:30"}]
 ---
 
 Ahmadreza Samadi
@@ -184,9 +184,9 @@ An offline English exercise with six fictional cases and eighteen answer-specifi
 
 Evidence Note: a claim/source note editor
 
-Record one claim, source dates, missing evidence and the next check. Offline English tool with HTML, Markdown and JSON exports and local JSON restore. User-recorded source relationships are not independent verification. The supplied example is fictional.
+Record one claim, source dates, missing evidence and the next check. Offline English tool with HTML, Markdown and JSON exports and local JSON restore. User-recorded source relationships are not independent verification. The supplied example is fictional. Version 0.1.1 asks before replacing a nonempty note with the example or a saved file. Save JSON before reloading.
 
-[Versioned source and instructions](https://github.com/ahmadreza-smdi/evidence-note/blob/v0.1.0/README.md) · [Download the English tool (ZIP)](https://github.com/ahmadreza-smdi/evidence-note/releases/download/v0.1.0/evidence-note-builder.zip) · [Citation metadata](https://github.com/ahmadreza-smdi/evidence-note/blob/v0.1.0/CITATION.cff)
+[Versioned source and instructions](https://github.com/ahmadreza-smdi/evidence-note/blob/v0.1.1/README.md) · [Download the English tool (ZIP)](https://github.com/ahmadreza-smdi/evidence-note/releases/download/v0.1.1/evidence-note-builder.zip) · [Citation metadata](https://github.com/ahmadreza-smdi/evidence-note/blob/v0.1.1/CITATION.cff)
 
 ## Written enquiries
 
