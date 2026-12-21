@@ -3047,7 +3047,9 @@
       "https://github.com/ahmadreza-smdi/ai-citation-stability/blob/be04e1666420ac9dd64000230e02da5e767d6399/README.md",
       "https://github.com/ahmadreza-smdi/ai-citation-stability/blob/be04e1666420ac9dd64000230e02da5e767d6399/METHODS.md",
       "https://a-samadi.com/studies/ai-citation-stability/",
-      "https://a-samadi.com/studies/ai-citation-stability/samadi-ai-citation-stability-en.ris"
+      "https://a-samadi.com/studies/ai-citation-stability/samadi-ai-citation-stability-en.ris",
+      "https://github.com/ahmadreza-smdi/ai-citation-stability/tree/source-check-v1.0.0/source-check",
+      "https://github.com/ahmadreza-smdi/ai-citation-stability/releases/download/source-check-v1.0.0/Samadi-Source-Check.html"
     ],
     "passages": [
       {
@@ -3092,9 +3094,21 @@
         "sources": [
           "https://a-samadi.com/studies/ai-citation-stability/samadi-ai-citation-stability-en.ris"
         ]
+      },
+      {
+        "sha256": "3bbad6610bf374caf2d7351d7308b50e5737a33c5f23ad6fcd50615e573ada5e",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-citation-stability/tree/source-check-v1.0.0/source-check"
+        ]
+      },
+      {
+        "sha256": "eccdb594356ab52d15cf09def3616b61adbb1a463151e962187b070cbfd13beb",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-citation-stability/releases/download/source-check-v1.0.0/Samadi-Source-Check.html"
+        ]
       }
     ],
-    "prose_sha256": "4844d4ea7e68294e905f13668ee0c0fd5a60fbf5910b496d08ab748bc470b921"
+    "prose_sha256": "5a0612a1c4b859aeeec12dc44c5c364d4bc90622d6492cbd337be6d29eb91d81"
   },
   "fa/studies/ai-citation-stability/index.html": {
     "references": [
@@ -3107,7 +3121,9 @@
       "https://github.com/ahmadreza-smdi/ai-citation-stability/blob/be04e1666420ac9dd64000230e02da5e767d6399/README.fa.md",
       "https://github.com/ahmadreza-smdi/ai-citation-stability/blob/be04e1666420ac9dd64000230e02da5e767d6399/METHODS.md",
       "https://a-samadi.com/fa/studies/ai-citation-stability/",
-      "https://a-samadi.com/fa/studies/ai-citation-stability/samadi-ai-citation-stability-fa.ris"
+      "https://a-samadi.com/fa/studies/ai-citation-stability/samadi-ai-citation-stability-fa.ris",
+      "https://github.com/ahmadreza-smdi/ai-citation-stability/blob/source-check-v1.0.0/source-check/fa.md",
+      "https://github.com/ahmadreza-smdi/ai-citation-stability/releases/download/source-check-v1.0.0/Samadi-Source-Check.html"
     ],
     "passages": [
       {
@@ -3152,9 +3168,21 @@
         "sources": [
           "https://a-samadi.com/fa/studies/ai-citation-stability/samadi-ai-citation-stability-fa.ris"
         ]
+      },
+      {
+        "sha256": "db7c459e613113e721a3ed2d6499a5a58a8901a28854a48808add14a7ceb5899",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-citation-stability/blob/source-check-v1.0.0/source-check/fa.md"
+        ]
+      },
+      {
+        "sha256": "a1ad785b452c64268b1ced8d99e9d50f0c5fd810e947b7ff6f8cba66fcc3dc54",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-citation-stability/releases/download/source-check-v1.0.0/Samadi-Source-Check.html"
+        ]
       }
     ],
-    "prose_sha256": "104f1e86f16254607af3cba3e64b8b17315906379bd0a7826620d7749fd44587"
+    "prose_sha256": "1cc43e9ab6a74a8eb84d38bfa0c805e0e2272afc5aa50236db46f3fd76be2901"
   },
   "ar/studies/ai-citation-stability/index.html": {
     "references": [
@@ -3168,7 +3196,9 @@
       "https://github.com/ahmadreza-smdi/ai-citation-stability/blob/be04e1666420ac9dd64000230e02da5e767d6399/METHODS.md",
       "https://a-samadi.com/ar/studies/ai-citation-stability/",
       "https://a-samadi.com/ar/studies/business-ai/",
-      "https://a-samadi.com/ar/studies/ai-citation-stability/samadi-ai-citation-stability-ar.ris"
+      "https://a-samadi.com/ar/studies/ai-citation-stability/samadi-ai-citation-stability-ar.ris",
+      "https://github.com/ahmadreza-smdi/ai-citation-stability/blob/source-check-v1.0.0/source-check/ar.md",
+      "https://github.com/ahmadreza-smdi/ai-citation-stability/releases/download/source-check-v1.0.0/Samadi-Source-Check.html"
     ],
     "passages": [
       {
@@ -3219,9 +3249,21 @@
         "sources": [
           "https://a-samadi.com/ar/studies/ai-citation-stability/samadi-ai-citation-stability-ar.ris"
         ]
+      },
+      {
+        "sha256": "9dd75df328bed0d354d69ce6ad47ddcc5c321d634c5597e087f60de281311be3",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-citation-stability/blob/source-check-v1.0.0/source-check/ar.md"
+        ]
+      },
+      {
+        "sha256": "400a74772c0737e1212b2a9d605653d6e467b8a3ed6871c03348939686e801ff",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-citation-stability/releases/download/source-check-v1.0.0/Samadi-Source-Check.html"
+        ]
       }
     ],
-    "prose_sha256": "e50fbcb69d71c1137efc4e12157695c8a8d18e04a78ac6bc40e7de81ba41c76b"
+    "prose_sha256": "2d6a427f7095fca4beadf2c7f014b860b1249befa75d054d38e472c29f21167e"
   },
   "studies/ai-instruction-test/index.html": {
     "references": [

@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/ai-citation-stability/"
 language: "ar"
 title: "هل تتكرر الروابط في إجابات الذكاء الاصطناعي؟ | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/ai-citation-stability/#page", "dateModified": "2026-12-18T18:21:38+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/ai-citation-stability/#page", "dateModified": "2026-12-21T15:33:07+03:30"}]
 ---
 
 دراسة عن الذكاء الاصطناعي في العمل · 18 ديسمبر 2026
@@ -72,6 +72,18 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-citation-stability/#page"
 هذا تحليل استكشافي لإجابات جُمعت سابقاً. اختلفت الأسئلة بين اللغتين ولم تتضمّن العيّنة أسئلة بالعربية. ولا تسمح هذه العيّنة الصغيرة والمنتقاة بمقارنة اللغات أو بتعميم النتائج على مساعدين آخرين.
 
 [الدراسة الأصلية](https://github.com/ahmadreza-smdi/ai-citation-stability/blob/be04e1666420ac9dd64000230e02da5e767d6399/README.ar.md) · [قواعد العدّ بالإنجليزية](https://github.com/ahmadreza-smdi/ai-citation-stability/blob/be04e1666420ac9dd64000230e02da5e767d6399/METHODS.md)
+
+## هل قاس الفريق الثاني زمن الرد مرة أخرى؟
+
+يذكر تقريران على موقعين مختلفين أن وسيط زمن الرد الأول لدى مورّد هو عشر دقائق. في هذا المثال الافتراضي، يشترط المشتري أن يقيس فريقان مستقلان زمن الرد على مجموعتين منفصلتين من طلبات العملاء. الفريقان مستقلان عن المورّد وعن بعضهما.
+
+هل يمكن للمشتري اعتماد رقم الدقائق العشر؟
+
+اسأل عن الطلبات التي قاس كل فريق زمن الرد عليها. في الحالة S01 استخدم الفريقان الطلبات نفسها، لذلك ما زال المشتري بحاجة إلى قياس ثانٍ. في الحالة S12 استخدم الفريق الثاني طلبات أخرى. بهذا التغيير وحده تحقّق شرط المشتري.
+
+من أصل ٤٨ إجابة محفوظة، تضمّنت ٤٤ إجابة استشهادين على الأقل. وعند عدّ كل عنوان مرة واحدة داخل الإجابة، انخفض العدد إلى ٤٢ إجابة. وضمّت ٣٦ إجابة فقط اسمَي مضيفين مختلفين على الأقل. لا يثبت أيّ من هذه الأعداد استقلال المصادر. [اطّلع على الأعداد وقاعدة القرار](https://github.com/ahmadreza-smdi/ai-citation-stability/blob/source-check-v1.0.0/source-check/ar.md)
+
+[جرّب ١٦ حالة افتراضية دون اتصال](https://github.com/ahmadreza-smdi/ai-citation-stability/releases/download/source-check-v1.0.0/Samadi-Source-Check.html). نزّل ملف HTML وافتحه في المتصفح. يمكنك أيضًا مراجعة مصادرك دون إدخال عناوينها.
 
 ## قارن روابطك دون اتصال
 
