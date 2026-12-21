@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/business-ai/"
 language: "en"
 title: "Business AI research and tools | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/business-ai/#page", "dateModified": "2026-12-21T13:37:07+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/business-ai/#page", "dateModified": "2026-12-21T14:15:32+03:30"}]
 ---
 
 A buyer’s guide · December 2026
@@ -113,6 +113,10 @@ Before the demonstration, write down which message authorizes each action and wh
 [Try the eight jobs and compare the scoring rules](https://a-samadi.com/studies/ai-instruction-test/#scoring)
 
 Give a supplier the last three messages from each of eight fictional jobs. Can a fixed rule get 90% right? [Try the offline checker](https://github.com/ahmadreza-smdi/ai-decision-check). The same messages call for different decisions. At most five of the eight decisions can match. No model was scored.
+
+### Can an AI support agent pass twice and still fail?
+
+In one split of the June 2025 τ²-bench telecom simulation, GPT-4.1 passed 42 of 114 tasks on the first try. It passed 30 of those again. On two further checks, 8 of the 30 failed at least once. Ask the supplier to reserve two runs for checking and show which tasks failed after two passes. [Check all 12 splits and the cost of retesting](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/58ae1b281f07b2e48f15d2d6e77ed8816cf37496/examples/retest/README.md)
 
 ### Which questions did the search update get wrong?
 
