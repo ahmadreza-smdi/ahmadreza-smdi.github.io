@@ -213,6 +213,43 @@
         "launch_url": "https://www.linkedin.com/posts/armaniranpour_excited-to-finally-share-what-ive-been-building-activity-7151703163014651905-bJr-",
         "launch_label": "Arman Iranpour’s Appraiva launch post",
         "contribution": "credits Samadi with helping the team build its first working product for real estate investors."
+      },
+      "film_tests": {
+        "heading": "Six short films about testing business AI",
+        "intro": "Choose a decision your team has to make. Each of Ahmadreza Samadi’s English films uses a fictional case and synthetic narration. Watch with captions or read the transcript. Try the exercise below the film before you open the answer.",
+        "jump": "Choose a short film and try the case",
+        "items": [
+          {
+            "path": "/watch/business-ai-evaluation-cases.html",
+            "label": "Choose test cases for a support assistant",
+            "length": "1:38"
+          },
+          {
+            "path": "/watch/computer-agent-check-result.html",
+            "label": "Check whether a computer agent finished the job",
+            "length": "1:43"
+          },
+          {
+            "path": "/watch/ai-agent-permissions-ability-authority.html",
+            "label": "Separate invoice reading from payment approval",
+            "length": "1:44"
+          },
+          {
+            "path": "/watch/rag-check-business-records.html",
+            "label": "Find out why a chatbot quoted an expired price",
+            "length": "1:42"
+          },
+          {
+            "path": "/watch/structured-output-source-checks.html",
+            "label": "Check a structured answer against a supplier quote",
+            "length": "1:43"
+          },
+          {
+            "path": "/watch/ai-agents-shared-notebook.html",
+            "label": "Decide when another agent can reuse a repair note",
+            "length": "1:56"
+          }
+        ]
       }
     },
     "fa": {
