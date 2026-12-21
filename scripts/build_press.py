@@ -217,7 +217,8 @@ def build(data, lang):
         parts.append(
             f'<p id="business-ai-tests">{escape(labels["test_intro"])}<br>'
             f'<a href="/studies/business-ai/#photo-test">{escape(labels["test_photos"])}</a>.<br>'
-            f'<a href="/studies/business-ai/#documents">{escape(labels["test_credit"])}</a>.</p>')
+            f'<a href="/studies/business-ai/#documents">{escape(labels["test_credit"])}</a>.<br>'
+            f'<a href="#film-tests">{escape(copy["film_tests"]["jump"])}</a>.</p>')
     parts += ['<div class="profile-downloads">',
 
               f'<a href="/assets/profile/ahmadreza-samadi-profile-kit.zip" download>{escape(copy["resource_labels"]["kit"])}</a>',
@@ -227,6 +228,15 @@ def build(data, lang):
               f'<figcaption>{escape(copy["portrait_caption"])}</figcaption></figure></div>']
     parts.extend(brand_bios(data, lang))
     parts.extend(brand_identity(data, lang))
+    if lang == 'en':
+        films = copy['film_tests']
+        parts.append(f'<section class="profile-resources" id="film-tests" aria-labelledby="film-tests-title">'
+                     f'<h2 id="film-tests-title">{escape(films["heading"])}</h2>'
+                     f'<p>{escape(films["intro"])}</p><ul>')
+        for film in films['items']:
+            parts.append(f'<li><a href="{escape(film["path"], quote=True)}">{escape(film["label"])}</a>'
+                         f' ({escape(film["length"])})</li>')
+        parts.append('</ul></section>')
     parts += [f'<section class="profile-resources quick-facts" aria-labelledby="press-facts-title"><h2 id="press-facts-title">{escape(copy["facts_heading"])}</h2><dl class="quick-facts-list">']
     parts.extend(f'<div><dt>{mixed(fact["label"], lang)}</dt><dd>{mixed(fact["value"], lang)}</dd></div>' for fact in copy['facts'])
     parts.append('</dl>')

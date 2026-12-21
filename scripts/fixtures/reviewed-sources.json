@@ -3845,5 +3845,19 @@
         ]
       }
     ]
+  },
+  "watch/business-ai-evaluation-cases.html": {
+    "prose_sha256": "3d66c25f1006ee8671d0c089b3941baf40d1a172748dcff3d8225bc1943cd832",
+    "references": [
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/tree/review-audit-v1.0.0/examples/audit"
+    ],
+    "passages": [
+      {
+        "sha256": "57f64d25f1d5e95bfe071cd626123c69a84f3f913954018e2435a25acfdfc005",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/tree/review-audit-v1.0.0/examples/audit"
+        ]
+      }
+    ]
   }
 }

@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/press.html"
 language: "en"
 title: "Ahmadreza Samadi press kit, biography and founder roles"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-21T13:49:30+03:30"}]
+dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-21T18:47:50+03:30"}]
 ---
 
 Ahmadreza Samadi
@@ -12,7 +12,7 @@ Ahmadreza Samadi
 
 Get a biography and portrait or [verify Ahmadreza Samadi’s roles](https://a-samadi.com/press.html#founder-roles).
 
-Try Ahmadreza Samadi’s fictional AI tests. [Swap photo sources](https://a-samadi.com/studies/business-ai/#photo-test). [Add a minute to an outage log](https://a-samadi.com/studies/business-ai/#documents).
+Try Ahmadreza Samadi’s fictional AI tests. [Swap photo sources](https://a-samadi.com/studies/business-ai/#photo-test). [Add a minute to an outage log](https://a-samadi.com/studies/business-ai/#documents). [Choose a short film and try the case](https://a-samadi.com/press.html#film-tests).
 
 [Download English profile kit](https://a-samadi.com/assets/profile/ahmadreza-samadi-profile-kit.zip) [Written enquiries](https://a-samadi.com/press.html#press-contact)
 
@@ -93,6 +93,22 @@ Ahmadreza Samadi (2026). [One viewing, two confirmations?](https://a-samadi.com/
 Which invoices would need a second look if you changed AI suppliers? In Samadi’s fictional example, reviewers accept 80 of 100 invoices under each workflow at $0.625 per accepted invoice. If only 60 pass both reviews, 40 decisions change.
 
 Ahmadreza Samadi (2026). [AI workflow cost ledger, version 0.2.0](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/v0.2.0).
+
+## Six short films about testing business AI
+
+Choose a decision your team has to make. Each of Ahmadreza Samadi’s English films uses a fictional case and synthetic narration. Watch with captions or read the transcript. Try the exercise below the film before you open the answer.
+
+- [Choose test cases for a support assistant](https://a-samadi.com/watch/business-ai-evaluation-cases.html) (1:38)
+
+- [Check whether a computer agent finished the job](https://a-samadi.com/watch/computer-agent-check-result.html) (1:43)
+
+- [Separate invoice reading from payment approval](https://a-samadi.com/watch/ai-agent-permissions-ability-authority.html) (1:44)
+
+- [Find out why a chatbot quoted an expired price](https://a-samadi.com/watch/rag-check-business-records.html) (1:42)
+
+- [Check a structured answer against a supplier quote](https://a-samadi.com/watch/structured-output-source-checks.html) (1:43)
+
+- [Decide when another agent can reuse a repair note](https://a-samadi.com/watch/ai-agents-shared-notebook.html) (1:56)
 
 ## Facts for introductions
 
