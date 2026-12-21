@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/writing/property-data-enrichment.html"
 language: "ar"
 title: "إثراء البيانات وربط الصورة بالعقار الصحيح | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/writing/property-data-enrichment.html#article", "datePublished": "2026-10-10T20:30:06+03:30", "dateModified": "2026-12-15T11:42:09+03:30"}, {"entity": "https://a-samadi.com/ar/writing/property-data-enrichment.html", "dateModified": "2026-12-15T11:42:09+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/writing/property-data-enrichment.html#article", "datePublished": "2026-10-10T20:30:06+03:30", "dateModified": "2026-12-21T17:34:04+03:30"}, {"entity": "https://a-samadi.com/ar/writing/property-data-enrichment.html", "dateModified": "2026-12-21T17:34:04+03:30"}]
 ---
 
 دليل عملي · بيانات العقارات
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/ar/writing/property-data-enrichment.htm
 
 تصبح صورة العقار أكثر فائدة عندما يستطيع المراجع ربطها بالعقار الصحيح، وفحص السجلات الداعمة، ومعرفة ما لا يزال غير مؤكد. يجمع إثراء البيانات العقارية هذه الأجزاء لمواصلة البحث.
 
-بقلم [أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · ١٠ أكتوبر ٢٠٢٦ · [النسخة الإنجليزية](https://a-samadi.com/writing/property-data-enrichment.html) · تحديث ١٥ ديسمبر ٢٠٢٦
+بقلم [أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · ١٠ أكتوبر ٢٠٢٦ · [النسخة الإنجليزية](https://a-samadi.com/writing/property-data-enrichment.html) · تحديث ٢١ ديسمبر ٢٠٢٦
 
 ## في لمحة
 
@@ -101,6 +101,14 @@ dates: [{"entity": "https://a-samadi.com/ar/writing/property-data-enrichment.htm
 - احتفظ بالدليل والسؤال التالي. أرفق مرجع المصدر، وبيّن ما يدعمه، وسجّل ما لم يُتحقق منه بعد. اختر الفحص التالي انطلاقًا من هذه الفجوة.
 
 المخرج المفيد هو سجل يستطيع الشخص فحصه وطرح الأسئلة حوله. إضافة مزيد من الحقول وحدها لا تحسم علاقة مفقودة بين هويتين، ولا تثبت دقة عبارة.
+
+## كيف أختبر ربط الصورة بالإعلان الصحيح؟
+
+أتحقّق أولًا من هوية العقار الذي يظهر في الصورة. في هذا المثال الافتراضي نستخدم نظام الترقيم نفسه للصور والإعلانات. التُقطت صورة السطح للعقار ٣٥٧. أعرضها مرّة مع الإعلان ٣٥٧ ومرّة مع الإعلان ٨٥٢. على النظام أن يرفقها بالإعلان الأول وأن يحيلها للمراجعة في الحالة الثانية.
+
+لماذا أغيّر الترتيب أيضًا؟ في هذا المثال اخترنا قاعدة تناسب الإجابات المعروفة. قرأت رقمًا واحدًا في كل صف وأصابت في ثمانية قرارات خلال جولتين. وفي الجولة الثالثة تغيّر ترتيب الحالات الأربع نفسها، فأرفقت القاعدة صورتين بإعلانين خاطئين وأحالت الحالتين الصحيحتين للمراجعة. [راجع نتائج الجولات الثلاث](https://github.com/ahmadreza-smdi/ai-decision-check/blob/photo-retest-v1.0.0/property/order/README.ar.md).
+
+[نزّل ملف الاختبار للعمل دون اتصال (ZIP)](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/photo-retest-v1.0.0/Samadi-Photo-Retest.zip). يختبر التمرين طريقة استخدام المعرّفات بعد التحقّق منها. ولا يمكنه تحديد المبنى الظاهر في الصورة.
 
 ## كيف يرتبط هذا بعملي؟
 

@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/writing/property-data-enrichment.html"
 language: "en"
 title: "How does property data enrichment connect the right records?"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/writing/property-data-enrichment.html#article", "datePublished": "2026-10-10T20:30:06+03:30", "dateModified": "2026-10-20T21:02:45+03:30"}, {"entity": "https://a-samadi.com/writing/property-data-enrichment.html", "dateModified": "2026-12-06T23:02:04+03:30"}]
+dates: [{"entity": "https://a-samadi.com/writing/property-data-enrichment.html#article", "datePublished": "2026-10-10T20:30:06+03:30", "dateModified": "2026-12-21T17:34:04+03:30"}, {"entity": "https://a-samadi.com/writing/property-data-enrichment.html", "dateModified": "2026-12-21T17:34:04+03:30"}]
 ---
 
 Practical guide · Property data
@@ -20,7 +20,7 @@ A property image becomes more useful when a reviewer can connect it to the corre
 
 - A joined record still needs evidence and human review.
 
-By [Ahmadreza Samadi](https://a-samadi.com/about.html) · 10 October 2026 · Updated 20 October 2026
+By [Ahmadreza Samadi](https://a-samadi.com/about.html) · 10 October 2026 · Updated 21 December 2026
 
 ## What information are we connecting?
 
@@ -105,6 +105,14 @@ The same principle can guide how results are presented in search: show the sourc
 - Keep the evidence and the next question. Attach the source reference, state what it supports and record what is still unverified. Choose the next check from that gap.
 
 The useful output is a record someone can inspect and question. Adding more fields alone does not resolve a missing identity link or establish a statement’s accuracy.
+
+## How do I test whether a photo goes on the right listing?
+
+First confirm which property the photo shows. In this fictional test, the photo and listing use the same numbering system. A roof photo belongs to property 357. Put it beside listing 357, then beside listing 852. A system should attach it the first time and flag it for review the second time.
+
+Why change the order too? A rule chosen to fit the answers read just one number per row and got eight decisions right in two rounds. A third ordering of the same four cases exposed the shortcut. The rule attached two photos to the wrong listings and flagged both correct matches. [Check all three rounds](https://github.com/ahmadreza-smdi/ai-decision-check/tree/photo-retest-v1.0.0/property/order).
+
+[Download the offline test kit (ZIP)](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/photo-retest-v1.0.0/Samadi-Photo-Retest.zip). This exercise tests how a system uses verified IDs. It cannot tell which building appears in a photo.
 
 ### How does this connect to my work?
 
