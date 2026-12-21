@@ -3803,5 +3803,47 @@
       }
     ],
     "prose_sha256": "650440e0a220aa0f60c279e51df1fa3dd4dca46f2269108195cb6012201a291b"
+  },
+  "ar/writing/property-data-enrichment.html": {
+    "prose_sha256": "cd9cf3cd4951998c2650531812c2366d68d62526eb13dd95215e071a9d2c173b",
+    "references": [
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/photo-retest-v1.0.0/property/order/README.ar.md",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/photo-retest-v1.0.0/Samadi-Photo-Retest.zip"
+    ],
+    "passages": [
+      {
+        "sha256": "69ce1b0ac8fe4eb9ba1a8cd6e5675df4e6a76efa378ec4098603ae1d316da9d3",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/photo-retest-v1.0.0/property/order/README.ar.md"
+        ]
+      },
+      {
+        "sha256": "5cbc0a2d7f4121a0d8f58fb22140569f0bf1c5175cc4b9263f385ca3372c2e30",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/photo-retest-v1.0.0/Samadi-Photo-Retest.zip"
+        ]
+      }
+    ]
+  },
+  "writing/property-data-enrichment.html": {
+    "prose_sha256": "99c08393533d1abc9f5be16d4ecdcc20b9729cd40cf7dbe9f7df79cabb920864",
+    "references": [
+      "https://github.com/ahmadreza-smdi/ai-decision-check/tree/photo-retest-v1.0.0/property/order",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/photo-retest-v1.0.0/Samadi-Photo-Retest.zip"
+    ],
+    "passages": [
+      {
+        "sha256": "a217867a993417f8c7550eff506d24f4ba3e46d59f98a4dd42ac5030d9c43828",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/tree/photo-retest-v1.0.0/property/order"
+        ]
+      },
+      {
+        "sha256": "d35d6819e75dd20765912116133a87e21f3a1a410bfcbf0ea77a304540d11396",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/photo-retest-v1.0.0/Samadi-Photo-Retest.zip"
+        ]
+      }
+    ]
   }
 }
