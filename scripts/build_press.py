@@ -155,6 +155,10 @@ def brand_identity(data, lang):
             f'<p>Ahmadreza Samadi (2026). <a href="/studies/ai-booking-confirmations/">{escape(labels["booking_paper"])}</a></p>',
             f'<p><a href="/studies/business-ai/#cite">{escape(labels["cite_guide"])}</a> · '
             f'<a href="/studies/business-ai/sources-en.ris" download>{escape(labels["cite_ris"])}</a></p>',
+            f'<h3 id="cite-software">{escape(labels["software_heading"])}</h3>',
+            f'<p>{escape(labels["software_example"])}</p>',
+            f'<p>Ahmadreza Samadi (2026). <a href="{escape(labels["software_url"], quote=True)}">'
+            f'{escape(labels["software_title"])}</a>.</p>',
         ])
     parts[-1] += '</section>'
     return parts
@@ -206,6 +210,9 @@ def build(data, lang):
               f'<p class="eyebrow">{escape(copy["name"])}</p>', f'<h1>{escape(copy["h1"])}</h1>',
               f'<p class="lead">{escape(copy["lead"])}</p>']
     if lang == 'en':
+        sources = copy['role_sources']
+        parts[-1] = (f'<p class="lead">{escape(copy["lead"])} '
+                     f'<a href="#founder-roles">{escape(sources["jump"])}</a>.</p>')
         labels = data['brand']['labels'][lang]
         parts.append(
             f'<p id="business-ai-tests">{escape(labels["test_intro"])}<br>'
@@ -222,7 +229,17 @@ def build(data, lang):
     parts.extend(brand_identity(data, lang))
     parts += [f'<section class="profile-resources quick-facts" aria-labelledby="press-facts-title"><h2 id="press-facts-title">{escape(copy["facts_heading"])}</h2><dl class="quick-facts-list">']
     parts.extend(f'<div><dt>{mixed(fact["label"], lang)}</dt><dd>{mixed(fact["value"], lang)}</dd></div>' for fact in copy['facts'])
-    parts += ['</dl></section>', f'<section class="profile-resources" id="press-resources" aria-labelledby="press-resources-title"><h2 id="press-resources-title">{escape(copy["resources_heading"])}</h2><p>{escape(copy["resources_intro"])}</p><div class="profile-downloads">']
+    parts.append('</dl>')
+    if lang == 'en':
+        parts.extend([
+            f'<h3 id="founder-roles">{escape(sources["heading"])}</h3>',
+            f'<p><a href="{escape(sources["team_url"], quote=True)}">{escape(sources["team_label"])}</a> '
+            f'{escape(sources["titles"])}</p>',
+            f'<p><a href="{escape(sources["launch_url"], quote=True)}">{escape(sources["launch_label"])}</a> '
+            f'{escape(sources["contribution"])}</p>',
+        ])
+    parts[-1] += '</section>'
+    parts += [f'<section class="profile-resources" id="press-resources" aria-labelledby="press-resources-title"><h2 id="press-resources-title">{escape(copy["resources_heading"])}</h2><p>{escape(copy["resources_intro"])}</p><div class="profile-downloads">']
     parts.extend(f'<a href="{resource["path"]}" download>{mixed(copy["resource_labels"][resource["id"]], lang)}</a>' for resource in data['resources'])
     parts += ['</div></section>', f'<section class="profile-resources" id="original-work" aria-labelledby="original-work-title"><h2 id="original-work-title">{escape(copy["original_work_heading"])}</h2><p>{escape(copy["original_work_intro"])}</p><ul>']
     for asset in data['original_work']:

@@ -11,7 +11,7 @@
       "title": "Press & media kit | Ahmadreza Samadi",
       "description": "Download biographies and a portrait of Ahmadreza Samadi, who builds AI products at Appraiva and runs Royal Abraj Group in Dubai. Find his roles and public work.",
       "h1": "Press & media kit",
-      "lead": "Biographies, facts and public resources for professional introductions.",
+      "lead": "Get a biography and portrait or",
       "short_heading": "Short biography",
       "short_bio": "Technology entrepreneur in Dubai · Co-Founder & Technical Lead, Appraiva · Co-Founder & CEO, Royal Abraj Group",
       "extended_heading": "Extended biography",
@@ -199,7 +199,17 @@
       },
       "entity_bio": "Ahmadreza Samadi is a technology entrepreneur based in Dubai. He builds AI products around real business problems as Co-Founder & Technical Lead of Appraiva and runs Royal Abraj Group as Co-Founder & CEO.",
       "background_heading": "Background",
-      "background": "Ahmadreza Samadi’s background spans enterprise data engineering and machine learning. At Oxfam Novib, he built Azure data infrastructure for CRM migration and analytics, using Databricks, Data Factory, SQL, Key Vault and Azure DevOps. The work included Bronze, Silver and Gold data layers, anonymization and retention logic. At MCI, he developed customer segmentation models using RFM analysis and behavioral data, with work on churn-risk analysis and campaign targeting. Samadi holds a Master of Science in Computer Software Engineering, specialization in Data, from Shahid Beheshti University, 2019–2021. At Appraiva, his responsibilities connect property imagery analysis, property matching, enrichment, search, AI and cloud architecture. At Royal Abraj Group, his system responsibilities cover websites, CRM workflows, a customer portal and internal tools. His public work includes a 393-metro rent and ownership study, a 386-area rent-burden study and calculators for rental cash flow and Dubai purchase costs."
+      "background": "Ahmadreza Samadi’s background spans enterprise data engineering and machine learning. At Oxfam Novib, he built Azure data infrastructure for CRM migration and analytics, using Databricks, Data Factory, SQL, Key Vault and Azure DevOps. The work included Bronze, Silver and Gold data layers, anonymization and retention logic. At MCI, he developed customer segmentation models using RFM analysis and behavioral data, with work on churn-risk analysis and campaign targeting. Samadi holds a Master of Science in Computer Software Engineering, specialization in Data, from Shahid Beheshti University, 2019–2021. At Appraiva, his responsibilities connect property imagery analysis, property matching, enrichment, search, AI and cloud architecture. At Royal Abraj Group, his system responsibilities cover websites, CRM workflows, a customer portal and internal tools. His public work includes a 393-metro rent and ownership study, a 386-area rent-burden study and calculators for rental cash flow and Dubai purchase costs.",
+      "role_sources": {
+        "jump": "verify Ahmadreza Samadi’s roles",
+        "heading": "Where can I verify Ahmadreza Samadi’s roles?",
+        "team_url": "https://royalabrajgroup.com/en/team",
+        "team_label": "Royal Abraj Group’s leadership page",
+        "titles": "lists Ahmadreza Samadi as Co-Founder & Technical Lead at Appraiva and Co-Founder & CEO at Royal Abraj Group.",
+        "launch_url": "https://www.linkedin.com/posts/armaniranpour_excited-to-finally-share-what-ive-been-building-activity-7151703163014651905-bJr-",
+        "launch_label": "Arman Iranpour’s Appraiva launch post",
+        "contribution": "credits Samadi with helping the team build its first working product for real estate investors."
+      }
     },
     "fa": {
       "path": "/fa/press.html",
@@ -777,7 +787,11 @@
         "booking_result": "In Ahmadreza Samadi’s fictional booking test, the calendar held one appointment, yet both visitors received confirmations in 36 of 70 sequences. When the reply used the save result, only the booked visitor received a confirmation in all 70. The test compared rules for handling bookings. No AI model or supplier was tested.",
         "test_intro": "Try Ahmadreza Samadi’s fictional AI tests.",
         "test_photos": "Swap photo sources",
-        "test_credit": "Add a minute to an outage log"
+        "test_credit": "Add a minute to an outage log",
+        "software_heading": "How to cite the software",
+        "software_url": "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/v0.2.0",
+        "software_example": "Which invoices would need a second look if you changed AI suppliers? In Samadi’s fictional example, reviewers accept 80 of 100 invoices under each workflow at $0.625 per accepted invoice. If only 60 pass both reviews, 40 decisions change.",
+        "software_title": "AI workflow cost ledger, version 0.2.0"
       },
       "fa": {
         "bios": "مجموعهٔ بیوگرافی‌ها",
