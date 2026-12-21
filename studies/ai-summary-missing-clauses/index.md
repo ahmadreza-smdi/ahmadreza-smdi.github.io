@@ -127,6 +127,8 @@ The four rows compare limits of one to four documents per case. The archive incl
 
 Ahmadreza Samadi (2026). [Why did the AI summary miss a key clause?](https://a-samadi.com/studies/ai-summary-missing-clauses/) · Version 1.0.
 
+[Download this reference (RIS)](https://a-samadi.com/studies/ai-summary-missing-clauses/samadi-ai-summary-missing-clauses-en.ris)
+
 This follow-up uses the public examples and answer key from the original document study. The earlier study scored assistant replies. The waiting lists and record limits are separate calculations.
 
 [Original document study](https://a-samadi.com/studies/ai-document-conflicts/) · [Original public archive](https://a-samadi.com/studies/ai-document-conflicts/rebuild.zip)

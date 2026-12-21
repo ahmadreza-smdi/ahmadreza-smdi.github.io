@@ -126,13 +126,13 @@ SOURCE_NOTES = {
 }
 STUDY_FILES = {
     'studies/ai-document-conflicts/': ('breakdown.csv', 'rebuild.zip'),
-    'studies/business-ai-adoption/': ('report.pdf', 'reproduce.zip'),
-    'studies/ai-instruction-test/': ('handoff-test.zip', 'answers-en.csv', 'scoring-example.zip'),
-    'studies/ai-citation-stability/': ('citations.csv', 'study.zip', 'brief.pdf'),
+    'studies/business-ai-adoption/': ('report.pdf', 'reproduce.zip', 'samadi-business-ai-adoption-en.ris'),
+    'studies/ai-instruction-test/': ('handoff-test.zip', 'answers-en.csv', 'scoring-example.zip', 'samadi-ai-instruction-test-en.ris'),
+    'studies/ai-citation-stability/': ('citations.csv', 'study.zip', 'brief.pdf', 'samadi-ai-citation-stability-en.ris'),
     'studies/ai-booking-confirmations/': ('outcomes.csv', 'steps.csv', 'one-viewing.zip', 'samadi-ai-booking-confirmations-en.ris'),
     'studies/business-ai/': ('review-limits.csv', 'research.zip', 'sources-en.ris'),
-    'studies/ai-adoption-gap/': ('countries.csv', 'reproduce.zip'),
-    'studies/ai-summary-missing-clauses/': ('limits.csv', 'reproduce.zip', 'inputs.zip'),
+    'studies/ai-adoption-gap/': ('countries.csv', 'reproduce.zip', 'samadi-ai-adoption-gap-en.ris'),
+    'studies/ai-summary-missing-clauses/': ('limits.csv', 'reproduce.zip', 'inputs.zip', 'samadi-ai-summary-missing-clauses-en.ris'),
 }
 GROUPS = ('Profile', 'Business AI in practice', 'Work', 'Tools', 'Writing', 'Topics', 'Studies', 'Films', 'Explainers')
 RESOURCE_DESCRIPTIONS = {

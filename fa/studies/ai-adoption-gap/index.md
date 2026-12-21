@@ -312,6 +312,8 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-adoption-gap/#page", "dat
 
 احمدرضا صمدی (۲۰۲۶). [آیا شکاف استفاده از هوش مصنوعی در اروپا کمتر شد؟](https://a-samadi.com/fa/studies/ai-adoption-gap/) هوش مصنوعی در شرکت‌های اروپایی · ۲۰۲۵ تا ۲۰۲۶ · v1.0.
 
+[دریافت مشخصات این منبع (RIS)](https://a-samadi.com/fa/studies/ai-adoption-gap/samadi-ai-adoption-gap-fa.ris)
+
 پژوهش قبلی نرخ‌های اتحادیه و افزایش فاصله را گزارش کرد. مقایسهٔ رشد نسبی و شمارش کشورها محاسبات اکتشافی جداگانه‌ای هستند که پس از بررسی داده‌ها انجام شدند.
 
 [هوش مصنوعی در کسب‌وکارهای اروپا · ۲۰۲۶](https://a-samadi.com/fa/studies/business-ai-adoption/) · [بایگانی پژوهش اصلی · ZIP](https://a-samadi.com/studies/business-ai-adoption/reproduce.zip) · [Eurostat · isoc_e_aits](https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en)

@@ -72,6 +72,8 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-instruction-test/#page", 
 
 ### ارجاع به آزمون
 
-احمدرضا صمدی (۲۰۲۶). [آزمون انتقال دستورها به دستیار هوش مصنوعی](https://a-samadi.com/fa/studies/ai-instruction-test/).
+احمدرضا صمدی (۲۰۲۶). [آزمون فراموشی دستور در هوش مصنوعی](https://a-samadi.com/fa/studies/ai-instruction-test/).
+
+[دریافت مشخصات این منبع (RIS)](https://a-samadi.com/fa/studies/ai-instruction-test/samadi-ai-instruction-test-fa.ris)
 
 برای تهیهٔ مثال‌ها، ترجمه و بررسی از هوش مصنوعی کمک گرفته شده است. این کار بازبینی انسانی مستقل نداشته است.

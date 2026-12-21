@@ -91,6 +91,8 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-citation-stability/#page"
 
 ### توثيق المقارنة
 
-أحمدرضا صمدي (2026). [هل يستشهد الذكاء الاصطناعي بالروابط نفسها مرتين؟](https://a-samadi.com/ar/studies/ai-citation-stability/)
+أحمدرضا صمدي (2026). [هل تتكرر الروابط في إجابات الذكاء الاصطناعي؟](https://a-samadi.com/ar/studies/ai-citation-stability/)
+
+[تنزيل بيانات هذا المرجع (RIS)](https://a-samadi.com/ar/studies/ai-citation-stability/samadi-ai-citation-stability-ar.ris)
 
 استُخدم الذكاء الاصطناعي في التحليل والتحقّق والكتابة والترجمة. لم يخضع العمل لمراجعة بشرية مستقلة.

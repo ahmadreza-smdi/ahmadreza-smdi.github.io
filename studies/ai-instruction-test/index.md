@@ -72,6 +72,8 @@ The eight histories form four pairs. Each pair differs in one message. The 24 in
 
 ### Cite this test
 
-Ahmadreza Samadi (2026). [Handoff test for missed AI instructions](https://a-samadi.com/studies/ai-instruction-test/).
+Ahmadreza Samadi (2026). [How to test missed AI instructions](https://a-samadi.com/studies/ai-instruction-test/).
+
+[Download this reference (RIS)](https://a-samadi.com/studies/ai-instruction-test/samadi-ai-instruction-test-en.ris)
 
 AI assisted with the examples, translations and checks. No independent human review has been completed.

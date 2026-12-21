@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/business-ai/"
 language: "ar"
 title: "دليل شراء الذكاء الاصطناعي للشركات | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateModified": "2026-12-21T12:26:31+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateModified": "2026-12-21T13:37:07+03:30"}]
 ---
 
 دليل المشتري · ديسمبر 2026
@@ -113,6 +113,10 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateMod
 [جرّب المهام الثماني وقارن قاعدتي التقييم](https://a-samadi.com/ar/studies/ai-instruction-test/#scoring)
 
 أعطِ المورّد آخر ثلاث رسائل من كلّ طلب من ثمانية طلبات افتراضية. هل يمكن لقاعدة ثابتة أن تتخذ القرار الصحيح في 90% من الحالات؟ [جرّب الأداة دون اتصال](https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/README.ar.md). تتطابق الرسائل في بعض الطلبات ويختلف القرار المطلوب. لذا لا يمكن للقاعدة أن تصيب في أكثر من خمس حالات من أصل ثمانٍ. لم يُقيّم أي نموذج.
+
+### أيّ الأسئلة خسر إجابته الصحيحة بعد تحديث البحث؟
+
+في اختباري الافتراضي، سأل راكب كيف يغيّر وجهة سيارة الأجرة. بعد التحديث، ظهرت له أولًا صفحة تغيير نقطة الركوب بدلًا من صفحة تغيير الوجهة. ارتفع عدد الإجابات الصحيحة بالعربية من ٢٩ إلى ٣٠ من أصل ٤٨ سؤالًا. صُحّح خطآن وظهر خطأ جديد. اطلب من المورّد قائمة بكل سؤال كان يوصل القارئ إلى الصفحة الصحيحة ثم فقدها. [راجع نتائج البحث بثلاث لغات](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/v1.0.0/ar.md) · [بيانات الاستشهاد بالدراسة (الإصدار ١٫٠٫٠)](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/v1.0.0/CITATION.cff)
 
 ### هل يمكن أن تصحّ الإجابات الأربع بالمصادفة؟
 

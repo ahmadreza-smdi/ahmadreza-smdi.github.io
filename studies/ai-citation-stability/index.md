@@ -91,4 +91,6 @@ The codes let you recalculate the counts. The original questions, answers and ad
 
 Ahmadreza Samadi (2026). [Do AI answers cite the same links twice?](https://a-samadi.com/studies/ai-citation-stability/)
 
+[Download this reference (RIS)](https://a-samadi.com/studies/ai-citation-stability/samadi-ai-citation-stability-en.ris)
+
 AI assisted with the analysis, checks, writing and translations. No independent human review has been completed.
