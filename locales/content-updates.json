@@ -23,9 +23,9 @@
     "reason": "Revised the biography heading and introduction with the current roles and verified profile links."
   },
   "ar/about.html": {
-    "dateModified": "2026-12-06T00:21:07+03:30",
-    "sourceCommit": "27eaa04f07816722cac61b1e1100fef478f3cb09",
-    "reason": "Match the last recorded change in the visible page content."
+    "dateModified": "2026-12-21T11:24:11+03:30",
+    "sourceBase": "ba2d28497162166f15c67432239af07e087cd4dc",
+    "reason": "The biography offers the property photo exercise after the professional introduction."
   },
   "work/appraiva.html": {
     "dateModified": "2026-10-28T23:01:34+03:30",
@@ -357,5 +357,10 @@
     "dateModified": "2026-12-21T10:37:37+03:30",
     "sourceCommit": "74be97b61ed540699ad832aa8dd3d27ba7152154",
     "reason": "Added the Arabic calculator for comparing the cost of reviewing invoices across two offers."
+  },
+  "fa/writing/ai-home-value-estimates.html": {
+    "dateModified": "2026-12-21T11:24:11+03:30",
+    "sourceBase": "ba2d28497162166f15c67432239af07e087cd4dc",
+    "reason": "A worked example asks whether the source of a photo matches the listed property."
   }
 }

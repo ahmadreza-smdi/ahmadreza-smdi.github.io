@@ -227,6 +227,18 @@ def _render(data, hub, language):
         playlist_html = ('\n<p><a href="' + escape(playlist["url"], quote=True)
                          + '" hreflang="en"><bdi>' + escape(playlist["title"])
                          + ' · YouTube</bdi></a></p>')
+    lead_html = escape(copy["lead"])
+    if "photo_test_phrase" in copy:
+        phrase = copy["photo_test_phrase"]
+        if hub["id"] != "ai-real-estate" or language != "en" or not phrase or copy["lead"].count(phrase) != 1:
+            raise ValueError("Review the unique photo exercise phrase in the property introduction")
+        destination = "studies/business-ai/"
+        guide = (ROOT / destination / "index.html").read_text()
+        if Heading(guide).canonical != BASE + destination or guide.count('id="photo-test"') != 1:
+            raise ValueError("Missing property photo test in the buyer’s guide")
+        before, after = copy["lead"].split(phrase)
+        lead_html = (f'{escape(before)}<a href="{BASE}{destination}#photo-test">'
+                     f'{escape(phrase)}</a>{escape(after)}')
     apply = copy["apply"]
     exercise_html = ""
     if "exercise" in apply:
@@ -302,7 +314,7 @@ def _render(data, hub, language):
 <nav class="byline" aria-label="{escape(labels["breadcrumb"], quote=True)}"><a href="/{prefix}">{escape(labels["home"])}</a> / <a href="/{prefix}writing/">{escape(labels["writing"])}</a> / <span aria-current="page">{escape(copy["heading"])}</span></nav>
 <p class="eyebrow">{escape(copy["eyebrow"])}</p>
 <h1>{escape(copy["heading"])}</h1>
-<p class="lead">{escape(copy["lead"])}</p>
+<p class="lead">{lead_html}</p>
 <p class="byline">{escape(labels["by"])} <a rel="author" href="/{prefix}about.html">{escape(labels["name"])}</a></p>
 {original_link}<section aria-labelledby="topic-context-heading">
 <h2 id="topic-context-heading">{escape(copy["context_heading"])}</h2>

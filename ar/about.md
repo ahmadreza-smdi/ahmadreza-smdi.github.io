@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/about.html"
 language: "ar"
 title: "السيرة المهنية لأحمدرضا صمدي، رائد أعمال في مجال التقنية"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/about.html#profile", "dateModified": "2026-12-20T19:08:09+03:30"}, {"entity": "CreativeWork", "datePublished": "2024-01-12"}]
+dates: [{"entity": "https://a-samadi.com/ar/about.html#profile", "dateModified": "2026-12-21T11:24:11+03:30"}, {"entity": "CreativeWork", "datePublished": "2024-01-12"}]
 ---
 
 السيرة المهنية
@@ -11,6 +11,8 @@ dates: [{"entity": "https://a-samadi.com/ar/about.html#profile", "dateModified":
 # عن أحمدرضا صمدي
 
 أحمدرضا صمدي، المعروف أيضا باسم أحمد صمدي، رائد أعمال في مجال التقنية مقيم في دبي. وهو شريك مؤسس وقائد تقني في Appraiva، وشريك مؤسس ورئيس تنفيذي لمجموعة Royal Abraj Group.
+
+[جرّب اختبار صور العقارات](https://a-samadi.com/ar/studies/business-ai/#photo-test)
 
 Ahmadreza Samadi · Ahmad Samadi
 

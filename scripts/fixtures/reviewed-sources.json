@@ -806,14 +806,15 @@
     }
   },
   "fa/writing/ai-home-value-estimates.html": {
-    "prose_sha256": "6b5ab0a2121f271ec05c9ee46a146e97dca829583c5da2c1474bfa6cbf47793e",
+    "prose_sha256": "096cc033b3460aa1a65759c2fd043c0fab9a80805abba930c9e03bbc9bb7118a",
     "references": [
       "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
       "https://www.zillow.com/zestimate/",
       "https://www.urban.org/sites/default/files/2025-10/Final_AVMs_Perpetuate_Long-Standing_Racial_Disparities_in_Home_Values_0.pdf",
       "https://a-samadi.com/fa/studies/business-ai/",
       "https://a-samadi.com/fa/writing/photo-evidence.txt",
-      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/README.fa.md"
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/README.fa.md",
+      "https://a-samadi.com/fa/studies/business-ai/#photo-test"
     ],
     "passages": [
       {
@@ -835,6 +836,12 @@
           "https://a-samadi.com/fa/writing/photo-evidence.txt",
           "https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/README.fa.md"
         ]
+      },
+      {
+        "sha256": "b97add7a5a9e0c467cde71295d0e7bf0780131f3e586cd4fb7df465cbfb1c558",
+        "sources": [
+          "https://a-samadi.com/fa/studies/business-ai/#photo-test"
+        ]
       }
     ],
     "opening": {
@@ -842,7 +849,7 @@
         "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
         "https://www.zillow.com/zestimate/"
       ],
-      "modified": "2026-12-18T22:41:30+03:30",
+      "modified": "2026-12-21T11:24:11+03:30",
       "article_citations": [
         "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
         "https://www.zillow.com/zestimate/",
@@ -2732,19 +2739,14 @@
       "https://a-samadi.com/studies/business-ai/",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/property/README.md",
       "https://a-samadi.com/studies/ai-booking-confirmations/",
-      "https://github.com/ahmadreza-smdi/ai-document-conflicts/tree/main/trial"
+      "https://github.com/ahmadreza-smdi/ai-document-conflicts/tree/main/trial",
+      "https://a-samadi.com/work/appraiva.html"
     ],
     "passages": [
       {
         "sha256": "c8b61eba717b925b750507f753508cd401b44bbe7f15438246c774dbe699bc52",
         "sources": [
           "https://a-samadi.com/about.html"
-        ]
-      },
-      {
-        "sha256": "9e2a0930da5eed35c33742070f6bec140af3c96bfc5875f4842a6fdda1b9d5fc",
-        "sources": [
-          "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/changes/Samadi-One-Minute.pdf"
         ]
       },
       {
@@ -2815,9 +2817,21 @@
         "sources": [
           "https://github.com/ahmadreza-smdi/ai-document-conflicts/tree/main/trial"
         ]
+      },
+      {
+        "sha256": "f022e7403086b91c2bf9960b06f693a62213c20a59051557a5815e672535f3a3",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/changes/Samadi-One-Minute.pdf"
+        ]
+      },
+      {
+        "sha256": "16b983f51ed645acf70320fca2c076391ecbb06ce87f86377a77c218c0dea072",
+        "sources": [
+          "https://a-samadi.com/work/appraiva.html"
+        ]
       }
     ],
-    "prose_sha256": "59e3abc626f7259ed7f78b58b6273697c50bc7d35428b878e5d815d1e8ba9b42"
+    "prose_sha256": "bfaf6ccf77eafc513f444615d8197d0c03a11c0d8722afee1d230c3fbd9e376b"
   },
   "fa/studies/business-ai/index.html": {
     "references": [
@@ -2838,19 +2852,14 @@
       "https://a-samadi.com/fa/studies/business-ai/",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/property/README.fa.md",
       "https://a-samadi.com/fa/studies/ai-booking-confirmations/",
-      "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/trial/fa.md"
+      "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/trial/fa.md",
+      "https://a-samadi.com/fa/work/appraiva.html"
     ],
     "passages": [
       {
         "sha256": "9abdd380ff959ed19eff55dc13da3ae64a42104be43cadc3fe5121cdbf297277",
         "sources": [
           "https://a-samadi.com/fa/about.html"
-        ]
-      },
-      {
-        "sha256": "59b3430984d1a385ad7c766dab175416a4e798b63762744d2e9b0ad015e3cb37",
-        "sources": [
-          "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/changes/Samadi-One-Minute.pdf"
         ]
       },
       {
@@ -2921,9 +2930,21 @@
         "sources": [
           "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/trial/fa.md"
         ]
+      },
+      {
+        "sha256": "be727e6b389778cddb06e73602d6365927190241a0e9e239353c1f130efdc080",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/changes/Samadi-One-Minute.pdf"
+        ]
+      },
+      {
+        "sha256": "3075bc6bb91c0b0ede5cee43a053dc3f642a9b3576c9f07fa30649d99faf1b3f",
+        "sources": [
+          "https://a-samadi.com/fa/work/appraiva.html"
+        ]
       }
     ],
-    "prose_sha256": "e25dcdf3367fa0efdf5731ae5a5d64846b68d0fbca74f45b8f7425b494ee074b"
+    "prose_sha256": "17a1daa79450ab6c9bea38db518e1af93a388c4fb5e1894d82c98c3044767cd6"
   },
   "studies/ai-citation-stability/index.html": {
     "references": [
@@ -3271,19 +3292,14 @@
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/property/README.ar.md",
       "https://a-samadi.com/ar/studies/ai-booking-confirmations/",
       "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/trial/ar.md",
-      "https://a-samadi.com/ar/tools/compare-ai-offers/"
+      "https://a-samadi.com/ar/tools/compare-ai-offers/",
+      "https://a-samadi.com/ar/work/appraiva.html"
     ],
     "passages": [
       {
         "sha256": "b34795f26b9728b7b81357d19198ea1226d9300691553ea4088c07c4814795fd",
         "sources": [
           "https://a-samadi.com/ar/about.html"
-        ]
-      },
-      {
-        "sha256": "cbfe4eb4e537dfa23d4a8bacc3f4ce79f1a8097ed6ebb2617ebcd7ffd5110cf7",
-        "sources": [
-          "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/changes/Samadi-One-Minute.pdf"
         ]
       },
       {
@@ -3354,9 +3370,21 @@
         "sources": [
           "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/trial/ar.md"
         ]
+      },
+      {
+        "sha256": "7f9759a2039fcc03d96887eb4fa496b2b566e0ddea0cf25096b4199f7fff4e89",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/changes/Samadi-One-Minute.pdf"
+        ]
+      },
+      {
+        "sha256": "b4c6d28183756b2eb187a3cf7a2d6823f247fd18019851f9745fb97b2cb0854f",
+        "sources": [
+          "https://a-samadi.com/ar/work/appraiva.html"
+        ]
       }
     ],
-    "prose_sha256": "22f8427c761a6ab22407b1993a6306a96a3d44672a07e7a9e37e28802d2fdfbc"
+    "prose_sha256": "026ecfc50b4bd37c896524639154bc46023c0c904ccf18451fabc8181cc74c3a"
   },
   "studies/ai-booking-confirmations/index.html": {
     "references": [

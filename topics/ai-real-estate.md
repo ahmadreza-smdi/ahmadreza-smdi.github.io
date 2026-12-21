@@ -10,7 +10,7 @@ Reading path · AI and property research
 
 # AI in real estate
 
-Start by matching the photo to the property and checking when the record was updated. Before using an AI estimate, compare its evidence with relevant sales and flag any gaps for review. For a rental decision, work out how much cash remains after costs and loan payments.
+Start by [matching the photo to the property](https://a-samadi.com/studies/business-ai/#photo-test) and checking when the record was updated. Before using an AI estimate, compare its evidence with relevant sales and flag any gaps for review. For a rental decision, work out how much cash remains after costs and loan payments.
 
 By [Ahmadreza Samadi](https://a-samadi.com/about.html)
 

@@ -204,8 +204,15 @@ def build(data, lang):
               f'<header class="editorial-header"><a href="{copy["home_path"]}"><img src="/assets/brand/ahmadreza-samadi-mark-azure.svg" alt="" width="44" height="28">{escape(copy["name"])} / {escape(copy["home"])}</a></header>',
               '<main id="main" class="editorial">', '<div class="press-intro"><div>',
               f'<p class="eyebrow">{escape(copy["name"])}</p>', f'<h1>{escape(copy["h1"])}</h1>',
-              f'<p class="lead">{escape(copy["lead"])}</p>',
-              '<div class="profile-downloads">',
+              f'<p class="lead">{escape(copy["lead"])}</p>']
+    if lang == 'en':
+        labels = data['brand']['labels'][lang]
+        parts.append(
+            f'<p id="business-ai-tests">{escape(labels["test_intro"])}<br>'
+            f'<a href="/studies/business-ai/#photo-test">{escape(labels["test_photos"])}</a>.<br>'
+            f'<a href="/studies/business-ai/#documents">{escape(labels["test_credit"])}</a>.</p>')
+    parts += ['<div class="profile-downloads">',
+
               f'<a href="/assets/profile/ahmadreza-samadi-profile-kit.zip" download>{escape(copy["resource_labels"]["kit"])}</a>',
               f'<a href="#press-contact">{escape(copy["contact_heading"])}</a>', '</div></div>',
               '<figure class="press-portrait">',

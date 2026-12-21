@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/business-ai/"
 language: "en"
 title: "Business AI research and tools | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/business-ai/#page", "dateModified": "2026-12-21T09:19:25+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/business-ai/#page", "dateModified": "2026-12-21T11:24:11+03:30"}]
 ---
 
 A buyer’s guide · December 2026
@@ -64,7 +64,7 @@ See what changes with one more minute
 
 Hold the decision. The log gives 179 minutes after the allowance, or two complete hours worth $160. Ask the supplier to reconcile the difference. With 90 minutes in the last entry, the total reaches 180 and both records support $240.
 
-[Print the exercise and answer key · PDF](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/changes/Samadi-One-Minute.pdf)
+[Print Ahmadreza Samadi’s exercise and answer key, pages 1 and 2 · PDF](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/changes/Samadi-One-Minute.pdf)
 
 ### Did the answer flag the conflict?
 
@@ -111,6 +111,8 @@ Before the demonstration, write down which message authorizes each action and wh
 Give a supplier the last three messages from each of eight fictional jobs. Can a fixed rule get 90% right? [Try the offline checker](https://github.com/ahmadreza-smdi/ai-decision-check). The same messages call for different decisions. At most five of the eight decisions can match. No model was scored.
 
 ### Could four correct answers be a lucky guess?
+
+Fictional exercise by Ahmadreza Samadi · [My work matching photos to property records](https://a-samadi.com/work/appraiva.html)
 
 A property portal attaches a photo only when the listing number matches the verified source. For four fictional cases involving properties 357 and 852, suppose a supplier says review, attach, attach, review. All four are right. I keep the listings in place and swap the two source numbers in every row. How many answers stay right?
 
