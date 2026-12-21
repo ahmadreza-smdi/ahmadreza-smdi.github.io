@@ -3,14 +3,14 @@ canonical: "https://a-samadi.com/press.html"
 language: "en"
 title: "Ahmadreza Samadi press kit, biography and founder roles"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-21T11:24:11+03:30"}]
+dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-21T11:51:42+03:30"}]
 ---
 
 Ahmadreza Samadi
 
 # Press & media kit
 
-Biographies, facts and public resources for professional introductions.
+Get a biography and portrait or [verify Ahmadreza Samadi’s roles](https://a-samadi.com/press.html#founder-roles).
 
 Try Ahmadreza Samadi’s fictional AI tests. [Swap photo sources](https://a-samadi.com/studies/business-ai/#photo-test). [Add a minute to an outage log](https://a-samadi.com/studies/business-ai/#documents).
 
@@ -88,6 +88,12 @@ Ahmadreza Samadi (2026). [One viewing, two confirmations?](https://a-samadi.com/
 
 [How to cite the cost example](https://a-samadi.com/studies/business-ai/#cite) · [9 English references · RIS](https://a-samadi.com/studies/business-ai/sources-en.ris)
 
+### How to cite the software
+
+Which invoices would need a second look if you changed AI suppliers? In Samadi’s fictional example, reviewers accept 80 of 100 invoices under each workflow at $0.625 per accepted invoice. If only 60 pass both reviews, 40 decisions change.
+
+Ahmadreza Samadi (2026). [AI workflow cost ledger, version 0.2.0](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/v0.2.0).
+
 ## Facts for introductions
 
 Name
@@ -117,6 +123,12 @@ Remote; company based in Cleveland, Ohio, United States
 Royal Abraj Group role
 
 Co-Founder & CEO
+
+### Where can I verify Ahmadreza Samadi’s roles?
+
+[Royal Abraj Group’s leadership page](https://royalabrajgroup.com/en/team) lists Ahmadreza Samadi as Co-Founder & Technical Lead at Appraiva and Co-Founder & CEO at Royal Abraj Group.
+
+[Arman Iranpour’s Appraiva launch post](https://www.linkedin.com/posts/armaniranpour_excited-to-finally-share-what-ive-been-building-activity-7151703163014651905-bJr-) credits Samadi with helping the team build its first working product for real estate investors.
 
 ## Portrait, monogram and profile kit
 
