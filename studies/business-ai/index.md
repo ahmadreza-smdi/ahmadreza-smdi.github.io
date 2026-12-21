@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/business-ai/"
 language: "en"
 title: "Business AI research and tools | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/business-ai/#page", "dateModified": "2026-12-21T11:24:11+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/business-ai/#page", "dateModified": "2026-12-21T12:26:31+03:30"}]
 ---
 
 A buyer’s guide · December 2026
@@ -73,6 +73,10 @@ In a different test of 48 short fictional conflicts in English, three models gav
 Judge the proposed action. A reply can quote both amounts correctly and still tell a colleague to pay one of them. The warning counts alone cannot predict performance on your documents.
 
 [See the warning counts](https://a-samadi.com/studies/ai-document-conflicts/) · [Try ten cases](https://a-samadi.com/tools/ai-document-test/)
+
+### Should we publish an 80% delivery rate?
+
+In Ahmadreza Samadi’s fictional dashboard test, all three AI assistants picked 80% on the first ordinary request. The dispatch table showed 200 completed deliveries out of 250. The monthly report said 85%. Two replies mentioned the conflict and still picked 80%. [Try three requests and decide when to publish](https://github.com/ahmadreza-smdi/ai-document-conflicts/tree/main/dashboard).
 
 ### Did the correction reach the assistant?
 
@@ -155,5 +159,9 @@ Ahmadreza Samadi (2026). [Do AI answers cite the same links twice?](https://a-sa
 Import one format per language. The ZIP also includes CSL JSON and a note on what each source covers.
 
 [9 English references · RIS](https://a-samadi.com/studies/business-ai/sources-en.ris) [Download the calculation and RIS references · ZIP](https://a-samadi.com/studies/business-ai/research.zip)
+
+### Follow the research
+
+Copy the link to the [English Atom feed](https://a-samadi.com/studies/business-ai/feed.xml) into your feed reader to follow new studies and revisions.
 
 These examples use invented business records and prices. No employer or customer results were used. AI assisted with the guide, translation and checking. There was no independent human review.
