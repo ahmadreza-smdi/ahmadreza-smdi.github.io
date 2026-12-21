@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-adoption-gap/"
 language: "en"
 title: "Are small firms catching up on AI in Europe?"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-adoption-gap/#page", "dateModified": "2026-12-18T09:18:17+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-adoption-gap/#page", "dateModified": "2026-12-21T19:12:05+03:30"}]
 ---
 
 Business AI in Europe · 2025–26
@@ -34,6 +34,10 @@ The EU gap rose from 38.0 to 42.0 percentage points. Eurostat publishes a weight
 The small-firm share rose by 11.8 percentage points. Divide 11.8 by the starting rate of 17.0 and you get 69.4% relative growth. The large-firm share rose by 15.8 points from a much higher starting rate of 55.0%, a relative increase of 28.7%.
 
 Large firms gained four more points than small firms. That difference explains how the gap widened even though the small-firm share grew faster proportionally.
+
+Which figure can I quote? If a reader asks how common AI use was in 2026, use 28.8% for small firms in the industries surveyed. Use 69.4% only for the relative rise since 2025. In [Eurostat’s two observations (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?lang=EN&freq=A&sizeclas=10-49&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&geo=EU27_2020&sinceTimePeriod=2025&untilTimePeriod=2026), read the values in year order and check the size band of 10–49 people.
+
+[Watch Ahmadreza Samadi explain how to check an AI answer against its source](https://www.youtube.com/watch?v=NWkIy-IHyzI&t=210s) (YouTube, 3:30).
 
 Germany and Denmark
 

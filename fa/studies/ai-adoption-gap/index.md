@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/ai-adoption-gap/"
 language: "fa"
 title: "آیا شکاف استفاده از هوش مصنوعی در اروپا کمتر شد؟"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/ai-adoption-gap/#page", "dateModified": "2026-12-18T09:18:17+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/ai-adoption-gap/#page", "dateModified": "2026-12-21T19:12:05+03:30"}]
 ---
 
 هوش مصنوعی در شرکت‌های اروپایی · ۲۰۲۵ تا ۲۰۲۶
@@ -34,6 +34,10 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-adoption-gap/#page", "dat
 سهم کاربران در شرکت‌های کوچک ۱۱٫۸ واحد درصد بالا رفت. با تقسیم ۱۱٫۸ بر مقدار اولیه یعنی ۱۷٫۰ به رشد نسبی ۶۹٫۴٪ می‌رسیم. در گروه بزرگ، سهم کاربران ۱۵٫۸ واحد درصد بیشتر شد. چون مقدار اولیه ۵۵٫۰٪ بود، رشد نسبی به ۲۸٫۷٪ رسید.
 
 افزایش سهم در گروه بزرگ چهار واحد درصد بیشتر از گروه کوچک بود. همین تفاوت توضیح می‌دهد که چطور با وجود رشد نسبی بیشتر گروه کوچک، فاصله افزایش یافت.
+
+کدام عدد را در گزارش بنویسیم؟ اگر پرسش دربارهٔ میزان استفاده از هوش مصنوعی در سال ۲۰۲۶ است، سهم شرکت‌های کوچک در صنایع بررسی‌شده را ۲۸٫۸٪ بنویسید. عدد ۶۹٫۴٪ رشد نسبی این سهم از سال ۲۰۲۵ را نشان می‌دهد. در [داده‌های یورواستات برای این دو سال (قالب JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?lang=EN&freq=A&sizeclas=10-49&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&geo=EU27_2020&sinceTimePeriod=2025&untilTimePeriod=2026) ترتیب سال‌ها و گروه شرکت‌های دارای ۱۰ تا ۴۹ نفر نیروی کار را بررسی کنید.
+
+[احمدرضا صمدی در این ویدیو توضیح می‌دهد که چگونه پاسخ هوش مصنوعی را با منبع آن بسنجیم](https://www.youtube.com/watch?v=NWkIy-IHyzI&t=210s) (یوتیوب، از دقیقهٔ ۳ و ثانیهٔ ۳۰، به انگلیسی با زیرنویس فارسی).
 
 آلمان و دانمارک
 

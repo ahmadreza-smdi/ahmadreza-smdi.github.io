@@ -2624,7 +2624,9 @@
       "https://a-samadi.com/studies/business-ai-adoption/",
       "https://a-samadi.com/studies/business-ai-adoption/reproduce.zip",
       "https://a-samadi.com/studies/business-ai/",
-      "https://a-samadi.com/studies/ai-adoption-gap/samadi-ai-adoption-gap-en.ris"
+      "https://a-samadi.com/studies/ai-adoption-gap/samadi-ai-adoption-gap-en.ris",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?lang=EN&freq=A&sizeclas=10-49&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&geo=EU27_2020&sinceTimePeriod=2025&untilTimePeriod=2026",
+      "https://www.youtube.com/watch?v=NWkIy-IHyzI&t=210s"
     ],
     "passages": [
       {
@@ -2676,9 +2678,21 @@
         "sources": [
           "https://a-samadi.com/studies/ai-adoption-gap/samadi-ai-adoption-gap-en.ris"
         ]
+      },
+      {
+        "sha256": "59119885c440896b73639ab7270bdf0ab38ee503afc97c2cbdeb3cdfdceb0a75",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?lang=EN&freq=A&sizeclas=10-49&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&geo=EU27_2020&sinceTimePeriod=2025&untilTimePeriod=2026"
+        ]
+      },
+      {
+        "sha256": "c83b514ca871eadddf17e0ebc911189aeb39c641a1a799e004ac8564cb7968c1",
+        "sources": [
+          "https://www.youtube.com/watch?v=NWkIy-IHyzI&t=210s"
+        ]
       }
     ],
-    "prose_sha256": "b929a2aaa7f74b2399930f5b3521c467c03ef356879a618a5c11439bbcbf82e8"
+    "prose_sha256": "50ca57498cc74a4ff6b0bdbc830d512db8f6c9dc3a601a66293dfbb9a9fc8d5c"
   },
   "fa/studies/ai-adoption-gap/index.html": {
     "references": [
@@ -2692,7 +2706,9 @@
       "https://a-samadi.com/fa/studies/business-ai-adoption/",
       "https://a-samadi.com/studies/business-ai-adoption/reproduce.zip",
       "https://a-samadi.com/fa/studies/business-ai/",
-      "https://a-samadi.com/fa/studies/ai-adoption-gap/samadi-ai-adoption-gap-fa.ris"
+      "https://a-samadi.com/fa/studies/ai-adoption-gap/samadi-ai-adoption-gap-fa.ris",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?lang=EN&freq=A&sizeclas=10-49&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&geo=EU27_2020&sinceTimePeriod=2025&untilTimePeriod=2026",
+      "https://www.youtube.com/watch?v=NWkIy-IHyzI&t=210s"
     ],
     "passages": [
       {
@@ -2744,9 +2760,21 @@
         "sources": [
           "https://a-samadi.com/fa/studies/ai-adoption-gap/samadi-ai-adoption-gap-fa.ris"
         ]
+      },
+      {
+        "sha256": "1b0016d0126c919c93cc43d0cf479da6eb8c6e50f47a6832936a0dd55741a4ba",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?lang=EN&freq=A&sizeclas=10-49&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&geo=EU27_2020&sinceTimePeriod=2025&untilTimePeriod=2026"
+        ]
+      },
+      {
+        "sha256": "13e9d951fd4058159bb8400d760c4259f54b59b99d7629f3b60c533415cdf025",
+        "sources": [
+          "https://www.youtube.com/watch?v=NWkIy-IHyzI&t=210s"
+        ]
       }
     ],
-    "prose_sha256": "4c3e5008f152bdf2768802ce0913af0e7b8eeb9635b6c898dd074b2bf2185691"
+    "prose_sha256": "ed3fdc4580509ea8d8ecd5fca4171d5d09f1c872de5c80d4921f1fa45c574801"
   },
   "studies/business-ai/index.html": {
     "references": [
@@ -3859,5 +3887,26 @@
         ]
       }
     ]
+  },
+  "watch/ai-confidence.html": {
+    "references": [
+      "/studies/ai-adoption-gap/#check-share",
+      "https://www.youtube.com/watch?v=NWkIy-IHyzI&t=210s"
+    ],
+    "passages": [
+      {
+        "sha256": "90993d897d148f6aeb01edf93e233ed10e3e7e31c9fc742eab870f7b6611d07a",
+        "sources": [
+          "/studies/ai-adoption-gap/#check-share"
+        ]
+      },
+      {
+        "sha256": "ac1fe816c9f222816ceab6f291b82fba921340fb81ea98293207ce43f0ff9f71",
+        "sources": [
+          "https://www.youtube.com/watch?v=NWkIy-IHyzI&t=210s"
+        ]
+      }
+    ],
+    "prose_sha256": "14ed09710846076741b68cee2824ea6eabce4c6ad7942a9de769afb658c3db65"
   }
 }
