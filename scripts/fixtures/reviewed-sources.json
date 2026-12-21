@@ -2773,7 +2773,8 @@
       "https://a-samadi.com/studies/business-ai/feed.xml",
       "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/v1.0.0/README.md",
       "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/v1.0.0/CITATION.cff",
-      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/58ae1b281f07b2e48f15d2d6e77ed8816cf37496/examples/retest/README.md"
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/58ae1b281f07b2e48f15d2d6e77ed8816cf37496/examples/retest/README.md",
+      "https://a-samadi.com/tools/ai-support-retest/"
     ],
     "passages": [
       {
@@ -2889,7 +2890,7 @@
         ]
       }
     ],
-    "prose_sha256": "80b810db8c446509f13c6058701599f9fee79632f60e8b05980993c963edf054"
+    "prose_sha256": "de5989703335dfa9a1fdcf716d1864f9508e426cb31a7bc757e287c8a3fbab7b"
   },
   "fa/studies/business-ai/index.html": {
     "references": [
@@ -2916,7 +2917,8 @@
       "https://a-samadi.com/fa/studies/business-ai/feed.xml",
       "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/v1.0.0/fa.md",
       "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/v1.0.0/CITATION.cff",
-      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/58ae1b281f07b2e48f15d2d6e77ed8816cf37496/examples/retest/fa.md"
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/58ae1b281f07b2e48f15d2d6e77ed8816cf37496/examples/retest/fa.md",
+      "https://a-samadi.com/fa/tools/ai-support-retest/"
     ],
     "passages": [
       {
@@ -3032,7 +3034,7 @@
         ]
       }
     ],
-    "prose_sha256": "e0d5c53c4f42c6fd6f3366193be9d98ca68938e82cc606860a26c4f3d2c607eb"
+    "prose_sha256": "4869932958eafd9a194375a1133ee12251b049b4264ee9de9ca9e2658cf02fb6"
   },
   "studies/ai-citation-stability/index.html": {
     "references": [
@@ -3428,7 +3430,8 @@
       "https://a-samadi.com/ar/studies/business-ai/feed.xml",
       "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/v1.0.0/ar.md",
       "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/v1.0.0/CITATION.cff",
-      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/58ae1b281f07b2e48f15d2d6e77ed8816cf37496/examples/retest/ar.md"
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/58ae1b281f07b2e48f15d2d6e77ed8816cf37496/examples/retest/ar.md",
+      "https://a-samadi.com/ar/tools/ai-support-retest/"
     ],
     "passages": [
       {
@@ -3544,7 +3547,7 @@
         ]
       }
     ],
-    "prose_sha256": "e0996249e7afd446c07bd984bd6d3b5fd8b9a9031e3c214d8cd526c90a6c2294"
+    "prose_sha256": "1431223890d1cba05060d2349e18113daca2693394f06a8070e48f39c3f34822"
   },
   "studies/ai-booking-confirmations/index.html": {
     "references": [
@@ -3695,5 +3698,68 @@
       }
     ],
     "prose_sha256": "259dfd46098ab60adbd1f4330e5532304450fa2bdc44d963b6bd101fd10ad4eb"
+  },
+  "ar/tools/ai-support-retest/index.html": {
+    "references": [
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/v0.3.0",
+      "https://arxiv.org/abs/2506.07982"
+    ],
+    "passages": [
+      {
+        "sha256": "8563bc1e9712888720625b8c876b5abd044860999a412904ccc54071ceb567e2",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/v0.3.0"
+        ]
+      },
+      {
+        "sha256": "6de1284816b66769685a07d62d198d94f927bbb8bd90661a553a14a1b00b9c82",
+        "sources": [
+          "https://arxiv.org/abs/2506.07982"
+        ]
+      }
+    ],
+    "prose_sha256": "a1e7546972afcfa2270fd8b2ccce91fac89ea6e8cd5df17f12dbe9579c32c907"
+  },
+  "fa/tools/ai-support-retest/index.html": {
+    "references": [
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/v0.3.0",
+      "https://arxiv.org/abs/2506.07982"
+    ],
+    "passages": [
+      {
+        "sha256": "ee31871f8797df3e04a8e51f0f14410bd57bec610a61b78c938ae080a3e7d4b9",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/v0.3.0"
+        ]
+      },
+      {
+        "sha256": "25fc434b00fe0fe9ee351c168025f5dd4a1064dfe8ee64c48b9ad71bff91fdcd",
+        "sources": [
+          "https://arxiv.org/abs/2506.07982"
+        ]
+      }
+    ],
+    "prose_sha256": "cb23a2181675cddce7c0d8d64a49f05558d8bc604ea75dfc135e0a4a2816e853"
+  },
+  "tools/ai-support-retest/index.html": {
+    "references": [
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/v0.3.0",
+      "https://arxiv.org/abs/2506.07982"
+    ],
+    "passages": [
+      {
+        "sha256": "cbd261c35c0fd32ab63b428115951c8237f036f09c9642c78cdce650d310a0c4",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/v0.3.0"
+        ]
+      },
+      {
+        "sha256": "ba758d4d2f6c0c6ced0c6c5b40b64ca6b6fbf4bf4838aa1b7eb939f5147c8ceb",
+        "sources": [
+          "https://arxiv.org/abs/2506.07982"
+        ]
+      }
+    ],
+    "prose_sha256": "650440e0a220aa0f60c279e51df1fa3dd4dca46f2269108195cb6012201a291b"
   }
 }

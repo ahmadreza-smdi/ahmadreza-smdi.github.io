@@ -363,7 +363,7 @@
   "calculator": {
     "max_bytes": 278528,
     "max_task_ms": 300,
-    "code_sha256": "37bae331a8f0d1d2ef40b0707ba2039980c836cdefc0efccfe32b5e922f50029",
+    "code_sha256": "d4d26f73b8947f0478bd774036715188a250f00cabb8d5af57e002ccff655949",
     "samples": {
       "tools/dubai-purchase-cost.html": {
         "html_sha256": "19f4850bd360bb626380993def2ad4115c3ccd6767a3407d3c28361aa34299d5",
@@ -428,7 +428,37 @@
       "ar/tools/compare-ai-offers/index.html": {
         "html_sha256": "eeba433c20ea4307b66394f9f82910269d20e37f46584ba3c41db230d0856bd7",
         "longest_task_ms": [
-          60,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "ar/tools/ai-support-retest/index.html": {
+        "html_sha256": "91f4dbbdd5ba1f8b641ea3ffce7f8efeb3822d8c8dfdbe7c56a7f1bf65276bcf",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fa/tools/ai-support-retest/index.html": {
+        "html_sha256": "171f4b471afa94fbc9c63e23f44748f45ab3b03ce4a4386c56a28dad48f0960f",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "tools/ai-support-retest/index.html": {
+        "html_sha256": "423e4355b7922dd40f20f511340ee74d730a4460eb47a3268cbe5280027e8ccd",
+        "longest_task_ms": [
+          0,
           0,
           0,
           0,
@@ -781,7 +811,7 @@
         ]
       },
       "studies/business-ai/index.html": {
-        "html_sha256": "a52093fd178c81c2fbe94b48c3973503b08b9d389a2fec83eae2b49b41eb9982",
+        "html_sha256": "60dbbd199f354df970d33d6186b818b0ac45f93bd8dc25467e84880eddd594b1",
         "longest_task_ms": [
           0,
           0,
@@ -791,7 +821,7 @@
         ]
       },
       "fa/studies/business-ai/index.html": {
-        "html_sha256": "1cacfd6cbaf6d0c5726cde64d586637b3e7ef8bcf4702080ca9e9d0a2fb66d5d",
+        "html_sha256": "dbea67ad3d45e5676a17c0624c6e212eda738630181ad106747230d512b75c21",
         "longest_task_ms": [
           0,
           0,
@@ -851,7 +881,7 @@
         ]
       },
       "ar/studies/business-ai/index.html": {
-        "html_sha256": "287409c6a21b9fc602003adacee86ac2f809625cfd448540595adb0b8aceadfe",
+        "html_sha256": "9639275d6e652dea9f16d018d244e0c60eebd8f76c0bdf9fd107268d72bde834",
         "longest_task_ms": [
           0,
           0,

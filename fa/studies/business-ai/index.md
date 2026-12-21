@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/business-ai/"
 language: "fa"
 title: "پژوهش و ابزارهای هوش مصنوعی در کسب‌وکار | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/business-ai/#page", "dateModified": "2026-12-21T14:15:32+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/business-ai/#page", "dateModified": "2026-12-21T14:49:44+03:30"}]
 ---
 
 راهنمای خرید · دسامبر ۲۰۲۶
@@ -117,6 +117,8 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/business-ai/#page", "dateMod
 ### آیا دستیار هوش مصنوعی پس از دو بار موفقیت هم ممکن است خطا کند؟
 
 در یکی از تقسیم‌بندی‌های نتایج شبیه‌سازی پشتیبانی مخابراتی τ²-bench در ژوئن ۲۰۲۵، مدل GPT-4.1 در نوبت اول از ۱۱۴ کار، ۴۲ کار را با موفقیت انجام داد. از این تعداد، ۳۰ کار در نوبت دوم هم قبول شدند. در دو نوبت بررسی، ۸ مورد از این ۳۰ کار دست‌کم یک بار مردود شدند. از فروشنده بخواهید دو نوبت را برای بررسی کنار بگذارد و نشان دهد کدام کارها پس از دو بار موفقیت با خطا همراه بوده‌اند. [بررسی هر ۱۲ حالت و هزینهٔ تکرار آزمون](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/58ae1b281f07b2e48f15d2d6e77ed8816cf37496/examples/retest/fa.md)
+
+[تأثیر آزمون دوم را با نتایج دستیار پشتیبانی خودتان بسنجید](https://a-samadi.com/fa/tools/ai-support-retest/)
 
 ### بعد از به‌روزرسانی جست‌وجو، کدام سؤال‌ها به صفحهٔ اشتباه می‌رسند؟
 

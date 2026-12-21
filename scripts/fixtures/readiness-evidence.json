@@ -1656,13 +1656,13 @@
       "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     ],
     "studies/business-ai/index.html": [
-      "f529c9949723d07dd46e49a65b6ec1d7b130c9a1295dfb2f6cfd0ea501ca8510",
-      "fcc73167fc435f8c47ec6a131ce11e8b41ea66d52f89722316bd800473157218",
+      "1332c9755cc8c68bc29265905e2c0b82215061d52eb833af4bc14c4f77dc1fae",
+      "0b9656719036ab40c8f1d11136db56e68eec55fc32b0f780cf127aae155128e3",
       "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     ],
     "fa/studies/business-ai/index.html": [
-      "f7fc28ce43172d34015f6153e3442f1047ef677ac97c89e35be333192d007a66",
-      "7ccb1c59e658c67944adde06eb42be15ac1dd5f620fd4530b4c6b14f7af92cfb",
+      "249a3802d43c1f5d74da543e177a50cb5fda1041216963537523115b1af5ce73",
+      "626ce2f13a20746dbda5734fb6f183e147ff49dd85920f7f3f595dee3195ca33",
       "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     ],
     "studies/ai-citation-stability/index.html": [
@@ -1696,8 +1696,8 @@
       "428b2c5d5b538b4babe594bdb46167dd56aa87f440123259b09937fba74c7ac4"
     ],
     "ar/studies/business-ai/index.html": [
-      "3ba6ffe4b8116de480a31a0d720221adb102d89d3d4ec40923444fdc85626da5",
-      "7bf59daa101a6bfc1108e93e80f6bf661c6c35310eea39d633f6ecbb03699808",
+      "1de1eb64a62eed904e0ae272043add15b3f9710e28f6d2bb2a2e363703597121",
+      "1a86e07dfa32c8372cf247d58ad10d3ec0f1efafbd5cc2f636ec9366f1b15217",
       "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     ],
     "studies/ai-booking-confirmations/index.html": [
@@ -1719,6 +1719,21 @@
       "2e9858ae0163a186af74d4d41401e24891d6481a3ebe8056039bfc3ca1b8a0df",
       "6b4bdd7858b0c20dc635855b0b37d4a1518bf6839e002b2eed73462b435f115e",
       "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    ],
+    "ar/tools/ai-support-retest/index.html": [
+      "53643a1bd941145078b05d8771a63870000a553983d5a5f414cc1d568cff3328",
+      "3758a4bc162c223fd8db96c8d4549dec9999f396a4b9435c05a52fe076a53af1",
+      "bc862ba1a5a816148c281c65494014323cdd1ac8f1182af489e550c4e2eeee42"
+    ],
+    "fa/tools/ai-support-retest/index.html": [
+      "c50bc424dbd5fb33445e4cdfd3442400f07ef448021d9d7bf59ef588e85373fc",
+      "94c2fdab1efd6b6a70d158e2cba82accecb485f1890676a8d5889888394534a9",
+      "7ef16041f0052308a0fba118c1f1f664597f877263ab76eed1815483c0002562"
+    ],
+    "tools/ai-support-retest/index.html": [
+      "30d8921dc58157103b33d4207acb118b72cf18e472f288b7a4715ec818eb0b8e",
+      "d218640bcd2f0345c81a395d94d092aab2e89cf40d1cf35b3ac82e68ffd1ac43",
+      "a20e20fc9483451826fb2d973a18b980f41dbfcd1f0eb990b50474871d2199e3"
     ]
   },
   "styles": {
@@ -1736,6 +1751,7 @@
     "css/site.css": "0621a253d94023e2862125372f5968e891fe87b3022c08dab4f1fdd7f90e0c1d",
     "css/styles.css": "e247fbacc01ff4aa220775d5d7b23de71a7ff55965d48dcb9a439d2291b8296d",
     "css/valuation-range.css": "40950167df9781dd696c1159b26820000e276655cf2ba170386ed9de68b556c4",
-    "ar/tools/compare-ai-offers/compare.css": "11129edd37b151946dfdf3aac855b85ac6e1ae31685c57fa38593d202c21729c"
+    "ar/tools/compare-ai-offers/compare.css": "11129edd37b151946dfdf3aac855b85ac6e1ae31685c57fa38593d202c21729c",
+    "tools/ai-support-retest/screen.css": "849998531c26485931472b5f4e2ea091de9fed39eae20b2ff3b5e643a55138e5"
   }
 }
