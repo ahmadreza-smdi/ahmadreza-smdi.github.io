@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/press.html"
 language: "en"
 title: "Ahmadreza Samadi press kit, biography and founder roles"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-25T16:02:28+03:30"}]
+dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-25T16:50:55+03:30"}]
 ---
 
 Ahmadreza Samadi
@@ -20,9 +20,9 @@ Ahmadreza Samadi · Technology Entrepreneur
 
 ## Biography set
 
-### Short biography · 110 characters
+### Short biography · 154 characters
 
-Technology entrepreneur in Dubai · Co-Founder & CTO, Appraiva · Co-Founder & CEO, Royal Abraj Group
+Ahmadreza Samadi builds and tests AI for business decisions. Based in Dubai, he is Co-Founder & CTO at Appraiva and Co-Founder & CEO at Royal Abraj Group.
 
 ### Professional introduction
 

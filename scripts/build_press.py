@@ -125,6 +125,8 @@ def brand_bios(data, lang):
     parts = [f'<section class="profile-resources" id="bio-set" aria-labelledby="bio-set-title"><h2 id="bio-set-title">{escape(labels["bios"])}</h2>']
     for key, text in brand['bios'][lang].items():
         heading = labels['bio_headings'][key]
+        if lang == 'en' and key == 'short':
+            heading = heading.format(length=len(text))
         parts.append(f'<h3 id="bio-{key}">{escape(heading)}</h3><p>{mixed(text, lang)}</p>')
     copy = data['pages'][lang]
     parts.append(f'<h3>{escape(copy["background_heading"])}</h3><p>{mixed(copy["background"], lang)}</p>')
