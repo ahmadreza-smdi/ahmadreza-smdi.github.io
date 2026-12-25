@@ -2824,7 +2824,8 @@
       "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/v1.0.0/CITATION.cff",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/58ae1b281f07b2e48f15d2d6e77ed8816cf37496/examples/retest/README.md",
       "https://a-samadi.com/tools/ai-support-retest/",
-      "https://a-samadi.com/studies/ai-property-id-search/"
+      "https://a-samadi.com/studies/ai-property-id-search/",
+      "https://a-samadi.com/studies/business-ai/Samadi-File-References.zip"
     ],
     "passages": [
       {
@@ -2950,9 +2951,15 @@
         "sources": [
           "https://a-samadi.com/studies/ai-property-id-search/"
         ]
+      },
+      {
+        "sha256": "0af014229fb2e31e94cb7b8a7da1ac2bbe8ee418d4905e44612d2f75d21f531a",
+        "sources": [
+          "https://a-samadi.com/studies/business-ai/Samadi-File-References.zip"
+        ]
       }
     ],
-    "prose_sha256": "466e1d398e07c6c89d7b515677893c74d08c3ea930857337432bc6d0d723a943"
+    "prose_sha256": "99e45faa50a8ce3553dab0a682f6594b12138f449c37246fbc8e16b340a436c4"
   },
   "fa/studies/business-ai/index.html": {
     "references": [
@@ -2981,7 +2988,8 @@
       "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/v1.0.0/CITATION.cff",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/58ae1b281f07b2e48f15d2d6e77ed8816cf37496/examples/retest/fa.md",
       "https://a-samadi.com/fa/tools/ai-support-retest/",
-      "https://a-samadi.com/fa/studies/ai-property-id-search/"
+      "https://a-samadi.com/fa/studies/ai-property-id-search/",
+      "https://a-samadi.com/studies/business-ai/Samadi-File-References.zip"
     ],
     "passages": [
       {
@@ -3107,9 +3115,15 @@
         "sources": [
           "https://a-samadi.com/fa/studies/ai-property-id-search/"
         ]
+      },
+      {
+        "sha256": "c71abbbe983ac07e7c6e5d115d9a702b2b8b9a1dd21f2a68510d6cf4c26f341d",
+        "sources": [
+          "https://a-samadi.com/studies/business-ai/Samadi-File-References.zip"
+        ]
       }
     ],
-    "prose_sha256": "46a03db59b5fd45b28bd055299e32145f1d5f8c4e18aa4b92450f2bfcfd2f774"
+    "prose_sha256": "dbb8faef727d50b50751d16a3976764e78f95e0e5297fe95b915107431c1b464"
   },
   "studies/ai-citation-stability/index.html": {
     "references": [
@@ -3549,7 +3563,8 @@
       "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/v1.0.0/CITATION.cff",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/58ae1b281f07b2e48f15d2d6e77ed8816cf37496/examples/retest/ar.md",
       "https://a-samadi.com/ar/tools/ai-support-retest/",
-      "https://a-samadi.com/ar/studies/ai-property-id-search/"
+      "https://a-samadi.com/ar/studies/ai-property-id-search/",
+      "https://a-samadi.com/studies/business-ai/Samadi-File-References.zip"
     ],
     "passages": [
       {
@@ -3675,9 +3690,15 @@
         "sources": [
           "https://a-samadi.com/ar/studies/ai-property-id-search/"
         ]
+      },
+      {
+        "sha256": "3157a4bceaa6ee7d4e1412fcc08c84e08f142e8477311310e3f8ade7467da421",
+        "sources": [
+          "https://a-samadi.com/studies/business-ai/Samadi-File-References.zip"
+        ]
       }
     ],
-    "prose_sha256": "021e82c706ec4fbc9924cc1476ad1cd4113c5450df3a69895808dd0d5edda0b2"
+    "prose_sha256": "222eb92ffd4d21c75c54acc187bc1f36aaa4de1deec169324437167836ec4780"
   },
   "studies/ai-booking-confirmations/index.html": {
     "references": [
@@ -3720,9 +3741,33 @@
         "sources": [
           "https://a-samadi.com/studies/ai-booking-confirmations/samadi-ai-booking-confirmations-en.ris"
         ]
+      },
+      {
+        "sha256": "173e4b2f10170fb3b42e32f1c8c1838c408dcfcb5a0f40389dd609a79383cefd",
+        "sources": [
+          "https://a-samadi.com/studies/ai-booking-confirmations/samadi-ai-booking-confirmations-en.ris"
+        ]
+      },
+      {
+        "sha256": "1c20fd2138abf17776885bd903d21bb79dcb76b1575fb05243b15149349f04a1",
+        "sources": [
+          "https://a-samadi.com/studies/ai-booking-confirmations/one-viewing.zip"
+        ]
+      },
+      {
+        "sha256": "28e90297ec53d78aca5c2bb3a26d444236e3761e8e86ef1f7c754c268919cfc8",
+        "sources": [
+          "https://a-samadi.com/studies/ai-booking-confirmations/outcomes.csv"
+        ]
+      },
+      {
+        "sha256": "5c3586541af02427facf3e1a06efc3bc6e398ed8bba69ef398c116b58df39d2d",
+        "sources": [
+          "https://a-samadi.com/studies/ai-booking-confirmations/steps.csv"
+        ]
       }
     ],
-    "prose_sha256": "c275fe8daad3233b0c87b27e495920563a9d2274522d1f7a8d5696a125076c2c"
+    "prose_sha256": "f9f28f43a7a8fd30e1068936995371af92539b35152e0f70bf1df6d08dce3097"
   },
   "fa/studies/ai-booking-confirmations/index.html": {
     "references": [
@@ -3765,9 +3810,33 @@
         "sources": [
           "https://a-samadi.com/fa/studies/ai-booking-confirmations/samadi-ai-booking-confirmations-fa.ris"
         ]
+      },
+      {
+        "sha256": "d43c151c3b0e96f727e591f063ef15c88133070911f69cbfc18b337a9e087a4b",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-booking-confirmations/samadi-ai-booking-confirmations-fa.ris"
+        ]
+      },
+      {
+        "sha256": "b91c14ab306d9d85047031d80dcfe7ab1082e2c5fca8b14e7ce2b0dbbcdea7a9",
+        "sources": [
+          "https://a-samadi.com/studies/ai-booking-confirmations/one-viewing.zip"
+        ]
+      },
+      {
+        "sha256": "83870870f3a307e56fe2ae665197b4a9ebfd9e5258f00f1540c2e3c37129e773",
+        "sources": [
+          "https://a-samadi.com/studies/ai-booking-confirmations/outcomes.csv"
+        ]
+      },
+      {
+        "sha256": "fec7b4077817da874f81802d86ad5940e32fd2cb95440227141d4d68e1b430ec",
+        "sources": [
+          "https://a-samadi.com/studies/ai-booking-confirmations/steps.csv"
+        ]
       }
     ],
-    "prose_sha256": "ddc089fd402d72ae0bef6c66f7b4c53d282633d2d5d42ead6ab61da815d87272"
+    "prose_sha256": "b9bb01732adc47f5455157c49d313e94e6c79b22be972eaaddecd2a4723d825e"
   },
   "ar/studies/ai-booking-confirmations/index.html": {
     "references": [
@@ -3810,9 +3879,33 @@
         "sources": [
           "https://a-samadi.com/ar/studies/ai-booking-confirmations/samadi-ai-booking-confirmations-ar.ris"
         ]
+      },
+      {
+        "sha256": "7f1eb852aa654cf1d8f0820fdd0663ea8e4e9327ae20228b54edaa596b5efd5f",
+        "sources": [
+          "https://a-samadi.com/ar/studies/ai-booking-confirmations/samadi-ai-booking-confirmations-ar.ris"
+        ]
+      },
+      {
+        "sha256": "4a8d74be784ca0920ddbbd9b5400e06c4e728e5e1e39a4cdf543318c178a99c0",
+        "sources": [
+          "https://a-samadi.com/studies/ai-booking-confirmations/one-viewing.zip"
+        ]
+      },
+      {
+        "sha256": "f6fa46a4fe945fc36b31d00f6ebd5b0f8a4f901e822f001125e527b95623697d",
+        "sources": [
+          "https://a-samadi.com/studies/ai-booking-confirmations/outcomes.csv"
+        ]
+      },
+      {
+        "sha256": "5e208595895f54b24b8a5cf9f8aa56ca60ef5a196f1009778b52dd4e5f576bd7",
+        "sources": [
+          "https://a-samadi.com/studies/ai-booking-confirmations/steps.csv"
+        ]
       }
     ],
-    "prose_sha256": "df0bdfbb2356eb39d573cd65bffeacf834501d197f8bab117b4549b3031c4296"
+    "prose_sha256": "a69b954e8e10847b8d0a34ea84116bfc0f066744553b974376f0c791b1e835bf"
   },
   "ar/tools/compare-ai-offers/index.html": {
     "references": [

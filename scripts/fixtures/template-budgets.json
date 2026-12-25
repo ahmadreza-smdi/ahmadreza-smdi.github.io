@@ -933,7 +933,7 @@
         "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "studies/business-ai/index.html": {
-        "html_sha256": "8c0ddccccdb8c258a1bbe0ae23b61d039897a321d28bf3f783b7dd539fae478b",
+        "html_sha256": "4bec0224cd62d8dd79621b89c74b3dd1c04bc5cc8081fe7300d6e99f2e3fb62f",
         "longest_task_ms": [
           0,
           0,
@@ -943,7 +943,7 @@
         ]
       },
       "fa/studies/business-ai/index.html": {
-        "html_sha256": "85baf9ac39c4d32b1127dae5caadbcc352b3a4035566cb37ce59fd62c429be7d",
+        "html_sha256": "59e739d1cce33a27eebf6f8209dd7b18c870b1ec9cfa4c516fb2bfa89332e868",
         "longest_task_ms": [
           0,
           0,
@@ -1013,7 +1013,7 @@
         "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "ar/studies/business-ai/index.html": {
-        "html_sha256": "73a604ff850205c1e5f6868aa26b09a3f565961115f3a68a19642b4f104e5133",
+        "html_sha256": "ef040d6edcd181f53168ff5edf9757b5e7a93f977bae22fa693159d99ccc2663",
         "longest_task_ms": [
           0,
           0,
@@ -1023,40 +1023,34 @@
         ]
       },
       "studies/ai-booking-confirmations/index.html": {
-        "html_sha256": "0110ce3ac64d07888ff11fbe97b276dfedc623e2b6492c04b3d4677cc4a0e698",
+        "html_sha256": "b349b57e37b778617de1d591c519e54a57330d99be4318ea2fb43feb1b7be9f1",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ],
-        "measured_html_sha256": "8f21a238a3444e7e8c8d9f819ed3540c79719fcda95143c43279a0991cae7ca1",
-        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
+        ]
       },
       "fa/studies/ai-booking-confirmations/index.html": {
-        "html_sha256": "aaf08bbdbb9ee13ae30a84ea42e251438dbddd8e6b4315807e1c0cac15b0cf58",
+        "html_sha256": "ad5143924c132f74bd5a372bf57e29ab7344e6a5ede29634512d8e5b15654e6e",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ],
-        "measured_html_sha256": "caa24d49aa3352bd6ac74f3eb3173a65d97de1d6383cd2d1c36f12ec353c9fc6",
-        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
+        ]
       },
       "ar/studies/ai-booking-confirmations/index.html": {
-        "html_sha256": "38d52c294f5931a6de1273f63fb665a3dab94834a640385b928809900800b4b7",
+        "html_sha256": "789cb280c3e21e818f3f70a89da1cabbfcaecf0c3c076e2d17d5fba5cf35428c",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ],
-        "measured_html_sha256": "6961b117c3f70c3e5704b759c2e70c6fc54c7792d509f77e4eef829596ff425b",
-        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
+        ]
       }
     }
   },
