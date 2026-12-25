@@ -104,6 +104,7 @@ SOURCE_NOTES = {
         'I compared two rules on eight fictional jobs. Both follow any applicable instruction in the last three messages. When it is missing, one asks for it and the other guesses from a coworker’s remark.',
         'Guessing matched five final decisions and asking matched three. Only two replies under the guessing rule were justified by the messages shown. Asking earned all eight points on that measure. One guess missed an instruction to stop. These were scripted replies. No AI model was tested in this example.',
         'Before the demonstration, write down which message authorizes each action and when to pause. Ask both suppliers to keep the exact input and the reply. Check missed stops separately before you compare the price per accepted result.',
+        'Nine versions of Ahmadreza Samadi’s reference archive share the name research.zip. Download the offline file reader (ZIP). Extract the reader, open Identify.html and select the original file you saved. The reader checks 117 file versions on your device and lets you save a citation for an exact match. A match cannot confirm a study’s conclusions.',
     ),
     'studies/ai-property-id-search/': (
         'In a text search of 900 fictional listings, changing 357 to ٣٥٧ in an Arabic request for a roof photo moved the right listing from first to 762nd. Few listings fell that far.',
@@ -139,7 +140,7 @@ STUDY_FILES = {
     'studies/ai-citation-stability/': ('citations.csv', 'study.zip', 'brief.pdf', 'samadi-ai-citation-stability-en.ris'),
     'studies/ai-booking-confirmations/': ('outcomes.csv', 'steps.csv', 'one-viewing.zip', 'samadi-ai-booking-confirmations-en.ris'),
     'studies/ai-property-id-search/': ('case357.csv', 'from_ascii_10.csv', 'depths.csv', 'ranks.csv', 'paired_ids.csv', 'review-work.csv', 'Samadi-Search-Work-1.0.zip', 'samadi-ai-property-id-search-en.ris'),
-    'studies/business-ai/': ('review-limits.csv', 'research.zip', 'sources-en.ris'),
+    'studies/business-ai/': ('review-limits.csv', 'research.zip', 'Samadi-File-References.zip', 'sources-en.ris'),
     'studies/ai-adoption-gap/': ('countries.csv', 'reproduce.zip', 'samadi-ai-adoption-gap-en.ris'),
     'studies/ai-summary-missing-clauses/': ('limits.csv', 'reproduce.zip', 'inputs.zip', 'samadi-ai-summary-missing-clauses-en.ris'),
 }

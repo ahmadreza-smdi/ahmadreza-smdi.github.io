@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/business-ai/"
 language: "en"
 title: "Business AI research and tools | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/business-ai/#page", "dateModified": "2026-12-25T17:12:29+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/business-ai/#page", "dateModified": "2026-12-25T20:08:51+03:30"}]
 ---
 
 A buyer’s guide · December 2026
@@ -173,6 +173,10 @@ Ahmadreza Samadi (2026). [Do AI answers cite the same links twice?](https://a-sa
 Import one format per language. The ZIP also includes CSL JSON and a note on what each source covers.
 
 [10 English references · RIS](https://a-samadi.com/studies/business-ai/sources-en.ris) [Download the calculation and RIS references · ZIP](https://a-samadi.com/studies/business-ai/research.zip)
+
+### Which file did I save?
+
+Nine versions of Ahmadreza Samadi’s reference archive share the name research.zip. [Download the offline file reader (ZIP)](https://a-samadi.com/studies/business-ai/Samadi-File-References.zip). Extract the reader, open Identify.html and select the original file you saved. The reader checks 117 file versions on your device and lets you save a citation for an exact match. A match cannot confirm a study’s conclusions.
 
 ### Follow the research
 

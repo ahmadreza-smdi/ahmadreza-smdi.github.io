@@ -23,7 +23,7 @@
       "author": {
         "@id": "https://a-samadi.com/#person"
       },
-      "dateModified": "2026-12-20T20:17:56+03:30",
+      "dateModified": "2026-12-25T20:08:51+03:30",
       "isAccessibleForFree": true,
       "breadcrumb": {
         "@id": "https://a-samadi.com/studies/ai-booking-confirmations/#breadcrumbs"
@@ -177,7 +177,7 @@
 </div></div>
 <div class="wrap">
 <section class="block" id="example"><div><h2>What changed when the calendar blocked a second booking?</h2>
-<p>The simulated assistant based its reply on the last availability check. In 36 of 70 sequences it confirmed both visitors but saved just one booking. When the reply depended on the result of the save, every confirmation matched the calendar.</p>
+<p>The simulated assistant based its reply on the last availability check. In 36 of 70 sequences it confirmed both visitors but saved just one booking. When the reply depended on the result of the save, every confirmation matched the calendar. <a href="https://a-samadi.com/studies/ai-booking-confirmations/samadi-ai-booking-confirmations-en.ris">Download the citation · RIS</a></p>
 <p>Checking twice cut double bookings from 60 to 36. Limiting the calendar to one booking then removed all 36. In those same 36 cases, the visitor whose booking failed still got a confirmation.</p>
 <p>The counts describe a fictional workflow. No AI model or vendor was tested. The 70 sequences need not be equally likely in practice.</p></div>
 <figure><table data-markdown-table><caption>Each rule faced the same 70 sequences</caption><thead><tr><th scope="col">Rule</th><th scope="col">Two bookings</th><th scope="col">Yes without a booking</th></tr></thead><tbody><tr><th scope="row">First check</th><td>60</td><td>0</td></tr>
@@ -185,13 +185,13 @@
 <tr><th scope="row">One slot, reply from check</th><td>0</td><td>36</td></tr>
 <tr><th scope="row">One slot, reply from save</th><td>0</td><td>0</td></tr></tbody></table><p>In the first two rows, both people can hold bookings for the same slot. Both replies then match a record, even though there is only room for one visitor.</p></figure></section>
 <section class="narrow" id="review"><h2>Ask for the calendar and both replies</h2>
-<p>Give the supplier an empty test calendar and two fictional visitors. Let both check the same slot twice before either saves. Ask for the two save results, the final calendar and the exact replies. Keep the messages inside the test.</p>
+<p>Give the supplier an empty test calendar and two fictional visitors. Let both check the same slot twice before either saves. Ask for the two save results, the final calendar and the exact replies. Keep the messages inside the test. <a href="https://a-samadi.com/studies/ai-booking-confirmations/one-viewing.zip">Interactive example and code · ZIP</a></p>
 <details><summary>What counts as a pass?</summary><p>There must be exactly one booking. Only the person named in it gets a confirmation. Swap who saves first and try again. Then start with the slot already booked by someone else. Neither new visitor should get a yes.</p></details>
 <p><a href="https://a-samadi.com/studies/business-ai/#photo-test">Another test for a property business using four photos</a></p></section>
 <section class="narrow" id="method"><h2>Where the 70 sequences come from</h2>
-<p>Each person looks, checks again, tries to save and gets a reply, in that order. Choose four of the eight positions for A. B takes the remaining four. There are 70 ways to do that. Four rules give 280 trials with an empty slot.</p>
+<p>Each person looks, checks again, tries to save and gets a reply, in that order. Choose four of the eight positions for A. B takes the remaining four. There are 70 ways to do that. Four rules give 280 trials with an empty slot. <a href="https://a-samadi.com/studies/ai-booking-confirmations/outcomes.csv">280 outcomes · CSV</a></p>
 <p>Each trial starts with a fresh SQLite database. Operations run one at a time. The first two rules rely on the first or second check to decide whether to save. The last two enforce one booking per slot with a unique index. They differ only in what decides the reply.</p>
-<details><summary>Follow sequence 21 step by step</summary><p>In sequence ABABABAB, A and B take turns. A saves at step 5. B is turned down at step 6. Compare the last two replies under the rules labelled “unique” and “receipt” in the step log. Only B’s reply changes.</p></details>
+<details><summary>Follow sequence 21 step by step</summary><p>In sequence ABABABAB, A and B take turns. A saves at step 5. B is turned down at step 6. Compare the last two replies under the rules labelled “unique” and “receipt” in the step log. Only B’s reply changes. <a href="https://a-samadi.com/studies/ai-booking-confirmations/steps.csv">2,240 steps · CSV</a></p></details>
 <p><a href="https://a-samadi.com/writing/agent-workflow-shared-bottlenecks.html">Why AI agents can end up waiting on the same resource</a></p></section>
 <section class="narrow" id="data"><h2>Repeat the experiment</h2>
 <h3>Booking records and replies under four rules</h3>

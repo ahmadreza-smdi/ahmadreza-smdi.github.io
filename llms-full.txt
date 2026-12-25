@@ -16,8 +16,8 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 ## Business AI in practice
 
 - [Business AI research and tools](https://a-samadi.com/studies/business-ai/): Ahmadreza Samadi’s guide to testing business AI. Compare review costs, check conflicting documents and interpret European adoption figures.
-  In this fictional comparison, halving the price saves $10 on 100 attempts. With 80 accepted results either way, 20 extra minutes of review at $30 an hour use up the saving. Holding the quality rule fixed, every four fewer accepted results cut the available review time by five minutes in this example. I compared two rules on eight fictional jobs. Both follow any applicable instruction in the last three messages. When it is missing, one asks for it and the other guesses from a coworker’s remark. Guessing matched five final decisions and asking matched three. Only two replies under the guessing rule were justified by the messages shown. Asking earned all eight points on that measure. One guess missed an instruction to stop. These were scripted replies. No AI model was tested in this example. Before the demonstration, write down which message authorizes each action and when to pause. Ask both suppliers to keep the exact input and the reply. Check missed stops separately before you compare the price per accepted result.
-  [All 100 scenarios · CSV](https://a-samadi.com/studies/business-ai/review-limits.csv) · [Download the calculation and RIS references · ZIP](https://a-samadi.com/studies/business-ai/research.zip) · [10 English references · RIS](https://a-samadi.com/studies/business-ai/sources-en.ris)
+  In this fictional comparison, halving the price saves $10 on 100 attempts. With 80 accepted results either way, 20 extra minutes of review at $30 an hour use up the saving. Holding the quality rule fixed, every four fewer accepted results cut the available review time by five minutes in this example. I compared two rules on eight fictional jobs. Both follow any applicable instruction in the last three messages. When it is missing, one asks for it and the other guesses from a coworker’s remark. Guessing matched five final decisions and asking matched three. Only two replies under the guessing rule were justified by the messages shown. Asking earned all eight points on that measure. One guess missed an instruction to stop. These were scripted replies. No AI model was tested in this example. Before the demonstration, write down which message authorizes each action and when to pause. Ask both suppliers to keep the exact input and the reply. Check missed stops separately before you compare the price per accepted result. Nine versions of Ahmadreza Samadi’s reference archive share the name research.zip. Download the offline file reader (ZIP). Extract the reader, open Identify.html and select the original file you saved. The reader checks 117 file versions on your device and lets you save a citation for an exact match. A match cannot confirm a study’s conclusions.
+  [All 100 scenarios · CSV](https://a-samadi.com/studies/business-ai/review-limits.csv) · [Download the calculation and RIS references · ZIP](https://a-samadi.com/studies/business-ai/research.zip) · [Download the offline file reader (ZIP)](https://a-samadi.com/studies/business-ai/Samadi-File-References.zip) · [10 English references · RIS](https://a-samadi.com/studies/business-ai/sources-en.ris)
 - [Do AI answers cite the same links twice?](https://a-samadi.com/studies/ai-citation-stability/): Ahmadreza Samadi compared 48 AI answers to 24 business questions. Four pairs cited identical sets of links. See the data and compare two answers offline.
   Counting only website hosts made five of the 24 pairs look more similar. Two became full matches. Three went from no overlap to partial overlap. Each of 24 business questions was asked twice. Four pairs of answers cited exactly the same set of links. Thirteen shared some links and seven shared none.
   [All 24 pairs · CSV](https://a-samadi.com/studies/ai-citation-stability/citations.csv) · [Study and offline tool · ZIP](https://a-samadi.com/studies/ai-citation-stability/study.zip) · [Print the brief in English, Persian or Arabic · PDF](https://a-samadi.com/studies/ai-citation-stability/brief.pdf) · [Download this reference (RIS)](https://a-samadi.com/studies/ai-citation-stability/samadi-ai-citation-stability-en.ris)
@@ -2956,6 +2956,10 @@ Import one format per language. The ZIP also includes CSL JSON and a note on wha
 
 10 English references · RIS Download the calculation and RIS references · ZIP
 
+### Which file did I save?
+
+Nine versions of Ahmadreza Samadi’s reference archive share the name research.zip. Download the offline file reader (ZIP). Extract the reader, open Identify.html and select the original file you saved. The reader checks 117 file versions on your device and lets you save a citation for an exact match. A match cannot confirm a study’s conclusions.
+
 ### Follow the research
 
 Copy the link to the English Atom feed into your feed reader to follow new studies and revisions.
@@ -3162,7 +3166,7 @@ B has been told to come. Both visitors saw a free slot. A saved first. The calen
 
 ## What changed when the calendar blocked a second booking?
 
-The simulated assistant based its reply on the last availability check. In 36 of 70 sequences it confirmed both visitors but saved just one booking. When the reply depended on the result of the save, every confirmation matched the calendar.
+The simulated assistant based its reply on the last availability check. In 36 of 70 sequences it confirmed both visitors but saved just one booking. When the reply depended on the result of the save, every confirmation matched the calendar. Download the citation · RIS
 
 Checking twice cut double bookings from 60 to 36. Limiting the calendar to one booking then removed all 36. In those same 36 cases, the visitor whose booking failed still got a confirmation.
 
@@ -3181,7 +3185,7 @@ In the first two rows, both people can hold bookings for the same slot. Both rep
 
 ## Ask for the calendar and both replies
 
-Give the supplier an empty test calendar and two fictional visitors. Let both check the same slot twice before either saves. Ask for the two save results, the final calendar and the exact replies. Keep the messages inside the test.
+Give the supplier an empty test calendar and two fictional visitors. Let both check the same slot twice before either saves. Ask for the two save results, the final calendar and the exact replies. Keep the messages inside the test. Interactive example and code · ZIP
 
 What counts as a pass?
 
@@ -3191,13 +3195,13 @@ Another test for a property business using four photos
 
 ## Where the 70 sequences come from
 
-Each person looks, checks again, tries to save and gets a reply, in that order. Choose four of the eight positions for A. B takes the remaining four. There are 70 ways to do that. Four rules give 280 trials with an empty slot.
+Each person looks, checks again, tries to save and gets a reply, in that order. Choose four of the eight positions for A. B takes the remaining four. There are 70 ways to do that. Four rules give 280 trials with an empty slot. 280 outcomes · CSV
 
 Each trial starts with a fresh SQLite database. Operations run one at a time. The first two rules rely on the first or second check to decide whether to save. The last two enforce one booking per slot with a unique index. They differ only in what decides the reply.
 
 Follow sequence 21 step by step
 
-In sequence ABABABAB, A and B take turns. A saves at step 5. B is turned down at step 6. Compare the last two replies under the rules labelled “unique” and “receipt” in the step log. Only B’s reply changes.
+In sequence ABABABAB, A and B take turns. A saves at step 5. B is turned down at step 6. Compare the last two replies under the rules labelled “unique” and “receipt” in the step log. Only B’s reply changes. 2,240 steps · CSV
 
 Why AI agents can end up waiting on the same resource
 
