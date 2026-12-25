@@ -50,6 +50,7 @@ CORE_PATHS = (
 BUSINESS_PATHS = (
     'studies/business-ai/',
     'studies/ai-citation-stability/',
+    'studies/ai-property-id-search/',
     'studies/ai-booking-confirmations/',
     'studies/ai-instruction-test/',
     'writing/build-ai-run-a-business.html',
@@ -104,6 +105,11 @@ SOURCE_NOTES = {
         'Guessing matched five final decisions and asking matched three. Only two replies under the guessing rule were justified by the messages shown. Asking earned all eight points on that measure. One guess missed an instruction to stop. These were scripted replies. No AI model was tested in this example.',
         'Before the demonstration, write down which message authorizes each action and when to pause. Ask both suppliers to keep the exact input and the reply. Check missed stops separately before you compare the price per accepted result.',
     ),
+    'studies/ai-property-id-search/': (
+        'In a text search of 900 fictional listings, changing 357 to ٣٥٧ in an Arabic request for a roof photo moved the right listing from first to 762nd. Few listings fell that far.',
+        'In Ahmadreza Samadi’s Arabic test, writing the same property numbers with Arabic-Indic digits moved 399 of 900 correct listings out of the top ten. None entered. The catalogue kept Western digits throughout.',
+        'One text model ranked fictional labels. It saw no images. These counts cannot establish how often a real system links a photo to the wrong property.',
+    ),
     'studies/ai-booking-confirmations/': (
         'Two people ask to view the same flat at 4 pm. Only one person can take the slot. Why did the assistant confirm both visits when the calendar shows just one?',
         'The simulated assistant based its reply on the last availability check. In 36 of 70 sequences it confirmed both visitors but saved just one booking. When the reply depended on the result of the save, every confirmation matched the calendar.',
@@ -130,6 +136,7 @@ STUDY_FILES = {
     'studies/ai-instruction-test/': ('handoff-test.zip', 'answers-en.csv', 'scoring-example.zip', 'samadi-ai-instruction-test-en.ris'),
     'studies/ai-citation-stability/': ('citations.csv', 'study.zip', 'brief.pdf', 'samadi-ai-citation-stability-en.ris'),
     'studies/ai-booking-confirmations/': ('outcomes.csv', 'steps.csv', 'one-viewing.zip', 'samadi-ai-booking-confirmations-en.ris'),
+    'studies/ai-property-id-search/': ('case357.csv', 'from_ascii_10.csv', 'depths.csv', 'ranks.csv', 'paired_ids.csv', 'samadi-ai-property-id-search-en.ris'),
     'studies/business-ai/': ('review-limits.csv', 'research.zip', 'sources-en.ris'),
     'studies/ai-adoption-gap/': ('countries.csv', 'reproduce.zip', 'samadi-ai-adoption-gap-en.ris'),
     'studies/ai-summary-missing-clauses/': ('limits.csv', 'reproduce.zip', 'inputs.zip', 'samadi-ai-summary-missing-clauses-en.ris'),

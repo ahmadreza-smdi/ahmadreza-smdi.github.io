@@ -933,28 +933,24 @@
         "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "studies/business-ai/index.html": {
-        "html_sha256": "aeeb24d47282504118ebfb03a092acdaa82513de70a70fa3926895d7a32846d9",
+        "html_sha256": "8c0ddccccdb8c258a1bbe0ae23b61d039897a321d28bf3f783b7dd539fae478b",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ],
-        "measured_html_sha256": "60dbbd199f354df970d33d6186b818b0ac45f93bd8dc25467e84880eddd594b1",
-        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
+        ]
       },
       "fa/studies/business-ai/index.html": {
-        "html_sha256": "3f6bedd20a0b391c8d94aabe7dffc9e86709e0305a4b7261cd86fe8f067f7618",
+        "html_sha256": "85baf9ac39c4d32b1127dae5caadbcc352b3a4035566cb37ce59fd62c429be7d",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ],
-        "measured_html_sha256": "dbea67ad3d45e5676a17c0624c6e212eda738630181ad106747230d512b75c21",
-        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
+        ]
       },
       "studies/ai-instruction-test/index.html": {
         "html_sha256": "f83f801bcdedb11adeca27f8e7a20fa365569922230949881c1ab31c7efeb253",
@@ -1017,16 +1013,14 @@
         "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "ar/studies/business-ai/index.html": {
-        "html_sha256": "d626e648c0d64764921736009fda7950f0ec23eba601942e7e53b60460cd8b2a",
+        "html_sha256": "73a604ff850205c1e5f6868aa26b09a3f565961115f3a68a19642b4f104e5133",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ],
-        "measured_html_sha256": "9639275d6e652dea9f16d018d244e0c60eebd8f76c0bdf9fd107268d72bde834",
-        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
+        ]
       },
       "studies/ai-booking-confirmations/index.html": {
         "html_sha256": "0110ce3ac64d07888ff11fbe97b276dfedc623e2b6492c04b3d4677cc4a0e698",

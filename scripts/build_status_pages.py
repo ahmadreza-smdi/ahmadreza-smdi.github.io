@@ -208,6 +208,12 @@ def render(data, page, language):
         else:
             parts.append('<ul>' + ''.join('<li>' + link(item, language) + '</li>' for item in section["links"]) + '</ul>')
         parts.append('</section>')
+    if "property_search" in copy:
+        test = copy["property_search"]
+        parts += ['<section aria-labelledby="property-search">',
+                  f'<h2 id="property-search">{escape(test["heading"])}</h2>',
+                  f'<p>{escape(test["text"])} '
+                  f'<a href="/studies/ai-property-id-search/">{escape(test["label"])}</a></p></section>']
     if copy.get("contact_copy"):
         parts += ['<section aria-labelledby="enquiries">',
                   f'<h2 id="enquiries">{escape(copy["contact_heading"])}</h2>',

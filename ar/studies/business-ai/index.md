@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/business-ai/"
 language: "ar"
 title: "دليل شراء الذكاء الاصطناعي للشركات | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateModified": "2026-12-21T14:49:44+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateModified": "2026-12-25T17:12:29+03:30"}]
 ---
 
 دليل المشتري · ديسمبر 2026
@@ -136,6 +136,10 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateMod
 
 [أعِد الاختبار بأداة تقييم صور العقارات](https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/property/README.ar.md). استخدم الرمزين 357-852-07 و 357-852-00. احتفظ بالرمزين لنفسك وأرسل للمورّد حالة واحدة في كل مرة.
 
+### ماذا لو لم يصل الإعلان الصحيح إلى المراجع؟
+
+في طلب بحث بالعربية غيّرت شكل الأرقام فقط. كتبت ٣٥٧ بدلًا من 357 فتراجع الإعلان الصحيح من المرتبة الأولى إلى ٧٦٢. كان هذا التراجع الحادّ نادرًا. في اختبار شمل ٩٠٠ إعلان افتراضي خرج ٣٩٩ إعلانًا صحيحًا من النتائج العشر الأولى ولم يدخل أيّ إعلان صحيح جديد. قرأ النموذج النص وحده. [قارن بين نتيجتَي البحث](https://a-samadi.com/ar/studies/ai-property-id-search/)
+
 ### هل استندت الإجابتان إلى الصفحة نفسها؟
 
 قد تجد مركز المساعدة وشروط استرداد المبلغ على موقع المورّد نفسه. أيّ صفحة تحدّد المهلة فعلاً؟ اطرح السؤال مرتين واحفظ العنوان الدقيق والنصّ الذي يسند كل إجابة.
@@ -156,7 +160,7 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateMod
 
 ## كيف تشير إلى المصادر وتعيد الحساب؟
 
-استشهد بهذا الدليل لمثال التكلفة وبكلّ دراسة لنتائجها. يضمّ الملف المضغوط كود بايثون و100 حالة و22 مرجعاً. يضمّ الملف العربي هذا الدليل وثلاث دراسات. ويضمّ كلّ من الملفين الإنجليزي والفارسي الدليل والحاسبة وسبع دراسات.
+استشهد بهذا الدليل لمثال التكلفة وبكلّ دراسة لنتائجها. يضمّ الملف المضغوط كود بايثون و100 حالة و25 مرجعًا. يضمّ الملف العربي هذا الدليل وأربع دراسات. ويضمّ كلّ من الملفين الإنجليزي والفارسي الدليل والحاسبة وثماني دراسات.
 
 أحمدرضا صمدي (2026). [دليل شراء الذكاء الاصطناعي للشركات](https://a-samadi.com/ar/studies/business-ai/).
 
@@ -168,7 +172,7 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateMod
 
 استورد صيغة واحدة لكلّ لغة. يضمّ الملف المضغوط أيضاً نسخة بصيغة CSL JSON وملاحظة تشرح نطاق كلّ مصدر.
 
-[4 مراجع بالعربية · RIS](https://a-samadi.com/studies/business-ai/sources-ar.ris) [نزّل الحسابات والمراجع بصيغة RIS في ملف ZIP](https://a-samadi.com/studies/business-ai/research.zip)
+[5 مراجع بالعربية · RIS](https://a-samadi.com/studies/business-ai/sources-ar.ris) [نزّل الحسابات والمراجع بصيغة RIS في ملف ZIP](https://a-samadi.com/studies/business-ai/research.zip)
 
 ### متابعة الأبحاث
 

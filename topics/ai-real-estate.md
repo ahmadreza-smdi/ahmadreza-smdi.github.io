@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/topics/ai-real-estate.html"
 language: "en"
 title: "AI in real estate, property checks and rental yield"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/topics/ai-real-estate.html#page", "dateModified": "2026-12-15T11:47:48+03:30"}]
+dates: [{"entity": "https://a-samadi.com/topics/ai-real-estate.html#page", "dateModified": "2026-12-25T17:12:29+03:30"}]
 ---
 
 Reading path · AI and property research
@@ -13,6 +13,10 @@ Reading path · AI and property research
 Start by [matching the photo to the property](https://a-samadi.com/studies/business-ai/#photo-test) and checking when the record was updated. Before using an AI estimate, compare its evidence with relevant sales and flag any gaps for review. For a rental decision, work out how much cash remains after costs and loan payments.
 
 By [Ahmadreza Samadi](https://a-samadi.com/about.html)
+
+## Will the reviewer see the right listing?
+
+One text model searched 900 fictional listings. In Arabic, changing 357 to ٣٥٧ moved the correct listing from first to 762nd. Few fell that far. Across all 900 searches, 399 correct listings dropped out of the top ten and none entered. The model saw no photos. [See Ahmadreza Samadi’s property search test](https://a-samadi.com/studies/ai-property-id-search/)
 
 ## From an image to a research workflow
 

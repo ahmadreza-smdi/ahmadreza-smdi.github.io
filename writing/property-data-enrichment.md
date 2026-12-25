@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/writing/property-data-enrichment.html"
 language: "en"
 title: "How does property data enrichment connect the right records?"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/writing/property-data-enrichment.html#article", "datePublished": "2026-10-10T20:30:06+03:30", "dateModified": "2026-12-25T15:38:50+03:30"}, {"entity": "https://a-samadi.com/writing/property-data-enrichment.html", "dateModified": "2026-12-25T15:38:50+03:30"}]
+dates: [{"entity": "https://a-samadi.com/writing/property-data-enrichment.html#article", "datePublished": "2026-10-10T20:30:06+03:30", "dateModified": "2026-12-25T17:12:29+03:30"}, {"entity": "https://a-samadi.com/writing/property-data-enrichment.html", "dateModified": "2026-12-25T17:12:29+03:30"}]
 ---
 
 Practical guide · Property data
@@ -117,6 +117,8 @@ Why change the order too? A rule chosen to fit the answers read just one number 
 [Download the offline test kit (ZIP)](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/photo-retest-v1.0.0/Samadi-Photo-Retest.zip). This exercise tests how a system uses verified IDs. It cannot tell which building appears in a photo.
 
 Before scoring, match each reply to its question ID. In the same fictional example, I sorted each round by listing number, lowest first, keeping tied rows in their original order. Round three came back in the order 2, 4, 1, 3. Pasting only the replies beside the original questions turned 8 correct decisions out of 12 into an apparent 12 out of 12. It hid two photos attached to the wrong listings and two unnecessary reviews. [Inspect the twelve rows (CSV)](https://a-samadi.com/assets/resources/samadi-photo-returns-v1.csv) · [Match the replies offline (ZIP)](https://a-samadi.com/assets/resources/Samadi-Photo-Returns-1.0.zip).
+
+What happens before the photo reaches a reviewer? In my Arabic text test, the right listing fell from first to 762nd when I changed 357 to ٣٥٧. [Try the same number in three formats](https://a-samadi.com/studies/ai-property-id-search/)
 
 ### How does this connect to my work?
 
