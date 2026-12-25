@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/writing/property-data-enrichment.html"
 language: "ar"
 title: "إثراء البيانات وربط الصورة بالعقار الصحيح | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/writing/property-data-enrichment.html#article", "datePublished": "2026-10-10T20:30:06+03:30", "dateModified": "2026-12-21T17:34:04+03:30"}, {"entity": "https://a-samadi.com/ar/writing/property-data-enrichment.html", "dateModified": "2026-12-21T17:34:04+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/writing/property-data-enrichment.html#article", "datePublished": "2026-10-10T20:30:06+03:30", "dateModified": "2026-12-25T15:38:50+03:30"}, {"entity": "https://a-samadi.com/ar/writing/property-data-enrichment.html", "dateModified": "2026-12-25T15:38:50+03:30"}]
 ---
 
 دليل عملي · بيانات العقارات
@@ -12,7 +12,9 @@ dates: [{"entity": "https://a-samadi.com/ar/writing/property-data-enrichment.htm
 
 تصبح صورة العقار أكثر فائدة عندما يستطيع المراجع ربطها بالعقار الصحيح، وفحص السجلات الداعمة، ومعرفة ما لا يزال غير مؤكد. يجمع إثراء البيانات العقارية هذه الأجزاء لمواصلة البحث.
 
-بقلم [أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · ١٠ أكتوبر ٢٠٢٦ · [النسخة الإنجليزية](https://a-samadi.com/writing/property-data-enrichment.html) · تحديث ٢١ ديسمبر ٢٠٢٦
+بقلم [أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · ١٠ أكتوبر ٢٠٢٦ · [النسخة الإنجليزية](https://a-samadi.com/writing/property-data-enrichment.html) · تحديث ٢٥ ديسمبر ٢٠٢٦
+
+[كيف يخفي فرز الإجابات أربعة أخطاء عند ربط الصور بالإعلانات؟](https://a-samadi.com/ar/writing/property-data-enrichment.html#photo-retest)
 
 ## في لمحة
 
@@ -109,6 +111,8 @@ dates: [{"entity": "https://a-samadi.com/ar/writing/property-data-enrichment.htm
 لماذا أغيّر الترتيب أيضًا؟ في هذا المثال اخترنا قاعدة تناسب الإجابات المعروفة. قرأت رقمًا واحدًا في كل صف وأصابت في ثمانية قرارات خلال جولتين. وفي الجولة الثالثة تغيّر ترتيب الحالات الأربع نفسها، فأرفقت القاعدة صورتين بإعلانين خاطئين وأحالت الحالتين الصحيحتين للمراجعة. [راجع نتائج الجولات الثلاث](https://github.com/ahmadreza-smdi/ai-decision-check/blob/photo-retest-v1.0.0/property/order/README.ar.md).
 
 [نزّل ملف الاختبار للعمل دون اتصال (ZIP)](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/photo-retest-v1.0.0/Samadi-Photo-Retest.zip). يختبر التمرين طريقة استخدام المعرّفات بعد التحقّق منها. ولا يمكنه تحديد المبنى الظاهر في الصورة.
+
+قبل حساب النتيجة، طابِق كل إجابة مع معرّف سؤالها. في المثال الافتراضي نفسه، فرزنا إجابات كل جولة تصاعديًا حسب رقم الإعلان وأبقينا ترتيب الصفوف المتساوية. صار ترتيب الجولة الثالثة هو الصف الثاني ثم الرابع ثم الأول ثم الثالث. عند لصق عمود الإجابات وحده بجانب الأسئلة الأصلية، ارتفعت النتيجة الظاهرة من ٨ إلى ١٢ من أصل ١٢. أخفى ذلك صورتين أُرفقتا بإعلانين خاطئين وحالتين أُحيلتا إلى المراجعة دون حاجة. [راجع الصفوف الاثني عشر (CSV)](https://a-samadi.com/assets/resources/samadi-photo-returns-v1.csv) · [جرّب مطابقة الإجابات دون اتصال (ZIP)](https://a-samadi.com/assets/resources/Samadi-Photo-Returns-1.0.zip).
 
 ## كيف يرتبط هذا بعملي؟
 

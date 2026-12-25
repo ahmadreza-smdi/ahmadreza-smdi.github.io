@@ -3833,10 +3833,12 @@
     "prose_sha256": "650440e0a220aa0f60c279e51df1fa3dd4dca46f2269108195cb6012201a291b"
   },
   "ar/writing/property-data-enrichment.html": {
-    "prose_sha256": "966b34fdeb757cdb5ff7bbe4de8f73d418a50444811a880da7da9796433f29e3",
+    "prose_sha256": "0ba8de2be9e93f9ef8ebcf18cf225235c3d4ffc06609fd1d0d830051d5de0bb2",
     "references": [
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/photo-retest-v1.0.0/property/order/README.ar.md",
-      "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/photo-retest-v1.0.0/Samadi-Photo-Retest.zip"
+      "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/photo-retest-v1.0.0/Samadi-Photo-Retest.zip",
+      "/assets/resources/samadi-photo-returns-v1.csv",
+      "/assets/resources/Samadi-Photo-Returns-1.0.zip"
     ],
     "passages": [
       {
@@ -3850,14 +3852,23 @@
         "sources": [
           "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/photo-retest-v1.0.0/Samadi-Photo-Retest.zip"
         ]
+      },
+      {
+        "sha256": "6b1cc8112b5a697f0a0dacf255e557ad54a3ec02c82201898dc07eac4f79e12b",
+        "sources": [
+          "/assets/resources/samadi-photo-returns-v1.csv",
+          "/assets/resources/Samadi-Photo-Returns-1.0.zip"
+        ]
       }
     ]
   },
   "writing/property-data-enrichment.html": {
-    "prose_sha256": "a893378a97ef1dfd905213dcf211da44cbd2e2d525c1895cdae69d665bbf83db",
+    "prose_sha256": "0cd9170b0abfe9844314713498a6775d73676bbd5e95684f578364f786d37b17",
     "references": [
       "https://github.com/ahmadreza-smdi/ai-decision-check/tree/photo-retest-v1.0.0/property/order",
-      "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/photo-retest-v1.0.0/Samadi-Photo-Retest.zip"
+      "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/photo-retest-v1.0.0/Samadi-Photo-Retest.zip",
+      "/assets/resources/samadi-photo-returns-v1.csv",
+      "/assets/resources/Samadi-Photo-Returns-1.0.zip"
     ],
     "passages": [
       {
@@ -3870,6 +3881,13 @@
         "sha256": "d35d6819e75dd20765912116133a87e21f3a1a410bfcbf0ea77a304540d11396",
         "sources": [
           "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/photo-retest-v1.0.0/Samadi-Photo-Retest.zip"
+        ]
+      },
+      {
+        "sha256": "bba010afc8fde47e345ec9fce453a98ae111a87c235cb40b39063d2fbf197745",
+        "sources": [
+          "/assets/resources/samadi-photo-returns-v1.csv",
+          "/assets/resources/Samadi-Photo-Returns-1.0.zip"
         ]
       }
     ]
