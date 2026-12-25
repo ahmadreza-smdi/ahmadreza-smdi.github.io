@@ -22,7 +22,7 @@
       "author": {
         "@id": "https://a-samadi.com/#person"
       },
-      "dateModified": "2026-12-21T14:49:44+03:30",
+      "dateModified": "2026-12-25T17:12:29+03:30",
       "isAccessibleForFree": true,
       "breadcrumb": {
         "@id": "https://a-samadi.com/studies/business-ai/#breadcrumbs"
@@ -236,6 +236,8 @@
 <p class="by">Fictional exercise by Ahmadreza Samadi · <a href="https://a-samadi.com/work/appraiva.html">My work matching photos to property records</a></p>
 <p>A property portal attaches a photo only when the listing number matches the verified source. For four fictional cases involving properties 357 and 852, suppose a supplier says review, attach, attach, review. All four are right. I keep the listings in place and swap the two source numbers in every row. How many answers stay right?</p>
 <details><summary>Check the second score</summary><p>None. For listing 357, a photo from 852 needs review. Swap its source to 357 and it belongs on the listing. Each of the four decisions flips. A supplier who repeats the same answers goes from four correct to zero.</p><p><a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/property/README.md">Repeat the test with the property scorecard</a>. Use codes <bdi dir="ltr">357-852-07</bdi> and <bdi dir="ltr">357-852-00</bdi>. Keep the codes private and give the supplier one case at a time.</p></details>
+<h3 id="listing-search">What if the listing never reaches the reviewer?</h3>
+<p>For an Arabic search I changed only the digits in the request, from 357 to ٣٥٧. The correct property fell from first to 762nd. That drop was unusual. Across 900 fictional listings, 399 correct matches left the first ten results and none entered. The model read text only. <a href="https://a-samadi.com/studies/ai-property-id-search/">Compare the two searches</a></p>
 <h3>Did both answers cite the same page?</h3><p>A link to a supplier’s help centre and a link to its refund terms can share a website. Which page actually states the deadline? Ask twice, then save the exact address and the passage supporting each answer.</p>
 <p>In one search setup, I asked 12 English and 12 Persian business questions twice each. Four pairs cited identical sets of links, 13 shared some links and seven shared none. Comparing only the website hosts made five pairs look more similar. Shared links alone cannot establish that an answer is correct.</p>
 <p><a href="https://a-samadi.com/studies/ai-citation-stability/">Check the 24 pairs and the comparison method</a></p>
@@ -243,13 +245,13 @@
 <section id="adoption" class="narrow"><h2>What can an adoption figure tell a buyer?</h2><p>In Eurostat’s surveys of selected industries, reported use of AI among EU firms with at least ten people rose from 19.9% in 2025 to 32.5% in 2026. That tells you how common use was. It cannot tell you whether a purchase paid off.</p>
 <p>Look at company size too. In 19 of 26 EU countries with four unflagged estimates, the gap between large and small firms widened in percentage points. In all 26, use grew faster relative to its starting share among small firms.</p>
 <p><a href="https://a-samadi.com/studies/business-ai-adoption/">Compare firms by sector and size</a> · <a href="https://a-samadi.com/studies/ai-adoption-gap/">Check country figures and exclusions</a></p></section>
-<section id="cite" class="narrow"><h2>How to cite and reproduce the work</h2><p>Cite this guide for the cost example and the individual studies for their results. The ZIP includes the Python calculation, 100 scenarios and 22 references. English and Persian each cover the guide, the calculator and seven studies. The Arabic file covers this guide and three studies.</p>
+<section id="cite" class="narrow"><h2>How to cite and reproduce the work</h2><p>Cite this guide for the cost example and the individual studies for their results. The ZIP includes the Python calculation, 100 scenarios and 25 references. English and Persian each cover the guide, the calculator and eight studies. The Arabic file covers this guide and four studies.</p>
 <p>Ahmadreza Samadi (2026). <a href="https://a-samadi.com/studies/business-ai/">Business AI research and tools</a>.</p>
 <h3>How do I cite a finding?</h3>
 <p>Ahmadreza Samadi asked 24 business questions twice in one search setup. For four of the 24 questions, both answers cited exactly the same set of links. The comparison did not assess accuracy.</p>
 <p>Ahmadreza Samadi (2026). <a href="https://a-samadi.com/studies/ai-citation-stability/">Do AI answers cite the same links twice?</a></p>
 <p>Import one format per language. The ZIP also includes CSL JSON and a note on what each source covers.</p>
-<div class="actions"><a href="https://a-samadi.com/studies/business-ai/sources-en.ris" download>9 English references · RIS</a> <a href="https://a-samadi.com/studies/business-ai/research.zip">Download the calculation and RIS references · ZIP</a></div>
+<div class="actions"><a href="https://a-samadi.com/studies/business-ai/sources-en.ris" download>10 English references · RIS</a> <a href="https://a-samadi.com/studies/business-ai/research.zip">Download the calculation and RIS references · ZIP</a></div>
 <h3 id="research-feed">Follow the research</h3>
 <p>Copy the link to the <a href="https://a-samadi.com/studies/business-ai/feed.xml" type="application/atom+xml">English Atom feed</a> into your feed reader to follow new studies and revisions.</p>
 <p class="by">These examples use invented business records and prices. No employer or customer results were used. AI assisted with the guide, translation and checking. There was no independent human review.</p></section>

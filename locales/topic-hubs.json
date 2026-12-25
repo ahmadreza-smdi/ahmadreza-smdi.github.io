@@ -733,7 +733,12 @@
           "link_labels": {
             "verified_cost": "AI cost per accepted result"
           },
-          "photo_test_phrase": "matching the photo to the property"
+          "photo_test_phrase": "matching the photo to the property",
+          "identifier_check": {
+            "heading": "Will the reviewer see the right listing?",
+            "text": "One text model searched 900 fictional listings. In Arabic, changing 357 to ٣٥٧ moved the correct listing from first to 762nd. Few fell that far. Across all 900 searches, 399 correct listings dropped out of the top ten and none entered. The model saw no photos.",
+            "label": "See Ahmadreza Samadi’s property search test"
+          }
         },
         "fa": {
           "title": "هوش مصنوعی در املاک و بررسی قیمت ملک | احمدرضا صمدی",

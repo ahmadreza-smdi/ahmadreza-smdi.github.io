@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/now.html"
 language: "en"
 title: "How I test AI for business decisions | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/now.html#page", "dateModified": "2026-12-18T22:41:30+03:30"}]
+dates: [{"entity": "https://a-samadi.com/now.html#page", "dateModified": "2026-12-25T17:12:29+03:30"}]
 ---
 
 Ahmadreza Samadi
@@ -12,7 +12,7 @@ Ahmadreza Samadi
 
 I build AI products around real business problems.
 
-Updated 18 December 2026
+Updated 25 December 2026
 
 ## AI real estate intelligence
 
@@ -59,3 +59,7 @@ Four starting points for deciding where AI belongs in a business.
 - [Test the task, not the demo](https://a-samadi.com/writing/business-ai-evaluation-cases.html)
 
 - [Where AI should stop](https://a-samadi.com/writing/ai-human-review-real-estate.html)
+
+## Can a reviewer find the right property?
+
+I tested a search model with 900 fictional listings. In Persian, I changed how I wrote each property number, for example from 357 to ۳۵۷. The correct listing dropped out of the first ten results in 480 searches and entered in one. [Try the property search test](https://a-samadi.com/studies/ai-property-id-search/)

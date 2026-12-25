@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/writing/ai-human-review-real-estate.html"
 language: "ar"
 title: "الذكاء الاصطناعي في قرارات العقار: متى يتوقف؟"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/writing/ai-human-review-real-estate.html#article", "datePublished": "2026-10-03", "dateModified": "2026-12-18T22:41:30+03:30"}, {"entity": "https://a-samadi.com/ar/writing/ai-human-review-real-estate.html", "dateModified": "2026-12-18T22:41:30+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/writing/ai-human-review-real-estate.html#article", "datePublished": "2026-10-03", "dateModified": "2026-12-25T17:12:29+03:30"}, {"entity": "https://a-samadi.com/ar/writing/ai-human-review-real-estate.html", "dateModified": "2026-12-25T17:12:29+03:30"}]
 ---
 
 تقنيات العقارات · مراجعة بشرية
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/ar/writing/ai-human-review-real-estate.
 
 يرى أحمدرضا صمدي أن الذكاء الاصطناعي يستطيع تنظيم معلومات العقار وإعداد مسودة. قبل النشر أو اتخاذ إجراء، يتحقق المختص من الادعاء بالرجوع إلى المصدر ويوضح للعميل ما بقي غير مؤكد. يحتاج المراجع إلى المصدر وصلاحية إيقاف العملية وطريقة لتسجيل التصحيح. [[المصدر 1]](https://www.nist.gov/itl/ai-risk-management-framework) [[المصدر 2]](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf)
 
-بقلم [أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · ٣ أكتوبر ٢٠٢٦ · حُدّث في ١٨ ديسمبر ٢٠٢٦ · [النسخة الإنجليزية](https://a-samadi.com/writing/ai-human-review-real-estate.html)
+بقلم [أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · ٣ أكتوبر ٢٠٢٦ · حُدّث في ٢٥ ديسمبر ٢٠٢٦ · [النسخة الإنجليزية](https://a-samadi.com/writing/ai-human-review-real-estate.html)
 
 ## النقاط الأساسية
 
@@ -65,6 +65,8 @@ dates: [{"entity": "https://a-samadi.com/ar/writing/ai-human-review-real-estate.
 في هذا التمرين الافتراضي لا تُرفق الصورة إلا إذا تطابق الرقمان وتحقّقت من مصدرها. في حالتين من أصل ثلاث، يحمل كلّ من الإعلان والصورة الرقم ١٤ ويختلف القرار المطلوب. باستخدام الرقمين وحدهما لا يمكن لقاعدة ثابتة أن تصيب في أكثر من حالتين.
 
 [نزّل الحالات الثلاث](https://a-samadi.com/ar/writing/photo-evidence.txt) وافتح [أداتي التي تعمل دون اتصال](https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/README.ar.md). افتح الملف في قسم «جرّب بياناتك». عند إضافة حالة التحقّق يمكن التمييز بين الحالات الثلاث. لا يقيس التمرين دقّة أيّ نموذج.
+
+قد لا يرى المراجع الإعلان الصحيح أصلًا. في اختبار افتراضي على ٩٠٠ عقار خرج الإعلان الصحيح من العشرة الأوائل في ٣٩٩ حالة عند تغيير شكل أرقام البحث فقط. [راجع تجربة البحث برقم العقار](https://a-samadi.com/ar/studies/ai-property-id-search/)
 
 ## من يُعِدّ، ومن يتحقق، ومن يقرر؟
 

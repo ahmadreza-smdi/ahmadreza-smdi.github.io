@@ -830,7 +830,7 @@
         "cite_result": "In Ahmadreza Samadi’s comparison, four of 24 pairs of answers cited exactly the same set of links. Each business question ran twice in one search setup. The comparison did not assess accuracy.",
         "cite_paper": "Do AI answers cite the same links twice?",
         "cite_guide": "How to cite the cost example",
-        "cite_ris": "9 English references · RIS",
+        "cite_ris": "10 English references · RIS",
         "booking_paper": "One viewing, two confirmations?",
         "booking_result": "In Ahmadreza Samadi’s fictional booking test, the calendar held one appointment, yet both visitors received confirmations in 36 of 70 sequences. When the reply used the save result, only the booked visitor received a confirmation in all 70. The test compared rules for handling bookings. No AI model or supplier was tested.",
         "test_intro": "Try Ahmadreza Samadi’s fictional AI tests.",
@@ -839,7 +839,9 @@
         "software_heading": "How to cite the software",
         "software_url": "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/v0.2.0",
         "software_example": "Which invoices would need a second look if you changed AI suppliers? In Samadi’s fictional example, reviewers accept 80 of 100 invoices under each workflow at $0.625 per accepted invoice. If only 60 pass both reviews, 40 decisions change.",
-        "software_title": "AI workflow cost ledger, version 0.2.0"
+        "software_title": "AI workflow cost ledger, version 0.2.0",
+        "identifier_result": "In Ahmadreza Samadi’s Arabic search experiment, changing only the digits in a property number moved 399 correct listings out of the top ten. None entered. The model ranked fictional text for 900 properties and saw no photos.",
+        "identifier_paper": "Can AI search miss the same property ID?"
       },
       "fa": {
         "bios": "مجموعهٔ بیوگرافی‌ها",

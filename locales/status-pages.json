@@ -119,7 +119,12 @@
               "path": "studies/business-ai/",
               "label": "Test a supplier"
             }
-          ]
+          ],
+          "property_search": {
+            "heading": "Can a reviewer find the right property?",
+            "text": "I tested a search model with 900 fictional listings. In Persian, I changed how I wrote each property number, for example from 357 to ۳۵۷. The correct listing dropped out of the first ten results in 480 searches and entered in one.",
+            "label": "Try the property search test"
+          }
         },
         "fa": {
           "title": "این روزها | احمدرضا صمدی",

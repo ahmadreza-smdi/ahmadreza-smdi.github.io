@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/press.html"
 language: "en"
 title: "Ahmadreza Samadi press kit, biography and founder roles"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-25T16:50:55+03:30"}]
+dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-25T17:12:29+03:30"}]
 ---
 
 Ahmadreza Samadi
@@ -86,7 +86,11 @@ In Ahmadreza Samadi’s fictional booking test, the calendar held one appointmen
 
 Ahmadreza Samadi (2026). [One viewing, two confirmations?](https://a-samadi.com/studies/ai-booking-confirmations/)
 
-[How to cite the cost example](https://a-samadi.com/studies/business-ai/#cite) · [9 English references · RIS](https://a-samadi.com/studies/business-ai/sources-en.ris)
+In Ahmadreza Samadi’s Arabic search experiment, changing only the digits in a property number moved 399 correct listings out of the top ten. None entered. The model ranked fictional text for 900 properties and saw no photos.
+
+Ahmadreza Samadi (2026). [Can AI search miss the same property ID?](https://a-samadi.com/studies/ai-property-id-search/)
+
+[How to cite the cost example](https://a-samadi.com/studies/business-ai/#cite) · [10 English references · RIS](https://a-samadi.com/studies/business-ai/sources-en.ris)
 
 ### How to cite the software
 

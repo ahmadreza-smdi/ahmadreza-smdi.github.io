@@ -105,6 +105,18 @@ def tagged_link(destination, key, label):
             f'{escape(label)}</a>')
 
 
+def identifier_check(copy):
+    if "identifier_check" not in copy:
+        return ""
+    item = copy["identifier_check"]
+    return (
+        f'<section aria-labelledby="property-search-heading">\n'
+        f'<h2 id="property-search-heading">{escape(item["heading"])}</h2>\n'
+        f'<p>{escape(item["text"])} '
+        f'<a href="/studies/ai-property-id-search/">{escape(item["label"])}</a></p></section>\n'
+    )
+
+
 def _render(data, hub, language):
     copy = hub["locales"][language]
     labels = LABELS[language]
@@ -279,6 +291,12 @@ def _render(data, hub, language):
     }[language]
     discovery = ('<p data-brand-discovery="v1"><a href="/ideas.html">' + escape(discovery_labels[0]) +
                  '</a> · <a href="/studies/">' + escape(discovery_labels[1]) + '</a></p>')
+    # Keep the explanation and its readings together, ahead of the full directory.
+    entry_start, entry_end = ("", "")
+    if "identifier_check" in copy:
+        if hub["id"] != "ai-real-estate" or language != "en":
+            raise ValueError("Check the language of the property search link")
+        entry_start, entry_end = '<div class="entry-content">\n', '</div>\n'
     body_class = "editorial-body topic-hub" + (" persian-page" if language == "fa" else " arabic-page" if language == "ar" else "")
     return f'''<!doctype html>
 <html lang="{language}"{direction}>
@@ -313,10 +331,10 @@ def _render(data, hub, language):
 <main id="main" class="editorial">
 <nav class="byline" aria-label="{escape(labels["breadcrumb"], quote=True)}"><a href="/{prefix}">{escape(labels["home"])}</a> / <a href="/{prefix}writing/">{escape(labels["writing"])}</a> / <span aria-current="page">{escape(copy["heading"])}</span></nav>
 <p class="eyebrow">{escape(copy["eyebrow"])}</p>
-<h1>{escape(copy["heading"])}</h1>
+{entry_start}<h1>{escape(copy["heading"])}</h1>
 <p class="lead">{lead_html}</p>
 <p class="byline">{escape(labels["by"])} <a rel="author" href="/{prefix}about.html">{escape(labels["name"])}</a></p>
-{original_link}<section aria-labelledby="topic-context-heading">
+{original_link}{identifier_check(copy)}<section aria-labelledby="topic-context-heading">
 <h2 id="topic-context-heading">{escape(copy["context_heading"])}</h2>
 {context}
 <p>{tagged_link(destinations[case["resource"]], case["resource"], case["label"])}: {escape(case["summary"])}</p>
@@ -327,7 +345,7 @@ def _render(data, hub, language):
 </nav>
 <h2 id="reading-path">{escape(copy["reading_heading"])}</h2>
 {chr(10).join(cards)}
-{additional}
+{entry_end}{additional}
 {weekly}<section aria-labelledby="topic-film-heading">
 <h2 id="topic-film-heading">{escape(film["heading"])}</h2>
 <p>{escape(film["summary"])}</p>

@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/business-ai/"
 language: "fa"
 title: "پژوهش و ابزارهای هوش مصنوعی در کسب‌وکار | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/business-ai/#page", "dateModified": "2026-12-21T14:49:44+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/business-ai/#page", "dateModified": "2026-12-25T17:12:29+03:30"}]
 ---
 
 راهنمای خرید · دسامبر ۲۰۲۶
@@ -136,6 +136,10 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/business-ai/#page", "dateMod
 
 [آزمون را با ابزار ارزیابی عکس ملک تکرار کنید](https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/property/README.fa.md). از این دو کد استفاده کنید 357-852-07 و 357-852-00. کدها را به فروشنده نشان ندهید و هر بار فقط یک مورد را برایش بفرستید.
 
+### اگر کارشناس آگهی درست را نبیند، چه چیزی را تأیید می‌کند؟
+
+در متن جست‌وجوی فارسی فقط 357 را به ۳۵۷ تغییر دادم. رتبهٔ آگهی درست از یک به ۵۰۶ رسید. این افت شدید کم‌سابقه بود. در آزمایش با ۹۰۰ آگهی فرضی، ۴۸۰ آگهی درست از ده نتیجهٔ اول خارج شدند و یک آگهی به این جمع اضافه شد. مدل فقط متن را بررسی کرد. [دو جست‌وجو را مقایسه کنید](https://a-samadi.com/fa/studies/ai-property-id-search/)
+
 ### آیا هر دو پاسخ به همان صفحه ارجاع دادند؟
 
 ممکن است راهنمای فروشنده و شرایط بازپرداخت در یک وب‌سایت باشند. کدام صفحه مهلت را مشخص می‌کند؟ سؤال را دو بار بپرسید و نشانی دقیق صفحه و عبارت پشتیبان هر پاسخ را ذخیره کنید.
@@ -156,7 +160,7 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/business-ai/#page", "dateMod
 
 ## روش ارجاع و بازتولید محاسبات
 
-برای مثال هزینه به این راهنما و برای نتایج هر پژوهش به همان پژوهش ارجاع دهید. فایل فشرده شامل کد پایتون، ۱۰۰ حالت و ۲۲ ارجاع است. هر یک از فایل‌های فارسی و انگلیسی به راهنما، ماشین‌حساب و هفت پژوهش ارجاع می‌دهند. فایل عربی شامل راهنما و سه پژوهش است.
+برای مثال هزینه به این راهنما و برای نتایج هر پژوهش به همان پژوهش ارجاع دهید. فایل فشرده شامل کد پایتون، ۱۰۰ حالت و ۲۵ ارجاع است. هر یک از فایل‌های فارسی و انگلیسی به راهنما، ماشین‌حساب و هشت پژوهش ارجاع می‌دهند. فایل عربی شامل راهنما و چهار پژوهش است.
 
 احمدرضا صمدی (۲۰۲۶). [پژوهش و ابزارهای هوش مصنوعی در کسب‌وکار](https://a-samadi.com/fa/studies/business-ai/).
 
@@ -168,7 +172,7 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/business-ai/#page", "dateMod
 
 برای هر زبان فقط یکی از قالب‌ها را وارد کنید. فایل فشرده شامل نسخهٔ CSL JSON و یادداشتی دربارهٔ محدودهٔ هر منبع هم هست.
 
-[۹ منبع فارسی · RIS](https://a-samadi.com/studies/business-ai/sources-fa.ris) [دریافت محاسبات و فایل‌های ارجاع RIS](https://a-samadi.com/studies/business-ai/research.zip)
+[۱۰ منبع فارسی · RIS](https://a-samadi.com/studies/business-ai/sources-fa.ris) [دریافت محاسبات و فایل‌های ارجاع RIS](https://a-samadi.com/studies/business-ai/research.zip)
 
 ### پیگیری پژوهش‌ها
 

@@ -120,6 +120,7 @@ def main():
             "studies/ai-adoption-gap/index.html", "fa/studies/ai-adoption-gap/index.html",
             "studies/ai-citation-stability/index.html", "fa/studies/ai-citation-stability/index.html", "ar/studies/ai-citation-stability/index.html",
             "studies/ai-booking-confirmations/index.html", "fa/studies/ai-booking-confirmations/index.html", "ar/studies/ai-booking-confirmations/index.html",
+            "studies/ai-property-id-search/index.html", "fa/studies/ai-property-id-search/index.html", "ar/studies/ai-property-id-search/index.html",
             "studies/business-ai/index.html", "fa/studies/business-ai/index.html", "ar/studies/business-ai/index.html",
             "writing/buying-ai-document-tools/index.html", "writing/when-not-to-use-ai/index.html",
         }:

@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/writing/ai-home-value-estimates.html"
 language: "fa"
 title: "چطور برآورد هوش مصنوعی از قیمت خانه را با معاملات بسنجیم؟"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/writing/ai-home-value-estimates.html#article", "datePublished": "2026-10-03", "dateModified": "2026-12-21T11:24:11+03:30"}, {"entity": "https://a-samadi.com/fa/writing/ai-home-value-estimates.html", "dateModified": "2026-12-21T11:24:11+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/writing/ai-home-value-estimates.html#article", "datePublished": "2026-10-03", "dateModified": "2026-12-25T17:12:29+03:30"}, {"entity": "https://a-samadi.com/fa/writing/ai-home-value-estimates.html", "dateModified": "2026-12-25T17:12:29+03:30"}]
 ---
 
 تحلیل · هوش مصنوعی در املاک
@@ -14,7 +14,7 @@ dates: [{"entity": "https://a-samadi.com/fa/writing/ai-home-value-estimates.html
 
 [آیا عکس به همین ملک تعلق دارد؟](https://a-samadi.com/fa/studies/business-ai/#photo-test)
 
-نوشتهٔ [احمدرضا صمدی](https://a-samadi.com/fa/about.html) · ۳ اکتبر ۲۰۲۶ · [نسخهٔ انگلیسی](https://a-samadi.com/writing/ai-home-value-estimates.html) · به‌روزرسانی: ۲۱ دسامبر ۲۰۲۶
+نوشتهٔ [احمدرضا صمدی](https://a-samadi.com/fa/about.html) · ۳ اکتبر ۲۰۲۶ · [نسخهٔ انگلیسی](https://a-samadi.com/writing/ai-home-value-estimates.html) · به‌روزرسانی: ۲۵ دسامبر ۲۰۲۶
 
 ## نکات کلیدی
 
@@ -89,6 +89,8 @@ dates: [{"entity": "https://a-samadi.com/fa/writing/ai-home-value-estimates.html
 در [پست تصویری اینستاگرام](https://www.instagram.com/p/DeAjnLzCmCR/) و [پست سندی لینکدین من](https://www.linkedin.com/feed/update/urn:li:activity:7511915073578291200/)، این دو خانه فرضی و سه پرسش اصلی را می‌بینید.
 
 برای جداکردن برآورد ارزش از بودجهٔ مالکیت، [مطالعهٔ اجاره و مالکیت در ۳۹۳ منطقهٔ شهری](https://a-samadi.com/fa/studies/rent-own-2026/) و [ماشین‌حساب انگلیسی جریان نقدی اجاره](https://a-samadi.com/tools/rental-cash-flow.html) را ببینید. این سناریوها به فرض‌های صریح هزینه نیاز دارند؛ هیچ‌کدام ارزش یک ملک مشخص را تأیید نمی‌کنند.
+
+پیش از مقایسهٔ دو برآورد، ببینید هر دو به همان ملک مربوط‌اند یا خیر. در یک آزمون متنی با ۹۰۰ آگهی فرضی، فقط شکل نوشتن شماره را از 357 به ۳۵۷ تغییر دادم و رتبهٔ آگهی درست از یک به ۵۰۶ رسید. [آزمون جست‌وجوی شمارهٔ ملک را ببینید](https://a-samadi.com/fa/studies/ai-property-id-search/)
 
 ## منابع و تاریخ بررسی
 

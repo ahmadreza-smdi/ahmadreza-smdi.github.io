@@ -17,10 +17,13 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 
 - [Business AI research and tools](https://a-samadi.com/studies/business-ai/): Ahmadreza Samadi’s guide to testing business AI. Compare review costs, check conflicting documents and interpret European adoption figures.
   In this fictional comparison, halving the price saves $10 on 100 attempts. With 80 accepted results either way, 20 extra minutes of review at $30 an hour use up the saving. Holding the quality rule fixed, every four fewer accepted results cut the available review time by five minutes in this example. I compared two rules on eight fictional jobs. Both follow any applicable instruction in the last three messages. When it is missing, one asks for it and the other guesses from a coworker’s remark. Guessing matched five final decisions and asking matched three. Only two replies under the guessing rule were justified by the messages shown. Asking earned all eight points on that measure. One guess missed an instruction to stop. These were scripted replies. No AI model was tested in this example. Before the demonstration, write down which message authorizes each action and when to pause. Ask both suppliers to keep the exact input and the reply. Check missed stops separately before you compare the price per accepted result.
-  [All 100 scenarios · CSV](https://a-samadi.com/studies/business-ai/review-limits.csv) · [Download the calculation and RIS references · ZIP](https://a-samadi.com/studies/business-ai/research.zip) · [9 English references · RIS](https://a-samadi.com/studies/business-ai/sources-en.ris)
+  [All 100 scenarios · CSV](https://a-samadi.com/studies/business-ai/review-limits.csv) · [Download the calculation and RIS references · ZIP](https://a-samadi.com/studies/business-ai/research.zip) · [10 English references · RIS](https://a-samadi.com/studies/business-ai/sources-en.ris)
 - [Do AI answers cite the same links twice?](https://a-samadi.com/studies/ai-citation-stability/): Ahmadreza Samadi compared 48 AI answers to 24 business questions. Four pairs cited identical sets of links. See the data and compare two answers offline.
   Counting only website hosts made five of the 24 pairs look more similar. Two became full matches. Three went from no overlap to partial overlap. Each of 24 business questions was asked twice. Four pairs of answers cited exactly the same set of links. Thirteen shared some links and seven shared none.
   [All 24 pairs · CSV](https://a-samadi.com/studies/ai-citation-stability/citations.csv) · [Study and offline tool · ZIP](https://a-samadi.com/studies/ai-citation-stability/study.zip) · [Print the brief in English, Persian or Arabic · PDF](https://a-samadi.com/studies/ai-citation-stability/brief.pdf) · [Download this reference (RIS)](https://a-samadi.com/studies/ai-citation-stability/samadi-ai-citation-stability-en.ris)
+- [Can AI search miss the same property ID?](https://a-samadi.com/studies/ai-property-id-search/): Ahmadreza Samadi tested 900 fictional listings. Switching to Arabic-Indic digits in a search moved property 357 from first to 762nd. Try the same test.
+  In a text search of 900 fictional listings, changing 357 to ٣٥٧ in an Arabic request for a roof photo moved the right listing from first to 762nd. Few listings fell that far. In Ahmadreza Samadi’s Arabic test, writing the same property numbers with Arabic-Indic digits moved 399 of 900 correct listings out of the top ten. None entered. The catalogue kept Western digits throughout. One text model ranked fictional labels. It saw no images. These counts cannot establish how often a real system links a photo to the wrong property.
+  [Property 357 · CSV](https://a-samadi.com/studies/ai-property-id-search/case357.csv) · [Entries and exits · CSV](https://a-samadi.com/studies/ai-property-id-search/from_ascii_10.csv) · [Six list sizes · CSV](https://a-samadi.com/studies/ai-property-id-search/depths.csv) · [48,600 rankings · CSV](https://a-samadi.com/studies/ai-property-id-search/ranks.csv) · [Compare the property IDs · CSV](https://a-samadi.com/studies/ai-property-id-search/paired_ids.csv) · [Download this reference · RIS](https://a-samadi.com/studies/ai-property-id-search/samadi-ai-property-id-search-en.ris)
 - [One viewing, two confirmations?](https://a-samadi.com/studies/ai-booking-confirmations/): Ahmadreza Samadi tests four rules for an AI booking assistant. See how one calendar entry can leave two people expecting a viewing. Includes code and data.
   Two people ask to view the same flat at 4 pm. Only one person can take the slot. Why did the assistant confirm both visits when the calendar shows just one? The simulated assistant based its reply on the last availability check. In 36 of 70 sequences it confirmed both visitors but saved just one booking. When the reply depended on the result of the save, every confirmation matched the calendar.
   [280 outcomes · CSV](https://a-samadi.com/studies/ai-booking-confirmations/outcomes.csv) · [2,240 steps · CSV](https://a-samadi.com/studies/ai-booking-confirmations/steps.csv) · [Interactive example and code · ZIP](https://a-samadi.com/studies/ai-booking-confirmations/one-viewing.zip) · [Download the citation · RIS](https://a-samadi.com/studies/ai-booking-confirmations/samadi-ai-booking-confirmations-en.ris)
@@ -231,6 +234,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [One viewing, two confirmations? (Arabic)](https://a-samadi.com/ar/studies/ai-booking-confirmations/) · [Markdown](https://a-samadi.com/ar/studies/ai-booking-confirmations/index.md)
 * [Do AI answers cite the same links twice? (Arabic)](https://a-samadi.com/ar/studies/ai-citation-stability/) · [Markdown](https://a-samadi.com/ar/studies/ai-citation-stability/index.md)
 * [Did the AI see the instruction? (Arabic)](https://a-samadi.com/ar/studies/ai-instruction-test/) · [Markdown](https://a-samadi.com/ar/studies/ai-instruction-test/index.md)
+* [Can AI search miss the same property ID? (Arabic)](https://a-samadi.com/ar/studies/ai-property-id-search/) · [Markdown](https://a-samadi.com/ar/studies/ai-property-id-search/index.md)
 * [Business AI research and tools (Arabic)](https://a-samadi.com/ar/studies/business-ai/) · [Markdown](https://a-samadi.com/ar/studies/business-ai/index.md)
 * [Rent vs owning: what do the cash-budget scenarios show? (Arabic)](https://a-samadi.com/ar/studies/rent-own-2026/) · [Markdown](https://a-samadi.com/ar/studies/rent-own-2026/index.md)
 * [AI support agent retest calculator (Arabic)](https://a-samadi.com/ar/tools/ai-support-retest/) · [Markdown](https://a-samadi.com/ar/tools/ai-support-retest/index.md)
@@ -338,6 +342,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Do AI answers cite the same links twice? (Persian)](https://a-samadi.com/fa/studies/ai-citation-stability/) · [Markdown](https://a-samadi.com/fa/studies/ai-citation-stability/index.md)
 * [In our test, a short prompt raised clear warnings from 56% to 94% (Persian)](https://a-samadi.com/fa/studies/ai-document-conflicts/) · [Markdown](https://a-samadi.com/fa/studies/ai-document-conflicts/index.md)
 * [Did the AI see the instruction? (Persian)](https://a-samadi.com/fa/studies/ai-instruction-test/) · [Markdown](https://a-samadi.com/fa/studies/ai-instruction-test/index.md)
+* [Can AI search miss the same property ID? (Persian)](https://a-samadi.com/fa/studies/ai-property-id-search/) · [Markdown](https://a-samadi.com/fa/studies/ai-property-id-search/index.md)
 * [Why did the AI summary miss a key clause? (Persian)](https://a-samadi.com/fa/studies/ai-summary-missing-clauses/) · [Markdown](https://a-samadi.com/fa/studies/ai-summary-missing-clauses/index.md)
 * [AI use rose from 19.9% to 32.5% in a year among EU firms with 10+ people (Persian)](https://a-samadi.com/fa/studies/business-ai-adoption/) · [Markdown](https://a-samadi.com/fa/studies/business-ai-adoption/index.md)
 * [Business AI research and tools (Persian)](https://a-samadi.com/fa/studies/business-ai/) · [Markdown](https://a-samadi.com/fa/studies/business-ai/index.md)
@@ -442,6 +447,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Do AI answers cite the same links twice? · Markdown](https://a-samadi.com/studies/ai-citation-stability/index.md)
 * [In our test, a short prompt raised clear warnings from 56% to 94% · Markdown](https://a-samadi.com/studies/ai-document-conflicts/index.md)
 * [Did the AI see the instruction? · Markdown](https://a-samadi.com/studies/ai-instruction-test/index.md)
+* [Can AI search miss the same property ID? · Markdown](https://a-samadi.com/studies/ai-property-id-search/index.md)
 * [Why did the AI summary miss a key clause? · Markdown](https://a-samadi.com/studies/ai-summary-missing-clauses/index.md)
 * [AI use rose from 19.9% to 32.5% in a year among EU firms with 10+ people · Markdown](https://a-samadi.com/studies/business-ai-adoption/index.md)
 * [Business AI research and tools · Markdown](https://a-samadi.com/studies/business-ai/index.md)
@@ -1609,7 +1615,11 @@ In Ahmadreza Samadi’s fictional booking test, the calendar held one appointmen
 
 Ahmadreza Samadi (2026). One viewing, two confirmations?
 
-How to cite the cost example · 9 English references · RIS
+In Ahmadreza Samadi’s Arabic search experiment, changing only the digits in a property number moved 399 correct listings out of the top ten. None entered. The model ranked fictional text for 900 properties and saw no photos.
+
+Ahmadreza Samadi (2026). Can AI search miss the same property ID?
+
+How to cite the cost example · 10 English references · RIS
 
 ### How to cite the software
 
@@ -2908,6 +2918,10 @@ None. For listing 357, a photo from 852 needs review. Swap its source to 357 and
 
 Repeat the test with the property scorecard. Use codes 357-852-07 and 357-852-00. Keep the codes private and give the supplier one case at a time.
 
+### What if the listing never reaches the reviewer?
+
+For an Arabic search I changed only the digits in the request, from 357 to ٣٥٧. The correct property fell from first to 762nd. That drop was unusual. Across 900 fictional listings, 399 correct matches left the first ten results and none entered. The model read text only. Compare the two searches
+
 ### Did both answers cite the same page?
 
 A link to a supplier’s help centre and a link to its refund terms can share a website. Which page actually states the deadline? Ask twice, then save the exact address and the passage supporting each answer.
@@ -2928,7 +2942,7 @@ Compare firms by sector and size · Check country figures and exclusions
 
 ## How to cite and reproduce the work
 
-Cite this guide for the cost example and the individual studies for their results. The ZIP includes the Python calculation, 100 scenarios and 22 references. English and Persian each cover the guide, the calculator and seven studies. The Arabic file covers this guide and three studies.
+Cite this guide for the cost example and the individual studies for their results. The ZIP includes the Python calculation, 100 scenarios and 25 references. English and Persian each cover the guide, the calculator and eight studies. The Arabic file covers this guide and four studies.
 
 Ahmadreza Samadi (2026). Business AI research and tools.
 
@@ -2940,7 +2954,7 @@ Ahmadreza Samadi (2026). Do AI answers cite the same links twice?
 
 Import one format per language. The ZIP also includes CSL JSON and a note on what each source covers.
 
-9 English references · RIS Download the calculation and RIS references · ZIP
+10 English references · RIS Download the calculation and RIS references · ZIP
 
 ### Follow the research
 
@@ -3230,3 +3244,97 @@ Samadi, Ahmadreza (2026). What does a second test buy for an AI support agent? A
 The benchmark team supplied the simulated conversations and scores. Ahmadreza Samadi compared the two decision rules. This analysis has no independent review or endorsement. Original τ²-bench paper by Barres and colleagues
 
 Use this result when comparing suppliers
+
+Business AI tests · Property search
+
+# Can AI search miss the same property ID?
+
+In a text search of 900 fictional listings, changing 357 to ٣٥٧ in an Arabic request for a roof photo moved the right listing from first to 762nd. Few listings fell that far.
+
+What changed? Try the test Method Data and code
+
+Ahmadreza Samadi · AI-assisted analysis and writing
+
+Same number, same catalogue
+
+Arabic roof search · 900 listings
+
+| Digits typed | First ID | Rank of 357 |
+| --- | --- | --- |
+| 357 | 357 | 1 |
+| ٣٥٧ | 358 | 762 |
+
+What if the catalogue uses ٣٥٧ too?
+
+See the third result
+
+The right listing reached second place. Listing ٣٥٦ still came first. The reviewer could now see both.
+
+## How many correct listings disappeared?
+
+Compare “العقار 357 · صورة السطح” with “العقار ٣٥٧ · صورة السطح”. The correct catalogue entry stays “الإعلان 357”.
+
+In Ahmadreza Samadi’s Arabic test, writing the same property numbers with Arabic-Indic digits moved 399 of 900 correct listings out of the top ten. None entered. The catalogue kept Western digits throughout.
+
+After inspecting the results I tried a wider list. With Arabic-Indic digits, even 100 results included the target in only 542 cases. Ten results with Western digits covered 554.
+
+Property 357 was an extreme example. Among the 554 targets originally in the top ten, only ten fell to rank 762 or lower. The median new position was 29. I chose 357 before the run and checked its typicality afterward.
+
+One text model ranked fictional labels. It saw no images. These counts cannot establish how often a real system links a photo to the wrong property.
+
+Correct listing in the first ten of 900
+
+| Roof query | Before | After |
+| --- | --- | --- |
+| Arabic | 554 | 155 |
+| Persian | 612 | 133 |
+
+In Persian, 480 dropped out and one entered when 357 became ۳۵۷. The difference between totals hides the gain.
+
+## If the total recovers, who is still missing?
+
+In Ahmadreza Samadi’s Arabic text search, 554 of 900 requests returned the right listing in the original ten suggestions. After the digit change, it took 105 suggestions per request to reach 554 again. Only 447 properties appeared both times. The second search lost 107 and gained 107.
+
+Property 357 fell from first to 762nd. Property 128 went from 13th to 100th. It ranked worse, yet the larger list let it through. The two changes cancel in the total.
+
+I compared the longer lists after seeing the results. Both the digits and the list size changed. I did not measure review time.
+
+Compare the property IDs · CSV
+
+## Can your reviewer find the right record?
+
+Ask to see the list before the final ID check. Keep the catalogue and the words fixed. Change only how the query number is written. Record the target’s rank both times, including a missing result.
+
+Why check the ID first?
+
+This register has one verified issuer, no duplicates and three equivalent ways to write a number. Matching that number directly retrieves all 900 by construction. Formatting both sides as 357 and still using text search retrieved just 554 in the Arabic roof test at ten results.
+
+I would match a trusted ID before narrowing the list. With more than one issuer, check whose number it is, preserve significant zeros and send ambiguous records to a person.
+
+Recalculate the ranks offline · HTML Open Samadi-Listing-357.html on your device. Choose Arabic search text and a ten-result limit. In the second comparison, try 105. Download both lists and compare the property numbers.
+
+Check whether the photo belongs on the listing
+
+## How the search was tested
+
+I ran a multilingual MiniLM text model on numbers 100 to 999. Each catalogue contained one listing per number. The search referred to a roof or kitchen. Every correct listing was present.
+
+How were ties counted?
+
+The 48,600 rankings cover three languages, two subjects and three digit sets on each side. Scores were rounded to seven decimal places. No tie affected the target at ten results. At twenty results two targets straddled the cutoff. I counted them separately. The same records appear repeatedly.
+
+Earlier exercise on property records
+
+### Citation
+
+Ahmadreza Samadi (2026). Can AI search miss the same property ID? Download this reference · RIS Original code, method and version on GitHub
+
+AI assisted with the analysis, code, writing and translations. There has been no independent human review.
+
+## Repeat the comparison
+
+### Property IDs in multilingual AI search
+
+Property 357 · CSV Entries and exits · CSV Six list sizes · CSV 48,600 rankings · CSV Compare the property IDs · CSV Vectors, code and results · ZIP
+
+The GitHub study archive includes the saved vectors, Python code, a buyer trial and both offline tools. Model weights are excluded.
