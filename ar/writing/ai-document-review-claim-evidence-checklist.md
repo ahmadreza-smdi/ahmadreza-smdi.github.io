@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/ar/writing/ai-document-review-claim-evidence-checklist.html"
 language: "ar"
 title: "مراجعة الوثائق بالذكاء الاصطناعي والأدلة | أحمدرضا صمدي"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/ar/writing/ai-document-review-claim-evidence-checklist.html#article", "datePublished": "2026-10-16T23:41:04+03:30", "dateModified": "2026-10-29T14:03:28+03:30"}, {"entity": "https://a-samadi.com/ar/writing/ai-document-review-claim-evidence-checklist.html", "dateModified": "2026-11-09T21:19:35+03:30"}]
 ---
 

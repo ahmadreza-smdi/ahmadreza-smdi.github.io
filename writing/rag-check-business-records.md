@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/writing/rag-check-business-records.html"
 language: "en"
 title: "Why a RAG chatbot can quote an outdated price"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/writing/rag-check-business-records.html#article", "datePublished": "2026-10-22T10:01:41+03:30", "dateModified": "2026-12-17T14:55:59+03:30"}, {"entity": "https://a-samadi.com/writing/rag-check-business-records.html", "dateModified": "2026-12-17T14:55:59+03:30"}, {"entity": "https://a-samadi.com/assets/writing/rag-check-business-records/film.mp4#video", "uploadDate": "2026-10-22T10:00:22+03:30"}]
 ---
 

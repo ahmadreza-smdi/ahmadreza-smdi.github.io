@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/fa/tools/ai-support-retest/"
 language: "fa"
 title: "ماشین‌حساب آزمون دوبارهٔ دستیار پشتیبانی | احمدرضا صمدی"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 ---
 
 # ماشین‌حساب آزمون دوبارهٔ دستیار پشتیبانی

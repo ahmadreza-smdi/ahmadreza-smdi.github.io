@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/watch/dubai-service-charge-same-rent.html"
 language: "en"
 title: "Watch: Same rent, different service-charge bill"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/assets/writing/dubai-service-charge-same-rent/film.mp4#video", "uploadDate": "2026-10-21T21:00:39+03:30"}, {"entity": "https://a-samadi.com/watch/dubai-service-charge-same-rent.html#webpage", "dateModified": "2026-10-21T21:21:31+03:30"}]
 ---
 

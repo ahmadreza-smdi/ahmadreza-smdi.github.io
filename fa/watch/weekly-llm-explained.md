@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/fa/watch/weekly-llm-explained.html"
 language: "fa"
 title: "هوش مصنوعی و مدل‌های زبانی بزرگ"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/fa/watch/weekly-llm-explained.html#video", "uploadDate": "2026-11-16"}, {"entity": "https://a-samadi.com/fa/watch/weekly-llm-explained.html#webpage", "dateModified": "2026-12-15T11:42:09+03:30"}]
 ---
 

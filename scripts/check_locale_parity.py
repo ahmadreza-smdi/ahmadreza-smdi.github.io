@@ -354,7 +354,7 @@ for cluster in clusters:
    for key in ('url','mainEntityOfPage','description','knowsAbout','worksFor','homeLocation','email','sameAs'):
     assert person.get(key) == approved_person.get(key), f'{name}: inconsistent shared Person field {key}'
    assert [(r.get('roleName'),r.get('startDate'),r.get('worksFor',{}).get('@id')) for r in person['worksFor']] == [
-       ('Co-Founder & Technical Lead','2023-10',BASE+'#appraiva'),
+       ('Co-Founder & CTO',None,BASE+'#appraiva'),
        ('Co-Founder & CEO','2022',BASE+'#royal-abraj')], f'{name}: incorrect employment timeline'
    assert {'https://www.instagram.com/ahmadreza.samadi/','https://www.linkedin.com/in/ahmadreza-samadi/'} <= set(person.get('sameAs',[])), f'{name}: missing official social identity link'
    check_profile_links(source,name,profile_person(source,name),approved_person,approved_profile_urls)

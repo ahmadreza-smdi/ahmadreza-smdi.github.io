@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/topics/tech-explained.html"
 language: "en"
 title: "Slow Wi-Fi with full bars and other tech questions"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/topics/tech-explained.html#page", "dateModified": "2026-12-15T11:47:48+03:30"}]
 ---
 

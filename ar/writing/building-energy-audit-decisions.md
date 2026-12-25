@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/ar/writing/building-energy-audit-decisions.html"
 language: "ar"
 title: "تدقيق طاقة المبنى: افحص قبل الاستبدال"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/ar/writing/building-energy-audit-decisions.html#article", "datePublished": "2026-11-03T19:07:36+03:30", "dateModified": "2026-11-03T19:07:36+03:30"}, {"entity": "https://a-samadi.com/ar/writing/building-energy-audit-decisions.html", "dateModified": "2026-11-09T21:19:35+03:30"}, {"entity": "https://a-samadi.com/assets/writing/building-energy-audit-decisions/film.mp4#video", "uploadDate": "2026-10-31T21:00:28+03:30"}]
 ---
 

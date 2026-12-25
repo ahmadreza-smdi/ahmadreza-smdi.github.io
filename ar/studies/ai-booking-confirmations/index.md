@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/ar/studies/ai-booking-confirmations/"
 language: "ar"
 title: "موعد معاينة واحد وتأكيدان؟ | أحمدرضا صمدي"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/ar/studies/ai-booking-confirmations/#page", "dateModified": "2026-12-20T20:17:56+03:30"}]
 ---
 

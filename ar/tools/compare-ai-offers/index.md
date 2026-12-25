@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/ar/tools/compare-ai-offers/"
 language: "ar"
 title: "حاسبة تكلفة وكيل الذكاء الاصطناعي | أحمدرضا صمدي"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 ---
 
 # حاسبة تكلفة وكيل الذكاء الاصطناعي

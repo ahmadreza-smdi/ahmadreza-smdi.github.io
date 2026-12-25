@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/studies/business-ai-adoption/"
 language: "en"
 title: "Business AI in Europe · 2026"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 ---
 
 Business AI in Europe · 2026 [Eurostat data · 15 December 2026](https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20261215-2)

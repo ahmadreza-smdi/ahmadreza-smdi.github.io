@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/ar/topics/business-systems-dubai.html"
 language: "ar"
 title: "الذكاء الاصطناعي وأنظمة الأعمال: دروس من دبي | أحمدرضا صمدي"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/ar/topics/business-systems-dubai.html#page", "dateModified": "2026-12-15T03:04:21+03:30"}]
 ---
 

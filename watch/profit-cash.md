@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/watch/profit-cash.html"
 language: "en"
 title: "Watch: Profitable but out of cash | Ahmadreza Samadi"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/watch/profit-cash.html#video", "uploadDate": "2026-10-08T09:44:46+03:30"}, {"entity": "https://a-samadi.com/watch/profit-cash.html#webpage", "dateModified": "2026-12-15T11:42:09+03:30"}]
 ---
 

@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/watch/rental-yield.html"
 language: "en"
 title: "Watch: AI rental yield and cash flow | Ahmadreza Samadi"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/watch/rental-yield.html#video", "uploadDate": "2026-10-09T03:57:44+03:30"}, {"entity": "https://a-samadi.com/watch/rental-yield.html#webpage", "dateModified": "2026-12-15T01:44:23+03:30"}]
 ---
 

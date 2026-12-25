@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/fa/writing/ai-research-examination-understanding.html"
 language: "fa"
 title: "چطور نتیجهٔ تحقیق هوش مصنوعی را راستی‌آزمایی کنیم؟"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/fa/writing/ai-research-examination-understanding.html#article", "datePublished": "2026-11-02T21:00:00+03:30", "dateModified": "2026-12-17T14:55:59+03:30"}, {"entity": "https://a-samadi.com/fa/writing/ai-research-examination-understanding.html", "dateModified": "2026-12-17T14:55:59+03:30"}, {"entity": "https://a-samadi.com/assets/writing/ai-research-examination-understanding/film.mp4#video", "uploadDate": "2026-11-02T21:00:16+03:30"}]
 ---
 

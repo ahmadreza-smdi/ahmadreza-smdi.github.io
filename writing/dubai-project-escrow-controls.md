@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/writing/dubai-project-escrow-controls.html"
 language: "en"
 title: "Dubai project escrow: control is not a guarantee"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/writing/dubai-project-escrow-controls.html#article", "datePublished": "2026-10-25T01:08:08+03:30", "dateModified": "2026-10-25T01:08:08+03:30"}, {"entity": "https://a-samadi.com/writing/dubai-project-escrow-controls.html", "dateModified": "2026-12-06T23:02:04+03:30"}, {"entity": "https://a-samadi.com/assets/writing/dubai-project-escrow-controls/film.mp4#video", "uploadDate": "2026-10-23T21:00:03+03:30"}]
 ---
 

@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/ar/work/"
 language: "ar"
 title: "أعمال مختارة | أحمدرضا صمدي"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/ar/work/#webpage", "dateModified": "2026-12-15T12:11:07+03:30"}]
 ---
 
@@ -18,7 +18,7 @@ dates: [{"entity": "https://a-samadi.com/ar/work/#webpage", "dateModified": "202
 
 الدور
 
-شريك مؤسس وقائد تقني · أكتوبر 2023 حتى الآن · كليفلاند، أوهايو؛ عن بُعد من دبي
+شريك مؤسس ورئيس تنفيذي للتقنية · أكتوبر 2023 حتى الآن · كليفلاند، أوهايو؛ عن بُعد من دبي
 
 المشكلة
 

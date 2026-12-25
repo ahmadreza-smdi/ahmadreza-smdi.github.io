@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/watch/building-digital-twin-data-freshness.html"
 language: "en"
 title: "Watch: Building digital twins: ask how fresh the data is"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/assets/writing/building-digital-twin-data-freshness/film.mp4#video", "uploadDate": "2026-10-26T21:00:11+03:30"}, {"entity": "https://a-samadi.com/watch/building-digital-twin-data-freshness.html#webpage", "dateModified": "2026-12-15T11:42:09+03:30"}]
 ---
 

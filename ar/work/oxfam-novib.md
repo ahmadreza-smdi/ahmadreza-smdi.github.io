@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/ar/work/oxfam-novib.html"
 language: "ar"
 title: "Oxfam Novib: بنية بيانات CRM والتحليلات | أحمدرضا صمدي"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/ar/work/oxfam-novib.html#webpage", "dateModified": "2026-12-15T11:42:09+03:30"}]
 ---
 
@@ -20,7 +20,7 @@ dates: [{"entity": "https://a-samadi.com/ar/work/oxfam-novib.html#webpage", "dat
 
 ## الخلفية: ترحيل CRM والتحليلات
 
-أحمدرضا صمدي رائد أعمال تقني مقيم في دبي، وشريك مؤسس وقائد تقني في Appraiva التي تطوّر ذكاءً اصطناعيًا لتحليل المعلومات العقارية، وشريك مؤسس ورئيس تنفيذي في Royal Abraj Group. تشمل خلفيتي العمل على بنية بيانات Azure لترحيل CRM والتحليلات لدى Oxfam Novib.
+أحمدرضا صمدي رائد أعمال تقني مقيم في دبي، وشريك مؤسس ورئيس تنفيذي للتقنية في Appraiva التي تطوّر ذكاءً اصطناعيًا لتحليل المعلومات العقارية، وشريك مؤسس ورئيس تنفيذي في Royal Abraj Group. تشمل خلفيتي العمل على بنية بيانات Azure لترحيل CRM والتحليلات لدى Oxfam Novib.
 
 ## السياق المهني
 

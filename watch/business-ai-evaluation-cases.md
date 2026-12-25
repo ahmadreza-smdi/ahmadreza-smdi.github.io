@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/watch/business-ai-evaluation-cases.html"
 language: "en"
 title: "How to test an AI support demo | Ahmadreza Samadi"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/assets/writing/business-ai-evaluation-cases/film.mp4#video", "uploadDate": "2026-10-28T21:00:09+03:30"}, {"entity": "https://a-samadi.com/watch/business-ai-evaluation-cases.html#webpage", "dateModified": "2026-12-21T18:47:50+03:30"}]
 ---
 

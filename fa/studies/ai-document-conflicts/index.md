@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/fa/studies/ai-document-conflicts/"
 language: "fa"
 title: "هوش مصنوعی چه وقت اختلاف سندها را گزارش می‌دهد؟"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 ---
 
 اختلاف سندها · سه مدل
@@ -15,7 +15,7 @@ person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alt
 
 [آزمون ده بسته‌ای](https://a-samadi.com/fa/tools/ai-document-test/) [خلاصهٔ انگلیسی دوصفحه‌ای · PDF](https://a-samadi.com/studies/ai-document-conflicts/brief.pdf)
 
-[احمدرضا صمدی](https://a-samadi.com/fa/about.html)، هم‌بنیان‌گذار و مدیر فنی اپرایوا و هم‌بنیان‌گذار و مدیرعامل گروه رویال ابراج. این دو شرکت در کار نقشی نداشتند. ۱۷ دسامبر ۲۰۲۶ · با کمک هوش مصنوعی و بدون بررسی انسانی. داوری فقط با هوش مصنوعی بود.
+[احمدرضا صمدی](https://a-samadi.com/fa/about.html)، هم‌بنیان‌گذار و مدیر ارشد فناوری اپرایوا و هم‌بنیان‌گذار و مدیرعامل گروه رویال ابراج. این دو شرکت در کار نقشی نداشتند. ۱۷ دسامبر ۲۰۲۶ · با کمک هوش مصنوعی و بدون بررسی انسانی. داوری فقط با هوش مصنوعی بود.
 
 ## درخواست عادی
 

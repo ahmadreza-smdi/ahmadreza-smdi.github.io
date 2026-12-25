@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/studies/ai-summary-missing-clauses/"
 language: "en"
 title: "Why did the AI summary miss a key clause?"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/studies/ai-summary-missing-clauses/#page", "dateModified": "2026-12-18T07:44:49+03:30"}]
 ---
 

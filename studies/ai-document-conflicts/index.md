@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/studies/ai-document-conflicts/"
 language: "en"
 title: "When do AI assistants flag conflicting documents?"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 ---
 
 Conflicting documents · Three models
@@ -15,7 +15,7 @@ The English public cases were short, typically 38 words including the question (
 
 [Try the ten packs](https://a-samadi.com/tools/ai-document-test/) [Two-page brief · PDF](https://a-samadi.com/studies/ai-document-conflicts/brief.pdf)
 
-[Ahmadreza Samadi](https://a-samadi.com/about.html), Co-Founder & Technical Lead, Appraiva. Co-Founder & CEO, Royal Abraj Group. Neither company took part. 17 December 2026 · Prepared with AI assistance. AI scoring only. No human review.
+[Ahmadreza Samadi](https://a-samadi.com/about.html), Co-Founder & CTO, Appraiva. Co-Founder & CEO, Royal Abraj Group. Neither company took part. 17 December 2026 · Prepared with AI assistance. AI scoring only. No human review.
 
 ## Ordinary requests
 

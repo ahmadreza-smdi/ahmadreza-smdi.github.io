@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/ar/writing/which-dubai-property-source.html"
 language: "ar"
 title: "تكاليف وبيانات عقار دبي: اختر المصدر الصحيح"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/ar/writing/which-dubai-property-source.html#article", "datePublished": "2026-10-17T00:57:39+03:30", "dateModified": "2026-10-20T13:12:33+03:30"}, {"entity": "https://a-samadi.com/ar/writing/which-dubai-property-source.html", "dateModified": "2026-11-09T21:19:35+03:30"}]
 ---
 

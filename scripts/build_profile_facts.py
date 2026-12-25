@@ -5,11 +5,11 @@ ROOT=Path(__file__).resolve().parent.parent
 DATA=json.loads((ROOT/'locales/profile-facts.json').read_text())
 IDENTITY = json.loads((ROOT/'locales/brand-layer.json').read_text())['identity']
 SUBJECTS=[('Artificial intelligence','Q11660'),('Machine learning','Q2539'),('Real estate','Q684740'),('Automated valuation','Q4826487'),('Data engineering','Q104659521')]
-FACTS='''## Facts — as of October 2026
+FACTS='''## Facts — as of December 2026
 
-- Position: “I build AI products around real business problems.” Technology entrepreneur; Co-Founder & Technical Lead of Appraiva and Co-Founder & CEO of Royal Abraj Group.
+- Position: “I build AI products around real business problems.” Technology entrepreneur; Co-Founder & CTO at Appraiva and Co-Founder & CEO of Royal Abraj Group.
 - Based in Dubai, United Arab Emirates; also known as Ahmad Samadi.
-- Co-Founder & Technical Lead of Appraiva since October 2023. Appraiva is based in Cleveland, Ohio, United States; he works remotely from Dubai. It builds AI tools for investors and developers to find distressed and off-market properties through imagery analysis and enriched property data.
+- He co-founded Appraiva in October 2023 and now serves as CTO. Appraiva is based in Cleveland, Ohio, United States; he works remotely from Dubai. It builds AI tools for investors and developers to find distressed and off-market properties through imagery analysis and enriched property data.
 - Co-Founder & CEO of Royal Abraj Group since 2022. The Dubai group covers property brokerage and documents-clearing services; he leads digital strategy and technology. The start month is not stated.
 - Background: enterprise data engineering and machine learning; Azure data infrastructure for CRM migration and analytics at Oxfam Novib; predictive customer segmentation at MCI.
 - Education: Master of Science in Computer Software Engineering, specialization in Data, Shahid Beheshti University, 2019–2021.
@@ -56,16 +56,16 @@ def person_schema(m, lang):
     collect(d)
     for n in nodes:
         if n.get('@type')!='Person' or n.get('@id')!='https://a-samadi.com/#person':continue
-        n['jobTitle']=['Co-Founder & Technical Lead, Appraiva','Co-Founder & CEO, Royal Abraj Group']
+        n['jobTitle']=['Co-Founder & CTO, Appraiva','Co-Founder & CEO, Royal Abraj Group']
         n['alternateName'] = ['Ahmad Samadi']
         if THREADS not in n['sameAs']:
             n['sameAs'].append(THREADS)
         n['knowsAbout'] = person_subjects()
         n['description'] = IDENTITY['machine_description']
-        n['disambiguatingDescription'] = 'Dubai-based technology entrepreneur who builds AI products around real business problems as Co-Founder & Technical Lead of Appraiva and leads Royal Abraj Group as Co-Founder & CEO.'
+        n['disambiguatingDescription'] = 'Dubai-based technology entrepreneur who builds AI products around real business problems as Co-Founder & CTO at Appraiva and leads Royal Abraj Group as Co-Founder & CEO.'
         # Schema.org's Role pattern attaches dates to the association, not to an Occupation.
-        n['worksFor']=[{'@type':'OrganizationRole','roleName':title,'startDate':start,'worksFor':{'@id':'https://a-samadi.com/#'+org}} for title,start,org in [('Co-Founder & Technical Lead','2023-10','appraiva'),('Co-Founder & CEO','2022','royal-abraj')]]
-        n['hasOccupation']=[{'@type':'Occupation','name':'Co-Founder & Technical Lead at Appraiva','description':'Held since October 2023; remote from Dubai.','responsibilities':'Product architecture, data systems, AI workflows and cloud infrastructure for AI tools that find distressed and off-market properties through imagery analysis and enriched property data.'},{'@type':'Occupation','name':'Co-Founder & CEO at Royal Abraj Group','description':'Held since 2022.','responsibilities':'Digital strategy and technology.'}]
+        n['worksFor']=[{'@type':'OrganizationRole','roleName':title,**({'startDate':start} if start else {}),'worksFor':{'@id':'https://a-samadi.com/#'+org}} for title,start,org in [('Co-Founder & CTO',None,'appraiva'),('Co-Founder & CEO','2022','royal-abraj')]]
+        n['hasOccupation']=[{'@type':'Occupation','name':'Co-Founder & CTO at Appraiva','description':'Co-founded Appraiva in October 2023 and now serves as CTO. Works remotely from Dubai.','responsibilities':'Product architecture, data systems, AI workflows and cloud infrastructure for AI tools that find distressed and off-market properties through imagery analysis and enriched property data.'},{'@type':'Occupation','name':'Co-Founder & CEO at Royal Abraj Group','description':'Held since 2022.','responsibilities':'Digital strategy and technology.'}]
     return '<script type="application/ld+json">\n'+json.dumps(d,ensure_ascii=False,indent=2)+'\n</script>'
 def about_parity(text,lang):
     """Reuse supported English facts; preserve each locale's copy and canonical identity."""

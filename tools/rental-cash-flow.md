@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/tools/rental-cash-flow.html"
 language: "en"
 title: "Rental cash flow calculator | Ahmadreza Samadi"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/tools/rental-cash-flow.html#page", "dateModified": "2026-12-06T23:02:04+03:30"}]
 ---
 

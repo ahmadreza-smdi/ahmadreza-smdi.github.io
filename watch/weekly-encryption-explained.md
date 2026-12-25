@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/watch/weekly-encryption-explained.html"
 language: "en"
 title: "How encryption works, from a note to a padlock"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/watch/weekly-encryption-explained.html#video", "uploadDate": "2026-12-06"}, {"entity": "https://a-samadi.com/watch/weekly-encryption-explained.html#webpage", "dateModified": "2026-12-15T01:44:23+03:30"}]
 ---
 

@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/fa/writing/avm-vs-appraisal.html"
 language: "fa"
 title: "تفاوت مدل ارزش‌گذاری خودکار ملک و ارزیابی کارشناس چیست؟"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/fa/writing/avm-vs-appraisal.html#article", "datePublished": "2026-10-20T18:56:08+03:30", "dateModified": "2026-12-15T02:44:12+03:30"}, {"entity": "https://a-samadi.com/fa/writing/avm-vs-appraisal.html", "dateModified": "2026-12-15T02:44:12+03:30"}, {"entity": "https://a-samadi.com/fa/writing/avm-vs-appraisal.html", "dateModified": "2026-12-15T02:44:12+03:30"}]
 ---
 

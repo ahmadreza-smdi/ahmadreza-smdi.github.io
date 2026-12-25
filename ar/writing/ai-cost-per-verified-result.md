@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/ar/writing/ai-cost-per-verified-result.html"
 language: "ar"
 title: "تكلفة الذكاء الاصطناعي لكل نتيجة مقبولة | أحمدرضا صمدي"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/ar/writing/ai-cost-per-verified-result.html#article", "datePublished": "2026-09-24", "dateModified": "2026-10-21T03:38:06+03:30"}, {"entity": "https://a-samadi.com/ar/writing/ai-cost-per-verified-result.html", "dateModified": "2026-11-09T21:19:35+03:30"}]
 ---
 
@@ -104,7 +104,7 @@ dates: [{"entity": "https://a-samadi.com/ar/writing/ai-cost-per-verified-result.
 
 ## كيف يرتبط هذا الموضوع بعملي؟
 
-أنا شريك مؤسس وقائد تقني في [Appraiva](https://a-samadi.com/ar/work/appraiva.html)، وهي شركة أمريكية في كليفلاند، أوهايو، وأعمل عن بُعد من دبي. تبني Appraiva أدوات ذكاء اصطناعي تساعد المستثمرين والمطورين العقاريين على العثور على العقارات المتعثرة وغير المعروضة في السوق من خلال تحليل الصور والبيانات العقارية المُثرَاة. اختبار البحث العقاري في هذا المقال تجربة مقترحة، وليس وصفًا لميزة في Appraiva أو نتيجة معلنة للشركة.
+أنا شريك مؤسس ورئيس تنفيذي للتقنية في [Appraiva](https://a-samadi.com/ar/work/appraiva.html)، وهي شركة أمريكية في كليفلاند، أوهايو، وأعمل عن بُعد من دبي. تبني Appraiva أدوات ذكاء اصطناعي تساعد المستثمرين والمطورين العقاريين على العثور على العقارات المتعثرة وغير المعروضة في السوق من خلال تحليل الصور والبيانات العقارية المُثرَاة. اختبار البحث العقاري في هذا المقال تجربة مقترحة، وليس وصفًا لميزة في Appraiva أو نتيجة معلنة للشركة.
 
 ## كيف يمكن اختبار سير عمل للبحث العقاري؟
 

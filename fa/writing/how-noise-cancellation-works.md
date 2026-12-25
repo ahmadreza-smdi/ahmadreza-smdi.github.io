@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/fa/writing/how-noise-cancellation-works.html"
 language: "fa"
 title: "هدفون چگونه با ساختن صدا نویز را کم می‌کند؟ | احمدرضا صمدی"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/fa/writing/how-noise-cancellation-works.html#article", "datePublished": "2026-10-10T03:05:36+03:30", "dateModified": "2026-12-15T02:44:12+03:30"}, {"entity": "https://a-samadi.com/fa/writing/how-noise-cancellation-works.html", "dateModified": "2026-12-15T02:44:12+03:30"}]
 ---
 

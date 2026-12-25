@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/watch/structured-output-source-checks.html"
 language: "en"
 title: "When AI invents a delivery date | Ahmadreza Samadi"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/assets/writing/structured-output-source-checks/film.mp4#video", "uploadDate": "2026-10-30T21:00:23+03:30"}, {"entity": "https://a-samadi.com/watch/structured-output-source-checks.html#webpage", "dateModified": "2026-12-21T18:47:50+03:30"}]
 ---
 

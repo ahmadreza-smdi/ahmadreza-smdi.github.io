@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/fa/"
 language: "fa"
 title: "بیوگرافی احمدرضا صمدی | کارآفرین فناوری در دبی"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/fa/#profile", "dateModified": "2026-11-13T16:25:17+03:30"}, {"entity": "CreativeWork", "datePublished": "2024-01-12"}]
 ---
 
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/fa/#profile", "dateModified": "2026-11-
 
 محصولات هوش مصنوعی را حول مسائل واقعی کسب‌وکار می‌سازم.
 
-هم‌بنیان‌گذار و راهبر فنی Appraiva؛ هم‌بنیان‌گذار و مدیرعامل Royal Abraj Group.
+هم‌بنیان‌گذار و مدیر ارشد فناوری Appraiva؛ هم‌بنیان‌گذار و مدیرعامل Royal Abraj Group.
 
 بخوانید: [زندگی‌نامهٔ من](https://a-samadi.com/fa/about.html)، [منابع رسانه‌ای](https://a-samadi.com/fa/press.html) و [منتخب کارها](https://a-samadi.com/fa/work/).
 
@@ -28,7 +28,7 @@ dates: [{"entity": "https://a-samadi.com/fa/#profile", "dateModified": "2026-11-
 
 [کارهایم را ببینید](https://a-samadi.com/fa/#work)
 
-[ایالات متحده · دورکار Appraiva هم‌بنیان‌گذار و راهبر فنی](https://a-samadi.com/fa/work/appraiva.html) [دبی، امارات گروه رویال ابراج هم‌بنیان‌گذار و مدیرعامل](https://a-samadi.com/fa/work/royal-abraj.html) [حوزه تمرکز من از تصمیم آغاز کنید. فناوری × هوش مصنوعی × کسب‌وکار](https://a-samadi.com/fa/#skills)
+[ایالات متحده · دورکار Appraiva هم‌بنیان‌گذار و مدیر ارشد فناوری](https://a-samadi.com/fa/work/appraiva.html) [دبی، امارات گروه رویال ابراج هم‌بنیان‌گذار و مدیرعامل](https://a-samadi.com/fa/work/royal-abraj.html) [حوزه تمرکز من از تصمیم آغاز کنید. فناوری × هوش مصنوعی × کسب‌وکار](https://a-samadi.com/fa/#skills)
 
 ## فناوری × هوش مصنوعی × کسب‌وکار
 
@@ -144,11 +144,11 @@ dates: [{"entity": "https://a-samadi.com/fa/#profile", "dateModified": "2026-11-
 
 نقش‌های فعلی من
 
-### هم‌بنیان‌گذار و راهبر فنی
+### هم‌بنیان‌گذار و مدیر ارشد فناوری
 
 Appraiva · کلیولند، اوهایو، آمریکا · دورکار از دبی
 
-هم‌بنیان‌گذار و راهبر فنی Appraiva. اپرایوا شرکتی آمریکایی در کلیولند، اوهایو است؛ او از دبی به‌صورت دورکار فعالیت می‌کند. این شرکت ابزارهای هوش مصنوعی می‌سازد که با تحلیل تصاویر و داده‌های غنی‌شدهٔ املاک، به سرمایه‌گذاران و توسعه‌دهندگان املاک کمک می‌کنند املاک دارای مشکلات یا فرسودگی و املاک خارج از بازار عمومی را پیدا کنند.
+هم‌بنیان‌گذار و مدیر ارشد فناوری Appraiva. اپرایوا شرکتی آمریکایی در کلیولند، اوهایو است؛ او از دبی به‌صورت دورکار فعالیت می‌کند. این شرکت ابزارهای هوش مصنوعی می‌سازد که با تحلیل تصاویر و داده‌های غنی‌شدهٔ املاک، به سرمایه‌گذاران و توسعه‌دهندگان املاک کمک می‌کنند املاک دارای مشکلات یا فرسودگی و املاک خارج از بازار عمومی را پیدا کنند.
 
 نقش‌های فعلی من
 

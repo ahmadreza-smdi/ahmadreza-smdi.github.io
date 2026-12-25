@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/fa/studies/ai-instruction-test/"
 language: "fa"
 title: "آزمون فراموشی دستور در هوش مصنوعی | احمدرضا صمدی"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/fa/studies/ai-instruction-test/#page", "dateModified": "2026-12-21T09:48:24+03:30"}]
 ---
 

@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/writing/prompt-injection-layered-controls.html"
 language: "en"
 title: "How to limit prompt injection from uploaded documents"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/writing/prompt-injection-layered-controls.html#article", "datePublished": "2026-10-27T21:00:00+03:30", "dateModified": "2026-12-17T14:55:59+03:30"}, {"entity": "https://a-samadi.com/writing/prompt-injection-layered-controls.html", "dateModified": "2026-12-17T14:55:59+03:30"}, {"entity": "https://a-samadi.com/assets/writing/prompt-injection-layered-controls/film.mp4#video", "uploadDate": "2026-10-27T21:00:39+03:30"}]
 ---
 

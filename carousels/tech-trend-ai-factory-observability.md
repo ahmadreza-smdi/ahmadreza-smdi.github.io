@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/carousels/tech-trend-ai-factory-observability.html"
 language: "en"
 title: "An AI factory needs more than GPUs. | Ahmadreza Samadi"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/carousels/tech-trend-ai-factory-observability.html#gallery", "datePublished": "2026-11-03T19:07:36+03:30", "dateModified": "2026-12-06T23:02:04+03:30"}]
 ---
 

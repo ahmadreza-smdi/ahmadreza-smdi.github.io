@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/writing/heat-pump-moves-heat-explained.html"
 language: "en"
 title: "How cold outdoor air can help warm a home"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/writing/heat-pump-moves-heat-explained.html#article", "datePublished": "2026-10-20T21:00:39+03:30", "dateModified": "2026-10-20T21:00:39+03:30"}, {"entity": "https://a-samadi.com/writing/heat-pump-moves-heat-explained.html", "dateModified": "2026-12-06T23:02:04+03:30"}, {"entity": "https://a-samadi.com/assets/writing/heat-pump-moves-heat-explained/film.mp4#video", "uploadDate": "2026-10-20T21:00:21+03:30"}]
 ---
 

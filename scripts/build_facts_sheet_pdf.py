@@ -10,7 +10,7 @@ from pathlib import Path
 import argparse
 
 TEMPLATE_SHA256 = "ed936749f74ea12790d27fc49dc6bebd1f33f0869af2c55f4a5fb8291fedf58c"
-PUBLISHED_SHA256 = "359aacd676766a17836691c9b5d7da492b0eabd70fdda6978d9f631c44d633a8"
+PUBLISHED_SHA256 = "cf65f6fdf6c5bde23826af65ab9f5fcc3a4ab90cc8d431126776e382aa9f58b3"
 SUMMARY = "I build AI products around real business problems."
 
 
@@ -34,8 +34,10 @@ def build(template):
     ]
     # Current edition labels.
     replacements = {
-        "OFFICIAL FACTS / OCTOBER 2026": "OFFICIAL FACTS / NOVEMBER 2026",
-        " \x01 Facts checked 20 October 2026": " \x01 Facts checked 9 November 2026",
+        "01 / Co-Founder & Technical Lead, Appraiva": "01 / Co-Founder & CTO at Appraiva",
+        "October 2023-present \x01 Cleveland, Ohio, US \x01 Remote from Dubai": "Co-founder since October 2023 \x01 Cleveland, Ohio, US \x01 Remote from Dubai",
+        "OFFICIAL FACTS / OCTOBER 2026": "OFFICIAL FACTS / DECEMBER 2026",
+        " \x01 Facts checked 20 October 2026": " \x01 Facts checked 25 December 2026",
     }
     for idx, (args, op) in enumerate(content.operations):
         if op == b"Tj" and str(args[0]) in replacements:
@@ -43,8 +45,8 @@ def build(template):
     if replacements:
         raise ValueError("Edition labels not found in the template")
     page.replace_contents(content)
-    writer.add_metadata({"/Subject": SUMMARY, "/ModDate": "D:20261109",
-                         "/Title": "Ahmadreza Samadi - Official facts, November 2026"})
+    writer.add_metadata({"/Subject": SUMMARY, "/ModDate": "D:20261225",
+                         "/Title": "Ahmadreza Samadi - Official facts, December 2026"})
     buffer = BytesIO()
     writer.write(buffer)
     return buffer.getvalue()
@@ -52,7 +54,7 @@ def build(template):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--check", action="store_true", help="Verify the reviewed November edition without writing")
+    parser.add_argument("--check", action="store_true", help="Verify the reviewed December edition without writing")
     parser.add_argument("template", type=Path, nargs="?")
     parser.add_argument("output", type=Path, nargs="?")
     args = parser.parse_args()

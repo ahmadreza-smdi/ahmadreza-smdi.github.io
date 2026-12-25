@@ -12,13 +12,13 @@ Professional work
 
 At Appraiva I build AI that connects property photos with records, and at Royal Abraj Group I run a business where people decide how to act on an AI answer.
 
-By [Ahmadreza Samadi](https://a-samadi.com/about.html) · Co-Founder & Technical Lead
+By [Ahmadreza Samadi](https://a-samadi.com/about.html) · Co-Founder & CTO
 
 ## Decision: connect an image to property research
 
 An image can show the condition of a property. Turning that observation into useful investment research takes more than an AI model.
 
-Ahmadreza Samadi has been Appraiva’s Co-Founder & Technical Lead since October 2023 and works remotely from Dubai for the US company in Cleveland, Ohio. It builds AI tools that help real estate investors and developers find distressed and off-market properties through imagery analysis and enriched property data.
+Ahmadreza Samadi co-founded Appraiva in October 2023 and now serves as CTO. He works remotely from Dubai for the US company in Cleveland, Ohio. It builds AI tools that help real estate investors and developers find distressed and off-market properties through imagery analysis and enriched property data.
 
 For property research, a condition signal needs context: which property it describes, what other information is available, and how a person can find and use it. Those questions connect model output with product design and engineering.
 
@@ -40,7 +40,7 @@ The architectural challenge is keeping those connections useful: an image observ
 
 ## Current role and scope
 
-Ahmadreza Samadi’s current role at Appraiva is Co-Founder & Technical Lead. The company combines imagery analysis and enriched property data to help real estate investors and developers find distressed and off-market properties.
+Ahmadreza Samadi’s current role at Appraiva is Co-Founder & CTO. The company combines imagery analysis and enriched property data to help real estate investors and developers find distressed and off-market properties.
 
 The research example below is fictional; this page does not report investment returns or current customer-adoption results.
 
@@ -76,6 +76,6 @@ Samadi explains this approach in [Start with the decision, then build the AI](ht
 
 [Visit Appraiva’s company website](https://appraiva.com/).
 
-Appraiva’s founder and launch announcement, 12 January 2024, identifies Ahmadreza Samadi as Co-Founder & Lead Data Architect and describes the platform’s early beta at that time. The historical title and beta reference belong to January 2024; [his current title is Co-Founder & Technical Lead](https://royalabrajgroup.com/en/team).
+Appraiva’s founder and launch announcement, 12 January 2024, identifies Ahmadreza Samadi as Co-Founder & Lead Data Architect and describes the platform’s early beta at that time. The historical title and beta reference belong to January 2024; [his current title is Co-Founder & CTO](https://www.linkedin.com/in/ahmadreza-samadi/).
 
 Continue reading: [Signature ideas](https://a-samadi.com/ideas.html) · [Related reading path](https://a-samadi.com/topics/ai-real-estate.html)

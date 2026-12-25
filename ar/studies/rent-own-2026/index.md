@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/ar/studies/rent-own-2026/"
 language: "ar"
 title: "الإيجار مقابل التملّك: سيناريوهات ميزانية 393 منطقة"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/ar/studies/rent-own-2026/#app", "dateModified": "2026-11-03T18:42:56+03:30"}, {"entity": "https://a-samadi.com/ar/studies/rent-own-2026/#scenarios", "dateModified": "2026-10-20T13:06:48+03:30"}, {"entity": "SoftwareSourceCode", "datePublished": "2026-10-15"}]
 ---
 
@@ -120,7 +120,7 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/rent-own-2026/#app", "dateMo
 
 ## عن الكاتب
 
-أحمدرضا صمدي رائد أعمال تقني مقيم في دبي، وشريك مؤسس وقائد تقني في Appraiva التي تطوّر ذكاءً اصطناعيًا لتحليل المعلومات العقارية، وشريك مؤسس ورئيس تنفيذي في Royal Abraj Group.
+أحمدرضا صمدي رائد أعمال تقني مقيم في دبي، وشريك مؤسس ورئيس تنفيذي للتقنية في Appraiva التي تطوّر ذكاءً اصطناعيًا لتحليل المعلومات العقارية، وشريك مؤسس ورئيس تنفيذي في Royal Abraj Group.
 
 [عن أحمدرضا صمدي](https://a-samadi.com/ar/about.html)
 

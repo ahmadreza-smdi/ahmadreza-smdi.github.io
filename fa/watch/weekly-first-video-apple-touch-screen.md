@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/fa/watch/weekly-first-video-apple-touch-screen.html"
 language: "fa"
 title: "مک‌بوک پرو لمسی اپل"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/fa/watch/weekly-first-video-apple-touch-screen.html#video", "uploadDate": "2026-11-10"}, {"entity": "https://a-samadi.com/fa/watch/weekly-first-video-apple-touch-screen.html#webpage", "dateModified": "2026-12-15T11:42:09+03:30"}]
 ---
 

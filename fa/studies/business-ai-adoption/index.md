@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/fa/studies/business-ai-adoption/"
 language: "fa"
 title: "هوش مصنوعی در کسب‌وکارهای اروپا · ۲۰۲۶"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 ---
 
 هوش مصنوعی در کسب‌وکارهای اروپا · ۲۰۲۶ [داده‌های یورواستات · ۱۵ دسامبر ۲۰۲۶](https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20261215-2)

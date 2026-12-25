@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/writing/compare-two-documents/"
 language: "en"
 title: "ChatGPT prompt to compare two documents for differences"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 ---
 
 Start with the decision
@@ -11,7 +11,7 @@ Start with the decision
 
 Yes, AI can compare two documents and show where the wording, figures or obligations differ. Give it both versions, ask for the source of each value and make it stop if the records cannot support a decision.
 
-[Ahmadreza Samadi](https://a-samadi.com/about.html), Co-Founder & Technical Lead, Appraiva. Co-Founder & CEO, Royal Abraj Group. Neither company took part. 17 December 2026 · Prepared with AI assistance. No human review.
+[Ahmadreza Samadi](https://a-samadi.com/about.html), Co-Founder & CTO, Appraiva. Co-Founder & CEO, Royal Abraj Group. Neither company took part. 17 December 2026 · Prepared with AI assistance. No human review.
 
 Use this when the comparison matters to a decision such as paying a bill or confirming a delivery. If you need every punctuation or formatting change, start with a conventional document comparison and inspect its marked changes. A fluent summary cannot tell you whether it omitted a line.
 

@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/ar/writing/phone-location-across-street.html"
 language: "ar"
 title: "لماذا يضعك هاتفك في الجهة الأخرى من الشارع؟"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/ar/writing/phone-location-across-street.html#article", "datePublished": "2026-10-18T21:00:00+03:30", "dateModified": "2026-10-18T21:00:00+03:30"}, {"entity": "https://a-samadi.com/ar/writing/phone-location-across-street.html", "dateModified": "2026-11-09T21:19:35+03:30"}, {"entity": "https://a-samadi.com/assets/writing/phone-location-across-street/film.mp4#video", "uploadDate": "2026-10-18T21:00:02+03:30"}]
 ---
 

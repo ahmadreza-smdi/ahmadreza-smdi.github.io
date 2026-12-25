@@ -368,7 +368,7 @@ Suggested citation: Ahmadreza Samadi (2026-10-17). Metro rent burden: reproducib
 
 ## About the author
 
-[Ahmadreza Samadi](https://a-samadi.com/about.html) is a technology entrepreneur based in Dubai. He builds AI products around real business problems as Co-Founder & Technical Lead of Appraiva and runs Royal Abraj Group as Co-Founder & CEO.
+[Ahmadreza Samadi](https://a-samadi.com/about.html) is a technology entrepreneur based in Dubai. He builds AI products around real business problems as Co-Founder & CTO at Appraiva and runs Royal Abraj Group as Co-Founder & CEO.
 
 Part of Property Decision Data
 

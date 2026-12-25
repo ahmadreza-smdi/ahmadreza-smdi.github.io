@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/watch/cash-conversion-cycle-clocks.html"
 language: "en"
 title: "Watch: Cash conversion cycle: follow the three clocks"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/assets/writing/cash-conversion-cycle-clocks/film.mp4#video", "uploadDate": "2026-10-29T21:00:22+03:30"}, {"entity": "https://a-samadi.com/watch/cash-conversion-cycle-clocks.html#webpage", "dateModified": "2026-11-03T19:11:33+03:30"}]
 ---
 

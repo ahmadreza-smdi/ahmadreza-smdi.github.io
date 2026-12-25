@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/ar/writing/cash-conversion-cycle-clocks.html"
 language: "ar"
 title: "دورة التحويل النقدي: تابع الساعات الثلاث"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/ar/writing/cash-conversion-cycle-clocks.html#article", "datePublished": "2026-11-03T19:07:36+03:30", "dateModified": "2026-11-03T19:07:36+03:30"}, {"entity": "https://a-samadi.com/ar/writing/cash-conversion-cycle-clocks.html", "dateModified": "2026-11-09T21:19:35+03:30"}, {"entity": "https://a-samadi.com/assets/writing/cash-conversion-cycle-clocks/film.mp4#video", "uploadDate": "2026-10-29T21:00:22+03:30"}]
 ---
 

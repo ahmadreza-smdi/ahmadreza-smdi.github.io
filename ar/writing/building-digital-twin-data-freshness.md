@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/ar/writing/building-digital-twin-data-freshness.html"
 language: "ar"
 title: "التوأم الرقمي للمبنى: ما مدى حداثة البيانات؟"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/ar/writing/building-digital-twin-data-freshness.html#article", "datePublished": "2026-10-27T13:10:13+03:30", "dateModified": "2026-12-15T11:42:09+03:30"}, {"entity": "https://a-samadi.com/ar/writing/building-digital-twin-data-freshness.html", "dateModified": "2026-12-15T11:42:09+03:30"}, {"entity": "https://a-samadi.com/assets/writing/building-digital-twin-data-freshness/film.mp4#video", "uploadDate": "2026-10-26T21:00:11+03:30"}]
 ---
 

@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/ar/writing/property-comparables-evidence.html"
 language: "ar"
 title: "مقارنات العقارات: الدليل وراء سعر الجار"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/ar/writing/property-comparables-evidence.html#article", "datePublished": "2026-10-25T21:10:29+03:30", "dateModified": "2026-12-15T11:42:09+03:30"}, {"entity": "https://a-samadi.com/ar/writing/property-comparables-evidence.html", "dateModified": "2026-12-15T11:42:09+03:30"}, {"entity": "https://a-samadi.com/assets/writing/property-comparables-evidence/film.mp4#video", "uploadDate": "2026-10-25T21:00:07+03:30"}]
 ---
 
