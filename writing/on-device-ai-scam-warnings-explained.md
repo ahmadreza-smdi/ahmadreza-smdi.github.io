@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/writing/on-device-ai-scam-warnings-explained.html"
 language: "en"
 title: "How on-device AI scam warnings work"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/writing/on-device-ai-scam-warnings-explained.html#article", "datePublished": "2026-10-17T12:00:05+03:30", "dateModified": "2026-12-15T11:42:09+03:30"}, {"entity": "https://a-samadi.com/writing/on-device-ai-scam-warnings-explained.html", "dateModified": "2026-12-15T11:42:09+03:30"}]
 ---
 

@@ -5,14 +5,16 @@
     "code_sha256": "79189a2020aadc13355de9e5d7440a8f72b779d43dcdc8632dd9c150fa3529ca",
     "samples": {
       "404.html": {
-        "html_sha256": "cb7d327f31a78718bdfcdc66506a34198cfd53bd5915136b1d63c9cbadafbd1a",
+        "html_sha256": "9999f61a77cacc346e05cb64c318b374763cdc6ce4b3760dc59e31407950043a",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "cb7d327f31a78718bdfcdc66506a34198cfd53bd5915136b1d63c9cbadafbd1a",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       }
     }
   },
@@ -22,14 +24,16 @@
     "code_sha256": "d98764060a51685841d14f852497fe8283436b8f5b4f4e1021f5b846f0a02170",
     "samples": {
       "about.html": {
-        "html_sha256": "e7e36b42a2facbab7a889d22b87115b7c2d941aa9b153d80178a8d759b368323",
+        "html_sha256": "ad99fdd837b5dd68dedd11720fddc4448ba0f1553b78e936a7b126a72f4503a6",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "e7e36b42a2facbab7a889d22b87115b7c2d941aa9b153d80178a8d759b368323",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       }
     }
   },
@@ -39,324 +43,388 @@
     "code_sha256": "a84fdf2838f2f3d878fedc167a052cba6e01886b693a166d6b96292387480c03",
     "samples": {
       "writing/why-phone-stops-charging-at-80.html": {
-        "html_sha256": "f0c82c5507d55e8b3f427e15608d0ef4d631de982b2abdee0da4017fc32d7f73",
+        "html_sha256": "b6809d8438abd2efc078219ca7368952eacb5386a479d7cfd85d913778d2c41c",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "f0c82c5507d55e8b3f427e15608d0ef4d631de982b2abdee0da4017fc32d7f73",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "ar/writing/computer-agent-check-result.html": {
-        "html_sha256": "ba6e9b44bff410158edaf782484ce5ba0d914c4989022d04d1ce74d7998de2b5",
+        "html_sha256": "052fa7998247ac02dfa5fd7081d2f6905d0942091b472a46754e5f086f822617",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "ba6e9b44bff410158edaf782484ce5ba0d914c4989022d04d1ce74d7998de2b5",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "fa/writing/connected-ai-apps.html": {
-        "html_sha256": "446b38cb8ecb4c1388cf70a7649dc0f26a4dd8a51879776df6f30283f356e2c5",
+        "html_sha256": "2ff36c372ccece48cc141738867ed55f9f456de164aea7a25378620b4eb71fe3",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "446b38cb8ecb4c1388cf70a7649dc0f26a4dd8a51879776df6f30283f356e2c5",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "writing/buying-ai-document-tools/index.html": {
-        "html_sha256": "a928fe8e4aab9970b7320d4a0d4f7bfe28d4804820c6b2b1a2ce7317176c4de9",
+        "html_sha256": "209b1a89b7df88f1ce5b2635be458cdf621c2644b4ad741c5bbc8a3f53b8015b",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "a928fe8e4aab9970b7320d4a0d4f7bfe28d4804820c6b2b1a2ce7317176c4de9",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "fa/writing/compare-two-documents/index.html": {
-        "html_sha256": "5ce288977a20bd5839202d7e5bd549727967d025e71f75b240b04ae5ee441dac",
+        "html_sha256": "7d455532e4e3dd9cf9df639c090ebbf3289347a5ce1aedb58b84931616f8a88e",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "5ce288977a20bd5839202d7e5bd549727967d025e71f75b240b04ae5ee441dac",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "writing/compare-two-documents/index.html": {
-        "html_sha256": "ac2c3e6660467bee8086a4842ad3ce019fb5352c02821fb21977371423745e3e",
+        "html_sha256": "c9d417c7f8d43ed6f04482d690cc3388fe0ce2b2baf1237c918d5c2c5566742a",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "ac2c3e6660467bee8086a4842ad3ce019fb5352c02821fb21977371423745e3e",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "fa/writing/ai-agent-safety-boundaries.html": {
-        "html_sha256": "6ed71f2b98356f296882b8baa36ab469b80ab7dd796511bae59fa69b5a46da0c",
+        "html_sha256": "6d8f64f6a3ed45263ad4683c11216206a2943bc52dd54d18e25cc905e94b717c",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "6ed71f2b98356f296882b8baa36ab469b80ab7dd796511bae59fa69b5a46da0c",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "fa/writing/ai-cost-per-verified-result.html": {
-        "html_sha256": "3b91ef90554f3d9443f7a3d268dd29dc0aa26ff502617738c850e35d861cc552",
+        "html_sha256": "580e46544673b46d4565072dcc783bf37cd73606530f4ec7bd66de946ca4038d",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "3b91ef90554f3d9443f7a3d268dd29dc0aa26ff502617738c850e35d861cc552",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "fa/writing/start-with-the-decision.html": {
-        "html_sha256": "d998a99b6ddbf0580a6ab6f78be01f894282f5080374262ea7bfae1b81a8864d",
+        "html_sha256": "cffbeac202271583f9372696e01322bb7fe8ca77ff40821b15051c70f965b18e",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "d998a99b6ddbf0580a6ab6f78be01f894282f5080374262ea7bfae1b81a8864d",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "fa/writing/why-ai-sounds-confident.html": {
-        "html_sha256": "2df765af7f97110bcdc39e6d1acba45a9852784a0629d32d68d870519b0571af",
+        "html_sha256": "f8301763e54ca2e98e1c9c6d69f5e56457e717aaf8f55bb903be3d86e8c9b59e",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "2df765af7f97110bcdc39e6d1acba45a9852784a0629d32d68d870519b0571af",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "writing/ai-agent-safety-boundaries.html": {
-        "html_sha256": "e5f92a84fb74095ba1166af9375ea8400a30760dd94f2206e0072663781dcf41",
+        "html_sha256": "bb89c2a8304793cd01c3f5feb86e90f1e5616aff57d0893d2a613b0b543ce530",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "e5f92a84fb74095ba1166af9375ea8400a30760dd94f2206e0072663781dcf41",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "writing/ai-cost-per-verified-result.html": {
-        "html_sha256": "cf59094da508b4398a35db34ebc3659b742483bcf254a4b15251ad5d0d89f417",
+        "html_sha256": "8358b03a6556e8760cce80fa643559261efe54c828c8920db9930f4a94555eb9",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "cf59094da508b4398a35db34ebc3659b742483bcf254a4b15251ad5d0d89f417",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "writing/start-with-the-decision.html": {
-        "html_sha256": "83ad4fc3228574da394984009176c70ad309bd5ddc945a4da5a1ba5897c01a75",
+        "html_sha256": "c2fbc69b8a02bc50da3bcd21b882d99120ff26d41e13015d887a7beb7d79e0f1",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "83ad4fc3228574da394984009176c70ad309bd5ddc945a4da5a1ba5897c01a75",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "writing/when-not-to-use-ai/index.html": {
-        "html_sha256": "13597329e08e0b4ae05dfe7a5728ec99395b3146ca6f827e8b180318a58fcd1b",
+        "html_sha256": "b996637f1e86b5dae37001a8ff16e98afd8a820783cd4cc5902b4b486000638d",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "13597329e08e0b4ae05dfe7a5728ec99395b3146ca6f827e8b180318a58fcd1b",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "fa/writing/agent-workflow-shared-bottlenecks.html": {
-        "html_sha256": "844921694a0226fb0e2275e314f5da0150dd9f40126d8c57a42c3f31a3573362",
+        "html_sha256": "8867405a14b7334be6cb898946c2a5c3719bc6fa09bcaf259a7f3d24095f5c29",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "844921694a0226fb0e2275e314f5da0150dd9f40126d8c57a42c3f31a3573362",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "fa/writing/ai-agents-shared-notebook.html": {
-        "html_sha256": "82da455a1689a6055cc4d20dc9e02595a7d1901100be1064542e8283b1f6ee1b",
+        "html_sha256": "192258f34556830c29026724c214eb2a3ab5ef7579f871a789b35b64faf01acd",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "82da455a1689a6055cc4d20dc9e02595a7d1901100be1064542e8283b1f6ee1b",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "fa/writing/ai-document-review-claim-evidence-checklist.html": {
-        "html_sha256": "f86e9c5dca2f3f0fd9c22bccad791467fb8c3a27cbc9d650cb78337531866cf1",
+        "html_sha256": "d44e95043b404ad264348c71cc37ca57a95bc21bc0dc0811d2304a44b95a4345",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "f86e9c5dca2f3f0fd9c22bccad791467fb8c3a27cbc9d650cb78337531866cf1",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "fa/writing/ai-research-examination-understanding.html": {
-        "html_sha256": "3bd8aa7f52ce040e63266b686989f495f269a3bf8967b680e95f4b2e2518a60a",
+        "html_sha256": "0e0b1b263b149594463fea8f1663c931544b778609d3324255f270bbbd5fa32d",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "3bd8aa7f52ce040e63266b686989f495f269a3bf8967b680e95f4b2e2518a60a",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "fa/writing/business-ai-evaluation-cases.html": {
-        "html_sha256": "f37fb80e645f5940e0ea6df489f635a8d5b672309ab975b506630e393904f7ea",
+        "html_sha256": "6065131afd876dbbbbe544c0d5a0ed27cca77787cb504244c5d66b6a7790cbbc",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "f37fb80e645f5940e0ea6df489f635a8d5b672309ab975b506630e393904f7ea",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "fa/writing/computer-agent-check-result.html": {
-        "html_sha256": "c5f6b25426a22a21fd484cd59da9a8a5c96bf15b81fe787987aa0e215eb11367",
+        "html_sha256": "a08e22129141aa04927b23a92760add92fef1959bae07ef7cd0c55e298e2e014",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "c5f6b25426a22a21fd484cd59da9a8a5c96bf15b81fe787987aa0e215eb11367",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "fa/writing/prompt-injection-layered-controls.html": {
-        "html_sha256": "5c71d6ca8722c19e192733249c6c30d557edba10fb3d9d7aaadc5510934d5eb6",
+        "html_sha256": "50c794f5bf870ee815a168fe48bbcacff636fc31c7f04a509d5b90e0068f5b32",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "5c71d6ca8722c19e192733249c6c30d557edba10fb3d9d7aaadc5510934d5eb6",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "fa/writing/rag-check-business-records.html": {
-        "html_sha256": "246bae0fea41ec9461ae196574ee5af53873d6af58ef114555e69a1283aef55e",
+        "html_sha256": "f5407341e62bc0e62db2c6889f9355b9a5bbd468392956be3fea54732d200e5c",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "246bae0fea41ec9461ae196574ee5af53873d6af58ef114555e69a1283aef55e",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "fa/writing/structured-output-source-checks.html": {
-        "html_sha256": "21fea0155b4648f7904fdd089c693cead18b27a5b6483f18b4967c42334fbd54",
+        "html_sha256": "5c699b78254e87587a5e29cf6b8f6d6808bb9c9ee0f6f70dc493a593a50f9bfd",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "21fea0155b4648f7904fdd089c693cead18b27a5b6483f18b4967c42334fbd54",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "writing/agent-workflow-shared-bottlenecks.html": {
-        "html_sha256": "abbb1020eae32ff4d49194b39f3a9436adb4526ea12b0105a13c971b13a7a261",
+        "html_sha256": "d3d968f24588098671e83a2241d6ba900c4422ef613dbc408df8800d69ec45dc",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "abbb1020eae32ff4d49194b39f3a9436adb4526ea12b0105a13c971b13a7a261",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "writing/ai-agents-shared-notebook.html": {
-        "html_sha256": "3a86dad418acf68b3c265c6306b59ebacecdde36108d8c840ca9d79ad2f0e264",
+        "html_sha256": "f6a33f22abf83773b6050600216b00496b9013c019a4bac3658a2ab92f6a137f",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "3a86dad418acf68b3c265c6306b59ebacecdde36108d8c840ca9d79ad2f0e264",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "writing/ai-document-review-claim-evidence-checklist.html": {
-        "html_sha256": "78c54ff9fa1d342c773fc3c6f805efed2eb9c20bfe3014a4c641a2efc1f71e1d",
+        "html_sha256": "4e93ddb278cc50a3a8f5f42fbfcda4f81f52d920a11d467ddbc62ad6b2a632de",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "78c54ff9fa1d342c773fc3c6f805efed2eb9c20bfe3014a4c641a2efc1f71e1d",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "writing/ai-research-examination-understanding.html": {
-        "html_sha256": "33ff1daf9451afc2f27106fda2fcd8c11d6e8e651d2368f20d97827607b0b959",
+        "html_sha256": "837fd074a7fa9305782385cf8790ccc13f49092c2d186e35ca26cd95121f8380",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "33ff1daf9451afc2f27106fda2fcd8c11d6e8e651d2368f20d97827607b0b959",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "writing/business-ai-evaluation-cases.html": {
-        "html_sha256": "badbd522c149082ec41a73e829ad45f3ac14499000b1de3b32dd19ef097e1a04",
+        "html_sha256": "35931572372f3b6809a19d081646a7a5e512ee5f11ce4b9fd661b946a150cb81",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "badbd522c149082ec41a73e829ad45f3ac14499000b1de3b32dd19ef097e1a04",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "writing/computer-agent-check-result.html": {
-        "html_sha256": "5891a29c94164ce4e5bf4ec521996332f318fc8a68735680af298cd9def912ad",
+        "html_sha256": "87a7ccb28d595d0b15d945129c6728921a7c558756b2a3ee4f8bd72f984b0635",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "5891a29c94164ce4e5bf4ec521996332f318fc8a68735680af298cd9def912ad",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "writing/prompt-injection-layered-controls.html": {
-        "html_sha256": "01578b72f7f6e403ca529b7877138d8137848bb53bec96f2e8dbce3cf7b084f2",
+        "html_sha256": "34daee96a1629e5bc961e10c7ef78d52fc9c511888554b2044380591ba9eb16b",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "01578b72f7f6e403ca529b7877138d8137848bb53bec96f2e8dbce3cf7b084f2",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "writing/rag-check-business-records.html": {
-        "html_sha256": "a0919844f29737f07f2ed7a363f689290fa43630d8bb5f3e4c193495c7b025b1",
+        "html_sha256": "5d0f68e5115d44a0fe1c5737e8cbc9f6c9b146e892afd5b1b3bab354c8553ea4",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "a0919844f29737f07f2ed7a363f689290fa43630d8bb5f3e4c193495c7b025b1",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "writing/structured-output-source-checks.html": {
-        "html_sha256": "51e1dcd1f658706c7a1eea0946f29fd2cc763ae0cdea9fb5db92da8c17f61072",
+        "html_sha256": "519cb7c64e74caaa3db0c0d5cfda61cf359679a2acbc966e1dad220eff1d9006",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "51e1dcd1f658706c7a1eea0946f29fd2cc763ae0cdea9fb5db92da8c17f61072",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       }
     }
   },
@@ -366,104 +434,124 @@
     "code_sha256": "d4d26f73b8947f0478bd774036715188a250f00cabb8d5af57e002ccff655949",
     "samples": {
       "tools/dubai-purchase-cost.html": {
-        "html_sha256": "19f4850bd360bb626380993def2ad4115c3ccd6767a3407d3c28361aa34299d5",
+        "html_sha256": "08f5f5cd01793da49290f5eb57adfa6a029a87e1d813c606e576dc5d178c1007",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "19f4850bd360bb626380993def2ad4115c3ccd6767a3407d3c28361aa34299d5",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "fa/tools/ai-document-test/index.html": {
-        "html_sha256": "2d2608d295bb2752a18f00717507f878253dc7b3f5ff27efab2a71a1c289d53c",
+        "html_sha256": "51a94f110ce1e6e31d078761772e35071cd18801a1b29cce476f53fa680b7161",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "2d2608d295bb2752a18f00717507f878253dc7b3f5ff27efab2a71a1c289d53c",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "tools/ai-document-test/index.html": {
-        "html_sha256": "fc06d10a2cf1f91e29ff9bb621173414187158a558468d613b43b3a177e73d1c",
+        "html_sha256": "4c21e01a8fcc654dbd0334aab232044b079e552deb457ebcaa0e698d01f7742e",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "fc06d10a2cf1f91e29ff9bb621173414187158a558468d613b43b3a177e73d1c",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "fa/tools/ai-agent-cost-calculator/index.html": {
-        "html_sha256": "c5e5c01d9b3cb4c0533041dd0bbe9290429759e42b043fe8f62474f7dd9bc13f",
+        "html_sha256": "404c5c524f38b64f052f3c50a6321ddcbe88236709c522a42d123309ef0f6a35",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "c5e5c01d9b3cb4c0533041dd0bbe9290429759e42b043fe8f62474f7dd9bc13f",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "tools/ai-agent-cost-calculator/index.html": {
-        "html_sha256": "9d64529d547e1ad920ceff89012baf7cc21b9932bf83d0ca81c09aec7700c123",
+        "html_sha256": "2763c2abd8a037469ea753087ffe015b467269805f5d1561f88744f0e9cb1706",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "9d64529d547e1ad920ceff89012baf7cc21b9932bf83d0ca81c09aec7700c123",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "tools/review-ai-answers/index.html": {
-        "html_sha256": "d685ba1e41e6578a1e34ea3c5c69049119e1aecbf799309f0d6c13b4cbceba50",
+        "html_sha256": "2e005f03bfddb0fc63831def84280b4109b07b4851532ba0fd9164433189e4a3",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "d685ba1e41e6578a1e34ea3c5c69049119e1aecbf799309f0d6c13b4cbceba50",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "ar/tools/compare-ai-offers/index.html": {
-        "html_sha256": "eeba433c20ea4307b66394f9f82910269d20e37f46584ba3c41db230d0856bd7",
+        "html_sha256": "7ac27bb4b984a89e4fde8077f1747f89777e30e4250ea7162130fd89b75ef944",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "eeba433c20ea4307b66394f9f82910269d20e37f46584ba3c41db230d0856bd7",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "ar/tools/ai-support-retest/index.html": {
-        "html_sha256": "91f4dbbdd5ba1f8b641ea3ffce7f8efeb3822d8c8dfdbe7c56a7f1bf65276bcf",
+        "html_sha256": "7c131c58fff33887a77f70b2e426cc831e8a7835f916e9babe14178fa8791cf5",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "91f4dbbdd5ba1f8b641ea3ffce7f8efeb3822d8c8dfdbe7c56a7f1bf65276bcf",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "fa/tools/ai-support-retest/index.html": {
-        "html_sha256": "171f4b471afa94fbc9c63e23f44748f45ab3b03ce4a4386c56a28dad48f0960f",
+        "html_sha256": "d8e65a8d88b350ef1aa953657b4114229fbdc0a291527400b5227a7042299ab0",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "171f4b471afa94fbc9c63e23f44748f45ab3b03ce4a4386c56a28dad48f0960f",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "tools/ai-support-retest/index.html": {
-        "html_sha256": "423e4355b7922dd40f20f511340ee74d730a4460eb47a3268cbe5280027e8ccd",
+        "html_sha256": "bd660f3cfe0661be52437c256324accfbd41e0acb0a0874f6b6320a463c65600",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "423e4355b7922dd40f20f511340ee74d730a4460eb47a3268cbe5280027e8ccd",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       }
     }
   },
@@ -473,14 +561,16 @@
     "code_sha256": "51202181dd8184363e8eae73507b7e77be9796efff307a58ee4dda25de3ae5bc",
     "samples": {
       "tools/embed/dubai-purchase-cost.html": {
-        "html_sha256": "417119fd9350897161966e9262f1d3cda061b0cdef0c9f5ef38f446fc4daf9b9",
+        "html_sha256": "7dd0a4210226cc61bf0d2171209eb88760c225e4f7801839317dc935e7c52022",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "417119fd9350897161966e9262f1d3cda061b0cdef0c9f5ef38f446fc4daf9b9",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       }
     }
   },
@@ -490,14 +580,16 @@
     "code_sha256": "eba19b4d47426043c090304447549d08d8aef281928ad1a417a64e60fd2372b8",
     "samples": {
       "carousels/dubai-broker-record-check.html": {
-        "html_sha256": "ced46bac763f5f20540da9432c6d7667f7f866f79703bd26f003ecc1e9430150",
+        "html_sha256": "d3a9b4ad094d3c65cd3a647d0843a967b7839feb85e53e35456fc6e8fa93d736",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "ced46bac763f5f20540da9432c6d7667f7f866f79703bd26f003ecc1e9430150",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       }
     }
   },
@@ -524,14 +616,16 @@
     "code_sha256": "3e539b0c12c0b65f8dee2c95438552be6bf65206fa46f6012826a0d1a56cc154",
     "samples": {
       "fa/work/appraiva.html": {
-        "html_sha256": "166cc49c6e9662f96c7540799aed95201ca478d3b6a00a402564f436fb69d1f0",
+        "html_sha256": "58d9f6d1adb7765b86bd4a9d9d82f0fb8a1fdb758afe4d7ef827a80c94f31677",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "166cc49c6e9662f96c7540799aed95201ca478d3b6a00a402564f436fb69d1f0",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       }
     }
   },
@@ -541,14 +635,16 @@
     "code_sha256": "3ca52569d83962f51f3f1b6f0d7782a8192fa5eea046636a1504f73ef6ea8b55",
     "samples": {
       "fa/tools/before-you-build-ai.html": {
-        "html_sha256": "3329aabc7dc2614b5142120e927705d4fdc6f0d01c64389489e3daeb23fb64a5",
+        "html_sha256": "bf3d8ec2e0db977fcb871655d38ab223dfa022f125a61bc444149429d8da59e5",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "3329aabc7dc2614b5142120e927705d4fdc6f0d01c64389489e3daeb23fb64a5",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       }
     }
   },
@@ -558,24 +654,28 @@
     "code_sha256": "a4e48bd6a509b1b33673bc96c370bb36c0544de04a65b269c2a14caee66f58c7",
     "samples": {
       "watch/charging-80.html": {
-        "html_sha256": "91074ed8c7117a3dc87ef48c00de7ff6a907405f2701cfeccad829775efacd04",
+        "html_sha256": "fa369ec3a0d9c148eddb72cb7f527765d926173521ab88eeec06b31b80b29643",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "91074ed8c7117a3dc87ef48c00de7ff6a907405f2701cfeccad829775efacd04",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "watch/agent-workflow-shared-bottlenecks.html": {
-        "html_sha256": "0fe4d95ae0aa13411aff43d1dcd41b1705792e814ffe97444cc544f1ad808093",
+        "html_sha256": "6c37e17b4dccf3beaa63d0f7ef5e010b1156caf67e0df852f59689c5482a192a",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "0fe4d95ae0aa13411aff43d1dcd41b1705792e814ffe97444cc544f1ad808093",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       }
     }
   },
@@ -585,14 +685,16 @@
     "code_sha256": "db264ab5f82ca2905507fc8c7efcd60c386577b1aa963e4ed427687761de04db",
     "samples": {
       "watch/embed/charging-80.html": {
-        "html_sha256": "0fd6584a63f7833fc6ce84919cc942532b3fcb2ab9d98c876dd3e50a98c437b3",
+        "html_sha256": "6950662ecf8d7c8d4f27d9768f957c7dc109cfae7192c4b576e633a3c794d771",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "0fd6584a63f7833fc6ce84919cc942532b3fcb2ab9d98c876dd3e50a98c437b3",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       }
     }
   },
@@ -602,14 +704,16 @@
     "code_sha256": "16c1699e7faa66df6d56c671d3f06a62563ae44cbdf98d6290d26e7fbf0c523b",
     "samples": {
       "index.html": {
-        "html_sha256": "d8bc5a31c2d38db4cc159b07228975a5d41c4f1be5069acac7c71eb882258795",
+        "html_sha256": "bfd228bdb5e9aeea2c0150f3adedf9a8d7fc11a60fb0e9225ca78247161c3ab1",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "d8bc5a31c2d38db4cc159b07228975a5d41c4f1be5069acac7c71eb882258795",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       }
     }
   },
@@ -619,14 +723,16 @@
     "code_sha256": "45049a2371ae20d21926e46907fb1e820fca0755e11d9ef19c6cf16eac2208f3",
     "samples": {
       "ideas.html": {
-        "html_sha256": "3b131e0050856e07fdd66bd7575ecaa499379a0c05d82f28f537769066295e79",
+        "html_sha256": "f155b52e1666cb07d8f0ca4a18c0eb1c4c9c1dad7080f2438430836f79fb40cf",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "3b131e0050856e07fdd66bd7575ecaa499379a0c05d82f28f537769066295e79",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       }
     }
   },
@@ -653,14 +759,16 @@
     "code_sha256": "21e11187a6dbbc7f16be3d708b46d25c8c0796b6c340c160bdaa0c9c9f0ab3cd",
     "samples": {
       "fa/now.html": {
-        "html_sha256": "c22e3c8cdcb272fe2cef4fc5f6d33ab537bcf7104dd20043c1a5a7d31f0a77fb",
+        "html_sha256": "5eb72a97d04bd1e41fafc015dee339134f93728df0330cbe6a02c7e983aeef7e",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "c22e3c8cdcb272fe2cef4fc5f6d33ab537bcf7104dd20043c1a5a7d31f0a77fb",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       }
     }
   },
@@ -670,14 +778,16 @@
     "code_sha256": "e954a7dc5f01873dd768df99706cc4509832b7c1163d182dd5355d0f0a6c8045",
     "samples": {
       "fa/press.html": {
-        "html_sha256": "aff08aa999d3ce90ef88e54841c05ae7036d39623356d02692b00cc5bb4af4e8",
+        "html_sha256": "420b5bd6ae4a7c9e625291b78527a39183e0e1f1e90180a8c954a5d758ff0cb5",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "aff08aa999d3ce90ef88e54841c05ae7036d39623356d02692b00cc5bb4af4e8",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       }
     }
   },
@@ -687,14 +797,16 @@
     "code_sha256": "21e11187a6dbbc7f16be3d708b46d25c8c0796b6c340c160bdaa0c9c9f0ab3cd",
     "samples": {
       "fa/speaking.html": {
-        "html_sha256": "d86d65bd4538d85e36d28414ffbaeffa78433db58cc05a7a91586d839b28d98e",
+        "html_sha256": "8e35a345826744219e93902402262b5c5caf4a250b51fbbf2dede5d1f7c3b176",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "d86d65bd4538d85e36d28414ffbaeffa78433db58cc05a7a91586d839b28d98e",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       }
     }
   },
@@ -721,204 +833,244 @@
     "code_sha256": "29a461d9a5daa934eb54bf6eef048b407500821056826116b3fd0bc0aed5eb97",
     "samples": {
       "studies/rent-burden/index.html": {
-        "html_sha256": "27079516cc69e8f383501f9a8e2298838e6df30d3da79b55706a205dcb300416",
+        "html_sha256": "e60fe5ff5b7a54ca709b00bcf11055b86b0535ad79ff964832655c7c5eee5327",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "27079516cc69e8f383501f9a8e2298838e6df30d3da79b55706a205dcb300416",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "studies/rent-own-2026/index.html": {
-        "html_sha256": "37056a1ed594ad08738f39888da8c590bfce1eddeb253173aa8b3d0f5a937a56",
+        "html_sha256": "4efd2ac4c82dd7bb45273640e7579f6db6a910c7c589706921a49562656792f8",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "37056a1ed594ad08738f39888da8c590bfce1eddeb253173aa8b3d0f5a937a56",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "studies/business-ai-adoption/index.html": {
-        "html_sha256": "d08e375152795123520e3004cfcde7b0eb9b722d01843d6abfaff475b1709fb2",
+        "html_sha256": "51f4ef256dd6a7c5290560b13e33e0484a0d2687417f0766955be2d43f632b73",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "d08e375152795123520e3004cfcde7b0eb9b722d01843d6abfaff475b1709fb2",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "fa/studies/business-ai-adoption/index.html": {
-        "html_sha256": "44ecdfc46ad6d9259fdb7407a3492fce8949c0cb272fec53a1e5e9a15e731088",
+        "html_sha256": "056639d47625ce3671a7da278f62c737c06202d96011848a0b79f0d5d80c78c6",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "44ecdfc46ad6d9259fdb7407a3492fce8949c0cb272fec53a1e5e9a15e731088",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "fa/studies/ai-document-conflicts/index.html": {
-        "html_sha256": "5eefe6d68e26cf07c7312bb07a98a0fd245d3c2c82c662537ab1c515af1dab63",
+        "html_sha256": "db711f7c882444215cd7a9424c576b8176f17b48e0b828e5bad26c70d33fd5a1",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "5eefe6d68e26cf07c7312bb07a98a0fd245d3c2c82c662537ab1c515af1dab63",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "studies/ai-document-conflicts/index.html": {
-        "html_sha256": "8d5dd357c0b1cc12248771d97f8e13cc93b2f054e6ea9a5b8ead24c10bc79ae1",
+        "html_sha256": "4ac281c7f8ebe1633d48c9c88e6c9d219d611ed71a079f277cb91c90bea7c874",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "8d5dd357c0b1cc12248771d97f8e13cc93b2f054e6ea9a5b8ead24c10bc79ae1",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "studies/ai-citation-stability/index.html": {
-        "html_sha256": "19e050d347025111fd251f1d5b221fbfdb7d4511c81f9582f59c06dc4d880487",
+        "html_sha256": "0631ba6ea0fd8b11b19cb824e659712d41dba7eae874c1601d5f5e2250716c35",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "19e050d347025111fd251f1d5b221fbfdb7d4511c81f9582f59c06dc4d880487",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "fa/studies/ai-citation-stability/index.html": {
-        "html_sha256": "550d30e21a3eaf85e1c9e58b2ce4aa70d7b92da67ec8aaacf2771c9932cbcf07",
+        "html_sha256": "d106e1a2c626abfcbad9e34273d235865e5cd71c490ef68fc645817c83af2b81",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "550d30e21a3eaf85e1c9e58b2ce4aa70d7b92da67ec8aaacf2771c9932cbcf07",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "ar/studies/ai-citation-stability/index.html": {
-        "html_sha256": "8fbdad9fe3f7eae5567b6a7afe729479fff0ac9cb2e3051618fe26fa16b29d6a",
+        "html_sha256": "2c61a3d2f19f4c8e16d221fad951fc8c9340b2af0c1599776921b3b5b80d1f44",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "8fbdad9fe3f7eae5567b6a7afe729479fff0ac9cb2e3051618fe26fa16b29d6a",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "studies/business-ai/index.html": {
-        "html_sha256": "60dbbd199f354df970d33d6186b818b0ac45f93bd8dc25467e84880eddd594b1",
+        "html_sha256": "aeeb24d47282504118ebfb03a092acdaa82513de70a70fa3926895d7a32846d9",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "60dbbd199f354df970d33d6186b818b0ac45f93bd8dc25467e84880eddd594b1",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "fa/studies/business-ai/index.html": {
-        "html_sha256": "dbea67ad3d45e5676a17c0624c6e212eda738630181ad106747230d512b75c21",
+        "html_sha256": "3f6bedd20a0b391c8d94aabe7dffc9e86709e0305a4b7261cd86fe8f067f7618",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "dbea67ad3d45e5676a17c0624c6e212eda738630181ad106747230d512b75c21",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "studies/ai-instruction-test/index.html": {
-        "html_sha256": "0dde650c9bbcf3cb5fcd3f758dae75b54171f95cf6e01e9ab02c10f84307c6cd",
+        "html_sha256": "f83f801bcdedb11adeca27f8e7a20fa365569922230949881c1ab31c7efeb253",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "0dde650c9bbcf3cb5fcd3f758dae75b54171f95cf6e01e9ab02c10f84307c6cd",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "fa/studies/ai-instruction-test/index.html": {
-        "html_sha256": "2627fbb924cfc064740deb1d9b845d0369f976b1245b84b93ca0035e2f578126",
+        "html_sha256": "947f2fc8b7fcd2d7c641d6bbfd25d00726e5377035d0014f0756de61e83ea735",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "2627fbb924cfc064740deb1d9b845d0369f976b1245b84b93ca0035e2f578126",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "ar/studies/ai-instruction-test/index.html": {
-        "html_sha256": "d7f265f84388e191fcb8c90394ea5eb0a4f97fb00e41896163ab3df7e0fdfb29",
+        "html_sha256": "274b8afe07f6b5d0df3170d3383c4e5aff3ff310d6217e25b440a037af3e0a61",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "d7f265f84388e191fcb8c90394ea5eb0a4f97fb00e41896163ab3df7e0fdfb29",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "studies/ai-summary-missing-clauses/index.html": {
-        "html_sha256": "de62ef9a2eb5973d738082b51dc0a766d53b2ddf3a0a7865cd9433322bf8d73f",
+        "html_sha256": "5b3998b15f4bc7f2441c44e3b9c14f60ec4a02e088f78c2218713d2fc6bb18ef",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "de62ef9a2eb5973d738082b51dc0a766d53b2ddf3a0a7865cd9433322bf8d73f",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "fa/studies/ai-summary-missing-clauses/index.html": {
-        "html_sha256": "a91233357d071cd9f2e0dd3400359c0cdf33d384a273196668a5fa2845897898",
+        "html_sha256": "b92e06bd0fdab5de4bab3b66fd0e3ccd9bcf9f553d75c5da36163d109cc02231",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "a91233357d071cd9f2e0dd3400359c0cdf33d384a273196668a5fa2845897898",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "ar/studies/business-ai/index.html": {
-        "html_sha256": "9639275d6e652dea9f16d018d244e0c60eebd8f76c0bdf9fd107268d72bde834",
+        "html_sha256": "d626e648c0d64764921736009fda7950f0ec23eba601942e7e53b60460cd8b2a",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "9639275d6e652dea9f16d018d244e0c60eebd8f76c0bdf9fd107268d72bde834",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "studies/ai-booking-confirmations/index.html": {
-        "html_sha256": "8f21a238a3444e7e8c8d9f819ed3540c79719fcda95143c43279a0991cae7ca1",
+        "html_sha256": "0110ce3ac64d07888ff11fbe97b276dfedc623e2b6492c04b3d4677cc4a0e698",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "8f21a238a3444e7e8c8d9f819ed3540c79719fcda95143c43279a0991cae7ca1",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "fa/studies/ai-booking-confirmations/index.html": {
-        "html_sha256": "caa24d49aa3352bd6ac74f3eb3173a65d97de1d6383cd2d1c36f12ec353c9fc6",
+        "html_sha256": "aaf08bbdbb9ee13ae30a84ea42e251438dbddd8e6b4315807e1c0cac15b0cf58",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "caa24d49aa3352bd6ac74f3eb3173a65d97de1d6383cd2d1c36f12ec353c9fc6",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "ar/studies/ai-booking-confirmations/index.html": {
-        "html_sha256": "6961b117c3f70c3e5704b759c2e70c6fc54c7792d509f77e4eef829596ff425b",
+        "html_sha256": "38d52c294f5931a6de1273f63fb665a3dab94834a640385b928809900800b4b7",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "6961b117c3f70c3e5704b759c2e70c6fc54c7792d509f77e4eef829596ff425b",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       }
     }
   },
@@ -928,14 +1080,16 @@
     "code_sha256": "12a1ea271c36c1cd6efab610394a7d9bce8430da7d83ce14a744303669d45971",
     "samples": {
       "studies/rent-own-2026/embed.html": {
-        "html_sha256": "2da38154fa3cac420615e339b979cb4a45ecd991cc76ed5dc65f7084072ea4ad",
+        "html_sha256": "82dc29af7fbf91a88257fad776fc155e6d51147091d5f1e025961738bd1808b9",
         "longest_task_ms": [
           51,
           56,
           0,
           0,
           56
-        ]
+        ],
+        "measured_html_sha256": "2da38154fa3cac420615e339b979cb4a45ecd991cc76ed5dc65f7084072ea4ad",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       }
     }
   },
@@ -945,34 +1099,40 @@
     "code_sha256": "d523f6555ddf9e9eaa807169476fcb9523b1d5ebcdf6d22c95fb9b0437b42909",
     "samples": {
       "fa/topics/tech-explained.html": {
-        "html_sha256": "acf2137dca848de750a4bb409bd5ff4b7e7d25cabedebad1a13337da643a7831",
+        "html_sha256": "aa4480ee575b79468abbf16eb7ca0dbcb44ef074feca2c8a2f7ab96db41f5564",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "acf2137dca848de750a4bb409bd5ff4b7e7d25cabedebad1a13337da643a7831",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "fa/topics/business-systems-dubai.html": {
-        "html_sha256": "69582d82a01ba5895a969070ece8b0689fbea1ff01e889e9e86383d0053ff491",
+        "html_sha256": "d0ceb3f54deb322df5095fb3a2506bc2664760d2ad603155d14c9522c47ec6cb",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "69582d82a01ba5895a969070ece8b0689fbea1ff01e889e9e86383d0053ff491",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "topics/business-systems-dubai.html": {
-        "html_sha256": "68133a61debb33da0c9874cf72492b223205afd690255a027967e83daec343d6",
+        "html_sha256": "ddef6297e88cedf9d15cb5762ed3d3d4012d4cca00bf6a96af4676a7d6508f8e",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "68133a61debb33da0c9874cf72492b223205afd690255a027967e83daec343d6",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       }
     }
   },
@@ -982,14 +1142,16 @@
     "code_sha256": "6966d58daeee3de4747b0b03a4cf500732b4b23b06e92804909cf7cb8b25bfeb",
     "samples": {
       "fa/watch/weekly-encryption-explained.html": {
-        "html_sha256": "ffefdf5054a4fe854e2fde1632a33cc8096d33da05727c51c64860516967d52c",
+        "html_sha256": "910136d7cb7f549181a148049a32a12f3e8707dbb83a100ddd82b4ab2b545f70",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "ffefdf5054a4fe854e2fde1632a33cc8096d33da05727c51c64860516967d52c",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       }
     }
   },
@@ -999,14 +1161,16 @@
     "code_sha256": "3e539b0c12c0b65f8dee2c95438552be6bf65206fa46f6012826a0d1a56cc154",
     "samples": {
       "fa/work/index.html": {
-        "html_sha256": "903d90fc806160c159a46cb8641b3c216e4cb0d5ecd0cb0a2ca2ce6598925dc6",
+        "html_sha256": "a3d565bd1e70a2d35f24d36a025cae085fbadd01b4e2495fb120c8d4136537cb",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "903d90fc806160c159a46cb8641b3c216e4cb0d5ecd0cb0a2ca2ce6598925dc6",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       }
     }
   },
@@ -1016,24 +1180,28 @@
     "code_sha256": "b71a1ffddc7045a9db4dbd47b524c72d88d8fe31bf19f90dab9f1e3d2cec0990",
     "samples": {
       "fa/writing/index.html": {
-        "html_sha256": "ed31ff3caa5b254cf31e228d2400b52d08d671ea200a8d594986449ab5997bcd",
+        "html_sha256": "59bfb341b42f121d1e53839a32904d5cd81305df1b530817ee793b6ab5445bb0",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "ed31ff3caa5b254cf31e228d2400b52d08d671ea200a8d594986449ab5997bcd",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "writing/index.html": {
-        "html_sha256": "56789b3ffe5f8dcddfde75de2f1a7d64605d3b7410c9d7e4a1d0ab8eaf0eb290",
+        "html_sha256": "70c909e6a07a2159379c6aa6f437153f6797cf17b12f12ba57c126adcea68c54",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ]
+        ],
+        "measured_html_sha256": "56789b3ffe5f8dcddfde75de2f1a7d64605d3b7410c9d7e4a1d0ab8eaf0eb290",
+        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       }
     }
   }

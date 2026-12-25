@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/fa/writing/ai-data-center-site-readiness.html"
 language: "fa"
 title: "آمادگی محل مرکز داده هوش مصنوعی | احمدرضا صمدی"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/fa/writing/ai-data-center-site-readiness.html#article", "datePublished": "2026-10-13T18:12:26+03:30", "dateModified": "2026-12-15T02:44:12+03:30"}, {"entity": "https://a-samadi.com/fa/writing/ai-data-center-site-readiness.html", "dateModified": "2026-12-15T02:44:12+03:30"}]
 ---
 

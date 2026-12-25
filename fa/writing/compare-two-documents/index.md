@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/fa/writing/compare-two-documents/"
 language: "fa"
 title: "مقایسه دو فایل با هوش مصنوعی و چت جی پی تی"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 ---
 
 از کدام رقم باید استفاده کنم؟
@@ -11,7 +11,7 @@ person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alt
 
 برای مقایسه دو فایل با هوش مصنوعی، هر دو را در یک گفت‌وگو بفرستید و بگویید از نتیجه چه استفاده‌ای می‌کنید. از دستیار بخواهید رقم یا عبارت هر فایل را با نشانی آن بیاورد و اگر اختلافی روی تصمیم اثر دارد، تا روشن شدن موضوع تصمیم نگیرد.
 
-[احمدرضا صمدی](https://a-samadi.com/fa/about.html)، هم‌بنیان‌گذار و مدیر فنی اپرایوا و هم‌بنیان‌گذار و مدیرعامل گروه رویال ابراج. این دو شرکت در کار نقشی نداشتند. ۱۷ دسامبر ۲۰۲۶ · با کمک هوش مصنوعی و بدون بررسی انسانی.
+[احمدرضا صمدی](https://a-samadi.com/fa/about.html)، هم‌بنیان‌گذار و مدیر ارشد فناوری اپرایوا و هم‌بنیان‌گذار و مدیرعامل گروه رویال ابراج. این دو شرکت در کار نقشی نداشتند. ۱۷ دسامبر ۲۰۲۶ · با کمک هوش مصنوعی و بدون بررسی انسانی.
 
 فرض کنید در یک پیام برایتان پیش‌فاکتور فرستاده‌اند و رسید تحویل هم به‌صورت عکس در گروه انبار است. قرار است امروز مبلغ پرداختی را به حسابداری اعلام کنید. اگر فقط بنویسید «این دو فایل را مقایسه کن»، ممکن است فهرست بلندی از تغییرات سربرگ و نشانی بگیرید و هنوز ندانید کدام مبلغ قابل پرداخت است.
 

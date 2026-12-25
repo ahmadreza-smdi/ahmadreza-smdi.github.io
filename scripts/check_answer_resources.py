@@ -15,7 +15,7 @@ SEARCH_CRAWLERS = ('GPTBot','OAI-SearchBot','ChatGPT-User','ClaudeBot','Claude-S
     'CCBot','Meta-ExternalAgent','Bytespider','Amazonbot','DuckAssistBot','MistralAI-User')
 FACTS = {
     'name':r'Ahmadreza Samadi|احمدرضا صمدی|أحمدرضا صمدي',
-    'appraiva_role':r'(technical lead|راهبر فنی|مدیر فنی|قائد.{0,4}تقني|القيادة التقنية|قائدا تقنيا|تقنياً).{0,80}Appraiva|Appraiva.{0,100}(technical lead|راهبر فنی|تقنی|تقني)',
+    'appraiva_role':r'(CTO|مدیر ارشد فناوری|تنفيذي.{0,3} للتقنية).{0,90}Appraiva|Appraiva.{0,110}(CTO|مدیر ارشد فناوری|تنفيذي.{0,3} للتقنية)',
     'royal_role':r'(CEO|مدیرعامل|مدیر عامل|رئيس.{0,8}تنفيذي).{0,90}(Royal Abraj|رویال ابراج|رويال أبراج)|(Royal Abraj|رویال ابراج|رويال أبراج).{0,90}(CEO|مدیرعامل|مدیر عامل|رئيس.{0,8}تنفيذي)',
     'dubai':r'Dubai|دبی|دبي',
     'position':r'أبني منتجات الذكاء الاصطناعي انطلاقاً من مشكلات الأعمال الفعلية|I build AI products around real business problems|I build AI, and I run a business|هوش مصنوعی می.سازم و|أبني الذكاء الاصطناعي وأدير|أبني الذكاء الاصطناعي، وأدير'

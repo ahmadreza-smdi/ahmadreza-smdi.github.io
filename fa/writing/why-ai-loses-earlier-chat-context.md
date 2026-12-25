@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/fa/writing/why-ai-loses-earlier-chat-context.html"
 language: "fa"
 title: "چرا هوش مصنوعی در گفت‌وگوی طولانی پیام قبلی را گم می‌کند؟"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/fa/writing/why-ai-loses-earlier-chat-context.html#article", "datePublished": "2026-10-10T12:00:13+03:30", "dateModified": "2026-12-15T02:44:12+03:30"}, {"entity": "https://a-samadi.com/fa/writing/why-ai-loses-earlier-chat-context.html", "dateModified": "2026-12-15T02:44:12+03:30"}]
 ---
 

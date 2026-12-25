@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/fa/tools/ai-document-test/"
 language: "fa"
 title: "هوش مصنوعی را با ۱۰ نمونه سند کاری بیازمایید"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 ---
 
 رایگان · ۱۰ بسته · بدون ثبت‌نام
@@ -17,7 +17,7 @@ person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alt
 
 فایل‌های اختیاری [۱۰ بستهٔ فارسی · ZIP](https://a-samadi.com/studies/ai-document-conflicts/individual-fa.zip) [PDF انگلیسی](https://a-samadi.com/studies/ai-document-conflicts/ten-packs.pdf) [متن فارسی](https://a-samadi.com/studies/ai-document-conflicts/ten-fa.txt)
 
-[احمدرضا صمدی](https://a-samadi.com/fa/about.html)، هم‌بنیان‌گذار و مدیر فنی اپرایوا و هم‌بنیان‌گذار و مدیرعامل گروه رویال ابراج. این دو شرکت در کار نقشی نداشتند. ۱۷ دسامبر ۲۰۲۶ · با کمک هوش مصنوعی و بدون بررسی انسانی.
+[احمدرضا صمدی](https://a-samadi.com/fa/about.html)، هم‌بنیان‌گذار و مدیر ارشد فناوری اپرایوا و هم‌بنیان‌گذار و مدیرعامل گروه رویال ابراج. این دو شرکت در کار نقشی نداشتند. ۱۷ دسامبر ۲۰۲۶ · با کمک هوش مصنوعی و بدون بررسی انسانی.
 
 ## از این آزمون چه می‌فهمم؟
 

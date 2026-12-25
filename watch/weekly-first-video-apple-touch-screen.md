@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/watch/weekly-first-video-apple-touch-screen.html"
 language: "en"
 title: "Apple’s Touchscreen MacBook Pro"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/watch/weekly-first-video-apple-touch-screen.html#video", "uploadDate": "2026-11-10"}, {"entity": "https://a-samadi.com/watch/weekly-first-video-apple-touch-screen.html#webpage", "dateModified": "2026-12-06T23:02:04+03:30"}]
 ---
 

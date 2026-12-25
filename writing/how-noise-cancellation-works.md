@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/writing/how-noise-cancellation-works.html"
 language: "en"
 title: "How noise cancellation works | Ahmadreza Samadi"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/writing/how-noise-cancellation-works.html#article", "datePublished": "2026-10-10T03:05:36+03:30", "dateModified": "2026-10-10T13:35:56+03:30"}, {"entity": "https://a-samadi.com/writing/how-noise-cancellation-works.html", "dateModified": "2026-12-06T23:02:04+03:30"}]
 ---
 

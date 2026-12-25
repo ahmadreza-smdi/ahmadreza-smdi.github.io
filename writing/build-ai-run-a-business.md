@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/writing/build-ai-run-a-business.html"
 language: "en"
 title: "I build AI, and I run a business that has to live with it"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/writing/build-ai-run-a-business.html#article", "datePublished": "2026-11-09T02:34:42+03:30", "dateModified": "2026-12-15T11:42:09+03:30"}, {"entity": "https://a-samadi.com/writing/build-ai-run-a-business.html", "dateModified": "2026-12-15T11:42:09+03:30"}]
 ---
 
@@ -16,7 +16,7 @@ Running a business changed how I build AI products. I’m Ahmadreza Samadi. At A
 
 ## The builder’s side: the model is the smaller part
 
-At Appraiva, a US company in Cleveland, Ohio, I’m Co-Founder & Technical Lead, working remotely from Dubai. We build AI tools that help real estate investors and developers find distressed and off-market properties through imagery analysis and enriched property data.
+At Appraiva, a US company in Cleveland, Ohio, I’m Co-Founder & CTO, working remotely from Dubai. We build AI tools that help real estate investors and developers find distressed and off-market properties through imagery analysis and enriched property data.
 
 Building taught me that the model is the smaller part of the product. An image can suggest a worn roof. Before that observation helps anyone, it has to be matched to the right property, set beside dated records and shown where a person can decide what to check next. Most of the engineering lives in those connections, not in the model.
 

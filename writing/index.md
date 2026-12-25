@@ -508,7 +508,7 @@ Estimate buyer-paid components for a completed residential purchase using dated 
 
 ## Case studies
 
-- [Appraiva: from property imagery to decision support](https://a-samadi.com/work/appraiva.html): Co-Founder & Technical Lead: AI tools that help real estate investors and developers find distressed and off-market properties through imagery analysis and enriched property data.
+- [Appraiva: from property imagery to decision support](https://a-samadi.com/work/appraiva.html): Co-Founder & CTO: AI tools that help real estate investors and developers find distressed and off-market properties through imagery analysis and enriched property data.
 
 - [Royal Abraj Group: digital strategy in Dubai](https://a-samadi.com/work/royal-abraj.html): Co-Founder & CEO: digital strategy and technology for a Dubai group covering property brokerage and documents-clearing services.
 

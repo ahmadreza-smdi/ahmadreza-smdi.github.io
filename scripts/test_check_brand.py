@@ -171,7 +171,7 @@ class BrandRules(unittest.TestCase):
         for loc, text in [
             (
                 "en",
-                "Co-Founder & CTO of Appraiva and Co-Founder & CEO of Royal Abraj Group",
+                "Co-Founder & Technical Lead at Appraiva and Co-Founder & CEO of Royal Abraj Group",
             ),
             ("fa", "مدیر فنی Appraiva و هم‌بنیان‌گذار و مدیرعامل Royal Abraj Group"),
             ("ar", "مدير Appraiva وشريك مؤسس ورئيس تنفيذي في Royal Abraj Group"),

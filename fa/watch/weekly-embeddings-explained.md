@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/fa/watch/weekly-embeddings-explained.html"
 language: "fa"
 title: "امبدینگ به زبان ساده"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/fa/watch/weekly-embeddings-explained.html#video", "uploadDate": "2026-11-24"}, {"entity": "https://a-samadi.com/fa/watch/weekly-embeddings-explained.html#webpage", "dateModified": "2026-12-15T11:42:09+03:30"}]
 ---
 

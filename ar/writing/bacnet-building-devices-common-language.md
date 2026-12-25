@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/ar/writing/bacnet-building-devices-common-language.html"
 language: "ar"
 title: "لغة مشتركة لأجهزة المباني مع BACnet | أحمدرضا صمدي"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/ar/writing/bacnet-building-devices-common-language.html#article", "datePublished": "2026-10-17T18:00:04+03:30", "dateModified": "2026-12-15T11:42:09+03:30"}, {"entity": "https://a-samadi.com/ar/writing/bacnet-building-devices-common-language.html", "dateModified": "2026-12-15T11:42:09+03:30"}]
 ---
 

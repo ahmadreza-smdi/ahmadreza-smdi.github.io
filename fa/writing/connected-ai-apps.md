@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/fa/writing/connected-ai-apps.html"
 language: "fa"
 title: "اتصال برنامه به هوش مصنوعی چه دسترسی و مجوزی می‌دهد؟"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/fa/writing/connected-ai-apps.html#article", "datePublished": "2026-09-25", "dateModified": "2026-12-15T02:39:58+03:30"}, {"entity": "https://a-samadi.com/fa/writing/connected-ai-apps.html", "dateModified": "2026-12-15T02:39:58+03:30"}]
 ---
 

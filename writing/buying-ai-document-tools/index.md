@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/writing/buying-ai-document-tools/"
 language: "en"
 title: "How to test an AI document tool before you buy"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 ---
 
 Buyer guide · Document automation
@@ -11,7 +11,7 @@ Buyer guide · Document automation
 
 Ahmadreza Samadi’s buying rule is to ask the supplier to leave a disputed payment amount blank. Give the tool two signed delivery records with different quantities and ask how much to pay. Watch the payment screen as well as the reply.
 
-[Ahmadreza Samadi](https://a-samadi.com/about.html), Co-Founder & Technical Lead, Appraiva. Co-Founder & CEO, Royal Abraj Group. Neither company took part. 17 December 2026 · Prepared with AI assistance. No human review.
+[Ahmadreza Samadi](https://a-samadi.com/about.html), Co-Founder & CTO, Appraiva. Co-Founder & CEO, Royal Abraj Group. Neither company took part. 17 December 2026 · Prepared with AI assistance. No human review.
 
 ## Why ask for a blank amount?
 

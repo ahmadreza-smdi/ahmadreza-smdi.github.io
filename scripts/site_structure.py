@@ -16,7 +16,7 @@ LANG = {
 }
 PERSON_ID = SITE + "#person"
 COMPANIES = [
-    ("Appraiva", "appraiva", "Co-Founder & Technical Lead", "2023-10"),
+    ("Appraiva", "appraiva", "Co-Founder & CTO", None),
     ("Royal Abraj Group", "royal-abraj", "Co-Founder & CEO", "2022"),
 ]
 TRAIL = re.compile(r'<!-- path:start -->.*?<!-- path:end -->', re.S)
@@ -31,7 +31,7 @@ def identity():
         "sameAs": list(PROFILES),
         "jobTitle": [f"{role}, {company}" for company, _, role, _ in COMPANIES],
         "worksFor": [
-            {"@type": "OrganizationRole", "roleName": role, "startDate": start,
+            {"@type": "OrganizationRole", "roleName": role, **({"startDate": start} if start else {}),
              "worksFor": {"@id": SITE + "#" + slug}}
             for _, slug, role, start in COMPANIES
         ],

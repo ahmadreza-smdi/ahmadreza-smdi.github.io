@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/watch/cookie-consent.html"
 language: "en"
 title: "Watch: What Accept cookies means | Ahmadreza Samadi"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/watch/cookie-consent.html#video", "uploadDate": "2026-10-05T19:35:43+03:30"}, {"entity": "https://a-samadi.com/watch/cookie-consent.html#webpage", "dateModified": "2026-10-19T10:47:16+03:30"}]
 ---
 

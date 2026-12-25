@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/watch/ai-confidence.html"
 language: "en"
 title: "Watch: Why AI sounds sure when wrong | Ahmadreza Samadi"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/watch/ai-confidence.html#video", "uploadDate": "2026-10-05T18:47:15+03:30"}, {"entity": "https://a-samadi.com/watch/ai-confidence.html#webpage", "dateModified": "2026-12-21T19:12:05+03:30"}]
 ---
 

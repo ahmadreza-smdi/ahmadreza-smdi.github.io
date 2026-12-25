@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/fa/studies/ai-summary-missing-clauses/"
 language: "fa"
 title: "چرا یک بند مهم از خلاصهٔ هوش مصنوعی جا می‌افتد؟"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/fa/studies/ai-summary-missing-clauses/#page", "dateModified": "2026-12-18T07:44:49+03:30"}]
 ---
 

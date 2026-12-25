@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/fa/tools/ai-agent-cost-calculator/"
 language: "fa"
 title: "ماشین حساب هزینه ایجنت هوش مصنوعی برای هر نتیجه"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 ---
 
 یک نوع کار در یک بازهٔ مشخص
@@ -11,7 +11,7 @@ person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alt
 
 برای محاسبهٔ هزینه ایجنت هوش مصنوعی، خرج همهٔ تلاش‌ها را با هزینهٔ وقت کسی که خروجی‌ها را بررسی می‌کند جمع کنید. حاصل را بر تعداد کارهایی تقسیم کنید که با معیار خودتان پذیرفته‌اید، حتی اگر مجبور شده‌اید برای بعضی از آن‌ها چند بار از اول شروع کنید.
 
-[احمدرضا صمدی](https://a-samadi.com/fa/about.html)، هم‌بنیان‌گذار و مدیر فنی اپرایوا و هم‌بنیان‌گذار و مدیرعامل گروه رویال ابراج. این دو شرکت در کار نقشی نداشتند. ۱۷ دسامبر ۲۰۲۶ · با کمک هوش مصنوعی و بدون بررسی انسانی.
+[احمدرضا صمدی](https://a-samadi.com/fa/about.html)، هم‌بنیان‌گذار و مدیر ارشد فناوری اپرایوا و هم‌بنیان‌گذار و مدیرعامل گروه رویال ابراج. این دو شرکت در کار نقشی نداشتند. ۱۷ دسامبر ۲۰۲۶ · با کمک هوش مصنوعی و بدون بررسی انسانی.
 
 ## یک مثال فرضی را تغییر دهید
 

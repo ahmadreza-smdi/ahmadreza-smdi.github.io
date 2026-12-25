@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/ar/writing/ai-human-review-real-estate.html"
 language: "ar"
 title: "الذكاء الاصطناعي في قرارات العقار: متى يتوقف؟"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/ar/writing/ai-human-review-real-estate.html#article", "datePublished": "2026-10-03", "dateModified": "2026-12-18T22:41:30+03:30"}, {"entity": "https://a-samadi.com/ar/writing/ai-human-review-real-estate.html", "dateModified": "2026-12-18T22:41:30+03:30"}]
 ---
 
@@ -78,7 +78,7 @@ dates: [{"entity": "https://a-samadi.com/ar/writing/ai-human-review-real-estate.
 
 ### صلة هذا الموضوع بعملي
 
-أنا شريك مؤسس وقائد تقني في [Appraiva](https://a-samadi.com/ar/work/appraiva.html)، وهي شركة أمريكية في كليفلاند، أوهايو، وأعمل عن بُعد من دبي. تبني Appraiva أدوات ذكاء اصطناعي تساعد المستثمرين والمطورين العقاريين على العثور على العقارات المتعثرة وغير المطروحة في السوق من خلال تحليل الصور والبيانات العقارية المُثرَاة.
+أنا شريك مؤسس ورئيس تنفيذي للتقنية في [Appraiva](https://a-samadi.com/ar/work/appraiva.html)، وهي شركة أمريكية في كليفلاند، أوهايو، وأعمل عن بُعد من دبي. تبني Appraiva أدوات ذكاء اصطناعي تساعد المستثمرين والمطورين العقاريين على العثور على العقارات المتعثرة وغير المطروحة في السوق من خلال تحليل الصور والبيانات العقارية المُثرَاة.
 
 ## هل يثبت انتشار استخدام الذكاء الاصطناعي دقته؟
 

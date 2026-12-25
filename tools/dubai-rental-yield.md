@@ -65,4 +65,4 @@ A scenario link includes every numeric input in its fragment. Create it only whe
 
 Scenario link — select and copy
 
-By [Ahmadreza Samadi](https://a-samadi.com/about.html), Dubai-based technology entrepreneur, Co-Founder & Technical Lead of Appraiva and Co-Founder & CEO of Royal Abraj Group. [All tools](https://a-samadi.com/writing/) · [Writing](https://a-samadi.com/writing/)
+By [Ahmadreza Samadi](https://a-samadi.com/about.html), Dubai-based technology entrepreneur, Co-Founder & CTO at Appraiva and Co-Founder & CEO of Royal Abraj Group. [All tools](https://a-samadi.com/writing/) · [Writing](https://a-samadi.com/writing/)

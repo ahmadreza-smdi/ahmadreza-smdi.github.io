@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/fa/writing/ai-home-value-estimates.html"
 language: "fa"
 title: "چطور برآورد هوش مصنوعی از قیمت خانه را با معاملات بسنجیم؟"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/fa/writing/ai-home-value-estimates.html#article", "datePublished": "2026-10-03", "dateModified": "2026-12-21T11:24:11+03:30"}, {"entity": "https://a-samadi.com/fa/writing/ai-home-value-estimates.html", "dateModified": "2026-12-21T11:24:11+03:30"}]
 ---
 
@@ -58,7 +58,7 @@ dates: [{"entity": "https://a-samadi.com/fa/writing/ai-home-value-estimates.html
 
 ### ارتباط این موضوع با کار من
 
-من هم‌بنیان‌گذار و راهبر فنی [Appraiva](https://a-samadi.com/fa/work/appraiva.html) هستم؛ شرکتی آمریکایی در کلیولند، اوهایو. از دبی به‌صورت دورکار فعالیت می‌کنم. Appraiva ابزارهای هوش مصنوعی می‌سازد که با تحلیل تصاویر و داده‌های غنی‌شدهٔ املاک به سرمایه‌گذاران و توسعه‌دهندگان املاک کمک می‌کنند املاک مسئله‌دار و خارج از بازار را پیدا کنند.
+من هم‌بنیان‌گذار و مدیر ارشد فناوری [Appraiva](https://a-samadi.com/fa/work/appraiva.html) هستم؛ شرکتی آمریکایی در کلیولند، اوهایو. از دبی به‌صورت دورکار فعالیت می‌کنم. Appraiva ابزارهای هوش مصنوعی می‌سازد که با تحلیل تصاویر و داده‌های غنی‌شدهٔ املاک به سرمایه‌گذاران و توسعه‌دهندگان املاک کمک می‌کنند املاک مسئله‌دار و خارج از بازار را پیدا کنند.
 
 ### سه پرسش پیش از اعتماد به برآورد
 

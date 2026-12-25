@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/writing/ai-rental-yield-cash-flow.html"
 language: "en"
 title: "Why can 8% rental yield still leave a cash shortfall?"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/writing/ai-rental-yield-cash-flow.html#article", "datePublished": "2026-10-09", "dateModified": "2026-12-15T11:42:09+03:30"}, {"entity": "https://a-samadi.com/writing/ai-rental-yield-cash-flow.html", "dateModified": "2026-12-15T11:42:09+03:30"}, {"entity": "https://a-samadi.com/writing/ai-rental-yield-cash-flow.html#video", "uploadDate": "2026-10-09T03:57:44+03:30"}]
 ---
 
@@ -78,7 +78,7 @@ Principal repayments reduce the debt and can build equity. They are cash outflow
 
 ### How does this connect to my work?
 
-I am Co-Founder & Technical Lead of [Appraiva](https://a-samadi.com/work/appraiva.html), a US company in Cleveland, Ohio, and work remotely from Dubai. Appraiva builds AI tools that help real estate investors and developers find distressed and off-market properties through imagery analysis and enriched property data. The rental calculation here is a fictional teaching example, not a reported result from Appraiva or another provider.
+I am Co-Founder & CTO of [Appraiva](https://a-samadi.com/work/appraiva.html), a US company in Cleveland, Ohio, and work remotely from Dubai. Appraiva builds AI tools that help real estate investors and developers find distressed and off-market properties through imagery analysis and enriched property data. The rental calculation here is a fictional teaching example, not a reported result from Appraiva or another provider.
 
 ## What to ask the AI
 

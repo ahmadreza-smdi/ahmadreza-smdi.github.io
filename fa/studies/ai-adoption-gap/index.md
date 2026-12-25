@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/fa/studies/ai-adoption-gap/"
 language: "fa"
 title: "آیا شکاف استفاده از هوش مصنوعی در اروپا کمتر شد؟"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/fa/studies/ai-adoption-gap/#page", "dateModified": "2026-12-21T19:12:05+03:30"}]
 ---
 

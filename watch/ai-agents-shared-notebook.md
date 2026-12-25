@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/watch/ai-agents-shared-notebook.html"
 language: "en"
 title: "When can AI agents reuse a repair note? | Ahmadreza Samadi"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/assets/writing/ai-agents-shared-notebook/film.mp4#video", "uploadDate": "2026-10-19T10:00:13+03:30"}, {"entity": "https://a-samadi.com/watch/ai-agents-shared-notebook.html#webpage", "dateModified": "2026-12-21T18:47:50+03:30"}]
 ---
 

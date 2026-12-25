@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/writing/property-data-enrichment.html"
 language: "en"
 title: "How does property data enrichment connect the right records?"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/writing/property-data-enrichment.html#article", "datePublished": "2026-10-10T20:30:06+03:30", "dateModified": "2026-12-21T17:34:04+03:30"}, {"entity": "https://a-samadi.com/writing/property-data-enrichment.html", "dateModified": "2026-12-21T17:34:04+03:30"}]
 ---
 
@@ -116,7 +116,7 @@ Why change the order too? A rule chosen to fit the answers read just one number 
 
 ### How does this connect to my work?
 
-Co-Founder & Technical Lead, [Appraiva](https://a-samadi.com/work/appraiva.html). Appraiva is a US company in Cleveland, Ohio; he works remotely from Dubai. It builds AI tools that help real estate investors and developers find distressed and off-market properties through imagery analysis and enriched property data.
+Co-Founder & CTO, [Appraiva](https://a-samadi.com/work/appraiva.html). Appraiva is a US company in Cleveland, Ohio; he works remotely from Dubai. It builds AI tools that help real estate investors and developers find distressed and off-market properties through imagery analysis and enriched property data.
 
 The fictional records and proposed review steps above illustrate questions around those connections. They do not report a performed company test, a customer outcome or a particular Appraiva feature.
 

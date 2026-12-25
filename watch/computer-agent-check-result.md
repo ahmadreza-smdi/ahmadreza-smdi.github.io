@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/watch/computer-agent-check-result.html"
 language: "en"
 title: "Did the AI create the shipping label? | Ahmadreza Samadi"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/assets/writing/computer-agent-check-result/film.mp4#video", "uploadDate": "2026-10-24T21:00:08+03:30"}, {"entity": "https://a-samadi.com/watch/computer-agent-check-result.html#webpage", "dateModified": "2026-12-21T18:47:50+03:30"}]
 ---
 

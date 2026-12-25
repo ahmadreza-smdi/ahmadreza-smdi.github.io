@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/ar/writing/build-ai-run-a-business.html"
 language: "ar"
 title: "لماذا أبني الذكاء الاصطناعي وأدير شركة في دبي | أحمدرضا صمدي"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/ar/writing/build-ai-run-a-business.html#article", "datePublished": "2026-11-09T02:34:42+03:30", "dateModified": "2026-12-15T11:42:09+03:30"}, {"entity": "https://a-samadi.com/ar/writing/build-ai-run-a-business.html", "dateModified": "2026-12-15T11:42:09+03:30"}]
 ---
 
@@ -16,7 +16,7 @@ dates: [{"entity": "https://a-samadi.com/ar/writing/build-ai-run-a-business.html
 
 ## من جهة البنّاء: النموذج هو الجزء الأصغر
 
-في Appraiva، وهي شركة أمريكية مقرّها كليفلاند، أوهايو، أعمل شريكًا مؤسسًا وقائدًا تقنيًا عن بُعد من دبي. نبني أدوات ذكاء اصطناعي تساعد المستثمرين والمطوّرين العقاريين على الوصول إلى العقارات المتعثّرة وتلك غير المعروضة في السوق، من خلال تحليل الصور وبيانات عقارية مُثرَاة.
+في Appraiva، وهي شركة أمريكية مقرّها كليفلاند، أوهايو، أعمل شريكًا مؤسسًا ورئيسًا تنفيذيًا للتقنية عن بُعد من دبي. نبني أدوات ذكاء اصطناعي تساعد المستثمرين والمطوّرين العقاريين على الوصول إلى العقارات المتعثّرة وتلك غير المعروضة في السوق، من خلال تحليل الصور وبيانات عقارية مُثرَاة.
 
 علّمني البناء أن النموذج هو الجزء الأصغر من المنتج. قد توحي صورةٌ بأن سقفًا ما متهالك، لكن قبل أن تفيد هذه الملاحظة أحدًا، يجب أن تُربط بالعقار الصحيح، وتوضع إلى جانب سجلات مؤرّخة، وتُعرض في مكان يستطيع فيه شخصٌ أن يقرّر ما الذي يتحقّق منه بعد ذلك. معظم العمل الهندسي يكمن في هذه الروابط، لا في النموذج.
 

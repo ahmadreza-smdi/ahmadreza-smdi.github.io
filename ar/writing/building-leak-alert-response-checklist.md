@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/ar/writing/building-leak-alert-response-checklist.html"
 language: "ar"
 title: "تنبيه تسرب المبنى ومسؤول الاستجابة | أحمدرضا صمدي"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/ar/writing/building-leak-alert-response-checklist.html#article", "datePublished": "2026-10-16T23:41:11+03:30", "dateModified": "2026-12-15T11:42:09+03:30"}, {"entity": "https://a-samadi.com/ar/writing/building-leak-alert-response-checklist.html", "dateModified": "2026-12-15T11:42:09+03:30"}]
 ---
 

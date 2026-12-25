@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/fa/speaking.html"
 language: "fa"
 title: "موضوع‌های نوشتار | احمدرضا صمدی"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/fa/speaking.html#page", "dateModified": "2026-12-15T12:11:07+03:30"}]
 ---
 
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/fa/speaking.html#page", "dateModified":
 
 محصولات هوش مصنوعی را حول مسائل واقعی کسب‌وکار می‌سازم.
 
-هم‌بنیان‌گذار و راهبر فنی Appraiva؛ هم‌بنیان‌گذار و مدیرعامل Royal Abraj Group.
+هم‌بنیان‌گذار و مدیر ارشد فناوری Appraiva؛ هم‌بنیان‌گذار و مدیرعامل Royal Abraj Group.
 
 احمدرضا صمدی دربارهٔ تصمیم‌هایی می‌نویسد که هوش مصنوعی می‌تواند به آن‌ها کمک کند. از تعریف مسئله شروع کنید و سپس مثال‌های داده‌های ملک و سامانه‌های کسب‌وکار در دبی را بخوانید. در هر بخش، پیوند نوشته‌های منتشرشده دربارهٔ همان موضوع را پیدا می‌کنید.
 

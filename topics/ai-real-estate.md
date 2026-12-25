@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/topics/ai-real-estate.html"
 language: "en"
 title: "AI in real estate, property checks and rental yield"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/topics/ai-real-estate.html#page", "dateModified": "2026-12-15T11:47:48+03:30"}]
 ---
 
@@ -16,7 +16,7 @@ By [Ahmadreza Samadi](https://a-samadi.com/about.html)
 
 ## From an image to a research workflow
 
-Co-Founder & Technical Lead, Appraiva. Appraiva is a US company in Cleveland, Ohio; he works remotely from Dubai. It builds AI tools that help real estate investors and developers find distressed and off-market properties through imagery analysis and enriched property data.
+Co-Founder & CTO, Appraiva. Appraiva is a US company in Cleveland, Ohio; he works remotely from Dubai. It builds AI tools that help real estate investors and developers find distressed and off-market properties through imagery analysis and enriched property data.
 
 The case study explains those connections. The readings below then examine five checks around a property decision: matching an image to property identity and dated sources, the data behind an estimate, human review, the cost of useful AI work, and the difference between rental yield and cash flow.
 

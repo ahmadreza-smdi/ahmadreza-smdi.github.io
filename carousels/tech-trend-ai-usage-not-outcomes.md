@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/carousels/tech-trend-ai-usage-not-outcomes.html"
 language: "en"
 title: "AI usage and useful business outcomes | Ahmadreza Samadi"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/carousels/tech-trend-ai-usage-not-outcomes.html#gallery", "datePublished": "2026-10-29T13:44:13+03:30", "dateModified": "2026-12-06T23:02:04+03:30"}]
 ---
 

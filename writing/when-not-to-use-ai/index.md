@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/writing/when-not-to-use-ai/"
 language: "en"
 title: "When not to use AI at work"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 ---
 
 What should wait?
@@ -11,7 +11,7 @@ What should wait?
 
 Do not let AI make a workplace decision when a mistake could hurt someone, expose private information or commit the business before anyone can check the evidence. If a reviewer cannot verify the answer in time, keep the decision with the person responsible or leave it pending.
 
-[Ahmadreza Samadi](https://a-samadi.com/about.html), Co-Founder & Technical Lead, Appraiva. Co-Founder & CEO, Royal Abraj Group. Neither company took part. 17 December 2026 · Prepared with AI assistance. No human review.
+[Ahmadreza Samadi](https://a-samadi.com/about.html), Co-Founder & CTO, Appraiva. Co-Founder & CEO, Royal Abraj Group. Neither company took part. 17 December 2026 · Prepared with AI assistance. No human review.
 
 The same assistant can be useful five minutes earlier in the process. It can put two invoices side by side, list line items and point to a discrepancy. It cannot establish which supplier actually delivered a missing box. The next step depends on what can be proved and what the software is allowed to change.
 

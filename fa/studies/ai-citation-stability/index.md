@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/fa/studies/ai-citation-stability/"
 language: "fa"
 title: "آیا هوش مصنوعی همان لینک‌ها را تکرار می‌کند؟ | احمدرضا صمدی"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/fa/studies/ai-citation-stability/#page", "dateModified": "2026-12-21T15:33:07+03:30"}]
 ---
 

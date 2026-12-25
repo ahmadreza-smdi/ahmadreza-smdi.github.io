@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/ar/"
 language: "ar"
 title: "أحمدرضا صمدي | السيرة المهنية لرائد أعمال تقني في دبي"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/ar/#profile", "dateModified": "2026-11-13T16:25:17+03:30"}, {"entity": "CreativeWork", "datePublished": "2024-01-12"}]
 ---
 
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/ar/#profile", "dateModified": "2026-11-
 
 أبني منتجات الذكاء الاصطناعي انطلاقاً من مشكلات الأعمال الفعلية.
 
-شريك مؤسس وقائد تقني في Appraiva. وشريك مؤسس ورئيس تنفيذي في Royal Abraj Group.
+شريك مؤسس ورئيس تنفيذي للتقنية في Appraiva. وشريك مؤسس ورئيس تنفيذي في Royal Abraj Group.
 
 اطّلع على [سيرتي](https://a-samadi.com/ar/about.html)، [الموارد الإعلامية](https://a-samadi.com/ar/press.html) و [أعمال مختارة](https://a-samadi.com/ar/work/).
 
@@ -28,7 +28,7 @@ dates: [{"entity": "https://a-samadi.com/ar/#profile", "dateModified": "2026-11-
 
 [استكشف أعمالي](https://a-samadi.com/ar/#work)
 
-[الولايات المتحدة · عن بُعد Appraiva شريك مؤسس وقائد تقني](https://a-samadi.com/ar/work/appraiva.html) [دبي، الإمارات مجموعة رويال أبراج شريك مؤسس ورئيس تنفيذي](https://a-samadi.com/ar/work/royal-abraj.html) [مجال تركيزي ابدأ بالقرار. التقنية × الذكاء الاصطناعي × الأعمال](https://a-samadi.com/ar/#skills)
+[الولايات المتحدة · عن بُعد Appraiva شريك مؤسس ورئيس تنفيذي للتقنية](https://a-samadi.com/ar/work/appraiva.html) [دبي، الإمارات مجموعة رويال أبراج شريك مؤسس ورئيس تنفيذي](https://a-samadi.com/ar/work/royal-abraj.html) [مجال تركيزي ابدأ بالقرار. التقنية × الذكاء الاصطناعي × الأعمال](https://a-samadi.com/ar/#skills)
 
 ## التقنية × الذكاء الاصطناعي × الأعمال
 
@@ -144,11 +144,11 @@ dates: [{"entity": "https://a-samadi.com/ar/#profile", "dateModified": "2026-11-
 
 أدواري الحالية
 
-### شريك مؤسس وقائد تقني
+### شريك مؤسس ورئيس تنفيذي للتقنية
 
 Appraiva · كليفلاند، أوهايو، الولايات المتحدة · عن بُعد من دبي
 
-شريك مؤسس وقائد تقني في Appraiva. أبرايفا شركة أمريكية في كليفلاند، أوهايو؛ ويعمل عن بُعد من دبي. تبني الشركة أدوات ذكاء اصطناعي تساعد المستثمرين والمطورين العقاريين على العثور على عقارات متعثرة أو غير معروضة في السوق، من خلال تحليل الصور وبيانات العقارات المُثرَاة.
+شريك مؤسس ورئيس تنفيذي للتقنية في Appraiva. أبرايفا شركة أمريكية في كليفلاند، أوهايو؛ ويعمل عن بُعد من دبي. تبني الشركة أدوات ذكاء اصطناعي تساعد المستثمرين والمطورين العقاريين على العثور على عقارات متعثرة أو غير معروضة في السوق، من خلال تحليل الصور وبيانات العقارات المُثرَاة.
 
 أدواري الحالية
 

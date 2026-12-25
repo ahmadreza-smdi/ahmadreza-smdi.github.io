@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/ar/writing/dubai-service-charge-same-rent.html"
 language: "ar"
 title: "رسوم خدمات العقارات في دبي | أحمدرضا صمدي"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/ar/writing/dubai-service-charge-same-rent.html#article", "datePublished": "2026-10-21T21:20:06+03:30", "dateModified": "2026-12-15T11:42:09+03:30"}, {"entity": "https://a-samadi.com/ar/writing/dubai-service-charge-same-rent.html", "dateModified": "2026-12-15T11:42:09+03:30"}, {"entity": "https://a-samadi.com/assets/writing/dubai-service-charge-same-rent/film.mp4#video", "uploadDate": "2026-10-21T21:00:39+03:30"}]
 ---
 

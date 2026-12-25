@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/fa/watch/weekly-ai-crypto-news.html"
 language: "fa"
 title: "دو آزمایشگاه هوش مصنوعی دربارهٔ رمزنگاری چه گفتند؟"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/fa/watch/weekly-ai-crypto-news.html#video", "uploadDate": "2026-12-06"}, {"entity": "https://a-samadi.com/fa/watch/weekly-ai-crypto-news.html#webpage", "dateModified": "2026-12-15T11:42:09+03:30"}]
 ---
 

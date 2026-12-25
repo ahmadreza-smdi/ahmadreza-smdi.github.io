@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/ar/writing/profitable-but-out-of-cash.html"
 language: "ar"
 title: "مربح، لكن بلا نقد: لماذا يهم توقيت الدفع؟ | أحمدرضا صمدي"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/ar/writing/profitable-but-out-of-cash.html#article", "datePublished": "2026-10-08", "dateModified": "2026-10-10T11:02:05+03:30"}, {"entity": "https://a-samadi.com/ar/writing/profitable-but-out-of-cash.html", "dateModified": "2026-11-09T21:19:35+03:30"}, {"entity": "https://a-samadi.com/ar/writing/profitable-but-out-of-cash.html#video", "uploadDate": "2026-10-08T09:44:46+03:30"}]
 ---
 

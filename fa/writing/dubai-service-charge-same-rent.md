@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/fa/writing/dubai-service-charge-same-rent.html"
 language: "fa"
 title: "هزینهٔ خدمات املاک دبی | احمدرضا صمدی"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/fa/writing/dubai-service-charge-same-rent.html#article", "datePublished": "2026-10-21T21:20:06+03:30", "dateModified": "2026-10-28T23:01:34+03:30"}, {"entity": "https://a-samadi.com/fa/writing/dubai-service-charge-same-rent.html", "dateModified": "2026-11-09T18:52:49+03:30"}, {"entity": "https://a-samadi.com/assets/writing/dubai-service-charge-same-rent/film.mp4#video", "uploadDate": "2026-10-21T21:00:39+03:30"}]
 ---
 

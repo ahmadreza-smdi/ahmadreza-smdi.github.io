@@ -34,10 +34,10 @@ PROFILES = {
     "https://www.threads.com/@ahmadreza.samadi",
 }
 ROLES = {
-    "en": (("Co-Founder & Technical Lead",), ("Co-Founder & CEO",)),
-    "fa": (("هم‌بنیان‌گذار و راهبر فنی",), ("هم‌بنیان‌گذار و مدیرعامل",)),
+    "en": (("Co-Founder & CTO",), ("Co-Founder & CEO",)),
+    "fa": (("هم‌بنیان‌گذار و مدیر ارشد فناوری",), ("هم‌بنیان‌گذار و مدیرعامل",)),
     "ar": (
-        ("شريك مؤسس وقائد تقني", "شريكا مؤسسا وقائدا تقنيا"),
+        ("شريك مؤسس ورئيس تنفيذي للتقنية", "شريكا مؤسسا ورئيسا تنفيذيا للتقنية"),
         ("شريك مؤسس ورئيس تنفيذي", "شريكا مؤسسا ورئيسا تنفيذيا"),
     ),
 }
@@ -600,7 +600,7 @@ def inspect_page(path, raw, expected_hub=None):
                         value,
                     )
             if "jobTitle" in n and n["jobTitle"] != [
-                "Co-Founder & Technical Lead, Appraiva",
+                "Co-Founder & CTO, Appraiva",
                 "Co-Founder & CEO, Royal Abraj Group",
             ]:
                 hit(
@@ -615,7 +615,7 @@ def inspect_page(path, raw, expected_hub=None):
                 and identifier == SITE + "#person"
             ):
                 wanted = [
-                    ("Co-Founder & Technical Lead", SITE + "#appraiva"),
+                    ("Co-Founder & CTO", SITE + "#appraiva"),
                     ("Co-Founder & CEO", SITE + "#royal-abraj"),
                 ]
                 actual = [
@@ -730,7 +730,7 @@ def document_findings(path, text):
             if (
                 fields.get("ORG") != "Appraiva / Royal Abraj Group"
                 or fields.get("TITLE")
-                != "Co-Founder & Technical Lead / Co-Founder & CEO"
+                != "Co-Founder & CTO / Co-Founder & CEO"
             ):
                 hit(
                     "BR-ROLE-ORDER",

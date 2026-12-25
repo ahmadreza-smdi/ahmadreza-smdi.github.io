@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/ar/writing/ai-agent-permissions-ability-authority.html"
 language: "ar"
 title: "وكلاء الذكاء الاصطناعي: القدرة ليست صلاحية"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/ar/writing/ai-agent-permissions-ability-authority.html#article", "datePublished": "2026-10-21T10:06:51+03:30", "dateModified": "2026-12-21T10:37:37+03:30"}, {"entity": "https://a-samadi.com/ar/writing/ai-agent-permissions-ability-authority.html", "dateModified": "2026-12-21T10:37:37+03:30"}, {"entity": "https://a-samadi.com/assets/writing/ai-agent-permissions-ability-authority/film.mp4#video", "uploadDate": "2026-10-21T10:00:31+03:30"}]
 ---
 

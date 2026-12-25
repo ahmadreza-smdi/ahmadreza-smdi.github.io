@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/fa/writing/where-wearable-ai-computation-runs.html"
 language: "fa"
 title: "پردازش هوش مصنوعی ابزار پوشیدنی کجاست؟ | احمدرضا صمدی"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/fa/writing/where-wearable-ai-computation-runs.html#article", "datePublished": "2026-10-16T23:41:18+03:30", "dateModified": "2026-12-15T11:42:09+03:30"}, {"entity": "https://a-samadi.com/fa/writing/where-wearable-ai-computation-runs.html", "dateModified": "2026-12-15T11:42:09+03:30"}, {"entity": "https://a-samadi.com/fa/writing/where-wearable-ai-computation-runs.html#film", "uploadDate": "2026-10-16T21:00:39+03:30"}]
 ---
 

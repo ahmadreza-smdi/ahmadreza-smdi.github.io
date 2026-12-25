@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/ar/speaking.html"
 language: "ar"
 title: "موضوعات الكتابة | أحمدرضا صمدي"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/ar/speaking.html#page", "dateModified": "2026-12-15T12:11:07+03:30"}]
 ---
 
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/ar/speaking.html#page", "dateModified":
 
 أبني منتجات الذكاء الاصطناعي انطلاقاً من مشكلات الأعمال الفعلية.
 
-شريك مؤسس وقائد تقني في Appraiva. وشريك مؤسس ورئيس تنفيذي في Royal Abraj Group.
+شريك مؤسس ورئيس تنفيذي للتقنية في Appraiva. وشريك مؤسس ورئيس تنفيذي في Royal Abraj Group.
 
 يكتب أحمدرضا صمدي عن المواضع التي يستحق فيها الذكاء الاصطناعي مكانه في الأعمال، مستنداً إلى بناء الذكاء الاصطناعي في Appraiva وإدارة Royal Abraj Group في دبي.
 

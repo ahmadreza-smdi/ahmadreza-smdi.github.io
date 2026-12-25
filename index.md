@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/"
 language: "en"
 title: "Ahmadreza Samadi | AI Products for Business"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/#profile", "dateModified": "2026-11-13T16:25:17+03:30"}, {"entity": "CreativeWork", "datePublished": "2024-01-12"}]
 ---
 
@@ -12,7 +12,7 @@ Technology Entrepreneur · Dubai, UAE
 
 I build AI products around real business problems.
 
-Co-Founder & Technical Lead at Appraiva. Co-Founder & CEO of Royal Abraj Group.
+Co-Founder & CTO at Appraiva. Co-Founder & CEO of Royal Abraj Group.
 
 Read my [biography](https://a-samadi.com/about.html), [press resources](https://a-samadi.com/press.html) and [selected work](https://a-samadi.com/work/).
 
@@ -28,7 +28,7 @@ Read my [biography](https://a-samadi.com/about.html), [press resources](https://
 
 [Explore my work](https://a-samadi.com/#work)
 
-[United States · Remote Appraiva Co-Founder & Technical Lead](https://a-samadi.com/work/appraiva.html) [Dubai, UAE Royal Abraj Group Co-Founder & CEO](https://a-samadi.com/work/royal-abraj.html) [My focus Start with the decision. Technology × AI × business](https://a-samadi.com/#skills)
+[United States · Remote Appraiva Co-Founder & CTO](https://a-samadi.com/work/appraiva.html) [Dubai, UAE Royal Abraj Group Co-Founder & CEO](https://a-samadi.com/work/royal-abraj.html) [My focus Start with the decision. Technology × AI × business](https://a-samadi.com/#skills)
 
 ## Technology × AI × business
 
@@ -144,11 +144,11 @@ Selected Experience
 
 My current roles
 
-### Co-Founder & Technical Lead
+### Co-Founder & CTO
 
 Appraiva · Cleveland, Ohio, United States · Remote from Dubai
 
-Co-Founder & Technical Lead, Appraiva. Appraiva is a US company in Cleveland, Ohio; he works remotely from Dubai. It builds AI tools that help real estate investors and developers find distressed and off-market properties through imagery analysis and enriched property data.
+Co-Founder & CTO, Appraiva. Appraiva is a US company in Cleveland, Ohio; he works remotely from Dubai. It builds AI tools that help real estate investors and developers find distressed and off-market properties through imagery analysis and enriched property data.
 
 My current roles
 
@@ -180,7 +180,7 @@ Capabilities
 
 ### Product and Technical Leadership
 
-Technical lead for imagery analysis and enriched property data at Appraiva; digital strategy and technology at Royal Abraj Group.
+As CTO at Appraiva, I lead work on imagery analysis and enriched property data; digital strategy and technology at Royal Abraj Group.
 
 ### AI and Data Systems
 

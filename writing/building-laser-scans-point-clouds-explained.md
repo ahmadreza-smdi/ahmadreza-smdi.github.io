@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/writing/building-laser-scans-point-clouds-explained.html"
 language: "en"
 title: "Building laser scans explained | Ahmadreza Samadi"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/writing/building-laser-scans-point-clouds-explained.html#article", "datePublished": "2026-10-14T18:00:41+03:30", "dateModified": "2026-12-15T11:42:09+03:30"}, {"entity": "https://a-samadi.com/writing/building-laser-scans-point-clouds-explained.html", "dateModified": "2026-12-15T11:42:09+03:30"}]
 ---
 

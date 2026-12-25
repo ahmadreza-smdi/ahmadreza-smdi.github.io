@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/tools/review-ai-answers/"
 language: "en"
 title: "Check AI answers against records | Ahmadreza Samadi"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/tools/review-ai-answers/#tool", "dateModified": "2026-12-18T04:53:36+03:30"}]
 ---
 
@@ -146,4 +146,4 @@ Decide in advance what counts as a warning. Ask two people to review replies sep
 
 [Check whether a signed amendment reached the assistant before judging its summary](https://a-samadi.com/studies/ai-summary-missing-clauses/)
 
-[Ahmadreza Samadi](https://a-samadi.com/about.html), Co-Founder & Technical Lead, Appraiva. Co-Founder & CEO, Royal Abraj Group. Neither company took part. Prepared with AI assistance.
+[Ahmadreza Samadi](https://a-samadi.com/about.html), Co-Founder & CTO, Appraiva. Co-Founder & CEO, Royal Abraj Group. Neither company took part. Prepared with AI assistance.

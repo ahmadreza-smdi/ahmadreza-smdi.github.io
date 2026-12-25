@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/fa/writing/build-ai-run-a-business.html"
 language: "fa"
 title: "چرا هوش مصنوعی می‌سازم و کسب‌وکار دارم | احمدرضا صمدی"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/fa/writing/build-ai-run-a-business.html#article", "datePublished": "2026-11-09T02:34:42+03:30", "dateModified": "2026-12-15T11:42:09+03:30"}, {"entity": "https://a-samadi.com/fa/writing/build-ai-run-a-business.html", "dateModified": "2026-12-15T11:42:09+03:30"}]
 ---
 
@@ -16,7 +16,7 @@ dates: [{"entity": "https://a-samadi.com/fa/writing/build-ai-run-a-business.html
 
 ## نگاه سازنده: مدل بخش کوچک‌تر کار است
 
-در Appraiva، شرکتی آمریکایی در کلیولند، اوهایو، هم‌بنیان‌گذار و راهبر فنی هستم و از دبی به‌صورت دورکاری کار می‌کنم. ما ابزارهای هوش مصنوعی می‌سازیم که با تحلیل تصاویر و داده‌های غنی‌شده املاک، به سرمایه‌گذاران و توسعه‌دهندگان املاک کمک می‌کنند ملک‌های مشکل‌دار و خارج از بازار را پیدا کنند.
+در Appraiva، شرکتی آمریکایی در کلیولند، اوهایو، هم‌بنیان‌گذار و مدیر ارشد فناوری هستم و از دبی به‌صورت دورکاری کار می‌کنم. ما ابزارهای هوش مصنوعی می‌سازیم که با تحلیل تصاویر و داده‌های غنی‌شده املاک، به سرمایه‌گذاران و توسعه‌دهندگان املاک کمک می‌کنند ملک‌های مشکل‌دار و خارج از بازار را پیدا کنند.
 
 ساختن به من یاد داد که مدل بخش کوچک‌تر محصول است. یک تصویر ممکن است نشان دهد سقفی فرسوده است. اما پیش از آنکه این مشاهده به کار کسی بیاید، باید به ملک درست وصل شود، کنار سوابق تاریخ‌دار قرار بگیرد و جایی نمایش داده شود که یک نفر بتواند تصمیم بگیرد بعد از آن چه چیزی را بررسی کند. بیشتر کار مهندسی در همین پیوندهاست، نه در خود مدل.
 

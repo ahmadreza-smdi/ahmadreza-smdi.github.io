@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/watch/tesla-roadster-flight-claim.html"
 language: "en"
 title: "Watch: Tesla says Roadster can fly: three questions to ask"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/assets/writing/tesla-roadster-flight-claim/film.mp4#video", "uploadDate": "2026-10-19T21:00:31+03:30"}, {"entity": "https://a-samadi.com/watch/tesla-roadster-flight-claim.html#webpage", "dateModified": "2026-10-19T21:26:17+03:30"}]
 ---
 

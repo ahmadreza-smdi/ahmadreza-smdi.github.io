@@ -1,6 +1,6 @@
 {
   "ar/writing/ai-home-value-estimates.html": {
-    "prose_sha256": "1fe3314cb1754f250f7252111ffff059ddd95bd715af762956c73485b09e2b32",
+    "prose_sha256": "7124412550a353f41d82d83da408202ebeda8531a7601a3808531ff4d871b9e5",
     "references": [
       "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
       "https://www.zillow.com/zestimate/",
@@ -29,7 +29,7 @@
     }
   },
   "ar/writing/ai-human-review-real-estate.html": {
-    "prose_sha256": "5ae3ed4bb404039010b97fe455ea091f8013dd1e91392a688406ca48244d34aa",
+    "prose_sha256": "ef618ece8b0a201cf58fc72fe0c8ae0f9ce84b747bc2180c293327b54ef312d6",
     "references": [
       "https://www.nist.gov/itl/ai-risk-management-framework",
       "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
@@ -69,7 +69,7 @@
     }
   },
   "ar/writing/ai-rental-yield-cash-flow.html": {
-    "prose_sha256": "593ce157f09e1dc894a59a377c06f5e76c9bc0389c9269d492b4d0ab4bc7438d",
+    "prose_sha256": "0ef51c6e15ba42d165697bdb08cf5d1d5754c4aa00e85985db0338966ba2b045",
     "references": [
       "https://www.zillow.com/rentals-network/rental-property-calculator/",
       "https://www.zillow.help/article/what-is-a-rent-zestimate-zd203340274",
@@ -806,7 +806,7 @@
     }
   },
   "fa/writing/ai-home-value-estimates.html": {
-    "prose_sha256": "096cc033b3460aa1a65759c2fd043c0fab9a80805abba930c9e03bbc9bb7118a",
+    "prose_sha256": "34e94d984491e6cebd27df2afc4f1d06261324975b27d06be2985fdef4b15356",
     "references": [
       "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
       "https://www.zillow.com/zestimate/",
@@ -858,7 +858,7 @@
     }
   },
   "fa/writing/ai-human-review-real-estate.html": {
-    "prose_sha256": "2a10ab3c2b61c0da75640252dde4fa6c0952eccfaada2a882764ef706b08ed77",
+    "prose_sha256": "76d1ce256aa6d50c1d96bbee158fff083a26d4ab4f626397ebec8731b3842d9d",
     "references": [
       "https://www.nist.gov/itl/ai-risk-management-framework",
       "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
@@ -916,7 +916,7 @@
     }
   },
   "fa/writing/ai-rental-yield-cash-flow.html": {
-    "prose_sha256": "71961c8347f0669c44eee5d3f422e0cf707351ba2a0a0f8110db469109ae39e0",
+    "prose_sha256": "2e176b6deb7993374a11600f29992cd9a8d6080069475de57d04e5eb600cf8bf",
     "references": [
       "https://www.zillow.com/rentals-network/rental-property-calculator/",
       "https://www.zillow.help/article/what-is-a-rent-zestimate-zd203340274",
@@ -1491,7 +1491,7 @@
     }
   },
   "fa/writing/property-data-enrichment.html": {
-    "prose_sha256": "436c1a9307826f5376144a2fbb3379a307c731559a6b7046a01470f636a873e0",
+    "prose_sha256": "2b8d748ce45936045e44ded88d4ddd56511892523a21aead5a29868ea9d02650",
     "references": [
       "https://a-samadi.com/fa/work/appraiva.html"
     ],
@@ -1928,7 +1928,7 @@
     }
   },
   "studies/rent-burden/index.html": {
-    "prose_sha256": "4507e46801eac99e1f6806fd49e589a02dd151428198a0a8104cc32962daf5aa",
+    "prose_sha256": "22afe2b807fffb6fa0ebbb234afc88b3e57572993b9267941147550d434fa07c",
     "references": [
       "https://www.census.gov/programs-surveys/acs/news/data-releases/2025/release.html"
     ],
@@ -1942,7 +1942,7 @@
     ]
   },
   "writing/ai-human-review-real-estate.html": {
-    "prose_sha256": "b592938642c5abdffdb7c3200e294eaaf3a04b7fee81fd94428438371149f9e0",
+    "prose_sha256": "fda709626f69a212f6ae80f04621c060ddb57fe7b72685aea374ecead06ab7ac",
     "references": [
       "https://www.nist.gov/itl/ai-risk-management-framework",
       "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
@@ -3833,7 +3833,7 @@
     "prose_sha256": "650440e0a220aa0f60c279e51df1fa3dd4dca46f2269108195cb6012201a291b"
   },
   "ar/writing/property-data-enrichment.html": {
-    "prose_sha256": "cd9cf3cd4951998c2650531812c2366d68d62526eb13dd95215e071a9d2c173b",
+    "prose_sha256": "966b34fdeb757cdb5ff7bbe4de8f73d418a50444811a880da7da9796433f29e3",
     "references": [
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/photo-retest-v1.0.0/property/order/README.ar.md",
       "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/photo-retest-v1.0.0/Samadi-Photo-Retest.zip"
@@ -3854,7 +3854,7 @@
     ]
   },
   "writing/property-data-enrichment.html": {
-    "prose_sha256": "99c08393533d1abc9f5be16d4ecdcc20b9729cd40cf7dbe9f7df79cabb920864",
+    "prose_sha256": "a893378a97ef1dfd905213dcf211da44cbd2e2d525c1895cdae69d665bbf83db",
     "references": [
       "https://github.com/ahmadreza-smdi/ai-decision-check/tree/photo-retest-v1.0.0/property/order",
       "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/photo-retest-v1.0.0/Samadi-Photo-Retest.zip"

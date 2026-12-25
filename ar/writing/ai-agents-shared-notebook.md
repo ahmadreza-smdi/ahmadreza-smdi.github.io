@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/ar/writing/ai-agents-shared-notebook.html"
 language: "ar"
 title: "وكلاء الذكاء الاصطناعي يحتاجون ملاحظات وفحصًا"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/ar/writing/ai-agents-shared-notebook.html#article", "datePublished": "2026-10-19T10:13:02+03:30", "dateModified": "2026-10-19T10:13:02+03:30"}, {"entity": "https://a-samadi.com/ar/writing/ai-agents-shared-notebook.html", "dateModified": "2026-11-09T21:19:35+03:30"}, {"entity": "https://a-samadi.com/assets/writing/ai-agents-shared-notebook/film.mp4#video", "uploadDate": "2026-10-19T10:00:13+03:30"}]
 ---
 

@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/ar/writing/agent-workflow-shared-bottlenecks.html"
 language: "ar"
 title: "المزيد من وكلاء الذكاء الاصطناعي قد يكشف اختناقاً مشتركاً"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/ar/writing/agent-workflow-shared-bottlenecks.html#article", "datePublished": "2026-11-03T19:07:36+03:30", "dateModified": "2026-11-03T19:07:36+03:30"}, {"entity": "https://a-samadi.com/ar/writing/agent-workflow-shared-bottlenecks.html", "dateModified": "2026-11-09T21:19:35+03:30"}, {"entity": "https://a-samadi.com/assets/writing/agent-workflow-shared-bottlenecks/film.mp4#video", "uploadDate": "2026-11-01T21:00:17+03:30"}]
 ---
 

@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/fa/studies/rent-own-2026/"
 language: "fa"
 title: "اجاره در برابر مالکیت: سناریوهای بودجهٔ ۳۹۳ کلان‌شهر"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/fa/studies/rent-own-2026/#app", "dateModified": "2026-11-03T18:42:56+03:30"}, {"entity": "https://a-samadi.com/fa/studies/rent-own-2026/#scenarios", "dateModified": "2026-10-20T13:06:48+03:30"}, {"entity": "SoftwareSourceCode", "datePublished": "2026-10-15"}]
 ---
 
@@ -120,7 +120,7 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/rent-own-2026/#app", "dateMo
 
 ## دربارهٔ نویسنده
 
-احمدرضا صمدی کارآفرین فناوری ساکن دبی، هم‌بنیان‌گذار و راهبر فنی Appraiva، سازندهٔ هوش مصنوعی برای تحلیل اطلاعات املاک، و هم‌بنیان‌گذار و مدیرعامل Royal Abraj Group است.
+احمدرضا صمدی کارآفرین فناوری ساکن دبی، هم‌بنیان‌گذار و مدیر ارشد فناوری Appraiva، سازندهٔ هوش مصنوعی برای تحلیل اطلاعات املاک، و هم‌بنیان‌گذار و مدیرعامل Royal Abraj Group است.
 
 [دربارهٔ احمدرضا صمدی](https://a-samadi.com/fa/about.html)
 

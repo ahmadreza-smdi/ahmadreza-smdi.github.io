@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/fa/tools/before-you-build-ai.html"
 language: "fa"
 title: "برنامه‌ریزی اولین پروژه هوش مصنوعی برای کسب و کار"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 ---
 
 ابزاری تعاملی از احمدرضا صمدی

@@ -16,7 +16,7 @@ Ahmadreza Samadi’s selected work: [building AI products at Appraiva and runnin
 
 Role
 
-Co-Founder & Technical Lead · October 2023–present · Cleveland, Ohio; remote from Dubai
+Co-Founder since October 2023 · Now CTO · Cleveland, Ohio; remote from Dubai
 
 Problem
 

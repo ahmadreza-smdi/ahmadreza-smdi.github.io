@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/now.html"
 language: "en"
 title: "How I test AI for business decisions | Ahmadreza Samadi"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/now.html#page", "dateModified": "2026-12-18T22:41:30+03:30"}]
 ---
 
@@ -16,7 +16,7 @@ Updated 18 December 2026
 
 ## AI real estate intelligence
 
-I am based in Dubai and work remotely as Co-Founder & Technical Lead at Appraiva, a US company in Cleveland, Ohio. It builds AI tools that help real estate investors and developers find distressed and off-market properties through imagery analysis and enriched property data.
+I am based in Dubai and work remotely as Co-Founder & CTO at Appraiva, a US company in Cleveland, Ohio. It builds AI tools that help real estate investors and developers find distressed and off-market properties through imagery analysis and enriched property data.
 
 [My work at Appraiva](https://a-samadi.com/work/appraiva.html)
 

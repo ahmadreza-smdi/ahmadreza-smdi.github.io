@@ -48,7 +48,7 @@ The cited Urban study uses 2018 records from selected counties around Atlanta an
 
 ### How this connects to my work
 
-I am Co-Founder & Technical Lead of [Appraiva](https://a-samadi.com/work/appraiva.html), a US company in Cleveland, Ohio, and work remotely from Dubai. Appraiva builds AI tools that help real estate investors and developers find distressed and off-market properties through imagery analysis and enriched property data.
+I am Co-Founder & CTO of [Appraiva](https://a-samadi.com/work/appraiva.html), a US company in Cleveland, Ohio, and work remotely from Dubai. Appraiva builds AI tools that help real estate investors and developers find distressed and off-market properties through imagery analysis and enriched property data.
 
 ### Three checks before relying on an estimate
 

@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/watch/heat-pump-moves-heat-explained.html"
 language: "en"
 title: "Heat pumps in winter | Animated walkthrough"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/assets/writing/heat-pump-moves-heat-explained/film.mp4#video", "uploadDate": "2026-10-20T21:00:21+03:30"}, {"entity": "https://a-samadi.com/watch/heat-pump-moves-heat-explained.html#webpage", "dateModified": "2026-12-15T11:42:09+03:30"}]
 ---
 

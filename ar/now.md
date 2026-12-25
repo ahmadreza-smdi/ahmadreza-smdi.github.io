@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/ar/now.html"
 language: "ar"
 title: "كيف أختبر الذكاء الاصطناعي في قرارات العمل | أحمدرضا صمدي"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/ar/now.html#page", "dateModified": "2026-12-18T22:41:30+03:30"}]
 ---
 
@@ -16,7 +16,7 @@ dates: [{"entity": "https://a-samadi.com/ar/now.html#page", "dateModified": "202
 
 ## المعلومات العقارية بالذكاء الاصطناعي
 
-أقيم في دبي وأعمل عن بُعد بصفتي شريكًا مؤسسًا وقائدًا تقنيًا في Appraiva، وهي شركة أمريكية في كليفلاند بولاية أوهايو. تبني الشركة أدوات ذكاء اصطناعي تساعد المستثمرين والمطورين العقاريين على العثور على عقارات متعثرة وعقارات غير معروضة في السوق من خلال تحليل الصور وبيانات العقارات المُثرَاة.
+أقيم في دبي وأعمل عن بُعد بصفتي شريكًا مؤسسًا ورئيسًا تنفيذيًا للتقنية في Appraiva، وهي شركة أمريكية في كليفلاند بولاية أوهايو. تبني الشركة أدوات ذكاء اصطناعي تساعد المستثمرين والمطورين العقاريين على العثور على عقارات متعثرة وعقارات غير معروضة في السوق من خلال تحليل الصور وبيانات العقارات المُثرَاة.
 
 [عملي في Appraiva](https://a-samadi.com/ar/work/appraiva.html)
 

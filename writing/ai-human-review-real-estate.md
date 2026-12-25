@@ -70,7 +70,7 @@ This is a product-design boundary, not an argument against using AI. It puts spe
 
 ### How this relates to my work
 
-I am Co-Founder & Technical Lead of [Appraiva](https://a-samadi.com/work/appraiva.html), a US company in Cleveland, Ohio, and work remotely from Dubai. Appraiva builds AI tools that help real estate investors and developers find distressed and off-market properties through imagery analysis and enriched property data.
+I am Co-Founder & CTO of [Appraiva](https://a-samadi.com/work/appraiva.html), a US company in Cleveland, Ohio, and work remotely from Dubai. Appraiva builds AI tools that help real estate investors and developers find distressed and off-market properties through imagery analysis and enriched property data.
 
 ## Does widespread AI use prove accuracy?
 

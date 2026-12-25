@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/tools/ai-agent-cost-calculator/"
 language: "en"
 title: "AI agent cost calculator for accepted results"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 ---
 
 One task · one currency
@@ -11,7 +11,7 @@ One task · one currency
 
 Add the cost of every AI attempt to the cost of checking the work, then divide by the number of distinct results you accepted. This AI agent cost calculator shows the total and what changes the unit cost most, even when some attempts fail.
 
-[Ahmadreza Samadi](https://a-samadi.com/about.html), Co-Founder & Technical Lead, Appraiva. Co-Founder & CEO, Royal Abraj Group. Neither company took part. 17 December 2026 · Prepared with AI assistance. No human review.
+[Ahmadreza Samadi](https://a-samadi.com/about.html), Co-Founder & CTO, Appraiva. Co-Founder & CEO, Royal Abraj Group. Neither company took part. 17 December 2026 · Prepared with AI assistance. No human review.
 
 ## Try an invented batch
 

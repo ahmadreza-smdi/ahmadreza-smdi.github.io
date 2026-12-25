@@ -2,7 +2,7 @@
 canonical: "https://a-samadi.com/tools/valuation-range.html"
 language: "en"
 title: "Valuation range checker | Ahmadreza Samadi"
-person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & Technical Lead, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
 dates: [{"entity": "https://a-samadi.com/tools/valuation-range.html#page", "dateModified": "2026-10-28T23:01:34+03:30"}]
 ---
 

@@ -2,7 +2,7 @@
 
 **I build AI products around real business problems.**
 
-I’m a technology entrepreneur based in Dubai. I work remotely as Co-Founder & Technical Lead of Appraiva, based in Cleveland, Ohio. I’m also Co-Founder & CEO of Royal Abraj Group in Dubai.
+I’m a technology entrepreneur based in Dubai. I work remotely as Co-Founder & CTO at Appraiva, based in Cleveland, Ohio. I’m also Co-Founder & CEO of Royal Abraj Group in Dubai.
 
 This repository contains the source for [my personal website](https://a-samadi.com/). [Biography and official profiles](https://a-samadi.com/about.html) · [Press kit](https://a-samadi.com/press.html)
 
@@ -18,7 +18,7 @@ In [my study of conflicting documents](https://a-samadi.com/studies/ai-document-
 
 ## Explore the work
 
-- [Appraiva: turning property imagery into decision support](https://a-samadi.com/work/appraiva.html) — my work on AI real estate intelligence as Co-Founder & Technical Lead.
+- [Appraiva: turning property imagery into decision support](https://a-samadi.com/work/appraiva.html) — my work on AI real estate intelligence as Co-Founder & CTO.
 - [Royal Abraj Group: digital strategy and technology](https://a-samadi.com/work/royal-abraj.html) — Co-Founder & CEO of the Dubai group covering property brokerage and documents-clearing services.
 - [Oxfam Novib: a data foundation for CRM and analytics](https://a-samadi.com/work/oxfam-novib.html) — Azure data infrastructure for CRM migration and analytics.
 
