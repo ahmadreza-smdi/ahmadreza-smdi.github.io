@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/press.html"
 language: "fa"
 title: "زندگی‌نامه و عکس رسمی احمدرضا صمدی برای رسانه‌ها و معرفی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi"}
-dates: [{"entity": "https://a-samadi.com/fa/press.html#press", "dateModified": "2026-12-21T13:13:04+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/press.html#press", "dateModified": "2026-12-25T16:02:28+03:30"}]
 ---
 
 احمدرضا صمدی
@@ -134,9 +134,9 @@ Ahmad Samadi
 
 دفتر هزینه فرایند هوش مصنوعی و فایل تمرین مقایسه
 
-تلاش‌های تکراری و ناموفق، هزینه‌ها و نتایج پذیرفته‌شده با معیار خودتان را ثبت کنید. فایل تمرین فرایند دستی و هوش مصنوعی را با داده آموزشی ساختگی کنار هم می‌گذارد؛ برچسب پذیرش، کیفیت خروجی را مستقلاً تأیید نمی‌کند.
+تلاش‌های تکراری و ناموفق، هزینه‌ها و نتایج پذیرفته‌شده با معیار خودتان را ثبت کنید. فایل تمرین فرایند دستی و هوش مصنوعی را با داده آموزشی ساختگی کنار هم می‌گذارد؛ برچسب پذیرش، کیفیت خروجی را مستقلاً تأیید نمی‌کند. پیش از استفاده از فایل، حتی اگر وضعیت «Ready» است، مطمئن شوید شناسهٔ هر تلاش مجدد دقیقاً با شناسهٔ یکی از نتایج یکسان است. فرمول‌ها در برگهٔ Results تا ردیف ۱۶ و در برگهٔ Attempts تا ردیف ۳۶ را حساب می‌کنند.
 
-[کد و راهنما](https://github.com/ahmadreza-smdi/ai-workflow-cost) · [دریافت فایل انگلیسی (XLSX)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/v0.1.1/AI-Workflow-Experiment.xlsx) · [مجوز پروژه](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/v0.1.1/LICENSE)
+[کد و راهنما](https://github.com/ahmadreza-smdi/ai-workflow-cost) · [بررسی آفلاین تلاش‌های مجدد و هزینه‌های جاافتاده (ZIP)](https://a-samadi.com/assets/resources/Samadi-Retry-Check-1.0.zip) · [دریافت فایل انگلیسی (XLSX)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/v0.1.1/AI-Workflow-Experiment.xlsx) · [مجوز پروژه](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/v0.1.1/LICENSE)
 
 ابزار بررسی تاریخ انتشار ویدئو
 

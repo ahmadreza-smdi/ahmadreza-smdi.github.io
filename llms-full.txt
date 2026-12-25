@@ -1523,6 +1523,8 @@ For property workflows, read where AI should stop in real estate.
 
 The supporting evidence, the next action and the cost of review determine whether an answer is useful. This worksheet puts those choices on one page.
 
+Before using the workbook, match every retry to an exact result ID, even if the status says “Ready”. The last rows counted are 16 on Results and 36 on Attempts. Check retries and missing charges offline (ZIP)
+
 For the next step, record costs and acceptance decisions with the AI workflow cost ledger or experiment workbook (Excel, English). Three worked examples (ZIP, English) show retries, no accepted results and explicitly known zero costs. The included teaching data are fictional. You supply the acceptance rule; these resources do not verify answer quality.
 
 Read “Start with the decision, then build the AI” →
@@ -1697,9 +1699,9 @@ Rental cash flow · Dubai purchase costs
 
 AI workflow cost ledger and experiment workbook
 
-Record retries, failed attempts, costs and caller-defined accepted results. The workbook pairs manual and AI workflows using fictional teaching data; acceptance labels do not independently verify output quality.
+Record retries, failed attempts, costs and caller-defined accepted results. The workbook pairs manual and AI workflows using fictional teaching data; acceptance labels do not independently verify output quality. Before using the workbook, match every retry to an exact result ID, even if the status says “Ready”. The last rows counted are 16 on Results and 36 on Attempts.
 
-Code and instructions · Download English workbook (XLSX) · Project licence
+Code and instructions · Check retries and missing charges offline (ZIP) · Download English workbook (XLSX) · Project licence
 
 Video publication-date linter
 
@@ -1925,7 +1927,7 @@ Total / one accepted result
 
 Fictional costs, not a measured benchmark
 
-By Ahmadreza Samadi · 24 September 2026 · Updated 17 December 2026
+By Ahmadreza Samadi · 24 September 2026 · Updated 25 December 2026
 
 ## Measure cost per accepted result
 
@@ -1994,6 +1996,8 @@ Choose an existing resource:
 • English instructions
 
 • fictional sample ledger
+
+• Before using the workbook, match every retry to an exact result ID, even if the status says “Ready”. The last rows counted are 16 on Results and 36 on Attempts. Check retries and missing charges offline (ZIP)
 
 • AI workflow experiment workbook (XLSX, in English)
 

@@ -59,7 +59,9 @@
     "Discuss a product decision →": "ناقش قراراً متعلقاً بالمنتج ←",
     "Start with the decision: read the framework →": "ابدأ بالقرار: اقرأ المنهج ←",
     "For property workflows, read ": "لمسارات العمل العقارية، اقرأ ",
-    "where AI should stop in real estate": "أين يجب أن يتوقف الذكاء الاصطناعي في العقارات"
+    "where AI should stop in real estate": "أين يجب أن يتوقف الذكاء الاصطناعي في العقارات",
+    "Before using the workbook, match every retry to an exact result ID, even if the status says “Ready”. The last rows counted are 16 on Results and 36 on Attempts. ": "قبل استخدام الملف، تأكّد من أن معرّف كل محاولة إضافية يطابق معرّف إحدى النتائج تمامًا حتى لو ظهرت كلمة «Ready». يشمل الحساب الصفوف حتى الصف ١٦ في ورقة Results وحتى الصف ٣٦ في ورقة Attempts. ",
+    "Check retries and missing charges offline (ZIP)": "تحقّق من المحاولات الإضافية والتكاليف المفقودة دون اتصال (ZIP)"
   },
   "dynamic": {
     "A property researcher": "باحث عقاري",

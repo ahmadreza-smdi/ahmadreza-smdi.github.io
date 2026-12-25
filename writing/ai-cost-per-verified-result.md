@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/writing/ai-cost-per-verified-result.html"
 language: "en"
 title: "AI cost per task and per accepted result"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/writing/ai-cost-per-verified-result.html#article", "datePublished": "2026-09-24", "dateModified": "2026-12-17T14:38:20+03:30"}, {"entity": "https://a-samadi.com/writing/ai-cost-per-verified-result.html", "dateModified": "2026-12-17T14:38:20+03:30"}]
+dates: [{"entity": "https://a-samadi.com/writing/ai-cost-per-verified-result.html#article", "datePublished": "2026-09-24", "dateModified": "2026-12-25T16:02:28+03:30"}, {"entity": "https://a-samadi.com/writing/ai-cost-per-verified-result.html", "dateModified": "2026-12-25T16:02:28+03:30"}]
 ---
 
 Analysis · AI product economics
@@ -52,7 +52,7 @@ Total / one accepted result
 
 Fictional costs, not a measured benchmark
 
-By [Ahmadreza Samadi](https://a-samadi.com/about.html) · 24 September 2026 · Updated 17 December 2026
+By [Ahmadreza Samadi](https://a-samadi.com/about.html) · 24 September 2026 · Updated 25 December 2026
 
 ## Measure cost per accepted result
 
@@ -121,6 +121,8 @@ Choose an existing resource:
 - [English instructions](https://github.com/ahmadreza-smdi/ai-workflow-cost#try-the-fictional-example)
 
 - [fictional sample ledger](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/v0.1.0/examples/fictional-attempts.csv)
+
+- Before using the workbook, match every retry to an exact result ID, even if the status says “Ready”. The last rows counted are 16 on Results and 36 on Attempts. [Check retries and missing charges offline (ZIP)](https://a-samadi.com/assets/resources/Samadi-Retry-Check-1.0.zip)
 
 - [AI workflow experiment workbook (XLSX, in English)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/v0.1.1/AI-Workflow-Experiment.xlsx)
 

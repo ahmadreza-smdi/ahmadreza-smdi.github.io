@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/writing/ai-cost-per-verified-result.html"
 language: "ar"
 title: "تكلفة الذكاء الاصطناعي لكل نتيجة مقبولة | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/writing/ai-cost-per-verified-result.html#article", "datePublished": "2026-09-24", "dateModified": "2026-10-21T03:38:06+03:30"}, {"entity": "https://a-samadi.com/ar/writing/ai-cost-per-verified-result.html", "dateModified": "2026-11-09T21:19:35+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/writing/ai-cost-per-verified-result.html#article", "datePublished": "2026-09-24", "dateModified": "2026-12-25T16:02:28+03:30"}, {"entity": "https://a-samadi.com/ar/writing/ai-cost-per-verified-result.html", "dateModified": "2026-12-25T16:02:28+03:30"}]
 ---
 
 تحليل · اقتصاد منتجات الذكاء الاصطناعي
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/ar/writing/ai-cost-per-verified-result.
 
 سعر استدعاء النموذج مهم، لكن تكلفة الوصول إلى نتيجة مفيدة عبر سير العمل الكامل أهم.
 
-بقلم [أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · ٢٤ سبتمبر ٢٠٢٦ · حُدّث في ٢١ أكتوبر ٢٠٢٦ · [النسخة الإنجليزية من المقال](https://a-samadi.com/writing/ai-cost-per-verified-result.html)
+بقلم [أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · ٢٤ سبتمبر ٢٠٢٦ · حُدّث في ٢٥ ديسمبر ٢٠٢٦ · [النسخة الإنجليزية من المقال](https://a-samadi.com/writing/ai-cost-per-verified-result.html)
 
 ## في لمحة
 
@@ -63,6 +63,8 @@ dates: [{"entity": "https://a-samadi.com/ar/writing/ai-cost-per-verified-result.
 ابدأ من [السجل التجريبي الخيالي](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/v0.1.0/examples/fictional-attempts.csv): ثلاث محاولات لنتيجتين مقصودتين، ونتيجة واحدة مقبولة، وتكلفة إجمالية قدرها 0.85 بالعملة المختارة. هذه أرقام تعليمية مبتكرة. يرفض البرنامج التكاليف المجهولة، ويحتفظ بالصفر الصريح. إذا لم تُقبل أي نتيجة، تكون تكلفة الوحدة غير معرّفة مع إبقاء الإنفاق الكلي ظاهرا.
 
 تجمع الأداة التكاليف وتسميات القبول التي سجلتها. ولا تتحقق من صحة المخرجات بشكل مستقل أو تقيس نتائج أداء شركة.
+
+قبل استخدام الملف، تأكّد من أن معرّف كل محاولة إضافية يطابق معرّف إحدى النتائج تمامًا حتى لو ظهرت كلمة «Ready». يشمل الحساب الصفوف حتى الصف ١٦ في ورقة Results وحتى الصف ٣٦ في ورقة Attempts. [تحقّق من المحاولات الإضافية والتكاليف المفقودة دون اتصال (ZIP)](https://a-samadi.com/assets/resources/Samadi-Retry-Check-1.0.zip)
 
 إذا كنت تفضّل جدول بيانات، يمكنك تنزيل [ملف تجربة مقارنة سير العمل اليدوي والذكاء الاصطناعي (XLSX، باللغة الإنجليزية)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/v0.1.1/AI-Workflow-Experiment.xlsx) لتسجيل مجموعة النتائج نفسها، والمحاولات المتكررة، والقبول أو الرفض، والتكاليف، ووقت العمل والوقت المنقضي. يتّسع الملف لعشر نتائج مقترنة وثلاثين محاولة. بيانات المثال التعليمي افتراضية.
 

@@ -152,11 +152,12 @@
         },
         "workflow": {
           "title": "AI workflow cost ledger and experiment workbook",
-          "description": "Record retries, failed attempts, costs and caller-defined accepted results. The workbook pairs manual and AI workflows using fictional teaching data; acceptance labels do not independently verify output quality.",
+          "description": "Record retries, failed attempts, costs and caller-defined accepted results. The workbook pairs manual and AI workflows using fictional teaching data; acceptance labels do not independently verify output quality. Before using the workbook, match every retry to an exact result ID, even if the status says “Ready”. The last rows counted are 16 on Results and 36 on Attempts.",
           "link_labels": {
             "source": "Code and instructions",
             "workbook": "Download English workbook (XLSX)",
-            "license": "Project licence"
+            "license": "Project licence",
+            "retry_check": "Check retries and missing charges offline (ZIP)"
           }
         },
         "linter": {
@@ -377,11 +378,12 @@
         },
         "workflow": {
           "title": "دفتر هزینه فرایند هوش مصنوعی و فایل تمرین مقایسه",
-          "description": "تلاش‌های تکراری و ناموفق، هزینه‌ها و نتایج پذیرفته‌شده با معیار خودتان را ثبت کنید. فایل تمرین فرایند دستی و هوش مصنوعی را با داده آموزشی ساختگی کنار هم می‌گذارد؛ برچسب پذیرش، کیفیت خروجی را مستقلاً تأیید نمی‌کند.",
+          "description": "تلاش‌های تکراری و ناموفق، هزینه‌ها و نتایج پذیرفته‌شده با معیار خودتان را ثبت کنید. فایل تمرین فرایند دستی و هوش مصنوعی را با داده آموزشی ساختگی کنار هم می‌گذارد؛ برچسب پذیرش، کیفیت خروجی را مستقلاً تأیید نمی‌کند. پیش از استفاده از فایل، حتی اگر وضعیت «Ready» است، مطمئن شوید شناسهٔ هر تلاش مجدد دقیقاً با شناسهٔ یکی از نتایج یکسان است. فرمول‌ها در برگهٔ Results تا ردیف ۱۶ و در برگهٔ Attempts تا ردیف ۳۶ را حساب می‌کنند.",
           "link_labels": {
             "source": "کد و راهنما",
             "workbook": "دریافت فایل انگلیسی (XLSX)",
-            "license": "مجوز پروژه"
+            "license": "مجوز پروژه",
+            "retry_check": "بررسی آفلاین تلاش‌های مجدد و هزینه‌های جاافتاده (ZIP)"
           }
         },
         "linter": {
@@ -555,11 +557,12 @@
         },
         "workflow": {
           "title": "سجل تكلفة سير عمل الذكاء الاصطناعي وملف التجربة",
-          "description": "سجّل المحاولات المتكررة والفاشلة والتكاليف والنتائج المقبولة وفق معيارك. يقارن ملف التجربة سير العمل اليدوي والذكاء الاصطناعي ببيانات تعليمية افتراضية؛ تسميات القبول لا تتحقق مستقلاً من جودة المخرجات.",
+          "description": "سجّل المحاولات المتكررة والفاشلة والتكاليف والنتائج المقبولة وفق معيارك. يقارن ملف التجربة سير العمل اليدوي والذكاء الاصطناعي ببيانات تعليمية افتراضية؛ تسميات القبول لا تتحقق مستقلاً من جودة المخرجات. قبل استخدام الملف، تأكّد من أن معرّف كل محاولة إضافية يطابق معرّف إحدى النتائج تمامًا حتى لو ظهرت كلمة «Ready». يشمل الحساب الصفوف حتى الصف ١٦ في ورقة Results وحتى الصف ٣٦ في ورقة Attempts.",
           "link_labels": {
             "source": "الكود والتعليمات",
             "workbook": "تنزيل الملف الإنجليزي (XLSX)",
-            "license": "ترخيص المشروع"
+            "license": "ترخيص المشروع",
+            "retry_check": "تحقّق من المحاولات الإضافية والتكاليف المفقودة دون اتصال (ZIP)"
           }
         },
         "linter": {
@@ -720,6 +723,10 @@
         {
           "id": "source",
           "url": "https://github.com/ahmadreza-smdi/ai-workflow-cost"
+        },
+        {
+          "id": "retry_check",
+          "url": "/assets/resources/Samadi-Retry-Check-1.0.zip"
         },
         {
           "id": "workbook",

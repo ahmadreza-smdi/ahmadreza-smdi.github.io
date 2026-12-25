@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/writing/jev-ai-decision-model.html"
 language: "en"
 title: "What Is Jev? TypeSafe AI’s Decision Model Explained"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi"}
-dates: [{"entity": "https://a-samadi.com/writing/jev-ai-decision-model.html#article", "datePublished": "2026-09-25", "dateModified": "2026-12-07T17:23:26+03:30"}, {"entity": "https://a-samadi.com/writing/jev-ai-decision-model.html", "dateModified": "2026-12-07T17:23:26+03:30"}]
+dates: [{"entity": "https://a-samadi.com/writing/jev-ai-decision-model.html#article", "datePublished": "2026-09-25", "dateModified": "2026-12-25T16:02:28+03:30"}, {"entity": "https://a-samadi.com/writing/jev-ai-decision-model.html", "dateModified": "2026-12-25T16:02:28+03:30"}]
 ---
 
 Analysis · AI decision models
@@ -16,7 +16,7 @@ Continue reading: [AI for property decisions](https://a-samadi.com/topics/ai-rea
 
 By [Ahmadreza Samadi](https://a-samadi.com/about.html) · 25 September 2026
 
-Updated 7 December 2026
+Updated 25 December 2026
 
 ## At a glance
 
@@ -73,6 +73,8 @@ A typed answer cannot drift outside its allowed format, but it can still be the 
 I wrote an [eight-page technical LinkedIn document](https://www.linkedin.com/feed/update/urn:li:activity:7509183536575176704/) on Jev for engineering readers and a [simple Instagram explainer](https://www.instagram.com/p/DdtJkPbCjAl/) for a general audience. Related reading: [Connected AI apps: access, scope and approval](https://a-samadi.com/writing/connected-ai-apps.html) and [Start with the decision, then build the AI](https://a-samadi.com/writing/start-with-the-decision.html).
 
 ## Keep a record of the routing experiment
+
+Before using the workbook, match every retry to an exact result ID, even if the status says “Ready”. The last rows counted are 16 on Results and 36 on Attempts. [Check retries and missing charges offline (ZIP)](https://a-samadi.com/assets/resources/Samadi-Retry-Check-1.0.zip)
 
 For a reusable experiment record, open the [AI workflow cost ledger](https://github.com/ahmadreza-smdi/ai-workflow-cost) and its [English experiment workbook](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/v0.1.1/AI-Workflow-Experiment.xlsx). The workbook uses fictional teaching data. Read the acceptance rules and limitations before reusing it; an accepted-result label is not independent verification of output quality.
 
