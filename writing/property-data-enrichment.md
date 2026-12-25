@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/writing/property-data-enrichment.html"
 language: "en"
 title: "How does property data enrichment connect the right records?"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/writing/property-data-enrichment.html#article", "datePublished": "2026-10-10T20:30:06+03:30", "dateModified": "2026-12-21T17:34:04+03:30"}, {"entity": "https://a-samadi.com/writing/property-data-enrichment.html", "dateModified": "2026-12-21T17:34:04+03:30"}]
+dates: [{"entity": "https://a-samadi.com/writing/property-data-enrichment.html#article", "datePublished": "2026-10-10T20:30:06+03:30", "dateModified": "2026-12-25T15:38:50+03:30"}, {"entity": "https://a-samadi.com/writing/property-data-enrichment.html", "dateModified": "2026-12-25T15:38:50+03:30"}]
 ---
 
 Practical guide · Property data
@@ -20,7 +20,9 @@ A property image becomes more useful when a reviewer can connect it to the corre
 
 - A joined record still needs evidence and human review.
 
-By [Ahmadreza Samadi](https://a-samadi.com/about.html) · 10 October 2026 · Updated 21 December 2026
+By [Ahmadreza Samadi](https://a-samadi.com/about.html) · 10 October 2026 · Updated 25 December 2026
+
+[How can sorting replies hide four mistakes when matching photos to listings?](https://a-samadi.com/writing/property-data-enrichment.html#photo-retest)
 
 ## What information are we connecting?
 
@@ -113,6 +115,8 @@ First confirm which property the photo shows. In this fictional test, the photo 
 Why change the order too? A rule chosen to fit the answers read just one number per row and got eight decisions right in two rounds. A third ordering of the same four cases exposed the shortcut. The rule attached two photos to the wrong listings and flagged both correct matches. [Check all three rounds](https://github.com/ahmadreza-smdi/ai-decision-check/tree/photo-retest-v1.0.0/property/order).
 
 [Download the offline test kit (ZIP)](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/photo-retest-v1.0.0/Samadi-Photo-Retest.zip). This exercise tests how a system uses verified IDs. It cannot tell which building appears in a photo.
+
+Before scoring, match each reply to its question ID. In the same fictional example, I sorted each round by listing number, lowest first, keeping tied rows in their original order. Round three came back in the order 2, 4, 1, 3. Pasting only the replies beside the original questions turned 8 correct decisions out of 12 into an apparent 12 out of 12. It hid two photos attached to the wrong listings and two unnecessary reviews. [Inspect the twelve rows (CSV)](https://a-samadi.com/assets/resources/samadi-photo-returns-v1.csv) · [Match the replies offline (ZIP)](https://a-samadi.com/assets/resources/Samadi-Photo-Returns-1.0.zip).
 
 ### How does this connect to my work?
 

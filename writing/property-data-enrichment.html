@@ -55,10 +55,10 @@
         "breadcrumb": {
           "@id": "https://a-samadi.com/writing/property-data-enrichment.html#breadcrumbs"
         },
-        "dateModified": "2026-12-21T17:34:04+03:30"
+        "dateModified": "2026-12-25T15:38:50+03:30"
       },
       "datePublished": "2026-10-10T20:30:06+03:30",
-      "dateModified": "2026-12-21T17:34:04+03:30",
+      "dateModified": "2026-12-25T15:38:50+03:30",
       "inLanguage": "en",
       "image": {
         "@type": "ImageObject",
@@ -234,7 +234,8 @@
 <p><span class="eyebrow">Practical guide · Property data</span></p>
 <h1>How does property data enrichment connect the right records?</h1>
 <span id="article-at-a-glance"></span><p class="lead">A property image becomes more useful when a reviewer can connect it to the correct property, inspect supporting records and see what remains uncertain. Property data enrichment brings those pieces together for further research.</p><aside class="key-points" aria-labelledby="upgrade-key-points"><h2 id="upgrade-key-points">Key points</h2><ul><li>Resolve the property identity before merging records.</li><li>Keep capture, event and update dates separate.</li><li>A joined record still needs evidence and human review.</li></ul></aside>
-<p class="byline">By <a href="/about.html" rel="author">Ahmadreza Samadi</a> · <time datetime="2026-10-10T20:30:06+03:30">10 October 2026</time> · Updated <time datetime="2026-12-21T17:34:04+03:30">21 December 2026</time></p>
+<p class="byline">By <a href="/about.html" rel="author">Ahmadreza Samadi</a> · <time datetime="2026-10-10T20:30:06+03:30">10 October 2026</time> · Updated <time datetime="2026-12-25T15:38:50+03:30">25 December 2026</time></p>
+<p><a href="#photo-retest">How can sorting replies hide four mistakes when matching photos to listings?</a></p>
 
 <h2>What information are we connecting?</h2>
 <p>An image observation answers a limited question: what appears in that image. A property record may add an identifier, a recorded characteristic or a dated note. The connection is useful when a person can follow each claim back to its source.</p>
@@ -265,7 +266,9 @@
 <section id="photo-retest"><h2>How do I test whether a photo goes on the right listing?</h2>
 <p>First confirm which property the photo shows. In this fictional test, the photo and listing use the same numbering system. A roof photo belongs to property 357. Put it beside listing 357, then beside listing 852. A system should attach it the first time and flag it for review the second time.</p>
 <p>Why change the order too? A rule chosen to fit the answers read just one number per row and got eight decisions right in two rounds. A third ordering of the same four cases exposed the shortcut. The rule attached two photos to the wrong listings and flagged both correct matches. <a href="https://github.com/ahmadreza-smdi/ai-decision-check/tree/photo-retest-v1.0.0/property/order">Check all three rounds</a>.</p>
-<p><a href="https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/photo-retest-v1.0.0/Samadi-Photo-Retest.zip">Download the offline test kit (ZIP)</a>. This exercise tests how a system uses verified IDs. It cannot tell which building appears in a photo.</p></section>
+<p><a href="https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/photo-retest-v1.0.0/Samadi-Photo-Retest.zip">Download the offline test kit (ZIP)</a>. This exercise tests how a system uses verified IDs. It cannot tell which building appears in a photo.</p>
+<p>Before scoring, match each reply to its question ID. In the same fictional example, I sorted each round by listing number, lowest first, keeping tied rows in their original order. Round three came back in the order 2, 4, 1, 3. Pasting only the replies beside the original questions turned 8 correct decisions out of 12 into an apparent 12 out of 12. It hid two photos attached to the wrong listings and two unnecessary reviews. <a href="/assets/resources/samadi-photo-returns-v1.csv" download>Inspect the twelve rows <bdi dir="ltr">(CSV)</bdi></a> · <a href="/assets/resources/Samadi-Photo-Returns-1.0.zip" download>Match the replies offline <bdi dir="ltr">(ZIP)</bdi></a>.</p>
+</section>
 <h3>How does this connect to my work?</h3>
 <p>Co-Founder &amp; CTO, <a href="/work/appraiva.html">Appraiva</a>. Appraiva is a US company in Cleveland, Ohio; he works remotely from Dubai. It builds AI tools that help real estate investors and developers find distressed and off-market properties through imagery analysis and enriched property data.</p>
 <p>The fictional records and proposed review steps above illustrate questions around those connections. They do not report a performed company test, a customer outcome or a particular Appraiva feature.</p>
