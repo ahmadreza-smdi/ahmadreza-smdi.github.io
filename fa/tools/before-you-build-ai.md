@@ -119,6 +119,8 @@ The evidence supports the intended action, failures have a clear fallback, and t
 
 شواهد پشتیبان، اقدام بعدی و هزینه بازبینی تعیین می‌کنند پاسخ چقدر مفید است. این برگه این انتخاب‌ها را در یک صفحه کنار هم می‌گذارد.
 
+پیش از استفاده از فایل، حتی اگر وضعیت «Ready» است، مطمئن شوید شناسهٔ هر تلاش مجدد دقیقاً با شناسهٔ یکی از نتایج یکسان است. فرمول‌ها در برگهٔ Results تا ردیف ۱۶ و در برگهٔ Attempts تا ردیف ۳۶ را حساب می‌کنند. [بررسی آفلاین تلاش‌های مجدد و هزینه‌های جاافتاده (ZIP)](https://a-samadi.com/assets/resources/Samadi-Retry-Check-1.0.zip)
+
 For the next step, record costs and acceptance decisions with the [AI workflow cost ledger](https://github.com/ahmadreza-smdi/ai-workflow-cost) or [experiment workbook (Excel, English)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/v0.1.1/AI-Workflow-Experiment.xlsx). [Three worked examples (ZIP, English)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/v0.1.2/AI-Cost-Worked-Examples.zip) show retries, no accepted results and explicitly known zero costs. The included teaching data are fictional. You supply the acceptance rule; these resources do not verify answer quality.
 
 [خواندن «از تصمیم شروع کنید، بعد هوش مصنوعی را بسازید» ←](https://a-samadi.com/fa/writing/start-with-the-decision.html)

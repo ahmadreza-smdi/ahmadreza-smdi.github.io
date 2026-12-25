@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/writing/ai-cost-per-verified-result.html"
 language: "fa"
 title: "هزینه ساخت ایجنت هوش مصنوعی چقدر است؟"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/writing/ai-cost-per-verified-result.html#article", "datePublished": "2026-09-24", "dateModified": "2026-12-17T14:38:20+03:30"}, {"entity": "https://a-samadi.com/fa/writing/ai-cost-per-verified-result.html", "dateModified": "2026-12-17T14:38:20+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/writing/ai-cost-per-verified-result.html#article", "datePublished": "2026-09-24", "dateModified": "2026-12-25T16:02:28+03:30"}, {"entity": "https://a-samadi.com/fa/writing/ai-cost-per-verified-result.html", "dateModified": "2026-12-25T16:02:28+03:30"}]
 ---
 
 تحلیل · اقتصاد محصولات هوش مصنوعی
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/fa/writing/ai-cost-per-verified-result.
 
 برای برآورد هزینه ساخت ایجنت هوش مصنوعی، هزینهٔ یک‌بارهٔ آماده‌سازی داده، اتصال و آزمون را از هزینهٔ ماهانهٔ استفاده، پشتیبانی و بازبینی جدا کنید. برای مقایسهٔ دو پیشنهاد، سهم راه‌اندازی و تمام هزینه‌های همان ماه را بر تعداد کارهای قابل قبول تقسیم کنید. [[منبع ۱]](https://github.com/ahmadreza-smdi/ai-workflow-cost) [[منبع ۲]](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/v0.1.0)
 
-نوشته [احمدرضا صمدی](https://a-samadi.com/fa/about.html) · ۲۴ سپتامبر ۲۰۲۶ · به‌روزرسانی ۱۷ دسامبر ۲۰۲۶ · [نسخه انگلیسی مقاله](https://a-samadi.com/writing/ai-cost-per-verified-result.html)
+نوشته [احمدرضا صمدی](https://a-samadi.com/fa/about.html) · ۲۴ سپتامبر ۲۰۲۶ · به‌روزرسانی ۲۵ دسامبر ۲۰۲۶ · [نسخه انگلیسی مقاله](https://a-samadi.com/writing/ai-cost-per-verified-result.html)
 
 ## در یک نگاه
 
@@ -77,6 +77,8 @@ dates: [{"entity": "https://a-samadi.com/fa/writing/ai-cost-per-verified-result.
 [ابزار ثبت هزینه فرایند هوش مصنوعی، نسخه 0.1.0](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/v0.1.0) · [راهنمای انگلیسی](https://github.com/ahmadreza-smdi/ai-workflow-cost#try-the-fictional-example)
 
 [فایل نمونهٔ ثبت هزینه‌ها](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/v0.1.0/examples/fictional-attempts.csv)
+
+پیش از استفاده از فایل، حتی اگر وضعیت «Ready» است، مطمئن شوید شناسهٔ هر تلاش مجدد دقیقاً با شناسهٔ یکی از نتایج یکسان است. فرمول‌ها در برگهٔ Results تا ردیف ۱۶ و در برگهٔ Attempts تا ردیف ۳۶ را حساب می‌کنند. [بررسی آفلاین تلاش‌های مجدد و هزینه‌های جاافتاده (ZIP)](https://a-samadi.com/assets/resources/Samadi-Retry-Check-1.0.zip)
 
 [فایل تمرین مقایسه فرایند دستی و هوش مصنوعی (XLSX، به زبان انگلیسی)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/v0.1.1/AI-Workflow-Experiment.xlsx)
 

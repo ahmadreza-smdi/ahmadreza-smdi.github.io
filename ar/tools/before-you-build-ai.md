@@ -109,6 +109,8 @@ A thinking aid by أحمدرضا صمدي, not a validated assessment. Complete 
 
 تحدد الأدلة الداعمة والإجراء التالي وتكلفة المراجعة مدى فائدة الإجابة. تجمع هذه الورقة تلك الخيارات في صفحة واحدة.
 
+قبل استخدام الملف، تأكّد من أن معرّف كل محاولة إضافية يطابق معرّف إحدى النتائج تمامًا حتى لو ظهرت كلمة «Ready». يشمل الحساب الصفوف حتى الصف ١٦ في ورقة Results وحتى الصف ٣٦ في ورقة Attempts. [تحقّق من المحاولات الإضافية والتكاليف المفقودة دون اتصال (ZIP)](https://a-samadi.com/assets/resources/Samadi-Retry-Check-1.0.zip)
+
 For the next step, record costs and acceptance decisions with the [AI workflow cost ledger](https://github.com/ahmadreza-smdi/ai-workflow-cost) or [experiment workbook (Excel, English)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/v0.1.1/AI-Workflow-Experiment.xlsx). [Three worked examples (ZIP, English)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/v0.1.2/AI-Cost-Worked-Examples.zip) show retries, no accepted results and explicitly known zero costs. The included teaching data are fictional. You supply the acceptance rule; these resources do not verify answer quality.
 
 [اقرأ «ابدأ بالقرار، ثم ابنِ الذكاء الاصطناعي» ←](https://a-samadi.com/ar/writing/start-with-the-decision.html)

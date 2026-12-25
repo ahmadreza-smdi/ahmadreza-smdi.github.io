@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/press.html"
 language: "ar"
 title: "السيرة المهنية والصورة الرسمية لأحمدرضا صمدي للصحافة"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi"}
-dates: [{"entity": "https://a-samadi.com/ar/press.html#press", "dateModified": "2026-12-21T13:13:04+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/press.html#press", "dateModified": "2026-12-25T16:02:28+03:30"}]
 ---
 
 أحمدرضا صمدي
@@ -134,9 +134,9 @@ Ahmad Samadi
 
 سجل تكلفة سير عمل الذكاء الاصطناعي وملف التجربة
 
-سجّل المحاولات المتكررة والفاشلة والتكاليف والنتائج المقبولة وفق معيارك. يقارن ملف التجربة سير العمل اليدوي والذكاء الاصطناعي ببيانات تعليمية افتراضية؛ تسميات القبول لا تتحقق مستقلاً من جودة المخرجات.
+سجّل المحاولات المتكررة والفاشلة والتكاليف والنتائج المقبولة وفق معيارك. يقارن ملف التجربة سير العمل اليدوي والذكاء الاصطناعي ببيانات تعليمية افتراضية؛ تسميات القبول لا تتحقق مستقلاً من جودة المخرجات. قبل استخدام الملف، تأكّد من أن معرّف كل محاولة إضافية يطابق معرّف إحدى النتائج تمامًا حتى لو ظهرت كلمة «Ready». يشمل الحساب الصفوف حتى الصف ١٦ في ورقة Results وحتى الصف ٣٦ في ورقة Attempts.
 
-[الكود والتعليمات](https://github.com/ahmadreza-smdi/ai-workflow-cost) · [تنزيل الملف الإنجليزي (XLSX)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/v0.1.1/AI-Workflow-Experiment.xlsx) · [ترخيص المشروع](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/v0.1.1/LICENSE)
+[الكود والتعليمات](https://github.com/ahmadreza-smdi/ai-workflow-cost) · [تحقّق من المحاولات الإضافية والتكاليف المفقودة دون اتصال (ZIP)](https://a-samadi.com/assets/resources/Samadi-Retry-Check-1.0.zip) · [تنزيل الملف الإنجليزي (XLSX)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/v0.1.1/AI-Workflow-Experiment.xlsx) · [ترخيص المشروع](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/v0.1.1/LICENSE)
 
 أداة فحص تواريخ نشر الفيديو
 

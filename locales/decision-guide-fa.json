@@ -59,7 +59,9 @@
     "Discuss a product decision →": "گفت‌وگو درباره یک تصمیم محصول ←",
     "Start with the decision: read the framework →": "از تصمیم شروع کنید: روش را بخوانید ←",
     "For property workflows, read ": "برای گردش‌کارهای املاک، بخوانید: ",
-    "where AI should stop in real estate": "مرز توقف هوش مصنوعی در املاک"
+    "where AI should stop in real estate": "مرز توقف هوش مصنوعی در املاک",
+    "Before using the workbook, match every retry to an exact result ID, even if the status says “Ready”. The last rows counted are 16 on Results and 36 on Attempts. ": "پیش از استفاده از فایل، حتی اگر وضعیت «Ready» است، مطمئن شوید شناسهٔ هر تلاش مجدد دقیقاً با شناسهٔ یکی از نتایج یکسان است. فرمول‌ها در برگهٔ Results تا ردیف ۱۶ و در برگهٔ Attempts تا ردیف ۳۶ را حساب می‌کنند. ",
+    "Check retries and missing charges offline (ZIP)": "بررسی آفلاین تلاش‌های مجدد و هزینه‌های جاافتاده (ZIP)"
   },
   "dynamic": {
     "A property researcher": "پژوهشگر املاک",

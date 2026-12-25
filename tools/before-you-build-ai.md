@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/tools/before-you-build-ai.html"
 language: "en"
 title: "Before You Build the AI | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/tools/before-you-build-ai.html#app", "dateModified": "2026-10-28T22:56:48+03:30"}]
+dates: [{"entity": "https://a-samadi.com/tools/before-you-build-ai.html#app", "dateModified": "2026-12-25T16:02:28+03:30"}]
 ---
 
 An interactive tool by Ahmadreza Samadi
@@ -107,6 +107,8 @@ The thinking behind the tool
 For property workflows, read [where AI should stop in real estate](https://a-samadi.com/writing/ai-human-review-real-estate.html).
 
 The supporting evidence, the next action and the cost of review determine whether an answer is useful. This worksheet puts those choices on one page.
+
+Before using the workbook, match every retry to an exact result ID, even if the status says “Ready”. The last rows counted are 16 on Results and 36 on Attempts. [Check retries and missing charges offline (ZIP)](https://a-samadi.com/assets/resources/Samadi-Retry-Check-1.0.zip)
 
 For the next step, record costs and acceptance decisions with the [AI workflow cost ledger](https://github.com/ahmadreza-smdi/ai-workflow-cost) or [experiment workbook (Excel, English)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/v0.1.1/AI-Workflow-Experiment.xlsx). [Three worked examples (ZIP, English)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/v0.1.2/AI-Cost-Worked-Examples.zip) show retries, no accepted results and explicitly known zero costs. The included teaching data are fictional. You supply the acceptance rule; these resources do not verify answer quality.
 
