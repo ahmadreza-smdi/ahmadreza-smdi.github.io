@@ -109,6 +109,8 @@ SOURCE_NOTES = {
         'In a text search of 900 fictional listings, changing 357 to ٣٥٧ in an Arabic request for a roof photo moved the right listing from first to 762nd. Few listings fell that far.',
         'In Ahmadreza Samadi’s Arabic test, writing the same property numbers with Arabic-Indic digits moved 399 of 900 correct listings out of the top ten. None entered. The catalogue kept Western digits throughout.',
         'One text model ranked fictional labels. It saw no images. These counts cannot establish how often a real system links a photo to the wrong property.',
+        'In Ahmadreza Samadi’s test of 900 fictional Arabic searches, finding 554 matches took 5,122 checks with ten results. After the digit change, finding 554 matches with 105 results took 56,955 or 56,956 checks. These are calculated inspections. No reviewer was timed.',
+        'Count one check per listing, in order. Stop at the right ID or at the end. The 346 unsuccessful searches alone used 346 × 105 = 36,330 checks. Listing 756 tied at positions 24 and 25, which explains the one-check difference.',
     ),
     'studies/ai-booking-confirmations/': (
         'Two people ask to view the same flat at 4 pm. Only one person can take the slot. Why did the assistant confirm both visits when the calendar shows just one?',
@@ -136,7 +138,7 @@ STUDY_FILES = {
     'studies/ai-instruction-test/': ('handoff-test.zip', 'answers-en.csv', 'scoring-example.zip', 'samadi-ai-instruction-test-en.ris'),
     'studies/ai-citation-stability/': ('citations.csv', 'study.zip', 'brief.pdf', 'samadi-ai-citation-stability-en.ris'),
     'studies/ai-booking-confirmations/': ('outcomes.csv', 'steps.csv', 'one-viewing.zip', 'samadi-ai-booking-confirmations-en.ris'),
-    'studies/ai-property-id-search/': ('case357.csv', 'from_ascii_10.csv', 'depths.csv', 'ranks.csv', 'paired_ids.csv', 'samadi-ai-property-id-search-en.ris'),
+    'studies/ai-property-id-search/': ('case357.csv', 'from_ascii_10.csv', 'depths.csv', 'ranks.csv', 'paired_ids.csv', 'review-work.csv', 'Samadi-Search-Work-1.0.zip', 'samadi-ai-property-id-search-en.ris'),
     'studies/business-ai/': ('review-limits.csv', 'research.zip', 'sources-en.ris'),
     'studies/ai-adoption-gap/': ('countries.csv', 'reproduce.zip', 'samadi-ai-adoption-gap-en.ris'),
     'studies/ai-summary-missing-clauses/': ('limits.csv', 'reproduce.zip', 'inputs.zip', 'samadi-ai-summary-missing-clauses-en.ris'),

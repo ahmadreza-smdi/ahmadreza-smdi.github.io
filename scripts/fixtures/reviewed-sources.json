@@ -4015,7 +4015,9 @@
       "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/photo-retest-v1.0.0",
       "https://a-samadi.com/ar/studies/ai-property-id-search/",
       "https://a-samadi.com/ar/studies/ai-property-id-search/samadi-ai-property-id-search-ar.ris",
-      "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/property-search-v1.0.0"
+      "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/property-search-v1.0.0",
+      "https://a-samadi.com/studies/ai-property-id-search/review-work.csv",
+      "https://a-samadi.com/studies/ai-property-id-search/Samadi-Search-Work-1.0.zip"
     ],
     "passages": [
       {
@@ -4055,9 +4057,51 @@
           "https://a-samadi.com/ar/studies/ai-property-id-search/samadi-ai-property-id-search-ar.ris",
           "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/property-search-v1.0.0"
         ]
+      },
+      {
+        "sha256": "cf0894e1a1ed240532a4800cda3dc6731905cf1e5d97e5c50152c370457f3ced",
+        "sources": [
+          "https://a-samadi.com/studies/ai-property-id-search/from_ascii_10.csv"
+        ]
+      },
+      {
+        "sha256": "4614da63fa8ef04b5a4164da0f72c17cfdff95153ccdb3bb75805cc88b9bdf75",
+        "sources": [
+          "https://a-samadi.com/studies/ai-property-id-search/depths.csv"
+        ]
+      },
+      {
+        "sha256": "4ca960f87e6df683a106467fc5ba2ff40855ebc279809ab7e8b5ea903eaf416c",
+        "sources": [
+          "https://a-samadi.com/studies/ai-property-id-search/case357.csv"
+        ]
+      },
+      {
+        "sha256": "fb9c87546e1aef1df931cd58546c7e16f03fe0bbe1eb1072775ada73f8ca916f",
+        "sources": [
+          "https://a-samadi.com/studies/ai-property-id-search/paired_ids.csv"
+        ]
+      },
+      {
+        "sha256": "1359bb84fbda1a87e8715f29927c17a52b9099f1b77417b8258f024194da5d19",
+        "sources": [
+          "https://a-samadi.com/studies/ai-property-id-search/review-work.csv"
+        ]
+      },
+      {
+        "sha256": "0001b79e1f1c4e7ca98a0f3a33e73b84bf6b1b5ba397d7d2e5088c78735f2c21",
+        "sources": [
+          "https://a-samadi.com/studies/ai-property-id-search/Samadi-Search-Work-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "bffbedc24e29df4fe8efbebb2dbac4177f4085576d89ee29aa3c6f882e99b8e3",
+        "sources": [
+          "https://a-samadi.com/studies/ai-property-id-search/ranks.csv"
+        ]
       }
     ],
-    "prose_sha256": "fa58f9069328617d17ef865d5becc825d396d25387cdefb279223323ec508d06"
+    "prose_sha256": "0a6ca1997165972c006ae8c3f98eabd330f4c06f798f26c3a1971e2b1cd29dfc"
   },
   "fa/studies/ai-property-id-search/index.html": {
     "references": [
@@ -4073,7 +4117,9 @@
       "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/photo-retest-v1.0.0",
       "https://a-samadi.com/fa/studies/ai-property-id-search/",
       "https://a-samadi.com/fa/studies/ai-property-id-search/samadi-ai-property-id-search-fa.ris",
-      "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/property-search-v1.0.0"
+      "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/property-search-v1.0.0",
+      "https://a-samadi.com/studies/ai-property-id-search/review-work.csv",
+      "https://a-samadi.com/studies/ai-property-id-search/Samadi-Search-Work-1.0.zip"
     ],
     "passages": [
       {
@@ -4113,9 +4159,51 @@
           "https://a-samadi.com/fa/studies/ai-property-id-search/samadi-ai-property-id-search-fa.ris",
           "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/property-search-v1.0.0"
         ]
+      },
+      {
+        "sha256": "1244b705a253ed3fb282a9d72878833531edc39ccc22e8f803c91106a5aeb087",
+        "sources": [
+          "https://a-samadi.com/studies/ai-property-id-search/from_ascii_10.csv"
+        ]
+      },
+      {
+        "sha256": "0644c20599d67b573236562ae75e92c6457bb72e0c6e39d3c3d27219f562eadc",
+        "sources": [
+          "https://a-samadi.com/studies/ai-property-id-search/depths.csv"
+        ]
+      },
+      {
+        "sha256": "6213bb18f1d7aa66a55525ae9b5252240ba556e2aa45bf7db9e1a931509b14fb",
+        "sources": [
+          "https://a-samadi.com/studies/ai-property-id-search/case357.csv"
+        ]
+      },
+      {
+        "sha256": "3d1539f8028f4c45a9749bd670fbf0e8f65d399a998c07542b3d15f85e24ec62",
+        "sources": [
+          "https://a-samadi.com/studies/ai-property-id-search/paired_ids.csv"
+        ]
+      },
+      {
+        "sha256": "8b16f6e95a4240a6d39fadbdf477cbccfb9cc6f46dcd51fdc909a33083927811",
+        "sources": [
+          "https://a-samadi.com/studies/ai-property-id-search/review-work.csv"
+        ]
+      },
+      {
+        "sha256": "7c645ab26149c53160d4100cca9960226d2020de2ac4efb86db8f9ff6078a486",
+        "sources": [
+          "https://a-samadi.com/studies/ai-property-id-search/Samadi-Search-Work-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "6d289a2497b2125dab3a8aefe50ea0e1b41d698f79e367b7bd23beb419b4c30c",
+        "sources": [
+          "https://a-samadi.com/studies/ai-property-id-search/ranks.csv"
+        ]
       }
     ],
-    "prose_sha256": "7382945f0eb0dc6efa13519498f15d54e2b974831ae16b4017a39fd20e323a37"
+    "prose_sha256": "6606867ed9f298a5b4076c01374acf3ba2a8f079afdcb3904acd7bb9a646a49c"
   },
   "studies/ai-property-id-search/index.html": {
     "references": [
@@ -4131,7 +4219,9 @@
       "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/photo-retest-v1.0.0",
       "https://a-samadi.com/studies/ai-property-id-search/",
       "https://a-samadi.com/studies/ai-property-id-search/samadi-ai-property-id-search-en.ris",
-      "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/property-search-v1.0.0"
+      "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/property-search-v1.0.0",
+      "https://a-samadi.com/studies/ai-property-id-search/review-work.csv",
+      "https://a-samadi.com/studies/ai-property-id-search/Samadi-Search-Work-1.0.zip"
     ],
     "passages": [
       {
@@ -4171,8 +4261,50 @@
           "https://a-samadi.com/studies/ai-property-id-search/samadi-ai-property-id-search-en.ris",
           "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/property-search-v1.0.0"
         ]
+      },
+      {
+        "sha256": "49b7ef708b0d85111280f4b2ffaeb1ea2cc49345adaee46c24dbb1dbeb42b873",
+        "sources": [
+          "https://a-samadi.com/studies/ai-property-id-search/from_ascii_10.csv"
+        ]
+      },
+      {
+        "sha256": "3ac1079984cb354bf3e29e57c3a9696e7c9fc23273941af2389564155869e520",
+        "sources": [
+          "https://a-samadi.com/studies/ai-property-id-search/depths.csv"
+        ]
+      },
+      {
+        "sha256": "69089cea74e9f15f05f43329d963b355afeddff451b9cde185415c4399291323",
+        "sources": [
+          "https://a-samadi.com/studies/ai-property-id-search/case357.csv"
+        ]
+      },
+      {
+        "sha256": "a7f0d056b7814da8714608a89b21441dbedb62716b2a93bd68c57c81edeeb4ae",
+        "sources": [
+          "https://a-samadi.com/studies/ai-property-id-search/paired_ids.csv"
+        ]
+      },
+      {
+        "sha256": "aeb2e1a7a0bafbf518f3680b6657d3bd5674045380b2b8ef3c1c0432b42ad8a9",
+        "sources": [
+          "https://a-samadi.com/studies/ai-property-id-search/review-work.csv"
+        ]
+      },
+      {
+        "sha256": "2de551d64c7af91122db5534e7796ee9c2e160665d52c72d35f65fdc6844564d",
+        "sources": [
+          "https://a-samadi.com/studies/ai-property-id-search/Samadi-Search-Work-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "bb6af77514b22ffd8e7c10944307cc5a75fe66bf289a99ab47bc6c7cb18089a3",
+        "sources": [
+          "https://a-samadi.com/studies/ai-property-id-search/ranks.csv"
+        ]
       }
     ],
-    "prose_sha256": "99d0298a037c2bf03c8f92f182fc2d589c3e2f42a2b7226fcc6f8f58184c88ba"
+    "prose_sha256": "f7c7cdc248df5639db29165cf36d2b1c7e598ea03938705eb4570c01e84f29e2"
   }
 }

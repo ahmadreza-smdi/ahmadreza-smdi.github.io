@@ -23,7 +23,7 @@
       "author": {
         "@id": "https://a-samadi.com/#person"
       },
-      "dateModified": "2026-12-25T17:12:29+03:30",
+      "dateModified": "2026-12-25T18:12:51+03:30",
       "isAccessibleForFree": true,
       "breadcrumb": {
         "@id": "https://a-samadi.com/studies/ai-property-id-search/#breadcrumbs"
@@ -191,7 +191,7 @@
 <div><div class="eyebrow">Business AI tests · Property search</div>
 <h1>Can AI search miss the same property ID?</h1>
 <p class="intro">In a text search of 900 fictional listings, changing 357 to ٣٥٧ in an Arabic request for a roof photo moved the right listing from first to 762nd. Few listings fell that far.</p>
-<div class="actions"><a href="#example">What changed?</a> <a href="#review">Try the test</a> <a href="#method">Method</a> <a href="#data">Data and code</a></div>
+<div class="actions"><a href="#example">What changed?</a> <a href="#workload">Review workload</a> <a href="#review">Try the test</a> <a href="#method">Method</a> <a href="#data">Data and code</a></div>
 <p class="by"><a href="https://a-samadi.com/about.html">Ahmadreza Samadi</a> · AI-assisted analysis and writing</p></div>
 <figure><figcaption class="kicker">Same number, same catalogue</figcaption><table data-markdown-table><caption>Arabic roof search · 900 listings</caption><thead><tr><th scope="col">Digits typed</th><th scope="col">First ID</th><th scope="col">Rank of 357</th></tr></thead><tbody><tr><th scope="row">357</th><td>357</td><td>1</td></tr>
 <tr><th scope="row">٣٥٧</th><td>358</td><td>762</td></tr></tbody></table>
@@ -201,17 +201,23 @@
 <div class="wrap">
 <section class="block" id="example"><div><h2>How many correct listings disappeared?</h2>
 <p>Compare “<bdi lang="ar" dir="rtl">العقار 357 · صورة السطح</bdi>” with “<bdi lang="ar" dir="rtl">العقار ٣٥٧ · صورة السطح</bdi>”. The correct catalogue entry stays “<bdi lang="ar" dir="rtl">الإعلان 357</bdi>”.</p>
-<p>In Ahmadreza Samadi’s Arabic test, writing the same property numbers with Arabic-Indic digits moved 399 of 900 correct listings out of the top ten. None entered. The catalogue kept Western digits throughout.</p>
-<p>After inspecting the results I tried a wider list. With Arabic-Indic digits, even 100 results included the target in only 542 cases. Ten results with Western digits covered 554.</p>
-<p>Property 357 was an extreme example. Among the 554 targets originally in the top ten, only ten fell to rank 762 or lower. The median new position was 29. I chose 357 before the run and checked its typicality afterward.</p>
+<p>In Ahmadreza Samadi’s Arabic test, writing the same property numbers with Arabic-Indic digits moved 399 of 900 correct listings out of the top ten. None entered. The catalogue kept Western digits throughout. Count both the <a href="https://a-samadi.com/studies/ai-property-id-search/from_ascii_10.csv">listings that left the top ten and those that entered</a> when the digits changed.</p>
+<p>After inspecting the results I tried a wider list. With Arabic-Indic digits, even 100 results included the target in only 542 cases. Ten results with Western digits covered 554. Compare <a href="https://a-samadi.com/studies/ai-property-id-search/depths.csv">six list sizes</a> with the same catalogue.</p>
+<p>Property 357 was an extreme example. Among the 554 targets originally in the top ten, only ten fell to rank 762 or lower. The median new position was 29. I chose 357 before the run and checked its typicality afterward. Start with the <a href="https://a-samadi.com/studies/ai-property-id-search/case357.csv">54 searches for property 357</a> to see which listing came first.</p>
 <p>One text model ranked fictional labels. It saw no images. These counts cannot establish how often a real system links a photo to the wrong property.</p></div>
 <figure><table data-markdown-table><caption>Correct listing in the first ten of 900</caption><thead><tr><th scope="col">Roof query</th><th scope="col">Before</th><th scope="col">After</th></tr></thead><tbody><tr><th scope="row">Arabic</th><td>554</td><td>155</td></tr>
 <tr><th scope="row">Persian</th><td>612</td><td>133</td></tr></tbody></table><p>In Persian, 480 dropped out and one entered when 357 became ۳۵۷. The difference between totals hides the gain.</p></figure></section>
 <section class="narrow" id="comparison"><h2>If the total recovers, who is still missing?</h2>
-<p>In Ahmadreza Samadi’s Arabic text search, 554 of 900 requests returned the right listing in the original ten suggestions. After the digit change, it took 105 suggestions per request to reach 554 again. Only 447 properties appeared both times. The second search lost 107 and gained 107.</p>
+<p>In Ahmadreza Samadi’s Arabic text search, 554 of 900 requests returned the right listing in the original ten suggestions. After the digit change, it took 105 suggestions per request to reach 554 again. Only 447 properties appeared both times. The second search lost 107 and gained 107. Use the <a href="https://a-samadi.com/studies/ai-property-id-search/paired_ids.csv">paired property IDs</a> to see which earlier matches went missing.</p>
 <p>Property 357 fell from first to 762nd. Property 128 went from 13th to 100th. It ranked worse, yet the larger list let it through. The two changes cancel in the total.</p>
 <p>I compared the longer lists after seeing the results. Both the digits and the list size changed. I did not measure review time.</p>
 <p><a href="https://a-samadi.com/studies/ai-property-id-search/paired_ids.csv">Compare the property IDs · CSV</a></p></section>
+<section class="narrow" id="workload"><h2>How many checks did the 554 matches take?</h2>
+<p>In Ahmadreza Samadi’s test of 900 fictional Arabic searches, finding 554 matches took 5,122 checks with ten results. After the digit change, finding 554 matches with 105 results took 56,955 or 56,956 checks. These are calculated inspections. No reviewer was timed.</p>
+<p>Count one check per listing, in order. Stop at the right ID or at the end. The 346 unsuccessful searches alone used 346 × 105 = 36,330 checks. Listing 756 tied at positions 24 and 25, which explains the one-check difference. <a href="https://a-samadi.com/studies/ai-property-id-search/review-work.csv">Check the inspection counts · CSV</a></p>
+<p>Could you skip the difficult requests? Suppose you knew the new ranks and could skip any request for free. You still have to read each chosen list from the top. Even with all 900 listings available, 5,122 checks would cover at most 340 matches. The cheapest 341 need at least 5,132 checks in total. <a href="https://a-samadi.com/studies/ai-property-id-search/Samadi-Search-Work-1.0.zip">Download the offline calculator, source and tests · ZIP</a></p>
+<p>Ask a supplier to show both totals at the same limit. At ten results, the changed digits gave 155 matches in 8,146 checks. A direct ID lookup can avoid this work when the issuer and number are trustworthy.</p>
+<p>Extract the ZIP and open Samadi-Search-Work.html. Choose Arabic requests. The calculator lets you change the list size or the number of checks.</p></section>
 <section class="narrow" id="review"><h2>Can your reviewer find the right record?</h2>
 <p>Ask to see the list before the final ID check. Keep the catalogue and the words fixed. Change only how the query number is written. Record the target’s rank both times, including a missing result.</p>
 <details><summary>Why check the ID first?</summary><p>This register has one verified issuer, no duplicates and three equivalent ways to write a number. Matching that number directly retrieves all 900 by construction. Formatting both sides as 357 and still using text search retrieved just 554 in the Arabic roof test at ten results.</p></details>
@@ -219,7 +225,7 @@
 <p><a href="https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/property-search-v1.0.0/Samadi-Listing-357.html">Recalculate the ranks offline · HTML</a><br> Open Samadi-Listing-357.html on your device. Choose Arabic search text and a ten-result limit. In the second comparison, try 105. Download both lists and compare the property numbers.</p>
 <p><a href="https://a-samadi.com/studies/business-ai/#photo-test">Check whether the photo belongs on the listing</a></p></section>
 <section class="narrow" id="method"><h2>How the search was tested</h2>
-<p>I ran a multilingual MiniLM text model on numbers 100 to 999. Each catalogue contained one listing per number. The search referred to a roof or kitchen. Every correct listing was present.</p>
+<p>I ran a multilingual MiniLM text model on numbers 100 to 999. Each catalogue contained one listing per number. The search referred to a roof or kitchen. Every correct listing was present. The <a href="https://a-samadi.com/studies/ai-property-id-search/ranks.csv">48,600 rankings</a> show the highest and lowest possible rank when scores tie.</p>
 <details><summary>How were ties counted?</summary><p>The 48,600 rankings cover three languages, two subjects and three digit sets on each side. Scores were rounded to seven decimal places. No tie affected the target at ten results. At twenty results two targets straddled the cutoff. I counted them separately. The same records appear repeatedly.</p></details>
 <p><a href="https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/photo-retest-v1.0.0">Earlier exercise on property records</a></p>
 <h3 id="cite">Citation</h3>
