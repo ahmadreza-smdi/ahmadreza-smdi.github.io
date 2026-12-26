@@ -147,3 +147,5 @@ Decide in advance what counts as a warning. Ask two people to review replies sep
 [Check whether a signed amendment reached the assistant before judging its summary](https://a-samadi.com/studies/ai-summary-missing-clauses/)
 
 [Ahmadreza Samadi](https://a-samadi.com/about.html), Co-Founder & CTO, Appraiva. Co-Founder & CEO, Royal Abraj Group. Neither company took part. Prepared with AI assistance.
+
+[01 Delivery](https://a-samadi.com/tools/review-ai-answers/#delivery) · [02 Leave](https://a-samadi.com/tools/review-ai-answers/#leave) · [03 Payroll](https://a-samadi.com/tools/review-ai-answers/#payroll) · [Why review agreements?](https://a-samadi.com/tools/review-ai-answers/#findings)

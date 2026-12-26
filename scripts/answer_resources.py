@@ -161,6 +161,30 @@ def markdown(text, path, *, metadata=True):
                 buf.append(inline(child))
         emit(''.join(buf),prefix)
     visit(roots[0])
+    # Standalone text mirrors can point readers to these sections of the HTML.
+    # Keep the catalogue excerpt, menus, hidden activities and other pages unchanged.
+    if metadata:
+        fragments = {
+            'tools/review-ai-answers/index.html': ('delivery', 'leave', 'payroll', 'findings'),
+            **{locale + 'studies/ai-instruction-test/index.html': ('example', 'scoring', 'files')
+               for locale in ('', 'fa/', 'ar/')},
+        }.get(path, ())
+        if fragments:
+            def excluded(el):
+                return ('hidden' in el.attrs or el.get('aria-hidden') == 'true'
+                        or el.tag in SKIP - {'nav'} or MODULES.intersection(el.get('class').split()))
+            content = list(descendants(roots[0]))
+            links = []
+            for fragment in fragments:
+                anchors = [el for el in content if el.tag == 'a' and el.get('href') == '#' + fragment
+                           and el.within(lambda a: a.tag == 'nav') and not el.within(excluded)]
+                targets = [el for el in document.elements if el.get('id') == fragment]
+                if (len(anchors) != 1 or len(targets) != 1 or targets[0] not in content
+                        or targets[0].within(excluded) or not inline(anchors[0])):
+                    raise ValueError(f'{path}: review the section link to #{fragment}')
+                links.append(inline(anchors[0]))
+            emit(' · '.join(links))
+
     # Keep editorial, web page and media dates distinct. No inferred dates.
     body = '\n\n'.join(lines) + '\n'
     if re.search(r'\braia\b', body, re.I):

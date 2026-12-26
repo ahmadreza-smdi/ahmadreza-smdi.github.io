@@ -77,3 +77,5 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-instruction-test/#page", 
 [دریافت مشخصات این منبع (RIS)](https://a-samadi.com/fa/studies/ai-instruction-test/samadi-ai-instruction-test-fa.ris)
 
 برای تهیهٔ مثال‌ها، ترجمه و بررسی از هوش مصنوعی کمک گرفته شده است. این کار بازبینی انسانی مستقل نداشته است.
+
+[مثال سفارش چاپ](https://a-samadi.com/fa/studies/ai-instruction-test/#example) · [مقایسهٔ امتیازها](https://a-samadi.com/fa/studies/ai-instruction-test/#scoring) · [دریافت بسته](https://a-samadi.com/fa/studies/ai-instruction-test/#files)

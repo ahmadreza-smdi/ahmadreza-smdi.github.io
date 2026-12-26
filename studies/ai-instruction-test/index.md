@@ -77,3 +77,5 @@ Ahmadreza Samadi (2026). [How to test missed AI instructions](https://a-samadi.c
 [Download this reference (RIS)](https://a-samadi.com/studies/ai-instruction-test/samadi-ai-instruction-test-en.ris)
 
 AI assisted with the examples, translations and checks. No independent human review has been completed.
+
+[See the print order](https://a-samadi.com/studies/ai-instruction-test/#example) · [Compare scores](https://a-samadi.com/studies/ai-instruction-test/#scoring) · [Get the kit](https://a-samadi.com/studies/ai-instruction-test/#files)
