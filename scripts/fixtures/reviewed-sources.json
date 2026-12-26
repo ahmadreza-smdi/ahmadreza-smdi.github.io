@@ -3986,13 +3986,18 @@
     "prose_sha256": "650440e0a220aa0f60c279e51df1fa3dd4dca46f2269108195cb6012201a291b"
   },
   "ar/writing/property-data-enrichment.html": {
-    "prose_sha256": "44109f8347eba42b6380c1bc78ea66b3e5cab44b8badbcd7b60e255c38555605",
+    "prose_sha256": "e9f04e3bb405d8723bf5273efacba2e35ae6cd41b1530dd83e3810f996ec7131",
     "references": [
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/photo-retest-v1.0.0/property/order/README.ar.md",
       "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/photo-retest-v1.0.0/Samadi-Photo-Retest.zip",
       "/assets/resources/samadi-photo-returns-v1.csv",
       "/assets/resources/Samadi-Photo-Returns-1.0.zip",
-      "https://a-samadi.com/ar/studies/ai-property-id-search/"
+      "https://a-samadi.com/ar/studies/ai-property-id-search/",
+      "https://a-samadi.com/ar/studies/business-ai/#photo-test",
+      "/ar/about.html",
+      "/writing/property-data-enrichment.html",
+      "https://a-samadi.com/ar/writing/property-data-enrichment.html#photo-retest",
+      "/ar/work/appraiva.html"
     ],
     "passages": [
       {
@@ -4019,17 +4024,46 @@
         "sources": [
           "https://a-samadi.com/ar/studies/ai-property-id-search/"
         ]
+      },
+      {
+        "sha256": "1e33752ee6b2fe7b59af170e5f63e0e02529b93030d95a4ef6443224f363fe81",
+        "sources": [
+          "https://a-samadi.com/ar/studies/business-ai/#photo-test"
+        ]
+      },
+      {
+        "sha256": "9fcf18e563ed767b5e57952ca8fa8877d079c784741f5b243d74457e2b816e6e",
+        "sources": [
+          "/ar/about.html",
+          "/writing/property-data-enrichment.html"
+        ]
+      },
+      {
+        "sha256": "8748914e4b2a8b224597ee66fdbf1cd092c45b2ef214cf1b521af8241a19b4cd",
+        "sources": [
+          "https://a-samadi.com/ar/writing/property-data-enrichment.html#photo-retest"
+        ]
+      },
+      {
+        "sha256": "20442ee495359e383fd5c3679cbf1930e3ded109c0a0913fd5f5d24faee46d06",
+        "sources": [
+          "/ar/work/appraiva.html"
+        ]
       }
     ]
   },
   "writing/property-data-enrichment.html": {
-    "prose_sha256": "38d0b827e541263fe99cfb93015fceb1012102f8f41ae9acc7aad62b8884719c",
+    "prose_sha256": "ff989398e22c5cb1da7c5eb0e66f5ff9144e6239984547143fb5e970de49bda8",
     "references": [
       "https://github.com/ahmadreza-smdi/ai-decision-check/tree/photo-retest-v1.0.0/property/order",
       "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/photo-retest-v1.0.0/Samadi-Photo-Retest.zip",
       "/assets/resources/samadi-photo-returns-v1.csv",
       "/assets/resources/Samadi-Photo-Returns-1.0.zip",
-      "https://a-samadi.com/studies/ai-property-id-search/"
+      "https://a-samadi.com/studies/ai-property-id-search/",
+      "https://a-samadi.com/studies/business-ai/#photo-test",
+      "/about.html",
+      "https://a-samadi.com/writing/property-data-enrichment.html#photo-retest",
+      "/work/appraiva.html"
     ],
     "passages": [
       {
@@ -4039,7 +4073,7 @@
         ]
       },
       {
-        "sha256": "d35d6819e75dd20765912116133a87e21f3a1a410bfcbf0ea77a304540d11396",
+        "sha256": "d58d0c82a8150b06a166e0966aea87bf3665f3eaa8234423d9e74f390d4f26e4",
         "sources": [
           "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/photo-retest-v1.0.0/Samadi-Photo-Retest.zip"
         ]
@@ -4055,6 +4089,30 @@
         "sha256": "620dc8d84973537acf1ba277631043e0499ba1050694238b070e31299d60659d",
         "sources": [
           "https://a-samadi.com/studies/ai-property-id-search/"
+        ]
+      },
+      {
+        "sha256": "b40ab86ad4e85e0efce151176800d083a2a6e8c6aa8365456ae025011bd11deb",
+        "sources": [
+          "https://a-samadi.com/studies/business-ai/#photo-test"
+        ]
+      },
+      {
+        "sha256": "83bdf3088b1c58faaf902a13aaccc4238ad14119149657d44d216242367150d1",
+        "sources": [
+          "/about.html"
+        ]
+      },
+      {
+        "sha256": "fc3aa91f68146ba3eeb765a0234731ef58c185d0773818466c99a074c68ca810",
+        "sources": [
+          "https://a-samadi.com/writing/property-data-enrichment.html#photo-retest"
+        ]
+      },
+      {
+        "sha256": "217813d9c5821d31d99d2c80de3089ecdae6774ffa3cd3e93be197fdffbf6b93",
+        "sources": [
+          "/work/appraiva.html"
         ]
       }
     ]
@@ -4399,5 +4457,67 @@
       }
     ],
     "prose_sha256": "f7c7cdc248df5639db29165cf36d2b1c7e598ea03938705eb4570c01e84f29e2"
+  },
+  "now.html": {
+    "prose_sha256": "b29352ed7493496627c5a973ad65a363941ecb10c0b769f580d62e52f9a3f789",
+    "references": [
+      "https://a-samadi.com/watch/business-ai-evaluation-cases.html",
+      "https://a-samadi.com/tools/ai-support-retest/",
+      "https://a-samadi.com/writing/property-data-enrichment.html#photo-retest"
+    ],
+    "passages": [
+      {
+        "sha256": "48f38643fbe0a33254c1c2851719a52cbdf14dec798ef084db6b4bf97fe98d7b",
+        "sources": [
+          "https://a-samadi.com/watch/business-ai-evaluation-cases.html",
+          "https://a-samadi.com/tools/ai-support-retest/"
+        ]
+      },
+      {
+        "sha256": "011c4b6c2b9d539ff18b10c5a1b12907ea122000b5cbd44b14ecb5f556c3c8ec",
+        "sources": [
+          "https://a-samadi.com/writing/property-data-enrichment.html#photo-retest"
+        ]
+      }
+    ]
+  },
+  "press.html": {
+    "prose_sha256": "e52e3a649cfe1cf555b16ce41683e8f5f2375a0d535f34a10ba133caeda8b81e",
+    "references": [
+      "/studies/business-ai/#photo-test",
+      "/studies/business-ai/#documents",
+      "https://a-samadi.com/press.html#film-tests",
+      "https://a-samadi.com/writing/property-data-enrichment.html#photo-retest",
+      "https://a-samadi.com/tools/ai-support-retest/",
+      "https://a-samadi.com/watch/business-ai-evaluation-cases.html"
+    ],
+    "passages": [
+      {
+        "sha256": "3bfa52f9d13e55cc83cc9874bbc24f5a3e2f122cb876f7c4f4846b65d1ee9717",
+        "sources": [
+          "/studies/business-ai/#photo-test",
+          "/studies/business-ai/#documents",
+          "https://a-samadi.com/press.html#film-tests"
+        ]
+      },
+      {
+        "sha256": "8be1d4520ae9d1c7a806247c8d27d3cd890c4feb58d32e47938cb43a5927022f",
+        "sources": [
+          "https://a-samadi.com/writing/property-data-enrichment.html#photo-retest"
+        ]
+      },
+      {
+        "sha256": "ed4814e34a417b027489f7b35430a66664316f3a3593ddded08c373ce4ddbde6",
+        "sources": [
+          "https://a-samadi.com/tools/ai-support-retest/"
+        ]
+      },
+      {
+        "sha256": "8a406ddaa1755ce6487ec4f3ad9abfa425c5222a2d89a6db9c3070cc91c65eba",
+        "sources": [
+          "https://a-samadi.com/watch/business-ai-evaluation-cases.html"
+        ]
+      }
+    ]
   }
 }

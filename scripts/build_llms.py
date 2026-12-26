@@ -56,6 +56,7 @@ BUSINESS_PATHS = (
     'writing/build-ai-run-a-business.html',
     'studies/ai-document-conflicts/',
     'tools/ai-document-test/',
+    'tools/ai-support-retest/',
     'tools/review-ai-answers/',
     'writing/compare-two-documents/',
     'writing/connected-ai-apps.html',
@@ -68,6 +69,15 @@ BUSINESS_PATHS = (
 # Keep findings, scope and caveats together. Check every sentence against visible
 # source copy. A missing qualification needs review, never silent removal.
 SOURCE_NOTES = {
+    'tools/ai-support-retest/': (
+        'In one split of a GPT-4.1 simulation, 30 tasks passed twice. Eight of those failed at least one of the two remaining checks.',
+        'These figures cannot predict customer incidents or rank today’s products.',
+        'The benchmark team supplied the simulated conversations and scores. Ahmadreza Samadi compared the two decision rules. This analysis has no independent review or endorsement.',
+    ),
+    'writing/property-data-enrichment.html': (
+        'A genuine photo can still be on the wrong listing. In this fictional AI test, both records use the same numbering system. Keep listing 357 fixed and verify each photo’s source. The system should attach the photo of property 357 and flag the photo of 852 for review.',
+        'This exercise tests how a system uses verified IDs. It cannot tell which building appears in a photo.',
+    ),
     'tools/review-ai-answers/': (
         'In my document study, two AI judges gave the same initial label to 709 of 720 public replies. A later consistency check changed seven of those shared judgments.',
         'The later check happened after the totals were visible. The judges and assistants came from one provider. No human independently validated the labels. These changes cannot establish a general error rate.',
@@ -134,6 +144,7 @@ SOURCE_NOTES = {
     ),
 }
 STUDY_FILES = {
+    'writing/property-data-enrichment.html': ('/assets/resources/samadi-photo-returns-v1.csv', '/assets/resources/Samadi-Photo-Returns-1.0.zip'),
     'studies/ai-document-conflicts/': ('breakdown.csv', 'rebuild.zip'),
     'studies/business-ai-adoption/': ('report.pdf', 'reproduce.zip', 'samadi-business-ai-adoption-en.ris'),
     'studies/ai-instruction-test/': ('handoff-test.zip', 'answers-en.csv', 'scoring-example.zip', 'samadi-ai-instruction-test-en.ris'),

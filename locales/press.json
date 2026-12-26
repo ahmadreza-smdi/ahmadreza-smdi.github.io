@@ -841,7 +841,25 @@
         "software_example": "Which invoices would need a second look if you changed AI suppliers? In Samadi’s fictional example, reviewers accept 80 of 100 invoices under each workflow at $0.625 per accepted invoice. If only 60 pass both reviews, 40 decisions change.",
         "software_title": "AI workflow cost ledger, version 0.2.0",
         "identifier_result": "In Ahmadreza Samadi’s Arabic search experiment, changing only the digits in a property number moved 399 correct listings out of the top ten. None entered. The model ranked fictional text for 900 properties and saw no photos.",
-        "identifier_paper": "Can AI search miss the same property ID?"
+        "identifier_paper": "Can AI search miss the same property ID?",
+        "example_heading": "Which example should I cite?",
+        "citation_examples": {
+          "photos": {
+            "before": "For a scoring mistake, see ",
+            "label": "Samadi’s property photo exercise",
+            "after": ". Sorting the replies hid four errors in twelve fictional decisions."
+          },
+          "support": {
+            "before": "For repeatability, see the ",
+            "label": "AI support agent retest calculator",
+            "after": ". In one split of a telecom simulation, 30 tasks passed twice. Eight of those failed at least one of the two reserved checks."
+          },
+          "film": {
+            "before": "For a demo that leaves out a critical request, see the ",
+            "label": "bakery film and transcript",
+            "after": ". The bakery and its orders are fictional."
+          }
+        }
       },
       "fa": {
         "bios": "مجموعهٔ بیوگرافی‌ها",

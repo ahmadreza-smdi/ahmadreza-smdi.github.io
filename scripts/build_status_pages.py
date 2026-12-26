@@ -203,6 +203,14 @@ def render(data, page, language):
         parts.extend(f'<p>{mixed(paragraph, language)}</p>' for paragraph in section["paragraphs"])
         if "study" in section:
             parts[-1] = parts[-1].removesuffix("</p>") + " " + link(section["study"], language) + "</p>"
+        if section["id"] == "focus" and "support_example" in copy:
+            sample = copy["support_example"]
+            parts.append(
+                f'<p>{escape(sample["question"])}'
+                f'<a href="{BASE}watch/business-ai-evaluation-cases.html">{escape(sample["film"])}</a>'
+                f'{escape(sample["second_question"])}'
+                f'<a href="{BASE}tools/ai-support-retest/">{escape(sample["calculator"])}</a>'
+                f'{escape(sample["after"])}</p>')
         if len(section["links"]) == 1:
             parts.append('<p>' + link(section["links"][0], language) + '</p>')
         else:
@@ -213,7 +221,14 @@ def render(data, page, language):
         parts += ['<section aria-labelledby="property-search">',
                   f'<h2 id="property-search">{escape(test["heading"])}</h2>',
                   f'<p>{escape(test["text"])} '
-                  f'<a href="/studies/ai-property-id-search/">{escape(test["label"])}</a></p></section>']
+                  f'<a href="/studies/ai-property-id-search/">{escape(test["label"])}</a></p>']
+        if "matching" in test:
+            sample = test["matching"]
+            parts.append(
+                f'<p>{escape(sample["before"])}'
+                f'<a href="{BASE}writing/property-data-enrichment.html#photo-retest">{escape(sample["label"])}</a>'
+                f'{escape(sample["after"])}</p>')
+        parts[-1] += "</section>"
     if copy.get("contact_copy"):
         parts += ['<section aria-labelledby="enquiries">',
                   f'<h2 id="enquiries">{escape(copy["contact_heading"])}</h2>',

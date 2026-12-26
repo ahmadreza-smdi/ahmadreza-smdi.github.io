@@ -123,7 +123,19 @@
           "property_search": {
             "heading": "Can a reviewer find the right property?",
             "text": "I tested a search model with 900 fictional listings. In Persian, I changed how I wrote each property number, for example from 357 to ۳۵۷. The correct listing dropped out of the first ten results in 480 searches and entered in one.",
-            "label": "Try the property search test"
+            "label": "Try the property search test",
+            "matching": {
+              "before": "Finding the record is only the first step. A genuine photo can still be on the wrong listing. ",
+              "label": "Check which listing gets the photo",
+              "after": " in a separate fictional exercise."
+            }
+          },
+          "support_example": {
+            "question": "What did the demo leave out? ",
+            "film": "Watch the bakery demo",
+            "second_question": " to see the detail a fictional assistant missed in a customer’s order. Then ask a different question. Is passing twice enough? ",
+            "calculator": "Try the support agent retest calculator",
+            "after": " to see what later runs caught in a separate simulation."
           }
         },
         "fa": {

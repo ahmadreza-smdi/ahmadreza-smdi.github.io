@@ -3,16 +3,16 @@ canonical: "https://a-samadi.com/ar/writing/property-data-enrichment.html"
 language: "ar"
 title: "إثراء البيانات وربط الصورة بالعقار الصحيح | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/writing/property-data-enrichment.html#article", "datePublished": "2026-10-10T20:30:06+03:30", "dateModified": "2026-12-25T17:12:29+03:30"}, {"entity": "https://a-samadi.com/ar/writing/property-data-enrichment.html", "dateModified": "2026-12-25T17:12:29+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/writing/property-data-enrichment.html#article", "datePublished": "2026-10-10T20:30:06+03:30", "dateModified": "2026-12-26T13:26:59+03:30"}, {"entity": "https://a-samadi.com/ar/writing/property-data-enrichment.html", "dateModified": "2026-12-26T13:26:59+03:30"}]
 ---
 
 دليل عملي · بيانات العقارات
 
 # كيف يربط إثراء البيانات العقارية الصورة بالعقار الصحيح؟
 
-تصبح صورة العقار أكثر فائدة عندما يستطيع المراجع ربطها بالعقار الصحيح، وفحص السجلات الداعمة، ومعرفة ما لا يزال غير مؤكد. يجمع إثراء البيانات العقارية هذه الأجزاء لمواصلة البحث.
+قد تكون الصورة حقيقية لكنها تظهر في إعلان عقار آخر. هل يربط الذكاء الاصطناعي كل صورة بالإعلان الصحيح؟ في هذا الاختبار الافتراضي نستخدم نظام ترقيم واحدًا للعقارات. ثبّت رقم الإعلان على ٣٥٧ وتحقّق من مصدر كل صورة. ينبغي للنظام أن يُرفق صورة العقار ٣٥٧ بالإعلان وأن يُحيل صورة العقار ٨٥٢ إلى المراجعة. [جرّب الحالات الأربع](https://a-samadi.com/ar/studies/business-ai/#photo-test).
 
-بقلم [أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · ١٠ أكتوبر ٢٠٢٦ · [النسخة الإنجليزية](https://a-samadi.com/writing/property-data-enrichment.html) · تحديث ٢٥ ديسمبر ٢٠٢٦
+بقلم [أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · ١٠ أكتوبر ٢٠٢٦ · [النسخة الإنجليزية](https://a-samadi.com/writing/property-data-enrichment.html) · تحديث ٢٦ ديسمبر ٢٠٢٦
 
 [كيف يخفي فرز الإجابات أربعة أخطاء عند ربط الصور بالإعلانات؟](https://a-samadi.com/ar/writing/property-data-enrichment.html#photo-retest)
 
@@ -118,7 +118,7 @@ dates: [{"entity": "https://a-samadi.com/ar/writing/property-data-enrichment.htm
 
 ## كيف يرتبط هذا بعملي؟
 
-شريك مؤسس ورئيس تنفيذي للتقنية في [Appraiva](https://a-samadi.com/ar/work/appraiva.html). أبرايفا شركة أمريكية في كليفلاند بولاية أوهايو؛ ويعمل عن بُعد من دبي. تبني الشركة أدوات ذكاء اصطناعي تساعد المستثمرين والمطورين العقاريين على العثور على العقارات المتعثرة وغير المعروضة في السوق من خلال تحليل الصور والبيانات العقارية المعززة.
+أحمدرضا صمدي شريك مؤسس ورئيس تنفيذي للتقنية في [Appraiva](https://a-samadi.com/ar/work/appraiva.html)، وهي شركة أمريكية مقرّها كليفلاند بولاية أوهايو. يعمل صمدي عن بُعد من دبي. تبني الشركة أدوات ذكاء اصطناعي تساعد المستثمرين والمطورين العقاريين على العثور على العقارات المتعثرة وغير المعروضة في السوق من خلال تحليل الصور والبيانات العقارية المعززة.
 
 توضح السجلات الخيالية وخطوات المراجعة المقترحة أعلاه أسئلة حول هذه الروابط. وهي لا تعرض اختبارًا أجرته الشركة، أو نتيجة لعميل، أو ميزة محددة في Appraiva.
 

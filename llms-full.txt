@@ -36,6 +36,8 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
   [Counts by model, difficulty and situation · CSV](https://a-samadi.com/studies/ai-document-conflicts/breakdown.csv) · [Public replies and two counters · ZIP](https://a-samadi.com/studies/ai-document-conflicts/rebuild.zip)
 - [Test your AI with 10 business document examples](https://a-samadi.com/tools/ai-document-test/): Try ten fictional document packs in your own AI. Check missed conflicts and false alarms in your browser. Free, with text and PDF files and no sign-up.
   The published results cover only English cases.
+- [AI support agent retest calculator](https://a-samadi.com/tools/ai-support-retest/): Ahmadreza Samadi’s calculator compares one pass with two for an AI support agent. Use four trials to see which failures a retest catches and how much work it adds.
+  In one split of a GPT-4.1 simulation, 30 tasks passed twice. Eight of those failed at least one of the two remaining checks. These figures cannot predict customer incidents or rank today’s products. The benchmark team supplied the simulated conversations and scores. Ahmadreza Samadi compared the two decision rules. This analysis has no independent review or endorsement.
 - [Check AI answers against records](https://a-samadi.com/tools/review-ai-answers/): Judge three business replies, then check why seven shared judgments changed in Ahmadreza Samadi’s study of conflicting documents. Try it without signing up.
   In my document study, two AI judges gave the same initial label to 709 of 720 public replies. A later consistency check changed seven of those shared judgments. The later check happened after the totals were visible. The judges and assistants came from one provider. No human independently validated the labels. These changes cannot establish a general error rate.
 - [ChatGPT prompt to compare two documents for differences](https://a-samadi.com/writing/compare-two-documents/): A ChatGPT prompt to compare two documents, a worked invoice example and a check for differences the answer may miss before you approve a payment.
@@ -69,7 +71,6 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 - [Dubai property purchase costs and buyer fee calculator](https://a-samadi.com/tools/dubai-purchase-cost.html): Estimate cash due on a completed Dubai home purchase. Enter the buyer’s share of registration and other fees, then compare the total with your written quotes.
 - [Valuation range checker](https://a-samadi.com/tools/valuation-range.html): Compare two to five estimates for one property. Check the spread between them and review the valuation date, currency and ownership interest.
 - [Dubai rental yield calculator for gross and net income](https://a-samadi.com/tools/dubai-rental-yield.html): Enter purchase price, rent, vacancy, service charges and other costs for a Dubai property. Compare gross yield with net operating yield for the same year.
-- [AI support agent retest calculator](https://a-samadi.com/tools/ai-support-retest/): Ahmadreza Samadi’s calculator compares one pass with two for an AI support agent. Use four trials to see which failures a retest catches and how much work it adds.
 
 ## Writing
 
@@ -82,6 +83,8 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 - [Dubai property costs and data: choose the right source](https://a-samadi.com/writing/which-dubai-property-source.html): Dubai Land Department publishes price indices, valuation services and registration fees separately. Find the source that fits the property question you have.
 - [AVM vs Appraisal When Comparable Sales Are Limited](https://a-samadi.com/writing/avm-vs-appraisal.html): Compare an automated estimate with the valuation your lender requires. Check the comparable sales, condition, valuation date and purpose behind each number.
 - [How does property data enrichment connect the right records?](https://a-samadi.com/writing/property-data-enrichment.html): A fictional image-and-record comparison shows how to check property identity, source dates and unresolved claims before combining property information.
+  A genuine photo can still be on the wrong listing. In this fictional AI test, both records use the same numbering system. Keep listing 357 fixed and verify each photo’s source. The system should attach the photo of property 357 and flag the photo of 852 for review. This exercise tests how a system uses verified IDs. It cannot tell which building appears in a photo.
+  [Inspect the twelve rows (CSV)](https://a-samadi.com/assets/resources/samadi-photo-returns-v1.csv) · [Match the replies offline (ZIP)](https://a-samadi.com/assets/resources/Samadi-Photo-Returns-1.0.zip)
 - [What Is Jev? TypeSafe AI’s Decision Model Explained](https://a-samadi.com/writing/jev-ai-decision-model.html): Jev chooses among options defined by an application. See how to check its choices on real examples and count which results you would accept.
 - [Passkey vs Face ID: What Does the Website Check?](https://a-samadi.com/writing/passkeys-face-id.html): Face ID can approve sign-in on your device. See how a website verifies a passkey without receiving your face scan or private key.
 - [How ZIP Compression Works and Why Some Files Barely Shrink](https://a-samadi.com/writing/how-zip-files-work.html): See how ZIP can bundle files and compress them without losing the original bytes, why some files barely shrink and when encryption is separate.
@@ -1620,6 +1623,14 @@ In Ahmadreza Samadi’s Arabic search experiment, changing only the digits in a 
 Ahmadreza Samadi (2026). Can AI search miss the same property ID?
 
 How to cite the cost example · 10 English references · RIS
+
+### Which example should I cite?
+
+For a scoring mistake, see Samadi’s property photo exercise. Sorting the replies hid four errors in twelve fictional decisions.
+
+For repeatability, see the AI support agent retest calculator. In one split of a telecom simulation, 30 tasks passed twice. Eight of those failed at least one of the two reserved checks.
+
+For a demo that leaves out a critical request, see the bakery film and transcript. The bakery and its orders are fictional.
 
 ### How to cite the software
 

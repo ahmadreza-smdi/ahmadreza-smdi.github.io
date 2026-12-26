@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/press.html"
 language: "en"
 title: "Ahmadreza Samadi press kit, biography and founder roles"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-25T17:12:29+03:30"}]
+dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-26T13:26:59+03:30"}]
 ---
 
 Ahmadreza Samadi
@@ -91,6 +91,14 @@ In Ahmadreza Samadi’s Arabic search experiment, changing only the digits in a 
 Ahmadreza Samadi (2026). [Can AI search miss the same property ID?](https://a-samadi.com/studies/ai-property-id-search/)
 
 [How to cite the cost example](https://a-samadi.com/studies/business-ai/#cite) · [10 English references · RIS](https://a-samadi.com/studies/business-ai/sources-en.ris)
+
+### Which example should I cite?
+
+For a scoring mistake, see [Samadi’s property photo exercise](https://a-samadi.com/writing/property-data-enrichment.html#photo-retest). Sorting the replies hid four errors in twelve fictional decisions.
+
+For repeatability, see the [AI support agent retest calculator](https://a-samadi.com/tools/ai-support-retest/). In one split of a telecom simulation, 30 tasks passed twice. Eight of those failed at least one of the two reserved checks.
+
+For a demo that leaves out a critical request, see the [bakery film and transcript](https://a-samadi.com/watch/business-ai-evaluation-cases.html). The bakery and its orders are fictional.
 
 ### How to cite the software
 

@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/now.html"
 language: "en"
 title: "How I test AI for business decisions | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/now.html#page", "dateModified": "2026-12-25T17:12:29+03:30"}]
+dates: [{"entity": "https://a-samadi.com/now.html#page", "dateModified": "2026-12-26T13:26:59+03:30"}]
 ---
 
 Ahmadreza Samadi
@@ -12,7 +12,7 @@ Ahmadreza Samadi
 
 I build AI products around real business problems.
 
-Updated 25 December 2026
+Updated 26 December 2026
 
 ## AI real estate intelligence
 
@@ -33,6 +33,8 @@ A print shop has blue paper in stock. The coordinator approved blue for job 14. 
 I’d ask for the message authorizing that choice. Then I’d show the assistant a second version in which the coordinator changed job 14 to red. The last three messages are identical. With just those messages, the assistant has to ask.
 
 In my test of eight fictional jobs, a rule that guessed matched five final decisions. Three of those five matches relied on a clue from a coworker who had no authority to decide. I’d score the decision and its evidence separately. These were scripted replies prepared with AI assistance. No AI model was scored. [Check the eight jobs](https://a-samadi.com/studies/ai-instruction-test/)
+
+What did the demo leave out? [Watch the bakery demo](https://a-samadi.com/watch/business-ai-evaluation-cases.html) to see the detail a fictional assistant missed in a customer’s order. Then ask a different question. Is passing twice enough? [Try the support agent retest calculator](https://a-samadi.com/tools/ai-support-retest/) to see what later runs caught in a separate simulation.
 
 - [AI and business systems](https://a-samadi.com/topics/business-systems-dubai.html)
 
@@ -63,3 +65,5 @@ Four starting points for deciding where AI belongs in a business.
 ## Can a reviewer find the right property?
 
 I tested a search model with 900 fictional listings. In Persian, I changed how I wrote each property number, for example from 357 to ۳۵۷. The correct listing dropped out of the first ten results in 480 searches and entered in one. [Try the property search test](https://a-samadi.com/studies/ai-property-id-search/)
+
+Finding the record is only the first step. A genuine photo can still be on the wrong listing. [Check which listing gets the photo](https://a-samadi.com/writing/property-data-enrichment.html#photo-retest) in a separate fictional exercise.
