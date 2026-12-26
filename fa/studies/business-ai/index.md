@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/business-ai/"
 language: "fa"
 title: "پژوهش و ابزارهای هوش مصنوعی در کسب‌وکار | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/business-ai/#page", "dateModified": "2026-12-25T20:08:51+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/business-ai/#page", "dateModified": "2026-12-26T14:48:29+03:30"}]
 ---
 
 راهنمای خرید · دسامبر ۲۰۲۶
@@ -176,7 +176,7 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/business-ai/#page", "dateMod
 
 ### کدام نسخه را ذخیره کرده‌ام؟
 
-نُه نسخه از مجموعهٔ منابع احمدرضا صمدی همگی نام research.zip دارند. [ابزار آفلاین شناسایی فایل را دریافت کنید (ZIP)](https://a-samadi.com/studies/business-ai/Samadi-File-References.zip). پس از خارج کردن ابزار از حالت فشرده، Identify.html را باز کنید و فایل اصلی را که ذخیره کرده‌اید انتخاب کنید. ابزار روی دستگاه شما فایل را با ۱۱۷ نسخه مقایسه می‌کند. اگر تطابق کامل باشد، می‌توانید مشخصات منبع را ذخیره کنید. تطابق فایل، درستی نتایج پژوهش را تأیید نمی‌کند.
+ده نسخه از مجموعهٔ منابع احمدرضا صمدی همگی نام research.zip دارند. [ابزار آفلاین شناسایی فایل را دریافت کنید (ZIP)](https://a-samadi.com/studies/business-ai/Samadi-File-References.zip). پس از خارج کردن ابزار از حالت فشرده، Identify.html را باز کنید و فایل اصلی را که ذخیره کرده‌اید انتخاب کنید. ابزار روی دستگاه شما فایل را با ۱۱۹ نسخه مقایسه می‌کند. اگر تطابق کامل باشد، می‌توانید مشخصات منبع را ذخیره کنید. تطابق فایل، درستی نتایج پژوهش را تأیید نمی‌کند.
 
 ### پیگیری پژوهش‌ها
 

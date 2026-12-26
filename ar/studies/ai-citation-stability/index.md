@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/ai-citation-stability/"
 language: "ar"
 title: "هل تتكرر الروابط في إجابات الذكاء الاصطناعي؟ | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/ai-citation-stability/#page", "dateModified": "2026-12-21T15:33:07+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/ai-citation-stability/#page", "dateModified": "2026-12-26T14:48:29+03:30"}]
 ---
 
 دراسة عن الذكاء الاصطناعي في العمل · 18 ديسمبر 2026
@@ -84,6 +84,16 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-citation-stability/#page"
 من أصل ٤٨ إجابة محفوظة، تضمّنت ٤٤ إجابة استشهادين على الأقل. وعند عدّ كل عنوان مرة واحدة داخل الإجابة، انخفض العدد إلى ٤٢ إجابة. وضمّت ٣٦ إجابة فقط اسمَي مضيفين مختلفين على الأقل. لا يثبت أيّ من هذه الأعداد استقلال المصادر. [اطّلع على الأعداد وقاعدة القرار](https://github.com/ahmadreza-smdi/ai-citation-stability/blob/source-check-v1.0.0/source-check/ar.md)
 
 [جرّب ١٦ حالة افتراضية دون اتصال](https://github.com/ahmadreza-smdi/ai-citation-stability/releases/download/source-check-v1.0.0/Samadi-Source-Check.html). نزّل ملف HTML وافتحه في المتصفح. يمكنك أيضًا مراجعة مصادرك دون إدخال عناوينها.
+
+## كيف تفحص دقّة روابط المصادر في إجابة الذكاء الاصطناعي؟
+
+يعرض المورّد ثلاثة روابط تقود كلّها إلى الأقسام الصحيحة. كيف تعرف أن رابط سياسة الإرجاع قد اختفى؟
+
+في اختبار منفصل على موقع واحد، استخدمت العناوين الكاملة للروابط. احتفظت أداة لاستخراج النص بوجهات ١٢ قسمًا فقط من أصل ١٥٦. وكانت الوجهات الاثنتا عشرة صحيحة. اقتصر الاختبار على استخراج النص قبل توليد أي إجابة. [راجع الوجهات الـ١٥٦ ونتيجة الأداة الثانية](https://github.com/ahmadreza-smdi/ai-citation-stability/blob/section-links-v1.0.0/sections/ar.md).
+
+اطلب القائمة الأصلية للأقسام. احسب نسبة الروابط الصحيحة من بين الروابط المستلمة، ثم احسبها من القائمة الكاملة. اقرأ المقاطع المشار إليها لتتأكد من أنها تدعم الإجابة.
+
+[نزّل أداة فحص الروابط دون اتصال](https://a-samadi.com/assets/resources/Samadi-Citation-Check-1.0.zip) · يتضمّن الملف المضغوط مثال متجر افتراضي وقائمتين من هذا الموقع. فكّ الضغط وافتح ملف HTML. لا حاجة إلى تثبيت برنامج أو رفع ملفات.
 
 ## قارن روابطك دون اتصال
 

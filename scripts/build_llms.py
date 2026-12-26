@@ -114,7 +114,7 @@ SOURCE_NOTES = {
         'I compared two rules on eight fictional jobs. Both follow any applicable instruction in the last three messages. When it is missing, one asks for it and the other guesses from a coworker’s remark.',
         'Guessing matched five final decisions and asking matched three. Only two replies under the guessing rule were justified by the messages shown. Asking earned all eight points on that measure. One guess missed an instruction to stop. These were scripted replies. No AI model was tested in this example.',
         'Before the demonstration, write down which message authorizes each action and when to pause. Ask both suppliers to keep the exact input and the reply. Check missed stops separately before you compare the price per accepted result.',
-        'Nine versions of Ahmadreza Samadi’s reference archive share the name research.zip. Download the offline file reader (ZIP). Extract the reader, open Identify.html and select the original file you saved. The reader checks 117 file versions on your device and lets you save a citation for an exact match. A match cannot confirm a study’s conclusions.',
+        'Ten versions of Ahmadreza Samadi’s reference archive share the name research.zip. Download the offline file reader (ZIP). Extract the reader, open Identify.html and select the original file you saved. The reader checks 119 file versions on your device and lets you save a citation for an exact match. A match cannot confirm a study’s conclusions.',
     ),
     'studies/ai-property-id-search/': (
         'In a text search of 900 fictional listings, changing 357 to ٣٥٧ in an Arabic request for a roof photo moved the right listing from first to 762nd. Few listings fell that far.',
@@ -128,6 +128,7 @@ SOURCE_NOTES = {
         'The simulated assistant based its reply on the last availability check. In 36 of 70 sequences it confirmed both visitors but saved just one booking. When the reply depended on the result of the save, every confirmation matched the calendar.',
     ),
     'studies/ai-citation-stability/': (
+        'In a separate test on one site, one text reader kept 12 of 156 section destinations when given full web addresses. All 12 were correct. The test covered text extraction before a model answered.',
         'Counting only website hosts made five of the 24 pairs look more similar. Two became full matches. Three went from no overlap to partial overlap.',
         'Each of 24 business questions was asked twice. Four pairs of answers cited exactly the same set of links. Thirteen shared some links and seven shared none.',
     ),
@@ -148,7 +149,7 @@ STUDY_FILES = {
     'studies/ai-document-conflicts/': ('breakdown.csv', 'rebuild.zip'),
     'studies/business-ai-adoption/': ('report.pdf', 'reproduce.zip', 'samadi-business-ai-adoption-en.ris'),
     'studies/ai-instruction-test/': ('handoff-test.zip', 'answers-en.csv', 'scoring-example.zip', 'samadi-ai-instruction-test-en.ris'),
-    'studies/ai-citation-stability/': ('citations.csv', 'study.zip', 'brief.pdf', 'samadi-ai-citation-stability-en.ris'),
+    'studies/ai-citation-stability/': ('citations.csv', 'study.zip', 'brief.pdf', 'samadi-ai-citation-stability-en.ris', '/assets/resources/Samadi-Citation-Check-1.0.zip'),
     'studies/ai-booking-confirmations/': ('outcomes.csv', 'steps.csv', 'one-viewing.zip', 'samadi-ai-booking-confirmations-en.ris'),
     'studies/ai-property-id-search/': ('case357.csv', 'from_ascii_10.csv', 'depths.csv', 'ranks.csv', 'paired_ids.csv', 'review-work.csv', 'Samadi-Search-Work-1.0.zip', 'samadi-ai-property-id-search-en.ris'),
     'studies/business-ai/': ('review-limits.csv', 'research.zip', 'Samadi-File-References.zip', 'sources-en.ris'),

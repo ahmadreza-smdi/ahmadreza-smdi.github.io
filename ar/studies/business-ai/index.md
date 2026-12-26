@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/business-ai/"
 language: "ar"
 title: "دليل شراء الذكاء الاصطناعي للشركات | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateModified": "2026-12-25T20:08:51+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateModified": "2026-12-26T14:48:29+03:30"}]
 ---
 
 دليل المشتري · ديسمبر 2026
@@ -176,7 +176,7 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateMod
 
 ### أيّ نسخة حفظت؟
 
-تحمل تسع نسخ من أرشيف مراجع أحمدرضا صمدي الاسم نفسه research.zip. [نزّل أداة التعرّف على الملفات التي تعمل دون اتصال (ZIP)](https://a-samadi.com/studies/business-ai/Samadi-File-References.zip). فكّ ضغط الأداة وافتح Identify.html ثم اختر الملف الأصلي الذي حفظته. تقارن الأداة الملف على جهازك مع ١١٧ نسخة. عند التطابق التام يمكنك حفظ بيانات الاستشهاد بالمصدر. تطابق الملف لا يثبت صحة نتائج الدراسة.
+تحمل عشر نسخ من أرشيف مراجع أحمدرضا صمدي الاسم نفسه research.zip. [نزّل أداة التعرّف على الملفات التي تعمل دون اتصال (ZIP)](https://a-samadi.com/studies/business-ai/Samadi-File-References.zip). فكّ ضغط الأداة وافتح Identify.html ثم اختر الملف الأصلي الذي حفظته. تقارن الأداة الملف على جهازك مع ١١٩ نسخة. عند التطابق التام يمكنك حفظ بيانات الاستشهاد بالمصدر. تطابق الملف لا يثبت صحة نتائج الدراسة.
 
 ### متابعة الأبحاث
 

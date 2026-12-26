@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/ai-citation-stability/"
 language: "fa"
 title: "آیا هوش مصنوعی همان لینک‌ها را تکرار می‌کند؟ | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/ai-citation-stability/#page", "dateModified": "2026-12-21T15:33:07+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/ai-citation-stability/#page", "dateModified": "2026-12-26T14:48:29+03:30"}]
 ---
 
 پژوهش هوش مصنوعی در کسب‌وکار · ۱۸ دسامبر ۲۰۲۶
@@ -84,6 +84,16 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-citation-stability/#page"
 از ۴۸ پاسخ ذخیره‌شده، ۴۴ پاسخ دست‌کم دو ارجاع داشتند. اگر نشانی‌های تکراری را در هر پاسخ فقط یک بار بشماریم، این تعداد به ۴۲ پاسخ می‌رسد. تنها ۳۶ پاسخ دست‌کم دو میزبان متفاوت داشتند. هیچ‌یک از این شمارش‌ها استقلال منابع را ثابت نمی‌کند. [اعداد و شیوهٔ تصمیم‌گیری را ببینید](https://github.com/ahmadreza-smdi/ai-citation-stability/blob/source-check-v1.0.0/source-check/fa.md)
 
 [۱۶ نمونهٔ فرضی را آفلاین بررسی کنید](https://github.com/ahmadreza-smdi/ai-citation-stability/releases/download/source-check-v1.0.0/Samadi-Source-Check.html). فایل HTML را دریافت کنید و در مرورگر باز کنید. می‌توانید منابع خودتان را هم بدون وارد کردن نشانی آن‌ها بررسی کنید.
+
+## چطور دقت پیوندهای منبع را در پاسخ هوش مصنوعی بسنجیم؟
+
+فروشنده سه پیوند نشان می‌دهد و هر سه به بخش درست می‌رسند. اگر پیوند شرایط بازگشت کالا حذف شده باشد، چطور متوجه می‌شوید؟
+
+در آزمایشی جداگانه روی یک وب‌سایت، نشانی کامل پیوندها را به یک ابزار استخراج متن دادم. از ۱۵۶ مقصد فقط ۱۲ مورد در خروجی ماندند. هر ۱۲ مورد درست بودند. این آزمایش فقط مرحلهٔ استخراج متن پیش از تولید پاسخ را بررسی کرد. [۱۵۶ مقصد و نتیجهٔ ابزار دوم را ببینید](https://github.com/ahmadreza-smdi/ai-citation-stability/blob/section-links-v1.0.0/sections/fa.md).
+
+فهرست اصلی بخش‌ها را بخواهید. یک بار تعداد پیوندهای درست را با تعداد پیوندهای تحویلی بسنجید و یک بار با کل فهرست. متن هر بخش را هم بخوانید تا ببینید آیا پاسخ به آن استناد درستی کرده است.
+
+[ابزار آفلاین بررسی پیوندها را دریافت کنید](https://a-samadi.com/assets/resources/Samadi-Citation-Check-1.0.zip) · فایل فشرده شامل مثال یک فروشگاه فرضی و دو فهرست از این سایت است. آن را از حالت فشرده خارج کنید و فایل HTML را باز کنید. نیازی به نصب یا بارگذاری نیست.
 
 ## لینک‌های خودتان را آفلاین مقایسه کنید
 
