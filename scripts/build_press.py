@@ -159,6 +159,18 @@ def brand_identity(data, lang):
             f'<p>Ahmadreza Samadi (2026). <a href="/studies/ai-property-id-search/">{escape(labels["identifier_paper"])}</a></p>',
             f'<p><a href="/studies/business-ai/#cite">{escape(labels["cite_guide"])}</a> · '
             f'<a href="/studies/business-ai/sources-en.ris" download>{escape(labels["cite_ris"])}</a></p>',
+            f'<h3>{escape(labels["example_heading"])}</h3>',
+        ])
+        for example, target in (
+            ('photos', 'writing/property-data-enrichment.html#photo-retest'),
+            ('support', 'tools/ai-support-retest/'),
+            ('film', 'watch/business-ai-evaluation-cases.html'),
+        ):
+            sample = labels['citation_examples'][example]
+            parts.append(f'<p>{escape(sample["before"])}'
+                         f'<a href="{BASE}/{target}">{escape(sample["label"])}</a>'
+                         f'{escape(sample["after"])}</p>')
+        parts.extend([
             f'<h3 id="cite-software">{escape(labels["software_heading"])}</h3>',
             f'<p>{escape(labels["software_example"])}</p>',
             f'<p>Ahmadreza Samadi (2026). <a href="{escape(labels["software_url"], quote=True)}">'
@@ -222,7 +234,7 @@ def build(data, lang):
             f'<p id="business-ai-tests">{escape(labels["test_intro"])}<br>'
             f'<a href="/studies/business-ai/#photo-test">{escape(labels["test_photos"])}</a>.<br>'
             f'<a href="/studies/business-ai/#documents">{escape(labels["test_credit"])}</a>.<br>'
-            f'<a href="#film-tests">{escape(copy["film_tests"]["jump"])}</a>.</p>')
+            f'<a href="{BASE}/press.html#film-tests">{escape(copy["film_tests"]["jump"])}</a>.</p>')
     parts += ['<div class="profile-downloads">',
 
               f'<a href="/assets/profile/ahmadreza-samadi-profile-kit.zip" download>{escape(copy["resource_labels"]["kit"])}</a>',

@@ -3,14 +3,14 @@ canonical: "https://a-samadi.com/writing/property-data-enrichment.html"
 language: "en"
 title: "How does property data enrichment connect the right records?"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/writing/property-data-enrichment.html#article", "datePublished": "2026-10-10T20:30:06+03:30", "dateModified": "2026-12-25T17:12:29+03:30"}, {"entity": "https://a-samadi.com/writing/property-data-enrichment.html", "dateModified": "2026-12-25T17:12:29+03:30"}]
+dates: [{"entity": "https://a-samadi.com/writing/property-data-enrichment.html#article", "datePublished": "2026-10-10T20:30:06+03:30", "dateModified": "2026-12-26T13:26:59+03:30"}, {"entity": "https://a-samadi.com/writing/property-data-enrichment.html", "dateModified": "2026-12-26T13:26:59+03:30"}]
 ---
 
 Practical guide · Property data
 
 # How does property data enrichment connect the right records?
 
-A property image becomes more useful when a reviewer can connect it to the correct property, inspect supporting records and see what remains uncertain. Property data enrichment brings those pieces together for further research.
+A genuine photo can still be on the wrong listing. In this fictional AI test, both records use the same numbering system. Keep listing 357 fixed and verify each photo’s source. The system should attach the photo of property 357 and flag the photo of 852 for review. [Try all four cases](https://a-samadi.com/studies/business-ai/#photo-test).
 
 ## Key points
 
@@ -20,7 +20,7 @@ A property image becomes more useful when a reviewer can connect it to the corre
 
 - A joined record still needs evidence and human review.
 
-By [Ahmadreza Samadi](https://a-samadi.com/about.html) · 10 October 2026 · Updated 25 December 2026
+By [Ahmadreza Samadi](https://a-samadi.com/about.html) · 10 October 2026 · Updated 26 December 2026
 
 [How can sorting replies hide four mistakes when matching photos to listings?](https://a-samadi.com/writing/property-data-enrichment.html#photo-retest)
 
@@ -114,7 +114,7 @@ First confirm which property the photo shows. In this fictional test, the photo 
 
 Why change the order too? A rule chosen to fit the answers read just one number per row and got eight decisions right in two rounds. A third ordering of the same four cases exposed the shortcut. The rule attached two photos to the wrong listings and flagged both correct matches. [Check all three rounds](https://github.com/ahmadreza-smdi/ai-decision-check/tree/photo-retest-v1.0.0/property/order).
 
-[Download the offline test kit (ZIP)](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/photo-retest-v1.0.0/Samadi-Photo-Retest.zip). This exercise tests how a system uses verified IDs. It cannot tell which building appears in a photo.
+This exercise tests how a system uses verified IDs. It cannot tell which building appears in a photo. [Download the offline test kit (ZIP)](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/photo-retest-v1.0.0/Samadi-Photo-Retest.zip).
 
 Before scoring, match each reply to its question ID. In the same fictional example, I sorted each round by listing number, lowest first, keeping tied rows in their original order. Round three came back in the order 2, 4, 1, 3. Pasting only the replies beside the original questions turned 8 correct decisions out of 12 into an apparent 12 out of 12. It hid two photos attached to the wrong listings and two unnecessary reviews. [Inspect the twelve rows (CSV)](https://a-samadi.com/assets/resources/samadi-photo-returns-v1.csv) · [Match the replies offline (ZIP)](https://a-samadi.com/assets/resources/Samadi-Photo-Returns-1.0.zip).
 
@@ -122,7 +122,7 @@ What happens before the photo reaches a reviewer? In my Arabic text test, the ri
 
 ### How does this connect to my work?
 
-Co-Founder & CTO, [Appraiva](https://a-samadi.com/work/appraiva.html). Appraiva is a US company in Cleveland, Ohio; he works remotely from Dubai. It builds AI tools that help real estate investors and developers find distressed and off-market properties through imagery analysis and enriched property data.
+Ahmadreza Samadi is Co-Founder & CTO of [Appraiva](https://a-samadi.com/work/appraiva.html), a US company based in Cleveland, Ohio. He works remotely from Dubai. Appraiva builds AI tools that help real estate investors and developers find distressed and off-market properties through imagery analysis and enriched property data.
 
 The fictional records and proposed review steps above illustrate questions around those connections. They do not report a performed company test, a customer outcome or a particular Appraiva feature.
 

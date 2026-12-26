@@ -63,6 +63,25 @@ class Catalogues(unittest.TestCase):
             self.assertFalse({catalog.BASE + catalog.mirror_path(path)
                               for path in catalog.PAGES} - urls)
 
+    def test_support_simulation_and_photo_records_keep_their_limits(self):
+        pages = dict(catalog.entries())
+        for output in catalog.build().values():
+            section = output.split('## Business AI in practice\n', 1)[1].split('\n## ', 1)[0]
+            self.assertIn('](https://a-samadi.com/tools/ai-support-retest/)', section)
+            self.assertIn('one split of a GPT-4.1 simulation', section)
+            self.assertIn('cannot predict customer incidents', section)
+            self.assertIn('This analysis has no independent review or endorsement.', section)
+            self.assertIn('In this fictional AI test', output)
+            self.assertIn('It cannot tell which building appears in a photo.', output)
+            self.assertIn('](https://a-samadi.com/assets/resources/samadi-photo-returns-v1.csv)', output)
+            self.assertIn('](https://a-samadi.com/assets/resources/Samadi-Photo-Returns-1.0.zip)', output)
+        for path, guard in [('tools/ai-support-retest/', 'cannot predict customer incidents'),
+                            ('writing/property-data-enrichment.html', 'It cannot tell which building')]:
+            url = catalog.BASE + path
+            self.assertIn(guard, pages[url])
+            with self.assertRaises(ValueError):
+                catalog.source_details(url, pages[url].replace(guard, 'removed'))
+
     def test_missing_qualification_or_download_stops_the_builder(self):
         url = catalog.BASE + 'studies/ai-document-conflicts/'
         src = catalog.page_for(url).read_text()
