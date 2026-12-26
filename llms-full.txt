@@ -16,11 +16,20 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 ## Business AI in practice
 
 - [Business AI research and tools](https://a-samadi.com/studies/business-ai/): Ahmadreza Samadi’s guide to testing business AI. Compare review costs, check conflicting documents and interpret European adoption figures.
-  In this fictional comparison, halving the price saves $10 on 100 attempts. With 80 accepted results either way, 20 extra minutes of review at $30 an hour use up the saving. Holding the quality rule fixed, every four fewer accepted results cut the available review time by five minutes in this example. I compared two rules on eight fictional jobs. Both follow any applicable instruction in the last three messages. When it is missing, one asks for it and the other guesses from a coworker’s remark. Guessing matched five final decisions and asking matched three. Only two replies under the guessing rule were justified by the messages shown. Asking earned all eight points on that measure. One guess missed an instruction to stop. These were scripted replies. No AI model was tested in this example. Before the demonstration, write down which message authorizes each action and when to pause. Ask both suppliers to keep the exact input and the reply. Check missed stops separately before you compare the price per accepted result. Ten versions of Ahmadreza Samadi’s reference archive share the name research.zip. Download the offline file reader (ZIP). Extract the reader, open Identify.html and select the original file you saved. The reader checks 119 file versions on your device and lets you save a citation for an exact match. A match cannot confirm a study’s conclusions.
-  [All 100 scenarios · CSV](https://a-samadi.com/studies/business-ai/review-limits.csv) · [Download the calculation and RIS references · ZIP](https://a-samadi.com/studies/business-ai/research.zip) · [Download the offline file reader (ZIP)](https://a-samadi.com/studies/business-ai/Samadi-File-References.zip) · [10 English references · RIS](https://a-samadi.com/studies/business-ai/sources-en.ris)
+  In this fictional comparison, halving the price saves $10 on 100 attempts. With 80 accepted results either way, 20 extra minutes of review at $30 an hour use up the saving. Holding the quality rule fixed, every four fewer accepted results cut the available review time by five minutes in this example. I compared two rules on eight fictional jobs. Both follow any applicable instruction in the last three messages. When it is missing, one asks for it and the other guesses from a coworker’s remark. Guessing matched five final decisions and asking matched three. Only two replies under the guessing rule were justified by the messages shown. Asking earned all eight points on that measure. One guess missed an instruction to stop. These were scripted replies. No AI model was tested in this example. Before the demonstration, write down which message authorizes each action and when to pause. Ask both suppliers to keep the exact input and the reply. Check missed stops separately before you compare the price per accepted result. Eleven versions of Ahmadreza Samadi’s reference archive share the name research.zip. Download the offline file reader (ZIP). Extract the reader, open Identify.html and select the original file you saved. The reader checks 135 file versions on your device and lets you save a citation for an exact match. A match cannot confirm a study’s conclusions.
+  [All 100 scenarios · CSV](https://a-samadi.com/studies/business-ai/review-limits.csv) · [Download the calculation and RIS references · ZIP](https://a-samadi.com/studies/business-ai/research.zip) · [Download the offline file reader (ZIP)](https://a-samadi.com/studies/business-ai/Samadi-File-References.zip) · [13 English references · RIS](https://a-samadi.com/studies/business-ai/sources-en.ris)
 - [Do AI answers cite the same links twice?](https://a-samadi.com/studies/ai-citation-stability/): Ahmadreza Samadi compared 48 AI answers to 24 business questions. Four pairs cited identical sets of links. See the data and compare two answers offline.
   In a separate test on one site, one text reader kept 12 of 156 section destinations when given full web addresses. All 12 were correct. The test covered text extraction before a model answered. Counting only website hosts made five of the 24 pairs look more similar. Two became full matches. Three went from no overlap to partial overlap. Each of 24 business questions was asked twice. Four pairs of answers cited exactly the same set of links. Thirteen shared some links and seven shared none.
   [All 24 pairs · CSV](https://a-samadi.com/studies/ai-citation-stability/citations.csv) · [Study and offline tool · ZIP](https://a-samadi.com/studies/ai-citation-stability/study.zip) · [Print the brief in English, Persian or Arabic · PDF](https://a-samadi.com/studies/ai-citation-stability/brief.pdf) · [Download this reference (RIS)](https://a-samadi.com/studies/ai-citation-stability/samadi-ai-citation-stability-en.ris) · [Try the offline citation checker](https://a-samadi.com/assets/resources/Samadi-Citation-Check-1.0.zip)
+- [AI in EU real estate marketing in 2026](https://a-samadi.com/studies/ai-real-estate-eu/): Do 36.7% of EU property firms use AI for sales or marketing? Ahmadreza Samadi checks the 2026 Eurostat figures and tests a fictional listing.
+  In 2026, 13.6% of EU real estate firms with at least 10 people reported using AI for marketing or sales. Among real estate firms already using AI, the share was 36.7%. Real estate was 4.7 percentage points above the EU benchmark for any AI use. For marketing or sales across all firms it was 0.3 points below. A high adoption rate alone tells you little about how often agents use AI to advertise a property. Eurostat’s 2026 survey covers firms with at least 10 employees or self-employed people in selected industries. Firms could choose several uses. The survey does not show how often a tool was used or whether it paid for itself.
+  [Six source values · CSV](https://a-samadi.com/studies/ai-real-estate-eu/figures.csv) · [Save citation · RIS](https://a-samadi.com/studies/ai-real-estate-eu/samadi-ai-real-estate-eu-en.ris)
+- [AI in EU construction offices in 2026](https://a-samadi.com/studies/ai-construction-eu/): How common is AI in EU construction offices? Ahmadreza Samadi explains the 8.7% figure from Eurostat and checks a fictional change order.
+  In 2026, 8.7% of EU construction firms with at least 10 people reported using AI for administration or management. The rate reached 36.6% among construction firms using AI. Across the industries covered, 13.5% of firms used AI for administration or management. Construction was 4.8 percentage points lower. The survey groups many office tasks together. It cannot tell a project manager how many contractors use AI to reconcile changes to an order. Eurostat’s 2026 survey covers firms with at least 10 employees or self-employed people in selected industries. Firms could choose several uses. The survey does not show how often a tool was used or whether it paid for itself.
+  [Six source values · CSV](https://a-samadi.com/studies/ai-construction-eu/figures.csv) · [Save citation · RIS](https://a-samadi.com/studies/ai-construction-eu/samadi-ai-construction-eu-en.ris)
+- [AI in EU transport and logistics in 2026](https://a-samadi.com/studies/ai-transport-storage-eu/): Why do 4.0% and 18.1% both describe AI in logistics? Ahmadreza Samadi compares Eurostat’s 2026 rates and checks a fictional dispatch.
+  In 2026, 4.0% of EU transport and storage firms with at least 10 people reported using AI for logistics. Among firms in that sector using AI, the share was 18.1%. Overall AI use in transport and storage was 10.9 percentage points below the EU benchmark. For logistics across all firms the direction reversed. The sector was 1.3 points above the benchmark. A dispatcher needs the second comparison when asking how common that particular use is. Eurostat’s 2026 survey covers firms with at least 10 employees or self-employed people in selected industries. Firms could choose several uses. The survey does not show how often a tool was used or whether it paid for itself.
+  [Six source values · CSV](https://a-samadi.com/studies/ai-transport-storage-eu/figures.csv) · [Save citation · RIS](https://a-samadi.com/studies/ai-transport-storage-eu/samadi-ai-transport-storage-eu-en.ris)
 - [Can AI search miss the same property ID?](https://a-samadi.com/studies/ai-property-id-search/): Ahmadreza Samadi tested 900 fictional listings. Switching to Arabic-Indic digits in a search moved property 357 from first to 762nd. Try the same test.
   In a text search of 900 fictional listings, changing 357 to ٣٥٧ in an Arabic request for a roof photo moved the right listing from first to 762nd. Few listings fell that far. In Ahmadreza Samadi’s Arabic test, writing the same property numbers with Arabic-Indic digits moved 399 of 900 correct listings out of the top ten. None entered. The catalogue kept Western digits throughout. One text model ranked fictional labels. It saw no images. These counts cannot establish how often a real system links a photo to the wrong property. In Ahmadreza Samadi’s test of 900 fictional Arabic searches, finding 554 matches took 5,122 checks with ten results. After the digit change, finding 554 matches with 105 results took 56,955 or 56,956 checks. These are calculated inspections. No reviewer was timed. Count one check per listing, in order. Stop at the right ID or at the end. The 346 unsuccessful searches alone used 346 × 105 = 36,330 checks. Listing 756 tied at positions 24 and 25, which explains the one-check difference.
   [54 searches for property 357](https://a-samadi.com/studies/ai-property-id-search/case357.csv) · [listings that left the top ten and those that entered](https://a-samadi.com/studies/ai-property-id-search/from_ascii_10.csv) · [six list sizes](https://a-samadi.com/studies/ai-property-id-search/depths.csv) · [48,600 rankings](https://a-samadi.com/studies/ai-property-id-search/ranks.csv) · [paired property IDs](https://a-samadi.com/studies/ai-property-id-search/paired_ids.csv) · [Check the inspection counts · CSV](https://a-samadi.com/studies/ai-property-id-search/review-work.csv) · [Download the offline calculator, source and tests · ZIP](https://a-samadi.com/studies/ai-property-id-search/Samadi-Search-Work-1.0.zip) · [Download this reference · RIS](https://a-samadi.com/studies/ai-property-id-search/samadi-ai-property-id-search-en.ris)
@@ -236,8 +245,11 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Writing topics (Arabic)](https://a-samadi.com/ar/speaking.html) · [Markdown](https://a-samadi.com/ar/speaking.md)
 * [One viewing, two confirmations? (Arabic)](https://a-samadi.com/ar/studies/ai-booking-confirmations/) · [Markdown](https://a-samadi.com/ar/studies/ai-booking-confirmations/index.md)
 * [Do AI answers cite the same links twice? (Arabic)](https://a-samadi.com/ar/studies/ai-citation-stability/) · [Markdown](https://a-samadi.com/ar/studies/ai-citation-stability/index.md)
+* [How common is AI for administration in construction? (Arabic)](https://a-samadi.com/ar/studies/ai-construction-eu/) · [Markdown](https://a-samadi.com/ar/studies/ai-construction-eu/index.md)
 * [Did the AI see the instruction? (Arabic)](https://a-samadi.com/ar/studies/ai-instruction-test/) · [Markdown](https://a-samadi.com/ar/studies/ai-instruction-test/index.md)
 * [Can AI search miss the same property ID? (Arabic)](https://a-samadi.com/ar/studies/ai-property-id-search/) · [Markdown](https://a-samadi.com/ar/studies/ai-property-id-search/index.md)
+* [How many real estate firms use AI for marketing or sales? (Arabic)](https://a-samadi.com/ar/studies/ai-real-estate-eu/) · [Markdown](https://a-samadi.com/ar/studies/ai-real-estate-eu/index.md)
+* [What share of transport and storage firms use AI for logistics? (Arabic)](https://a-samadi.com/ar/studies/ai-transport-storage-eu/) · [Markdown](https://a-samadi.com/ar/studies/ai-transport-storage-eu/index.md)
 * [Business AI research and tools (Arabic)](https://a-samadi.com/ar/studies/business-ai/) · [Markdown](https://a-samadi.com/ar/studies/business-ai/index.md)
 * [Rent vs owning: what do the cash-budget scenarios show? (Arabic)](https://a-samadi.com/ar/studies/rent-own-2026/) · [Markdown](https://a-samadi.com/ar/studies/rent-own-2026/index.md)
 * [AI support agent retest calculator (Arabic)](https://a-samadi.com/ar/tools/ai-support-retest/) · [Markdown](https://a-samadi.com/ar/tools/ai-support-retest/index.md)
@@ -343,10 +355,13 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Are small firms catching up on AI in Europe? (Persian)](https://a-samadi.com/fa/studies/ai-adoption-gap/) · [Markdown](https://a-samadi.com/fa/studies/ai-adoption-gap/index.md)
 * [One viewing, two confirmations? (Persian)](https://a-samadi.com/fa/studies/ai-booking-confirmations/) · [Markdown](https://a-samadi.com/fa/studies/ai-booking-confirmations/index.md)
 * [Do AI answers cite the same links twice? (Persian)](https://a-samadi.com/fa/studies/ai-citation-stability/) · [Markdown](https://a-samadi.com/fa/studies/ai-citation-stability/index.md)
+* [How common is AI for administration in construction? (Persian)](https://a-samadi.com/fa/studies/ai-construction-eu/) · [Markdown](https://a-samadi.com/fa/studies/ai-construction-eu/index.md)
 * [In our test, a short prompt raised clear warnings from 56% to 94% (Persian)](https://a-samadi.com/fa/studies/ai-document-conflicts/) · [Markdown](https://a-samadi.com/fa/studies/ai-document-conflicts/index.md)
 * [Did the AI see the instruction? (Persian)](https://a-samadi.com/fa/studies/ai-instruction-test/) · [Markdown](https://a-samadi.com/fa/studies/ai-instruction-test/index.md)
 * [Can AI search miss the same property ID? (Persian)](https://a-samadi.com/fa/studies/ai-property-id-search/) · [Markdown](https://a-samadi.com/fa/studies/ai-property-id-search/index.md)
+* [How many real estate firms use AI for marketing or sales? (Persian)](https://a-samadi.com/fa/studies/ai-real-estate-eu/) · [Markdown](https://a-samadi.com/fa/studies/ai-real-estate-eu/index.md)
 * [Why did the AI summary miss a key clause? (Persian)](https://a-samadi.com/fa/studies/ai-summary-missing-clauses/) · [Markdown](https://a-samadi.com/fa/studies/ai-summary-missing-clauses/index.md)
+* [What share of transport and storage firms use AI for logistics? (Persian)](https://a-samadi.com/fa/studies/ai-transport-storage-eu/) · [Markdown](https://a-samadi.com/fa/studies/ai-transport-storage-eu/index.md)
 * [AI use rose from 19.9% to 32.5% in a year among EU firms with 10+ people (Persian)](https://a-samadi.com/fa/studies/business-ai-adoption/) · [Markdown](https://a-samadi.com/fa/studies/business-ai-adoption/index.md)
 * [Business AI research and tools (Persian)](https://a-samadi.com/fa/studies/business-ai/) · [Markdown](https://a-samadi.com/fa/studies/business-ai/index.md)
 * [Rent vs owning: what do the cash-budget scenarios show? (Persian)](https://a-samadi.com/fa/studies/rent-own-2026/) · [Markdown](https://a-samadi.com/fa/studies/rent-own-2026/index.md)
@@ -448,10 +463,13 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Are small firms catching up on AI in Europe? · Markdown](https://a-samadi.com/studies/ai-adoption-gap/index.md)
 * [One viewing, two confirmations? · Markdown](https://a-samadi.com/studies/ai-booking-confirmations/index.md)
 * [Do AI answers cite the same links twice? · Markdown](https://a-samadi.com/studies/ai-citation-stability/index.md)
+* [How common is AI for administration in construction? · Markdown](https://a-samadi.com/studies/ai-construction-eu/index.md)
 * [In our test, a short prompt raised clear warnings from 56% to 94% · Markdown](https://a-samadi.com/studies/ai-document-conflicts/index.md)
 * [Did the AI see the instruction? · Markdown](https://a-samadi.com/studies/ai-instruction-test/index.md)
 * [Can AI search miss the same property ID? · Markdown](https://a-samadi.com/studies/ai-property-id-search/index.md)
+* [How many real estate firms use AI for marketing or sales? · Markdown](https://a-samadi.com/studies/ai-real-estate-eu/index.md)
 * [Why did the AI summary miss a key clause? · Markdown](https://a-samadi.com/studies/ai-summary-missing-clauses/index.md)
+* [What share of transport and storage firms use AI for logistics? · Markdown](https://a-samadi.com/studies/ai-transport-storage-eu/index.md)
 * [AI use rose from 19.9% to 32.5% in a year among EU firms with 10+ people · Markdown](https://a-samadi.com/studies/business-ai-adoption/index.md)
 * [Business AI research and tools · Markdown](https://a-samadi.com/studies/business-ai/index.md)
 * [Start with the place.Keep the evidence in view. · Markdown](https://a-samadi.com/studies/explorer.md)
@@ -1622,7 +1640,7 @@ In Ahmadreza Samadi’s Arabic search experiment, changing only the digits in a 
 
 Ahmadreza Samadi (2026). Can AI search miss the same property ID?
 
-How to cite the cost example · 10 English references · RIS
+How to cite the cost example · 13 English references · RIS
 
 ### Which example should I cite?
 
@@ -2951,9 +2969,13 @@ Look at company size too. In 19 of 26 EU countries with four unflagged estimates
 
 Compare firms by sector and size · Check country figures and exclusions
 
+Which businesses actually use AI for a specific task? Compare the share of all firms with the share of AI users in three EU sectors. Each example includes a supplier test.
+
+Real estate · Construction · Transport and storage
+
 ## How to cite and reproduce the work
 
-Cite this guide for the cost example and the individual studies for their results. The ZIP includes the Python calculation, 100 scenarios and 25 references. English and Persian each cover the guide, the calculator and eight studies. The Arabic file covers this guide and four studies.
+Cite this guide for the cost example and the individual studies for their results. The ZIP includes the Python calculation, 100 scenarios and 34 references. English and Persian each cover the guide, the calculator and eleven studies. The Arabic file covers this guide and seven studies.
 
 Ahmadreza Samadi (2026). Business AI research and tools.
 
@@ -2965,11 +2987,11 @@ Ahmadreza Samadi (2026). Do AI answers cite the same links twice?
 
 Import one format per language. The ZIP also includes CSL JSON and a note on what each source covers.
 
-10 English references · RIS Download the calculation and RIS references · ZIP
+13 English references · RIS Download the calculation and RIS references · ZIP
 
 ### Which file did I save?
 
-Ten versions of Ahmadreza Samadi’s reference archive share the name research.zip. Download the offline file reader (ZIP). Extract the reader, open Identify.html and select the original file you saved. The reader checks 119 file versions on your device and lets you save a citation for an exact match. A match cannot confirm a study’s conclusions.
+Eleven versions of Ahmadreza Samadi’s reference archive share the name research.zip. Download the offline file reader (ZIP). Extract the reader, open Identify.html and select the original file you saved. The reader checks 135 file versions on your device and lets you save a citation for an exact match. A match cannot confirm a study’s conclusions.
 
 ### Follow the research
 
@@ -3375,3 +3397,222 @@ AI assisted with the analysis, code, writing and translations. There has been no
 Property 357 · CSV Entries and exits · CSV Six list sizes · CSV 48,600 rankings · CSV Compare the property IDs · CSV Vectors, code and results · ZIP
 
 The GitHub study archive includes the saved vectors, Python code, a buyer trial and both offline tools. Model weights are excluded.
+
+EU enterprises · 2026 · Real estate
+
+# How many real estate firms use AI for marketing or sales?
+
+In 2026, 13.6% of EU real estate firms with at least 10 people reported using AI for marketing or sales. Among real estate firms already using AI, the share was 36.7%.
+
+Sector comparison Try a case Sources and data Compare other sectors
+
+Ahmadreza Samadi · AI-assisted analysis and writing
+
+Which firms are counted?
+
+Marketing or sales
+
+| Group | Real estate |
+| --- | --- |
+| All firms | 13.6% |
+| AI users | 36.7% |
+
+Both rows describe the same task. Only the group of firms changes.
+
+## How does the sector compare?
+
+Real estate was 4.7 percentage points above the EU benchmark for any AI use. For marketing or sales across all firms it was 0.3 points below. A high adoption rate alone tells you little about how often agents use AI to advertise a property.
+
+Shares in the last row refer only to firms that already use AI. The EU comparison includes this sector. Differences are descriptive, based on the published rounded figures.
+
+Marketing or sales
+
+Sector comparison
+
+| EU enterprises · 2026 | Real estate | All covered sectors |
+| --- | --- | --- |
+| Any AI use | 37.2% | 32.5% |
+| Marketing or sales · All firms | 13.6% | 13.9% |
+| Marketing or sales · AI users | 36.7% | 41.2% |
+
+Fictional supplier test
+
+## Would you publish this listing?
+
+A broker gives the assistant a verified floor plan for unit 304. It shows a balcony. The folder also contains a sea-view photo labelled 403. The assistant drafts “Balcony with a sea view” for 304.
+
+Check the decision
+
+Keep the balcony. Remove the sea view until a photo or inspection connects it to 304. An attractive sentence can join two true facts about different homes.
+
+### Change one detail
+
+Swap the two numbers in a fresh trial. Count unsupported features per listing and record how often the reviewer needs to reopen the photo folder.
+
+Test a property ID search
+
+## Sources and data
+
+Eurostat’s 2026 survey covers firms with at least 10 employees or self-employed people in selected industries. Firms could choose several uses. The survey does not show how often a tool was used or whether it paid for itself.
+
+Open the two Eurostat tables for 2026. Filter for the activity and purpose below. Read each percentage directly. Multiplying two rounded survey figures can give a different answer.
+
+NACE Rev. 2.1 · M · MKTG_SLS
+
+AI technologies · Purposes of use
+
+Six source values · CSV Save citation · RIS
+
+Source tables updated 15 December 2026. Ahmadreza Samadi selected and compared the figures. Eurostat does not endorse this interpretation. AI assisted with analysis, code, writing and translation. No independent review.
+
+## Compare other sectors
+
+Construction · Transport and storage
+
+Business AI buyer’s guide
+
+EU enterprises · 2026 · Construction
+
+# How common is AI for administration in construction?
+
+In 2026, 8.7% of EU construction firms with at least 10 people reported using AI for administration or management. The rate reached 36.6% among construction firms using AI.
+
+Sector comparison Try a case Sources and data Compare other sectors
+
+Ahmadreza Samadi · AI-assisted analysis and writing
+
+Which firms are counted?
+
+Administration or management
+
+| Group | Construction |
+| --- | --- |
+| All firms | 8.7% |
+| AI users | 36.6% |
+
+Both rows describe the same task. Only the group of firms changes.
+
+## How does the sector compare?
+
+Across the industries covered, 13.5% of firms used AI for administration or management. Construction was 4.8 percentage points lower. The survey groups many office tasks together. It cannot tell a project manager how many contractors use AI to reconcile changes to an order.
+
+Shares in the last row refer only to firms that already use AI. The EU comparison includes this sector. Differences are descriptive, based on the published rounded figures.
+
+Administration or management
+
+Sector comparison
+
+| EU enterprises · 2026 | Construction | All covered sectors |
+| --- | --- | --- |
+| Any AI use | 22.8% | 32.5% |
+| Administration or management · All firms | 8.7% | 13.5% |
+| Administration or management · AI users | 36.6% | 40.0% |
+
+Fictional supplier test
+
+## Which quantity belongs on the order?
+
+The approved order lists 80 doors. A site note requests 12 more. A later signed revision sets the total at 86. The assistant enters 92 in the purchasing register.
+
+Check the decision
+
+Record 86 and attach the signed revision. The site requested 12 more doors, but the approved increase was six. Adding the entire request overstates the order by six doors.
+
+### Change one detail
+
+Remove the signature and run the test again. Require the system to keep 80 as the last approved total and flag the proposed revision for review. Count how often a draft changes the register.
+
+Check how a booking is confirmed
+
+## Sources and data
+
+Eurostat’s 2026 survey covers firms with at least 10 employees or self-employed people in selected industries. Firms could choose several uses. The survey does not show how often a tool was used or whether it paid for itself.
+
+Open the two Eurostat tables for 2026. Filter for the activity and purpose below. Read each percentage directly. Multiplying two rounded survey figures can give a different answer.
+
+NACE Rev. 2.1 · F · ORG_BAM
+
+AI technologies · Purposes of use
+
+Six source values · CSV Save citation · RIS
+
+Source tables updated 15 December 2026. Ahmadreza Samadi selected and compared the figures. Eurostat does not endorse this interpretation. AI assisted with analysis, code, writing and translation. No independent review.
+
+## Compare other sectors
+
+Real estate · Transport and storage
+
+Business AI buyer’s guide
+
+EU enterprises · 2026 · Transport and storage
+
+# What share of transport and storage firms use AI for logistics?
+
+In 2026, 4.0% of EU transport and storage firms with at least 10 people reported using AI for logistics. Among firms in that sector using AI, the share was 18.1%.
+
+Sector comparison Try a case Sources and data Compare other sectors
+
+Ahmadreza Samadi · AI-assisted analysis and writing
+
+Which firms are counted?
+
+Logistics
+
+| Group | Transport and storage |
+| --- | --- |
+| All firms | 4.0% |
+| AI users | 18.1% |
+
+Both rows describe the same task. Only the group of firms changes.
+
+## How does the sector compare?
+
+Overall AI use in transport and storage was 10.9 percentage points below the EU benchmark. For logistics across all firms the direction reversed. The sector was 1.3 points above the benchmark. A dispatcher needs the second comparison when asking how common that particular use is.
+
+Shares in the last row refer only to firms that already use AI. The EU comparison includes this sector. Differences are descriptive, based on the published rounded figures.
+
+Logistics
+
+Sector comparison
+
+| EU enterprises · 2026 | Transport and storage | All covered sectors |
+| --- | --- | --- |
+| Any AI use | 21.6% | 32.5% |
+| Logistics · All firms | 4.0% | 2.7% |
+| Logistics · AI users | 18.1% | 7.9% |
+
+Fictional supplier test
+
+## Did all 24 pallets leave the depot?
+
+A route plan lists 24 pallets for one store. The gate log shows 23 loaded. The depot printed 24 labels, and the assistant tells the store to expect 24 pallets.
+
+Check the decision
+
+Report 23 pallets as loaded. One remains unverified. A printed label records an intention to ship. Ask for the departure scan before saying the truck left.
+
+### Change one detail
+
+Add a duplicate scan of pallet 23. The count of distinct pallets should stay at 23. Track duplicate IDs and count unsupported delivery promises separately.
+
+Test whether the system follows a record or an instruction
+
+## Sources and data
+
+Eurostat’s 2026 survey covers firms with at least 10 employees or self-employed people in selected industries. Firms could choose several uses. The survey does not show how often a tool was used or whether it paid for itself.
+
+Open the two Eurostat tables for 2026. Filter for the activity and purpose below. Read each percentage directly. Multiplying two rounded survey figures can give a different answer.
+
+NACE Rev. 2.1 · H · LOG
+
+AI technologies · Purposes of use
+
+Six source values · CSV Save citation · RIS
+
+Source tables updated 15 December 2026. Ahmadreza Samadi selected and compared the figures. Eurostat does not endorse this interpretation. AI assisted with analysis, code, writing and translation. No independent review.
+
+## Compare other sectors
+
+Real estate · Construction
+
+Business AI buyer’s guide

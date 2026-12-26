@@ -121,6 +121,9 @@ def main():
             "studies/ai-citation-stability/index.html", "fa/studies/ai-citation-stability/index.html", "ar/studies/ai-citation-stability/index.html",
             "studies/ai-booking-confirmations/index.html", "fa/studies/ai-booking-confirmations/index.html", "ar/studies/ai-booking-confirmations/index.html",
             "studies/ai-property-id-search/index.html", "fa/studies/ai-property-id-search/index.html", "ar/studies/ai-property-id-search/index.html",
+            "studies/ai-real-estate-eu/index.html", "fa/studies/ai-real-estate-eu/index.html", "ar/studies/ai-real-estate-eu/index.html",
+            "studies/ai-construction-eu/index.html", "fa/studies/ai-construction-eu/index.html", "ar/studies/ai-construction-eu/index.html",
+            "studies/ai-transport-storage-eu/index.html", "fa/studies/ai-transport-storage-eu/index.html", "ar/studies/ai-transport-storage-eu/index.html",
             "studies/business-ai/index.html", "fa/studies/business-ai/index.html", "ar/studies/business-ai/index.html",
             "writing/buying-ai-document-tools/index.html", "writing/when-not-to-use-ai/index.html",
         }:

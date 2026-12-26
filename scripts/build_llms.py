@@ -50,6 +50,9 @@ CORE_PATHS = (
 BUSINESS_PATHS = (
     'studies/business-ai/',
     'studies/ai-citation-stability/',
+    'studies/ai-real-estate-eu/',
+    'studies/ai-construction-eu/',
+    'studies/ai-transport-storage-eu/',
     'studies/ai-property-id-search/',
     'studies/ai-booking-confirmations/',
     'studies/ai-instruction-test/',
@@ -114,7 +117,22 @@ SOURCE_NOTES = {
         'I compared two rules on eight fictional jobs. Both follow any applicable instruction in the last three messages. When it is missing, one asks for it and the other guesses from a coworker’s remark.',
         'Guessing matched five final decisions and asking matched three. Only two replies under the guessing rule were justified by the messages shown. Asking earned all eight points on that measure. One guess missed an instruction to stop. These were scripted replies. No AI model was tested in this example.',
         'Before the demonstration, write down which message authorizes each action and when to pause. Ask both suppliers to keep the exact input and the reply. Check missed stops separately before you compare the price per accepted result.',
-        'Ten versions of Ahmadreza Samadi’s reference archive share the name research.zip. Download the offline file reader (ZIP). Extract the reader, open Identify.html and select the original file you saved. The reader checks 119 file versions on your device and lets you save a citation for an exact match. A match cannot confirm a study’s conclusions.',
+        'Eleven versions of Ahmadreza Samadi’s reference archive share the name research.zip. Download the offline file reader (ZIP). Extract the reader, open Identify.html and select the original file you saved. The reader checks 135 file versions on your device and lets you save a citation for an exact match. A match cannot confirm a study’s conclusions.',
+    ),
+    'studies/ai-real-estate-eu/': (
+        'In 2026, 13.6% of EU real estate firms with at least 10 people reported using AI for marketing or sales. Among real estate firms already using AI, the share was 36.7%.',
+        'Real estate was 4.7 percentage points above the EU benchmark for any AI use. For marketing or sales across all firms it was 0.3 points below. A high adoption rate alone tells you little about how often agents use AI to advertise a property.',
+        'Eurostat’s 2026 survey covers firms with at least 10 employees or self-employed people in selected industries. Firms could choose several uses. The survey does not show how often a tool was used or whether it paid for itself.',
+    ),
+    'studies/ai-construction-eu/': (
+        'In 2026, 8.7% of EU construction firms with at least 10 people reported using AI for administration or management. The rate reached 36.6% among construction firms using AI.',
+        'Across the industries covered, 13.5% of firms used AI for administration or management. Construction was 4.8 percentage points lower. The survey groups many office tasks together. It cannot tell a project manager how many contractors use AI to reconcile changes to an order.',
+        'Eurostat’s 2026 survey covers firms with at least 10 employees or self-employed people in selected industries. Firms could choose several uses. The survey does not show how often a tool was used or whether it paid for itself.',
+    ),
+    'studies/ai-transport-storage-eu/': (
+        'In 2026, 4.0% of EU transport and storage firms with at least 10 people reported using AI for logistics. Among firms in that sector using AI, the share was 18.1%.',
+        'Overall AI use in transport and storage was 10.9 percentage points below the EU benchmark. For logistics across all firms the direction reversed. The sector was 1.3 points above the benchmark. A dispatcher needs the second comparison when asking how common that particular use is.',
+        'Eurostat’s 2026 survey covers firms with at least 10 employees or self-employed people in selected industries. Firms could choose several uses. The survey does not show how often a tool was used or whether it paid for itself.',
     ),
     'studies/ai-property-id-search/': (
         'In a text search of 900 fictional listings, changing 357 to ٣٥٧ in an Arabic request for a roof photo moved the right listing from first to 762nd. Few listings fell that far.',
@@ -151,6 +169,9 @@ STUDY_FILES = {
     'studies/ai-instruction-test/': ('handoff-test.zip', 'answers-en.csv', 'scoring-example.zip', 'samadi-ai-instruction-test-en.ris'),
     'studies/ai-citation-stability/': ('citations.csv', 'study.zip', 'brief.pdf', 'samadi-ai-citation-stability-en.ris', '/assets/resources/Samadi-Citation-Check-1.0.zip'),
     'studies/ai-booking-confirmations/': ('outcomes.csv', 'steps.csv', 'one-viewing.zip', 'samadi-ai-booking-confirmations-en.ris'),
+    'studies/ai-real-estate-eu/': ('figures.csv', 'samadi-ai-real-estate-eu-en.ris'),
+    'studies/ai-construction-eu/': ('figures.csv', 'samadi-ai-construction-eu-en.ris'),
+    'studies/ai-transport-storage-eu/': ('figures.csv', 'samadi-ai-transport-storage-eu-en.ris'),
     'studies/ai-property-id-search/': ('case357.csv', 'from_ascii_10.csv', 'depths.csv', 'ranks.csv', 'paired_ids.csv', 'review-work.csv', 'Samadi-Search-Work-1.0.zip', 'samadi-ai-property-id-search-en.ris'),
     'studies/business-ai/': ('review-limits.csv', 'research.zip', 'Samadi-File-References.zip', 'sources-en.ris'),
     'studies/ai-adoption-gap/': ('countries.csv', 'reproduce.zip', 'samadi-ai-adoption-gap-en.ris'),

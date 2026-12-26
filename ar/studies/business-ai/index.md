@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/business-ai/"
 language: "ar"
 title: "دليل شراء الذكاء الاصطناعي للشركات | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateModified": "2026-12-26T14:48:29+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateModified": "2026-12-26T15:19:55+03:30"}]
 ---
 
 دليل المشتري · ديسمبر 2026
@@ -158,9 +158,13 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateMod
 
 [قارن القطاعات والأحجام بالإنجليزية](https://a-samadi.com/studies/business-ai-adoption/) · [راجع أرقام الدول والاستبعادات بالإنجليزية](https://a-samadi.com/studies/ai-adoption-gap/)
 
+ما نسبة الشركات التي تستخدم الذكاء الاصطناعي لمهمّة محدّدة؟ قارن بين جميع الشركات ومستخدمي الذكاء الاصطناعي في ثلاثة قطاعات أوروبية. لكلّ قطاع اختبار للمورّد.
+
+[العقارات](https://a-samadi.com/ar/studies/ai-real-estate-eu/) · [البناء](https://a-samadi.com/ar/studies/ai-construction-eu/) · [النقل والتخزين](https://a-samadi.com/ar/studies/ai-transport-storage-eu/)
+
 ## كيف تشير إلى المصادر وتعيد الحساب؟
 
-استشهد بهذا الدليل لمثال التكلفة وبكلّ دراسة لنتائجها. يضمّ الملف المضغوط كود بايثون و100 حالة و25 مرجعًا. يضمّ الملف العربي هذا الدليل وأربع دراسات. ويضمّ كلّ من الملفين الإنجليزي والفارسي الدليل والحاسبة وثماني دراسات.
+استشهد بهذا الدليل لمثال التكلفة وبكلّ دراسة لنتائجها. يضمّ الملف المضغوط كود بايثون و100 حالة و34 مرجعًا. يضمّ الملف العربي هذا الدليل وسبع دراسات. ويضمّ كلّ من الملفين الإنجليزي والفارسي الدليل والحاسبة وإحدى عشرة دراسة.
 
 أحمدرضا صمدي (2026). [دليل شراء الذكاء الاصطناعي للشركات](https://a-samadi.com/ar/studies/business-ai/).
 
@@ -172,11 +176,11 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/business-ai/#page", "dateMod
 
 استورد صيغة واحدة لكلّ لغة. يضمّ الملف المضغوط أيضاً نسخة بصيغة CSL JSON وملاحظة تشرح نطاق كلّ مصدر.
 
-[5 مراجع بالعربية · RIS](https://a-samadi.com/studies/business-ai/sources-ar.ris) [نزّل الحسابات والمراجع بصيغة RIS في ملف ZIP](https://a-samadi.com/studies/business-ai/research.zip)
+[8 مراجع بالعربية · RIS](https://a-samadi.com/studies/business-ai/sources-ar.ris) [نزّل الحسابات والمراجع بصيغة RIS في ملف ZIP](https://a-samadi.com/studies/business-ai/research.zip)
 
 ### أيّ نسخة حفظت؟
 
-تحمل عشر نسخ من أرشيف مراجع أحمدرضا صمدي الاسم نفسه research.zip. [نزّل أداة التعرّف على الملفات التي تعمل دون اتصال (ZIP)](https://a-samadi.com/studies/business-ai/Samadi-File-References.zip). فكّ ضغط الأداة وافتح Identify.html ثم اختر الملف الأصلي الذي حفظته. تقارن الأداة الملف على جهازك مع ١١٩ نسخة. عند التطابق التام يمكنك حفظ بيانات الاستشهاد بالمصدر. تطابق الملف لا يثبت صحة نتائج الدراسة.
+تحمل إحدى عشرة نسخة من أرشيف مراجع أحمدرضا صمدي الاسم نفسه research.zip. [نزّل أداة التعرّف على الملفات التي تعمل دون اتصال (ZIP)](https://a-samadi.com/studies/business-ai/Samadi-File-References.zip). فكّ ضغط الأداة وافتح Identify.html ثم اختر الملف الأصلي الذي حفظته. تقارن الأداة الملف على جهازك مع ١٣٥ نسخة. عند التطابق التام يمكنك حفظ بيانات الاستشهاد بالمصدر. تطابق الملف لا يثبت صحة نتائج الدراسة.
 
 ### متابعة الأبحاث
 
