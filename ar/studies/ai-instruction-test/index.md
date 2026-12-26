@@ -79,3 +79,5 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-instruction-test/#page", 
 [تنزيل بيانات هذا المرجع (RIS)](https://a-samadi.com/ar/studies/ai-instruction-test/samadi-ai-instruction-test-ar.ris)
 
 استُخدم الذكاء الاصطناعي في إعداد الأمثلة والترجمة والتحقّق. لم تُجرَ مراجعة بشرية مستقلة.
+
+[مثال الطباعة](https://a-samadi.com/ar/studies/ai-instruction-test/#example) · [قارن الدرجات](https://a-samadi.com/ar/studies/ai-instruction-test/#scoring) · [نزّل الحزمة](https://a-samadi.com/ar/studies/ai-instruction-test/#files)
