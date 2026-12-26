@@ -897,43 +897,37 @@
         "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "studies/ai-citation-stability/index.html": {
-        "html_sha256": "0631ba6ea0fd8b11b19cb824e659712d41dba7eae874c1601d5f5e2250716c35",
+        "html_sha256": "670fac470a2a05d0659177ff02616274fa2088788267235b71dac8e5bffc228b",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ],
-        "measured_html_sha256": "19e050d347025111fd251f1d5b221fbfdb7d4511c81f9582f59c06dc4d880487",
-        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
+        ]
       },
       "fa/studies/ai-citation-stability/index.html": {
-        "html_sha256": "d106e1a2c626abfcbad9e34273d235865e5cd71c490ef68fc645817c83af2b81",
+        "html_sha256": "f9da89aedc05bd61123ca4d9aa89bb26a14fc48f1696d45491175834f315c437",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ],
-        "measured_html_sha256": "550d30e21a3eaf85e1c9e58b2ce4aa70d7b92da67ec8aaacf2771c9932cbcf07",
-        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
+        ]
       },
       "ar/studies/ai-citation-stability/index.html": {
-        "html_sha256": "2c61a3d2f19f4c8e16d221fad951fc8c9340b2af0c1599776921b3b5b80d1f44",
+        "html_sha256": "fbaf08114ecf772a3aed28e7ad3579d256f13e7482ad21f2b4519b9f739f7ba6",
         "longest_task_ms": [
           0,
           0,
           0,
           0,
           0
-        ],
-        "measured_html_sha256": "8fbdad9fe3f7eae5567b6a7afe729479fff0ac9cb2e3051618fe26fa16b29d6a",
-        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
+        ]
       },
       "studies/business-ai/index.html": {
-        "html_sha256": "4bec0224cd62d8dd79621b89c74b3dd1c04bc5cc8081fe7300d6e99f2e3fb62f",
+        "html_sha256": "72203f13ca257533737df86d176275b0d23ac33b36fb90e3838c551d756e8cfb",
         "longest_task_ms": [
           0,
           0,
@@ -943,7 +937,7 @@
         ]
       },
       "fa/studies/business-ai/index.html": {
-        "html_sha256": "59e739d1cce33a27eebf6f8209dd7b18c870b1ec9cfa4c516fb2bfa89332e868",
+        "html_sha256": "099584a98b69ec21e57124cedb5768e28c0749ed77e28e256f134a954f81f9c0",
         "longest_task_ms": [
           0,
           0,
@@ -1013,7 +1007,7 @@
         "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
       },
       "ar/studies/business-ai/index.html": {
-        "html_sha256": "ef040d6edcd181f53168ff5edf9757b5e7a93f977bae22fa693159d99ccc2663",
+        "html_sha256": "8f844e70ee72e34d1b90ec9a6244e2b88fbbf992b81e2edcf0819bef4b24c1f4",
         "longest_task_ms": [
           0,
           0,

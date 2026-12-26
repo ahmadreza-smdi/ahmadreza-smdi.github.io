@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-citation-stability/"
 language: "en"
 title: "Do AI answers cite the same links twice? | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-citation-stability/#page", "dateModified": "2026-12-21T15:33:07+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-citation-stability/#page", "dateModified": "2026-12-26T14:48:29+03:30"}]
 ---
 
 Business AI research · 18 December 2026
@@ -84,6 +84,16 @@ Ask which requests each team timed. In S01 both teams used the same requests, so
 We counted citations within each of the 48 saved answers. At least two citations appeared in 44 answers. Counting distinct URLs reduced that number to 42, and counting distinct hosts reduced it to 36. None of these counts establishes independence. [See the counts and the rule](https://github.com/ahmadreza-smdi/ai-citation-stability/tree/source-check-v1.0.0/source-check)
 
 [Try 16 fictional cases offline](https://github.com/ahmadreza-smdi/ai-citation-stability/releases/download/source-check-v1.0.0/Samadi-Source-Check.html). Download the HTML file and open it in a browser. You can also check your own sources without entering their addresses.
+
+## How do you check AI citation accuracy?
+
+A supplier shows you three links. All three lead to the right section. Would you notice if the link to the returns policy had disappeared?
+
+In a separate test on one site, one text reader kept 12 of 156 section destinations when given full web addresses. All 12 were correct. The test covered text extraction before a model answered. [See the 156 destinations and the second reader](https://github.com/ahmadreza-smdi/ai-citation-stability/blob/section-links-v1.0.0/sections/README.md).
+
+Ask for the original list of sections. Count correct links among those returned, then count them again against the full list. Read the cited passages separately to see whether they support the answer.
+
+[Try the offline citation checker](https://a-samadi.com/assets/resources/Samadi-Citation-Check-1.0.zip) · ZIP with a fictional shop and two lists from this site. Extract it and open the HTML file. No installation or upload is needed.
 
 ## Compare your own links offline
 
