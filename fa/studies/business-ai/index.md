@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/business-ai/"
 language: "fa"
 title: "پژوهش و ابزارهای هوش مصنوعی در کسب‌وکار | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/business-ai/#page", "dateModified": "2026-12-26T14:48:29+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/business-ai/#page", "dateModified": "2026-12-26T15:19:55+03:30"}]
 ---
 
 راهنمای خرید · دسامبر ۲۰۲۶
@@ -158,9 +158,13 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/business-ai/#page", "dateMod
 
 [مقایسه بر اساس صنعت و اندازهٔ شرکت](https://a-samadi.com/fa/studies/business-ai-adoption/) · [آمار کشورها و موارد کنارگذاشته‌شده](https://a-samadi.com/fa/studies/ai-adoption-gap/)
 
+چند درصد از شرکت‌ها برای کاری مشخص از هوش مصنوعی استفاده می‌کنند؟ سهم کل شرکت‌ها و سهم کاربران هوش مصنوعی را در سه بخش اتحادیهٔ اروپا مقایسه کنید. برای هر بخش یک آزمون ارزیابی فروشنده آمده است.
+
+[املاک](https://a-samadi.com/fa/studies/ai-real-estate-eu/) · [ساخت‌وساز](https://a-samadi.com/fa/studies/ai-construction-eu/) · [حمل‌ونقل و انبارداری](https://a-samadi.com/fa/studies/ai-transport-storage-eu/)
+
 ## روش ارجاع و بازتولید محاسبات
 
-برای مثال هزینه به این راهنما و برای نتایج هر پژوهش به همان پژوهش ارجاع دهید. فایل فشرده شامل کد پایتون، ۱۰۰ حالت و ۲۵ ارجاع است. هر یک از فایل‌های فارسی و انگلیسی به راهنما، ماشین‌حساب و هشت پژوهش ارجاع می‌دهند. فایل عربی شامل راهنما و چهار پژوهش است.
+برای مثال هزینه به این راهنما و برای نتایج هر پژوهش به همان پژوهش ارجاع دهید. فایل فشرده شامل کد پایتون، ۱۰۰ حالت و ۳۴ ارجاع است. هر یک از فایل‌های فارسی و انگلیسی به راهنما، ماشین‌حساب و یازده پژوهش ارجاع می‌دهند. فایل عربی شامل راهنما و هفت پژوهش است.
 
 احمدرضا صمدی (۲۰۲۶). [پژوهش و ابزارهای هوش مصنوعی در کسب‌وکار](https://a-samadi.com/fa/studies/business-ai/).
 
@@ -172,11 +176,11 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/business-ai/#page", "dateMod
 
 برای هر زبان فقط یکی از قالب‌ها را وارد کنید. فایل فشرده شامل نسخهٔ CSL JSON و یادداشتی دربارهٔ محدودهٔ هر منبع هم هست.
 
-[۱۰ منبع فارسی · RIS](https://a-samadi.com/studies/business-ai/sources-fa.ris) [دریافت محاسبات و فایل‌های ارجاع RIS](https://a-samadi.com/studies/business-ai/research.zip)
+[۱۳ منبع فارسی · RIS](https://a-samadi.com/studies/business-ai/sources-fa.ris) [دریافت محاسبات و فایل‌های ارجاع RIS](https://a-samadi.com/studies/business-ai/research.zip)
 
 ### کدام نسخه را ذخیره کرده‌ام؟
 
-ده نسخه از مجموعهٔ منابع احمدرضا صمدی همگی نام research.zip دارند. [ابزار آفلاین شناسایی فایل را دریافت کنید (ZIP)](https://a-samadi.com/studies/business-ai/Samadi-File-References.zip). پس از خارج کردن ابزار از حالت فشرده، Identify.html را باز کنید و فایل اصلی را که ذخیره کرده‌اید انتخاب کنید. ابزار روی دستگاه شما فایل را با ۱۱۹ نسخه مقایسه می‌کند. اگر تطابق کامل باشد، می‌توانید مشخصات منبع را ذخیره کنید. تطابق فایل، درستی نتایج پژوهش را تأیید نمی‌کند.
+یازده نسخه از مجموعهٔ منابع احمدرضا صمدی همگی نام research.zip دارند. [ابزار آفلاین شناسایی فایل را دریافت کنید (ZIP)](https://a-samadi.com/studies/business-ai/Samadi-File-References.zip). پس از خارج کردن ابزار از حالت فشرده، Identify.html را باز کنید و فایل اصلی را که ذخیره کرده‌اید انتخاب کنید. ابزار روی دستگاه شما فایل را با ۱۳۵ نسخه مقایسه می‌کند. اگر تطابق کامل باشد، می‌توانید مشخصات منبع را ذخیره کنید. تطابق فایل، درستی نتایج پژوهش را تأیید نمی‌کند.
 
 ### پیگیری پژوهش‌ها
 

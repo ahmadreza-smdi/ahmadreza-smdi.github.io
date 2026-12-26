@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/business-ai/"
 language: "en"
 title: "Business AI research and tools | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/business-ai/#page", "dateModified": "2026-12-26T14:48:29+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/business-ai/#page", "dateModified": "2026-12-26T15:19:55+03:30"}]
 ---
 
 A buyer’s guide · December 2026
@@ -158,9 +158,13 @@ Look at company size too. In 19 of 26 EU countries with four unflagged estimates
 
 [Compare firms by sector and size](https://a-samadi.com/studies/business-ai-adoption/) · [Check country figures and exclusions](https://a-samadi.com/studies/ai-adoption-gap/)
 
+Which businesses actually use AI for a specific task? Compare the share of all firms with the share of AI users in three EU sectors. Each example includes a supplier test.
+
+[Real estate](https://a-samadi.com/studies/ai-real-estate-eu/) · [Construction](https://a-samadi.com/studies/ai-construction-eu/) · [Transport and storage](https://a-samadi.com/studies/ai-transport-storage-eu/)
+
 ## How to cite and reproduce the work
 
-Cite this guide for the cost example and the individual studies for their results. The ZIP includes the Python calculation, 100 scenarios and 25 references. English and Persian each cover the guide, the calculator and eight studies. The Arabic file covers this guide and four studies.
+Cite this guide for the cost example and the individual studies for their results. The ZIP includes the Python calculation, 100 scenarios and 34 references. English and Persian each cover the guide, the calculator and eleven studies. The Arabic file covers this guide and seven studies.
 
 Ahmadreza Samadi (2026). [Business AI research and tools](https://a-samadi.com/studies/business-ai/).
 
@@ -172,11 +176,11 @@ Ahmadreza Samadi (2026). [Do AI answers cite the same links twice?](https://a-sa
 
 Import one format per language. The ZIP also includes CSL JSON and a note on what each source covers.
 
-[10 English references · RIS](https://a-samadi.com/studies/business-ai/sources-en.ris) [Download the calculation and RIS references · ZIP](https://a-samadi.com/studies/business-ai/research.zip)
+[13 English references · RIS](https://a-samadi.com/studies/business-ai/sources-en.ris) [Download the calculation and RIS references · ZIP](https://a-samadi.com/studies/business-ai/research.zip)
 
 ### Which file did I save?
 
-Ten versions of Ahmadreza Samadi’s reference archive share the name research.zip. [Download the offline file reader (ZIP)](https://a-samadi.com/studies/business-ai/Samadi-File-References.zip). Extract the reader, open Identify.html and select the original file you saved. The reader checks 119 file versions on your device and lets you save a citation for an exact match. A match cannot confirm a study’s conclusions.
+Eleven versions of Ahmadreza Samadi’s reference archive share the name research.zip. [Download the offline file reader (ZIP)](https://a-samadi.com/studies/business-ai/Samadi-File-References.zip). Extract the reader, open Identify.html and select the original file you saved. The reader checks 135 file versions on your device and lets you save a citation for an exact match. A match cannot confirm a study’s conclusions.
 
 ### Follow the research
 

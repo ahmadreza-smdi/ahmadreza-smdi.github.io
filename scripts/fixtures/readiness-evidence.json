@@ -26,8 +26,8 @@
       "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     ],
     "press.html": [
-      "e8c5331e0efaeb6d2473b08dfd6fc96816154c458d8ec603c73641d14906d2b6",
-      "6118adf8287db94ca31d80ca2b105faff028c2186525a968eba4163f0e0a5cf7",
+      "3a744fca693a42efd85b8f70927613ad40e02fa1d7ccb25f03f092f2356bb87f",
+      "68e1b0d2505ec9a8767ac5162465808d31d704bfb730cd0e554af7504579ea63",
       "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     ],
     "speaking.html": [
@@ -1656,13 +1656,13 @@
       "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     ],
     "studies/business-ai/index.html": [
-      "b217c88236616bffdb65babbc042f7f06ef6fc248cda966f9865fa4033928781",
-      "ba69ab16a25a3e7615952140724927f9533e92fea603046b65ccc113b9146951",
+      "53e16cdb2ff0cf2f62a1149fc1673b3f8a67499e1cbf26dbd1dfeabd78e8c1e2",
+      "53ca852f35f9ef454c4da5acd6cdad462e735ebc2c7c251f3f37a533950f6a54",
       "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     ],
     "fa/studies/business-ai/index.html": [
-      "7a9b832af5a010d15b64b9dab6492738af287881d0035177d3a83deb5e54761c",
-      "570e24cf1662ed6cd008d42f6aca230a18887481d055cf3d67a4290b07b86800",
+      "76c3dfed0862bf8d5e32eac1a4d02735e4f14b419744263c0c6c25bf9a972c3f",
+      "93455ce3abaa84f79d43849f3ec8a433420e1b96076f5f99975bad561f1b5ff4",
       "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     ],
     "studies/ai-citation-stability/index.html": [
@@ -1696,8 +1696,8 @@
       "428b2c5d5b538b4babe594bdb46167dd56aa87f440123259b09937fba74c7ac4"
     ],
     "ar/studies/business-ai/index.html": [
-      "3937bc807d6c91e3c050e792ba0f48760d0052f2e9a6422464c9ac720bb67eae",
-      "6c13895dcf676b42998f41f2567a28689f8ebd329bb4031ca646aea9bb02dbc3",
+      "3b4750dbc7f92ede2da898ef98f4d4962c29d68d8c444309c390e1a28cfa03cf",
+      "98b0a543dcf84a2ff9751a601abbdf7a09ed01febf471dd01689c6a0961feaaa",
       "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     ],
     "studies/ai-booking-confirmations/index.html": [
@@ -1748,6 +1748,51 @@
     "studies/ai-property-id-search/index.html": [
       "17bced5c342da8a4861b1e732e4ae85fc7248f2233bdb4d3cbfe2c002b715910",
       "4c2197b5648f1c6aa06fac262e20402bf3d3d2acf488943ab02dc4af08fbcc0c",
+      "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    ],
+    "studies/ai-real-estate-eu/index.html": [
+      "3ebc40ac4575cca72e4c16be718f05c0d56c99a74fd13797cca89fcd9d6cb87b",
+      "5c31824eedcbfc6f29c706da83f89ff8eece3b6fa3c852b784ba384647253a08",
+      "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    ],
+    "fa/studies/ai-real-estate-eu/index.html": [
+      "1f2139953b0f2c444a506d413fb95898b83d00a91db1993f03bf24efa952aed6",
+      "db72a705486f7f6b61239118f429fffcd88686f3bce6263984c7367a16fa4c67",
+      "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    ],
+    "ar/studies/ai-real-estate-eu/index.html": [
+      "1315e7c5b0c05ecba6cc5088c0aa1a8f60f67a06ca648c1234f63a9e0da0162a",
+      "f8d70ff5d6d29944ffc3d3834c0db9b61cdab0edb65c92e62b47a7df2d014a94",
+      "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    ],
+    "studies/ai-construction-eu/index.html": [
+      "d0f1e906a075e90f6c2c9fe74a3b468f7996ea4d3560f442d95e5fe5f89b34c6",
+      "151b21f0c55f167a6de0799911bbc736ba9eddbf685eabfdc25d4fa2855ffa38",
+      "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    ],
+    "fa/studies/ai-construction-eu/index.html": [
+      "4a1c97debe7f38eef4c07163cb77aca042366441f02bb8e6c4ba0766a536cae6",
+      "8cb9732bb5082122c6097118b5e00d58e668eb6fb9bc560af59baaf1765b5705",
+      "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    ],
+    "ar/studies/ai-construction-eu/index.html": [
+      "ccb142b40d05baac4e54d3374afc990de903a9dd4f4165c1270c3f32629c67d8",
+      "57149244f0d56e3e2dbd8b7418e3d56c286637fec3c11be6def736412a9f0c00",
+      "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    ],
+    "studies/ai-transport-storage-eu/index.html": [
+      "ae3949bbda4dcef54ea9b77116fbef106c00559a9aaaca1f07466ae33f077a20",
+      "20746ce3a22dd7299b8cf7d67b0aaee38d22264b0dc132d47841f5a7e768d3c3",
+      "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    ],
+    "fa/studies/ai-transport-storage-eu/index.html": [
+      "b8a40f0d8b841034bc8467c377de7d93d05efeb0b2ef9bef414e7faf3b9b0eb0",
+      "63b9de35b2071083b4dc382659931b0e6a00f930ee97b1b56d911f07aff3a14a",
+      "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    ],
+    "ar/studies/ai-transport-storage-eu/index.html": [
+      "f13c5c9cc5a7c5f5ff0187a47f262ef48dcb0331361f04efa57b13af1a8bcca6",
+      "79e725fa840688bf2cc9d1e35a20c542097752742129ac5be27916bf788deb62",
       "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     ]
   },

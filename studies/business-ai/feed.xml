@@ -3,7 +3,7 @@
   <id>https://a-samadi.com/studies/business-ai/feed.xml</id>
   <title>Business AI research · Ahmadreza Samadi</title>
   <subtitle>Studies, tests and a buyer’s guide for teams using AI at work.</subtitle>
-  <updated>2026-12-26T11:18:29Z</updated>
+  <updated>2026-12-26T11:49:55Z</updated>
   <link href="https://a-samadi.com/studies/business-ai/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://a-samadi.com/studies/business-ai/" rel="alternate" type="text/html" />
   <author>
@@ -11,18 +11,39 @@
     <uri>https://a-samadi.com/about.html</uri>
   </author>
   <entry>
+    <id>https://a-samadi.com/studies/ai-construction-eu/</id>
+    <title>How common is AI for administration in construction?</title>
+    <updated>2026-12-26T11:49:55Z</updated>
+    <link href="https://a-samadi.com/studies/ai-construction-eu/" rel="alternate" type="text/html" hreflang="en" />
+    <summary>How common is AI in EU construction offices? Ahmadreza Samadi explains the 8.7% figure from Eurostat and checks a fictional change order.</summary>
+  </entry>
+  <entry>
+    <id>https://a-samadi.com/studies/ai-real-estate-eu/</id>
+    <title>How many real estate firms use AI for marketing or sales?</title>
+    <updated>2026-12-26T11:49:55Z</updated>
+    <link href="https://a-samadi.com/studies/ai-real-estate-eu/" rel="alternate" type="text/html" hreflang="en" />
+    <summary>Do 36.7% of EU property firms use AI for sales or marketing? Ahmadreza Samadi checks the 2026 Eurostat figures and tests a fictional listing.</summary>
+  </entry>
+  <entry>
+    <id>https://a-samadi.com/studies/ai-transport-storage-eu/</id>
+    <title>What share of transport and storage firms use AI for logistics?</title>
+    <updated>2026-12-26T11:49:55Z</updated>
+    <link href="https://a-samadi.com/studies/ai-transport-storage-eu/" rel="alternate" type="text/html" hreflang="en" />
+    <summary>Why do 4.0% and 18.1% both describe AI in logistics? Ahmadreza Samadi compares Eurostat’s 2026 rates and checks a fictional dispatch.</summary>
+  </entry>
+  <entry>
+    <id>https://a-samadi.com/studies/business-ai/</id>
+    <title>Business AI research and tools</title>
+    <updated>2026-12-26T11:49:55Z</updated>
+    <link href="https://a-samadi.com/studies/business-ai/" rel="alternate" type="text/html" hreflang="en" />
+    <summary>Ahmadreza Samadi’s guide to testing business AI. Compare review costs, check conflicting documents and interpret European adoption figures.</summary>
+  </entry>
+  <entry>
     <id>https://a-samadi.com/studies/ai-citation-stability/</id>
     <title>Do AI answers cite the same links twice?</title>
     <updated>2026-12-26T11:18:29Z</updated>
     <link href="https://a-samadi.com/studies/ai-citation-stability/" rel="alternate" type="text/html" hreflang="en" />
     <summary>Ahmadreza Samadi compared 48 AI answers to 24 business questions. Four pairs cited identical sets of links. See the data and compare two answers offline.</summary>
-  </entry>
-  <entry>
-    <id>https://a-samadi.com/studies/business-ai/</id>
-    <title>Business AI research and tools</title>
-    <updated>2026-12-26T11:18:29Z</updated>
-    <link href="https://a-samadi.com/studies/business-ai/" rel="alternate" type="text/html" hreflang="en" />
-    <summary>Ahmadreza Samadi’s guide to testing business AI. Compare review costs, check conflicting documents and interpret European adoption figures.</summary>
   </entry>
   <entry>
     <id>https://a-samadi.com/studies/ai-booking-confirmations/</id>

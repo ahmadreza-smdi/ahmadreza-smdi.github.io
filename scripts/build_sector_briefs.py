@@ -1,0 +1,225 @@
+"""Reproduce the reviewed business AI sector pages from the public 2026 Eurostat snapshot.
+
+Run manually with --check to compare or --write to refresh the listed outputs.
+This builder has no network access, publishing step or clock-dependent dates.
+"""
+import argparse
+import csv
+from decimal import Decimal
+import gzip
+import hashlib
+from html import escape, unescape
+import io
+import json
+from pathlib import Path
+import re
+from zipfile import ZipFile
+
+ROOT = Path(__file__).resolve().parents[1]
+HOST = 'https://a-samadi.com/'
+LOCALES = {'en': '', 'fa': 'fa/', 'ar': 'ar/'}
+ORIGINAL = 'studies/ai-property-id-search/'
+T, P = 'isoc_e_aitn', 'isoc_e_aipn'
+ALL = 'C10-T951_X_L'
+SNAPSHOT = 'studies/business-ai-adoption/reproduce.zip'
+CHECKSUM = 'b0c8f9a7c375fbccf2550ee793c48c8573878985fbc5178e30adcb930cbd6ae5'
+TABLE = 'https://ec.europa.eu/eurostat/databrowser/view/{}/default/table?lang=en'
+META = 'locales/sector-briefs.json'
+
+
+def fail_unless(ok, problem):
+    if not ok:
+        raise ValueError(problem)
+
+
+def decode_row(line):
+    """Do not interpolate, multiply or silently discard Eurostat flags."""
+    if not re.fullmatch(r'(?:0|[1-9]\d?|100)(?:\.\d)?', line.strip()):
+        raise ValueError('Missing or flagged percentage')
+    number = Decimal(line.strip())
+    fail_unless(0 <= number <= 100, 'Percentage out of range')
+    return number
+
+
+def tables(root):
+    archive = root / SNAPSHOT
+    fail_unless(hashlib.sha256(archive.read_bytes()).hexdigest() == CHECKSUM,
+                'Recheck the Eurostat release before changing the snapshot')
+    data = {}
+    with ZipFile(archive) as z:
+        for name in (T, P):
+            raw = gzip.decompress(z.read('raw/' + name + '.tsv.gz')).decode('utf8')
+            reader = csv.reader(io.StringIO(raw), delimiter='\t')
+            header = next(reader)
+            expected = 'ai_tech' if name == T else 'purpose'
+            fail_unless(header[0] == 'freq,sizeclas,nace_r2_1,' + expected + ',unit,geo\\TIME_PERIOD',
+                        'Verify dimension order')
+            years = [v.strip() for v in header[1:]]
+            fail_unless(years.count('2026') == 1, 'Check survey wave')
+            for row in reader:
+                if not row[0].endswith(',EU27_2020'):
+                    continue
+                freq, size, code, measure, base, geo = row[0].split(',')
+                if (freq, size, geo) != ('A', 'GE10', 'EU27_2020'):
+                    continue
+                key = (name, code, measure, base)
+                fail_unless(len(row) == len(header) and key not in data, 'Ambiguous row')
+                data[key] = row[1 + years.index('2026')]
+    return data
+
+
+def values(data, code, purpose):
+    buf = io.StringIO()
+    out = csv.writer(buf, lineterminator='\n')
+    out.writerow(['year', 'geo', 'sizeclas', 'nace_r2_1', 'table', 'indicator', 'unit', 'percent', 'source'])
+    values = {}
+    for sector, prefix in ((code, ''), (ALL, 'eu')):
+        for name, table, indicator, unit in (
+                ('any', T, 'ANY', 'PC_ENT'), ('all', P, purpose, 'PC_ENT'),
+                ('users', P, purpose, 'PC_ENT_AI_TANY')):
+            v = decode_row(data[table, sector, indicator, unit])
+            values[prefix + name.capitalize() if prefix else name] = v
+            out.writerow([2026, 'EU27_2020', 'GE10', sector, table, indicator, unit, f'{v:.1f}', TABLE.format(table)])
+    fail_unless(values['all'] <= values['any'] and values['euAll'] <= values['euAny'], 'Check units')
+    return values, buf.getvalue()
+
+
+def labels(meta, key, lang, amounts):
+    def number(x):
+        text = f'{x:.1f}'
+        return text.translate(str.maketrans('0123456789.', {
+            'en': '0123456789.', 'fa': '۰۱۲۳۴۵۶۷۸۹٫', 'ar': '٠١٢٣٤٥٦٧٨٩٫'}[lang]))
+    fmt = {k: number(v) + ('%' if lang == 'en' else '٪') for k, v in amounts.items()}
+    for label, field in [('up', 'any'), ('gap', 'all')]:
+        fmt[label] = number(abs(amounts[field] - amounts['eu' + field.capitalize()]))
+    d = {**meta['shared'][lang], **meta['sectors'][key]['copy'][lang]}
+    return {k: v.format(**fmt) for k, v in d.items()}, fmt
+
+
+def table(title, cols, rows):
+    top = ''.join(f'<th scope="col">{escape(h)}</th>' for h in cols)
+    cells = []
+    for first, *rest in rows:
+        tds = ''.join(f'<td>{escape(v)}</td>' for v in rest)
+        cells.append(f'<tr><th scope="row">{escape(first)}</th>{tds}</tr>')
+    return (f'<table data-markdown-table><caption>{escape(title)}</caption>'
+            f'<thead><tr>{top}</tr></thead><tbody>' + '\n'.join(cells) + '</tbody></table>')
+
+
+def render(root, meta, key, lang, amounts):
+    """Keep the live study shell, identity graph and locale-specific navigation together."""
+    spec = meta['sectors'][key]
+    route = 'studies/' + spec['slug'] + '/'
+    here = HOST + LOCALES[lang]
+    url = here + route
+    csv_url = HOST + route + 'figures.csv'
+    template = (root / LOCALES[lang] / ORIGINAL / 'index.html').read_text(encoding='utf8')
+    pre = template.split('<main id="main">', 1)[0]
+    byline = template.split('<p class="by">', 1)[1].split('</p>', 1)[0]
+    end = template[template.index('<!-- follow-subscribe:start -->'):]
+    old_title = re.search(r'<title>(.*?)</title>', pre)[1]
+    old_summary = re.search(r'<meta name="description" content="([^"]+)">', pre)[1]
+    author = unescape(old_title.split(' | ')[-1])
+    d, f = labels(meta, key, lang, amounts)
+    title = d['head'] + ' | ' + author
+    fail_unless(len(title) <= 60 and 120 <= len(d['desc']) <= 165, 'Check title and description for ' + key + lang)
+    graphs = re.findall(r'<script type="application/ld\+json">(.*?)</script>', pre, re.S)
+    fail_unless(len(graphs) == (2 if lang == "en" else 1), 'Review study metadata')
+    graph = json.loads(graphs[0].replace(ORIGINAL, route))
+    page, dataset, trail = graph['@graph']
+    page.update(name=title, description=d['desc'], dateModified=meta['published'], datePublished=meta['published'])
+    trail['itemListElement'][-1].update(name=d['name'])
+    dataset.update(name=d['head'], description=d['lead'], isBasedOn=[TABLE.format(T), TABLE.format(P)],
+                   temporalCoverage='2026', spatialCoverage='European Union',
+                   distribution=[{'@type': 'DataDownload', 'name': d['download'],
+                                  'contentUrl': csv_url, 'encodingFormat': 'text/csv'}])
+    pre = pre.replace(graphs[0], json.dumps(graph, indent=2, ensure_ascii=False)).replace(ORIGINAL, route)
+    fail_unless(pre.count(old_title) == pre.count(old_summary) == 3, 'Check all share cards')
+    pre = pre.replace(old_title, escape(title)).replace(old_summary, escape(d['desc']))
+    pre = re.sub(r'<span aria-current="page">[^<]+</span>', '<span aria-current="page">' +
+                 escape(d['name']) + '</span>', pre)
+    esc = lambda item: escape(d[item], quote=False)
+    link = lambda address, label: '<a href="' + escape(address) + '">' + escape(label) + '</a>'
+    anchors = ' '.join(link('#' + target, d[label]) for target, label in [
+        ('example', 'compare'), ('review', 'try'), ('data', 'method'), ('related', 'other')])
+    preview = table(d['purpose'], [d['population'], d['name']], [
+        (d['allLabel'], f['all']), (d['usersLabel'], f['users'])])
+    contrast = table(d['compare'], [d['scope'], d['name'], d['euLabel']], [
+        (d['any'], f['any'], f['euAny']), (d['purpose'] + ' · ' + d['allLabel'], f['all'], f['euAll']),
+        (d['purpose'] + ' · ' + d['usersLabel'], f['users'], f['euUsers'])])
+    related = ' · '.join(link(here + 'studies/' + v['slug'] + '/', v['copy'][lang]['name'])
+                         for other, v in meta['sectors'].items() if other != key)
+    filename = 'samadi-' + spec['slug'] + '-' + lang + '.ris'
+    article = f"""<main id="main"><article>
+<div class="hero"><div class="wrap">
+<div><div class="eyebrow">{esc('scope')} · {esc('name')}</div>
+<h1>{esc('question')}</h1>
+<p class="intro">{esc('lead')}</p>
+<div class="actions">{anchors}</div>
+<p class="by">{byline}</p></div>
+<figure><figcaption class="kicker">{esc('caption')}</figcaption>{preview}
+<p>{esc('hint')}</p></figure></div></div>
+<div class="wrap">
+<section class="block" id="example"><div><h2>{esc('benchmark')}</h2>
+<p>{esc('insight')}</p><p>{esc('purposeNote')}</p></div>
+<figure><figcaption class="kicker">{esc('purpose')}</figcaption>{contrast}</figure></section>
+<section class="narrow" id="review"><div class="eyebrow">{esc('example')}</div>
+<h2>{esc('test')}</h2><p>{esc('setup')}</p>
+<details><summary>{esc('reveal')}</summary><p>{esc('decision')}</p></details>
+<h3>{esc('repeat')}</h3><p>{esc('measure')}</p>
+<p>{link(here + spec['path'], d['link'])}</p></section>
+<section class="narrow" id="data"><h2>{esc('method')}</h2>
+<p>{esc('source')}</p>
+<p>{esc('read')}</p>
+<p><bdi dir="ltr">NACE Rev. 2.1 · {key} · {spec['purpose']}</bdi></p>
+<p>{link(TABLE.format(T), d['tech'])} · {link(TABLE.format(P), d['use'])}</p>
+<div class="actions">{link(csv_url, d['download'])} {link(url + filename, d['citation'])}</div>
+<p class="by">{esc('licence')}</p></section>
+<section class="narrow" id="related"><h2>{esc('other')}</h2>
+<p>{related}</p><p>{link(here + 'studies/business-ai/#adoption', d['guide'])}</p></section>
+</div>
+"""
+    page = pre + article + end
+    fail_unless(ORIGINAL not in pre and (lang != "en" or graphs[1] in pre) and url in pre, 'Study head mismatch')
+    ris = ('TY  - ELEC\nAU  - Samadi, Ahmadreza\nTI  - ' + d['head'] + '\nPY  - 2026\nLA  - ' +
+           lang + '\nUR  - ' + url + '\nN1  - ' + d['lead'] + '\nER  -\n')
+    return page, filename, ris
+
+
+def outputs(root):
+    data = tables(root)
+    meta = json.loads((root / META).read_text(encoding='utf8'))
+    out = {}
+    for code, spec in meta['sectors'].items():
+        slug = spec['slug']
+        fail_unless(re.fullmatch(r'ai-[a-z-]+-eu', slug) and re.fullmatch('[A-Z]', code),
+                    'Review study path and NACE code')
+        route = 'studies/' + slug + '/'
+        fail_unless(route + 'figures.csv' not in out, 'Repeated slug')
+        amounts, csv_text = values(data, code, spec['purpose'])
+        fail_unless([str(v) for v in amounts.values()] == spec['reviewed'],
+                    'Source has changed. Check comparison signs and text before publication.')
+        out[route + 'figures.csv'] = csv_text
+        for lang, prefix in LOCALES.items():
+            body, file, reference = render(root, meta, code, lang, amounts)
+            out[prefix + route + 'index.html'] = body
+            out[prefix + route + file] = reference
+    return out
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    mode = parser.add_mutually_exclusive_group(required=True)
+    mode.add_argument('--check', action='store_true')
+    mode.add_argument('--write', action='store_true')
+    args = parser.parse_args()
+    pages = outputs(ROOT)
+    for path, content in pages.items():
+        dest = ROOT / path
+        fail_unless(dest.resolve() == dest, 'Unexpected symlink')
+        if args.write:
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            dest.write_bytes(content.encode('utf8'))
+        elif not dest.is_file() or dest.read_bytes() != content.encode('utf8'):
+            raise SystemExit('Stale sector data or page: ' + path)
+    print(f'Checked {len(pages)} sector files.')

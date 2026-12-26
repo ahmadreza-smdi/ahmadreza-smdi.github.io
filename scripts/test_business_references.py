@@ -11,7 +11,7 @@ from seo_document import Document, SITE, nodes
 
 ROOT = Path(__file__).resolve().parents[1]
 GUIDE = 'studies/business-ai/'
-CODES = {'en': ('', 10), 'fa': ('fa/', 10), 'ar': ('ar/', 5)}
+CODES = {'en': ('', 13), 'fa': ('fa/', 13), 'ar': ('ar/', 8)}
 
 
 def references(text):
@@ -44,8 +44,8 @@ class BusinessReferences(unittest.TestCase):
             expected.update(f'sources-{lang}.{ext}' for lang in CODES for ext in ('ris', 'json'))
             self.assertCountEqual(archive.namelist(), expected)
             sources = list(DictReader(StringIO(archive.read('sources.csv').decode('utf-8-sig'))))
-            self.assertEqual(25, len(sources))
-            self.assertEqual(25, len({row['url'] for row in sources}))
+            self.assertEqual(34, len(sources))
+            self.assertEqual(34, len({row['url'] for row in sources}))
             for language, (prefix, count) in CODES.items():
                 name = f'sources-{language}.ris'
                 data = archive.read(name)
@@ -54,7 +54,7 @@ class BusinessReferences(unittest.TestCase):
                 ris = references(data.decode())
                 csl = json.loads(archive.read(f'sources-{language}.json'))
                 self.assertEqual([count] * 3, list(map(len, (rows, ris, csl))))
-                for slug in ('ai-booking-confirmations', 'ai-property-id-search'):
+                for slug in ('ai-booking-confirmations', 'ai-property-id-search', 'ai-real-estate-eu', 'ai-construction-eu', 'ai-transport-storage-eu'):
                     study = f'studies/{slug}/'
                     filename = f'samadi-{slug}-{language}.ris'
                     single = references((ROOT / prefix / study / filename).read_text())
@@ -83,7 +83,7 @@ class BusinessReferences(unittest.TestCase):
                         self.assertEqual((entry['title'], entry['language'], entry['URL']),
                                          (title, language, url))
                         ids.add(entry['id'])
-        self.assertEqual(len(ids), 25)
+        self.assertEqual(len(ids), 34)
 
     def test_reader_links(self):
         for lang, (prefix, _) in CODES.items():

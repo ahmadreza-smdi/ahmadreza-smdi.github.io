@@ -2825,7 +2825,10 @@
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/58ae1b281f07b2e48f15d2d6e77ed8816cf37496/examples/retest/README.md",
       "https://a-samadi.com/tools/ai-support-retest/",
       "https://a-samadi.com/studies/ai-property-id-search/",
-      "https://a-samadi.com/studies/business-ai/Samadi-File-References.zip"
+      "https://a-samadi.com/studies/business-ai/Samadi-File-References.zip",
+      "https://a-samadi.com/studies/ai-real-estate-eu/",
+      "https://a-samadi.com/studies/ai-construction-eu/",
+      "https://a-samadi.com/studies/ai-transport-storage-eu/"
     ],
     "passages": [
       {
@@ -2953,13 +2956,21 @@
         ]
       },
       {
-        "sha256": "8e31d8fca9bc55ba856f86b1bec8c61ff4922e185e02146e0fd42e68f4d6f5e1",
+        "sha256": "b3d89cf3e22e6e3c512b6929e14578231d2fbc25d7ed762a601cb56420fe58da",
         "sources": [
           "https://a-samadi.com/studies/business-ai/Samadi-File-References.zip"
         ]
+      },
+      {
+        "sha256": "b471ba13d3b880901c6852d8d5038ceb0fa6a35c3d51d0c8355f8e1485371285",
+        "sources": [
+          "https://a-samadi.com/studies/ai-real-estate-eu/",
+          "https://a-samadi.com/studies/ai-construction-eu/",
+          "https://a-samadi.com/studies/ai-transport-storage-eu/"
+        ]
       }
     ],
-    "prose_sha256": "5eb194f3f1ededda45a47026e5b7d2d3abab2ad246f6b3c1a97a38c2c0c07ba0"
+    "prose_sha256": "8ab007001deefada1ee3a06c234c7b545b5443feeb105c64fce5e481cb7713be"
   },
   "fa/studies/business-ai/index.html": {
     "references": [
@@ -2989,7 +3000,10 @@
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/58ae1b281f07b2e48f15d2d6e77ed8816cf37496/examples/retest/fa.md",
       "https://a-samadi.com/fa/tools/ai-support-retest/",
       "https://a-samadi.com/fa/studies/ai-property-id-search/",
-      "https://a-samadi.com/studies/business-ai/Samadi-File-References.zip"
+      "https://a-samadi.com/studies/business-ai/Samadi-File-References.zip",
+      "https://a-samadi.com/fa/studies/ai-real-estate-eu/",
+      "https://a-samadi.com/fa/studies/ai-construction-eu/",
+      "https://a-samadi.com/fa/studies/ai-transport-storage-eu/"
     ],
     "passages": [
       {
@@ -3117,13 +3131,21 @@
         ]
       },
       {
-        "sha256": "10c711ebf8323eebae6bd57c657c82be5424a673c3867f213c94957f95a32c51",
+        "sha256": "ea460623736058fa31e7e3c8d9c27c15d8495a7dba3dc8834f521e82f6f9cfb9",
         "sources": [
           "https://a-samadi.com/studies/business-ai/Samadi-File-References.zip"
         ]
+      },
+      {
+        "sha256": "6b5cf93ef2888f7799edcb9225242b99573b540c7ea9aaf058cdd3714c4ad0e4",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-real-estate-eu/",
+          "https://a-samadi.com/fa/studies/ai-construction-eu/",
+          "https://a-samadi.com/fa/studies/ai-transport-storage-eu/"
+        ]
       }
     ],
-    "prose_sha256": "025b8de36aefbcce27b31d261efd64ac50724dcb35b9c7fad673bb1f38f7ed62"
+    "prose_sha256": "fda2a734badaab68b5bc3cbadcdc9441f4bdd56799e2c355e60e5022904592d7"
   },
   "studies/ai-citation-stability/index.html": {
     "references": [
@@ -3606,7 +3628,10 @@
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/58ae1b281f07b2e48f15d2d6e77ed8816cf37496/examples/retest/ar.md",
       "https://a-samadi.com/ar/tools/ai-support-retest/",
       "https://a-samadi.com/ar/studies/ai-property-id-search/",
-      "https://a-samadi.com/studies/business-ai/Samadi-File-References.zip"
+      "https://a-samadi.com/studies/business-ai/Samadi-File-References.zip",
+      "https://a-samadi.com/ar/studies/ai-real-estate-eu/",
+      "https://a-samadi.com/ar/studies/ai-construction-eu/",
+      "https://a-samadi.com/ar/studies/ai-transport-storage-eu/"
     ],
     "passages": [
       {
@@ -3734,13 +3759,21 @@
         ]
       },
       {
-        "sha256": "f31f789c1c414f0e2cc1b96725726ddedab212feb64efea97b43a0b795fa1686",
+        "sha256": "ff214103aaf80828e2a394291373686d0e7243e84e52e6547de00b51a2599469",
         "sources": [
           "https://a-samadi.com/studies/business-ai/Samadi-File-References.zip"
         ]
+      },
+      {
+        "sha256": "9145eb2f90af8cd468bf136172ad62190976d82041eaa5e031918c79877998a2",
+        "sources": [
+          "https://a-samadi.com/ar/studies/ai-real-estate-eu/",
+          "https://a-samadi.com/ar/studies/ai-construction-eu/",
+          "https://a-samadi.com/ar/studies/ai-transport-storage-eu/"
+        ]
       }
     ],
-    "prose_sha256": "febb20faaefb831d20f8ae2bab34d347ea59e42964d96ea5a7aa9546db0719d3"
+    "prose_sha256": "ed04ee387ba5571da15e10043f989f164429aa6cf8540738e7e8670c8e61e1e1"
   },
   "studies/ai-booking-confirmations/index.html": {
     "references": [
@@ -4524,14 +4557,16 @@
     ]
   },
   "press.html": {
-    "prose_sha256": "e52e3a649cfe1cf555b16ce41683e8f5f2375a0d535f34a10ba133caeda8b81e",
+    "prose_sha256": "a259e932b976fff31d692183bef0cd45249523011171a631e8b6d32830c8944e",
     "references": [
       "/studies/business-ai/#photo-test",
       "/studies/business-ai/#documents",
       "https://a-samadi.com/press.html#film-tests",
       "https://a-samadi.com/writing/property-data-enrichment.html#photo-retest",
       "https://a-samadi.com/tools/ai-support-retest/",
-      "https://a-samadi.com/watch/business-ai-evaluation-cases.html"
+      "https://a-samadi.com/watch/business-ai-evaluation-cases.html",
+      "/studies/business-ai/#cite",
+      "/studies/business-ai/sources-en.ris"
     ],
     "passages": [
       {
@@ -4558,6 +4593,427 @@
         "sha256": "8a406ddaa1755ce6487ec4f3ad9abfa425c5222a2d89a6db9c3070cc91c65eba",
         "sources": [
           "https://a-samadi.com/watch/business-ai-evaluation-cases.html"
+        ]
+      },
+      {
+        "sha256": "0b73d65a775e159975d032c82d7af00113109698423381fda9a94fb44e8fd7fc",
+        "sources": [
+          "/studies/business-ai/#cite",
+          "/studies/business-ai/sources-en.ris"
+        ]
+      }
+    ]
+  },
+  "studies/ai-real-estate-eu/index.html": {
+    "prose_sha256": "e6977705ba23075999150c32fa71ab31ecbdd5d62c4ed6da65f76f144590de6c",
+    "references": [
+      "https://a-samadi.com/about.html",
+      "https://a-samadi.com/studies/ai-property-id-search/",
+      "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aitn/default/table?lang=en",
+      "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aipn/default/table?lang=en",
+      "https://a-samadi.com/studies/ai-construction-eu/",
+      "https://a-samadi.com/studies/ai-transport-storage-eu/",
+      "https://a-samadi.com/studies/business-ai/#adoption"
+    ],
+    "passages": [
+      {
+        "sha256": "ee2f151724376d5a87aa1466fcc33f10f368d36e1bec5634299b2123eec891b1",
+        "sources": [
+          "https://a-samadi.com/about.html"
+        ]
+      },
+      {
+        "sha256": "3cfbea15395ef15cbba597910f89c5b8b26628b6d70495210cf14b8fccdb05b2",
+        "sources": [
+          "https://a-samadi.com/studies/ai-property-id-search/"
+        ]
+      },
+      {
+        "sha256": "eba9d259cf92d4d79aad05621f2205024b5a374cdf70743441c51441ca99dc4c",
+        "sources": [
+          "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aitn/default/table?lang=en",
+          "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aipn/default/table?lang=en"
+        ]
+      },
+      {
+        "sha256": "60f2b15df621d6abbba16d5ce5031d94a6ec2368b8b990d9b00d5836897e6115",
+        "sources": [
+          "https://a-samadi.com/studies/ai-construction-eu/",
+          "https://a-samadi.com/studies/ai-transport-storage-eu/"
+        ]
+      },
+      {
+        "sha256": "a3add6fbca8ccda7457f6c77b23abbe9cc810a7207c32bd96c723b882b19d88f",
+        "sources": [
+          "https://a-samadi.com/studies/business-ai/#adoption"
+        ]
+      }
+    ]
+  },
+  "fa/studies/ai-real-estate-eu/index.html": {
+    "prose_sha256": "ca8aa9146bd4f2b07a59068b4c51b0472b930ddc36a46eb7aa84c5185ad9e916",
+    "references": [
+      "https://a-samadi.com/fa/about.html",
+      "https://a-samadi.com/fa/studies/ai-property-id-search/",
+      "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aitn/default/table?lang=en",
+      "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aipn/default/table?lang=en",
+      "https://a-samadi.com/fa/studies/ai-construction-eu/",
+      "https://a-samadi.com/fa/studies/ai-transport-storage-eu/",
+      "https://a-samadi.com/fa/studies/business-ai/#adoption"
+    ],
+    "passages": [
+      {
+        "sha256": "5ece94c8c5ca08eee580f726995766d7b86973add718b3b597dca1a3e9c61ccb",
+        "sources": [
+          "https://a-samadi.com/fa/about.html"
+        ]
+      },
+      {
+        "sha256": "1d83e9d2b83b1dba91c670290373a3f0b33c305543035cbda174021165604616",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-property-id-search/"
+        ]
+      },
+      {
+        "sha256": "299444fb0502e4948622ae46df6ba9cdb1685fbcd615f446d2715434e5d1a337",
+        "sources": [
+          "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aitn/default/table?lang=en",
+          "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aipn/default/table?lang=en"
+        ]
+      },
+      {
+        "sha256": "3c363a14dead28731b8d490084250f98e78a168f2974ff72031246106c5cc679",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-construction-eu/",
+          "https://a-samadi.com/fa/studies/ai-transport-storage-eu/"
+        ]
+      },
+      {
+        "sha256": "b8caa5ae869ab4ed43daad49ac94dc2a43926289b37fcc636db13c0315297c0c",
+        "sources": [
+          "https://a-samadi.com/fa/studies/business-ai/#adoption"
+        ]
+      }
+    ]
+  },
+  "ar/studies/ai-real-estate-eu/index.html": {
+    "prose_sha256": "9907df4a0b034878e61af46fd1e8da36d4aa652a62b4350ca6c9ec22d129a48f",
+    "references": [
+      "https://a-samadi.com/ar/about.html",
+      "https://a-samadi.com/ar/studies/ai-property-id-search/",
+      "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aitn/default/table?lang=en",
+      "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aipn/default/table?lang=en",
+      "https://a-samadi.com/ar/studies/ai-construction-eu/",
+      "https://a-samadi.com/ar/studies/ai-transport-storage-eu/",
+      "https://a-samadi.com/ar/studies/business-ai/#adoption"
+    ],
+    "passages": [
+      {
+        "sha256": "a48442d75cc73011e9d61c4d6b5099b9ca77f7e44f69f22babfef4a89de1ca4e",
+        "sources": [
+          "https://a-samadi.com/ar/about.html"
+        ]
+      },
+      {
+        "sha256": "67e36665ae17e6a5a107dbfaf018681ee87def3cadb4e8b33367372c6ff2c385",
+        "sources": [
+          "https://a-samadi.com/ar/studies/ai-property-id-search/"
+        ]
+      },
+      {
+        "sha256": "62e36c83923eff0bdbf87cd7ad6314470412ead6e5b9fdc699f089f2f55bbcd5",
+        "sources": [
+          "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aitn/default/table?lang=en",
+          "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aipn/default/table?lang=en"
+        ]
+      },
+      {
+        "sha256": "c1c1cbaed7f01437d82f0e586d7e1b18c2b8cb743542e9cf2f123f195ef651ee",
+        "sources": [
+          "https://a-samadi.com/ar/studies/ai-construction-eu/",
+          "https://a-samadi.com/ar/studies/ai-transport-storage-eu/"
+        ]
+      },
+      {
+        "sha256": "c2031718b196b6b7cbdba591b3de8a4195ddbcf7b690ed49047e08973b893ca7",
+        "sources": [
+          "https://a-samadi.com/ar/studies/business-ai/#adoption"
+        ]
+      }
+    ]
+  },
+  "studies/ai-construction-eu/index.html": {
+    "prose_sha256": "fb8d21f0bf7ce4157f55981d6f0ff95c4529f73994fcb8ea94ea12932a6cf58e",
+    "references": [
+      "https://a-samadi.com/about.html",
+      "https://a-samadi.com/studies/ai-booking-confirmations/",
+      "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aitn/default/table?lang=en",
+      "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aipn/default/table?lang=en",
+      "https://a-samadi.com/studies/ai-real-estate-eu/",
+      "https://a-samadi.com/studies/ai-transport-storage-eu/",
+      "https://a-samadi.com/studies/business-ai/#adoption"
+    ],
+    "passages": [
+      {
+        "sha256": "ee2f151724376d5a87aa1466fcc33f10f368d36e1bec5634299b2123eec891b1",
+        "sources": [
+          "https://a-samadi.com/about.html"
+        ]
+      },
+      {
+        "sha256": "48182e2217b566b7c44c173c06a8c94f21aa252f5fe8bc7fd37d177d99a1c65a",
+        "sources": [
+          "https://a-samadi.com/studies/ai-booking-confirmations/"
+        ]
+      },
+      {
+        "sha256": "eba9d259cf92d4d79aad05621f2205024b5a374cdf70743441c51441ca99dc4c",
+        "sources": [
+          "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aitn/default/table?lang=en",
+          "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aipn/default/table?lang=en"
+        ]
+      },
+      {
+        "sha256": "7579a99d64362479eed895958213b2eca14611847b5a44813dbe5827de3ded00",
+        "sources": [
+          "https://a-samadi.com/studies/ai-real-estate-eu/",
+          "https://a-samadi.com/studies/ai-transport-storage-eu/"
+        ]
+      },
+      {
+        "sha256": "a3add6fbca8ccda7457f6c77b23abbe9cc810a7207c32bd96c723b882b19d88f",
+        "sources": [
+          "https://a-samadi.com/studies/business-ai/#adoption"
+        ]
+      }
+    ]
+  },
+  "fa/studies/ai-construction-eu/index.html": {
+    "prose_sha256": "c98e02c829a9e0a1d5e991dfcc1f257b0588864fe58da1d5540e15656d0ea764",
+    "references": [
+      "https://a-samadi.com/fa/about.html",
+      "https://a-samadi.com/fa/studies/ai-booking-confirmations/",
+      "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aitn/default/table?lang=en",
+      "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aipn/default/table?lang=en",
+      "https://a-samadi.com/fa/studies/ai-real-estate-eu/",
+      "https://a-samadi.com/fa/studies/ai-transport-storage-eu/",
+      "https://a-samadi.com/fa/studies/business-ai/#adoption"
+    ],
+    "passages": [
+      {
+        "sha256": "5ece94c8c5ca08eee580f726995766d7b86973add718b3b597dca1a3e9c61ccb",
+        "sources": [
+          "https://a-samadi.com/fa/about.html"
+        ]
+      },
+      {
+        "sha256": "d00ee9aaf7cde8fa46e6e067a2cdda89e87dfaf2a1c3020485bcde2ed25bb064",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-booking-confirmations/"
+        ]
+      },
+      {
+        "sha256": "299444fb0502e4948622ae46df6ba9cdb1685fbcd615f446d2715434e5d1a337",
+        "sources": [
+          "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aitn/default/table?lang=en",
+          "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aipn/default/table?lang=en"
+        ]
+      },
+      {
+        "sha256": "d17bf24a6f5cba3ee63ae8a4e5a22da6c17a77ab083dc3a18e80faa8df3ba026",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-real-estate-eu/",
+          "https://a-samadi.com/fa/studies/ai-transport-storage-eu/"
+        ]
+      },
+      {
+        "sha256": "b8caa5ae869ab4ed43daad49ac94dc2a43926289b37fcc636db13c0315297c0c",
+        "sources": [
+          "https://a-samadi.com/fa/studies/business-ai/#adoption"
+        ]
+      }
+    ]
+  },
+  "ar/studies/ai-construction-eu/index.html": {
+    "prose_sha256": "662f261a92f10f0f305850b788cd042655f815fc4f5c41684ccd2a4fa3d86fbd",
+    "references": [
+      "https://a-samadi.com/ar/about.html",
+      "https://a-samadi.com/ar/studies/ai-booking-confirmations/",
+      "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aitn/default/table?lang=en",
+      "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aipn/default/table?lang=en",
+      "https://a-samadi.com/ar/studies/ai-real-estate-eu/",
+      "https://a-samadi.com/ar/studies/ai-transport-storage-eu/",
+      "https://a-samadi.com/ar/studies/business-ai/#adoption"
+    ],
+    "passages": [
+      {
+        "sha256": "a48442d75cc73011e9d61c4d6b5099b9ca77f7e44f69f22babfef4a89de1ca4e",
+        "sources": [
+          "https://a-samadi.com/ar/about.html"
+        ]
+      },
+      {
+        "sha256": "867bd0fbe58bded38a9ba84253e3b4631fd5f089546d3400931300b90775b8e5",
+        "sources": [
+          "https://a-samadi.com/ar/studies/ai-booking-confirmations/"
+        ]
+      },
+      {
+        "sha256": "62e36c83923eff0bdbf87cd7ad6314470412ead6e5b9fdc699f089f2f55bbcd5",
+        "sources": [
+          "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aitn/default/table?lang=en",
+          "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aipn/default/table?lang=en"
+        ]
+      },
+      {
+        "sha256": "8faff7a43feaaa8709b5515d9754a7f59810e31f29db54978e48ca031dc279d1",
+        "sources": [
+          "https://a-samadi.com/ar/studies/ai-real-estate-eu/",
+          "https://a-samadi.com/ar/studies/ai-transport-storage-eu/"
+        ]
+      },
+      {
+        "sha256": "c2031718b196b6b7cbdba591b3de8a4195ddbcf7b690ed49047e08973b893ca7",
+        "sources": [
+          "https://a-samadi.com/ar/studies/business-ai/#adoption"
+        ]
+      }
+    ]
+  },
+  "studies/ai-transport-storage-eu/index.html": {
+    "prose_sha256": "cf9e252f526efa8593dda3ddb1bf2d77c685354643c9a5678696a4b85fe1eea5",
+    "references": [
+      "https://a-samadi.com/about.html",
+      "https://a-samadi.com/studies/ai-instruction-test/",
+      "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aitn/default/table?lang=en",
+      "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aipn/default/table?lang=en",
+      "https://a-samadi.com/studies/ai-real-estate-eu/",
+      "https://a-samadi.com/studies/ai-construction-eu/",
+      "https://a-samadi.com/studies/business-ai/#adoption"
+    ],
+    "passages": [
+      {
+        "sha256": "ee2f151724376d5a87aa1466fcc33f10f368d36e1bec5634299b2123eec891b1",
+        "sources": [
+          "https://a-samadi.com/about.html"
+        ]
+      },
+      {
+        "sha256": "c3491446027ddcdfe8bc5073d2833013f1976773ed0b6577efa5f81adb1435f4",
+        "sources": [
+          "https://a-samadi.com/studies/ai-instruction-test/"
+        ]
+      },
+      {
+        "sha256": "eba9d259cf92d4d79aad05621f2205024b5a374cdf70743441c51441ca99dc4c",
+        "sources": [
+          "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aitn/default/table?lang=en",
+          "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aipn/default/table?lang=en"
+        ]
+      },
+      {
+        "sha256": "60256325178c69ebff5792ec399e00b573ab0bb205804ad07a0d48322a36036b",
+        "sources": [
+          "https://a-samadi.com/studies/ai-real-estate-eu/",
+          "https://a-samadi.com/studies/ai-construction-eu/"
+        ]
+      },
+      {
+        "sha256": "a3add6fbca8ccda7457f6c77b23abbe9cc810a7207c32bd96c723b882b19d88f",
+        "sources": [
+          "https://a-samadi.com/studies/business-ai/#adoption"
+        ]
+      }
+    ]
+  },
+  "fa/studies/ai-transport-storage-eu/index.html": {
+    "prose_sha256": "3df197657eb2a0ced735c6104b0a484b657620057d9d6d9cb73dcd0aaad54458",
+    "references": [
+      "https://a-samadi.com/fa/about.html",
+      "https://a-samadi.com/fa/studies/ai-instruction-test/",
+      "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aitn/default/table?lang=en",
+      "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aipn/default/table?lang=en",
+      "https://a-samadi.com/fa/studies/ai-real-estate-eu/",
+      "https://a-samadi.com/fa/studies/ai-construction-eu/",
+      "https://a-samadi.com/fa/studies/business-ai/#adoption"
+    ],
+    "passages": [
+      {
+        "sha256": "5ece94c8c5ca08eee580f726995766d7b86973add718b3b597dca1a3e9c61ccb",
+        "sources": [
+          "https://a-samadi.com/fa/about.html"
+        ]
+      },
+      {
+        "sha256": "211d27b5365071046ee5e0b8aac78ff3e2d2dc9b7f799651cf9636879ddc60af",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-instruction-test/"
+        ]
+      },
+      {
+        "sha256": "299444fb0502e4948622ae46df6ba9cdb1685fbcd615f446d2715434e5d1a337",
+        "sources": [
+          "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aitn/default/table?lang=en",
+          "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aipn/default/table?lang=en"
+        ]
+      },
+      {
+        "sha256": "9fe24e291fa6f1553ebe04784c02783b8927a697126f926c3219e4187dd642f4",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-real-estate-eu/",
+          "https://a-samadi.com/fa/studies/ai-construction-eu/"
+        ]
+      },
+      {
+        "sha256": "b8caa5ae869ab4ed43daad49ac94dc2a43926289b37fcc636db13c0315297c0c",
+        "sources": [
+          "https://a-samadi.com/fa/studies/business-ai/#adoption"
+        ]
+      }
+    ]
+  },
+  "ar/studies/ai-transport-storage-eu/index.html": {
+    "prose_sha256": "617182818c1e7863df0db4708063f5d84aeecb14707a1a8fd73110d3197f1776",
+    "references": [
+      "https://a-samadi.com/ar/about.html",
+      "https://a-samadi.com/ar/studies/ai-instruction-test/",
+      "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aitn/default/table?lang=en",
+      "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aipn/default/table?lang=en",
+      "https://a-samadi.com/ar/studies/ai-real-estate-eu/",
+      "https://a-samadi.com/ar/studies/ai-construction-eu/",
+      "https://a-samadi.com/ar/studies/business-ai/#adoption"
+    ],
+    "passages": [
+      {
+        "sha256": "a48442d75cc73011e9d61c4d6b5099b9ca77f7e44f69f22babfef4a89de1ca4e",
+        "sources": [
+          "https://a-samadi.com/ar/about.html"
+        ]
+      },
+      {
+        "sha256": "1de975686654e830da8628d61150ff3984b0cbf1b14899d6c0a7ead1dfe03b67",
+        "sources": [
+          "https://a-samadi.com/ar/studies/ai-instruction-test/"
+        ]
+      },
+      {
+        "sha256": "62e36c83923eff0bdbf87cd7ad6314470412ead6e5b9fdc699f089f2f55bbcd5",
+        "sources": [
+          "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aitn/default/table?lang=en",
+          "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aipn/default/table?lang=en"
+        ]
+      },
+      {
+        "sha256": "ae134682a56c656942c78a749aa1bfd65c749ea23ebd51120e33a9b5ac776df1",
+        "sources": [
+          "https://a-samadi.com/ar/studies/ai-real-estate-eu/",
+          "https://a-samadi.com/ar/studies/ai-construction-eu/"
+        ]
+      },
+      {
+        "sha256": "c2031718b196b6b7cbdba591b3de8a4195ddbcf7b690ed49047e08973b893ca7",
+        "sources": [
+          "https://a-samadi.com/ar/studies/business-ai/#adoption"
         ]
       }
     ]
