@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/ai-property-id-search/"
 language: "ar"
 title: "هل يختفي الإعلان بتغيير شكل الأرقام؟ | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/ai-property-id-search/#page", "dateModified": "2026-12-29T01:04:09+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/ai-property-id-search/#page", "dateModified": "2026-12-29T02:04:44+03:30"}]
 ---
 
 اختبارات الذكاء الاصطناعي في الأعمال · البحث العقاري
@@ -95,6 +95,8 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-property-id-search/#page"
 [اختبر ارتباط الصورة بالإعلان](https://a-samadi.com/ar/studies/business-ai/#photo-test)
 
 حتى لو عثر النظامان على الشقة ٣٠٤، قد يرفضان معًا صورتها الموثّقة. [أي حالتين من حالات الاتفاق تراجع؟](https://a-samadi.com/ar/studies/ai-vendor-scorecard/)
+
+ماذا لو أبلغ المالك عن الخطأ نفسه في الصورة مرة أخرى؟ [متى يغيّر تكرار الطلب اختيار عرض الدعم الأقل تكلفة؟](https://a-samadi.com/ar/studies/ai-cost-per-resolution/)
 
 ## كيف اختبرت البحث؟
 

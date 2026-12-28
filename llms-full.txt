@@ -18,6 +18,9 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 - [Business AI research and tools](https://a-samadi.com/studies/business-ai/): Ahmadreza Samadi’s guide to testing business AI. Compare review costs, check conflicting documents and interpret European adoption figures.
   In this fictional comparison, halving the price saves $10 on 100 attempts. With 80 accepted results either way, 20 extra minutes of review at $30 an hour use up the saving. Holding the quality rule fixed, every four fewer accepted results cut the available review time by five minutes in this example. I compared two rules on eight fictional jobs. Both follow any applicable instruction in the last three messages. When it is missing, one asks for it and the other guesses from a coworker’s remark. Guessing matched five final decisions and asking matched three. Only two replies under the guessing rule were justified by the messages shown. Asking earned all eight points on that measure. One guess missed an instruction to stop. These were scripted replies. No AI model was tested in this example. Before the demonstration, write down which message authorizes each action and when to pause. Ask both suppliers to keep the exact input and the reply. Check missed stops separately before you compare the price per accepted result. Eleven versions of Ahmadreza Samadi’s reference archive share the name research.zip. Download the offline file reader (ZIP). Extract the reader, open Identify.html and select the original file you saved. The reader checks 135 file versions on your device and lets you save a citation for an exact match. A match cannot confirm a study’s conclusions.
   [All 100 scenarios · CSV](https://a-samadi.com/studies/business-ai/review-limits.csv) · [Download the calculation and RIS references · ZIP](https://a-samadi.com/studies/business-ai/research.zip) · [Download the offline file reader (ZIP)](https://a-samadi.com/studies/business-ai/Samadi-File-References.zip) · [13 English references · RIS](https://a-samadi.com/studies/business-ai/sources-en.ris) · [English Atom feed](https://a-samadi.com/studies/business-ai/feed.xml)
+- [AI support cost per resolved ticket](https://a-samadi.com/studies/ai-cost-per-resolution/): Ahmadreza Samadi compares AI support cost per resolved ticket in a fictional trial. See why two repeat requests change the cheaper offer.
+  Ahmadreza Samadi compares two fictional AI support offers on the same 12 issues. Two repeat requests reverse the initial cost advantage. Use the calculator only when both batch prices are fixed and plan B has no pending checks. With no qualifying fixes the unit cost is undefined. Seven days is an example rule. These invented cases measure neither customer satisfaction nor actual supplier performance.
+  [All 24 records (CSV)](https://a-samadi.com/studies/ai-cost-per-resolution/tickets.csv) · [Download calculator, data and tests (ZIP)](https://a-samadi.com/studies/ai-cost-per-resolution/Samadi-Ticket-Cost-1.0.zip) · [RIS](https://a-samadi.com/studies/ai-cost-per-resolution/samadi-ai-cost-per-resolution-en.ris)
 - [Will AI time savings cut your bill?](https://a-samadi.com/studies/ai-time-savings/): Ahmadreza Samadi compares two fictional teams that each save 26 minutes a day with AI. One spends $150 less a month, the other $135 more. Try your own hours.
   Ahmadreza Samadi compares 20 fictional schedules that each cut work from 1,720 to 1,200 minutes. Under daily rounding, every reduction from 1 to 20 billed half hours is possible. A fixed salary can stay the same even if you free up hours. This calculation assumes a single rate with no minimum bill or included hours. Only the 26-minute figure comes from the experiment. The prices and schedules are fictional. No company savings were measured.
   [All 20 schedules in cents · CSV](https://a-samadi.com/studies/ai-time-savings/schedules.csv) · [Download the offline calculator, code and tests · ZIP](https://a-samadi.com/studies/ai-time-savings/Samadi-AI-Invoices-1.0.zip) · [RIS](https://a-samadi.com/studies/ai-time-savings/samadi-ai-time-savings-en.ris)
@@ -260,6 +263,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [One viewing, two confirmations? (Arabic)](https://a-samadi.com/ar/studies/ai-booking-confirmations/) · [Markdown](https://a-samadi.com/ar/studies/ai-booking-confirmations/index.md)
 * [Do AI answers cite the same links twice? (Arabic)](https://a-samadi.com/ar/studies/ai-citation-stability/) · [Markdown](https://a-samadi.com/ar/studies/ai-citation-stability/index.md)
 * [How common is AI for administration in construction? (Arabic)](https://a-samadi.com/ar/studies/ai-construction-eu/) · [Markdown](https://a-samadi.com/ar/studies/ai-construction-eu/index.md)
+* [How many repeat requests would change your choice? (Arabic)](https://a-samadi.com/ar/studies/ai-cost-per-resolution/) · [Markdown](https://a-samadi.com/ar/studies/ai-cost-per-resolution/index.md)
 * [Did the AI see the instruction? (Arabic)](https://a-samadi.com/ar/studies/ai-instruction-test/) · [Markdown](https://a-samadi.com/ar/studies/ai-instruction-test/index.md)
 * [Search improved. Which question lost its answer? (Arabic)](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/) · [Markdown](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/index.md)
 * [Can AI search miss the same property ID? (Arabic)](https://a-samadi.com/ar/studies/ai-property-id-search/) · [Markdown](https://a-samadi.com/ar/studies/ai-property-id-search/index.md)
@@ -374,6 +378,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [One viewing, two confirmations? (Persian)](https://a-samadi.com/fa/studies/ai-booking-confirmations/) · [Markdown](https://a-samadi.com/fa/studies/ai-booking-confirmations/index.md)
 * [Do AI answers cite the same links twice? (Persian)](https://a-samadi.com/fa/studies/ai-citation-stability/) · [Markdown](https://a-samadi.com/fa/studies/ai-citation-stability/index.md)
 * [How common is AI for administration in construction? (Persian)](https://a-samadi.com/fa/studies/ai-construction-eu/) · [Markdown](https://a-samadi.com/fa/studies/ai-construction-eu/index.md)
+* [How many repeat requests would change your choice? (Persian)](https://a-samadi.com/fa/studies/ai-cost-per-resolution/) · [Markdown](https://a-samadi.com/fa/studies/ai-cost-per-resolution/index.md)
 * [In our test, a short prompt raised clear warnings from 56% to 94% (Persian)](https://a-samadi.com/fa/studies/ai-document-conflicts/) · [Markdown](https://a-samadi.com/fa/studies/ai-document-conflicts/index.md)
 * [Did the AI see the instruction? (Persian)](https://a-samadi.com/fa/studies/ai-instruction-test/) · [Markdown](https://a-samadi.com/fa/studies/ai-instruction-test/index.md)
 * [Search improved. Which question lost its answer? (Persian)](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/) · [Markdown](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/index.md)
@@ -486,6 +491,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [One viewing, two confirmations? · Markdown](https://a-samadi.com/studies/ai-booking-confirmations/index.md)
 * [Do AI answers cite the same links twice? · Markdown](https://a-samadi.com/studies/ai-citation-stability/index.md)
 * [How common is AI for administration in construction? · Markdown](https://a-samadi.com/studies/ai-construction-eu/index.md)
+* [How many repeat requests would change your choice? · Markdown](https://a-samadi.com/studies/ai-cost-per-resolution/index.md)
 * [In our test, a short prompt raised clear warnings from 56% to 94% · Markdown](https://a-samadi.com/studies/ai-document-conflicts/index.md)
 * [Did the AI see the instruction? · Markdown](https://a-samadi.com/studies/ai-instruction-test/index.md)
 * [Search improved. Which question lost its answer? · Markdown](https://a-samadi.com/studies/ai-multilingual-search-evaluation/index.md)
@@ -3745,6 +3751,98 @@ AI assisted with the analysis, code, writing and translations. There has been no
 
 Cost per accepted result · Business AI studies
 
+AI support · Fictional trial
+
+# How many repeat requests would change your choice?
+
+Two AI support teams handle the same 12 property issues. Plan A costs $56 and B costs $72. Three fixes in A still need follow-up. If two of those issues come back, B costs less per fix that lasts seven days.
+
+Check the tickets Try your numbers Cite this example
+
+Ahmadreza Samadi · AI-assisted analysis and writing
+
+Cost per qualifying fix in US dollars
+
+| Extra returns in A | Plan A | Plan B |
+| --- | --- | --- |
+| 0 | 7.00 | 8.00 |
+| 1 | 8.00 | 8.00 |
+| 2 | 9.33 | 8.00 |
+| 3 | 11.20 | 8.00 |
+
+One return ties the plans at $8. A second puts B ahead.
+
+## Which tickets count as resolved?
+
+A listing shows the wrong roof photo. An agent replaces it. Check the listing itself. If the photo switches back and the owner reports it in a new ticket, count that against the original fix.
+
+I count a fix once if the record shows the correction and no request about that issue arrives in the next 168 hours. A return exactly at hour 168 counts against it. Silence alone cannot establish that the agent did the work.
+
+At hour 360, when new fixes stop
+
+| Of the same 12 issues | A | B |
+| --- | --- | --- |
+| Seven days clear | 5 | 9 |
+| Returned | 1 | 1 |
+| Still waiting | 3 | 0 |
+| No recorded fix | 3 | 2 |
+
+Each fixed fee covers the whole batch, including checks, failed work and follow-up. Neither price changes when a ticket returns.
+
+## Can you decide before all seven days pass?
+
+Divide the full fee by the number of fixes that meet the rule. B has nine, so each costs $8. A needs seven to tie and eight to win. It has five so far and three still under observation.
+
+What happened to the three open checks in A?
+
+| Issue | Fixed at hour | Returned at hour |
+| --- | --- | --- |
+| T07 | 264 | 408 |
+| T08 | 312 | 480 |
+| T09 | 348 | None by 516 |
+
+At hour 408, a linked request about T07 removes A’s chance to win. At hour 480, T08 reopens exactly 168 hours after its fix. Even if T09 stays clear, A can now finish with at most six. B already wins on this measure.
+
+### What if you miss one linked ticket?
+
+T09 reaches seven days at hour 516. A finishes at $56 ÷ 6, about $9.33. B finishes at $72 ÷ 9, or $8. Ignoring just the new ticket for T07 would incorrectly turn that result into a tie.
+
+## Test your own two quotes
+
+Compare the same issues under one rule. Choose the follow-up period before the trial. Link new requests to the original issue and check disputed links by hand. Keep each issue in just one category.
+
+Use the calculator only when both batch prices are fixed and plan B has no pending checks. With no qualifying fixes the unit cost is undefined.
+
+Download calculator, data and tests (ZIP)
+
+Extract the ZIP and open English.html. Change the price or the number of cases. The calculation runs offline.
+
+## How to check the arithmetic
+
+Ahmadreza Samadi compares two fictional AI support offers on the same 12 issues. Two repeat requests reverse the initial cost advantage. All 24 records (CSV)
+
+Why can a second return settle it?
+
+The best A could do initially was eight. After two returns the maximum falls to six. Seven would be needed for $8 per fix. That gap cannot close because no new fixes enter after hour 360.
+
+For each row, subtract the fix hour from the first repeat hour. Count a gap of up to 168 hours as a return. A blank fix earns no credit. A blank repeat needs the full observation period.
+
+Zendesk explains why a customer may open a related ticket after closure. Ticket lifecycle
+
+Worksi discusses waiting for follow-up before counting a resolution. The prices and decision test here are my own example. Worksi’s reporting example.
+
+Seven days is an example rule. These invented cases measure neither customer satisfaction nor actual supplier performance.
+
+### Cite this example
+
+Ahmadreza Samadi (2026). AI support cost per resolved ticket · RIS
+
+AI assisted with the example, code, writing and translation. No independent review.
+
+## Related tools and studies
+
+Cost per accepted result · Business AI studies
+
 Business AI tests · Property search
 
 # Can AI search miss the same property ID?
@@ -3834,6 +3932,8 @@ Recalculate the ranks offline · HTML Open Samadi-Listing-357.html on your devic
 Check whether the photo belongs on the listing
 
 Even when both suppliers find unit 304, they can both reject its verified photo. Which two agreements would you check?
+
+What if the owner reports the same photo error again? Check when a second request changes the cheaper support offer.
 
 ## How the search was tested
 

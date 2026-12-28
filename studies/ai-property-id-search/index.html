@@ -23,7 +23,7 @@
       "author": {
         "@id": "https://a-samadi.com/#person"
       },
-      "dateModified": "2026-12-29T01:04:09+03:30",
+      "dateModified": "2026-12-29T02:04:44+03:30",
       "isAccessibleForFree": true,
       "breadcrumb": {
         "@id": "https://a-samadi.com/studies/ai-property-id-search/#breadcrumbs"
@@ -227,7 +227,8 @@
 <p>I would match a trusted ID before narrowing the list. With more than one issuer, check whose number it is, preserve significant zeros and send ambiguous records to a person.</p>
 <p><a href="https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/property-search-v1.0.0/Samadi-Listing-357.html">Recalculate the ranks offline · HTML</a><br> Open Samadi-Listing-357.html on your device. Choose Arabic search text and a ten-result limit. In the second comparison, try 105. Download both lists and compare the property numbers.</p>
 <p><a href="https://a-samadi.com/studies/business-ai/#photo-test">Check whether the photo belongs on the listing</a></p>
-<p>Even when both suppliers find unit 304, they can both reject its verified photo. <a href="https://a-samadi.com/studies/ai-vendor-scorecard/">Which two agreements would you check?</a></p></section>
+<p>Even when both suppliers find unit 304, they can both reject its verified photo. <a href="https://a-samadi.com/studies/ai-vendor-scorecard/">Which two agreements would you check?</a></p><p>What if the owner reports the same photo error again? <a href="https://a-samadi.com/studies/ai-cost-per-resolution/">Check when a second request changes the cheaper support offer.</a></p>
+</section>
 <section class="narrow" id="method"><h2>How the search was tested</h2>
 <p>I ran a multilingual MiniLM text model on numbers 100 to 999. Each catalogue contained one listing per number. The search referred to a roof or kitchen. Every correct listing was present. The <a href="https://a-samadi.com/studies/ai-property-id-search/ranks.csv">48,600 rankings</a> show the highest and lowest possible rank when scores tie.</p>
 <details><summary>How were ties counted?</summary><p>The 48,600 rankings cover three languages, two subjects and three digit sets on each side. Scores were rounded to seven decimal places. No tie affected the target at ten results. At twenty results two targets straddled the cutoff. I counted them separately. The same records appear repeatedly.</p></details>
