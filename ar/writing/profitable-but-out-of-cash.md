@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/writing/profitable-but-out-of-cash.html"
 language: "ar"
 title: "مربح، لكن بلا نقد: لماذا يهم توقيت الدفع؟ | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/writing/profitable-but-out-of-cash.html#article", "datePublished": "2026-10-08", "dateModified": "2026-10-10T11:02:05+03:30"}, {"entity": "https://a-samadi.com/ar/writing/profitable-but-out-of-cash.html", "dateModified": "2026-11-09T21:19:35+03:30"}, {"entity": "https://a-samadi.com/ar/writing/profitable-but-out-of-cash.html#video", "uploadDate": "2026-10-08T09:44:46+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/writing/profitable-but-out-of-cash.html#article", "datePublished": "2026-10-08", "dateModified": "2026-12-29T01:18:21+03:30"}, {"entity": "https://a-samadi.com/ar/writing/profitable-but-out-of-cash.html", "dateModified": "2026-12-29T01:18:21+03:30"}, {"entity": "https://a-samadi.com/ar/writing/profitable-but-out-of-cash.html#video", "uploadDate": "2026-10-08T09:44:46+03:30"}]
 ---
 
 شرح مبسط · الأعمال والاستثمار
@@ -16,7 +16,7 @@ dates: [{"entity": "https://a-samadi.com/ar/writing/profitable-but-out-of-cash.h
 
 [النسخة الإنجليزية](https://a-samadi.com/writing/profitable-but-out-of-cash.html)
 
-تحديث ١٠ أكتوبر ٢٠٢٦
+تحديث ٢٩ ديسمبر ٢٠٢٦
 
 ## نظرة سريعة
 
@@ -45,6 +45,22 @@ dates: [{"entity": "https://a-samadi.com/ar/writing/profitable-but-out-of-cash.h
 ## الدفعة المقدمة تغير التوقيت، لا الربح
 
 في الشروط البديلة بالفيلم، يدفع العميل ٤٬٠٠٠ دولار قبل التسليم و٦٬٠٠٠ دولار في اليوم الستين. يصبح النقد المتاح ٨٬٠٠٠ دولار مع الرصيد الأصلي. بعد دفع ٧٬٠٠٠ دولار للمورد، يبقى ١٬٠٠٠ دولار. تظل قيمة البيع ١٠٬٠٠٠ دولار والربح المبسط ٣٬٠٠٠ دولار. الدفعة المقدمة جزء من البيع وليست إيرادًا إضافيًا. هذا مثال لاتفاق ممكن، وليس ضمانًا لموافقة العميل أو لكفاية الاحتياطي لجميع المصروفات.
+
+## هل يعرف مساعد الذكاء الاصطناعي إن كان الرصيد يكفي ظهرًا؟
+
+غيّر تفصيلًا في المثال الافتراضي السابق. تبدأ اليوم الخامس عشر برصيد ٤٬٠٠٠ دولار وتحتاج إلى سداد ٧٬٠٠٠ دولار للمورّد ظهرًا. بدلًا من دفع مقدّم قبل التسليم، يحوّل العميل ٤٬٠٠٠ دولار في اليوم الخامس عشر. لا اقتراض ولا حركات أخرى. هل يمكنك الدفع في الموعد؟
+
+التاريخ وحده يسمح بإجابتين. إذا أتيح المال في التاسعة صباحًا تدفع ويبقى لديك ١٬٠٠٠ دولار. وإذا وصل في الثالثة عصرًا ينقصك عند الظهر ٣٬٠٠٠ دولار. اسأل المساعد عن المعلومة التي تحسم المسألة.
+
+لنفترض الآن أن ٣٬٥٠٠ دولار تصل في الثالثة عصرًا، وأن ٥٠٠ دولار تصل دفعة واحدة في وقت مجهول. لن يكفي الرصيد في الحالتين. العجز إما ٢٬٥٠٠ وإما ٣٬٠٠٠ دولار. إذا جزم المساعد بأن العجز ٣٬٠٠٠ دولار فقد أدرك نقص الرصيد وأغفل مبلغًا ممكنًا.
+
+في خمس من حالات أحمدرضا صمدي الافتراضية العشر لا نعرف ترتيب الحدثين. يغيّر الترتيب إمكان السداد في ثلاث حالات ومبلغ العجز في أربع. إذا أتاح العميل ٣٬٠٠٠ دولار بحلول التاسعة صباحًا فلن يغيّر توقيت الألف المتبقية أيًا من الإجابتين.
+
+أعطِ المساعد ورقة الأسئلة فقط. قيّم القرار وقائمة المبالغ الممكنة كلًا على حدة. لم نختبر أي نظام ذكاء اصطناعي.
+
+[الأسئلة وأوراق التقييم دون اتصال · ZIP](https://a-samadi.com/assets/writing/cash-timing/Samadi-Noon-Payment.zip) · [إجابات الحالات العشر · CSV](https://a-samadi.com/assets/writing/cash-timing/Noon-results.csv)
+
+سؤال آخر عن التدفق النقدي · [إذا وفّر الذكاء الاصطناعي ٢٦ دقيقة يوميًا فهل تنخفض الفاتورة؟](https://a-samadi.com/ar/studies/ai-time-savings/)
 
 ## ثلاثة أسئلة للمؤسس أو المستثمر
 
