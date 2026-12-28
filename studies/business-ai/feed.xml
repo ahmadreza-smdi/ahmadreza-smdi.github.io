@@ -3,7 +3,7 @@
   <id>https://a-samadi.com/studies/business-ai/feed.xml</id>
   <title>Business AI research · Ahmadreza Samadi</title>
   <subtitle>Studies, tests and a buyer’s guide for teams using AI at work.</subtitle>
-  <updated>2026-12-28T20:13:37Z</updated>
+  <updated>2026-12-28T21:11:23Z</updated>
   <link href="https://a-samadi.com/studies/business-ai/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://a-samadi.com/studies/business-ai/" rel="alternate" type="text/html" />
   <author>
@@ -11,25 +11,32 @@
     <uri>https://a-samadi.com/about.html</uri>
   </author>
   <entry>
+    <id>https://a-samadi.com/studies/ai-property-id-search/</id>
+    <title>Can AI search miss the same property ID?</title>
+    <updated>2026-12-28T21:11:23Z</updated>
+    <link href="https://a-samadi.com/studies/ai-property-id-search/" rel="alternate" type="text/html" hreflang="en" />
+    <summary>Ahmadreza Samadi tested 900 fictional listings. Switching to Arabic-Indic digits in a search moved property 357 from first to 762nd. Try the same test.</summary>
+  </entry>
+  <entry>
+    <id>https://a-samadi.com/studies/ai-repeat-purchase/</id>
+    <title>Does spending history help predict a repeat purchase?</title>
+    <updated>2026-12-28T21:11:23Z</updated>
+    <link href="https://a-samadi.com/studies/ai-repeat-purchase/" rel="alternate" type="text/html" hreflang="en" />
+    <summary>Ahmadreza Samadi compares RFM with a simple ranking rule on UCI Online Retail. See why a model that wins at 100 places loses at 50.</summary>
+  </entry>
+  <entry>
+    <id>https://a-samadi.com/studies/ai-vendor-scorecard/</id>
+    <title>Two AI suppliers tie. Which files would you check?</title>
+    <updated>2026-12-28T21:11:23Z</updated>
+    <link href="https://a-samadi.com/studies/ai-vendor-scorecard/" rel="alternate" type="text/html" hreflang="en" />
+    <summary>Ahmadreza Samadi compares two fictional AI trials tied at 9 out of 12. Try the offline scorecard and see which shared error a two-file review can miss.</summary>
+  </entry>
+  <entry>
     <id>https://a-samadi.com/studies/ai-multilingual-search-evaluation/</id>
     <title>Search improved. Which question lost its answer?</title>
     <updated>2026-12-28T20:13:37Z</updated>
     <link href="https://a-samadi.com/studies/ai-multilingual-search-evaluation/" rel="alternate" type="text/html" hreflang="en" />
     <summary>Ahmadreza Samadi tests 144 fictional support questions in English, Persian and Arabic. Find the answer a better search score hid and try the offline checker.</summary>
-  </entry>
-  <entry>
-    <id>https://a-samadi.com/studies/ai-vendor-scorecard/</id>
-    <title>Two AI suppliers tie. Which files would you check?</title>
-    <updated>2026-12-28T20:13:37Z</updated>
-    <link href="https://a-samadi.com/studies/ai-vendor-scorecard/" rel="alternate" type="text/html" hreflang="en" />
-    <summary>Ahmadreza Samadi compares two fictional AI trials tied at 9 out of 12. Try the offline scorecard and see which shared error a two-file review can miss.</summary>
-  </entry>
-  <entry>
-    <id>https://a-samadi.com/studies/ai-property-id-search/</id>
-    <title>Can AI search miss the same property ID?</title>
-    <updated>2026-12-28T19:53:05Z</updated>
-    <link href="https://a-samadi.com/studies/ai-property-id-search/" rel="alternate" type="text/html" hreflang="en" />
-    <summary>Ahmadreza Samadi tested 900 fictional listings. Switching to Arabic-Indic digits in a search moved property 357 from first to 762nd. Try the same test.</summary>
   </entry>
   <entry>
     <id>https://a-samadi.com/studies/ai-adoption-gap/</id>

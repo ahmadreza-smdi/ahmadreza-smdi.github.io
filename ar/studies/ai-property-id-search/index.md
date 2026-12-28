@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/ai-property-id-search/"
 language: "ar"
 title: "هل يختفي الإعلان بتغيير شكل الأرقام؟ | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/ai-property-id-search/#page", "dateModified": "2026-12-28T23:23:05+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/ai-property-id-search/#page", "dateModified": "2026-12-29T00:41:23+03:30"}]
 ---
 
 اختبارات الذكاء الاصطناعي في الأعمال · البحث العقاري
@@ -75,6 +75,8 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-property-id-search/#page"
 اطلب من المورّد المقارنة عند الحد نفسه. مع الأرقام المعدّلة وعشر نتائج احتجنا إلى ٨٬١٤٦ فحصًا للعثور على ١٥٥ إعلانًا. إن كنت تثق بالجهة المصدرة والرقم، فجرّب البحث المباشر بالرقم أولًا.
 
 فكّ الضغط وافتح ملف Samadi-Search-Work.html واختر «العربية» ثم «طلبات بالعربية». يمكنك تغيير عدد النتائج أو ميزانية الفحوص.
+
+إلى أي خانة يستطيع فريقك متابعة المراجعة؟ [اكتشف لماذا يتغيّر النموذج الأفضل عند مراجعة ٥٠ حالة بدلًا من ١٠٠ في اختبار لتجارة التجزئة.](https://a-samadi.com/ar/studies/ai-repeat-purchase/#next)
 
 ## هل يصل السجل الصحيح إلى المراجع؟
 

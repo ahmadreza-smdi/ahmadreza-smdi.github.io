@@ -18,6 +18,9 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 - [Business AI research and tools](https://a-samadi.com/studies/business-ai/): Ahmadreza Samadi’s guide to testing business AI. Compare review costs, check conflicting documents and interpret European adoption figures.
   In this fictional comparison, halving the price saves $10 on 100 attempts. With 80 accepted results either way, 20 extra minutes of review at $30 an hour use up the saving. Holding the quality rule fixed, every four fewer accepted results cut the available review time by five minutes in this example. I compared two rules on eight fictional jobs. Both follow any applicable instruction in the last three messages. When it is missing, one asks for it and the other guesses from a coworker’s remark. Guessing matched five final decisions and asking matched three. Only two replies under the guessing rule were justified by the messages shown. Asking earned all eight points on that measure. One guess missed an instruction to stop. These were scripted replies. No AI model was tested in this example. Before the demonstration, write down which message authorizes each action and when to pause. Ask both suppliers to keep the exact input and the reply. Check missed stops separately before you compare the price per accepted result. Eleven versions of Ahmadreza Samadi’s reference archive share the name research.zip. Download the offline file reader (ZIP). Extract the reader, open Identify.html and select the original file you saved. The reader checks 135 file versions on your device and lets you save a citation for an exact match. A match cannot confirm a study’s conclusions.
   [All 100 scenarios · CSV](https://a-samadi.com/studies/business-ai/review-limits.csv) · [Download the calculation and RIS references · ZIP](https://a-samadi.com/studies/business-ai/research.zip) · [Download the offline file reader (ZIP)](https://a-samadi.com/studies/business-ai/Samadi-File-References.zip) · [13 English references · RIS](https://a-samadi.com/studies/business-ai/sources-en.ris) · [English Atom feed](https://a-samadi.com/studies/business-ai/feed.xml)
+- [RFM and repeat purchase prediction](https://a-samadi.com/studies/ai-repeat-purchase/): Ahmadreza Samadi compares RFM with a simple ranking rule on UCI Online Retail. See why a model that wins at 100 places loses at 50.
+  Ahmadreza Samadi compared two ranking rules and two logistic regression models on UCI Online Retail. At 50 places per period the model with spend found 184 hits in 200 places. The model without spend found 185. This historical test measures who bought again at one UK retailer. It cannot tell you who bought because of a message. Nobody was contacted and no revenue gain was measured. Ahmadreza Samadi used data from one historical retailer with many wholesale customers. Repeat purchases are observed outcomes. The effect of contacting customers is unknown.
+  [Counts by list size (CSV)](https://a-samadi.com/studies/ai-repeat-purchase/summary.csv) · [Code, results and tests (ZIP)](https://a-samadi.com/studies/ai-repeat-purchase/Samadi-Repeat-Purchase-1.0.zip) · [RIS](https://a-samadi.com/studies/ai-repeat-purchase/samadi-ai-repeat-purchase-en.ris)
 - [Multilingual search evaluation](https://a-samadi.com/studies/ai-multilingual-search-evaluation/): Ahmadreza Samadi tests 144 fictional support questions in English, Persian and Arabic. Find the answer a better search score hid and try the offline checker.
   Ahmadreza Samadi compared 144 fictional questions at three results per question. With the answer key and simulated ratings for the old results, 18 pairs still need a label. Only six can affect the count. Trying yes and no for each gives 64 combinations. All 64 combinations improve the total. In 32, a previous success disappears. Counting possible choices cannot tell us how likely a reviewer is to make them. This example uses one model and fictional questions. It cannot establish that one language performs better than another.
   [All 64 combinations · CSV](https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv) · [Data, code and tests · ZIP](https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Search-Judgments-1.0.zip) · [RIS](https://a-samadi.com/studies/ai-multilingual-search-evaluation/samadi-ai-multilingual-search-evaluation-en.ris) · [Try your own scores offline (ZIP)](https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip)
@@ -258,6 +261,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Search improved. Which question lost its answer? (Arabic)](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/) · [Markdown](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/index.md)
 * [Can AI search miss the same property ID? (Arabic)](https://a-samadi.com/ar/studies/ai-property-id-search/) · [Markdown](https://a-samadi.com/ar/studies/ai-property-id-search/index.md)
 * [How many real estate firms use AI for marketing or sales? (Arabic)](https://a-samadi.com/ar/studies/ai-real-estate-eu/) · [Markdown](https://a-samadi.com/ar/studies/ai-real-estate-eu/index.md)
+* [Does spending history help predict a repeat purchase? (Arabic)](https://a-samadi.com/ar/studies/ai-repeat-purchase/) · [Markdown](https://a-samadi.com/ar/studies/ai-repeat-purchase/index.md)
 * [What share of transport and storage firms use AI for logistics? (Arabic)](https://a-samadi.com/ar/studies/ai-transport-storage-eu/) · [Markdown](https://a-samadi.com/ar/studies/ai-transport-storage-eu/index.md)
 * [Two AI suppliers tie. Which files would you check? (Arabic)](https://a-samadi.com/ar/studies/ai-vendor-scorecard/) · [Markdown](https://a-samadi.com/ar/studies/ai-vendor-scorecard/index.md)
 * [Business AI research and tools (Arabic)](https://a-samadi.com/ar/studies/business-ai/) · [Markdown](https://a-samadi.com/ar/studies/business-ai/index.md)
@@ -371,6 +375,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Search improved. Which question lost its answer? (Persian)](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/) · [Markdown](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/index.md)
 * [Can AI search miss the same property ID? (Persian)](https://a-samadi.com/fa/studies/ai-property-id-search/) · [Markdown](https://a-samadi.com/fa/studies/ai-property-id-search/index.md)
 * [How many real estate firms use AI for marketing or sales? (Persian)](https://a-samadi.com/fa/studies/ai-real-estate-eu/) · [Markdown](https://a-samadi.com/fa/studies/ai-real-estate-eu/index.md)
+* [Does spending history help predict a repeat purchase? (Persian)](https://a-samadi.com/fa/studies/ai-repeat-purchase/) · [Markdown](https://a-samadi.com/fa/studies/ai-repeat-purchase/index.md)
 * [Why did the AI summary miss a key clause? (Persian)](https://a-samadi.com/fa/studies/ai-summary-missing-clauses/) · [Markdown](https://a-samadi.com/fa/studies/ai-summary-missing-clauses/index.md)
 * [What share of transport and storage firms use AI for logistics? (Persian)](https://a-samadi.com/fa/studies/ai-transport-storage-eu/) · [Markdown](https://a-samadi.com/fa/studies/ai-transport-storage-eu/index.md)
 * [Two AI suppliers tie. Which files would you check? (Persian)](https://a-samadi.com/fa/studies/ai-vendor-scorecard/) · [Markdown](https://a-samadi.com/fa/studies/ai-vendor-scorecard/index.md)
@@ -481,6 +486,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Search improved. Which question lost its answer? · Markdown](https://a-samadi.com/studies/ai-multilingual-search-evaluation/index.md)
 * [Can AI search miss the same property ID? · Markdown](https://a-samadi.com/studies/ai-property-id-search/index.md)
 * [How many real estate firms use AI for marketing or sales? · Markdown](https://a-samadi.com/studies/ai-real-estate-eu/index.md)
+* [Does spending history help predict a repeat purchase? · Markdown](https://a-samadi.com/studies/ai-repeat-purchase/index.md)
 * [Why did the AI summary miss a key clause? · Markdown](https://a-samadi.com/studies/ai-summary-missing-clauses/index.md)
 * [What share of transport and storage firms use AI for logistics? · Markdown](https://a-samadi.com/studies/ai-transport-storage-eu/index.md)
 * [Two AI suppliers tie. Which files would you check? · Markdown](https://a-samadi.com/studies/ai-vendor-scorecard/index.md)
@@ -3438,6 +3444,8 @@ AI assisted with analysis, code, writing and translation. No independent reviewe
 
 ## Related decisions
 
+Compare a model with a rule your team can use today. Does spending history help predict a repeat purchase?
+
 Can six extra doors go on the order? · Business AI research and tools
 
 Multilingual search evaluation · Fictional help centre
@@ -3547,6 +3555,92 @@ AI assisted with the code, analysis, writing and translation. No independent rev
 
 Which property IDs went missing? · How should buyers compare two suppliers who tie? · Business AI research and tools
 
+Business AI · Retail
+
+# Does spending history help predict a repeat purchase?
+
+Suppose you can review 100 customers every four weeks. Across four such lists, a model using spending history picked 345 cases with another purchase. A simple sorting rule picked 343 or 344. Would that difference justify buying the model?
+
+Compare list sizes Check the next 50 Cite this study
+
+Ahmadreza Samadi · AI-assisted analysis and writing
+
+Four lists of 100 · same 400 places
+
+| How the list was chosen | Hits |
+| --- | --- |
+| Model without spend (RF) | 339 |
+| Model with spend (RFM) | 345 |
+| Purchase days, then recency | 343.5 |
+
+One hit means a listed ID made a qualifying purchase in the next 28 days. The same ID can qualify in several periods.
+
+## Which comparison should the supplier show?
+
+The supplier could show six more hits by comparing the two models. Ask for the rule you can run in a spreadsheet. Sort customers by the number of days they bought something, highest first. For equal counts, put the latest purchase first. Against that rule the model adds just one or two hits.
+
+Why can the rule score 343 or 344?
+
+In October the rule already had 81 hits and one place left. Six IDs tied for that place and three bought again. A random choice adds half a hit on average. The other three lists had 86, 86 and 90. That gives 343.5 expected hits overall.
+
+R counts days since the last purchase. F counts distinct purchase days. M adds gross spend in pounds. The table shows the stronger of the two rules. The reader also shows what happens if you sort by the latest purchase alone.
+
+Expected hits across four lists
+
+| Places per list | Rule | RF | RFM |
+| --- | --- | --- | --- |
+| 50 | 185.67 | 185 | 184 |
+| 100 | 343.5 | 339 | 345 |
+| 200 | 603.1 | 619.4 | 636 |
+
+Fractional hits average over tied choices. Each row covers four periods. At 200 places per period the total is 800 places. Counts are rounded to two decimals.
+
+## What if you can review only 50?
+
+Ahmadreza Samadi compared two ranking rules and two logistic regression models on UCI Online Retail. At 50 places per period the model with spend found 184 hits in 200 places. The model without spend found 185. Counts by list size (CSV)
+
+### Where did the six extra hits come from?
+
+Across the four lists, the model with spend lost one hit in the first 50 places. It gained seven in positions 51 to 100. A team stopping at 50 would miss the entire advantage.
+
+Each group of positions across four lists
+
+| Positions | RF | RFM |
+| --- | --- | --- |
+| 1–50 | 185 | 184 |
+| 51–100 | 154 | 161 |
+| 101–200 | 280.4 | 291 |
+
+This follow-up subtracts one cumulative count from the next. Keep an equal chance for tied cases and a consistent order within each tie. Each model fills the positions with its own ranking. The customers in the same positions may differ.
+
+### A question for your next trial
+
+Before seeing scores, write down how many cases you can review. Ask the supplier to beat your current rule at exactly that capacity. Price the extra work of collecting and maintaining the spending field separately.
+
+This historical test measures who bought again at one UK retailer. It cannot tell you who bought because of a message. Nobody was contacted and no revenue gain was measured.
+
+## How the test worked
+
+Each list used the preceding 84 days. Six periods trained both models. The four test periods began on 11 August, 8 September, 6 October and 3 November 2011. Across 8,263 eligible cases there were 3,120 distinct IDs. The models stayed fixed.
+
+Daqing Chen, Online Retail (2015), UCI Machine Learning Repository. We kept positive lines with an ID, excluded cancellations and grouped by ID and date. Later reversals were not subtracted. Only aggregates are shared. Source data · CC BY 4.0
+
+Offline comparison (HTML) Code, results and tests (ZIP)
+
+Guide on GitHub · Reproduce the study
+
+Ahmadreza Samadi used data from one historical retailer with many wholesale customers. Repeat purchases are observed outcomes. The effect of contacting customers is unknown.
+
+### Cite this study
+
+Ahmadreza Samadi (2026). RFM and repeat purchase prediction · RIS
+
+AI assisted with analysis, code and translation. No independent review.
+
+## Related decisions
+
+How do you compare two AI suppliers with the same score? · Business AI studies
+
 Business AI tests · Property search
 
 # Can AI search miss the same property ID?
@@ -3616,6 +3710,8 @@ Could you skip the difficult requests? Suppose you knew the new ranks and could 
 Ask a supplier to show both totals at the same limit. At ten results, the changed digits gave 155 matches in 8,146 checks. A direct ID lookup can avoid this work when the issuer and number are trustworthy.
 
 Extract the ZIP and open Samadi-Search-Work.html. Choose Arabic requests. The calculator lets you change the list size or the number of checks.
+
+How far down the list can your team look? See why the better model changes when the team reviews 50 cases instead of 100 in a retail test.
 
 ## Can your reviewer find the right record?
 

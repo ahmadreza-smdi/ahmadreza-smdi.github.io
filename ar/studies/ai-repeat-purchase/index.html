@@ -1,0 +1,207 @@
+<!doctype html><html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'"><title>توقّع تكرار الشراء باستخدام RFM | أحمدرضا صمدي</title>
+<meta name="author" content="أحمدرضا صمدي"><link rel="author" href="https://a-samadi.com/ar/about.html" hreflang="ar" title="أحمدرضا صمدي"><meta name="description" content="يقارن أحمدرضا صمدي نموذج RFM بقاعدة ترتيب بسيطة على بيانات متجر إلكتروني من UCI. لماذا يتفوّق النموذج عند اختيار ١٠٠ حالة ويتراجع عند اختيار ٥٠؟"><meta name="robots" content="index,follow,max-image-preview:large"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="canonical" href="https://a-samadi.com/ar/studies/ai-repeat-purchase/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="توقّع تكرار الشراء باستخدام RFM | أحمدرضا صمدي">
+<meta name="twitter:description" content="يقارن أحمدرضا صمدي نموذج RFM بقاعدة ترتيب بسيطة على بيانات متجر إلكتروني من UCI. لماذا يتفوّق النموذج عند اختيار ١٠٠ حالة ويتراجع عند اختيار ٥٠؟">
+<meta name="twitter:image" content="https://a-samadi.com/assets/img/ahmadreza-samadi-og.jpg">
+<meta name="twitter:image:alt" content="صورة أحمدرضا صمدي"><meta property="og:title" content="توقّع تكرار الشراء باستخدام RFM | أحمدرضا صمدي"><meta property="og:type" content="website"><meta property="og:site_name" content="Ahmadreza Samadi"><meta property="og:locale" content="ar_AE"><meta property="og:url" content="https://a-samadi.com/ar/studies/ai-repeat-purchase/"><meta property="og:image" content="https://a-samadi.com/assets/img/ahmadreza-samadi-og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="صورة أحمدرضا صمدي"><meta property="og:description" content="يقارن أحمدرضا صمدي نموذج RFM بقاعدة ترتيب بسيطة على بيانات متجر إلكتروني من UCI. لماذا يتفوّق النموذج عند اختيار ١٠٠ حالة ويتراجع عند اختيار ٥٠؟">
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/vazirmatn-arabic-wght.woff2" crossorigin>
+<link rel="stylesheet" href="/studies/business-ai-adoption/study.css">
+<link rel="alternate" hreflang="en" href="https://a-samadi.com/studies/ai-repeat-purchase/"><link rel="alternate" hreflang="fa" href="https://a-samadi.com/fa/studies/ai-repeat-purchase/"><link rel="alternate" hreflang="ar" href="https://a-samadi.com/ar/studies/ai-repeat-purchase/"><link rel="alternate" hreflang="x-default" href="https://a-samadi.com/studies/ai-repeat-purchase/">
+<meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="fa_IR">
+<link rel="stylesheet" href="/studies/ai-citation-stability/study.css">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://a-samadi.com/ar/studies/ai-repeat-purchase/#page",
+      "url": "https://a-samadi.com/ar/studies/ai-repeat-purchase/",
+      "name": "توقّع تكرار الشراء باستخدام RFM | أحمدرضا صمدي",
+      "description": "يقارن أحمدرضا صمدي نموذج RFM بقاعدة ترتيب بسيطة على بيانات متجر إلكتروني من UCI. لماذا يتفوّق النموذج عند اختيار ١٠٠ حالة ويتراجع عند اختيار ٥٠؟",
+      "inLanguage": "ar",
+      "author": {
+        "@id": "https://a-samadi.com/#person"
+      },
+      "dateModified": "2026-12-29T00:41:23+03:30",
+      "isAccessibleForFree": true,
+      "breadcrumb": {
+        "@id": "https://a-samadi.com/ar/studies/ai-repeat-purchase/#breadcrumbs"
+      },
+      "isPartOf": {
+        "@id": "https://a-samadi.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://a-samadi.com/ar/studies/ai-repeat-purchase/#data"
+      },
+      "translationOfWork": {
+        "@id": "https://a-samadi.com/studies/ai-repeat-purchase/#page"
+      },
+      "datePublished": "2026-12-29T00:41:23+03:30"
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://a-samadi.com/ar/studies/ai-repeat-purchase/#data",
+      "name": "توقّع تكرار الشراء باستخدام RFM",
+      "description": "قارن أحمدرضا صمدي قاعدتين للترتيب ونموذجين للانحدار اللوجستي على بيانات متجر إلكتروني من UCI. عند اختيار ٥٠ حالة في كل فترة حدّد النموذج الذي يستخدم الإنفاق ١٨٤ حالة صحيحة من أصل ٢٠٠، مقابل ١٨٥ للنموذج الذي لا يستخدمه.",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://a-samadi.com/#person",
+        "name": "Ahmadreza Samadi",
+        "url": "https://a-samadi.com/about.html",
+        "alternateName": [
+          "Ahmad Samadi"
+        ],
+        "sameAs": [
+          "https://dev.to/ahmadreza_smdi",
+          "https://github.com/ahmadreza-smdi",
+          "https://peerlist.io/ahmadrezasmdi",
+          "https://wellfound.com/u/ahmadreza-samadi",
+          "https://www.crunchbase.com/person/ahmadreza-samadi",
+          "https://www.instagram.com/ahmadreza.samadi/",
+          "https://www.linkedin.com/in/ahmadreza-samadi/",
+          "https://www.producthunt.com/@ahmadreza_samadi",
+          "https://www.threads.com/@ahmadreza.samadi",
+          "https://www.youtube.com/@ahmadreza-samadi"
+        ],
+        "jobTitle": [
+          "Co-Founder & CTO, Appraiva",
+          "Co-Founder & CEO, Royal Abraj Group"
+        ],
+        "worksFor": [
+          {
+            "@type": "OrganizationRole",
+            "roleName": "Co-Founder & CTO",
+            "worksFor": {
+              "@id": "https://a-samadi.com/#appraiva"
+            }
+          },
+          {
+            "@type": "OrganizationRole",
+            "roleName": "Co-Founder & CEO",
+            "startDate": "2022",
+            "worksFor": {
+              "@id": "https://a-samadi.com/#royal-abraj"
+            }
+          }
+        ],
+        "image": {
+          "@type": "ImageObject",
+          "@id": "https://a-samadi.com/#portrait",
+          "url": "https://a-samadi.com/assets/img/ahmadreza-samadi-hero.jpg",
+          "contentUrl": "https://a-samadi.com/assets/img/ahmadreza-samadi-hero.jpg",
+          "name": "Ahmadreza Samadi",
+          "caption": "Ahmadreza Samadi in a dark suit",
+          "width": 900,
+          "height": 1200
+        },
+        "disambiguatingDescription": "Dubai-based technology entrepreneur who builds AI products around real business problems as Co-Founder & CTO at Appraiva and leads Royal Abraj Group as Co-Founder & CEO."
+      },
+      "isBasedOn": [
+        "https://doi.org/10.24432/C5BW33"
+      ],
+      "url": "https://a-samadi.com/ar/studies/ai-repeat-purchase/",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "name": "النتائج حسب حجم القائمة (CSV)",
+          "contentUrl": "https://a-samadi.com/studies/ai-repeat-purchase/summary.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "الشفرة والنتائج والاختبارات (ZIP)",
+          "contentUrl": "https://a-samadi.com/studies/ai-repeat-purchase/Samadi-Repeat-Purchase-1.0.zip",
+          "encodingFormat": "application/zip"
+        }
+      ],
+      "version": "1.0",
+      "isPartOf": {
+        "@id": "https://a-samadi.com/#website"
+      },
+      "inLanguage": [
+        "en",
+        "fa",
+        "ar"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "الرئيسية",
+          "item": "https://a-samadi.com/ar/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "الدراسات بالإنجليزية",
+          "item": "https://a-samadi.com/studies/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "تكرار الشراء",
+          "item": "https://a-samadi.com/ar/studies/ai-repeat-purchase/"
+        }
+      ],
+      "@id": "https://a-samadi.com/ar/studies/ai-repeat-purchase/#breadcrumbs"
+    }
+  ]
+}</script>
+
+<link rel="alternate" type="text/markdown" href="/ar/studies/ai-repeat-purchase/index.md">
+</head><body><a class="skip" href="#main">انتقل إلى الدراسة</a><header><b><a href="https://a-samadi.com/ar/about.html">أحمدرضا صمدي</a></b><nav aria-label="مسار الصفحة"><a href="https://a-samadi.com/ar/">الرئيسية</a> <a href="https://a-samadi.com/studies/">الدراسات بالإنجليزية</a> <span aria-current="page">تكرار الشراء</span></nav></header>
+<main id="main"><article>
+<div class="hero"><div class="wrap">
+<div><div class="eyebrow">الذكاء الاصطناعي في الأعمال · تجارة التجزئة</div>
+<h1>هل يساعد مبلغ الإنفاق في توقّع تكرار الشراء؟</h1>
+<p class="intro">لنفترض أن فريقك يستطيع مراجعة ١٠٠ عميل كل أربعة أسابيع. في أربع قوائم بهذا الحجم، حدّد النموذج الذي يأخذ الإنفاق في الحسبان ٣٤٥ حالة تكرّر فيها الشراء. وحدّد الترتيب البسيط ٣٤٣ أو ٣٤٤ حالة. هل يبرّر هذا الفارق شراء النموذج؟</p>
+<div class="actions"><a href="#results">قارن أحجام القوائم</a> <a href="#next">افحص الخانات الخمسين التالية</a> <a href="#cite">الاستشهاد بالدراسة</a></div>
+<p class="by"><a href="https://a-samadi.com/ar/about.html">أحمدرضا صمدي</a> · تحليل وكتابة بمساعدة الذكاء الاصطناعي</p></div>
+<figure><table data-markdown-table><caption>أربع قوائم من ١٠٠ حالة بإجمالي ٤٠٠ خانة</caption><thead><tr><th scope="col">طريقة الاختيار</th><th scope="col">حالات صحيحة</th></tr></thead><tbody><tr><th scope="row">النموذج دون الإنفاق (RF)</th><td>٣٣٩</td></tr>
+<tr><th scope="row">النموذج مع الإنفاق (RFM)</th><td>٣٤٥</td></tr>
+<tr><th scope="row">عدد أيام الشراء ثم حداثته</th><td>٣٤٣٫٥</td></tr></tbody></table>
+<p>نحسب الحالة صحيحة إذا ظهر لمعرّف في القائمة شراء مستوفٍ للشروط خلال الأيام الـ٢٨ التالية. قد يتكرر المعرّف نفسه في فترات مختلفة.</p></figure></div></div>
+<div class="wrap">
+<section class="block" id="results"><div><h2>أي مقارنة تطلبها من المورّد؟</h2>
+<p>إذا قارن المورّد النموذجين فقط، فسيُظهر أن إضافة الإنفاق أعطت ست حالات صحيحة إضافية. اطلب منه تجربة قاعدة تستطيع تطبيقها في جدول بيانات. رتّب العملاء بحسب عدد أيام الشراء من الأكثر إلى الأقل. عند التعادل قدّم صاحب آخر عملية شراء أحدث. يتفوّق النموذج على هذه القاعدة بحالة أو حالتين فقط.</p>
+<details><summary>لماذا تعطي القاعدة ٣٤٣ أو ٣٤٤ حالة صحيحة؟</summary><p>في أكتوبر، حدّدت القاعدة ٨١ حالة صحيحة قبل الوصول إلى الخانة الأخيرة. تعادلت ستة معرّفات على تلك الخانة وتكرّر الشراء لثلاثة منها. يضيف الاختيار العشوائي نصف حالة صحيحة في المتوسط. أعطت القوائم الأخرى ٨٦ و٨٦ و٩٠ حالة صحيحة، فبلغ المجموع المتوقع ٣٤٣٫٥ حالة.</p></details>
+<p>يشير R إلى عدد الأيام منذ آخر عملية شراء، وF إلى عدد أيام الشراء المختلفة، وM إلى إجمالي الإنفاق بالجنيه الإسترليني. يعرض الجدول القاعدة الأفضل من بين القاعدتين. وتعرض النسخة التي تعمل دون اتصال نتيجة الترتيب حسب حداثة الشراء وحدها أيضًا.</p>
+</div><figure><table data-markdown-table><caption>العدد المتوقع للحالات الصحيحة في أربع قوائم</caption><thead><tr><th scope="col">حجم القائمة</th><th scope="col">القاعدة</th><th scope="col">RF</th><th scope="col">RFM</th></tr></thead><tbody><tr><th scope="row">٥٠</th><td>١٨٥٫٦٧</td><td>١٨٥</td><td>١٨٤</td></tr>
+<tr><th scope="row">١٠٠</th><td>٣٤٣٫٥</td><td>٣٣٩</td><td>٣٤٥</td></tr>
+<tr><th scope="row">٢٠٠</th><td>٦٠٣٫١</td><td>٦١٩٫٤</td><td>٦٣٦</td></tr></tbody></table><p>تعكس الكسور متوسط الاختيار العشوائي بين الحالات المتعادلة. يشمل كل صف أربع فترات. اختيار ٢٠٠ حالة في كل فترة يعطي ٨٠٠ خانة في المجموع. قرّبنا الأعداد إلى منزلتين عشريتين.</p></figure></section>
+<section class="narrow" id="capacity"><h2>ماذا لو استطعت مراجعة ٥٠ حالة فقط؟</h2>
+<p>قارن أحمدرضا صمدي قاعدتين للترتيب ونموذجين للانحدار اللوجستي على بيانات متجر إلكتروني من UCI. عند اختيار ٥٠ حالة في كل فترة حدّد النموذج الذي يستخدم الإنفاق ١٨٤ حالة صحيحة من أصل ٢٠٠، مقابل ١٨٥ للنموذج الذي لا يستخدمه. <a href="https://a-samadi.com/studies/ai-repeat-purchase/summary.csv">النتائج حسب حجم القائمة (CSV)</a></p>
+<h3 id="next">من أين جاءت الحالات الست الإضافية؟</h3>
+<p>في مجموع القوائم الأربع، سجّل النموذج الذي يستخدم الإنفاق حالة صحيحة أقل ضمن الخمسين الأولى. وكسب سبع حالات في الخانات من ٥١ إلى ١٠٠. لن يرى الفريق هذه الميزة إذا توقّف عند الخانة الخمسين.</p>
+<table data-markdown-table><caption>الحالات الصحيحة في كل مجموعة خانات عبر القوائم الأربع</caption><thead><tr><th scope="col">الخانات</th><th scope="col">RF</th><th scope="col">RFM</th></tr></thead><tbody><tr><th scope="row"><bdi dir="ltr">١–٥٠</bdi></th><td>١٨٥</td><td>١٨٤</td></tr>
+<tr><th scope="row"><bdi dir="ltr">٥١–١٠٠</bdi></th><td>١٥٤</td><td>١٦١</td></tr>
+<tr><th scope="row"><bdi dir="ltr">١٠١–٢٠٠</bdi></th><td>٢٨٠٫٤</td><td>٢٩١</td></tr></tbody></table>
+<p>في هذا التحليل الإضافي طرحنا كل مجموع تراكمي من المجموع التالي. أعطينا الحالات المتعادلة فرصًا متساوية وافترضنا ثبات ترتيبها داخل كل تعادل. يرتّب كل نموذج الحالات بطريقته وقد يختلف أصحاب الخانات المتقابلة في القائمتين.</p>
+<h3>سؤال للتجربة المقبلة</h3>
+<p>حدّد عدد الحالات التي تستطيع مراجعتها قبل الاطلاع على النتائج. اطلب من المورّد التفوّق على قاعدتك الحالية عند هذا العدد بالذات. واحسب تكلفة جمع بيانات الإنفاق وتحديثها بصورة منفصلة.</p>
+<p>يقيس هذا الاختبار التاريخي تكرار الشراء لدى متجر بريطاني واحد. ولا يكشف من اشترى بسبب تلقّي رسالة. لم نتواصل مع العملاء ولم نقس أي زيادة في الإيرادات.</p></section>
+<section class="narrow" id="method"><h2>كيف أجرينا الاختبار؟</h2>
+<p>استخدمنا سجلّ الأيام الـ٨٤ السابقة لكل قائمة. درّبنا النموذجين على ست فترات. بدأت فترات الاختبار الأربع في ١١ أغسطس و٨ سبتمبر و٦ أكتوبر و٣ نوفمبر من عام ٢٠١١. شملت الحالات المؤهلة البالغ عددها ٨٬٢٦٣ حالة ما مجموعه ٣٬١٢٠ معرّفًا مختلفًا. بقي النموذجان ثابتين خلال الاختبار.</p>
+<p>بيانات متجر إلكتروني من إعداد Daqing Chen عام ٢٠١٥، من مستودع UCI لتعلّم الآلة. احتفظنا بالسطور ذات المعرّف والكمية والسعر الموجبين، واستبعدنا الإلغاءات وجمعنا البيانات حسب المعرّف والتاريخ. لم نخصم المبالغ المستردّة لاحقًا. ننشر النتائج الإجمالية فقط. <a href="https://doi.org/10.24432/C5BW33">البيانات الأصلية</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<div class="actions"><a href="https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/repeat-purchase-v1.0.0/Samadi-Repeat-Purchase.html">مقارنة دون اتصال (HTML)</a> <a href="https://a-samadi.com/studies/ai-repeat-purchase/Samadi-Repeat-Purchase-1.0.zip">الشفرة والنتائج والاختبارات (ZIP)</a></div>
+<p><a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/repeat-purchase-v1.0.0/retail/README.ar.md">الدليل على غيت هب</a> · <a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/repeat-purchase-v1.0.0/retail/METHOD.md">إعادة الدراسة</a></p>
+<p>استخدم أحمدرضا صمدي بيانات تاريخية لمتجر واحد كثير من عملائه تجار جملة. تكرار الشراء مسجّل في البيانات. أثر التواصل مع العملاء غير معلوم.</p>
+<h3 id="cite">الاستشهاد بالدراسة</h3>
+<p>أحمدرضا صمدي (٢٠٢٦). <a href="https://a-samadi.com/ar/studies/ai-repeat-purchase/">توقّع تكرار الشراء باستخدام RFM</a> · <a href="https://a-samadi.com/ar/studies/ai-repeat-purchase/samadi-ai-repeat-purchase-ar.ris" download="samadi-ai-repeat-purchase-ar.ris">RIS</a></p>
+<p class="by">استعنّا بالذكاء الاصطناعي في التحليل والبرمجة والترجمة. لم تخضع الدراسة لمراجعة مستقلة.</p></section>
+<section class="narrow" id="related"><h2>قرارات ذات صلة</h2>
+<p><a href="https://a-samadi.com/ar/studies/ai-vendor-scorecard/">كيف تقارن بين مورّدين للذكاء الاصطناعي لهما النتيجة نفسها؟</a> · <a href="https://a-samadi.com/ar/studies/business-ai/">دراسات الذكاء الاصطناعي في الأعمال</a></p></section>
+</div>
+<!-- follow-subscribe:start -->
+<aside class="details follow-subscribe" aria-labelledby="follow-subscribe-title">
+<h2 id="follow-subscribe-title">المتابعة</h2>
+<nav aria-label="متابعة أحمدرضا صمدي"><a href="https://www.linkedin.com/in/ahmadreza-samadi/" rel="me"><bdi>LinkedIn</bdi></a> · <a href="https://www.youtube.com/@ahmadreza-samadi" rel="me"><bdi>YouTube</bdi></a> · <a href="https://www.instagram.com/ahmadreza.samadi/" rel="me"><bdi>Instagram</bdi></a></nav>
+</aside>
+<!-- follow-subscribe:end -->
+</article></main>
+<footer><span>أحمدرضا صمدي</span><a href="#main">العودة إلى الأعلى</a></footer></body></html>

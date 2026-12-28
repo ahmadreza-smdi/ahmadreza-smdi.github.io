@@ -1,0 +1,207 @@
+<!doctype html><html lang="fa" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'"><title>پیش‌بینی خرید مجدد با RFM | احمدرضا صمدی</title>
+<meta name="author" content="احمدرضا صمدی"><link rel="author" href="https://a-samadi.com/fa/about.html" hreflang="fa" title="احمدرضا صمدی"><meta name="description" content="احمدرضا صمدی مدل RFM را با یک قاعدهٔ ساده روی داده‌های منتشرشده در UCI مقایسه می‌کند. چرا مدلی که با ظرفیت ۱۰۰ مورد جلو می‌افتد، در ۵۰ مورد عقب می‌ماند؟"><meta name="robots" content="index,follow,max-image-preview:large"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="canonical" href="https://a-samadi.com/fa/studies/ai-repeat-purchase/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="پیش‌بینی خرید مجدد با RFM | احمدرضا صمدی">
+<meta name="twitter:description" content="احمدرضا صمدی مدل RFM را با یک قاعدهٔ ساده روی داده‌های منتشرشده در UCI مقایسه می‌کند. چرا مدلی که با ظرفیت ۱۰۰ مورد جلو می‌افتد، در ۵۰ مورد عقب می‌ماند؟">
+<meta name="twitter:image" content="https://a-samadi.com/assets/img/ahmadreza-samadi-og.jpg">
+<meta name="twitter:image:alt" content="تصویر احمدرضا صمدی"><meta property="og:title" content="پیش‌بینی خرید مجدد با RFM | احمدرضا صمدی"><meta property="og:type" content="website"><meta property="og:site_name" content="Ahmadreza Samadi"><meta property="og:locale" content="fa_IR"><meta property="og:url" content="https://a-samadi.com/fa/studies/ai-repeat-purchase/"><meta property="og:image" content="https://a-samadi.com/assets/img/ahmadreza-samadi-og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="تصویر احمدرضا صمدی"><meta property="og:description" content="احمدرضا صمدی مدل RFM را با یک قاعدهٔ ساده روی داده‌های منتشرشده در UCI مقایسه می‌کند. چرا مدلی که با ظرفیت ۱۰۰ مورد جلو می‌افتد، در ۵۰ مورد عقب می‌ماند؟">
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/vazirmatn-arabic-wght.woff2" crossorigin>
+<link rel="stylesheet" href="/studies/business-ai-adoption/study.css">
+<link rel="alternate" hreflang="en" href="https://a-samadi.com/studies/ai-repeat-purchase/"><link rel="alternate" hreflang="fa" href="https://a-samadi.com/fa/studies/ai-repeat-purchase/"><link rel="alternate" hreflang="ar" href="https://a-samadi.com/ar/studies/ai-repeat-purchase/"><link rel="alternate" hreflang="x-default" href="https://a-samadi.com/studies/ai-repeat-purchase/">
+<meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="ar_AE">
+<link rel="stylesheet" href="/studies/ai-citation-stability/study.css">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://a-samadi.com/fa/studies/ai-repeat-purchase/#page",
+      "url": "https://a-samadi.com/fa/studies/ai-repeat-purchase/",
+      "name": "پیش‌بینی خرید مجدد با RFM | احمدرضا صمدی",
+      "description": "احمدرضا صمدی مدل RFM را با یک قاعدهٔ ساده روی داده‌های منتشرشده در UCI مقایسه می‌کند. چرا مدلی که با ظرفیت ۱۰۰ مورد جلو می‌افتد، در ۵۰ مورد عقب می‌ماند؟",
+      "inLanguage": "fa",
+      "author": {
+        "@id": "https://a-samadi.com/#person"
+      },
+      "dateModified": "2026-12-29T00:41:23+03:30",
+      "isAccessibleForFree": true,
+      "breadcrumb": {
+        "@id": "https://a-samadi.com/fa/studies/ai-repeat-purchase/#breadcrumbs"
+      },
+      "isPartOf": {
+        "@id": "https://a-samadi.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://a-samadi.com/fa/studies/ai-repeat-purchase/#data"
+      },
+      "translationOfWork": {
+        "@id": "https://a-samadi.com/studies/ai-repeat-purchase/#page"
+      },
+      "datePublished": "2026-12-29T00:41:23+03:30"
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://a-samadi.com/fa/studies/ai-repeat-purchase/#data",
+      "name": "پیش‌بینی خرید مجدد با RFM",
+      "description": "احمدرضا صمدی دو قاعدهٔ مرتب‌سازی و دو مدل رگرسیون لجستیک را روی داده‌های خرده‌فروشی آنلاین UCI مقایسه کرد. با ۵۰ جایگاه در هر دوره، مدل دارای مبلغ خرید از ۲۰۰ جایگاه ۱۸۴ مورد و مدل بدون مبلغ خرید ۱۸۵ مورد را درست پیش‌بینی کرد.",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://a-samadi.com/#person",
+        "name": "Ahmadreza Samadi",
+        "url": "https://a-samadi.com/about.html",
+        "alternateName": [
+          "Ahmad Samadi"
+        ],
+        "sameAs": [
+          "https://dev.to/ahmadreza_smdi",
+          "https://github.com/ahmadreza-smdi",
+          "https://peerlist.io/ahmadrezasmdi",
+          "https://wellfound.com/u/ahmadreza-samadi",
+          "https://www.crunchbase.com/person/ahmadreza-samadi",
+          "https://www.instagram.com/ahmadreza.samadi/",
+          "https://www.linkedin.com/in/ahmadreza-samadi/",
+          "https://www.producthunt.com/@ahmadreza_samadi",
+          "https://www.threads.com/@ahmadreza.samadi",
+          "https://www.youtube.com/@ahmadreza-samadi"
+        ],
+        "jobTitle": [
+          "Co-Founder & CTO, Appraiva",
+          "Co-Founder & CEO, Royal Abraj Group"
+        ],
+        "worksFor": [
+          {
+            "@type": "OrganizationRole",
+            "roleName": "Co-Founder & CTO",
+            "worksFor": {
+              "@id": "https://a-samadi.com/#appraiva"
+            }
+          },
+          {
+            "@type": "OrganizationRole",
+            "roleName": "Co-Founder & CEO",
+            "startDate": "2022",
+            "worksFor": {
+              "@id": "https://a-samadi.com/#royal-abraj"
+            }
+          }
+        ],
+        "image": {
+          "@type": "ImageObject",
+          "@id": "https://a-samadi.com/#portrait",
+          "url": "https://a-samadi.com/assets/img/ahmadreza-samadi-hero.jpg",
+          "contentUrl": "https://a-samadi.com/assets/img/ahmadreza-samadi-hero.jpg",
+          "name": "Ahmadreza Samadi",
+          "caption": "Ahmadreza Samadi in a dark suit",
+          "width": 900,
+          "height": 1200
+        },
+        "disambiguatingDescription": "Dubai-based technology entrepreneur who builds AI products around real business problems as Co-Founder & CTO at Appraiva and leads Royal Abraj Group as Co-Founder & CEO."
+      },
+      "isBasedOn": [
+        "https://doi.org/10.24432/C5BW33"
+      ],
+      "url": "https://a-samadi.com/fa/studies/ai-repeat-purchase/",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "name": "نتایج هر ظرفیت (CSV)",
+          "contentUrl": "https://a-samadi.com/studies/ai-repeat-purchase/summary.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "کد، نتایج و آزمون‌ها (ZIP)",
+          "contentUrl": "https://a-samadi.com/studies/ai-repeat-purchase/Samadi-Repeat-Purchase-1.0.zip",
+          "encodingFormat": "application/zip"
+        }
+      ],
+      "version": "1.0",
+      "isPartOf": {
+        "@id": "https://a-samadi.com/#website"
+      },
+      "inLanguage": [
+        "en",
+        "fa",
+        "ar"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "خانه",
+          "item": "https://a-samadi.com/fa/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "پژوهش‌ها (انگلیسی)",
+          "item": "https://a-samadi.com/studies/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "خرید مجدد",
+          "item": "https://a-samadi.com/fa/studies/ai-repeat-purchase/"
+        }
+      ],
+      "@id": "https://a-samadi.com/fa/studies/ai-repeat-purchase/#breadcrumbs"
+    }
+  ]
+}</script>
+
+<link rel="alternate" type="text/markdown" href="/fa/studies/ai-repeat-purchase/index.md">
+</head><body><a class="skip" href="#main">رفتن به پژوهش</a><header><b><a href="https://a-samadi.com/fa/about.html">احمدرضا صمدی</a></b><nav aria-label="مسیر صفحه"><a href="https://a-samadi.com/fa/">خانه</a> <a href="https://a-samadi.com/studies/">پژوهش‌ها (انگلیسی)</a> <span aria-current="page">خرید مجدد</span></nav></header>
+<main id="main"><article>
+<div class="hero"><div class="wrap">
+<div><div class="eyebrow">هوش مصنوعی در کسب‌وکار · خرده‌فروشی</div>
+<h1>آیا مبلغ خرید به پیش‌بینی خرید مجدد کمک می‌کند؟</h1>
+<p class="intro">فرض کنید هر چهار هفته می‌توانید ۱۰۰ مشتری را بررسی کنید. در چهار فهرست صدتایی، مدلی که مبلغ خرید را در نظر می‌گرفت ۳۴۵ مورد خرید مجدد را شناسایی کرد. با مرتب‌سازی ساده به ۳۴۳ یا ۳۴۴ مورد می‌رسید. آیا این تفاوت ارزش خرید مدل را دارد؟</p>
+<div class="actions"><a href="#results">مقایسهٔ ظرفیت‌ها</a> <a href="#next">بررسی ۵۰ جایگاه بعدی</a> <a href="#cite">ارجاع به مطالعه</a></div>
+<p class="by"><a href="https://a-samadi.com/fa/about.html">احمدرضا صمدی</a> · تحلیل و نگارش با کمک هوش مصنوعی</p></div>
+<figure><table data-markdown-table><caption>چهار فهرست صدتایی با مجموع ۴۰۰ جایگاه</caption><thead><tr><th scope="col">روش انتخاب</th><th scope="col">موارد درست</th></tr></thead><tbody><tr><th scope="row">مدل بدون مبلغ خرید (RF)</th><td>۳۳۹</td></tr>
+<tr><th scope="row">مدل با مبلغ خرید (RFM)</th><td>۳۴۵</td></tr>
+<tr><th scope="row">تعداد روزهای خرید، سپس تازگی خرید</th><td>۳۴۳٫۵</td></tr></tbody></table>
+<p>مورد درست یعنی شناسه‌ای از فهرست که در ۲۸ روز بعد خرید واجد شرایط داشته است. یک شناسه می‌تواند در چند دوره تکرار شود.</p></figure></div></div>
+<div class="wrap">
+<section class="block" id="results"><div><h2>از عرضه‌کننده چه مقایسه‌ای بخواهیم؟</h2>
+<p>اگر فقط دو مدل را مقایسه کنیم، افزودن مبلغ خرید شش مورد درست بیشتر به دست می‌دهد. از عرضه‌کننده بخواهید روشی را هم امتحان کند که خودتان در صفحه‌گسترده انجام می‌دهید. مشتریان را از بیشترین تعداد روزهای خرید به کمترین مرتب کنید. در تساوی، خرید تازه‌تر را جلوتر بگذارید. مدل در مقایسه با این روش فقط یک یا دو مورد بهتر است.</p>
+<details><summary>چرا روش ساده ۳۴۳ یا ۳۴۴ مورد درست دارد؟</summary><p>در اکتبر، روش ساده پیش از جایگاه آخر ۸۱ مورد درست داشت. از شش شناسهٔ هم‌رتبه برای این جایگاه، سه شناسه دوباره خرید کردند. انتخاب تصادفی به‌طور میانگین نیم مورد درست اضافه می‌کند. سه فهرست دیگر ۸۶، ۸۶ و ۹۰ مورد درست داشتند. در مجموع انتظار داریم ۳۴۳٫۵ مورد درست باشد.</p></details>
+<p>R تعداد روزهای سپری‌شده از آخرین خرید، F تعداد روزهای متفاوت خرید و M مجموع ناخالص خرید به پوند است. جدول قاعدهٔ بهتر را نشان می‌دهد. در نسخهٔ آفلاین می‌توانید نتیجهٔ مرتب‌سازی تنها بر اساس تازگی خرید را هم ببینید.</p>
+</div><figure><table data-markdown-table><caption>تعداد مورد انتظار پیش‌بینی‌های درست در چهار فهرست</caption><thead><tr><th scope="col">ظرفیت هر فهرست</th><th scope="col">قاعده</th><th scope="col">RF</th><th scope="col">RFM</th></tr></thead><tbody><tr><th scope="row">۵۰</th><td>۱۸۵٫۶۷</td><td>۱۸۵</td><td>۱۸۴</td></tr>
+<tr><th scope="row">۱۰۰</th><td>۳۴۳٫۵</td><td>۳۳۹</td><td>۳۴۵</td></tr>
+<tr><th scope="row">۲۰۰</th><td>۶۰۳٫۱</td><td>۶۱۹٫۴</td><td>۶۳۶</td></tr></tbody></table><p>عددهای اعشاری میانگین انتخاب تصادفی بین موارد هم‌رتبه‌اند. هر ردیف چهار دوره را پوشش می‌دهد. با ظرفیت ۲۰۰ مورد در هر دوره، مجموع ظرفیت ۸۰۰ جایگاه است. عددها تا دو رقم اعشار گرد شده‌اند.</p></figure></section>
+<section class="narrow" id="capacity"><h2>اگر فقط ۵۰ مورد را بررسی کنیم چه می‌شود؟</h2>
+<p>احمدرضا صمدی دو قاعدهٔ مرتب‌سازی و دو مدل رگرسیون لجستیک را روی داده‌های خرده‌فروشی آنلاین UCI مقایسه کرد. با ۵۰ جایگاه در هر دوره، مدل دارای مبلغ خرید از ۲۰۰ جایگاه ۱۸۴ مورد و مدل بدون مبلغ خرید ۱۸۵ مورد را درست پیش‌بینی کرد. <a href="https://a-samadi.com/studies/ai-repeat-purchase/summary.csv">نتایج هر ظرفیت (CSV)</a></p>
+<h3 id="next">شش پیش‌بینی درست اضافه در کدام بخش فهرست بودند؟</h3>
+<p>در مجموع چهار فهرست، مدل دارای مبلغ خرید در ۵۰ جایگاه اول یک مورد درست کمتر داشت. در جایگاه‌های ۵۱ تا ۱۰۰ هفت مورد درست بیشتر داشت. تیمی که فقط ۵۰ مورد را بررسی کند، این بهبود را نمی‌بیند.</p>
+<table data-markdown-table><caption>موارد درست در هر بخش از چهار فهرست</caption><thead><tr><th scope="col">جایگاه‌ها</th><th scope="col">RF</th><th scope="col">RFM</th></tr></thead><tbody><tr><th scope="row"><bdi dir="ltr">۱–۵۰</bdi></th><td>۱۸۵</td><td>۱۸۴</td></tr>
+<tr><th scope="row"><bdi dir="ltr">۵۱–۱۰۰</bdi></th><td>۱۵۴</td><td>۱۶۱</td></tr>
+<tr><th scope="row"><bdi dir="ltr">۱۰۱–۲۰۰</bdi></th><td>۲۸۰٫۴</td><td>۲۹۱</td></tr></tbody></table>
+<p>در این بررسی تکمیلی، هر مجموع را از مجموع بعدی کم کردیم. برای شناسه‌های هم‌رتبه شانس برابر در نظر گرفتیم و ترتیب آن‌ها را در هر فهرست ثابت فرض کردیم. هر مدل رتبه‌بندی خودش را دارد. مشتریان دارای رتبهٔ یکسان در دو فهرست ممکن است متفاوت باشند.</p>
+<h3>پرسشی برای آزمون بعدی</h3>
+<p>پیش از دیدن امتیازها، تعداد مواردی را که واقعاً می‌توانید بررسی کنید بنویسید. از عرضه‌کننده بخواهید دقیقاً در همان ظرفیت از قاعدهٔ فعلی شما بهتر عمل کند. هزینهٔ جمع‌آوری و به‌روز نگه داشتن مبلغ خرید را جداگانه حساب کنید.</p>
+<p>این آزمون تاریخی فقط خرید مجدد در یک فروشگاه بریتانیایی را می‌سنجد. از آن نمی‌توان فهمید چه کسی به دلیل دریافت پیام خرید کرده است. با کسی تماس نگرفتیم و افزایش درآمد را اندازه نگرفتیم.</p></section>
+<section class="narrow" id="method"><h2>آزمون چگونه انجام شد؟</h2>
+<p>برای هر فهرست از سابقهٔ ۸۴ روز پیش از آن استفاده کردیم. دو مدل را با شش دوره آموزش دادیم. چهار دورهٔ آزمون از ۱۱ اوت، ۸ سپتامبر، ۶ اکتبر و ۳ نوامبر ۲۰۱۱ آغاز شدند. در ۸٬۲۶۳ مورد واجد شرایط، ۳٬۱۲۰ شناسهٔ متفاوت وجود داشت. مدل‌ها در آزمون ثابت ماندند.</p>
+<p>داده‌های فروشگاه آنلاین Daqing Chen، سال ۲۰۱۵، از مخزن یادگیری ماشین UCI است. ردیف‌های دارای شناسه با تعداد و قیمت مثبت را نگه داشتیم، موارد لغوشده را کنار گذاشتیم و داده‌ها را بر اساس شناسه و تاریخ گروه‌بندی کردیم. مبالغ برگشتی بعدی را کم نکردیم. فقط نتایج تجمیعی منتشر شده است. <a href="https://doi.org/10.24432/C5BW33">داده‌های اصلی</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<div class="actions"><a href="https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/repeat-purchase-v1.0.0/Samadi-Repeat-Purchase.html">مقایسهٔ آفلاین (HTML)</a> <a href="https://a-samadi.com/studies/ai-repeat-purchase/Samadi-Repeat-Purchase-1.0.zip">کد، نتایج و آزمون‌ها (ZIP)</a></div>
+<p><a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/repeat-purchase-v1.0.0/retail/README.fa.md">راهنمای گیت‌هاب</a> · <a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/repeat-purchase-v1.0.0/retail/METHOD.md">تکرار مطالعه</a></p>
+<p>احمدرضا صمدی از داده‌های تاریخی یک فروشگاه با مشتریان عمده‌فروش متعدد استفاده کرد. خرید مجدد در داده‌ها ثبت شده است. اثر تماس با مشتریان مشخص نیست.</p>
+<h3 id="cite">ارجاع به مطالعه</h3>
+<p>احمدرضا صمدی (۲۰۲۶). <a href="https://a-samadi.com/fa/studies/ai-repeat-purchase/">پیش‌بینی خرید مجدد با RFM</a> · <a href="https://a-samadi.com/fa/studies/ai-repeat-purchase/samadi-ai-repeat-purchase-fa.ris" download="samadi-ai-repeat-purchase-fa.ris">RIS</a></p>
+<p class="by">تحلیل، برنامه‌نویسی و ترجمه با کمک هوش مصنوعی انجام شده است. بازبینی مستقل انجام نشده است.</p></section>
+<section class="narrow" id="related"><h2>تصمیم‌های مرتبط</h2>
+<p><a href="https://a-samadi.com/fa/studies/ai-vendor-scorecard/">چطور دو عرضه‌کنندهٔ هوش مصنوعی با امتیاز یکسان را مقایسه کنیم؟</a> · <a href="https://a-samadi.com/fa/studies/business-ai/">مطالعات هوش مصنوعی در کسب‌وکار</a></p></section>
+</div>
+<!-- follow-subscribe:start -->
+<aside class="details follow-subscribe" aria-labelledby="follow-subscribe-title">
+<h2 id="follow-subscribe-title">دنبال کردن</h2>
+<nav aria-label="دنبال کردن احمدرضا صمدی"><a href="https://www.linkedin.com/in/ahmadreza-samadi/" rel="me"><bdi>LinkedIn</bdi></a> · <a href="https://www.youtube.com/@ahmadreza-samadi" rel="me"><bdi>YouTube</bdi></a> · <a href="https://www.instagram.com/ahmadreza.samadi/" rel="me"><bdi>Instagram</bdi></a></nav>
+</aside>
+<!-- follow-subscribe:end -->
+</article></main>
+<footer><span>احمدرضا صمدی</span><a href="#main">بازگشت به بالا</a></footer></body></html>
