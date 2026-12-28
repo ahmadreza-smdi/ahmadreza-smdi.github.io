@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-property-id-search/"
 language: "en"
 title: "Can AI search miss the same property ID? | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-property-id-search/#page", "dateModified": "2026-12-28T22:25:52+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-property-id-search/#page", "dateModified": "2026-12-28T23:23:05+03:30"}]
 ---
 
 Business AI tests · Property search
@@ -61,6 +61,8 @@ Property 357 fell from first to 762nd. Property 128 went from 13th to 100th. It 
 I compared the longer lists after seeing the results. Both the digits and the list size changed. I did not measure review time.
 
 [Compare the property IDs · CSV](https://a-samadi.com/studies/ai-property-id-search/paired_ids.csv)
+
+A help centre can answer more questions overall while losing an answer it used to find. [Test the first three search results in English, Persian and Arabic.](https://a-samadi.com/studies/ai-multilingual-search-evaluation/)
 
 ## How many checks did the 554 matches take?
 

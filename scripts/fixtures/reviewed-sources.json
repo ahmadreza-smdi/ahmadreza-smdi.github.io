@@ -4262,7 +4262,8 @@
       "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/property-search-v1.0.0",
       "https://a-samadi.com/studies/ai-property-id-search/review-work.csv",
       "https://a-samadi.com/studies/ai-property-id-search/Samadi-Search-Work-1.0.zip",
-      "https://a-samadi.com/ar/studies/ai-vendor-scorecard/"
+      "https://a-samadi.com/ar/studies/ai-vendor-scorecard/",
+      "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/"
     ],
     "passages": [
       {
@@ -4350,9 +4351,15 @@
         "sources": [
           "https://a-samadi.com/ar/studies/ai-vendor-scorecard/"
         ]
+      },
+      {
+        "sha256": "ef021958b5e98deb17a5b9d65d968101e4552ec2bb1c4305e00bc4b1da63effb",
+        "sources": [
+          "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/"
+        ]
       }
     ],
-    "prose_sha256": "fd44c2fc30248fb10fc0177f2f4c5ec280a889e263bca355f6c6984bc8bd0e63"
+    "prose_sha256": "7e1c2c52e013faa2ebebd2c13cfaed9aa64a9885350ae1136df8a99e2d3208a8"
   },
   "fa/studies/ai-property-id-search/index.html": {
     "references": [
@@ -4371,7 +4378,8 @@
       "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/property-search-v1.0.0",
       "https://a-samadi.com/studies/ai-property-id-search/review-work.csv",
       "https://a-samadi.com/studies/ai-property-id-search/Samadi-Search-Work-1.0.zip",
-      "https://a-samadi.com/fa/studies/ai-vendor-scorecard/"
+      "https://a-samadi.com/fa/studies/ai-vendor-scorecard/",
+      "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/"
     ],
     "passages": [
       {
@@ -4459,9 +4467,15 @@
         "sources": [
           "https://a-samadi.com/fa/studies/ai-vendor-scorecard/"
         ]
+      },
+      {
+        "sha256": "f7264ccd96aab9d6a03b3e40bd43df1fe6bd97c00b8e3e674f5649c06472c820",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/"
+        ]
       }
     ],
-    "prose_sha256": "f2065e94a48332b834053618d1d94ff503b6165e2bcefc54a3a4ead2429616c6"
+    "prose_sha256": "3526a6bdfbc348ba6328a587344f8a5c438a6752ba6e604d62f8a5c45210b36d"
   },
   "studies/ai-property-id-search/index.html": {
     "references": [
@@ -4480,7 +4494,8 @@
       "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/property-search-v1.0.0",
       "https://a-samadi.com/studies/ai-property-id-search/review-work.csv",
       "https://a-samadi.com/studies/ai-property-id-search/Samadi-Search-Work-1.0.zip",
-      "https://a-samadi.com/studies/ai-vendor-scorecard/"
+      "https://a-samadi.com/studies/ai-vendor-scorecard/",
+      "https://a-samadi.com/studies/ai-multilingual-search-evaluation/"
     ],
     "passages": [
       {
@@ -4568,9 +4583,15 @@
         "sources": [
           "https://a-samadi.com/studies/ai-vendor-scorecard/"
         ]
+      },
+      {
+        "sha256": "e2c728d934ba2decca302ec1268d6f5bc14bc18d6df5cad917e548be033677e3",
+        "sources": [
+          "https://a-samadi.com/studies/ai-multilingual-search-evaluation/"
+        ]
       }
     ],
-    "prose_sha256": "c703302216d2ad847c0813cbe0695124e02313925fee00edb534aa54e5886498"
+    "prose_sha256": "0d3e846559f02bd15b1b4803ee0793853c7204bddface4c140550384972ec3f1"
   },
   "now.html": {
     "prose_sha256": "f9f545c1289400623067403dd22a2de1ded5a3d39998d67d5ce1e66dd0399327",
@@ -5482,6 +5503,189 @@
         "sha256": "2f541bcfdca93ef970c899305e18b82ee50e6d93749187d20affbe409dc61af3",
         "sources": [
           "https://a-samadi.com/studies/ai-construction-eu/#compare-files",
+          "https://a-samadi.com/studies/business-ai/"
+        ]
+      }
+    ]
+  },
+  "ar/studies/ai-multilingual-search-evaluation/index.html": {
+    "prose_sha256": "b40c023db3edcd9a5de7da21e7bf1182655ccef957d19ad49961eadd03fab907",
+    "references": [
+      "https://a-samadi.com/ar/about.html",
+      "https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv",
+      "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/ar.md",
+      "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/review-judgments-v1.0.0/Samadi-Search-Judgments-1.0.zip",
+      "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/display-depth-v1.0.0/depth/results/screen/cases.csv",
+      "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/same_total.py",
+      "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#results",
+      "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/samadi-ai-multilingual-search-evaluation-ar.ris",
+      "https://a-samadi.com/ar/studies/ai-property-id-search/#comparison",
+      "https://a-samadi.com/ar/studies/ai-vendor-scorecard/",
+      "https://a-samadi.com/ar/studies/business-ai/",
+      "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/review-judgments-v1.0.0/Samadi-Search-Judgments.html",
+      "https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Search-Judgments-1.0.zip"
+    ],
+    "passages": [
+      {
+        "sha256": "a48442d75cc73011e9d61c4d6b5099b9ca77f7e44f69f22babfef4a89de1ca4e",
+        "sources": [
+          "https://a-samadi.com/ar/about.html"
+        ]
+      },
+      {
+        "sha256": "fed1ea7fb471f198ce7edb9d1dc8e848e939d11f4d7442f70b71dd29fba601d4",
+        "sources": [
+          "https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv"
+        ]
+      },
+      {
+        "sha256": "9063c6b8dcc10452752e665b161a94320bbb820602ee7efcd02bee18b14f9c51",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/ar.md",
+          "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/review-judgments-v1.0.0/Samadi-Search-Judgments-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "f2178c06deb80bfff5407a97d46ac7db1ad07970261ebff52cea2dc5aeea0ac0",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/display-depth-v1.0.0/depth/results/screen/cases.csv",
+          "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/same_total.py"
+        ]
+      },
+      {
+        "sha256": "0f2f05b070755cd835a4de477a26844bd8e2ee3d8808c84dae52e150414ea2c5",
+        "sources": [
+          "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#results",
+          "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/samadi-ai-multilingual-search-evaluation-ar.ris"
+        ]
+      },
+      {
+        "sha256": "8238ae617f12c7c8ab06594d1bca2f1f1dc4fdcb2f7c845921201ce8b4c2ef73",
+        "sources": [
+          "https://a-samadi.com/ar/studies/ai-property-id-search/#comparison",
+          "https://a-samadi.com/ar/studies/ai-vendor-scorecard/",
+          "https://a-samadi.com/ar/studies/business-ai/"
+        ]
+      }
+    ]
+  },
+  "fa/studies/ai-multilingual-search-evaluation/index.html": {
+    "prose_sha256": "80b524557a32429139501cc0ad4c9bdfa72418bdde497916af91cdd6eb4a1022",
+    "references": [
+      "https://a-samadi.com/fa/about.html",
+      "https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv",
+      "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/fa.md",
+      "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/review-judgments-v1.0.0/Samadi-Search-Judgments-1.0.zip",
+      "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/display-depth-v1.0.0/depth/results/screen/cases.csv",
+      "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/same_total.py",
+      "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#results",
+      "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/samadi-ai-multilingual-search-evaluation-fa.ris",
+      "https://a-samadi.com/fa/studies/ai-property-id-search/#comparison",
+      "https://a-samadi.com/fa/studies/ai-vendor-scorecard/",
+      "https://a-samadi.com/fa/studies/business-ai/",
+      "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/review-judgments-v1.0.0/Samadi-Search-Judgments.html",
+      "https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Search-Judgments-1.0.zip"
+    ],
+    "passages": [
+      {
+        "sha256": "5ece94c8c5ca08eee580f726995766d7b86973add718b3b597dca1a3e9c61ccb",
+        "sources": [
+          "https://a-samadi.com/fa/about.html"
+        ]
+      },
+      {
+        "sha256": "78d63b2984e54c862850a8155084dcef6e8e081961e037ed537c7632701f435e",
+        "sources": [
+          "https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv"
+        ]
+      },
+      {
+        "sha256": "61e812c245cc672452fcdc30ba7a8810e2aa083b3b96e4a8a7b9586d08936fbe",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/fa.md",
+          "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/review-judgments-v1.0.0/Samadi-Search-Judgments-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "3cea1a2a33474d0ce0ecf0cb534ecbc42c2006cfa682c0fd95888fc43284c0ce",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/display-depth-v1.0.0/depth/results/screen/cases.csv",
+          "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/same_total.py"
+        ]
+      },
+      {
+        "sha256": "2351c5b8cc504c631887df0377dbfefba4e5ffeaac0164f48343c821b8186861",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#results",
+          "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/samadi-ai-multilingual-search-evaluation-fa.ris"
+        ]
+      },
+      {
+        "sha256": "9bb8e09b0dbc0baa59c6caefcabd2704f585a76863efedb894886d0db1bbdc6e",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-property-id-search/#comparison",
+          "https://a-samadi.com/fa/studies/ai-vendor-scorecard/",
+          "https://a-samadi.com/fa/studies/business-ai/"
+        ]
+      }
+    ]
+  },
+  "studies/ai-multilingual-search-evaluation/index.html": {
+    "prose_sha256": "67d0569cbd63e3fed0d7795ba1ba208a78510a5d1f68b1020621762542aafa69",
+    "references": [
+      "https://a-samadi.com/about.html",
+      "https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv",
+      "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/README.md",
+      "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/review-judgments-v1.0.0/Samadi-Search-Judgments-1.0.zip",
+      "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/display-depth-v1.0.0/depth/results/screen/cases.csv",
+      "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/same_total.py",
+      "https://a-samadi.com/studies/ai-multilingual-search-evaluation/#results",
+      "https://a-samadi.com/studies/ai-multilingual-search-evaluation/samadi-ai-multilingual-search-evaluation-en.ris",
+      "https://a-samadi.com/studies/ai-property-id-search/#comparison",
+      "https://a-samadi.com/studies/ai-vendor-scorecard/",
+      "https://a-samadi.com/studies/business-ai/",
+      "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/review-judgments-v1.0.0/Samadi-Search-Judgments.html",
+      "https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Search-Judgments-1.0.zip"
+    ],
+    "passages": [
+      {
+        "sha256": "ee2f151724376d5a87aa1466fcc33f10f368d36e1bec5634299b2123eec891b1",
+        "sources": [
+          "https://a-samadi.com/about.html"
+        ]
+      },
+      {
+        "sha256": "8c7f93cbc4cae5c02ac8819268d490254c3012576b36615a644a86784f556cc9",
+        "sources": [
+          "https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv"
+        ]
+      },
+      {
+        "sha256": "541daf07d49638e3d51d030db4d1c2400ccd5516f836b7c3536e27514c550ae0",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/README.md",
+          "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/review-judgments-v1.0.0/Samadi-Search-Judgments-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "a72a1c5cc55505766e21278fa1501bbf933da7caaf4972b5720e9ab02e2ce0fb",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/display-depth-v1.0.0/depth/results/screen/cases.csv",
+          "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/same_total.py"
+        ]
+      },
+      {
+        "sha256": "c771da8a447e836510ec42ea88a8e3d0333f3ea325f5476dd5b8de83f31d84ad",
+        "sources": [
+          "https://a-samadi.com/studies/ai-multilingual-search-evaluation/#results",
+          "https://a-samadi.com/studies/ai-multilingual-search-evaluation/samadi-ai-multilingual-search-evaluation-en.ris"
+        ]
+      },
+      {
+        "sha256": "5f10202480fb18e9ee81d23432a2fa4db9c68ab73892592177291dee05c6853a",
+        "sources": [
+          "https://a-samadi.com/studies/ai-property-id-search/#comparison",
+          "https://a-samadi.com/studies/ai-vendor-scorecard/",
           "https://a-samadi.com/studies/business-ai/"
         ]
       }

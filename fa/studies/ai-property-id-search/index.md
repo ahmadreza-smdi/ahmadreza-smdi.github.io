@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/ai-property-id-search/"
 language: "fa"
 title: "چرا تغییر ارقام رتبهٔ ملک را عوض می‌کند؟ | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/ai-property-id-search/#page", "dateModified": "2026-12-28T22:25:52+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/ai-property-id-search/#page", "dateModified": "2026-12-28T23:23:05+03:30"}]
 ---
 
 آزمون هوش مصنوعی در کسب‌وکار · جست‌وجوی ملک
@@ -61,6 +61,8 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-property-id-search/#page"
 مقایسهٔ فهرست‌های بلندتر را پس از دیدن نتایج انتخاب کردم. هم شکل ارقام و هم تعداد نتایج تغییر کرد. زمان بررسی را اندازه نگرفتم.
 
 [مقایسهٔ شماره‌های ملک‌ها · CSV](https://a-samadi.com/studies/ai-property-id-search/paired_ids.csv)
+
+در مرکز راهنما هم ممکن است تعداد پاسخ‌های مفید بیشتر شود اما یکی از پاسخ‌های قبلی ناپدید شود. [سه نتیجهٔ اول جست‌وجو را به فارسی، انگلیسی و عربی بررسی کنید.](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/)
 
 ## برای یافتن ۶۱۲ آگهی چند ردیف باید دید؟
 

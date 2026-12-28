@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/ai-property-id-search/"
 language: "ar"
 title: "هل يختفي الإعلان بتغيير شكل الأرقام؟ | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/ai-property-id-search/#page", "dateModified": "2026-12-28T22:25:52+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/ai-property-id-search/#page", "dateModified": "2026-12-28T23:23:05+03:30"}]
 ---
 
 اختبارات الذكاء الاصطناعي في الأعمال · البحث العقاري
@@ -61,6 +61,8 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-property-id-search/#page"
 اخترت المقارنة بالقوائم الأطول بعد رؤية النتائج. تغيّر شكل الأرقام وعدد النتائج معًا. لم أقس وقت المراجعة.
 
 [قارن أرقام العقارات · CSV](https://a-samadi.com/studies/ai-property-id-search/paired_ids.csv)
+
+قد يجيب مركز المساعدة عن أسئلة أكثر ويفقد في الوقت نفسه إجابة سابقة. [اختبر نتائج البحث الثلاث الأولى بالعربية والفارسية والإنجليزية.](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/)
 
 ## كم فحصًا لزم للعثور على ٥٥٤ إعلانًا؟
 

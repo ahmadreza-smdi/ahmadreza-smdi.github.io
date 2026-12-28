@@ -1,0 +1,96 @@
+---
+canonical: "https://a-samadi.com/studies/ai-multilingual-search-evaluation/"
+language: "en"
+title: "Multilingual search evaluation | Ahmadreza Samadi"
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+dates: [{"entity": "https://a-samadi.com/studies/ai-multilingual-search-evaluation/#page", "datePublished": "2026-12-28T23:23:05+03:30", "dateModified": "2026-12-28T23:23:05+03:30"}]
+---
+
+Multilingual search evaluation · Fictional help centre
+
+# Search improved. Which question lost its answer?
+
+When I changed one example in a help centre, the first three results answered 126 questions instead of 123. Four questions gained a useful article. One lost it.
+
+[Find the loss](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#question) [See all 64 cases](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#results) [Try the checker](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#checker) [Cite this result](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#cite)
+
+[Ahmadreza Samadi](https://a-samadi.com/about.html) · AI-assisted analysis and writing
+
+Each trial starts at 123 of 144. Only the first uses the original key.
+
+| Final count | Gained | Lost |
+| --- | --- | --- |
+| 126 · Original | 4 | 1 |
+| 127 · Example A | 5 | 1 |
+| 127 · Example B | 4 | 0 |
+
+Both examples end at 127. Which one would you accept if every old success had to survive?
+
+## A cracked cup and a cash machine
+
+A customer wrote in Persian, “My order arrived, but the cup was cracked.” The damaged-item article kept the same search score. After I added a cash withdrawal example to another article in three languages, that article moved ahead of it.
+
+Look at the ranks for question q095. Would a customer who sees three results still find the damaged-item article?
+
+Check the answer
+
+No. It fell to fourth place. With four results the same article is visible both times. Ask the supplier to test the number of results a customer actually sees.
+
+Position for the Persian question q095
+
+| Article | Before | After |
+| --- | --- | --- |
+| Damaged item | 3 | 4 |
+| Cash retained | 16 | 3 |
+
+A smaller number means a higher position. The study key accepts the damaged-item article for this question.
+
+## What if reviewers accept a different answer?
+
+Ahmadreza Samadi compared 144 fictional questions at three results per question. With the answer key and simulated ratings for the old results, 18 pairs still need a label. Only six can affect the count. Trying yes and no for each gives 64 combinations. [All 64 combinations · CSV](https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv)
+
+Hypothetical combinations by final count · Ahmadreza Samadi
+
+| Answered | No losses | One loss |
+| --- | --- | --- |
+| 126 | 0 | 1 |
+| 127 | 1 | 5 |
+| 128 | 5 | 10 |
+| 129 | 10 | 10 |
+| 130 | 10 | 5 |
+| 131 | 5 | 1 |
+| 132 | 1 | 0 |
+
+Each row counts combinations. At 127 successes, five combinations lose the answer to q095 and one keeps it. In example A the reviewer accepts an alternative for q143. In B the reviewer accepts one for q095 instead. The original key rejects both alternatives.
+
+All 64 combinations improve the total. In 32, a previous success disappears. Counting possible choices cannot tell us how likely a reviewer is to make them.
+
+### Which result needs a human decision first?
+
+Ask whether the cash article is useful for the cracked cup. It is the only open decision that can reveal a loss. If your rule requires an improvement without losing a single answer, this one check settles it here. Check the other five to report exact totals.
+
+## Compare your own search results
+
+Download the file and open it in a browser. Replay the example or use anonymous question and article IDs. Keep the same questions and display limit for both runs. The tool works offline in English, Persian and Arabic.
+
+[Offline checker · HTML](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/review-judgments-v1.0.0/Samadi-Search-Judgments.html) [Data, code and tests · ZIP](https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Search-Judgments-1.0.zip)
+
+[Instructions and worked cases](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/README.md) · [Study ZIP on GitHub](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/review-judgments-v1.0.0/Samadi-Search-Judgments-1.0.zip)
+
+## How I counted the answers
+
+A question counts once if at least one displayed article helps. I compared the same questions before and after the edit. The remaining twelve unjudged pairs cannot change the count because those screens already contain a useful article.
+
+I chose edit 281 after examining one model’s rankings. I tested the alternatives after seeing the original results. No human review time or customer satisfaction was measured. [Source rankings](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/display-depth-v1.0.0/depth/results/screen/cases.csv) · [Repeat the calculation](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/same_total.py)
+
+This example uses one model and fictional questions. It cannot establish that one language performs better than another.
+
+### Cite this result
+
+In Ahmadreza Samadi’s 2026 test of 144 fictional support questions, four gained an answer and one lost it under the original key when only three results were shown. [Multilingual search evaluation](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#results) · [RIS](https://a-samadi.com/studies/ai-multilingual-search-evaluation/samadi-ai-multilingual-search-evaluation-en.ris)
+
+AI assisted with the code, analysis, writing and translation. No independent reviewer has checked this study.
+
+## Related decisions
+
+[Which property IDs went missing?](https://a-samadi.com/studies/ai-property-id-search/#comparison) · [How should buyers compare two suppliers who tie?](https://a-samadi.com/studies/ai-vendor-scorecard/) · [Business AI research and tools](https://a-samadi.com/studies/business-ai/)
