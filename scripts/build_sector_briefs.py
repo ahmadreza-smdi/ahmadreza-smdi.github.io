@@ -57,12 +57,12 @@ def tables(root):
             years = [v.strip() for v in header[1:]]
             fail_unless(years.count('2026') == 1, 'Check survey wave')
             for row in reader:
-                if not row[0].endswith(',EU27_2020'):
-                    continue
                 freq, size, code, measure, base, geo = row[0].split(',')
-                if (freq, size, geo) != ('A', 'GE10', 'EU27_2020'):
+                if (freq, size) != ('A', 'GE10') or geo not in MEMBERS + ['EU27_2020']:
                     continue
                 key = (name, code, measure, base)
+                if geo != 'EU27_2020':
+                    key += (geo,)
                 fail_unless(len(row) == len(header) and key not in data, 'Ambiguous row')
                 data[key] = row[1 + years.index('2026')]
     return data
@@ -84,12 +84,74 @@ def values(data, code, purpose):
     return values, buf.getvalue()
 
 
+MEMBERS = 'AT BE BG CY CZ DE DK EE EL ES FI FR HR HU IE IT LT LU LV MT NL PL PT RO SE SI SK'.split()
+METHODS = 'https://ec.europa.eu/eurostat/cache/metadata/en/isoc_e_esms.htm'
+CALCULATIONS = 'studies/eu-ai-share-checks.csv'
+
+
+def limits(any_ai, users, direct):
+    """Inclusive endpoints favour overlap. These are rounding bounds only."""
+    half = Decimal('0.05')
+    fail_unless(all(half <= p <= 100 - half for p in (any_ai, users, direct)),
+                'Review endpoints before using this check')
+    lo = (any_ai - half) * (users - half) / 100
+    hi = (any_ai + half) * (users + half) / 100
+    return lo, hi, direct - half, direct + half, lo <= direct + half and hi >= direct - half
+
+
+def checks(data, meta):
+    stream = io.StringIO()
+    out = csv.writer(stream, lineterminator='\n')
+    out.writerow('year geo sizeclas nace_r2_1 purpose any_ai_pct task_among_users_pct '
+                 'product_pct direct_pct product_min_pct product_max_pct direct_min_pct direct_max_pct '
+                 'rounding_ranges_overlap any_numeric_countries users_numeric_countries '
+                 'direct_numeric_countries analyst study technologies purposes methods'.split())
+    expected = {'M': (19, 15, 15), 'H': (27, 18, 18), 'F': (27, 18, 18)}
+    fail_unless(set(expected) == set(meta['sectors']), 'Check the number of examples')
+    for key, spec in meta['sectors'].items():
+        purpose = spec['purpose']
+        x, _ = values(data, key, purpose)
+        for sector, fields in [(key, ('any', 'users', 'all')), (ALL, ('euAny', 'euUsers', 'euAll'))]:
+            p, q, d = [x[k] for k in fields]
+            low, high, floor, ceiling, overlap = limits(p, q, d)
+            counts = []
+            for t, measure, unit in [(T, 'ANY', 'PC_ENT'), (P, purpose, 'PC_ENT_AI_TANY'),
+                                     (P, purpose, 'PC_ENT')]:
+                # Public numeric country cells do not identify exact aggregate weights or inputs.
+                counts.append(sum(data.get((t, sector, measure, unit, g), '').strip()[:1].isdigit()
+                                  for g in MEMBERS))
+            fail_unless(tuple(counts) == expected.get(sector, (27, 18, 18)), 'Review country coverage')
+            fail_unless(overlap == (sector == 'M') and (overlap or high < floor), 'Review rounding ranges')
+            out.writerow([2026, 'EU27_2020', 'GE10', sector, purpose, p, q, p*q/100, d, low, high,
+                          floor, ceiling, 'yes' if overlap else 'no', *counts, 'Ahmadreza Samadi',
+                          HOST + 'studies/' + spec['slug'] + '/#rates', TABLE.format(T), TABLE.format(P), METHODS])
+        if key == 'M':
+            fail_unless(x['any']*x['users'] > x['euAny']*x['euUsers'] and x['all'] < x['euAll'],
+                        'Check the direction of the market comparison')
+    return stream.getvalue()
+
+
+def rate_fields(amounts, lang):
+    digits = str.maketrans('0123456789.', {'en': '0123456789.', 'fa': '۰۱۲۳۴۵۶۷۸۹٫', 'ar': '٠١٢٣٤٥٦٧٨٩٫'}[lang])
+
+    def pct(v):
+        return f'{v:.2f}'.translate(digits) + ('%' if lang == 'en' else '٪')
+
+    a, b, c = (amounts[f] for f in ('any', 'users', 'all'))
+    _, high, floor, _, _ = limits(a, b, c)
+    return dict(product=pct(a*b/100), euProduct=pct(amounts['euAny']*amounts['euUsers']/100),
+                upper=pct(high.quantize(Decimal('.01'), rounding='ROUND_CEILING')), lower=pct(floor),
+                nTech='27'.translate(digits), nTask='18'.translate(digits))
+
+
+
 def labels(meta, key, lang, amounts):
     def number(x):
         text = f'{x:.1f}'
         return text.translate(str.maketrans('0123456789.', {
             'en': '0123456789.', 'fa': '۰۱۲۳۴۵۶۷۸۹٫', 'ar': '٠١٢٣٤٥٦٧٨٩٫'}[lang]))
     fmt = {k: number(v) + ('%' if lang == 'en' else '٪') for k, v in amounts.items()}
+    fmt.update(rate_fields(amounts, lang))
     for label, field in [('up', 'any'), ('gap', 'all')]:
         fmt[label] = number(abs(amounts[field] - amounts['eu' + field.capitalize()]))
     d = {**meta['shared'][lang], **meta['sectors'][key]['copy'][lang]}
@@ -239,6 +301,10 @@ def render(root, meta, key, lang, amounts):
 <section class="block" id="example"><div><h2>{esc('benchmark')}</h2>
 <p>{esc('insight')}</p><p>{esc('purposeNote')}</p></div>
 <figure><figcaption class="kicker">{esc('purpose')}</figcaption>{contrast}</figure></section>
+<section class="narrow" id="rates"><h2>{esc('checkQuestion')}</h2>
+<p>{esc('checkAnswer')}</p>
+<p>{esc('coverage')} {link(METHODS, d['methodLabel'])}</p>
+<p>{esc('rounding')} {link(HOST + CALCULATIONS, d['fileLabel'])}</p></section>
 <section class="narrow" id="review"><div class="eyebrow">{esc('example')}</div>
 <h2>{esc('test')}</h2><p>{esc('setup')}</p>
 <details><summary>{esc('reveal')}</summary><p>{esc('decision')}</p></details>
@@ -282,6 +348,7 @@ def outputs(root):
             body, file, reference = render(root, meta, code, lang, amounts)
             out[prefix + route + 'index.html'] = body
             out[prefix + route + file] = reference
+    out[CALCULATIONS] = checks(data, meta)
     return out
 
 

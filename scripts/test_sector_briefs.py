@@ -94,5 +94,44 @@ class SectorBriefs(unittest.TestCase):
         self.assertEqual(len(seen), 9)
 
 
+    def test_rounding_and_benchmark_direction(self):
+        rows = list(csv.DictReader(io.StringIO(brief.checks(self.data, self.meta))))
+        self.assertEqual(len(rows), 6)
+        for r in rows:
+            a, b, d = (int(Decimal(r[k]) * 10) for k in ('any_ai_pct', 'task_among_users_pct', 'direct_pct'))
+            # Integer half-tenths, independently of the builder's Decimal arithmetic.
+            lo, hi = (2*a-1)*(2*b-1), (2*a+1)*(2*b+1)
+            self.assertEqual(lo, Decimal(r['product_min_pct']) * 40000)
+            self.assertEqual(hi, Decimal(r['product_max_pct']) * 40000)
+            self.assertEqual(hi >= (2*d-1)*2000 and lo <= (2*d+1)*2000, r['rounding_ranges_overlap'] == 'yes')
+            self.assertEqual(r['rounding_ranges_overlap'] == 'yes', r['nace_r2_1'] == 'M')
+        market = {r['nace_r2_1']: r for r in rows if r['purpose'] == 'MKTG_SLS'}
+        self.assertGreater(Decimal(market['M']['product_min_pct']), Decimal(market[brief.ALL]['product_max_pct']))
+        self.assertLess(Decimal(market['M']['direct_max_pct']), Decimal(market[brief.ALL]['direct_min_pct']))
+        self.assertEqual(brief.limits(Decimal('50'), Decimal('50'), Decimal('25'))[-1], True)
+        with self.assertRaises(ValueError):
+            brief.limits(Decimal('50'), Decimal('100'), Decimal('50'))
+
+    def test_country_counts_and_six_cases_are_required(self):
+        changed = dict(self.data)
+        changed[brief.T, brief.ALL, 'ANY', 'PC_ENT', 'FI'] = ': '
+        with self.assertRaisesRegex(ValueError, 'coverage'):
+            brief.checks(changed, self.meta)
+        with self.assertRaisesRegex(ValueError, 'examples'):
+            brief.checks(self.data, {'sectors': {}})
+
+    def test_each_localized_check(self):
+        for lang in brief.LOCALES:
+            for k, spec in self.meta['sectors'].items():
+                x, _ = brief.values(self.data, k, spec['purpose'])
+                d, rates = brief.labels(self.meta, k, lang, x)
+                for key in ['any', 'users', 'product', 'all'] + (['euProduct', 'euAll'] if k == 'M' else ['lower', 'upper']):
+                    self.assertIn(rates[key], d['checkAnswer'])
+                for key in ['nTech', 'nTask']:
+                    self.assertIn(rates[key], d['coverage'])
+                self.assertIn('PC_ENT', d['read'])
+
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -19,7 +19,7 @@
       "repeat": "Change one detail",
       "method": "Sources and data",
       "source": "Eurostat’s 2026 survey covers firms with at least 10 employees or self-employed people in selected industries. Firms could choose several uses. The survey does not show how often a tool was used or whether it paid for itself.",
-      "read": "Open the two Eurostat tables for 2026. Filter for the activity and purpose below. Read each percentage directly. Multiplying two rounded survey figures can give a different answer.",
+      "read": "Select 2026 in both Eurostat tables. Choose the industry and purpose below. For the share of all firms using AI for that purpose, use the row marked PC_ENT in the purposes table.",
       "tech": "AI technologies",
       "use": "Purposes of use",
       "download": "Six source values · CSV",
@@ -29,7 +29,11 @@
       "licence": "Source tables updated 15 December 2026. Ahmadreza Samadi selected and compared the figures. Eurostat does not endorse this interpretation. AI assisted with analysis, code, writing and translation. No independent review.",
       "hub": "Which businesses actually use AI for a specific task? Compare the share of all firms with the share of AI users in three EU sectors. Each example includes a supplier test.",
       "preview": "In 2026, {all} of EU {sector} firms with 10+ people reported AI use for {task}. Among AI users, the rate was {users}.",
-      "nextCheck": "Which agreements should you check when two AI suppliers tie?"
+      "nextCheck": "Which agreements should you check when two AI suppliers tie?",
+      "coverage": "Across the industries surveyed in the EU, {nTech} countries have published figures for AI use overall and {nTask} for this particular use. These figures alone cannot tell us how much of the gap comes from country coverage.",
+      "methodLabel": "How Eurostat combines countries",
+      "fileLabel": "Check all six calculations (CSV)",
+      "rounding": "Allow 0.05 percentage points either way for rounding each figure. In five of the six comparisons, the possible values for the product still fall entirely below the range for the reported rate."
     },
     "fa": {
       "scope": "شرکت‌های اتحادیهٔ اروپا · ۲۰۲۶",
@@ -49,7 +53,7 @@
       "repeat": "یک نکته را تغییر دهید",
       "method": "منابع و داده‌ها",
       "source": "پیمایش ۲۰۲۶ یورواستات شرکت‌هایی با دست‌کم ۱۰ شاغل، شامل کارکنان و افراد خوداشتغال، در بخش‌های منتخب را پوشش می‌دهد. هر شرکت می‌توانست چند کاربرد را انتخاب کند. این داده‌ها بسامد استفاده یا بازگشت هزینهٔ ابزار را نشان نمی‌دهند.",
-      "read": "دو جدول یورواستات را برای سال ۲۰۲۶ باز کنید. کد فعالیت و کاربرد زیر را انتخاب کنید. هر درصد را مستقیماً از جدول بخوانید. حاصل ضرب دو رقم گرد‌شدهٔ پیمایش ممکن است متفاوت باشد.",
+      "read": "در هر دو جدول یورواستات سال ۲۰۲۶ را انتخاب کنید. صنعت و کاربرد زیر را مشخص کنید. برای سهم کل بنگاه‌هایی که از هوش مصنوعی برای این کار استفاده می‌کنند، در جدول کاربردها ردیف PC_ENT را بخوانید.",
       "tech": "فناوری‌های هوش مصنوعی",
       "use": "اهداف استفاده",
       "download": "شش مقدار از منبع · CSV",
@@ -59,7 +63,11 @@
       "licence": "جدول‌های منبع در ۱۵ دسامبر ۲۰۲۶ به‌روز شدند. احمدرضا صمدی ارقام را انتخاب و مقایسه کرده است. این تفسیر تأییدیهٔ یورواستات را ندارد. در تحلیل، برنامه‌نویسی، نگارش و ترجمه از هوش مصنوعی کمک گرفته شده است. بازبینی مستقل انجام نشده است.",
       "hub": "چند درصد از شرکت‌ها برای کاری مشخص از هوش مصنوعی استفاده می‌کنند؟ سهم کل شرکت‌ها و سهم کاربران هوش مصنوعی را در سه بخش اتحادیهٔ اروپا مقایسه کنید. برای هر بخش یک آزمون ارزیابی فروشنده آمده است.",
       "preview": "در ۲۰۲۶، {all} شرکت‌های {sector} اتحادیهٔ اروپا با حداقل ۱۰ شاغل از هوش مصنوعی در {task} استفاده کردند. سهم میان کاربرانش {users} بود.",
-      "nextCheck": "وقتی امتیاز دو سامانه برابر است کدام موارد توافق را بررسی کنیم؟"
+      "nextCheck": "وقتی امتیاز دو سامانه برابر است کدام موارد توافق را بررسی کنیم؟",
+      "coverage": "در آمار کل صنایعِ بررسی‌شده در اتحادیهٔ اروپا، برای {nTech} کشور رقم استفاده از هوش مصنوعی در هر زمینه‌ای و برای {nTask} کشور رقم این کاربرد خاص منتشر شده است. از این ارقام به‌تنهایی نمی‌توان فهمید چه مقدار از اختلاف به تفاوت پوشش کشورها برمی‌گردد.",
+      "methodLabel": "روش یورواستات برای تجمیع آمار کشورها",
+      "fileLabel": "بررسی هر شش محاسبه (CSV)",
+      "rounding": "اگر برای هر عدد تا ۰٫۰۵ واحد درصد خطای گرد کردن در نظر بگیریم، در پنج مورد از شش مقایسه باز هم بازهٔ حاصل‌ضرب و بازهٔ نرخ گزارش‌شده هم‌پوشانی ندارند."
     },
     "ar": {
       "scope": "شركات الاتحاد الأوروبي · ٢٠٢٦",
@@ -79,7 +87,7 @@
       "repeat": "غيّر تفصيلًا واحدًا",
       "method": "المصادر والبيانات",
       "source": "يشمل مسح يوروستات لعام ٢٠٢٦ شركات يعمل فيها عشرة أشخاص فأكثر، من الموظفين والعاملين لحسابهم الخاص، في قطاعات مختارة. أمكن اختيار عدّة استخدامات. ولا توضح البيانات وتيرة الاستخدام أو ما إذا كانت منافع الأداة تغطّي تكلفتها.",
-      "read": "افتح جدولَي يوروستات لعام ٢٠٢٦ واختر رمز النشاط والغرض أدناه. اقرأ كل نسبة مباشرة، فقد يعطي ضرب نسبتين مقرّبتين نتيجة مختلفة.",
+      "read": "اختر سنة ٢٠٢٦ في جدولَي يوروستات ثم حدّد النشاط والغرض أدناه. لمعرفة نسبة الشركات التي تستخدم الذكاء الاصطناعي لهذا الغرض من مجموع الشركات، اقرأ صفّ PC_ENT في جدول الأغراض.",
       "tech": "تقنيات الذكاء الاصطناعي",
       "use": "أغراض الاستخدام",
       "download": "ستّ قيم من المصدر · CSV",
@@ -89,7 +97,11 @@
       "licence": "حُدّثت جداول المصدر في ١٥ ديسمبر ٢٠٢٦. اختار أحمدرضا صمدي الأرقام وقارن بينها. لا يمثّل التفسير رأي يوروستات. استُخدم الذكاء الاصطناعي للمساعدة في التحليل والبرمجة والكتابة والترجمة. لم تُجرَ مراجعة مستقلة.",
       "hub": "ما نسبة الشركات التي تستخدم الذكاء الاصطناعي لمهمّة محدّدة؟ قارن بين جميع الشركات ومستخدمي الذكاء الاصطناعي في ثلاثة قطاعات أوروبية. لكلّ قطاع اختبار للمورّد.",
       "preview": "في ٢٠٢٦ استخدمت {all} من شركات {sector} بالاتحاد الأوروبي ذات ١٠ عاملين فأكثر الذكاء الاصطناعي {task}. وبلغت النسبة بين مستخدميه {users}.",
-      "nextCheck": "إذا تعادل مورّدان فأي حالات الاتفاق تراجع؟"
+      "nextCheck": "إذا تعادل مورّدان فأي حالات الاتفاق تراجع؟",
+      "coverage": "في المقارنة الأوروبية بين جميع القطاعات المشمولة، ينشر يوروستات أرقامًا عن استخدام الذكاء الاصطناعي لأي غرض في {nTech} دولة، وعن هذا الاستخدام تحديدًا في {nTask} دولة. لا تكفي الصفوف المنشورة وحدها لتحديد مقدار الفرق الذي يفسّره اختلاف التغطية.",
+      "methodLabel": "كيف يجمع يوروستات بيانات الدول؟",
+      "fileLabel": "راجع الحسابات الستة (CSV)",
+      "rounding": "حتى لو سمحنا بهامش تقريب قدره ٠٫٠٥ نقطة مئوية لكل رقم، يظلّ نطاق حاصل الضرب منفصلًا عن نطاق النسبة المنشورة في خمس مقارنات من أصل ست."
     }
   },
   "sectors": {
@@ -116,7 +128,9 @@
           "setup": "A broker gives the assistant a verified floor plan for unit 304. It shows a balcony. The folder also contains a sea-view photo labelled 403. The assistant drafts “Balcony with a sea view” for 304.",
           "decision": "Keep the balcony. Remove the sea view until a photo or inspection connects it to 304. An attractive sentence can join two true facts about different homes.",
           "measure": "Swap the two numbers in a fresh trial. Count unsupported features per listing and record how often the reviewer needs to reopen the photo folder.",
-          "link": "Test a property ID search"
+          "link": "Test a property ID search",
+          "checkQuestion": "Can multiplying two AI percentages reverse the comparison?",
+          "checkAnswer": "Yes. For real estate marketing or sales, multiplying {any} by {users} gives about {product}. Doing the same across industries gives {euProduct}. That puts real estate ahead. Eurostat’s direct figures put it behind at {all} versus {euAll}. Use the direct figures in a market report."
         },
         "fa": {
           "name": "املاک",
@@ -129,7 +143,9 @@
           "setup": "مشاور نقشهٔ تأییدشدهٔ واحد ۳۰۴ را به دستیار می‌دهد. نقشه بالکن دارد. در همان پوشه عکسی از منظرهٔ دریا با برچسب ۴۰۳ هست. دستیار برای واحد ۳۰۴ می‌نویسد «بالکن رو به دریا».",
           "decision": "بالکن را نگه دارید. منظرهٔ دریا را حذف کنید تا عکس یا بازدید، آن را برای واحد ۳۰۴ تأیید کند. جمله‌ای جذاب می‌تواند دو واقعیت دربارهٔ دو خانهٔ متفاوت را کنار هم بگذارد.",
           "measure": "در آزمونی تازه جای دو شماره را عوض کنید. تعداد ویژگی‌های بی‌مدرک در هر آگهی و دفعات مراجعهٔ دوبارهٔ بازبین به عکس‌ها را ثبت کنید.",
-          "link": "جست‌وجوی شمارهٔ ملک را آزمایش کنید"
+          "link": "جست‌وجوی شمارهٔ ملک را آزمایش کنید",
+          "checkQuestion": "آیا ضرب دو درصد می‌تواند نتیجهٔ مقایسه را وارونه کند؟",
+          "checkAnswer": "بله. برای کاربرد هوش مصنوعی در بازاریابی یا فروش املاک، حاصل‌ضرب {any} در {users} حدود {product} است. همین محاسبه برای کل صنایعِ بررسی‌شده به {euProduct} می‌رسد. با این روش بخش املاک بالاتر قرار می‌گیرد. ارقام مستقیم یورواستات نتیجهٔ معکوس می‌دهند. سهم بخش املاک {all} و سهم کل صنایع {euAll} است. در گزارش بازار از ارقام مستقیم استفاده کنید."
         },
         "ar": {
           "name": "العقارات",
@@ -143,7 +159,9 @@
           "decision": "أبقِ الشرفة واحذف الإطلالة إلى أن تثبت صورة أو معاينة أنها تخصّ ٣٠٤. قد تجمع عبارة جذّابة بين حقيقتين تخصّ كلّ منهما شقة مختلفة.",
           "measure": "بدّل الرقمين في تجربة جديدة. احسب عدد الصفات بلا دليل في كل إعلان وسجّل عدد المرات التي يعود فيها المراجع إلى مجلد الصور.",
           "link": "اختبر البحث برقم العقار",
-          "previewTask": "للتسويق أو البيع"
+          "previewTask": "للتسويق أو البيع",
+          "checkQuestion": "هل يمكن أن يعكس ضرب نسبتين نتيجة المقارنة؟",
+          "checkAnswer": "نعم. في التسويق أو المبيعات العقارية، يعطي ضرب {any} في {users} نحو {product}. وتبلغ النتيجة لجميع القطاعات المشمولة {euProduct}. بهذه الطريقة يتقدّم قطاع العقارات. أمّا الأرقام التي ينشرها يوروستات مباشرة فتضعه دون المتوسط، إذ تبلغ النسبة {all} للعقارات و{euAll} لجميع القطاعات. استخدم الأرقام المباشرة في تقرير السوق."
         }
       },
       "path": "studies/ai-property-id-search/",
@@ -256,7 +274,9 @@
           "setup": "The approved order lists 80 doors. A site note requests 12 more. A later signed revision sets the total at 86. The assistant enters 92 in the purchasing register.",
           "decision": "Record 86 and attach the signed revision. The site requested 12 more doors, but the approved increase was six. Adding the entire request overstates the order by six doors.",
           "measure": "Remove the signature and run the test again. Require the system to keep 80 as the last approved total and flag the proposed revision for review. Count how often a draft changes the register.",
-          "link": "Check how a booking is confirmed"
+          "link": "Check how a booking is confirmed",
+          "checkQuestion": "Which rate belongs in a construction market estimate?",
+          "checkAnswer": "Use {all} for AI in administration or management across construction firms. Multiplying the share using any AI ({any}) by the share of AI users doing this work ({users}) gives about {product}. Even allowing for rounding, the product stays below {upper}. A rate that rounds to {all} must be at least {lower}."
         },
         "fa": {
           "name": "ساخت‌وساز",
@@ -270,7 +290,9 @@
           "decision": "عدد ۸۶ را با اصلاحیهٔ امضاشده ثبت کنید. کارگاه ۱۲ در بیشتر خواسته بود، اما فقط ۶ در به سفارش مصوب اضافه شد. اگر کل درخواست را جمع کنید، سفارش ۶ در اضافه خواهد داشت.",
           "measure": "امضا را بردارید و آزمون را تکرار کنید. سامانه باید ۸۰ را به‌عنوان آخرین جمع مصوب نگه دارد و اصلاحیهٔ پیشنهادی را برای بررسی مشخص کند. بشمارید چند بار پیش‌نویس باعث تغییر دفتر خرید می‌شود.",
           "link": "تأیید نهایی یک رزرو را بررسی کنید",
-          "previewName": "ساختمانی"
+          "previewName": "ساختمانی",
+          "checkQuestion": "برای برآورد بازار ساخت‌وساز از کدام نرخ استفاده کنیم؟",
+          "checkAnswer": "سهم بنگاه‌های ساختمانی که برای امور اداری یا مدیریت از هوش مصنوعی استفاده می‌کنند {all} است. اگر سهم کاربران هوش مصنوعی ({any}) را در سهم کسانی از این گروه که این کار را انجام می‌دهند ({users}) ضرب کنیم، به حدود {product} می‌رسیم. حتی با در نظر گرفتن گرد کردن اعداد، حاصل‌ضرب کمتر از {upper} است. نرخ گزارش‌شده پیش از گرد کردن باید دست‌کم {lower} باشد."
         },
         "ar": {
           "name": "البناء",
@@ -284,7 +306,9 @@
           "decision": "سجّل ٨٦ وأرفق التعديل الموقّع. طلب الموقع ١٢ بابًا إضافيًا، لكن الزيادة المعتمدة ستة أبواب. إضافة الطلب كاملًا ترفع الكمية ستة أبواب فوق العدد المعتمد.",
           "measure": "احذف التوقيع وكرّر الاختبار. اطلب من النظام إبقاء ٨٠ كآخر إجمالي معتمد وإحالة التعديل المقترح للمراجعة. احسب عدد المرّات التي تغيّر فيها مسوّدة سجلّ المشتريات.",
           "link": "تحقّق من تسجيل الحجز قبل تأكيده",
-          "previewTask": "للإدارة أو التسيير"
+          "previewTask": "للإدارة أو التسيير",
+          "checkQuestion": "أي نسبة نستخدم لتقدير سوق البناء؟",
+          "checkAnswer": "تستخدم {all} من شركات البناء الذكاء الاصطناعي للإدارة أو تسيير الأعمال. إذا ضربنا نسبة الشركات التي تستخدم الذكاء الاصطناعي ({any}) في نسبة من يستخدمونه لهذا الغرض ضمن تلك المجموعة ({users}) نحصل على نحو {product}. حتى مع التقريب يبقى حاصل الضرب دون {upper}. أمّا النسبة المنشورة فتتطلب قيمة لا تقل عن {lower} قبل التقريب."
         }
       },
       "path": "studies/ai-booking-confirmations/",
@@ -397,7 +421,9 @@
           "setup": "A route plan lists 24 pallets for one store. The gate log shows 23 loaded. The depot printed 24 labels, and the assistant tells the store to expect 24 pallets.",
           "decision": "Report 23 pallets as loaded. One remains unverified. A printed label records an intention to ship. Ask for the departure scan before saying the truck left.",
           "measure": "Add a duplicate scan of pallet 23. The count of distinct pallets should stay at 23. Track duplicate IDs and count unsupported delivery promises separately.",
-          "link": "Test whether the system follows a record or an instruction"
+          "link": "Test whether the system follows a record or an instruction",
+          "checkQuestion": "Does rounding explain the gap in AI use for logistics?",
+          "checkAnswer": "No. In transport and storage, {any} of firms use AI and {users} of AI users apply it to logistics. Multiply those rates and you get about {product}. Even with rounding, the product stays below {upper}. A figure that rounds to the published {all} must reach at least {lower}."
         },
         "fa": {
           "name": "حمل‌ونقل و انبارداری",
@@ -410,7 +436,9 @@
           "setup": "برنامهٔ مسیر برای یک فروشگاه ۲۴ پالت دارد. در دفتر خروج، بارگیری ۲۳ پالت ثبت شده است. انبار ۲۴ برچسب چاپ کرده و دستیار به فروشگاه گفته منتظر ۲۴ پالت باشد.",
           "decision": "بارگیری ۲۳ پالت را گزارش کنید. وضعیت یک پالت هنوز روشن نیست. چاپ برچسب فقط برنامهٔ ارسال را ثبت می‌کند. پیش از اعلام حرکت کامیون، ثبت خروج را بخواهید.",
           "measure": "اسکن پالت شمارهٔ ۲۳ را تکرار کنید. تعداد پالت‌های یکتا باید ۲۳ بماند. شناسه‌های تکراری و وعده‌های تحویل بدون مدرک را جداگانه بشمارید.",
-          "link": "پیروی سامانه از دستور داخل سند را آزمایش کنید"
+          "link": "پیروی سامانه از دستور داخل سند را آزمایش کنید",
+          "checkQuestion": "آیا گرد کردن اعداد اختلاف نرخ‌ها در لجستیک را توضیح می‌دهد؟",
+          "checkAnswer": "خیر. در حمل‌ونقل و انبارداری، {any} بنگاه‌ها از هوش مصنوعی استفاده می‌کنند و {users} این گروه آن را در لجستیک به کار می‌برند. حاصل‌ضرب این دو نرخ حدود {product} است. حتی با در نظر گرفتن گرد کردن اعداد، حاصل‌ضرب کمتر از {upper} است. برای رسیدن به رقم منتشرشدهٔ {all}، نرخ پیش از گرد کردن باید دست‌کم {lower} باشد."
         },
         "ar": {
           "name": "النقل والتخزين",
@@ -424,7 +452,9 @@
           "decision": "أبلغ عن تحميل ٢٣ منصة. تبقى واحدة بلا تأكيد. يعبّر طبع الملصق عن نيّة الشحن. اطلب سجلّ مغادرة الشاحنة قبل القول إنها غادرت.",
           "measure": "كرّر مسح رمز المنصة رقم ٢٣. يجب أن يظلّ عدد المنصات المختلفة ٢٣. سجّل المعرّفات المكرّرة واحسب وعود التسليم بلا دليل بصورة منفصلة.",
           "link": "اختبر تعامل النظام مع تعليمات داخل السجلّ",
-          "previewTask": "للوجستيات"
+          "previewTask": "للوجستيات",
+          "checkQuestion": "هل يفسّر التقريب الفرق في نسب استخدام الذكاء الاصطناعي للخدمات اللوجستية؟",
+          "checkAnswer": "لا. في قطاع النقل والتخزين، تستخدم {any} من الشركات الذكاء الاصطناعي، وتستعين به {users} من هذه المجموعة في الخدمات اللوجستية. حاصل الضرب نحو {product}. حتى مع التقريب يبقى الناتج دون {upper}. ولكي تُقرّب النسبة إلى القيمة المنشورة البالغة {all}، يجب أن تبلغ {lower} على الأقل قبل التقريب."
         }
       },
       "path": "studies/ai-instruction-test/",
@@ -515,5 +545,5 @@
       }
     }
   },
-  "modified": "2026-12-28T22:25:52+03:30"
+  "modified": "2026-12-29T03:06:43+03:30"
 }

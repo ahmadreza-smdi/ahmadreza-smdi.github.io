@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-real-estate-eu/"
 language: "en"
 title: "AI in EU real estate marketing in 2026 | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-real-estate-eu/#page", "datePublished": "2026-12-26T15:19:55+03:30", "dateModified": "2026-12-28T22:25:52+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-real-estate-eu/#page", "datePublished": "2026-12-26T15:19:55+03:30", "dateModified": "2026-12-29T03:06:43+03:30"}]
 ---
 
 EU enterprises · 2026 · Real estate
@@ -43,6 +43,14 @@ Sector comparison
 | Marketing or sales · All firms | 13.6% | 13.9% |
 | Marketing or sales · AI users | 36.7% | 41.2% |
 
+## Can multiplying two AI percentages reverse the comparison?
+
+Yes. For real estate marketing or sales, multiplying 37.2% by 36.7% gives about 13.65%. Doing the same across industries gives 13.39%. That puts real estate ahead. Eurostat’s direct figures put it behind at 13.6% versus 13.9%. Use the direct figures in a market report.
+
+Across the industries surveyed in the EU, 27 countries have published figures for AI use overall and 18 for this particular use. These figures alone cannot tell us how much of the gap comes from country coverage. [How Eurostat combines countries](https://ec.europa.eu/eurostat/cache/metadata/en/isoc_e_esms.htm)
+
+Allow 0.05 percentage points either way for rounding each figure. In five of the six comparisons, the possible values for the product still fall entirely below the range for the reported rate. [Check all six calculations (CSV)](https://a-samadi.com/studies/eu-ai-share-checks.csv)
+
 Fictional supplier test
 
 ## Would you publish this listing?
@@ -69,7 +77,7 @@ In Ahmadreza Samadi’s two fictional files, the caption names unit 403 both tim
 
 Eurostat’s 2026 survey covers firms with at least 10 employees or self-employed people in selected industries. Firms could choose several uses. The survey does not show how often a tool was used or whether it paid for itself.
 
-Open the two Eurostat tables for 2026. Filter for the activity and purpose below. Read each percentage directly. Multiplying two rounded survey figures can give a different answer.
+Select 2026 in both Eurostat tables. Choose the industry and purpose below. For the share of all firms using AI for that purpose, use the row marked PC_ENT in the purposes table.
 
 NACE Rev. 2.1 · M · MKTG_SLS
 
