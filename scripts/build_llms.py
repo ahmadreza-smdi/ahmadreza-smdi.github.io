@@ -49,6 +49,7 @@ CORE_PATHS = (
 # An ordered reading path through the work, with one primary entry per page.
 BUSINESS_PATHS = (
     'studies/business-ai/',
+    'studies/ai-time-savings/',
     'studies/ai-repeat-purchase/',
     'studies/ai-multilingual-search-evaluation/',
     'studies/ai-vendor-scorecard/',
@@ -75,6 +76,11 @@ BUSINESS_PATHS = (
 # Keep findings, scope and caveats together. Check every sentence against visible
 # source copy. A missing qualification needs review, never silent removal.
 SOURCE_NOTES = {
+    'studies/ai-time-savings/': (
+        'Ahmadreza Samadi compares 20 fictional schedules that each cut work from 1,720 to 1,200 minutes. Under daily rounding, every reduction from 1 to 20 billed half hours is possible.',
+        'A fixed salary can stay the same even if you free up hours. This calculation assumes a single rate with no minimum bill or included hours.',
+        'Only the 26-minute figure comes from the experiment. The prices and schedules are fictional. No company savings were measured.',
+    ),
     'studies/ai-repeat-purchase/': (
         'Ahmadreza Samadi compared two ranking rules and two logistic regression models on UCI Online Retail. At 50 places per period the model with spend found 184 hits in 200 places. The model without spend found 185.',
         'This historical test measures who bought again at one UK retailer. It cannot tell you who bought because of a message. Nobody was contacted and no revenue gain was measured.',
@@ -181,6 +187,7 @@ SOURCE_NOTES = {
     ),
 }
 STUDY_FILES = {
+    'studies/ai-time-savings/': ('schedules.csv', 'Samadi-AI-Invoices-1.0.zip', 'samadi-ai-time-savings-en.ris'),
     'studies/ai-repeat-purchase/': ('summary.csv', 'Samadi-Repeat-Purchase-1.0.zip', 'samadi-ai-repeat-purchase-en.ris'),
     'studies/ai-multilingual-search-evaluation/': ('same-total.csv', 'Samadi-Search-Judgments-1.0.zip', 'samadi-ai-multilingual-search-evaluation-en.ris', '/assets/resources/Samadi-Score-Changes-1.0.zip'),
     'studies/ai-vendor-scorecard/': ('two-checks.csv', 'review-method.zip', 'samadi-ai-vendor-scorecard-en.ris', '/assets/resources/Samadi-Score-Changes-1.0.zip'),

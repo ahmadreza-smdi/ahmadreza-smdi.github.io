@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/ai-property-id-search/"
 language: "fa"
 title: "چرا تغییر ارقام رتبهٔ ملک را عوض می‌کند؟ | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/ai-property-id-search/#page", "dateModified": "2026-12-29T00:41:23+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/ai-property-id-search/#page", "dateModified": "2026-12-29T01:04:09+03:30"}]
 ---
 
 آزمون هوش مصنوعی در کسب‌وکار · جست‌وجوی ملک
@@ -77,6 +77,8 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-property-id-search/#page"
 بسته را از حالت فشرده خارج کنید. فایل Samadi-Search-Work.html را باز کنید و «فارسی» و سپس «درخواست‌های فارسی» را انتخاب کنید. تعداد نتایج یا بودجهٔ بررسی را تغییر دهید.
 
 تیم شما تا کجای فهرست را می‌تواند بررسی کند؟ [ببینید چرا در آزمون خرده‌فروشی با بررسی ۵۰ مورد به‌جای ۱۰۰ مورد، مدل برتر تغییر می‌کند.](https://a-samadi.com/fa/studies/ai-repeat-purchase/#next)
+
+آیا با بررسی‌های کمتر، مبلغ فاکتور هم کم می‌شود؟ [دو تیم را مقایسه کنید که هر کدام روزی ۲۶ دقیقه وقت آزاد می‌کنند.](https://a-samadi.com/fa/studies/ai-time-savings/)
 
 ## بازبین به آگهی درست دسترسی دارد؟
 
