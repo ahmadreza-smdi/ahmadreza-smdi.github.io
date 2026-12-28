@@ -142,6 +142,14 @@
             "before": "In a simulation with 3,080 requests, one classifier beat the 90% accuracy target on the cases it handled. It handed off 818 others. A team with room for 817 reviews would fall one short. With one extra slot, the same predictions meet both requirements. ",
             "label": "Try both handoff limits",
             "after": " in the offline calculator. I chose these example limits after the test. For a real trial, set yours first."
+          },
+          "trial_checks": {
+            "heading": "Why check the cases where two AI suppliers agree?",
+            "agreement": "In my fictional trial, both suppliers got 9 of 12 decisions right. Checking all four disagreements would still miss a mistake. Both confirmed a full load after 24 scans. Pallet 23 appeared twice and 24 never appeared. ",
+            "check": "Try the two-file review",
+            "conclusion": " on the same twelve cases.",
+            "capacity": "Before a trial I ask how many cases the team can review. I used one UK retailer’s historical data to predict who would buy again. Across four lists of 100, adding spending history to the model helped it find six more repeat purchases. When I cut each list to 50, it found one fewer than the model without spending history. ",
+            "compare": "See which half of the list made the difference"
           }
         },
         "fa": {

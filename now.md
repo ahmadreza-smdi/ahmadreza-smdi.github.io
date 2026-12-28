@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/now.html"
 language: "en"
 title: "How I test AI for business decisions | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/now.html#page", "dateModified": "2026-12-28T20:35:33+03:30"}]
+dates: [{"entity": "https://a-samadi.com/now.html#page", "dateModified": "2026-12-29T01:44:13+03:30"}]
 ---
 
 Ahmadreza Samadi
@@ -12,7 +12,7 @@ Ahmadreza Samadi
 
 I build AI products around real business problems.
 
-Updated 28 December 2026
+Updated 29 December 2026
 
 ## AI real estate intelligence
 
@@ -39,6 +39,12 @@ What did the demo leave out? [Watch the bakery demo](https://a-samadi.com/watch/
 ### How many support requests will the AI leave for people?
 
 In a simulation with 3,080 requests, one classifier beat the 90% accuracy target on the cases it handled. It handed off 818 others. A team with room for 817 reviews would fall one short. With one extra slot, the same predictions meet both requirements. [Try both handoff limits](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/support-target-v1.0.0) in the offline calculator. I chose these example limits after the test. For a real trial, set yours first.
+
+### Why check the cases where two AI suppliers agree?
+
+In my fictional trial, both suppliers got 9 of 12 decisions right. Checking all four disagreements would still miss a mistake. Both confirmed a full load after 24 scans. Pallet 23 appeared twice and 24 never appeared. [Try the two-file review](https://a-samadi.com/studies/ai-vendor-scorecard/#try) on the same twelve cases.
+
+Before a trial I ask how many cases the team can review. I used one UK retailer’s historical data to predict who would buy again. Across four lists of 100, adding spending history to the model helped it find six more repeat purchases. When I cut each list to 50, it found one fewer than the model without spending history. [See which half of the list made the difference](https://a-samadi.com/studies/ai-repeat-purchase/#next).
 
 - [AI and business systems](https://a-samadi.com/topics/business-systems-dubai.html)
 
