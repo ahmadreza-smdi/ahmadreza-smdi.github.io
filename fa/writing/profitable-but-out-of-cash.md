@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/writing/profitable-but-out-of-cash.html"
 language: "fa"
 title: "چرا یک کسب‌وکار سودآور پول نقد کم می‌آورد؟ | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/writing/profitable-but-out-of-cash.html#article", "datePublished": "2026-10-08", "dateModified": "2026-10-10T11:02:05+03:30"}, {"entity": "https://a-samadi.com/fa/writing/profitable-but-out-of-cash.html", "dateModified": "2026-11-09T18:45:24+03:30"}, {"entity": "https://a-samadi.com/fa/writing/profitable-but-out-of-cash.html#video", "uploadDate": "2026-10-08T09:44:46+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/writing/profitable-but-out-of-cash.html#article", "datePublished": "2026-10-08", "dateModified": "2026-12-29T01:18:21+03:30"}, {"entity": "https://a-samadi.com/fa/writing/profitable-but-out-of-cash.html", "dateModified": "2026-12-29T01:18:21+03:30"}, {"entity": "https://a-samadi.com/fa/writing/profitable-but-out-of-cash.html#video", "uploadDate": "2026-10-08T09:44:46+03:30"}]
 ---
 
 توضیح ساده · کسب‌وکار و سرمایه‌گذاری
@@ -16,7 +16,7 @@ dates: [{"entity": "https://a-samadi.com/fa/writing/profitable-but-out-of-cash.h
 
 [نسخهٔ انگلیسی](https://a-samadi.com/writing/profitable-but-out-of-cash.html)
 
-به‌روزرسانی ۱۰ اکتبر ۲۰۲۶
+به‌روزرسانی ۲۹ دسامبر ۲۰۲۶
 
 ## در یک نگاه
 
@@ -45,6 +45,22 @@ dates: [{"entity": "https://a-samadi.com/fa/writing/profitable-but-out-of-cash.h
 ## پیش‌پرداخت زمان را تغییر می‌دهد، نه سود را
 
 در شرایط جایگزین فیلم، مشتری ۴٬۰۰۰ دلار پیش از تحویل و ۶٬۰۰۰ دلار باقی‌مانده را روز شصتم می‌پردازد. موجودی اولیه با پیش‌پرداخت به ۸٬۰۰۰ دلار می‌رسد. پس از پرداخت ۷٬۰۰۰ دلار به تأمین‌کننده، ۱٬۰۰۰ دلار می‌ماند. کل فروش همچنان ۱۰٬۰۰۰ دلار و سود ساده‌شده ۳٬۰۰۰ دلار است. پیش‌پرداخت بخشی از فروش است، نه درآمد اضافه. این فقط نمونه یک توافق ممکن است؛ نه تضمین پذیرش مشتری یا کافی بودن ذخیره برای همه هزینه‌ها.
+
+## آیا دستیار هوش مصنوعی می‌تواند بگوید ظهر پول کافی دارید؟
+
+فرض کنید در مثال فرضی بالا، روز پانزدهم با ۴٬۰۰۰ دلار شروع می‌شود. باید ظهر ۷٬۰۰۰ دلار به تأمین‌کننده بدهید. مشتری به‌جای پیش‌پرداخت قبل از تحویل، همان روز ۴٬۰۰۰ دلار واریز می‌کند. وام یا تراکنش دیگری در کار نیست. می‌توانید به‌موقع پرداخت کنید؟
+
+تاریخ به‌تنهایی کافی نیست. اگر پول ساعت ۹ صبح در دسترس باشد، پس از پرداخت ۱٬۰۰۰ دلار می‌ماند. اگر ساعت ۳ بعدازظهر برسد، ظهر ۳٬۰۰۰ دلار کم دارید. از دستیار بپرسید چه مدرکی برای پاسخ قطعی لازم دارد.
+
+حالا فرض کنید ۳٬۵۰۰ دلار ساعت ۳ بعدازظهر می‌رسد و ۵۰۰ دلار دیگر یکجا، در ساعتی نامعلوم. در هر دو حالت کسری دارید. کسری یا ۲٬۵۰۰ دلار است یا ۳٬۰۰۰ دلار. دستیاری که فقط ۳٬۰۰۰ دلار را اعلام کند، کمبود پول را درست تشخیص داده اما یک مبلغ ممکن را جا انداخته است.
+
+در پنج مورد از ده مثال فرضی احمدرضا صمدی، ترتیب رویدادها روشن نیست. این ترتیب در سه مورد امکان پرداخت و در چهار مورد مبلغ کسری را تغییر می‌دهد. اگر تا ساعت ۹ صبح ۳٬۰۰۰ دلار از پول مشتری رسیده باشد، زمان رسیدن ۱٬۰۰۰ دلار آخر بر هیچ‌یک از دو پاسخ اثری ندارد.
+
+فقط برگهٔ پرسش‌ها را به دستیار بدهید. تصمیم و فهرست مبلغ‌های ممکن را جداگانه امتیاز دهید. در این تمرین هیچ مدل هوش مصنوعی آزموده نشده است.
+
+[پرسش‌ها و برگه‌های امتیاز آفلاین · ZIP](https://a-samadi.com/assets/writing/cash-timing/Samadi-Noon-Payment.zip) · [پاسخ هر ده مورد · CSV](https://a-samadi.com/assets/writing/cash-timing/Noon-results.csv)
+
+پرسش دیگری دربارهٔ جریان نقدی · [آیا صرفه‌جویی روزانهٔ ۲۶ دقیقه با هوش مصنوعی مبلغ صورت‌حساب را کم می‌کند؟](https://a-samadi.com/fa/studies/ai-time-savings/)
 
 ## سه سؤال برای بنیان‌گذار یا سرمایه‌گذار
 

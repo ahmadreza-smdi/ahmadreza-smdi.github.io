@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/writing/profitable-but-out-of-cash.html"
 language: "en"
 title: "How can a profitable business run out of cash?"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/writing/profitable-but-out-of-cash.html#article", "datePublished": "2026-10-08", "dateModified": "2026-12-15T11:42:09+03:30"}, {"entity": "https://a-samadi.com/writing/profitable-but-out-of-cash.html", "dateModified": "2026-12-15T11:42:09+03:30"}, {"entity": "https://a-samadi.com/writing/profitable-but-out-of-cash.html#video", "uploadDate": "2026-10-08T09:44:46+03:30"}]
+dates: [{"entity": "https://a-samadi.com/writing/profitable-but-out-of-cash.html#article", "datePublished": "2026-10-08", "dateModified": "2026-12-29T01:18:21+03:30"}, {"entity": "https://a-samadi.com/writing/profitable-but-out-of-cash.html", "dateModified": "2026-12-29T01:18:21+03:30"}, {"entity": "https://a-samadi.com/writing/profitable-but-out-of-cash.html#video", "uploadDate": "2026-10-08T09:44:46+03:30"}]
 ---
 
 Explainer · Business and investing
@@ -54,7 +54,7 @@ Agreed payment date; not assumed late
 
 By [Ahmadreza Samadi](https://a-samadi.com/about.html) · 8 October 2026
 
-Updated 15 December 2026
+Updated 29 December 2026
 
 ## Watch the film
 
@@ -79,6 +79,22 @@ Intuit's 2026 reports say 39% of surveyed US owners experienced payroll or bill 
 ## A deposit changes timing, not profit
 
 In the film's alternative terms, the customer pays a $4,000 deposit before delivery and the remaining $6,000 on Day 60. Opening cash plus the deposit gives $8,000 available. Paying the supplier $7,000 leaves $1,000. The total sale remains $10,000 and simplified profit remains $3,000. The deposit is part of the sale, not extra revenue. This illustrates one possible agreement, not a promise that a customer will accept it or that the buffer covers every business expense.
+
+## Can an AI assistant tell if you can pay at noon?
+
+Try this change to the fictional order. The business opens Day 15 with $4,000. The supplier needs $7,000 at noon. Instead of paying a deposit before delivery, the customer transfers $4,000 on Day 15. There is no borrowing or other activity. Can you pay on time?
+
+The date alone leaves two answers. If the money is available at 9 am, you can pay and have $1,000 left. If it arrives at 3 pm, you are $3,000 short at noon. Ask the assistant what evidence would settle the question.
+
+Now suppose $3,500 arrives at 3 pm. The other $500 arrives in one payment at an unknown time. You are short either way. The gap is exactly $2,500 or $3,000. A confident answer of $3,000 gets the decision right but misses a possible amount.
+
+In Ahmadreza Samadi’s ten fictional cases, the order is unclear in five. It changes the payment decision in three and the possible shortfall in four. If $3,000 is already available by 9 am, the timing of the final $1,000 affects neither answer.
+
+Give the assistant just the question sheet. Score the decision and the list of possible amounts separately. No AI system was tested.
+
+[Question sheets and offline scorecards · ZIP](https://a-samadi.com/assets/writing/cash-timing/Samadi-Noon-Payment.zip) · [All ten answers · CSV](https://a-samadi.com/assets/writing/cash-timing/Noon-results.csv)
+
+Another cash-flow question · [If AI saves 26 minutes a day, will the bill fall?](https://a-samadi.com/studies/ai-time-savings/)
 
 ## Three questions for a founder or investor
 

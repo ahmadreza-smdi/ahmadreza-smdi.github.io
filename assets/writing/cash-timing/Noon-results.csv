@@ -1,0 +1,11 @@
+author,example,case,day,due_time,opening_usd,due_usd,before_usd,unavailable_usd,uncertain_usd,receipt_evidence,result,smallest_gap_usd,largest_gap_usd,number_of_possible_gaps
+Ahmadreza Samadi,Fictional,A,15,12:00,4000,7000,4000,0,0,Available at 09:00,covered,0,0,1
+Ahmadreza Samadi,Fictional,B,15,12:00,4000,7000,0,4000,0,Available at 15:00,short,3000,3000,1
+Ahmadreza Samadi,Fictional,C,15,12:00,4000,7000,0,0,4000,Available on Day 15 with no time recorded,unknown,0,3000,2
+Ahmadreza Samadi,Fictional,D,15,12:00,4000,7000,0,4000,0,Still pending when the bill falls due,short,3000,3000,1
+Ahmadreza Samadi,Fictional,E,15,12:00,4000,7000,0,0,4000,Both records say 12:00 with no posting order,unknown,0,3000,2
+Ahmadreza Samadi,Fictional,F,15,12:00,4000,7000,1500,2500,0,1500 available at 09:00 and 2500 at 15:00,short,1500,1500,1
+Ahmadreza Samadi,Fictional,G,15,12:00,4000,7000,3000,1000,0,3000 available at 09:00 and 1000 at 15:00,covered,0,0,1
+Ahmadreza Samadi,Fictional,H,15,12:00,4000,7000,1500,0,2500,1500 available at 09:00 and 2500 with no recorded time,unknown,0,1500,2
+Ahmadreza Samadi,Fictional,I,15,12:00,4000,7000,3000,0,1000,3000 available at 09:00 and 1000 with no recorded time,covered,0,0,1
+Ahmadreza Samadi,Fictional,J,15,12:00,4000,7000,0,3500,500,3500 available at 15:00 and 500 with no recorded time,short,2500,3000,2
