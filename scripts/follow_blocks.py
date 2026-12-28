@@ -11,13 +11,22 @@ END = '<!-- follow-subscribe:end -->'
 LABELS = {'en': ('Follow', 'Follow Ahmadreza Samadi', 'Get the weekly brief'),
           'fa': ('دنبال کردن', 'دنبال کردن احمدرضا صمدی', 'دریافت خلاصهٔ هفتگی'),
           'ar': ('المتابعة', 'متابعة أحمدرضا صمدي', 'احصل على الموجز الأسبوعي')}
+RESEARCH_FEED = {
+    'en': 'Research feed (Atom)',
+    'fa': 'خوراک پژوهش‌ها (Atom)',
+    'ar': 'خلاصة الأبحاث (Atom)',
+}
+
+
 class Page(HTMLParser):
     def __init__(self):
-        super().__init__(); self.lang=None; self.canonical=None; self.scripts=[]; self.on=False; self.data=''
+        super().__init__(); self.lang=None; self.canonical=None; self.atom=[]; self.scripts=[]; self.on=False; self.data=''
     def handle_starttag(self, tag, attrs):
         a=dict(attrs)
         if tag=='html': self.lang=a.get('lang')
         if tag=='link' and a.get('rel')=='canonical': self.canonical=a.get('href')
+        if tag == 'link' and a.get('rel') == 'alternate' and a.get('type') == 'application/atom+xml':
+            self.atom.append(a.get('href'))
         if tag=='script' and a.get('type')=='application/ld+json': self.on=True; self.data=''
     def handle_data(self, data):
         if self.on: self.data+=data
@@ -25,19 +34,26 @@ class Page(HTMLParser):
         if tag=='script' and self.on:
             self.scripts.append(json.loads(self.data)); self.on=False
 
-def render(language, config):
+def render(language, config, research=False):
     title, label, brief = LABELS[language]
     links=[(name, config[name]) for name in ('LinkedIn','YouTube','Instagram') if config.get(name)]
     if config.get('newsletter'):
         links.insert(0, (brief, config['newsletter']))
     anchors=add_identity_rel(' · '.join(f'<a href="{html.escape(url, quote=True)}"><bdi>{html.escape(name)}</bdi></a>' for name,url in links))
+    if research:
+        prefix = '' if language == 'en' else language + '/'
+        url = 'https://a-samadi.com/' + prefix + 'studies/business-ai/feed.xml'
+        anchors += f' · <a href="{url}" type="application/atom+xml"><bdi>{RESEARCH_FEED[language]}</bdi></a>'
     return f'{START}\n<aside class="details follow-subscribe" aria-labelledby="follow-subscribe-title">\n<h2 id="follow-subscribe-title">{title}</h2>\n<nav aria-label="{label}">{anchors}</nav>\n</aside>\n{END}\n'
 
 def transform(source, config):
     page=Page(); page.feed(source)
     if page.lang not in LABELS: raise ValueError('Unsupported page language')
     if source.count(START)!=source.count(END) or source.count(START)>1: raise ValueError('Malformed markers')
-    block=render(page.lang, config)
+    prefix = '' if page.lang == 'en' else page.lang + '/'
+    studies = 'https://a-samadi.com/' + prefix + 'studies/'
+    research = (page.canonical or '').startswith(studies + 'ai-') and page.atom == [studies + 'business-ai/feed.xml']
+    block = render(page.lang, config, research=research)
     if START in source:
         return re.sub(re.escape(START)+r'.*?'+re.escape(END)+r'\n?', lambda m:block, source, flags=re.S)
     if 'id="follow-subscribe-title"' in source: raise ValueError('Existing heading ID collision')
