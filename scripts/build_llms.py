@@ -356,11 +356,59 @@ def recent_companions(pages, limit=12):
     return {url for _, url in candidates[:limit]}
 
 
-def source_details(url, text):
+# Reviewed local resources shown only in the full catalogue. The shorter map keeps its existing scope.
+FULL_RESOURCES = {
+    'studies/business-ai/': (
+        'feed.xml',
+    ),
+    'studies/ai-document-conflicts/': (
+        'brief.pdf',
+        'document-tests.zip',
+        'earlier.md',
+        'protocol.md',
+        'results.json',
+        'rubric.md',
+        'rules.md',
+    ),
+    'tools/ai-document-test/': (
+        '/studies/ai-document-conflicts/blank-check.zip',
+        '/studies/ai-document-conflicts/individual-packs.zip',
+        '/studies/ai-document-conflicts/ten-packs.pdf',
+        '/studies/ai-document-conflicts/ten-packs.txt',
+    ),
+    'tools/review-ai-answers/': (
+        '/studies/ai-document-conflicts/rebuild.zip',
+    ),
+    'studies/business-ai-adoption/': (
+        'CITATION.cff',
+        'analysis-plan.md',
+        'country-waves.csv',
+        'data-notes.md',
+        'dictionary.csv',
+        'findings.md',
+        'flags.csv',
+        'groups.csv',
+        'literature.md',
+    ),
+    'studies/ai-summary-missing-clauses/': (
+        '/studies/ai-document-conflicts/rebuild.zip',
+    ),
+    'studies/ai-adoption-gap/': (
+        '/studies/business-ai-adoption/reproduce.zip',
+    ),
+}
+
+
+def source_details(url, text, *, full=False):
     """Include only material that can also be found on the linked page."""
     path = url.removeprefix(BASE)
     notes = SOURCE_NOTES.get(path, ())
     files = STUDY_FILES.get(path, ())
+    if full:
+        files += FULL_RESOURCES.get(path, ())
+        resolved = [urljoin(url, name) for name in files]
+        if len(set(resolved)) != len(resolved):
+            raise ValueError('A resource was listed twice for ' + url)
     if not notes and not files:
         return ''
     doc = Document(text)
@@ -421,6 +469,26 @@ def companion_film(text, by_media):
     return next(iter(related), None)
 
 
+VENDOR_GUIDE = 'https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/'
+VENDOR_FILES = {
+    'studies/ai-real-estate-eu/index.html': ('S83', 'D75'),
+    'studies/ai-construction-eu/index.html': ('K37', 'V46'),
+    'studies/ai-transport-storage-eu/index.html': ('C28', 'A82'),
+}
+
+
+def passage_link(match, path):
+    # Local pages already appear in the catalogue. Keep the specific external
+    # files that allow a reader to check the fictional trial in this passage.
+    if path in VENDOR_FILES:
+        ids = VENDOR_FILES[path]
+        targets = {VENDOR_GUIDE + 'en/' + code + '.txt' for code in ids}
+        targets.add(VENDOR_GUIDE + 'README.md')
+        if any(match.group(0) == '[' + match.group(1) + '](' + url + ')' for url in targets):
+            return match.group(0)
+    return match.group(1)
+
+
 def catalogue(pages, curated):
     groups = {name: [] for name in GROUPS}
     by_media = film_destinations(pages) if curated else {}
@@ -443,7 +511,7 @@ def catalogue(pages, curated):
             if curated and url.startswith(BASE + 'writing/'):
                 film = companion_film(text, by_media)
             item = entry(label, url, meta(text, 'description'), film)
-            groups[name].append(item + source_details(url, text))
+            groups[name].append(item + source_details(url, text, full=not curated))
     bio = Document(pages[BASE+'about.html'])
     identity = next(e.text() for e in bio.tags('p') if e.get('class') == 'lead')
     lines = ['# Ahmadreza Samadi', '', f'> {SUMMARY}', '', identity, '']
@@ -485,8 +553,8 @@ def catalogue(pages, curated):
                 continue
             # Keep the English catalogue English. Locale mirrors are linked above.
             excerpt = markdown(pages[public_url(path)], path, metadata=False)
-            # Inline links already have an entry in the catalogue. Preserve their visible wording.
-            excerpt = re.sub(r'\[([^\]]+)\]\((?:[^()]+|\([^()]*\))*\)', r'\1', excerpt)
+            # Preserve external case evidence alongside its claim.
+            excerpt = re.sub(r'\[([^\]]+)\]\((?:[^()]+|\([^()]*\))*\)', lambda m: passage_link(m, path), excerpt)
             lines += [excerpt.replace('\n- ', '\n• ').strip(), '']
     return '\n'.join(lines)
 

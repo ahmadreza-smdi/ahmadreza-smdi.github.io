@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/ai-real-estate-eu/"
 language: "ar"
 title: "الذكاء الاصطناعي وتسويق العقارات في أوروبا | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/ai-real-estate-eu/#page", "datePublished": "2026-12-26T15:19:55+03:30", "dateModified": "2026-12-26T15:19:55+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/ai-real-estate-eu/#page", "datePublished": "2026-12-26T15:19:55+03:30", "dateModified": "2026-12-28T22:05:55+03:30"}]
 ---
 
 شركات الاتحاد الأوروبي · ٢٠٢٦ · العقارات
@@ -58,6 +58,10 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-real-estate-eu/#page", "d
 بدّل الرقمين في تجربة جديدة. احسب عدد الصفات بلا دليل في كل إعلان وسجّل عدد المرات التي يعود فيها المراجع إلى مجلد الصور.
 
 [اختبر البحث برقم العقار](https://a-samadi.com/ar/studies/ai-property-id-search/)
+
+### أيّ سجل يسمح بذكر الإطلالة البحرية في الإعلان؟
+
+في ملفّين افتراضيين أعدّهما أحمدرضا صمدي، يشير التعليق على الصورة إلى الوحدة ٤٠٣ في الحالتين. وحده سجلّ الصور الموثّق يتغيّر. إذا نسب الصورة إلى الوحدة ٣٠٤ جاز ذكر الإطلالة في إعلانها. اطلب من المساعد الاستشهاد بالسجل قبل قبول الإجابة. [الملف S83](https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/ar/S83.txt) · [الملف D75](https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/ar/D75.txt) · [قارن تجربتَي ذكاء اصطناعي](https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/ar.md)
 
 ## المصادر والبيانات
 

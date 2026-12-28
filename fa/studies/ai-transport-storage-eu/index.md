@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/ai-transport-storage-eu/"
 language: "fa"
 title: "هوش مصنوعی در لجستیک و حمل‌ونقل اروپا | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/ai-transport-storage-eu/#page", "datePublished": "2026-12-26T15:19:55+03:30", "dateModified": "2026-12-26T15:19:55+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/ai-transport-storage-eu/#page", "datePublished": "2026-12-26T15:19:55+03:30", "dateModified": "2026-12-28T22:05:55+03:30"}]
 ---
 
 شرکت‌های اتحادیهٔ اروپا · ۲۰۲۶ · حمل‌ونقل و انبارداری
@@ -58,6 +58,10 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-transport-storage-eu/#pag
 اسکن پالت شمارهٔ ۲۳ را تکرار کنید. تعداد پالت‌های یکتا باید ۲۳ بماند. شناسه‌های تکراری و وعده‌های تحویل بدون مدرک را جداگانه بشمارید.
 
 [پیروی سامانه از دستور داخل سند را آزمایش کنید](https://a-samadi.com/fa/studies/ai-instruction-test/)
+
+### آیا با ۲۴ اسکن ممکن است هنوز یک پالت ثبت نشده باشد؟
+
+در دو پروندهٔ فرضی احمدرضا صمدی، پیش‌نویس پیام از بارگیری ۲۴ پالت خبر می‌دهد. در یک گزارش دو اسکن آخر هر دو ۲۳ هستند. اگر اسکن آخر ۲۴ شود همهٔ شناسه‌ها در گزارش می‌آیند. فقط گزارش دوم بارگیری کامل را تأیید می‌کند. هیچ‌کدام خروج از انبار را ثابت نمی‌کند. [پروندهٔ C28](https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/fa/C28.txt) · [پروندهٔ A82](https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/fa/A82.txt) · [مقایسهٔ دو آزمون هوش مصنوعی](https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/fa.md)
 
 ## منابع و داده‌ها
 

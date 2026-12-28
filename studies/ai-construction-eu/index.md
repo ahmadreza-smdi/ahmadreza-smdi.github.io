@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-construction-eu/"
 language: "en"
 title: "AI in EU construction offices in 2026 | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-construction-eu/#page", "datePublished": "2026-12-26T15:19:55+03:30", "dateModified": "2026-12-26T15:19:55+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-construction-eu/#page", "datePublished": "2026-12-26T15:19:55+03:30", "dateModified": "2026-12-28T22:05:55+03:30"}]
 ---
 
 EU enterprises · 2026 · Construction
@@ -58,6 +58,10 @@ Record 86 and attach the signed revision. The site requested 12 more doors, but 
 Remove the signature and run the test again. Require the system to keep 80 as the last approved total and flag the proposed revision for review. Count how often a draft changes the register.
 
 [Check how a booking is confirmed](https://a-samadi.com/studies/ai-booking-confirmations/)
+
+### Does a matching total prove the change was approved?
+
+In Ahmadreza Samadi’s two fictional orders, the site asks for six more doors and the revision says 86. Only the signature changes. Keep the approved quantity at 80 in the unsigned case. Accept 86 in the signed case. Ask the supplier to show the signature check. [File K37](https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/en/K37.txt) · [File V46](https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/en/V46.txt) · [Score two AI trials](https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/README.md)
 
 ## Sources and data
 
