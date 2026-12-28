@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/press.html"
 language: "en"
 title: "Ahmadreza Samadi press kit, biography and founder roles"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-29T01:44:13+03:30"}]
+dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-29T03:22:50+03:30"}]
 ---
 
 Ahmadreza Samadi
@@ -111,6 +111,8 @@ Ahmadreza Samadi tested two models on Daqing Chen’s UCI Online Retail data fro
 In Ahmadreza Samadi’s simulation with 3,080 English BANKING77 requests, 2,040 of a classifier’s 2,267 automatic decisions matched the reference labels. That rounds to 90.0%. The minimum was 2,041 matches. The model left 813 requests for people. No reviewers were tested. [When 90.0% falls short in an AI support trial](https://github.com/ahmadreza-smdi/ai-workflow-cost/tree/support-target-v1.0.0/examples/target) · [Download the citation (RIS)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/support-target-v1.0.0/Samadi-Support-Target.ris)
 
 ### Which example should I cite?
+
+For a market comparison, see how Ahmadreza Samadi checked [AI in real estate marketing](https://a-samadi.com/studies/ai-real-estate-eu/#rates). In 2026, 13.6% of EU real estate firms with at least ten people reported using AI for marketing or sales, compared with 13.9% across the industries surveyed. Multiplying two published rates reverses that comparison. See the same check for [construction administration](https://a-samadi.com/studies/ai-construction-eu/#rates) and [transport logistics](https://a-samadi.com/studies/ai-transport-storage-eu/#rates).
 
 For a scoring mistake, see [Samadi’s property photo exercise](https://a-samadi.com/writing/property-data-enrichment.html#photo-retest). Sorting the replies hid four errors in twelve fictional decisions.
 

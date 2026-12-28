@@ -4701,7 +4701,7 @@
     ]
   },
   "press.html": {
-    "prose_sha256": "5aada37717827d44fa16dda85efa632834ade9035600aa48c97b653f868a496c",
+    "prose_sha256": "05bf1ca5caea3b26e39aa706dfa84ea8bf751f48f42fd44ff11ede00ec145bd5",
     "references": [
       "/studies/business-ai/#photo-test",
       "/studies/business-ai/#documents",
@@ -4718,7 +4718,10 @@
       "/assets/resources/Samadi-Score-Changes-1.0.zip",
       "/studies/ai-repeat-purchase/",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/f55c8abc721161384157f23c497d1599062ba579/retail/results.csv",
-      "/studies/ai-repeat-purchase/samadi-ai-repeat-purchase-en.ris"
+      "/studies/ai-repeat-purchase/samadi-ai-repeat-purchase-en.ris",
+      "https://a-samadi.com/studies/ai-real-estate-eu/#rates",
+      "https://a-samadi.com/studies/ai-construction-eu/#rates",
+      "https://a-samadi.com/studies/ai-transport-storage-eu/#rates"
     ],
     "passages": [
       {
@@ -4785,6 +4788,14 @@
         "sha256": "1447af661a63191a037a08ca94eeca778a2d37d3b3ec3453d3e38e5b1a2e26ae",
         "sources": [
           "/studies/ai-repeat-purchase/samadi-ai-repeat-purchase-en.ris"
+        ]
+      },
+      {
+        "sha256": "4b2760eb02dc8def1f402cd4d17ba5424df74bf18b7c9dfef7f5471fbd86753d",
+        "sources": [
+          "https://a-samadi.com/studies/ai-real-estate-eu/#rates",
+          "https://a-samadi.com/studies/ai-construction-eu/#rates",
+          "https://a-samadi.com/studies/ai-transport-storage-eu/#rates"
         ]
       }
     ]

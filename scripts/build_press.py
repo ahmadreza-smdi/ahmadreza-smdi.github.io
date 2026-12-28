@@ -185,6 +185,13 @@ def brand_identity(data, lang):
             f'<a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/support-target-v1.0.0/Samadi-Support-Target.ris">{escape(trial["citation"])}</a></p>',
         ])
         parts.append(f'<h3>{escape(labels["example_heading"])}</h3>')
+        market = labels['market_rates']
+        parts.append(f'<p id="market-rates">{escape(market["before"])}'
+                     f'<a href="{BASE}/studies/ai-real-estate-eu/#rates">{escape(market["estate"])}</a>'
+                     f'{escape(market["finding"])}'
+                     f'<a href="{BASE}/studies/ai-construction-eu/#rates">{escape(market["construction"])}</a>'
+                     f'{escape(market["and"])}'
+                     f'<a href="{BASE}/studies/ai-transport-storage-eu/#rates">{escape(market["logistics"])}</a>.</p>')
         for example, target in (
             ('photos', 'writing/property-data-enrichment.html#photo-retest'),
             ('support', 'tools/ai-support-retest/'),
