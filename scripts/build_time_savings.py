@@ -1,0 +1,204 @@
+"""Rebuild three AI time savings pages and references from the verified billing examples."""
+import argparse
+import csv
+import hashlib
+from html import escape, unescape
+import json
+from pathlib import Path
+import re
+from build_sector_briefs import table
+
+ROOT = Path(__file__).resolve().parents[1]
+HOST = 'https://a-samadi.com/'
+LOCALES = {'en': '', 'fa': 'fa/', 'ar': 'ar/'}
+ORIGINAL = 'studies/ai-property-id-search/'
+SLUG = 'ai-time-savings'
+ROUTE = 'studies/' + SLUG + '/'
+REPORT = 'https://www.gov.uk/government/publications/microsoft-365-copilot-experiment-cross-government-findings-report/microsoft-365-copilot-experiment-cross-government-findings-report-html#time-savings'
+FRAMEWORK = 'https://www.gov.uk/government/publications/the-government-efficiency-framework/the-government-efficiency-framework--2#efficiency-categories'
+
+
+def require(ok, message):
+    if not ok:
+        raise ValueError(message)
+
+
+def counts(root, meta):
+    from io import StringIO
+    from zipfile import ZipFile
+
+    summary = root / ROUTE / 'schedules.csv'
+    archive = root / ROUTE / 'Samadi-AI-Invoices-1.0.zip'
+    for path in (summary, archive):
+        require(hashlib.sha256(path.read_bytes()).hexdigest() == meta['hashes'][path.name],
+                'Recheck the schedules, prices and calculator before revising the results')
+    with ZipFile(archive) as z:
+        require(z.read(summary.name) == summary.read_bytes(), 'Two different schedules')
+    rows = list(csv.DictReader(StringIO(summary.read_text(encoding='utf-8'))))
+    require(len(rows) == 20, 'One month per possible daily charge reduction')
+    for k, row in enumerate(rows, 1):
+        times = [int(row['first_day'])] + [86] * int(row['other_days_at_86']) + [87] * int(row['other_days_at_87'])
+        require(times == [66 + k] + [86] * (k - 1) + [87] * (20 - k), 'Recheck days')
+        after = [x - 26 for x in times]
+        blocks = lambda minute: (minute + 29) // 30
+        before_count = sum(map(blocks, times))
+        after_count = sum(map(blocks, after))
+        net = (before_count - after_count) * 1500 - 15000
+        pooled = (blocks(sum(times)) - blocks(sum(after))) * 1500 - 15000
+        expected = dict(mode='day', days=20, minutes_before=1720, minutes_after=1200,
+                        blocks_before=60, blocks_after=60 - k, blocks_removed=k,
+                        bill_before_cents=90000, bill_after_cents=after_count * 1500,
+                        monthly_cents=15000, net_cents=net, setup_cents=30000,
+                        first_month_cents=net - 30000,
+                        recovery_months=(30000 + net - 1) // net if net > 0 else '',
+                        pooled_net_cents=12000, pooled_months=3)
+        require((sum(times), sum(after), before_count, after_count, pooled)
+                == (1720, 1200, 60, 60 - k, 12000), 'Recheck invoice arithmetic')
+        require(all(row[key] == str(value) for key, value in expected.items()), 'Recheck exports')
+    return rows
+
+
+
+
+def render(root, meta, lang, rows):
+    here = HOST + LOCALES[lang]
+    url = here + ROUTE
+    d = meta['languages'][lang]
+    number = lambda n: str(n).translate(str.maketrans('0123456789', meta['digits'][lang]))
+    template = (root / LOCALES[lang] / ORIGINAL / 'index.html').read_text(encoding='utf8')
+    pre = template.split('<main id="main">', 1)[0]
+    end = template[template.index('<!-- follow-subscribe:start -->'):]
+    byline = template.split('<p class="by">', 1)[1].split('</p>', 1)[0]
+    old = re.search(r'<title>(.*?)</title>', pre)[1]
+    description = re.search(r'<meta name="description" content="([^"]+)">', pre)[1]
+    author = unescape(old.split(' | ')[-1])
+    title = d['title'] + ' | ' + author
+    require(len(title) <= 60 and 120 <= len(d['desc']) <= 160 and author in d['desc'],
+            'Review search preview for ' + lang)
+    graphs = re.findall(r'<script type="application/ld\+json">(.*?)</script>', pre, re.S)
+    graph = json.loads(graphs[0].replace(ORIGINAL, ROUTE))
+    page, dataset, trail = graph['@graph']
+    page.update(name=title, description=d['desc'], datePublished=meta['published'],
+                dateModified=meta['modified'])
+    trail['itemListElement'][-1].update(name=d['name'])
+    downloads = [dict({'@type': 'DataDownload'}, name=d[label],
+                      contentUrl=HOST + ROUTE + file, encodingFormat=mime)
+                 for label, file, mime in [('data', 'schedules.csv', 'text/csv'),
+                                            ('rebuild', 'Samadi-AI-Invoices-1.0.zip', 'application/zip')]]
+    dataset.update(name=d['title'], description=d['scope'], isBasedOn=[REPORT],
+                   distribution=downloads)
+    pre = pre.replace(graphs[0], json.dumps(graph, indent=2, ensure_ascii=False)).replace(ORIGINAL, ROUTE)
+    require(pre.count(old) == pre.count(description) == 3, 'Review the share previews')
+    pre = pre.replace(old, escape(title)).replace(description, escape(d['desc']))
+    pre = re.sub(r'<span aria-current="page">[^<]+</span>', '<span aria-current="page">' +
+                 escape(d['name']) + '</span>', pre)
+    profile = here + 'about.html'
+    if '<link rel="author"' not in pre:
+        mark = '<meta name="author" content="' + escape(author) + '">'
+        pre = pre.replace(mark, mark + '<link rel="author" href="' + profile +
+                          '" hreflang="' + lang + '" title="' + escape(author) + '">')
+    require(profile in byline and pre.count('<link rel="author"') == 1 and
+            '<link rel="author" href="' + profile + '"' in pre and ORIGINAL not in pre,
+            'Verify the author, template and canonical')
+    e = lambda key: escape(d[key], quote=False)
+    link = lambda address, label: '<a href="' + escape(address) + '">' + escape(d[label]) + '</a>'
+    anchors = ' '.join(link('#' + target, label) for target, label in
+                       [('results', 'cta'), ('next', 'try'), ('cite', 'cite')])
+
+    pair = [rows[-1], rows[0]]
+    def money(amount):
+        require(int(amount) % 100 == 0, 'Review whole dollar display')
+        return number(int(amount) // 100)
+    preview = table(d['caption'], d['labels'].split('~'), [
+        (d[name], money(r['bill_before_cents']),
+         money(int(r['bill_after_cents']) + int(r['monthly_cents'])))
+        for name, r in zip(('a', 'b'), pair)])
+    notes = d['items'].split('~')
+    fields = ['minutes_before', 'minutes_after', 'blocks_before', 'blocks_after',
+              'bill_after_cents', 'monthly_cents']
+    require(len(notes) == len(fields), 'Recheck invoice labels')
+    results = table(d['total'], d['columns'].split('~'), [
+        (label, *((money if key.endswith('_cents') else number)(r[key]) for r in pair))
+        for label, key in zip(notes, fields)])
+    recovery = table(d['strip'], d['keys'].split('~'), [
+        (number(r['blocks_removed']), money(r['net_cents']),
+         number(r['recovery_months']) if r['recovery_months'] else d['never'])
+        for r in (rows[9], rows[10], rows[-1])])
+    calculator = 'compare-ai-offers/' if lang == 'ar' else 'ai-agent-cost-calculator/'
+
+
+    filename = 'samadi-' + SLUG + '-' + lang + '.ris'
+    article = f"""<main id="main"><article>
+<div class="hero"><div class="wrap">
+<div><div class="eyebrow">{e('kicker')}</div>
+<h1>{e('head')}</h1>
+<p class="intro">{e('lead')}</p>
+<div class="actions">{anchors}</div>
+<p class="by">{byline}</p></div>
+<figure>{preview}
+<p>{e('hint')}</p></figure></div></div>
+<div class="wrap">
+<section class="block" id="results"><div><h2>{e('first')}</h2>
+<p>{e('body')}</p>
+<p>{e('schedule')}</p>
+</div><figure>{results}<p>{e('read')}</p></figure></section>
+<section class="narrow" id="recovery"><h2>{e('how')}</h2>
+<p>{e('explain')}</p>
+{recovery}
+<p>{e('loss')}</p>
+<h3>{e('pooled')}</h3>
+<p>{e('pool')}</p></section>
+<section class="narrow" id="next"><h2>{e('decision')}</h2>
+<p>{e('advice')}</p>
+<p>{e('limit')}</p>
+<p>{link(HOST+ROUTE+'Samadi-AI-Invoices-1.0.zip','rebuild')}</p>
+<p>{e('unzip')}</p></section>
+<section class="narrow" id="method"><h2>{e('method')}</h2>
+<p>{e('scope')} {link(HOST+ROUTE+'schedules.csv', 'data')}</p>
+<details><summary>{e('why')}</summary>
+<p>{e('proof')}</p>
+<p>{e('formula')}</p></details>
+<p>{e('basis')} {link(REPORT,'src')}</p>
+<p>{e('cash')} {link(FRAMEWORK,'terms')}.</p>
+
+
+<p>{e('warning')}</p>
+<h3 id="cite">{e('cite')}</h3>
+<p>{escape(author)} ({number(2026)}). {link(url,'title')} · <a href="{url+filename}" download="{filename}">RIS</a></p>
+<p class="by">{e('note')}</p></section>
+<section class="narrow" id="related"><h2>{e('more')}</h2>
+<p>{link(here+'tools/'+calculator,'cost')} · {link(here+'studies/business-ai/','hub')}</p></section>
+</div>
+"""
+    ris = ('TY  - ELEC\nAU  - Samadi, Ahmadreza\nTI  - ' + d['title'] + '\nPY  - 2026\nLA  - ' +
+           lang + '\nUR  - ' + url + '\nN1  - ' + d['warning'] + '\nER  -\n')
+    return pre + article + end, filename, ris
+
+
+def outputs(root):
+    meta = json.loads((root / 'locales/time-savings.json').read_text(encoding='utf-8'))
+    rows = counts(root, meta)
+    out = {}
+    for lang, prefix in LOCALES.items():
+        page, name, reference = render(root, meta, lang, rows)
+        out[prefix + ROUTE + 'index.html'] = page
+        out[prefix + ROUTE + name] = reference
+    return out
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    mode = parser.add_mutually_exclusive_group(required=True)
+    mode.add_argument('--check', action='store_true')
+    mode.add_argument('--write', action='store_true')
+    args = parser.parse_args()
+    pages = outputs(ROOT)
+    for path, content in pages.items():
+        dest = ROOT / path
+        require(dest.resolve() == dest, 'Unexpected symlink')
+        if args.write:
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            dest.write_bytes(content.encode('utf-8'))
+        elif not dest.is_file() or dest.read_bytes() != content.encode('utf-8'):
+            raise SystemExit('Stale time savings study file ' + path)
+    print(f'Checked {len(pages)} time savings study files.')
