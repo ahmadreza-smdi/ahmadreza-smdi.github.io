@@ -1,0 +1,214 @@
+<!doctype html><html lang="en" dir="ltr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'"><title>RFM and repeat purchase prediction | Ahmadreza Samadi</title>
+<meta name="author" content="Ahmadreza Samadi"><link rel="author" href="https://a-samadi.com/about.html" hreflang="en" title="Ahmadreza Samadi"><meta name="description" content="Ahmadreza Samadi compares RFM with a simple ranking rule on UCI Online Retail. See why a model that wins at 100 places loses at 50."><meta name="robots" content="index,follow,max-image-preview:large"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="canonical" href="https://a-samadi.com/studies/ai-repeat-purchase/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="RFM and repeat purchase prediction | Ahmadreza Samadi">
+<meta name="twitter:description" content="Ahmadreza Samadi compares RFM with a simple ranking rule on UCI Online Retail. See why a model that wins at 100 places loses at 50.">
+<meta name="twitter:image" content="https://a-samadi.com/assets/img/ahmadreza-samadi-og.jpg">
+<meta name="twitter:image:alt" content="Ahmadreza Samadi, Dubai-based technology entrepreneur"><meta property="og:title" content="RFM and repeat purchase prediction | Ahmadreza Samadi"><meta property="og:type" content="website"><meta property="og:site_name" content="Ahmadreza Samadi"><meta property="og:locale" content="en_US"><meta property="og:url" content="https://a-samadi.com/studies/ai-repeat-purchase/"><meta property="og:image" content="https://a-samadi.com/assets/img/ahmadreza-samadi-og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Ahmadreza Samadi, Dubai-based technology entrepreneur"><meta property="og:description" content="Ahmadreza Samadi compares RFM with a simple ranking rule on UCI Online Retail. See why a model that wins at 100 places loses at 50.">
+<link rel="stylesheet" href="/studies/business-ai-adoption/study.css">
+<link rel="alternate" hreflang="en" href="https://a-samadi.com/studies/ai-repeat-purchase/"><link rel="alternate" hreflang="fa" href="https://a-samadi.com/fa/studies/ai-repeat-purchase/"><link rel="alternate" hreflang="ar" href="https://a-samadi.com/ar/studies/ai-repeat-purchase/"><link rel="alternate" hreflang="x-default" href="https://a-samadi.com/studies/ai-repeat-purchase/">
+<meta property="og:locale:alternate" content="fa_IR"><meta property="og:locale:alternate" content="ar_AE">
+<link rel="stylesheet" href="/studies/ai-citation-stability/study.css">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://a-samadi.com/studies/ai-repeat-purchase/#page",
+      "url": "https://a-samadi.com/studies/ai-repeat-purchase/",
+      "name": "RFM and repeat purchase prediction | Ahmadreza Samadi",
+      "description": "Ahmadreza Samadi compares RFM with a simple ranking rule on UCI Online Retail. See why a model that wins at 100 places loses at 50.",
+      "inLanguage": "en",
+      "author": {
+        "@id": "https://a-samadi.com/#person"
+      },
+      "dateModified": "2026-12-29T00:41:23+03:30",
+      "isAccessibleForFree": true,
+      "breadcrumb": {
+        "@id": "https://a-samadi.com/studies/ai-repeat-purchase/#breadcrumbs"
+      },
+      "isPartOf": {
+        "@id": "https://a-samadi.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://a-samadi.com/studies/ai-repeat-purchase/#data"
+      },
+      "workTranslation": [
+        {
+          "@id": "https://a-samadi.com/fa/studies/ai-repeat-purchase/#page"
+        },
+        {
+          "@id": "https://a-samadi.com/ar/studies/ai-repeat-purchase/#page"
+        }
+      ],
+      "datePublished": "2026-12-29T00:41:23+03:30"
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://a-samadi.com/studies/ai-repeat-purchase/#data",
+      "name": "RFM and repeat purchase prediction",
+      "description": "Ahmadreza Samadi compared two ranking rules and two logistic regression models on UCI Online Retail. At 50 places per period the model with spend found 184 hits in 200 places. The model without spend found 185.",
+      "creator": {
+        "@id": "https://a-samadi.com/#person"
+      },
+      "isBasedOn": [
+        "https://doi.org/10.24432/C5BW33"
+      ],
+      "url": "https://a-samadi.com/studies/ai-repeat-purchase/",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "name": "Counts by list size (CSV)",
+          "contentUrl": "https://a-samadi.com/studies/ai-repeat-purchase/summary.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "Code, results and tests (ZIP)",
+          "contentUrl": "https://a-samadi.com/studies/ai-repeat-purchase/Samadi-Repeat-Purchase-1.0.zip",
+          "encodingFormat": "application/zip"
+        }
+      ],
+      "version": "1.0",
+      "isPartOf": {
+        "@id": "https://a-samadi.com/#website"
+      },
+      "inLanguage": [
+        "en",
+        "fa",
+        "ar"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://a-samadi.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Studies",
+          "item": "https://a-samadi.com/studies/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Repeat purchases",
+          "item": "https://a-samadi.com/studies/ai-repeat-purchase/"
+        }
+      ],
+      "@id": "https://a-samadi.com/studies/ai-repeat-purchase/#breadcrumbs"
+    }
+  ]
+}</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://a-samadi.com/#person",
+  "name": "Ahmadreza Samadi",
+  "url": "https://a-samadi.com/about.html",
+  "alternateName": [
+    "Ahmad Samadi"
+  ],
+  "sameAs": [
+    "https://dev.to/ahmadreza_smdi",
+    "https://github.com/ahmadreza-smdi",
+    "https://peerlist.io/ahmadrezasmdi",
+    "https://wellfound.com/u/ahmadreza-samadi",
+    "https://www.crunchbase.com/person/ahmadreza-samadi",
+    "https://www.instagram.com/ahmadreza.samadi/",
+    "https://www.linkedin.com/in/ahmadreza-samadi/",
+    "https://www.producthunt.com/@ahmadreza_samadi",
+    "https://www.threads.com/@ahmadreza.samadi",
+    "https://www.youtube.com/@ahmadreza-samadi"
+  ],
+  "jobTitle": [
+    "Co-Founder & CTO, Appraiva",
+    "Co-Founder & CEO, Royal Abraj Group"
+  ],
+  "worksFor": [
+    {
+      "@type": "OrganizationRole",
+      "roleName": "Co-Founder & CTO",
+      "worksFor": {
+        "@id": "https://a-samadi.com/#appraiva"
+      }
+    },
+    {
+      "@type": "OrganizationRole",
+      "roleName": "Co-Founder & CEO",
+      "startDate": "2022",
+      "worksFor": {
+        "@id": "https://a-samadi.com/#royal-abraj"
+      }
+    }
+  ],
+  "image": {
+    "@type": "ImageObject",
+    "@id": "https://a-samadi.com/#portrait",
+    "url": "https://a-samadi.com/assets/img/ahmadreza-samadi-hero.jpg",
+    "contentUrl": "https://a-samadi.com/assets/img/ahmadreza-samadi-hero.jpg",
+    "name": "Ahmadreza Samadi",
+    "caption": "Ahmadreza Samadi in a dark suit",
+    "width": 900,
+    "height": 1200
+  },
+  "disambiguatingDescription": "Dubai-based technology entrepreneur who builds AI products around real business problems as Co-Founder & CTO at Appraiva and leads Royal Abraj Group as Co-Founder & CEO."
+}</script>
+<link rel="alternate" type="text/markdown" href="/studies/ai-repeat-purchase/index.md">
+</head><body><a class="skip" href="#main">Skip to study</a><header><b><a href="https://a-samadi.com/about.html">Ahmadreza Samadi</a></b><nav aria-label="Breadcrumb"><a href="https://a-samadi.com/">Home</a> <a href="https://a-samadi.com/studies/">Studies</a> <span aria-current="page">Repeat purchases</span></nav></header>
+<main id="main"><article>
+<div class="hero"><div class="wrap">
+<div><div class="eyebrow">Business AI · Retail</div>
+<h1>Does spending history help predict a repeat purchase?</h1>
+<p class="intro">Suppose you can review 100 customers every four weeks. Across four such lists, a model using spending history picked 345 cases with another purchase. A simple sorting rule picked 343 or 344. Would that difference justify buying the model?</p>
+<div class="actions"><a href="#results">Compare list sizes</a> <a href="#next">Check the next 50</a> <a href="#cite">Cite this study</a></div>
+<p class="by"><a href="https://a-samadi.com/about.html">Ahmadreza Samadi</a> · AI-assisted analysis and writing</p></div>
+<figure><table data-markdown-table><caption>Four lists of 100 · same 400 places</caption><thead><tr><th scope="col">How the list was chosen</th><th scope="col">Hits</th></tr></thead><tbody><tr><th scope="row">Model without spend (RF)</th><td>339</td></tr>
+<tr><th scope="row">Model with spend (RFM)</th><td>345</td></tr>
+<tr><th scope="row">Purchase days, then recency</th><td>343.5</td></tr></tbody></table>
+<p>One hit means a listed ID made a qualifying purchase in the next 28 days. The same ID can qualify in several periods.</p></figure></div></div>
+<div class="wrap">
+<section class="block" id="results"><div><h2>Which comparison should the supplier show?</h2>
+<p>The supplier could show six more hits by comparing the two models. Ask for the rule you can run in a spreadsheet. Sort customers by the number of days they bought something, highest first. For equal counts, put the latest purchase first. Against that rule the model adds just one or two hits.</p>
+<details><summary>Why can the rule score 343 or 344?</summary><p>In October the rule already had 81 hits and one place left. Six IDs tied for that place and three bought again. A random choice adds half a hit on average. The other three lists had 86, 86 and 90. That gives 343.5 expected hits overall.</p></details>
+<p>R counts days since the last purchase. F counts distinct purchase days. M adds gross spend in pounds. The table shows the stronger of the two rules. The reader also shows what happens if you sort by the latest purchase alone.</p>
+</div><figure><table data-markdown-table><caption>Expected hits across four lists</caption><thead><tr><th scope="col">Places per list</th><th scope="col">Rule</th><th scope="col">RF</th><th scope="col">RFM</th></tr></thead><tbody><tr><th scope="row">50</th><td>185.67</td><td>185</td><td>184</td></tr>
+<tr><th scope="row">100</th><td>343.5</td><td>339</td><td>345</td></tr>
+<tr><th scope="row">200</th><td>603.1</td><td>619.4</td><td>636</td></tr></tbody></table><p>Fractional hits average over tied choices. Each row covers four periods. At 200 places per period the total is 800 places. Counts are rounded to two decimals.</p></figure></section>
+<section class="narrow" id="capacity"><h2>What if you can review only 50?</h2>
+<p>Ahmadreza Samadi compared two ranking rules and two logistic regression models on UCI Online Retail. At 50 places per period the model with spend found 184 hits in 200 places. The model without spend found 185. <a href="https://a-samadi.com/studies/ai-repeat-purchase/summary.csv">Counts by list size (CSV)</a></p>
+<h3 id="next">Where did the six extra hits come from?</h3>
+<p>Across the four lists, the model with spend lost one hit in the first 50 places. It gained seven in positions 51 to 100. A team stopping at 50 would miss the entire advantage.</p>
+<table data-markdown-table><caption>Each group of positions across four lists</caption><thead><tr><th scope="col">Positions</th><th scope="col">RF</th><th scope="col">RFM</th></tr></thead><tbody><tr><th scope="row"><bdi dir="ltr">1–50</bdi></th><td>185</td><td>184</td></tr>
+<tr><th scope="row"><bdi dir="ltr">51–100</bdi></th><td>154</td><td>161</td></tr>
+<tr><th scope="row"><bdi dir="ltr">101–200</bdi></th><td>280.4</td><td>291</td></tr></tbody></table>
+<p>This follow-up subtracts one cumulative count from the next. Keep an equal chance for tied cases and a consistent order within each tie. Each model fills the positions with its own ranking. The customers in the same positions may differ.</p>
+<h3>A question for your next trial</h3>
+<p>Before seeing scores, write down how many cases you can review. Ask the supplier to beat your current rule at exactly that capacity. Price the extra work of collecting and maintaining the spending field separately.</p>
+<p>This historical test measures who bought again at one UK retailer. It cannot tell you who bought because of a message. Nobody was contacted and no revenue gain was measured.</p></section>
+<section class="narrow" id="method"><h2>How the test worked</h2>
+<p>Each list used the preceding 84 days. Six periods trained both models. The four test periods began on 11 August, 8 September, 6 October and 3 November 2011. Across 8,263 eligible cases there were 3,120 distinct IDs. The models stayed fixed.</p>
+<p>Daqing Chen, Online Retail (2015), UCI Machine Learning Repository. We kept positive lines with an ID, excluded cancellations and grouped by ID and date. Later reversals were not subtracted. Only aggregates are shared. <a href="https://doi.org/10.24432/C5BW33">Source data</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<div class="actions"><a href="https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/repeat-purchase-v1.0.0/Samadi-Repeat-Purchase.html">Offline comparison (HTML)</a> <a href="https://a-samadi.com/studies/ai-repeat-purchase/Samadi-Repeat-Purchase-1.0.zip">Code, results and tests (ZIP)</a></div>
+<p><a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/repeat-purchase-v1.0.0/retail/README.md">Guide on GitHub</a> · <a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/repeat-purchase-v1.0.0/retail/METHOD.md">Reproduce the study</a></p>
+<p>Ahmadreza Samadi used data from one historical retailer with many wholesale customers. Repeat purchases are observed outcomes. The effect of contacting customers is unknown.</p>
+<h3 id="cite">Cite this study</h3>
+<p>Ahmadreza Samadi (2026). <a href="https://a-samadi.com/studies/ai-repeat-purchase/">RFM and repeat purchase prediction</a> · <a href="https://a-samadi.com/studies/ai-repeat-purchase/samadi-ai-repeat-purchase-en.ris" download="samadi-ai-repeat-purchase-en.ris">RIS</a></p>
+<p class="by">AI assisted with analysis, code and translation. No independent review.</p></section>
+<section class="narrow" id="related"><h2>Related decisions</h2>
+<p><a href="https://a-samadi.com/studies/ai-vendor-scorecard/">How do you compare two AI suppliers with the same score?</a> · <a href="https://a-samadi.com/studies/business-ai/">Business AI studies</a></p></section>
+</div>
+<!-- follow-subscribe:start -->
+<aside class="details follow-subscribe" aria-labelledby="follow-subscribe-title">
+<h2 id="follow-subscribe-title">Follow</h2>
+<nav aria-label="Follow Ahmadreza Samadi"><a href="https://www.linkedin.com/in/ahmadreza-samadi/" rel="me"><bdi>LinkedIn</bdi></a> · <a href="https://www.youtube.com/@ahmadreza-samadi" rel="me"><bdi>YouTube</bdi></a> · <a href="https://www.instagram.com/ahmadreza.samadi/" rel="me"><bdi>Instagram</bdi></a></nav>
+</aside>
+<!-- follow-subscribe:end -->
+</article></main>
+<footer><span>Ahmadreza Samadi</span><a href="#main">Back to top</a></footer></body></html>

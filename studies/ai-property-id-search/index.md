@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-property-id-search/"
 language: "en"
 title: "Can AI search miss the same property ID? | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-property-id-search/#page", "dateModified": "2026-12-28T23:23:05+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-property-id-search/#page", "dateModified": "2026-12-29T00:41:23+03:30"}]
 ---
 
 Business AI tests · Property search
@@ -75,6 +75,8 @@ Could you skip the difficult requests? Suppose you knew the new ranks and could 
 Ask a supplier to show both totals at the same limit. At ten results, the changed digits gave 155 matches in 8,146 checks. A direct ID lookup can avoid this work when the issuer and number are trustworthy.
 
 Extract the ZIP and open Samadi-Search-Work.html. Choose Arabic requests. The calculator lets you change the list size or the number of checks.
+
+How far down the list can your team look? [See why the better model changes when the team reviews 50 cases instead of 100 in a retail test.](https://a-samadi.com/studies/ai-repeat-purchase/#next)
 
 ## Can your reviewer find the right record?
 

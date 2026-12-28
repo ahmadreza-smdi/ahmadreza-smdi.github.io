@@ -49,6 +49,7 @@ CORE_PATHS = (
 # An ordered reading path through the work, with one primary entry per page.
 BUSINESS_PATHS = (
     'studies/business-ai/',
+    'studies/ai-repeat-purchase/',
     'studies/ai-multilingual-search-evaluation/',
     'studies/ai-vendor-scorecard/',
     'studies/ai-citation-stability/',
@@ -74,6 +75,11 @@ BUSINESS_PATHS = (
 # Keep findings, scope and caveats together. Check every sentence against visible
 # source copy. A missing qualification needs review, never silent removal.
 SOURCE_NOTES = {
+    'studies/ai-repeat-purchase/': (
+        'Ahmadreza Samadi compared two ranking rules and two logistic regression models on UCI Online Retail. At 50 places per period the model with spend found 184 hits in 200 places. The model without spend found 185.',
+        'This historical test measures who bought again at one UK retailer. It cannot tell you who bought because of a message. Nobody was contacted and no revenue gain was measured.',
+        'Ahmadreza Samadi used data from one historical retailer with many wholesale customers. Repeat purchases are observed outcomes. The effect of contacting customers is unknown.',
+    ),
     'studies/ai-multilingual-search-evaluation/': (
         'Ahmadreza Samadi compared 144 fictional questions at three results per question. With the answer key and simulated ratings for the old results, 18 pairs still need a label. Only six can affect the count. Trying yes and no for each gives 64 combinations.',
         'All 64 combinations improve the total. In 32, a previous success disappears. Counting possible choices cannot tell us how likely a reviewer is to make them.',
@@ -175,6 +181,7 @@ SOURCE_NOTES = {
     ),
 }
 STUDY_FILES = {
+    'studies/ai-repeat-purchase/': ('summary.csv', 'Samadi-Repeat-Purchase-1.0.zip', 'samadi-ai-repeat-purchase-en.ris'),
     'studies/ai-multilingual-search-evaluation/': ('same-total.csv', 'Samadi-Search-Judgments-1.0.zip', 'samadi-ai-multilingual-search-evaluation-en.ris', '/assets/resources/Samadi-Score-Changes-1.0.zip'),
     'studies/ai-vendor-scorecard/': ('two-checks.csv', 'review-method.zip', 'samadi-ai-vendor-scorecard-en.ris', '/assets/resources/Samadi-Score-Changes-1.0.zip'),
     'writing/property-data-enrichment.html': ('/assets/resources/samadi-photo-returns-v1.csv', '/assets/resources/Samadi-Photo-Returns-1.0.zip'),

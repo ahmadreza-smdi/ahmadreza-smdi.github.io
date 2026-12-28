@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-vendor-scorecard/"
 language: "en"
 title: "AI vendor scorecard for tied results | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-28T23:43:37+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-29T00:41:23+03:30"}]
 ---
 
 AI vendor scorecard · Fictional trial
@@ -107,5 +107,7 @@ Ahmadreza Samadi (2026). [AI vendor scorecard for tied results](https://a-samadi
 AI assisted with analysis, code, writing and translation. No independent reviewer has checked this exercise.
 
 ## Related decisions
+
+Compare a model with a rule your team can use today. [Does spending history help predict a repeat purchase?](https://a-samadi.com/studies/ai-repeat-purchase/)
 
 [Can six extra doors go on the order?](https://a-samadi.com/studies/ai-construction-eu/#compare-files) · [Business AI research and tools](https://a-samadi.com/studies/business-ai/)
