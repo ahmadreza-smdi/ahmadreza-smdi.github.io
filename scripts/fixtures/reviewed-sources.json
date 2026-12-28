@@ -5033,5 +5033,41 @@
         ]
       }
     ]
+  },
+  "writing/ai-agent-permissions-ability-authority.html": {
+    "prose_sha256": "46474f6dc84bdf1e648717fba1da173fa31eb6456078869f04b0a756cd11021f",
+    "references": [
+      "https://github.com/ahmadreza-smdi/ai-document-conflicts/tree/invoice-hold-v1.0.0/invoice",
+      "https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/download/invoice-hold-v1.0.0/Samadi-Invoice-Hold.html",
+      "https://a-samadi.com/writing/buying-ai-document-tools/"
+    ],
+    "passages": [
+      {
+        "sha256": "888d440a455b14bb20c71b0fe66dfe16874a0f235ff5d91cd45e14cd982e5559",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-document-conflicts/tree/invoice-hold-v1.0.0/invoice",
+          "https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/download/invoice-hold-v1.0.0/Samadi-Invoice-Hold.html",
+          "https://a-samadi.com/writing/buying-ai-document-tools/"
+        ]
+      }
+    ]
+  },
+  "ar/writing/ai-agent-permissions-ability-authority.html": {
+    "prose_sha256": "c77a4a039d7af16832cbd8c8591b7ca873074ba0fbe609b6c7f6a7aa1e5af0e0",
+    "references": [
+      "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/invoice-hold-v1.0.0/invoice/ar.md",
+      "https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/download/invoice-hold-v1.0.0/Samadi-Invoice-Hold.html",
+      "https://a-samadi.com/writing/buying-ai-document-tools/"
+    ],
+    "passages": [
+      {
+        "sha256": "04736d373b7687b830e330a70b7ba24c742dadcf413150919fdd3c0bd5d61263",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/invoice-hold-v1.0.0/invoice/ar.md",
+          "https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/download/invoice-hold-v1.0.0/Samadi-Invoice-Hold.html",
+          "https://a-samadi.com/writing/buying-ai-document-tools/"
+        ]
+      }
+    ]
   }
 }

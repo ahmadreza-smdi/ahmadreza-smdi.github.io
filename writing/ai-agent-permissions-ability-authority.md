@@ -3,14 +3,14 @@ canonical: "https://a-samadi.com/writing/ai-agent-permissions-ability-authority.
 language: "en"
 title: "AI agents: ability is not authority"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/writing/ai-agent-permissions-ability-authority.html#article", "datePublished": "2026-10-21T10:06:51+03:30", "dateModified": "2026-12-15T11:42:09+03:30"}, {"entity": "https://a-samadi.com/writing/ai-agent-permissions-ability-authority.html", "dateModified": "2026-12-15T11:42:09+03:30"}, {"entity": "https://a-samadi.com/assets/writing/ai-agent-permissions-ability-authority/film.mp4#video", "uploadDate": "2026-10-21T10:00:31+03:30"}]
+dates: [{"entity": "https://a-samadi.com/writing/ai-agent-permissions-ability-authority.html#article", "datePublished": "2026-10-21T10:06:51+03:30", "dateModified": "2026-12-28T21:12:37+03:30"}, {"entity": "https://a-samadi.com/writing/ai-agent-permissions-ability-authority.html", "dateModified": "2026-12-28T21:12:37+03:30"}, {"entity": "https://a-samadi.com/assets/writing/ai-agent-permissions-ability-authority/film.mp4#video", "uploadDate": "2026-10-21T10:00:31+03:30"}]
 ---
 
 # AI agents: ability is not authority
 
 A fictional invoice explains reading, drafting and approval boundaries in business AI.
 
-[Ahmadreza Samadi](https://a-samadi.com/about.html) · 2026-10-21 · Updated 15 December 2026
+[Ahmadreza Samadi](https://a-samadi.com/about.html) · 2026-10-21 · Updated 28 December 2026
 
 English film with synthetic narration and English captions. Mina, the workshop, helper and invoice are fictional. Original animation, not product-test footage.
 
@@ -31,6 +31,10 @@ In its 13 October 2026 partnership announcement, Workday says actions follow the
 List each resource the helper may read, each change it may make, and every action requiring separate authorization. For our fictional invoice: read the document, draft the response, route it to review, and keep payment authority separate. Test the boundary before using real records. This is a decision framework, not a guarantee of security.
 
 [Do two AI answers about agent permissions cite the same links?](https://a-samadi.com/studies/ai-citation-stability/)
+
+## Did the invoice wait for approval?
+
+In a separate exercise by Ahmadreza Samadi, all 20 fictional histories end with “Approved · $900”. In three, the system sent exactly one instruction after approval. In two of those three, it had already queued the instruction. This buyer required both steps to wait. Ask to see the first queue entry alongside the approval and the outgoing record. [Compare the 20 histories](https://github.com/ahmadreza-smdi/ai-document-conflicts/tree/invoice-hold-v1.0.0/invoice) · [Download the offline exercise](https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/download/invoice-hold-v1.0.0/Samadi-Invoice-Hold.html) · [Try the buyer’s checklist](https://a-samadi.com/writing/buying-ai-document-tools/)
 
 ## Sources
 
