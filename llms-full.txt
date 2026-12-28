@@ -4000,6 +4000,14 @@ Sector comparison
 | Marketing or sales · All firms | 13.6% | 13.9% |
 | Marketing or sales · AI users | 36.7% | 41.2% |
 
+## Can multiplying two AI percentages reverse the comparison?
+
+Yes. For real estate marketing or sales, multiplying 37.2% by 36.7% gives about 13.65%. Doing the same across industries gives 13.39%. That puts real estate ahead. Eurostat’s direct figures put it behind at 13.6% versus 13.9%. Use the direct figures in a market report.
+
+Across the industries surveyed in the EU, 27 countries have published figures for AI use overall and 18 for this particular use. These figures alone cannot tell us how much of the gap comes from country coverage. How Eurostat combines countries
+
+Allow 0.05 percentage points either way for rounding each figure. In five of the six comparisons, the possible values for the product still fall entirely below the range for the reported rate. Check all six calculations (CSV)
+
 Fictional supplier test
 
 ## Would you publish this listing?
@@ -4026,7 +4034,7 @@ Which agreements should you check when two AI suppliers tie?
 
 Eurostat’s 2026 survey covers firms with at least 10 employees or self-employed people in selected industries. Firms could choose several uses. The survey does not show how often a tool was used or whether it paid for itself.
 
-Open the two Eurostat tables for 2026. Filter for the activity and purpose below. Read each percentage directly. Multiplying two rounded survey figures can give a different answer.
+Select 2026 in both Eurostat tables. Choose the industry and purpose below. For the share of all firms using AI for that purpose, use the row marked PC_ENT in the purposes table.
 
 NACE Rev. 2.1 · M · MKTG_SLS
 
@@ -4079,6 +4087,14 @@ Sector comparison
 | Administration or management · All firms | 8.7% | 13.5% |
 | Administration or management · AI users | 36.6% | 40.0% |
 
+## Which rate belongs in a construction market estimate?
+
+Use 8.7% for AI in administration or management across construction firms. Multiplying the share using any AI (22.8%) by the share of AI users doing this work (36.6%) gives about 8.34%. Even allowing for rounding, the product stays below 8.38%. A rate that rounds to 8.7% must be at least 8.65%.
+
+Across the industries surveyed in the EU, 27 countries have published figures for AI use overall and 18 for this particular use. These figures alone cannot tell us how much of the gap comes from country coverage. How Eurostat combines countries
+
+Allow 0.05 percentage points either way for rounding each figure. In five of the six comparisons, the possible values for the product still fall entirely below the range for the reported rate. Check all six calculations (CSV)
+
 Fictional supplier test
 
 ## Which quantity belongs on the order?
@@ -4105,7 +4121,7 @@ Which agreements should you check when two AI suppliers tie?
 
 Eurostat’s 2026 survey covers firms with at least 10 employees or self-employed people in selected industries. Firms could choose several uses. The survey does not show how often a tool was used or whether it paid for itself.
 
-Open the two Eurostat tables for 2026. Filter for the activity and purpose below. Read each percentage directly. Multiplying two rounded survey figures can give a different answer.
+Select 2026 in both Eurostat tables. Choose the industry and purpose below. For the share of all firms using AI for that purpose, use the row marked PC_ENT in the purposes table.
 
 NACE Rev. 2.1 · F · ORG_BAM
 
@@ -4158,6 +4174,14 @@ Sector comparison
 | Logistics · All firms | 4.0% | 2.7% |
 | Logistics · AI users | 18.1% | 7.9% |
 
+## Does rounding explain the gap in AI use for logistics?
+
+No. In transport and storage, 21.6% of firms use AI and 18.1% of AI users apply it to logistics. Multiply those rates and you get about 3.91%. Even with rounding, the product stays below 3.93%. A figure that rounds to the published 4.0% must reach at least 3.95%.
+
+Across the industries surveyed in the EU, 27 countries have published figures for AI use overall and 18 for this particular use. These figures alone cannot tell us how much of the gap comes from country coverage. How Eurostat combines countries
+
+Allow 0.05 percentage points either way for rounding each figure. In five of the six comparisons, the possible values for the product still fall entirely below the range for the reported rate. Check all six calculations (CSV)
+
 Fictional supplier test
 
 ## Did all 24 pallets leave the depot?
@@ -4184,7 +4208,7 @@ Which agreements should you check when two AI suppliers tie?
 
 Eurostat’s 2026 survey covers firms with at least 10 employees or self-employed people in selected industries. Firms could choose several uses. The survey does not show how often a tool was used or whether it paid for itself.
 
-Open the two Eurostat tables for 2026. Filter for the activity and purpose below. Read each percentage directly. Multiplying two rounded survey figures can give a different answer.
+Select 2026 in both Eurostat tables. Choose the industry and purpose below. For the share of all firms using AI for that purpose, use the row marked PC_ENT in the purposes table.
 
 NACE Rev. 2.1 · H · LOG
 

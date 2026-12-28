@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-transport-storage-eu/"
 language: "en"
 title: "AI in EU transport and logistics in 2026 | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-transport-storage-eu/#page", "datePublished": "2026-12-26T15:19:55+03:30", "dateModified": "2026-12-28T22:25:52+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-transport-storage-eu/#page", "datePublished": "2026-12-26T15:19:55+03:30", "dateModified": "2026-12-29T03:06:43+03:30"}]
 ---
 
 EU enterprises · 2026 · Transport and storage
@@ -43,6 +43,14 @@ Sector comparison
 | Logistics · All firms | 4.0% | 2.7% |
 | Logistics · AI users | 18.1% | 7.9% |
 
+## Does rounding explain the gap in AI use for logistics?
+
+No. In transport and storage, 21.6% of firms use AI and 18.1% of AI users apply it to logistics. Multiply those rates and you get about 3.91%. Even with rounding, the product stays below 3.93%. A figure that rounds to the published 4.0% must reach at least 3.95%.
+
+Across the industries surveyed in the EU, 27 countries have published figures for AI use overall and 18 for this particular use. These figures alone cannot tell us how much of the gap comes from country coverage. [How Eurostat combines countries](https://ec.europa.eu/eurostat/cache/metadata/en/isoc_e_esms.htm)
+
+Allow 0.05 percentage points either way for rounding each figure. In five of the six comparisons, the possible values for the product still fall entirely below the range for the reported rate. [Check all six calculations (CSV)](https://a-samadi.com/studies/eu-ai-share-checks.csv)
+
 Fictional supplier test
 
 ## Did all 24 pallets leave the depot?
@@ -69,7 +77,7 @@ In Ahmadreza Samadi’s two fictional logs, the draft says 24 pallets were loade
 
 Eurostat’s 2026 survey covers firms with at least 10 employees or self-employed people in selected industries. Firms could choose several uses. The survey does not show how often a tool was used or whether it paid for itself.
 
-Open the two Eurostat tables for 2026. Filter for the activity and purpose below. Read each percentage directly. Multiplying two rounded survey figures can give a different answer.
+Select 2026 in both Eurostat tables. Choose the industry and purpose below. For the share of all firms using AI for that purpose, use the row marked PC_ENT in the purposes table.
 
 NACE Rev. 2.1 · H · LOG
 
