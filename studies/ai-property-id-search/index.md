@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-property-id-search/"
 language: "en"
 title: "Can AI search miss the same property ID? | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-property-id-search/#page", "dateModified": "2026-12-29T01:04:09+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-property-id-search/#page", "dateModified": "2026-12-29T02:04:44+03:30"}]
 ---
 
 Business AI tests · Property search
@@ -95,6 +95,8 @@ I would match a trusted ID before narrowing the list. With more than one issuer,
 [Check whether the photo belongs on the listing](https://a-samadi.com/studies/business-ai/#photo-test)
 
 Even when both suppliers find unit 304, they can both reject its verified photo. [Which two agreements would you check?](https://a-samadi.com/studies/ai-vendor-scorecard/)
+
+What if the owner reports the same photo error again? [Check when a second request changes the cheaper support offer.](https://a-samadi.com/studies/ai-cost-per-resolution/)
 
 ## How the search was tested
 

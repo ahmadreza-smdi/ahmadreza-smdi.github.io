@@ -4265,7 +4265,8 @@
       "https://a-samadi.com/ar/studies/ai-vendor-scorecard/",
       "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/",
       "https://a-samadi.com/ar/studies/ai-repeat-purchase/#next",
-      "https://a-samadi.com/ar/studies/ai-time-savings/"
+      "https://a-samadi.com/ar/studies/ai-time-savings/",
+      "https://a-samadi.com/ar/studies/ai-cost-per-resolution/"
     ],
     "passages": [
       {
@@ -4371,9 +4372,15 @@
         "sources": [
           "https://a-samadi.com/ar/studies/ai-time-savings/"
         ]
+      },
+      {
+        "sha256": "d408dd5c73e9b93ebf81ceadf3c2c3074f37b40d115d474575af859050d7a136",
+        "sources": [
+          "https://a-samadi.com/ar/studies/ai-cost-per-resolution/"
+        ]
       }
     ],
-    "prose_sha256": "00ec85dfe09851afbb382521a3399d8ae261676e39c753bc4b89cdda38910ff8"
+    "prose_sha256": "b7bd21396f3882070dec7d60363ef53c18729603afba4cbeda6d65d34b3c2628"
   },
   "fa/studies/ai-property-id-search/index.html": {
     "references": [
@@ -4395,7 +4402,8 @@
       "https://a-samadi.com/fa/studies/ai-vendor-scorecard/",
       "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/",
       "https://a-samadi.com/fa/studies/ai-repeat-purchase/#next",
-      "https://a-samadi.com/fa/studies/ai-time-savings/"
+      "https://a-samadi.com/fa/studies/ai-time-savings/",
+      "https://a-samadi.com/fa/studies/ai-cost-per-resolution/"
     ],
     "passages": [
       {
@@ -4501,9 +4509,15 @@
         "sources": [
           "https://a-samadi.com/fa/studies/ai-time-savings/"
         ]
+      },
+      {
+        "sha256": "bc364b6e1ae2e264ee2e321f95b915a551703d1d2d2b0904080b5e2075851db2",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-cost-per-resolution/"
+        ]
       }
     ],
-    "prose_sha256": "52a2a884c73674d63dc5ca4a1c3a968e18f30320a1116a55e8a3700e2961e590"
+    "prose_sha256": "d0eccefa0ac0a974d71af1e11ce1dcc60922d12308f1255da03f3ec6d429beae"
   },
   "studies/ai-property-id-search/index.html": {
     "references": [
@@ -4525,7 +4539,8 @@
       "https://a-samadi.com/studies/ai-vendor-scorecard/",
       "https://a-samadi.com/studies/ai-multilingual-search-evaluation/",
       "https://a-samadi.com/studies/ai-repeat-purchase/#next",
-      "https://a-samadi.com/studies/ai-time-savings/"
+      "https://a-samadi.com/studies/ai-time-savings/",
+      "https://a-samadi.com/studies/ai-cost-per-resolution/"
     ],
     "passages": [
       {
@@ -4631,9 +4646,15 @@
         "sources": [
           "https://a-samadi.com/studies/ai-time-savings/"
         ]
+      },
+      {
+        "sha256": "3f6a6cdb8a8946a207c052dcb7ac8c6a91bd2a0d44abfecfa43c645a011d339a",
+        "sources": [
+          "https://a-samadi.com/studies/ai-cost-per-resolution/"
+        ]
       }
     ],
-    "prose_sha256": "286655f12b4a363dd2fc957898cfdac82c7648636e043c8ae18a6261d3d92841"
+    "prose_sha256": "d1073689a6ad3de00ce35b3e144692b76c30368b27aa69d8a56a576ac8afe704"
   },
   "now.html": {
     "prose_sha256": "20e4897ece18cf086bc963a78cf7edc00d0934da9ad2cf8b5cd699c40ce80e7d",
@@ -6200,6 +6221,186 @@
         "sources": [
           "https://a-samadi.com/studies/ai-time-savings/",
           "https://a-samadi.com/studies/ai-time-savings/samadi-ai-time-savings-en.ris"
+        ]
+      },
+      {
+        "sha256": "7b6c367f54fe22a911c8f4bc374782f7c2babc643108751dc7869f2f3c7f05b3",
+        "sources": [
+          "https://a-samadi.com/tools/ai-agent-cost-calculator/",
+          "https://a-samadi.com/studies/business-ai/"
+        ]
+      }
+    ]
+  },
+  "ar/studies/ai-cost-per-resolution/index.html": {
+    "prose_sha256": "490b76b98cdb9ea1582efbe3fe6998e7a69d2a79358861961ed907c03ff55167",
+    "references": [
+      "https://a-samadi.com/ar/about.html",
+      "https://a-samadi.com/studies/ai-cost-per-resolution/Samadi-Ticket-Cost-1.0.zip",
+      "https://a-samadi.com/studies/ai-cost-per-resolution/tickets.csv",
+      "https://support.zendesk.com/hc/en-us/articles/8263915942938-About-the-ticket-lifecycle-and-ticket-statuses",
+      "https://blog.worksi.ai/ai-support-cost-per-resolved-ticket",
+      "https://a-samadi.com/ar/studies/ai-cost-per-resolution/",
+      "https://a-samadi.com/ar/studies/ai-cost-per-resolution/samadi-ai-cost-per-resolution-ar.ris",
+      "https://a-samadi.com/ar/tools/compare-ai-offers/",
+      "https://a-samadi.com/ar/studies/business-ai/"
+    ],
+    "passages": [
+      {
+        "sha256": "a48442d75cc73011e9d61c4d6b5099b9ca77f7e44f69f22babfef4a89de1ca4e",
+        "sources": [
+          "https://a-samadi.com/ar/about.html"
+        ]
+      },
+      {
+        "sha256": "8fe16bc45d0356ed5ff15ec5be40f3a8723c423c9343b7e8a23001c31f006614",
+        "sources": [
+          "https://a-samadi.com/studies/ai-cost-per-resolution/Samadi-Ticket-Cost-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "8a334fc84d1a352ec74ca1a0a1eaac219cc6354bb2174f6acf8374662847d5b7",
+        "sources": [
+          "https://a-samadi.com/studies/ai-cost-per-resolution/tickets.csv"
+        ]
+      },
+      {
+        "sha256": "26ec5d846dacdccfd9de33bc905d26b8b57246d9ec531c2ffd9757a2f791195f",
+        "sources": [
+          "https://support.zendesk.com/hc/en-us/articles/8263915942938-About-the-ticket-lifecycle-and-ticket-statuses"
+        ]
+      },
+      {
+        "sha256": "b93a57001458947d36b87ade1090ae080dbc6103d5fb019b64bd45eeda5f61bf",
+        "sources": [
+          "https://blog.worksi.ai/ai-support-cost-per-resolved-ticket"
+        ]
+      },
+      {
+        "sha256": "f05f1dde7fe5ad9dec761bcbec7679a57af112fe7503ae4f1a73c1dda4160d99",
+        "sources": [
+          "https://a-samadi.com/ar/studies/ai-cost-per-resolution/",
+          "https://a-samadi.com/ar/studies/ai-cost-per-resolution/samadi-ai-cost-per-resolution-ar.ris"
+        ]
+      },
+      {
+        "sha256": "bb015cf60e44c4e55e337cfa0621823b35214afc23f5ac9e55b587108943f945",
+        "sources": [
+          "https://a-samadi.com/ar/tools/compare-ai-offers/",
+          "https://a-samadi.com/ar/studies/business-ai/"
+        ]
+      }
+    ]
+  },
+  "fa/studies/ai-cost-per-resolution/index.html": {
+    "prose_sha256": "35d1861bd9dcd46da792af3769de6691c988587a18a51b535e59dd041a52f99f",
+    "references": [
+      "https://a-samadi.com/fa/about.html",
+      "https://a-samadi.com/studies/ai-cost-per-resolution/Samadi-Ticket-Cost-1.0.zip",
+      "https://a-samadi.com/studies/ai-cost-per-resolution/tickets.csv",
+      "https://support.zendesk.com/hc/en-us/articles/8263915942938-About-the-ticket-lifecycle-and-ticket-statuses",
+      "https://blog.worksi.ai/ai-support-cost-per-resolved-ticket",
+      "https://a-samadi.com/fa/studies/ai-cost-per-resolution/",
+      "https://a-samadi.com/fa/studies/ai-cost-per-resolution/samadi-ai-cost-per-resolution-fa.ris",
+      "https://a-samadi.com/fa/tools/ai-agent-cost-calculator/",
+      "https://a-samadi.com/fa/studies/business-ai/"
+    ],
+    "passages": [
+      {
+        "sha256": "5ece94c8c5ca08eee580f726995766d7b86973add718b3b597dca1a3e9c61ccb",
+        "sources": [
+          "https://a-samadi.com/fa/about.html"
+        ]
+      },
+      {
+        "sha256": "3054aec42c568ec3640925beb1b4901041bae2a72ecb255fd8603b01ffbda141",
+        "sources": [
+          "https://a-samadi.com/studies/ai-cost-per-resolution/Samadi-Ticket-Cost-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "79a3b3f98c7053e110c8a5e2377867d15c46f38774ad54d2cbf5034183818864",
+        "sources": [
+          "https://a-samadi.com/studies/ai-cost-per-resolution/tickets.csv"
+        ]
+      },
+      {
+        "sha256": "a58dc383f26b1e3244bcab98fb14ebcb30c5022d5d4112533232f347e1710bec",
+        "sources": [
+          "https://support.zendesk.com/hc/en-us/articles/8263915942938-About-the-ticket-lifecycle-and-ticket-statuses"
+        ]
+      },
+      {
+        "sha256": "1047cb2a310e4d2c3ee00d58e438f7f344dec62bea6c9c8620a7ec5c4907c107",
+        "sources": [
+          "https://blog.worksi.ai/ai-support-cost-per-resolved-ticket"
+        ]
+      },
+      {
+        "sha256": "6e4f9457e0642e6afbc13541249be962375311ee005a7b06dbd42dd7b3ba7311",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-cost-per-resolution/",
+          "https://a-samadi.com/fa/studies/ai-cost-per-resolution/samadi-ai-cost-per-resolution-fa.ris"
+        ]
+      },
+      {
+        "sha256": "a23a2d3ee049b28029f855a6342cf284874109c3ee9e6a941a2434d7e992bfe2",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-agent-cost-calculator/",
+          "https://a-samadi.com/fa/studies/business-ai/"
+        ]
+      }
+    ]
+  },
+  "studies/ai-cost-per-resolution/index.html": {
+    "prose_sha256": "b19076c24e38583e94573858eb6b3bac70276a8d0ca547b84868ea39f28d1d3c",
+    "references": [
+      "https://a-samadi.com/about.html",
+      "https://a-samadi.com/studies/ai-cost-per-resolution/Samadi-Ticket-Cost-1.0.zip",
+      "https://a-samadi.com/studies/ai-cost-per-resolution/tickets.csv",
+      "https://support.zendesk.com/hc/en-us/articles/8263915942938-About-the-ticket-lifecycle-and-ticket-statuses",
+      "https://blog.worksi.ai/ai-support-cost-per-resolved-ticket",
+      "https://a-samadi.com/studies/ai-cost-per-resolution/",
+      "https://a-samadi.com/studies/ai-cost-per-resolution/samadi-ai-cost-per-resolution-en.ris",
+      "https://a-samadi.com/tools/ai-agent-cost-calculator/",
+      "https://a-samadi.com/studies/business-ai/"
+    ],
+    "passages": [
+      {
+        "sha256": "ee2f151724376d5a87aa1466fcc33f10f368d36e1bec5634299b2123eec891b1",
+        "sources": [
+          "https://a-samadi.com/about.html"
+        ]
+      },
+      {
+        "sha256": "f43806e27d8a000ae205edebcedc8c53b32abbae4c5216e99c4c5945014e1ae2",
+        "sources": [
+          "https://a-samadi.com/studies/ai-cost-per-resolution/Samadi-Ticket-Cost-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "bfc1907c7dfeca482d092a54c6cd9f0897d51f1c83759bb9590c2b73edb34990",
+        "sources": [
+          "https://a-samadi.com/studies/ai-cost-per-resolution/tickets.csv"
+        ]
+      },
+      {
+        "sha256": "9c3804e90a5dba2b0da8349aa5f7bf2b6bae6eb84d29c110924d5290c062e4d1",
+        "sources": [
+          "https://support.zendesk.com/hc/en-us/articles/8263915942938-About-the-ticket-lifecycle-and-ticket-statuses"
+        ]
+      },
+      {
+        "sha256": "91e8ae139581f0c2fa58050c2507104ad7ab6d854a81c4dcaf3f7d266afef260",
+        "sources": [
+          "https://blog.worksi.ai/ai-support-cost-per-resolved-ticket"
+        ]
+      },
+      {
+        "sha256": "f37f230f4b7cedef3c1a2fc2527fff6902c0fa773c1dce26ba0f8cb5d4053851",
+        "sources": [
+          "https://a-samadi.com/studies/ai-cost-per-resolution/",
+          "https://a-samadi.com/studies/ai-cost-per-resolution/samadi-ai-cost-per-resolution-en.ris"
         ]
       },
       {
