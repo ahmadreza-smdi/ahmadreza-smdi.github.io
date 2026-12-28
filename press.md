@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/press.html"
 language: "en"
 title: "Ahmadreza Samadi press kit, biography and founder roles"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-28T23:43:37+03:30"}]
+dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-29T01:44:13+03:30"}]
 ---
 
 Ahmadreza Samadi
@@ -99,6 +99,12 @@ In Ahmadreza Samadi’s search test, four questions gained a useful answer and o
 [Compare the tied suppliers](https://a-samadi.com/studies/ai-vendor-scorecard/#score-changes) · [Check the search results](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#score-changes)
 
 [Offline calculator and references (ZIP)](https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip) Open the HTML file in your language. For citations, choose “additions” for these two studies or “all” for the full selection of 15 English, 15 Persian or 10 Arabic references. Translations cover the same work.
+
+### Did spending history improve every list?
+
+Ahmadreza Samadi tested two models on Daqing Chen’s UCI Online Retail data from one UK retailer. Each model picked 100 customer IDs on each of four dates in 2011. Of the 400 places on the spending model’s lists, 345 went to customers who bought again within 28 days. The model without spending history had 339 such hits. In October the model with spending history trailed 82 to 84. A customer could appear on several lists. The test cannot show whether contacting customers would change sales. [Read the repeat purchase study](https://a-samadi.com/studies/ai-repeat-purchase/) · [Check all four dates on GitHub](https://github.com/ahmadreza-smdi/ai-decision-check/blob/f55c8abc721161384157f23c497d1599062ba579/retail/results.csv).
+
+[Download the study citation (RIS)](https://a-samadi.com/studies/ai-repeat-purchase/samadi-ai-repeat-purchase-en.ris)
 
 ### Does a reported 90.0% pass a strict 90% target?
 

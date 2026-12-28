@@ -219,6 +219,16 @@ def render(data, page, language):
                 f'<a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/support-target-v1.0.0">{escape(trial["label"])}</a>'
                 f'{escape(trial["after"])}</p>',
             ])
+        if section["id"] == "focus" and "trial_checks" in copy:
+            checks = copy["trial_checks"]
+            parts.extend([
+                f'<h3 id="trial-checks">{escape(checks["heading"])}</h3>',
+                f'<p>{escape(checks["agreement"])}'
+                f'<a href="/studies/ai-vendor-scorecard/#try">{escape(checks["check"])}</a>'
+                f'{escape(checks["conclusion"])}</p>',
+                f'<p>{escape(checks["capacity"])}'
+                f'<a href="/studies/ai-repeat-purchase/#next">{escape(checks["compare"])}</a>.</p>',
+            ])
         if len(section["links"]) == 1:
             parts.append('<p>' + link(section["links"][0], language) + '</p>')
         else:

@@ -873,6 +873,13 @@
           "search": "Check the search results",
           "zip": "Offline calculator and references (ZIP)",
           "note": "Open the HTML file in your language. For citations, choose “additions” for these two studies or “all” for the full selection of 15 English, 15 Persian or 10 Arabic references. Translations cover the same work."
+        },
+        "repeat_purchases": {
+          "heading": "Did spending history improve every list?",
+          "copy": "Ahmadreza Samadi tested two models on Daqing Chen’s UCI Online Retail data from one UK retailer. Each model picked 100 customer IDs on each of four dates in 2011. Of the 400 places on the spending model’s lists, 345 went to customers who bought again within 28 days. The model without spending history had 339 such hits. In October the model with spending history trailed 82 to 84. A customer could appear on several lists. The test cannot show whether contacting customers would change sales.",
+          "study": "Read the repeat purchase study",
+          "dates": "Check all four dates on GitHub",
+          "cite": "Download the study citation (RIS)"
         }
       },
       "fa": {

@@ -4636,12 +4636,14 @@
     "prose_sha256": "286655f12b4a363dd2fc957898cfdac82c7648636e043c8ae18a6261d3d92841"
   },
   "now.html": {
-    "prose_sha256": "f9f545c1289400623067403dd22a2de1ded5a3d39998d67d5ce1e66dd0399327",
+    "prose_sha256": "20e4897ece18cf086bc963a78cf7edc00d0934da9ad2cf8b5cd699c40ce80e7d",
     "references": [
       "https://a-samadi.com/watch/business-ai-evaluation-cases.html",
       "https://a-samadi.com/tools/ai-support-retest/",
       "https://a-samadi.com/writing/property-data-enrichment.html#photo-retest",
-      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/support-target-v1.0.0"
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/support-target-v1.0.0",
+      "/studies/ai-vendor-scorecard/#try",
+      "/studies/ai-repeat-purchase/#next"
     ],
     "passages": [
       {
@@ -4662,11 +4664,23 @@
         "sources": [
           "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/support-target-v1.0.0"
         ]
+      },
+      {
+        "sha256": "0b52be18183d2e6728acd69a9e83fcd31f3e2e73721231901ab714716944d153",
+        "sources": [
+          "/studies/ai-vendor-scorecard/#try"
+        ]
+      },
+      {
+        "sha256": "e69cd59b29d33452f9f36f178db898d2e5388b7a96db0bee59cb215f4673a5a7",
+        "sources": [
+          "/studies/ai-repeat-purchase/#next"
+        ]
       }
     ]
   },
   "press.html": {
-    "prose_sha256": "3f5b194bd8c2b0d84636364de589568d78e42bb9892b928483aa721fc1ef330e",
+    "prose_sha256": "5aada37717827d44fa16dda85efa632834ade9035600aa48c97b653f868a496c",
     "references": [
       "/studies/business-ai/#photo-test",
       "/studies/business-ai/#documents",
@@ -4680,7 +4694,10 @@
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/support-target-v1.0.0/Samadi-Support-Target.ris",
       "/studies/ai-vendor-scorecard/#score-changes",
       "/studies/ai-multilingual-search-evaluation/#score-changes",
-      "/assets/resources/Samadi-Score-Changes-1.0.zip"
+      "/assets/resources/Samadi-Score-Changes-1.0.zip",
+      "/studies/ai-repeat-purchase/",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/f55c8abc721161384157f23c497d1599062ba579/retail/results.csv",
+      "/studies/ai-repeat-purchase/samadi-ai-repeat-purchase-en.ris"
     ],
     "passages": [
       {
@@ -4734,6 +4751,19 @@
         "sha256": "0e9cca9ca1600dbc17a0709fd2735456f2132f65f8fe94f2ff63d109545d83fd",
         "sources": [
           "/assets/resources/Samadi-Score-Changes-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "84cfb3d10b73f4b99887273440c44b414b4dbf150ebebae101f639a9e1f747fb",
+        "sources": [
+          "/studies/ai-repeat-purchase/",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/f55c8abc721161384157f23c497d1599062ba579/retail/results.csv"
+        ]
+      },
+      {
+        "sha256": "1447af661a63191a037a08ca94eeca778a2d37d3b3ec3453d3e38e5b1a2e26ae",
+        "sources": [
+          "/studies/ai-repeat-purchase/samadi-ai-repeat-purchase-en.ris"
         ]
       }
     ]

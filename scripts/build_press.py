@@ -169,6 +169,14 @@ def brand_identity(data, lang):
             f'<p><a href="/assets/resources/Samadi-Score-Changes-1.0.zip" download>{escape(example["zip"])}</a> '
             f'{escape(example["note"])}</p>',
         ])
+        retail = labels['repeat_purchases']
+        parts.extend([
+            f'<h3 id="repeat-purchases">{escape(retail["heading"])}</h3>',
+            f'<p>{escape(retail["copy"])} '
+            f'<a href="/studies/ai-repeat-purchase/">{escape(retail["study"])}</a> · '
+            f'<a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/f55c8abc721161384157f23c497d1599062ba579/retail/results.csv">{escape(retail["dates"])}</a>.</p>',
+            f'<p><a href="/studies/ai-repeat-purchase/samadi-ai-repeat-purchase-en.ris" download>{escape(retail["cite"])}</a></p>',
+        ])
         trial = labels['support_trial']
         parts.extend([
             f'<h3 id="routing-accuracy">{escape(trial["heading"])}</h3>',
