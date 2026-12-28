@@ -27,7 +27,8 @@
       "guide": "Business AI buyer’s guide",
       "other": "Compare other sectors",
       "licence": "Source tables updated 15 December 2026. Ahmadreza Samadi selected and compared the figures. Eurostat does not endorse this interpretation. AI assisted with analysis, code, writing and translation. No independent review.",
-      "hub": "Which businesses actually use AI for a specific task? Compare the share of all firms with the share of AI users in three EU sectors. Each example includes a supplier test."
+      "hub": "Which businesses actually use AI for a specific task? Compare the share of all firms with the share of AI users in three EU sectors. Each example includes a supplier test.",
+      "preview": "In 2026, {all} of EU {sector} firms with 10+ people reported AI use for {task}. Among AI users, the rate was {users}."
     },
     "fa": {
       "scope": "شرکت‌های اتحادیهٔ اروپا · ۲۰۲۶",
@@ -55,7 +56,8 @@
       "guide": "راهنمای خرید هوش مصنوعی برای کسب‌وکار",
       "other": "بخش‌های دیگر را مقایسه کنید",
       "licence": "جدول‌های منبع در ۱۵ دسامبر ۲۰۲۶ به‌روز شدند. احمدرضا صمدی ارقام را انتخاب و مقایسه کرده است. این تفسیر تأییدیهٔ یورواستات را ندارد. در تحلیل، برنامه‌نویسی، نگارش و ترجمه از هوش مصنوعی کمک گرفته شده است. بازبینی مستقل انجام نشده است.",
-      "hub": "چند درصد از شرکت‌ها برای کاری مشخص از هوش مصنوعی استفاده می‌کنند؟ سهم کل شرکت‌ها و سهم کاربران هوش مصنوعی را در سه بخش اتحادیهٔ اروپا مقایسه کنید. برای هر بخش یک آزمون ارزیابی فروشنده آمده است."
+      "hub": "چند درصد از شرکت‌ها برای کاری مشخص از هوش مصنوعی استفاده می‌کنند؟ سهم کل شرکت‌ها و سهم کاربران هوش مصنوعی را در سه بخش اتحادیهٔ اروپا مقایسه کنید. برای هر بخش یک آزمون ارزیابی فروشنده آمده است.",
+      "preview": "در ۲۰۲۶، {all} شرکت‌های {sector} اتحادیهٔ اروپا با حداقل ۱۰ شاغل از هوش مصنوعی در {task} استفاده کردند. سهم میان کاربرانش {users} بود."
     },
     "ar": {
       "scope": "شركات الاتحاد الأوروبي · ٢٠٢٦",
@@ -83,7 +85,8 @@
       "guide": "دليل شراء الذكاء الاصطناعي للشركات",
       "other": "قارن بالقطاعات الأخرى",
       "licence": "حُدّثت جداول المصدر في ١٥ ديسمبر ٢٠٢٦. اختار أحمدرضا صمدي الأرقام وقارن بينها. لا يمثّل التفسير رأي يوروستات. استُخدم الذكاء الاصطناعي للمساعدة في التحليل والبرمجة والكتابة والترجمة. لم تُجرَ مراجعة مستقلة.",
-      "hub": "ما نسبة الشركات التي تستخدم الذكاء الاصطناعي لمهمّة محدّدة؟ قارن بين جميع الشركات ومستخدمي الذكاء الاصطناعي في ثلاثة قطاعات أوروبية. لكلّ قطاع اختبار للمورّد."
+      "hub": "ما نسبة الشركات التي تستخدم الذكاء الاصطناعي لمهمّة محدّدة؟ قارن بين جميع الشركات ومستخدمي الذكاء الاصطناعي في ثلاثة قطاعات أوروبية. لكلّ قطاع اختبار للمورّد.",
+      "preview": "في ٢٠٢٦ استخدمت {all} من شركات {sector} بالاتحاد الأوروبي ذات ١٠ عاملين فأكثر الذكاء الاصطناعي {task}. وبلغت النسبة بين مستخدميه {users}."
     }
   },
   "sectors": {
@@ -105,7 +108,6 @@
           "purpose": "Marketing or sales",
           "question": "How many real estate firms use AI for marketing or sales?",
           "lead": "In 2026, {all} of EU real estate firms with at least 10 people reported using AI for marketing or sales. Among real estate firms already using AI, the share was {users}.",
-          "desc": "Do {users} of EU property firms use AI for sales or marketing? Ahmadreza Samadi checks the 2026 Eurostat figures and tests a fictional listing.",
           "insight": "Real estate was {up} percentage points above the EU benchmark for any AI use. For marketing or sales across all firms it was {gap} points below. A high adoption rate alone tells you little about how often agents use AI to advertise a property.",
           "test": "Would you publish this listing?",
           "setup": "A broker gives the assistant a verified floor plan for unit 304. It shows a balcony. The folder also contains a sea-view photo labelled 403. The assistant drafts “Balcony with a sea view” for 304.",
@@ -119,7 +121,6 @@
           "purpose": "بازاریابی یا فروش",
           "question": "چند درصد از شرکت‌های املاک از هوش مصنوعی برای بازاریابی یا فروش استفاده می‌کنند؟",
           "lead": "در سال ۲۰۲۶، {all} از شرکت‌های املاک اتحادیهٔ اروپا با دست‌کم ۱۰ شاغل گفتند برای بازاریابی یا فروش از هوش مصنوعی استفاده می‌کنند. در میان شرکت‌های املاک کاربر هوش مصنوعی این سهم {users} بود.",
-          "desc": "آیا {users} از شرکت‌های املاک اروپا از هوش مصنوعی برای فروش یا بازاریابی استفاده می‌کنند؟ احمدرضا صمدی آمار یورواستات را با یک آگهی فرضی توضیح می‌دهد.",
           "insight": "سهم استفاده از هوش مصنوعی در بخش املاک {up} واحد درصد بالاتر از میانگین بخش‌های بررسی‌شده بود. برای بازاریابی یا فروش در میان کل شرکت‌ها، این نسبت {gap} واحد درصد پایین‌تر بود. از آمار کلی نمی‌توان فهمید مشاوران چند وقت یک‌بار برای آگهی ملک از هوش مصنوعی کمک می‌گیرند.",
           "test": "آیا این آگهی را منتشر می‌کنید؟",
           "setup": "مشاور نقشهٔ تأییدشدهٔ واحد ۳۰۴ را به دستیار می‌دهد. نقشه بالکن دارد. در همان پوشه عکسی از منظرهٔ دریا با برچسب ۴۰۳ هست. دستیار برای واحد ۳۰۴ می‌نویسد «بالکن رو به دریا».",
@@ -133,16 +134,45 @@
           "purpose": "التسويق أو المبيعات",
           "question": "ما نسبة شركات العقارات التي تستخدم الذكاء الاصطناعي في التسويق أو المبيعات؟",
           "lead": "في عام ٢٠٢٦، أفادت {all} من شركات العقارات في الاتحاد الأوروبي التي يعمل فيها عشرة أشخاص فأكثر بأنها تستخدم الذكاء الاصطناعي للتسويق أو المبيعات. وبلغت النسبة {users} بين شركات العقارات التي تستخدم الذكاء الاصطناعي.",
-          "desc": "هل تستخدم {users} من شركات العقارات الأوروبية الذكاء الاصطناعي في البيع أو التسويق؟ يراجع أحمدرضا صمدي أرقام يوروستات مع مثال لإعلان افتراضي.",
           "insight": "تجاوزت نسبة استخدام أي تقنية ذكاء اصطناعي في العقارات المعدّل الأوروبي بمقدار {up} نقطة مئوية. وفي التسويق أو المبيعات بين جميع الشركات، انخفضت عنه بمقدار {gap} نقطة. ولا تكشف نسبة التبنّي العامة كم مرة يستخدم الوكلاء هذه التقنيات لإعلان عقار.",
           "test": "هل تنشر هذا الإعلان؟",
           "setup": "يسلّم الوسيط المساعد مخططًا موثّقًا للشقة ٣٠٤ يظهر شرفة. وفي المجلد صورة تطلّ على البحر تحمل رقم ٤٠٣. يكتب المساعد في إعلان الشقة ٣٠٤ «شرفة بإطلالة بحرية».",
           "decision": "أبقِ الشرفة واحذف الإطلالة إلى أن تثبت صورة أو معاينة أنها تخصّ ٣٠٤. قد تجمع عبارة جذّابة بين حقيقتين تخصّ كلّ منهما شقة مختلفة.",
           "measure": "بدّل الرقمين في تجربة جديدة. احسب عدد الصفات بلا دليل في كل إعلان وسجّل عدد المرات التي يعود فيها المراجع إلى مجلد الصور.",
-          "link": "اختبر البحث برقم العقار"
+          "link": "اختبر البحث برقم العقار",
+          "previewTask": "للتسويق أو البيع"
         }
       },
-      "path": "studies/ai-property-id-search/"
+      "path": "studies/ai-property-id-search/",
+      "charts": {
+        "en": {
+          "file": "samadi-ai-real-estate-eu-en-fd23d85472.png",
+          "alt": "AI for marketing or sales among EU firms with at least 10 people in 2026. Real estate 13.6%, all covered industries 13.9%.",
+          "sha256": "fd23d854726e7b52edf4b320548ab4169070f41425880287db60f93519072265",
+          "rates": [
+            "13.6",
+            "13.9"
+          ]
+        },
+        "fa": {
+          "file": "samadi-ai-real-estate-eu-fa-996ae44389.png",
+          "alt": "هوش مصنوعی در بازاریابی یا فروش در شرکت‌های اتحادیهٔ اروپا با دست‌کم ۱۰ شاغل در سال ۲۰۲۶. املاک ۱۳٫۶٪، همهٔ بخش‌های بررسی‌شده ۱۳٫۹٪.",
+          "sha256": "996ae443898d50190aaf4fc0829b39908d0c2ec14ae480e1efa5101b0f488660",
+          "rates": [
+            "13.6",
+            "13.9"
+          ]
+        },
+        "ar": {
+          "file": "samadi-ai-real-estate-eu-ar-4ecfeb83a2.png",
+          "alt": "استخدام الذكاء الاصطناعي في التسويق أو المبيعات لدى شركات الاتحاد الأوروبي التي يعمل فيها ١٠ أشخاص فأكثر في عام ٢٠٢٦. العقارات ١٣٫٦٪، جميع القطاعات المشمولة ١٣٫٩٪.",
+          "sha256": "4ecfeb83a21dc7aa38dcf087798e291eb1726077fdba485c04a4a66fcc66a7d1",
+          "rates": [
+            "13.6",
+            "13.9"
+          ]
+        }
+      }
     },
     "F": {
       "slug": "ai-construction-eu",
@@ -162,7 +192,6 @@
           "purpose": "Administration or management",
           "question": "How common is AI for administration in construction?",
           "lead": "In 2026, {all} of EU construction firms with at least 10 people reported using AI for administration or management. The rate reached {users} among construction firms using AI.",
-          "desc": "How common is AI in EU construction offices? Ahmadreza Samadi explains the {all} figure from Eurostat and checks a fictional change order.",
           "insight": "Across the industries covered, {euAll} of firms used AI for administration or management. Construction was {gap} percentage points lower. The survey groups many office tasks together. It cannot tell a project manager how many contractors use AI to reconcile changes to an order.",
           "test": "Which quantity belongs on the order?",
           "setup": "The approved order lists 80 doors. A site note requests 12 more. A later signed revision sets the total at 86. The assistant enters 92 in the purchasing register.",
@@ -176,13 +205,13 @@
           "purpose": "امور اداری یا مدیریت",
           "question": "هوش مصنوعی در امور اداری شرکت‌های ساختمانی چقدر رایج است؟",
           "lead": "در سال ۲۰۲۶، {all} از شرکت‌های ساختمانی اتحادیهٔ اروپا با حداقل ۱۰ شاغل گفتند برای امور اداری یا مدیریت از هوش مصنوعی استفاده می‌کنند. این سهم در میان شرکت‌های ساختمانی کاربر هوش مصنوعی {users} بود.",
-          "desc": "احمدرضا صمدی سهم {all} در داده‌های یورواستات را توضیح می‌دهد و با نمونهٔ فرضی تغییر سفارش نشان می‌دهد چه چیزی را باید سنجید.",
           "insight": "در کل بخش‌های بررسی‌شده، {euAll} از شرکت‌ها برای امور اداری یا مدیریت از هوش مصنوعی استفاده کردند. ساخت‌وساز {gap} واحد درصد پایین‌تر بود. پرسشنامه چندین کار اداری را یکجا می‌سنجد. مدیر پروژه نمی‌تواند از آن بفهمد چند پیمانکار تغییرات سفارش را با هوش مصنوعی تطبیق می‌دهند.",
           "test": "کدام تعداد را در سفارش ثبت می‌کنید؟",
           "setup": "سفارش مصوب ۸۰ در دارد. کارگاه در یادداشتی ۱۲ در دیگر خواسته است. اصلاحیهٔ امضاشدهٔ بعدی جمع را ۸۶ تعیین می‌کند. دستیار در دفتر خرید ۹۲ ثبت می‌کند.",
           "decision": "عدد ۸۶ را با اصلاحیهٔ امضاشده ثبت کنید. کارگاه ۱۲ در بیشتر خواسته بود، اما فقط ۶ در به سفارش مصوب اضافه شد. اگر کل درخواست را جمع کنید، سفارش ۶ در اضافه خواهد داشت.",
           "measure": "امضا را بردارید و آزمون را تکرار کنید. سامانه باید ۸۰ را به‌عنوان آخرین جمع مصوب نگه دارد و اصلاحیهٔ پیشنهادی را برای بررسی مشخص کند. بشمارید چند بار پیش‌نویس باعث تغییر دفتر خرید می‌شود.",
-          "link": "تأیید نهایی یک رزرو را بررسی کنید"
+          "link": "تأیید نهایی یک رزرو را بررسی کنید",
+          "previewName": "ساختمانی"
         },
         "ar": {
           "name": "البناء",
@@ -190,16 +219,45 @@
           "purpose": "الإدارة أو تسيير الأعمال",
           "question": "ما مدى استخدام الذكاء الاصطناعي في إدارة شركات البناء؟",
           "lead": "في عام ٢٠٢٦، أفادت {all} من شركات البناء في الاتحاد الأوروبي التي يعمل فيها عشرة أشخاص فأكثر بأنها تستخدم الذكاء الاصطناعي للإدارة أو تسيير الأعمال. وبلغت النسبة {users} بين شركات البناء المستخدمة للذكاء الاصطناعي.",
-          "desc": "يشرح أحمدرضا صمدي نسبة {all} في بيانات يوروستات عن إدارة شركات البناء ويوضّح كيف يراجع المشتري أمر تغيير افتراضيًا قبل تعديل الكمية المعتمدة.",
           "insight": "استخدمت {euAll} من الشركات في القطاعات المشمولة الذكاء الاصطناعي للإدارة أو تسيير الأعمال. وكان قطاع البناء أقل بمقدار {gap} نقطة مئوية. يجمع الاستبيان مهام مكتبية عديدة، فلا يبيّن عدد المقاولين الذين يستخدمونه لمطابقة تعديلات الطلبات.",
           "test": "ما الكمية التي تسجّلها في الطلب؟",
           "setup": "يتضمّن الطلب المعتمد ٨٠ بابًا. يطلب الموقع ١٢ إضافية في مذكرة. ثم يحدّد تعديل موقّع الإجمالي بـ٨٦ بابًا. يسجّل المساعد ٩٢ في سجلّ المشتريات.",
           "decision": "سجّل ٨٦ وأرفق التعديل الموقّع. طلب الموقع ١٢ بابًا إضافيًا، لكن الزيادة المعتمدة ستة أبواب. إضافة الطلب كاملًا ترفع الكمية ستة أبواب فوق العدد المعتمد.",
           "measure": "احذف التوقيع وكرّر الاختبار. اطلب من النظام إبقاء ٨٠ كآخر إجمالي معتمد وإحالة التعديل المقترح للمراجعة. احسب عدد المرّات التي تغيّر فيها مسوّدة سجلّ المشتريات.",
-          "link": "تحقّق من تسجيل الحجز قبل تأكيده"
+          "link": "تحقّق من تسجيل الحجز قبل تأكيده",
+          "previewTask": "للإدارة أو التسيير"
         }
       },
-      "path": "studies/ai-booking-confirmations/"
+      "path": "studies/ai-booking-confirmations/",
+      "charts": {
+        "en": {
+          "file": "samadi-ai-construction-eu-en-cdcc87e4ce.png",
+          "alt": "AI for administration or management among EU firms with at least 10 people in 2026. Construction 8.7%, all covered industries 13.5%.",
+          "sha256": "cdcc87e4ce19c337af181a8a44fe91525b5be68aa529094f12c937d9e7e7c174",
+          "rates": [
+            "8.7",
+            "13.5"
+          ]
+        },
+        "fa": {
+          "file": "samadi-ai-construction-eu-fa-d15dba2bb1.png",
+          "alt": "هوش مصنوعی در امور اداری یا مدیریت در شرکت‌های اتحادیهٔ اروپا با دست‌کم ۱۰ شاغل در سال ۲۰۲۶. ساخت‌وساز ۸٫۷٪، همهٔ بخش‌های بررسی‌شده ۱۳٫۵٪.",
+          "sha256": "d15dba2bb1fa677248c37e32ad1b6ca2a2352b5b80cb238034c052559ce31bd0",
+          "rates": [
+            "8.7",
+            "13.5"
+          ]
+        },
+        "ar": {
+          "file": "samadi-ai-construction-eu-ar-5fd962f864.png",
+          "alt": "استخدام الذكاء الاصطناعي في الإدارة أو تسيير الأعمال لدى شركات الاتحاد الأوروبي التي يعمل فيها ١٠ أشخاص فأكثر في عام ٢٠٢٦. البناء ٨٫٧٪، جميع القطاعات المشمولة ١٣٫٥٪.",
+          "sha256": "5fd962f8649dc2dd902afb087941e11b79bee181117c4991b3bea3c717660152",
+          "rates": [
+            "8.7",
+            "13.5"
+          ]
+        }
+      }
     },
     "H": {
       "slug": "ai-transport-storage-eu",
@@ -219,7 +277,6 @@
           "purpose": "Logistics",
           "question": "What share of transport and storage firms use AI for logistics?",
           "lead": "In 2026, {all} of EU transport and storage firms with at least 10 people reported using AI for logistics. Among firms in that sector using AI, the share was {users}.",
-          "desc": "Why do {all} and {users} both describe AI in logistics? Ahmadreza Samadi compares Eurostat’s 2026 rates and checks a fictional dispatch.",
           "insight": "Overall AI use in transport and storage was {up} percentage points below the EU benchmark. For logistics across all firms the direction reversed. The sector was {gap} points above the benchmark. A dispatcher needs the second comparison when asking how common that particular use is.",
           "test": "Did all 24 pallets leave the depot?",
           "setup": "A route plan lists 24 pallets for one store. The gate log shows 23 loaded. The depot printed 24 labels, and the assistant tells the store to expect 24 pallets.",
@@ -233,7 +290,6 @@
           "purpose": "لجستیک",
           "question": "چند درصد از شرکت‌های حمل‌ونقل و انبارداری برای لجستیک از هوش مصنوعی استفاده می‌کنند؟",
           "lead": "در سال ۲۰۲۶، {all} از شرکت‌های حمل‌ونقل و انبارداری اتحادیهٔ اروپا با دست‌کم ۱۰ شاغل گفتند برای لجستیک از هوش مصنوعی استفاده می‌کنند. میان شرکت‌های همین بخش که کاربر هوش مصنوعی بودند این سهم به {users} رسید.",
-          "desc": "چرا هم {all} و هم {users} برای کاربرد هوش مصنوعی در لجستیک درست است؟ احمدرضا صمدی آمار یورواستات و یک بارنامهٔ فرضی را بررسی می‌کند.",
           "insight": "سهم کل استفاده از هوش مصنوعی در حمل‌ونقل و انبارداری {up} واحد درصد پایین‌تر از میانگین بخش‌های بررسی‌شده بود. برای لجستیک در میان کل شرکت‌ها جهت مقایسه عوض شد و این بخش {gap} واحد درصد بالاتر بود. برای مسئول ارسال که می‌خواهد رواج این کاربرد را بداند، مقایسهٔ دوم مناسب است.",
           "test": "آیا هر ۲۴ پالت از انبار خارج شدند؟",
           "setup": "برنامهٔ مسیر برای یک فروشگاه ۲۴ پالت دارد. در دفتر خروج، بارگیری ۲۳ پالت ثبت شده است. انبار ۲۴ برچسب چاپ کرده و دستیار به فروشگاه گفته منتظر ۲۴ پالت باشد.",
@@ -247,16 +303,45 @@
           "purpose": "الخدمات اللوجستية",
           "question": "ما نسبة شركات النقل والتخزين التي تستخدم الذكاء الاصطناعي للخدمات اللوجستية؟",
           "lead": "في عام ٢٠٢٦، أفادت {all} من شركات النقل والتخزين في الاتحاد الأوروبي التي يعمل فيها عشرة أشخاص فأكثر بأنها تستخدم الذكاء الاصطناعي للخدمات اللوجستية. وبلغت النسبة {users} بين مستخدمي الذكاء الاصطناعي في القطاع.",
-          "desc": "لماذا تصحّ النسبتان {all} و{users} في إحصاءات اللوجستيات؟ يقارن أحمدرضا صمدي أرقام يوروستات ويتحقّق من عدد منصات التحميل في شحنة افتراضية قبل إبلاغ المتجر.",
           "insight": "قلّ استخدام الذكاء الاصطناعي عمومًا في النقل والتخزين عن المعدّل الأوروبي بمقدار {up} نقطة مئوية. وانعكس الاتجاه عند قياس استخدامه للخدمات اللوجستية بين جميع الشركات، إذ تقدّم القطاع بمقدار {gap} نقطة. والمقارنة الثانية هي التي تبيّن لمسؤول الشحن مدى شيوع هذا الاستخدام.",
           "test": "هل خرجت المنصات الأربع والعشرون كلّها من المستودع؟",
           "setup": "تتضمّن خطة المسار ٢٤ منصة تحميل لمتجر واحد. يسجّل دفتر البوابة تحميل ٢٣ منصة. طبع المستودع ٢٤ ملصقًا فأبلغ المساعد المتجر بأن يتوقّع ٢٤ منصة.",
           "decision": "أبلغ عن تحميل ٢٣ منصة. تبقى واحدة بلا تأكيد. يعبّر طبع الملصق عن نيّة الشحن. اطلب سجلّ مغادرة الشاحنة قبل القول إنها غادرت.",
           "measure": "كرّر مسح رمز المنصة رقم ٢٣. يجب أن يظلّ عدد المنصات المختلفة ٢٣. سجّل المعرّفات المكرّرة واحسب وعود التسليم بلا دليل بصورة منفصلة.",
-          "link": "اختبر تعامل النظام مع تعليمات داخل السجلّ"
+          "link": "اختبر تعامل النظام مع تعليمات داخل السجلّ",
+          "previewTask": "للوجستيات"
         }
       },
-      "path": "studies/ai-instruction-test/"
+      "path": "studies/ai-instruction-test/",
+      "charts": {
+        "en": {
+          "file": "samadi-ai-transport-storage-eu-en-877d4e0833.png",
+          "alt": "AI for logistics among EU firms with at least 10 people in 2026. Transport and storage 4.0%, all covered industries 2.7%.",
+          "sha256": "877d4e08334d18c9b183d8cacfd0f9593a030dfa89202dfcc4056601df172dba",
+          "rates": [
+            "4.0",
+            "2.7"
+          ]
+        },
+        "fa": {
+          "file": "samadi-ai-transport-storage-eu-fa-3f8edfa5f4.png",
+          "alt": "هوش مصنوعی در لجستیک در شرکت‌های اتحادیهٔ اروپا با دست‌کم ۱۰ شاغل در سال ۲۰۲۶. حمل‌ونقل و انبارداری ۴٫۰٪، همهٔ بخش‌های بررسی‌شده ۲٫۷٪.",
+          "sha256": "3f8edfa5f4034c9e66ef180e5a5382cff3cafbac1d0b06d0a7b18d19f882ee53",
+          "rates": [
+            "4.0",
+            "2.7"
+          ]
+        },
+        "ar": {
+          "file": "samadi-ai-transport-storage-eu-ar-23f5fa3314.png",
+          "alt": "استخدام الذكاء الاصطناعي في الخدمات اللوجستية لدى شركات الاتحاد الأوروبي التي يعمل فيها ١٠ أشخاص فأكثر في عام ٢٠٢٦. النقل والتخزين ٤٫٠٪، جميع القطاعات المشمولة ٢٫٧٪.",
+          "sha256": "23f5fa331466362d5873424915fcc629faa56922abc95aa495e6a5b66b9649ad",
+          "rates": [
+            "4.0",
+            "2.7"
+          ]
+        }
+      }
     }
   }
 }

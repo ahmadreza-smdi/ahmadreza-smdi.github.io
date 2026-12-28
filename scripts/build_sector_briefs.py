@@ -93,7 +93,36 @@ def labels(meta, key, lang, amounts):
     for label, field in [('up', 'any'), ('gap', 'all')]:
         fmt[label] = number(abs(amounts[field] - amounts['eu' + field.capitalize()]))
     d = {**meta['shared'][lang], **meta['sectors'][key]['copy'][lang]}
-    return {k: v.format(**fmt) for k, v in d.items()}, fmt
+    template = d.pop("preview")
+    fail_unless(template.count("{all}") == template.count("{users}") == 1
+                and template.count("{sector}") == template.count("{task}") == 1,
+                "Use the two reviewed source rates, sector and task")
+    d = {k: v.format(**fmt) for k, v in d.items()}
+    d["preview"] = template.format(
+        sector=d.get("previewName", d["name"]).lower(),
+        task=d.get("previewTask", d["purpose"]).lower(), **fmt)
+    return d, fmt
+
+
+def sector_description(copy, lang, author, numbers):
+    """Check that the two populations keep their own rates, even if an excerpt ends early."""
+    audience = {
+        "en": ("2026", "EU", "10+ people", "AI", "Among AI users"),
+        "fa": ("۲۰۲۶", "اتحادیهٔ اروپا", "حداقل ۱۰ شاغل", "هوش مصنوعی", "میان کاربرانش"),
+        "ar": ("٢٠٢٦", "الاتحاد الأوروبي", "١٠ عاملين فأكثر", "الذكاء الاصطناعي", "بين مستخدميه"),
+    }
+    preview = copy["preview"]
+    first, sep, second = preview.partition(". ")
+    year, region, minimum, tech, qualifier = audience[lang]
+    rates = r"[\d.٫]+[%٪]"
+    fail_unless(sep and author.strip() and not re.search(r"[?؟]", preview)
+                and all(term in first for term in (year, region, minimum, tech))
+                and qualifier in second and second.index(qualifier) < second.find(numbers["users"])
+                and re.findall(rates, first) == [numbers["all"]]
+                and re.findall(rates, second) == [numbers["users"]]
+                and re.findall(rates, copy["lead"]) == [numbers["all"], numbers["users"]],
+                "Review the sector preview, population and AI user rate")
+    return f"{author} · {preview}"
 
 
 def table(title, cols, rows):
@@ -104,6 +133,36 @@ def table(title, cols, rows):
         cells.append(f'<tr><th scope="row">{escape(first)}</th>{tds}</tr>')
     return (f'<table data-markdown-table><caption>{escape(title)}</caption>'
             f'<thead><tr>{top}</tr></thead><tbody>' + '\n'.join(cells) + '</tbody></table>')
+
+
+def chart_fields(root, meta, key, lang, amounts, url):
+    """The reviewed PNG, prose and public source must agree before the site can rebuild."""
+    spec = meta['sectors'][key]
+    item = spec['charts'][lang]
+    name = 'samadi-' + spec['slug'] + '-' + lang + '-' + item['sha256'][:10] + '.png'
+    fail_unless(re.fullmatch('[a-f0-9]{64}', item['sha256']) and name == item['file'], 'Review chart URL')
+    path = root / LOCALES[lang] / 'studies' / spec['slug'] / name
+    fail_unless(path.resolve() == path, 'Unexpected chart symlink')
+    data = path.read_bytes()
+    fail_unless(hashlib.sha256(data).hexdigest() == item['sha256'], 'Chart bytes changed')
+    fail_unless(data[:8] == b'\x89PNG\r\n\x1a\n' and data[12:16] == b'IHDR' and
+                data[16:24] == b'\x00\x00\x04\xb0\x00\x00\x02\x76', 'Expected 1200 by 630 PNG')
+    values = [str(amounts[k]) for k in ('all', 'euAll')]
+    fail_unless(item['rates'] == values, 'Check chart populations')
+    fail_unless(all((f + '\0\0\0\0\0' + v).encode() in data for f, v in [
+        ('Description', item['alt']), ('Language', lang), ('Author', 'Ahmadreza Samadi'),
+        ('Source', url), ('Comment', TABLE.format(P))]), 'Review chart credits and alternative text')
+    return url + name, item
+
+
+def chart_head(pre, image, alt):
+    for field, attr in [('og:image', 'property'), ('twitter:image', 'name')]:
+        for suffix, value in [('', image), (':alt', alt)]:
+            start = '<meta ' + attr + '="' + field + suffix + '" content="'
+            pre, count = re.subn(re.escape(start) + '[^"]*">', lambda _: start + escape(value) + '">', pre)
+            fail_unless(count == 1, 'Expected one ' + field + suffix)
+    fail_unless('og:image:type' not in pre, 'Review inherited image type')
+    return pre.replace('</head>', '<meta property="og:image:type" content="image/png">\n</head>')
 
 
 def render(root, meta, key, lang, amounts):
@@ -121,13 +180,18 @@ def render(root, meta, key, lang, amounts):
     old_summary = re.search(r'<meta name="description" content="([^"]+)">', pre)[1]
     author = unescape(old_title.split(' | ')[-1])
     d, f = labels(meta, key, lang, amounts)
+    fail_unless('desc' not in d, 'Use the shared sector preview')
+    summary = sector_description(d, lang, author, f)
     title = d['head'] + ' | ' + author
-    fail_unless(len(title) <= 60 and 120 <= len(d['desc']) <= 165, 'Check title and description for ' + key + lang)
+    fail_unless(len(title) <= 60 and 120 <= len(summary) <= 160, 'Check title and description for ' + key + lang)
     graphs = re.findall(r'<script type="application/ld\+json">(.*?)</script>', pre, re.S)
     fail_unless(len(graphs) == (2 if lang == "en" else 1), 'Review study metadata')
     graph = json.loads(graphs[0].replace(ORIGINAL, route))
     page, dataset, trail = graph['@graph']
-    page.update(name=title, description=d['desc'], dateModified=meta['published'], datePublished=meta['published'])
+    page.update(name=title, description=summary, dateModified=meta['published'], datePublished=meta['published'])
+    image, card = chart_fields(root, meta, key, lang, amounts, url)
+    page['image'] = dataset['image'] = image
+    pre = chart_head(pre, image, card['alt'])
     trail['itemListElement'][-1].update(name=d['name'])
     dataset.update(name=d['head'], description=d['lead'], isBasedOn=[TABLE.format(T), TABLE.format(P)],
                    temporalCoverage='2026', spatialCoverage='European Union',
@@ -135,9 +199,19 @@ def render(root, meta, key, lang, amounts):
                                   'contentUrl': csv_url, 'encodingFormat': 'text/csv'}])
     pre = pre.replace(graphs[0], json.dumps(graph, indent=2, ensure_ascii=False)).replace(ORIGINAL, route)
     fail_unless(pre.count(old_title) == pre.count(old_summary) == 3, 'Check all share cards')
-    pre = pre.replace(old_title, escape(title)).replace(old_summary, escape(d['desc']))
+    pre = pre.replace(old_title, escape(title)).replace(old_summary, escape(summary))
     pre = re.sub(r'<span aria-current="page">[^<]+</span>', '<span aria-current="page">' +
                  escape(d['name']) + '</span>', pre)
+    # Reuse the existing localized profile and person. Only English lacks the link in the base shell.
+    profile = here + "about.html"
+    fail_unless(profile in byline, "Biography must match the study language")
+    if '<link rel="author"' not in pre:
+        mark = '<meta name="author" content="' + escape(author) + '">'
+        fail_unless(pre.count(mark) == 1, "Review study author")
+        pre = pre.replace(mark, mark + '<link rel="author" href="' + profile +
+                          '" hreflang="' + lang + '" title="' + escape(author) + '">')
+    fail_unless(pre.count('<link rel="author"') == 1 and
+                '<link rel="author" href="' + profile + '"' in pre, "Check biography target")
     esc = lambda item: escape(d[item], quote=False)
     link = lambda address, label: '<a href="' + escape(address) + '">' + escape(label) + '</a>'
     anchors = ' '.join(link('#' + target, d[label]) for target, label in [

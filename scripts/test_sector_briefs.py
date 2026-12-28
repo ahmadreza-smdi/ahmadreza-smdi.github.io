@@ -56,5 +56,43 @@ class SectorBriefs(unittest.TestCase):
                 self.assertTrue(all(cases))
 
 
+    def test_population_and_credit_in_every_preview(self):
+        for k, spec in self.meta['sectors'].items():
+            values, _ = brief.values(self.data, k, spec['purpose'])
+            for lang in brief.LOCALES:
+                words, rates = brief.labels(self.meta, k, lang, values)
+                description = brief.sector_description(words, lang, 'Author', rates)
+                first, second = description.split('. ', 1)
+                self.assertTrue(first.startswith('Author · '))
+                self.assertIn(rates['all'], first)
+                self.assertIn(rates['users'], second)
+                self.assertNotIn(rates['users'], first)
+                for bad in (words['preview'].replace(rates['all'], rates['users']),
+                            words['preview'].replace(rates['users'], rates['all']),
+                            words['preview'].split('. ')[0]):
+                    with self.assertRaises(ValueError):
+                        brief.sector_description({**words, 'preview': bad}, lang, 'Author', rates)
+                with self.assertRaises(ValueError):
+                    brief.sector_description(words, lang, '', rates)
+
+    def test_chart_credit_and_assignment(self):
+        import copy
+        seen = set()
+        for k, spec in self.meta['sectors'].items():
+            values, _ = brief.values(self.data, k, spec['purpose'])
+            for lang, prefix in brief.LOCALES.items():
+                url = brief.HOST + prefix + 'studies/' + spec['slug'] + '/'
+                image, chart = brief.chart_fields(brief.ROOT, self.meta, k, lang, values, url)
+                self.assertTrue(image.startswith(url))
+                seen.add(image)
+                invalid = copy.deepcopy(self.meta)
+                invalid['sectors'][k]['charts'][lang]['rates'][0] = str(values['users'])
+                with self.assertRaisesRegex(ValueError, 'populations'):
+                    brief.chart_fields(brief.ROOT, invalid, k, lang, values, url)
+                with self.assertRaisesRegex(ValueError, 'credits'):
+                    brief.chart_fields(brief.ROOT, self.meta, k, lang, values, url + 'wrong/')
+        self.assertEqual(len(seen), 9)
+
+
 if __name__ == "__main__":
     unittest.main()
