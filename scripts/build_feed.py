@@ -178,6 +178,11 @@ def build_feed():
     ET.SubElement(channel, f"{{{ATOM}}}link", {
         "href": FEED_URL, "rel": "self", "type": "application/rss+xml"
     })
+    ET.SubElement(channel, f"{{{ATOM}}}link", {
+        "href": BASE + "studies/business-ai/feed.xml", "rel": "related",
+        "type": "application/atom+xml", "hreflang": "en",
+        "title": "Business AI research by Ahmadreza Samadi",
+    })
     for published, article, related in articles:
         item = ET.SubElement(channel, "item")
         for tag, value in (
