@@ -175,8 +175,8 @@ SOURCE_NOTES = {
     ),
 }
 STUDY_FILES = {
-    'studies/ai-multilingual-search-evaluation/': ('same-total.csv', 'Samadi-Search-Judgments-1.0.zip', 'samadi-ai-multilingual-search-evaluation-en.ris'),
-    'studies/ai-vendor-scorecard/': ('two-checks.csv', 'review-method.zip', 'samadi-ai-vendor-scorecard-en.ris'),
+    'studies/ai-multilingual-search-evaluation/': ('same-total.csv', 'Samadi-Search-Judgments-1.0.zip', 'samadi-ai-multilingual-search-evaluation-en.ris', '/assets/resources/Samadi-Score-Changes-1.0.zip'),
+    'studies/ai-vendor-scorecard/': ('two-checks.csv', 'review-method.zip', 'samadi-ai-vendor-scorecard-en.ris', '/assets/resources/Samadi-Score-Changes-1.0.zip'),
     'writing/property-data-enrichment.html': ('/assets/resources/samadi-photo-returns-v1.csv', '/assets/resources/Samadi-Photo-Returns-1.0.zip'),
     'studies/ai-document-conflicts/': ('breakdown.csv', 'rebuild.zip'),
     'studies/business-ai-adoption/': ('report.pdf', 'reproduce.zip', 'samadi-business-ai-adoption-en.ris'),

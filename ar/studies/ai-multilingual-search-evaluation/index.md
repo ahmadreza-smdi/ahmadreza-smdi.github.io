@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/"
 language: "ar"
 title: "تقييم البحث متعدد اللغات | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#page", "datePublished": "2026-12-28T23:23:05+03:30", "dateModified": "2026-12-28T23:23:05+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#page", "datePublished": "2026-12-28T23:23:05+03:30", "dateModified": "2026-12-28T23:43:37+03:30"}]
 ---
 
 تقييم البحث متعدد اللغات في مركز مساعدة افتراضي
@@ -76,6 +76,24 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-multilingual-search-evalu
 [أداة دون اتصال بصيغة HTML](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/review-judgments-v1.0.0/Samadi-Search-Judgments.html) [البيانات والشفرة والاختبارات في ملف ZIP](https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Search-Judgments-1.0.zip)
 
 [التعليمات والأمثلة](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/ar.md) · [حزمة الدراسة على غيت هب](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/review-judgments-v1.0.0/Samadi-Search-Judgments-1.0.zip)
+
+## كم سؤالًا قد يفقد إجابته رغم ارتفاع درجة البحث؟
+
+ينجح السؤال إذا أجابت عنه مقالة واحدة على الأقل من أول ثلاث مقالات. نجح ١٢٣ سؤالًا قبل التعديل و١٢٦ بعده. كم سؤالًا كان من الممكن أن يفقد إجابته؟
+
+الأسئلة نفسها وعددها ١٤٤ مع ثبات مفتاح الإجابة
+
+| الحالة | تراجع | تحسّن | مجموع التغييرات |
+| --- | --- | --- | --- |
+| أقل تراجع | ٠ | ٣ | ٣ |
+| المثال المحسوب | ١ | ٤ | ٥ |
+| أكبر تراجع | ١٨ | ٢١ | ٣٩ |
+
+بقي ١٨ سؤالًا بلا إجابة بعد التعديل. من الممكن، إذا نظرنا إلى الدرجتين وحدهما، أن تكون لهذه الأسئلة كلها إجابات من قبل. حينها يجب أن تحصل الأسئلة الـ٢١ التي كانت بلا إجابة على إجابات. يتجاهل الصفّان الأول والأخير ترتيب المقالات.
+
+في الاختبار بمفتاح الإجابة الأصلي تغيّرت حالة خمسة أسئلة. اطرح الزيادة الصافية، وهي ثلاثة، من خمسة واقسم الناتج على اثنين. فقد سؤال واحد إجابته (q095). احسب فقط الانتقال بين النجاح والإخفاق، فانتقال المقالة من مرتبة إلى أخرى لا يكفي.
+
+[تحقّق من الصف الأول (CSV)](https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv) · [جرّب درجاتك دون اتصال (ZIP)](https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip)
 
 ## كيف أحصيت الإجابات؟
 

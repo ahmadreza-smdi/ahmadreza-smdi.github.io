@@ -23,7 +23,7 @@
       "author": {
         "@id": "https://a-samadi.com/#person"
       },
-      "dateModified": "2026-12-28T23:23:05+03:30",
+      "dateModified": "2026-12-28T23:43:37+03:30",
       "isAccessibleForFree": true,
       "breadcrumb": {
         "@id": "https://a-samadi.com/studies/ai-multilingual-search-evaluation/#breadcrumbs"
@@ -196,6 +196,14 @@
 <p>Download the file and open it in a browser. Replay the example or use anonymous question and article IDs. Keep the same questions and display limit for both runs. The tool works offline in English, Persian and Arabic.</p>
 <div class="actions"><a href="https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/review-judgments-v1.0.0/Samadi-Search-Judgments.html">Offline checker · HTML</a> <a href="https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Search-Judgments-1.0.zip">Data, code and tests · ZIP</a></div>
 <p><a href="https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/README.md">Instructions and worked cases</a> · <a href="https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/review-judgments-v1.0.0/Samadi-Search-Judgments-1.0.zip">Study ZIP on GitHub</a></p></section>
+<section class="narrow" id="score-changes"><h2>How many answers can a better search score hide?</h2>
+<p>A question passes if one of the first three articles answers it. With 123 passes before the edit and 126 after, how many questions could have lost their answer?</p>
+<table data-markdown-table><caption>The same 144 questions under one answer key</caption><thead><tr><th scope="col">Case</th><th scope="col">Lost</th><th scope="col">Gained</th><th scope="col">Changed</th></tr></thead><tbody><tr><th scope="row">Fewest losses</th><td>0</td><td>3</td><td>3</td></tr>
+<tr><th scope="row">Worked example</th><td>1</td><td>4</td><td>5</td></tr>
+<tr><th scope="row">Most losses</th><td>18</td><td>21</td><td>39</td></tr></tbody></table>
+<p>After the edit, 18 questions fail. All 18 could have passed before. In that case all 21 earlier failures would have to become passes. The outer rows use only the two scores. They ignore the rankings.</p>
+<p>In the actual run with the original key, five questions changed status. Subtract the net gain of three from five and divide by two. That leaves one loss, q095. Only a switch between pass and fail counts as a change here.</p>
+<p><a href="https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv">Check the first row (CSV)</a> · <a href="https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip" download>Try your own scores offline (ZIP)</a></p></section>
 <section class="narrow" id="method"><h2>How I counted the answers</h2>
 <p>A question counts once if at least one displayed article helps. I compared the same questions before and after the edit. The remaining twelve unjudged pairs cannot change the count because those screens already contain a useful article.</p>
 <p>I chose edit 281 after examining one model’s rankings. I tested the alternatives after seeing the original results. No human review time or customer satisfaction was measured. <a href="https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/display-depth-v1.0.0/depth/results/screen/cases.csv">Source rankings</a> · <a href="https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/same_total.py">Repeat the calculation</a></p>

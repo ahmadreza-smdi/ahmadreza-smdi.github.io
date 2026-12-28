@@ -24,7 +24,7 @@
       "author": {
         "@id": "https://a-samadi.com/#person"
       },
-      "dateModified": "2026-12-28T23:23:05+03:30",
+      "dateModified": "2026-12-28T23:43:37+03:30",
       "isAccessibleForFree": true,
       "breadcrumb": {
         "@id": "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#breadcrumbs"
@@ -189,6 +189,14 @@
 <p>فایل را دریافت کنید و در مرورگر باز کنید. مثال را تکرار کنید یا از شناسه‌های ناشناس برای پرسش‌ها و مقاله‌ها استفاده کنید. پرسش‌ها و تعداد نتایج نمایشی باید در هر دو نوبت یکی باشند. این ابزار آفلاین به فارسی، انگلیسی و عربی کار می‌کند.</p>
 <div class="actions"><a href="https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/review-judgments-v1.0.0/Samadi-Search-Judgments.html">ابزار آفلاین با قالب HTML</a> <a href="https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Search-Judgments-1.0.zip">داده‌ها، کد و آزمون‌ها در فایل ZIP</a></div>
 <p><a href="https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/fa.md">راهنما و مثال‌ها</a> · <a href="https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/review-judgments-v1.0.0/Samadi-Search-Judgments-1.0.zip">بستهٔ مطالعه در گیت‌هاب</a></p></section>
+<section class="narrow" id="score-changes"><h2>با افزایش امتیاز جست‌وجو، چند پرسش ممکن است پاسخ خود را از دست بدهند؟</h2>
+<p>اگر یکی از سه مقالهٔ اول به پرسش پاسخ بدهد، آن پرسش قبول می‌شود. پیش از ویرایش ۱۲۳ پرسش و پس از آن ۱۲۶ پرسش قبول شدند. چند پرسش ممکن است دیگر پاسخ نداشته باشند؟</p>
+<table data-markdown-table><caption>همان ۱۴۴ پرسش با یک کلید پاسخ ثابت</caption><thead><tr><th scope="col">حالت</th><th scope="col">افت</th><th scope="col">بهبود</th><th scope="col">کل تغییرها</th></tr></thead><tbody><tr><th scope="row">کمترین افت</th><td>۰</td><td>۳</td><td>۳</td></tr>
+<tr><th scope="row">مثال بررسی‌شده</th><td>۱</td><td>۴</td><td>۵</td></tr>
+<tr><th scope="row">بیشترین افت</th><td>۱۸</td><td>۲۱</td><td>۳۹</td></tr></tbody></table>
+<p>پس از ویرایش ۱۸ پرسش بی‌پاسخ ماندند. ممکن بود هر ۱۸ پرسش قبلاً پاسخ داشته باشند. در این صورت هر ۲۱ پرسشی که قبلاً بی‌پاسخ بودند باید پاسخ گرفته باشند. ردیف اول و آخر فقط بر پایهٔ دو امتیاز محاسبه شده‌اند و رتبه‌ها را در نظر نمی‌گیرند.</p>
+<p>در اجرای آزمون با کلید اصلی، وضعیت پنج پرسش تغییر کرد. افزایش خالص سه‌تایی را از پنج کم کنید و حاصل را بر دو تقسیم کنید. فقط یک پرسش پاسخ خود را از دست داد (q095). تنها تغییر بین قبولی و رد را بشمارید. جابه‌جایی مقاله‌ها به‌تنهایی کافی نیست.</p>
+<p><a href="https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv">بررسی ردیف اول (CSV)</a> · <a href="https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip" download>مقایسهٔ آفلاین با امتیازهای خودتان (ZIP)</a></p></section>
 <section class="narrow" id="method"><h2>پاسخ‌ها را چطور شمردم؟</h2>
 <p>اگر دست‌کم یک مقالهٔ مفید نمایش داده شود، آن پرسش را یک بار می‌شمارم. پیش و پس از تغییر، همان پرسش‌ها را مقایسه کردم. دوازده جفت ارزیابی‌نشدهٔ دیگر در تعداد نهایی اثری ندارند چون در همان فهرست‌ها یک مقالهٔ مفید وجود دارد.</p>
 <p>تغییر شمارهٔ ۲۸۱ را پس از دیدن رتبه‌بندی یک مدل انتخاب کردم. بعد از دیدن نتایج اولیه، حالت‌های جایگزین را بررسی کردم. زمان بررسی انسانی و رضایت مشتری اندازه‌گیری نشده است. <a href="https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/display-depth-v1.0.0/depth/results/screen/cases.csv">رتبه‌های اولیه</a> · <a href="https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/same_total.py">تکرار محاسبه</a></p>

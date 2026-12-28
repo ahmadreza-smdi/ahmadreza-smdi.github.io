@@ -24,7 +24,7 @@
       "author": {
         "@id": "https://a-samadi.com/#person"
       },
-      "dateModified": "2026-12-28T23:23:05+03:30",
+      "dateModified": "2026-12-28T23:43:37+03:30",
       "isAccessibleForFree": true,
       "breadcrumb": {
         "@id": "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#breadcrumbs"
@@ -189,6 +189,14 @@
 <p>نزّل الملف وافتحه في المتصفح. أعد التجربة أو استخدم معرّفات مجهولة للأسئلة والمقالات. ثبّت الأسئلة وعدد النتائج المعروضة في التجربتين. تعمل الأداة دون اتصال بالعربية والفارسية والإنجليزية.</p>
 <div class="actions"><a href="https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/review-judgments-v1.0.0/Samadi-Search-Judgments.html">أداة دون اتصال بصيغة HTML</a> <a href="https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Search-Judgments-1.0.zip">البيانات والشفرة والاختبارات في ملف ZIP</a></div>
 <p><a href="https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/ar.md">التعليمات والأمثلة</a> · <a href="https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/review-judgments-v1.0.0/Samadi-Search-Judgments-1.0.zip">حزمة الدراسة على غيت هب</a></p></section>
+<section class="narrow" id="score-changes"><h2>كم سؤالًا قد يفقد إجابته رغم ارتفاع درجة البحث؟</h2>
+<p>ينجح السؤال إذا أجابت عنه مقالة واحدة على الأقل من أول ثلاث مقالات. نجح ١٢٣ سؤالًا قبل التعديل و١٢٦ بعده. كم سؤالًا كان من الممكن أن يفقد إجابته؟</p>
+<table data-markdown-table><caption>الأسئلة نفسها وعددها ١٤٤ مع ثبات مفتاح الإجابة</caption><thead><tr><th scope="col">الحالة</th><th scope="col">تراجع</th><th scope="col">تحسّن</th><th scope="col">مجموع التغييرات</th></tr></thead><tbody><tr><th scope="row">أقل تراجع</th><td>٠</td><td>٣</td><td>٣</td></tr>
+<tr><th scope="row">المثال المحسوب</th><td>١</td><td>٤</td><td>٥</td></tr>
+<tr><th scope="row">أكبر تراجع</th><td>١٨</td><td>٢١</td><td>٣٩</td></tr></tbody></table>
+<p>بقي ١٨ سؤالًا بلا إجابة بعد التعديل. من الممكن، إذا نظرنا إلى الدرجتين وحدهما، أن تكون لهذه الأسئلة كلها إجابات من قبل. حينها يجب أن تحصل الأسئلة الـ٢١ التي كانت بلا إجابة على إجابات. يتجاهل الصفّان الأول والأخير ترتيب المقالات.</p>
+<p>في الاختبار بمفتاح الإجابة الأصلي تغيّرت حالة خمسة أسئلة. اطرح الزيادة الصافية، وهي ثلاثة، من خمسة واقسم الناتج على اثنين. فقد سؤال واحد إجابته (q095). احسب فقط الانتقال بين النجاح والإخفاق، فانتقال المقالة من مرتبة إلى أخرى لا يكفي.</p>
+<p><a href="https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv">تحقّق من الصف الأول (CSV)</a> · <a href="https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip" download>جرّب درجاتك دون اتصال (ZIP)</a></p></section>
 <section class="narrow" id="method"><h2>كيف أحصيت الإجابات؟</h2>
 <p>أحسب السؤال مرة واحدة إذا ظهرت مقالة مفيدة واحدة على الأقل. قارنت الأسئلة نفسها قبل التعديل وبعده. لا تؤثر الأزواج الاثنا عشر المتبقية في العدد لأن كل قائمة منها تضم مقالة مفيدة بالفعل.</p>
 <p>اخترت التعديل رقم ٢٨١ بعد الاطلاع على ترتيب نموذج واحد. اختبرت البدائل بعد رؤية النتائج الأصلية. لم أقس زمن المراجعة البشرية أو رضا العملاء. <a href="https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/display-depth-v1.0.0/depth/results/screen/cases.csv">الترتيب الأصلي</a> · <a href="https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/same_total.py">أعد الحساب</a></p>

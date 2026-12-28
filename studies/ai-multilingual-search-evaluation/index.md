@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-multilingual-search-evaluation/"
 language: "en"
 title: "Multilingual search evaluation | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-multilingual-search-evaluation/#page", "datePublished": "2026-12-28T23:23:05+03:30", "dateModified": "2026-12-28T23:23:05+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-multilingual-search-evaluation/#page", "datePublished": "2026-12-28T23:23:05+03:30", "dateModified": "2026-12-28T23:43:37+03:30"}]
 ---
 
 Multilingual search evaluation · Fictional help centre
@@ -76,6 +76,24 @@ Download the file and open it in a browser. Replay the example or use anonymous 
 [Offline checker · HTML](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/review-judgments-v1.0.0/Samadi-Search-Judgments.html) [Data, code and tests · ZIP](https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Search-Judgments-1.0.zip)
 
 [Instructions and worked cases](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/README.md) · [Study ZIP on GitHub](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/review-judgments-v1.0.0/Samadi-Search-Judgments-1.0.zip)
+
+## How many answers can a better search score hide?
+
+A question passes if one of the first three articles answers it. With 123 passes before the edit and 126 after, how many questions could have lost their answer?
+
+The same 144 questions under one answer key
+
+| Case | Lost | Gained | Changed |
+| --- | --- | --- | --- |
+| Fewest losses | 0 | 3 | 3 |
+| Worked example | 1 | 4 | 5 |
+| Most losses | 18 | 21 | 39 |
+
+After the edit, 18 questions fail. All 18 could have passed before. In that case all 21 earlier failures would have to become passes. The outer rows use only the two scores. They ignore the rankings.
+
+In the actual run with the original key, five questions changed status. Subtract the net gain of three from five and divide by two. That leaves one loss, q095. Only a switch between pass and fail counts as a change here.
+
+[Check the first row (CSV)](https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv) · [Try your own scores offline (ZIP)](https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip)
 
 ## How I counted the answers
 

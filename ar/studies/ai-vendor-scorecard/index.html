@@ -24,7 +24,7 @@
       "author": {
         "@id": "https://a-samadi.com/#person"
       },
-      "dateModified": "2026-12-28T22:25:52+03:30",
+      "dateModified": "2026-12-28T23:43:37+03:30",
       "isAccessibleForFree": true,
       "breadcrumb": {
         "@id": "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#breadcrumbs"
@@ -186,6 +186,14 @@
 <p>أعطِ المورّدين الملفات الافتراضية الاثني عشر نفسها دون الإجابات. احتفظ بإجابات كل منهما على حدة. اطلب إجابة بنعم أو لا مع السجلّ الذي يدعمها. افتح بطاقة التقييم في المتصفح دون اتصال وقارن الإجابات، ثم اقرأ المبررات بنفسك.</p>
 <div class="actions"><a href="https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/vendor-scorecard-v1.0.0/Samadi-Twelve-Decisions.html">بطاقة التقييم دون اتصال · HTML</a> <a href="https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/vendor-scorecard-v1.0.0/Samadi-Twelve-Files-1.0.zip">الملفات دون الإجابات · ZIP</a> <a href="https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/vendor-scorecard-v1.0.0/Samadi-Twelve-Decisions-1.0.zip">ملفات المراجع والإجابات · ZIP</a></div>
 <p><a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/ar.md">طريقة احتساب الدرجات والأمثلة</a></p></section>
+<section class="narrow" id="score-changes"><h2>كيف أقارن بين مورّدين للذكاء الاصطناعي باستخدام بياناتي؟</h2>
+<p>حدّد معيار النجاح مسبقًا وأعطِ المورّدين الحالات نفسها. سجّل لكل معرّف نجاحًا أو إخفاقًا لكل مورّد. إذا نجح الأول وأخفق الثاني فهذه حالة تراجع، والعكس حالة تحسّن.</p>
+<table data-markdown-table><caption>نجح كل مورّد في ٩ حالات من أصل ١٢ في الاختبار نفسه</caption><thead><tr><th scope="col">الحالة</th><th scope="col">تراجع</th><th scope="col">تحسّن</th><th scope="col">مجموع التغييرات</th></tr></thead><tbody><tr><th scope="row">أقل تراجع</th><td>٠</td><td>٠</td><td>٠</td></tr>
+<tr><th scope="row">المثال المحسوب</th><td>٢</td><td>٢</td><td>٤</td></tr>
+<tr><th scope="row">أكبر تراجع</th><td>٣</td><td>٣</td><td>٦</td></tr></tbody></table>
+<p>أخفق المورّد الثاني في ثلاث حالات. ربما نجح الأول في أي عدد منها بين صفر وثلاث. لكل تراجع تحسّن يقابله حتى تبقى الدرجتان متساويتين. يعتمد الصفّان الأول والأخير على الدرجتين وحدهما.</p>
+<p>في المثال الأول تغيّرت النتيجة في أربع حالات. وبما أن الدرجتين متساويتان، تراجعت حالتان وتحسّنت حالتان. قبل تغيير المورّد، اطلب معرّفَي الحالتين اللتين تراجعتا وراجع عواقب كل خطأ.</p>
+<p><a href="https://a-samadi.com/studies/ai-vendor-scorecard/two-checks.csv">تحقّق من الصف الأول (CSV)</a> · <a href="https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip" download>جرّب درجاتك دون اتصال (ZIP)</a></p></section>
 <section class="narrow" id="method"><h2>أعد حساب النتائج</h2>
 <p>لكل نظام ثلاثة أخطاء. لكل قرار ثنائي إجابة واحدة صحيحة، لذلك تفسّر الخلافات الأربعة أربعة من الأخطاء الستة. يجتمع الخطآن المتبقيان في ملف واحد أخطأ فيه النظامان.</p>
 <p>يفترض التمرين لكل نظام موافقتين خاطئتين ورفضًا خاطئًا واحدًا. تعطي أنماط الإجابة الثمانية ٦٤ زوجًا مرتبًا. في ٢٤ زوجًا تحديدًا يختلف النظامان أربع مرات ويتفقان على خمس موافقات وثلاث حالات رفض. لكل زوج ٢٨ طريقة لاختيار ملفين، فيكون المجموع ٦٧٢ صفًا. <a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/review-pairs.csv">أنماط الإجابات الأصلية</a> · <a href="https://a-samadi.com/studies/ai-vendor-scorecard/review-method.zip">المدخلات والشيفرة والاختبارات · ZIP</a></p>

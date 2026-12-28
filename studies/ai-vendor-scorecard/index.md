@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-vendor-scorecard/"
 language: "en"
 title: "AI vendor scorecard for tied results | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-28T22:25:52+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-28T23:43:37+03:30"}]
 ---
 
 AI vendor scorecard · Fictional trial
@@ -73,6 +73,24 @@ Give both suppliers the same twelve fictional files without the key. Keep their 
 [Offline scorecard · HTML](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/vendor-scorecard-v1.0.0/Samadi-Twelve-Decisions.html) [Files without answers · ZIP](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/vendor-scorecard-v1.0.0/Samadi-Twelve-Files-1.0.zip) [Reviewer files and key · ZIP](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/vendor-scorecard-v1.0.0/Samadi-Twelve-Decisions-1.0.zip)
 
 [Scoring instructions and examples](https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/README.md)
+
+## How do I compare two AI vendors on my own data?
+
+Give both suppliers the same cases. Set a pass rule before you start. Record one pass or fail per case ID for each supplier. Count a loss when A passes and B fails, and a gain when B passes and A fails.
+
+Two suppliers each pass 9 of the same 12 cases
+
+| Case | Lost | Gained | Changed |
+| --- | --- | --- | --- |
+| Fewest losses | 0 | 0 | 0 |
+| Worked example | 2 | 2 | 4 |
+| Most losses | 3 | 3 | 6 |
+
+Supplier B fails three cases. Any number from zero to three of those could be cases A passed. Each loss requires a gain to keep the scores tied. The outer rows show what the totals alone allow.
+
+In the first example, four cases change status. With equal scores, two must be losses and two must be gains. Before switching suppliers, ask for the two lost case IDs and check what each error would cost.
+
+[Check the first row (CSV)](https://a-samadi.com/studies/ai-vendor-scorecard/two-checks.csv) · [Try your own scores offline (ZIP)](https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip)
 
 ## Reproduce the comparison
 

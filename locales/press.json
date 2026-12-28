@@ -865,6 +865,14 @@
           "before": "In Ahmadreza Samadi’s simulation with 3,080 English BANKING77 requests, 2,040 of a classifier’s 2,267 automatic decisions matched the reference labels. That rounds to 90.0%. The minimum was 2,041 matches. The model left 813 requests for people. No reviewers were tested. ",
           "study": "When 90.0% falls short in an AI support trial",
           "citation": "Download the citation (RIS)"
+        },
+        "score_changes": {
+          "heading": "How many answers got worse when the score went up?",
+          "copy": "In Ahmadreza Samadi’s search test, four questions gained a useful answer and one lost it. The total rose from 123 to 126 out of 144. The test used fictional questions, one model, a fixed answer key and three visible results. In a separate exercise, two fictional suppliers each passed nine of twelve cases. Switching from A to B cost two passes and gained two others.",
+          "vendor": "Compare the tied suppliers",
+          "search": "Check the search results",
+          "zip": "Offline calculator and references (ZIP)",
+          "note": "Open the HTML file in your language. For citations, choose “additions” for these two studies or “all” for the full selection of 15 English, 15 Persian or 10 Arabic references. Translations cover the same work."
         }
       },
       "fa": {

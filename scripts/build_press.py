@@ -160,6 +160,15 @@ def brand_identity(data, lang):
             f'<p><a href="/studies/business-ai/#cite">{escape(labels["cite_guide"])}</a> · '
             f'<a href="/studies/business-ai/sources-en.ris" download>{escape(labels["cite_ris"])}</a></p>',
         ])
+        example = labels['score_changes']
+        parts.extend([
+            f'<h3 id="score-changes">{escape(example["heading"])}</h3>',
+            f'<p>{escape(example["copy"])}</p>',
+            f'<p><a href="/studies/ai-vendor-scorecard/#score-changes">{escape(example["vendor"])}</a> · '
+            f'<a href="/studies/ai-multilingual-search-evaluation/#score-changes">{escape(example["search"])}</a></p>',
+            f'<p><a href="/assets/resources/Samadi-Score-Changes-1.0.zip" download>{escape(example["zip"])}</a> '
+            f'{escape(example["note"])}</p>',
+        ])
         trial = labels['support_trial']
         parts.extend([
             f'<h3 id="routing-accuracy">{escape(trial["heading"])}</h3>',

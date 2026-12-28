@@ -20,10 +20,10 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
   [All 100 scenarios · CSV](https://a-samadi.com/studies/business-ai/review-limits.csv) · [Download the calculation and RIS references · ZIP](https://a-samadi.com/studies/business-ai/research.zip) · [Download the offline file reader (ZIP)](https://a-samadi.com/studies/business-ai/Samadi-File-References.zip) · [13 English references · RIS](https://a-samadi.com/studies/business-ai/sources-en.ris) · [English Atom feed](https://a-samadi.com/studies/business-ai/feed.xml)
 - [Multilingual search evaluation](https://a-samadi.com/studies/ai-multilingual-search-evaluation/): Ahmadreza Samadi tests 144 fictional support questions in English, Persian and Arabic. Find the answer a better search score hid and try the offline checker.
   Ahmadreza Samadi compared 144 fictional questions at three results per question. With the answer key and simulated ratings for the old results, 18 pairs still need a label. Only six can affect the count. Trying yes and no for each gives 64 combinations. All 64 combinations improve the total. In 32, a previous success disappears. Counting possible choices cannot tell us how likely a reviewer is to make them. This example uses one model and fictional questions. It cannot establish that one language performs better than another.
-  [All 64 combinations · CSV](https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv) · [Data, code and tests · ZIP](https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Search-Judgments-1.0.zip) · [RIS](https://a-samadi.com/studies/ai-multilingual-search-evaluation/samadi-ai-multilingual-search-evaluation-en.ris)
+  [All 64 combinations · CSV](https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv) · [Data, code and tests · ZIP](https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Search-Judgments-1.0.zip) · [RIS](https://a-samadi.com/studies/ai-multilingual-search-evaluation/samadi-ai-multilingual-search-evaluation-en.ris) · [Try your own scores offline (ZIP)](https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip)
 - [AI vendor scorecard for tied results](https://a-samadi.com/studies/ai-vendor-scorecard/): Ahmadreza Samadi compares two fictional AI trials tied at 9 out of 12. Try the offline scorecard and see which shared error a two-file review can miss.
   In Ahmadreza Samadi’s fictional comparison, 7 of the 28 ways to choose two of eight agreements include the one shared mistake. Every file has seven possible partners. These are counts of possible pairs. If you draw uniformly within a row, the fraction gives the chance of including the wrong file. A reviewer can still miss the error after opening it. No supplier took this test. These constructed examples cannot tell you how often two real systems share an error or which one to buy.
-  [All 672 selections · CSV](https://a-samadi.com/studies/ai-vendor-scorecard/two-checks.csv) · [Inputs, code and tests · ZIP](https://a-samadi.com/studies/ai-vendor-scorecard/review-method.zip) · [RIS](https://a-samadi.com/studies/ai-vendor-scorecard/samadi-ai-vendor-scorecard-en.ris)
+  [All 672 selections · CSV](https://a-samadi.com/studies/ai-vendor-scorecard/two-checks.csv) · [Inputs, code and tests · ZIP](https://a-samadi.com/studies/ai-vendor-scorecard/review-method.zip) · [RIS](https://a-samadi.com/studies/ai-vendor-scorecard/samadi-ai-vendor-scorecard-en.ris) · [Try your own scores offline (ZIP)](https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip)
 - [Do AI answers cite the same links twice?](https://a-samadi.com/studies/ai-citation-stability/): Ahmadreza Samadi compared 48 AI answers to 24 business questions. Four pairs cited identical sets of links. See the data and compare two answers offline.
   In a separate test on one site, one text reader kept 12 of 156 section destinations when given full web addresses. All 12 were correct. The test covered text extraction before a model answered. Counting only website hosts made five of the 24 pairs look more similar. Two became full matches. Three went from no overlap to partial overlap. Each of 24 business questions was asked twice. Four pairs of answers cited exactly the same set of links. Thirteen shared some links and seven shared none.
   [All 24 pairs · CSV](https://a-samadi.com/studies/ai-citation-stability/citations.csv) · [Study and offline tool · ZIP](https://a-samadi.com/studies/ai-citation-stability/study.zip) · [Print the brief in English, Persian or Arabic · PDF](https://a-samadi.com/studies/ai-citation-stability/brief.pdf) · [Download this reference (RIS)](https://a-samadi.com/studies/ai-citation-stability/samadi-ai-citation-stability-en.ris) · [Try the offline citation checker](https://a-samadi.com/assets/resources/Samadi-Citation-Check-1.0.zip)
@@ -1655,6 +1655,14 @@ In Ahmadreza Samadi’s Arabic search experiment, changing only the digits in a 
 Ahmadreza Samadi (2026). Can AI search miss the same property ID?
 
 How to cite the cost example · 13 English references · RIS
+
+### How many answers got worse when the score went up?
+
+In Ahmadreza Samadi’s search test, four questions gained a useful answer and one lost it. The total rose from 123 to 126 out of 144. The test used fictional questions, one model, a fixed answer key and three visible results. In a separate exercise, two fictional suppliers each passed nine of twelve cases. Switching from A to B cost two passes and gained two others.
+
+Compare the tied suppliers · Check the search results
+
+Offline calculator and references (ZIP) Open the HTML file in your language. For citations, choose “additions” for these two studies or “all” for the full selection of 15 English, 15 Persian or 10 Arabic references. Translations cover the same work.
 
 ### Does a reported 90.0% pass a strict 90% target?
 
@@ -3396,6 +3404,24 @@ Offline scorecard · HTML Files without answers · ZIP Reviewer files and key ·
 
 Scoring instructions and examples
 
+## How do I compare two AI vendors on my own data?
+
+Give both suppliers the same cases. Set a pass rule before you start. Record one pass or fail per case ID for each supplier. Count a loss when A passes and B fails, and a gain when B passes and A fails.
+
+Two suppliers each pass 9 of the same 12 cases
+
+| Case | Lost | Gained | Changed |
+| --- | --- | --- | --- |
+| Fewest losses | 0 | 0 | 0 |
+| Worked example | 2 | 2 | 4 |
+| Most losses | 3 | 3 | 6 |
+
+Supplier B fails three cases. Any number from zero to three of those could be cases A passed. Each loss requires a gain to keep the scores tied. The outer rows show what the totals alone allow.
+
+In the first example, four cases change status. With equal scores, two must be losses and two must be gains. Before switching suppliers, ask for the two lost case IDs and check what each error would cost.
+
+Check the first row (CSV) · Try your own scores offline (ZIP)
+
 ## Reproduce the comparison
 
 Each system makes three errors. Four disagreements account for four of the six errors because each binary decision has one correct answer. The other two errors fall on a single file where both systems are wrong.
@@ -3484,6 +3510,24 @@ Download the file and open it in a browser. Replay the example or use anonymous 
 Offline checker · HTML Data, code and tests · ZIP
 
 Instructions and worked cases · Study ZIP on GitHub
+
+## How many answers can a better search score hide?
+
+A question passes if one of the first three articles answers it. With 123 passes before the edit and 126 after, how many questions could have lost their answer?
+
+The same 144 questions under one answer key
+
+| Case | Lost | Gained | Changed |
+| --- | --- | --- | --- |
+| Fewest losses | 0 | 3 | 3 |
+| Worked example | 1 | 4 | 5 |
+| Most losses | 18 | 21 | 39 |
+
+After the edit, 18 questions fail. All 18 could have passed before. In that case all 21 earlier failures would have to become passes. The outer rows use only the two scores. They ignore the rankings.
+
+In the actual run with the original key, five questions changed status. Subtract the net gain of three from five and divide by two. That leaves one loss, q095. Only a switch between pass and fail counts as a change here.
+
+Check the first row (CSV) · Try your own scores offline (ZIP)
 
 ## How I counted the answers
 
