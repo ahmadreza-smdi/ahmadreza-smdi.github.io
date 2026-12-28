@@ -18,6 +18,9 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 - [Business AI research and tools](https://a-samadi.com/studies/business-ai/): Ahmadreza Samadi’s guide to testing business AI. Compare review costs, check conflicting documents and interpret European adoption figures.
   In this fictional comparison, halving the price saves $10 on 100 attempts. With 80 accepted results either way, 20 extra minutes of review at $30 an hour use up the saving. Holding the quality rule fixed, every four fewer accepted results cut the available review time by five minutes in this example. I compared two rules on eight fictional jobs. Both follow any applicable instruction in the last three messages. When it is missing, one asks for it and the other guesses from a coworker’s remark. Guessing matched five final decisions and asking matched three. Only two replies under the guessing rule were justified by the messages shown. Asking earned all eight points on that measure. One guess missed an instruction to stop. These were scripted replies. No AI model was tested in this example. Before the demonstration, write down which message authorizes each action and when to pause. Ask both suppliers to keep the exact input and the reply. Check missed stops separately before you compare the price per accepted result. Eleven versions of Ahmadreza Samadi’s reference archive share the name research.zip. Download the offline file reader (ZIP). Extract the reader, open Identify.html and select the original file you saved. The reader checks 135 file versions on your device and lets you save a citation for an exact match. A match cannot confirm a study’s conclusions.
   [All 100 scenarios · CSV](https://a-samadi.com/studies/business-ai/review-limits.csv) · [Download the calculation and RIS references · ZIP](https://a-samadi.com/studies/business-ai/research.zip) · [Download the offline file reader (ZIP)](https://a-samadi.com/studies/business-ai/Samadi-File-References.zip) · [13 English references · RIS](https://a-samadi.com/studies/business-ai/sources-en.ris) · [English Atom feed](https://a-samadi.com/studies/business-ai/feed.xml)
+- [Multilingual search evaluation](https://a-samadi.com/studies/ai-multilingual-search-evaluation/): Ahmadreza Samadi tests 144 fictional support questions in English, Persian and Arabic. Find the answer a better search score hid and try the offline checker.
+  Ahmadreza Samadi compared 144 fictional questions at three results per question. With the answer key and simulated ratings for the old results, 18 pairs still need a label. Only six can affect the count. Trying yes and no for each gives 64 combinations. All 64 combinations improve the total. In 32, a previous success disappears. Counting possible choices cannot tell us how likely a reviewer is to make them. This example uses one model and fictional questions. It cannot establish that one language performs better than another.
+  [All 64 combinations · CSV](https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv) · [Data, code and tests · ZIP](https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Search-Judgments-1.0.zip) · [RIS](https://a-samadi.com/studies/ai-multilingual-search-evaluation/samadi-ai-multilingual-search-evaluation-en.ris)
 - [AI vendor scorecard for tied results](https://a-samadi.com/studies/ai-vendor-scorecard/): Ahmadreza Samadi compares two fictional AI trials tied at 9 out of 12. Try the offline scorecard and see which shared error a two-file review can miss.
   In Ahmadreza Samadi’s fictional comparison, 7 of the 28 ways to choose two of eight agreements include the one shared mistake. Every file has seven possible partners. These are counts of possible pairs. If you draw uniformly within a row, the fraction gives the chance of including the wrong file. A reviewer can still miss the error after opening it. No supplier took this test. These constructed examples cannot tell you how often two real systems share an error or which one to buy.
   [All 672 selections · CSV](https://a-samadi.com/studies/ai-vendor-scorecard/two-checks.csv) · [Inputs, code and tests · ZIP](https://a-samadi.com/studies/ai-vendor-scorecard/review-method.zip) · [RIS](https://a-samadi.com/studies/ai-vendor-scorecard/samadi-ai-vendor-scorecard-en.ris)
@@ -252,6 +255,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Do AI answers cite the same links twice? (Arabic)](https://a-samadi.com/ar/studies/ai-citation-stability/) · [Markdown](https://a-samadi.com/ar/studies/ai-citation-stability/index.md)
 * [How common is AI for administration in construction? (Arabic)](https://a-samadi.com/ar/studies/ai-construction-eu/) · [Markdown](https://a-samadi.com/ar/studies/ai-construction-eu/index.md)
 * [Did the AI see the instruction? (Arabic)](https://a-samadi.com/ar/studies/ai-instruction-test/) · [Markdown](https://a-samadi.com/ar/studies/ai-instruction-test/index.md)
+* [Search improved. Which question lost its answer? (Arabic)](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/) · [Markdown](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/index.md)
 * [Can AI search miss the same property ID? (Arabic)](https://a-samadi.com/ar/studies/ai-property-id-search/) · [Markdown](https://a-samadi.com/ar/studies/ai-property-id-search/index.md)
 * [How many real estate firms use AI for marketing or sales? (Arabic)](https://a-samadi.com/ar/studies/ai-real-estate-eu/) · [Markdown](https://a-samadi.com/ar/studies/ai-real-estate-eu/index.md)
 * [What share of transport and storage firms use AI for logistics? (Arabic)](https://a-samadi.com/ar/studies/ai-transport-storage-eu/) · [Markdown](https://a-samadi.com/ar/studies/ai-transport-storage-eu/index.md)
@@ -364,6 +368,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [How common is AI for administration in construction? (Persian)](https://a-samadi.com/fa/studies/ai-construction-eu/) · [Markdown](https://a-samadi.com/fa/studies/ai-construction-eu/index.md)
 * [In our test, a short prompt raised clear warnings from 56% to 94% (Persian)](https://a-samadi.com/fa/studies/ai-document-conflicts/) · [Markdown](https://a-samadi.com/fa/studies/ai-document-conflicts/index.md)
 * [Did the AI see the instruction? (Persian)](https://a-samadi.com/fa/studies/ai-instruction-test/) · [Markdown](https://a-samadi.com/fa/studies/ai-instruction-test/index.md)
+* [Search improved. Which question lost its answer? (Persian)](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/) · [Markdown](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/index.md)
 * [Can AI search miss the same property ID? (Persian)](https://a-samadi.com/fa/studies/ai-property-id-search/) · [Markdown](https://a-samadi.com/fa/studies/ai-property-id-search/index.md)
 * [How many real estate firms use AI for marketing or sales? (Persian)](https://a-samadi.com/fa/studies/ai-real-estate-eu/) · [Markdown](https://a-samadi.com/fa/studies/ai-real-estate-eu/index.md)
 * [Why did the AI summary miss a key clause? (Persian)](https://a-samadi.com/fa/studies/ai-summary-missing-clauses/) · [Markdown](https://a-samadi.com/fa/studies/ai-summary-missing-clauses/index.md)
@@ -473,6 +478,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [How common is AI for administration in construction? · Markdown](https://a-samadi.com/studies/ai-construction-eu/index.md)
 * [In our test, a short prompt raised clear warnings from 56% to 94% · Markdown](https://a-samadi.com/studies/ai-document-conflicts/index.md)
 * [Did the AI see the instruction? · Markdown](https://a-samadi.com/studies/ai-instruction-test/index.md)
+* [Search improved. Which question lost its answer? · Markdown](https://a-samadi.com/studies/ai-multilingual-search-evaluation/index.md)
 * [Can AI search miss the same property ID? · Markdown](https://a-samadi.com/studies/ai-property-id-search/index.md)
 * [How many real estate firms use AI for marketing or sales? · Markdown](https://a-samadi.com/studies/ai-real-estate-eu/index.md)
 * [Why did the AI summary miss a key clause? · Markdown](https://a-samadi.com/studies/ai-summary-missing-clauses/index.md)
@@ -3408,6 +3414,95 @@ AI assisted with analysis, code, writing and translation. No independent reviewe
 
 Can six extra doors go on the order? · Business AI research and tools
 
+Multilingual search evaluation · Fictional help centre
+
+# Search improved. Which question lost its answer?
+
+When I changed one example in a help centre, the first three results answered 126 questions instead of 123. Four questions gained a useful article. One lost it.
+
+Find the loss See all 64 cases Try the checker Cite this result
+
+Ahmadreza Samadi · AI-assisted analysis and writing
+
+Each trial starts at 123 of 144. Only the first uses the original key.
+
+| Final count | Gained | Lost |
+| --- | --- | --- |
+| 126 · Original | 4 | 1 |
+| 127 · Example A | 5 | 1 |
+| 127 · Example B | 4 | 0 |
+
+Both examples end at 127. Which one would you accept if every old success had to survive?
+
+## A cracked cup and a cash machine
+
+A customer wrote in Persian, “My order arrived, but the cup was cracked.” The damaged-item article kept the same search score. After I added a cash withdrawal example to another article in three languages, that article moved ahead of it.
+
+Look at the ranks for question q095. Would a customer who sees three results still find the damaged-item article?
+
+Check the answer
+
+No. It fell to fourth place. With four results the same article is visible both times. Ask the supplier to test the number of results a customer actually sees.
+
+Position for the Persian question q095
+
+| Article | Before | After |
+| --- | --- | --- |
+| Damaged item | 3 | 4 |
+| Cash retained | 16 | 3 |
+
+A smaller number means a higher position. The study key accepts the damaged-item article for this question.
+
+## What if reviewers accept a different answer?
+
+Ahmadreza Samadi compared 144 fictional questions at three results per question. With the answer key and simulated ratings for the old results, 18 pairs still need a label. Only six can affect the count. Trying yes and no for each gives 64 combinations. All 64 combinations · CSV
+
+Hypothetical combinations by final count · Ahmadreza Samadi
+
+| Answered | No losses | One loss |
+| --- | --- | --- |
+| 126 | 0 | 1 |
+| 127 | 1 | 5 |
+| 128 | 5 | 10 |
+| 129 | 10 | 10 |
+| 130 | 10 | 5 |
+| 131 | 5 | 1 |
+| 132 | 1 | 0 |
+
+Each row counts combinations. At 127 successes, five combinations lose the answer to q095 and one keeps it. In example A the reviewer accepts an alternative for q143. In B the reviewer accepts one for q095 instead. The original key rejects both alternatives.
+
+All 64 combinations improve the total. In 32, a previous success disappears. Counting possible choices cannot tell us how likely a reviewer is to make them.
+
+### Which result needs a human decision first?
+
+Ask whether the cash article is useful for the cracked cup. It is the only open decision that can reveal a loss. If your rule requires an improvement without losing a single answer, this one check settles it here. Check the other five to report exact totals.
+
+## Compare your own search results
+
+Download the file and open it in a browser. Replay the example or use anonymous question and article IDs. Keep the same questions and display limit for both runs. The tool works offline in English, Persian and Arabic.
+
+Offline checker · HTML Data, code and tests · ZIP
+
+Instructions and worked cases · Study ZIP on GitHub
+
+## How I counted the answers
+
+A question counts once if at least one displayed article helps. I compared the same questions before and after the edit. The remaining twelve unjudged pairs cannot change the count because those screens already contain a useful article.
+
+I chose edit 281 after examining one model’s rankings. I tested the alternatives after seeing the original results. No human review time or customer satisfaction was measured. Source rankings · Repeat the calculation
+
+This example uses one model and fictional questions. It cannot establish that one language performs better than another.
+
+### Cite this result
+
+In Ahmadreza Samadi’s 2026 test of 144 fictional support questions, four gained an answer and one lost it under the original key when only three results were shown. Multilingual search evaluation · RIS
+
+AI assisted with the code, analysis, writing and translation. No independent reviewer has checked this study.
+
+## Related decisions
+
+Which property IDs went missing? · How should buyers compare two suppliers who tie? · Business AI research and tools
+
 Business AI tests · Property search
 
 # Can AI search miss the same property ID?
@@ -3463,6 +3558,8 @@ Property 357 fell from first to 762nd. Property 128 went from 13th to 100th. It 
 I compared the longer lists after seeing the results. Both the digits and the list size changed. I did not measure review time.
 
 Compare the property IDs · CSV
+
+A help centre can answer more questions overall while losing an answer it used to find. Test the first three search results in English, Persian and Arabic.
 
 ## How many checks did the 554 matches take?
 
