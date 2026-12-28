@@ -6233,7 +6233,7 @@
     ]
   },
   "ar/studies/ai-cost-per-resolution/index.html": {
-    "prose_sha256": "490b76b98cdb9ea1582efbe3fe6998e7a69d2a79358861961ed907c03ff55167",
+    "prose_sha256": "6773b8bbebb8b5b8dce63e7a54cb243f849a5b38ee3a86eda20a69651e798bdc",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/studies/ai-cost-per-resolution/Samadi-Ticket-Cost-1.0.zip",
@@ -6243,7 +6243,8 @@
       "https://a-samadi.com/ar/studies/ai-cost-per-resolution/",
       "https://a-samadi.com/ar/studies/ai-cost-per-resolution/samadi-ai-cost-per-resolution-ar.ris",
       "https://a-samadi.com/ar/tools/compare-ai-offers/",
-      "https://a-samadi.com/ar/studies/business-ai/"
+      "https://a-samadi.com/ar/studies/business-ai/",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/resolution-cost-v1.0.0/examples/resolution/README.ar.md"
     ],
     "passages": [
       {
@@ -6289,11 +6290,17 @@
           "https://a-samadi.com/ar/tools/compare-ai-offers/",
           "https://a-samadi.com/ar/studies/business-ai/"
         ]
+      },
+      {
+        "sha256": "083c86969d2b14dfedfba32767eb755f504b8e2dc2c008189838342d0431eb66",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/resolution-cost-v1.0.0/examples/resolution/README.ar.md"
+        ]
       }
     ]
   },
   "fa/studies/ai-cost-per-resolution/index.html": {
-    "prose_sha256": "35d1861bd9dcd46da792af3769de6691c988587a18a51b535e59dd041a52f99f",
+    "prose_sha256": "6d6d6b2113fc63981e5d34b89fe71d1311a28a0bd31286f73c4f7b2835157dcc",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/studies/ai-cost-per-resolution/Samadi-Ticket-Cost-1.0.zip",
@@ -6303,7 +6310,8 @@
       "https://a-samadi.com/fa/studies/ai-cost-per-resolution/",
       "https://a-samadi.com/fa/studies/ai-cost-per-resolution/samadi-ai-cost-per-resolution-fa.ris",
       "https://a-samadi.com/fa/tools/ai-agent-cost-calculator/",
-      "https://a-samadi.com/fa/studies/business-ai/"
+      "https://a-samadi.com/fa/studies/business-ai/",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/resolution-cost-v1.0.0/examples/resolution/README.fa.md"
     ],
     "passages": [
       {
@@ -6349,11 +6357,17 @@
           "https://a-samadi.com/fa/tools/ai-agent-cost-calculator/",
           "https://a-samadi.com/fa/studies/business-ai/"
         ]
+      },
+      {
+        "sha256": "b793633ad030b840140079c0de288a7d0d1e3bc6753de26adc9479f9aa2a5113",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/resolution-cost-v1.0.0/examples/resolution/README.fa.md"
+        ]
       }
     ]
   },
   "studies/ai-cost-per-resolution/index.html": {
-    "prose_sha256": "b19076c24e38583e94573858eb6b3bac70276a8d0ca547b84868ea39f28d1d3c",
+    "prose_sha256": "9164bf653deb9b170f48075b1b26d34fee4eee0211478b4fb0699bc0ca7b5538",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/studies/ai-cost-per-resolution/Samadi-Ticket-Cost-1.0.zip",
@@ -6363,7 +6377,8 @@
       "https://a-samadi.com/studies/ai-cost-per-resolution/",
       "https://a-samadi.com/studies/ai-cost-per-resolution/samadi-ai-cost-per-resolution-en.ris",
       "https://a-samadi.com/tools/ai-agent-cost-calculator/",
-      "https://a-samadi.com/studies/business-ai/"
+      "https://a-samadi.com/studies/business-ai/",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/resolution-cost-v1.0.0/examples/resolution/README.md"
     ],
     "passages": [
       {
@@ -6408,6 +6423,12 @@
         "sources": [
           "https://a-samadi.com/tools/ai-agent-cost-calculator/",
           "https://a-samadi.com/studies/business-ai/"
+        ]
+      },
+      {
+        "sha256": "37d43ae0f05fd86addced333afb0a9503c0b3a16cdf7056b6af443b0a1404cfb",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/resolution-cost-v1.0.0/examples/resolution/README.md"
         ]
       }
     ]

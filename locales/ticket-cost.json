@@ -1,6 +1,6 @@
 {
   "published": "2026-12-29T02:04:44+03:30",
-  "modified": "2026-12-29T02:04:44+03:30",
+  "modified": "2026-12-29T02:32:49+03:30",
   "hashes": {
     "tickets.csv": "35d53d3ed4f5f7164499021040fc19301c42d66bb6d1c05816a05146a89b6460",
     "Samadi-Ticket-Cost-1.0.zip": "c099ec767609b97fd5ced690ddd9839f9da16c3f2c04a88d3e0300c5490e77a8"
@@ -58,7 +58,10 @@
       "note": "AI assisted with the example, code, writing and translation. No independent review.",
       "more": "Related tools and studies",
       "cost": "Cost per accepted result",
-      "hub": "Business AI studies"
+      "hub": "Business AI studies",
+      "pending_question": "What if both plans still have fixes awaiting confirmation?",
+      "pending_example": "Compare the highest possible cost per fix in one plan with the lowest in the other. In a separate fictional test, A has five confirmed fixes for a $56 batch and B has eight confirmed fixes. Each has one left to check. At $74.66 B wins in all four cases. At $74.67 A can win, even though both unit costs can round to $9.33.",
+      "pending_source": "Check the four outcomes on GitHub"
     },
     "fa": {
       "title": "هزینه هر تیکت حل‌شده با هوش مصنوعی",
@@ -107,7 +110,10 @@
       "note": "برای مثال، کد، نگارش و ترجمه از هوش مصنوعی کمک گرفته شده است. بررسی مستقل انجام نشده است.",
       "more": "ابزارها و مطالعات مرتبط",
       "cost": "هزینه هر نتیجه پذیرفته‌شده",
-      "hub": "مطالعات هوش مصنوعی در کسب‌وکار"
+      "hub": "مطالعات هوش مصنوعی در کسب‌وکار",
+      "pending_question": "اگر در هر دو طرح هنوز مواردی در انتظار تأیید باشند، چه کنیم؟",
+      "pending_example": "بیشترین هزینهٔ ممکن برای هر مورد در یک طرح را با کمترین هزینه در طرح دیگر مقایسه کنید. در مثالی فرضی و جداگانه، در هر طرح یک مورد در انتظار تأیید است. در طرح A با مبلغ کل ۵۶ دلار، پنج مورد و در طرح B هشت مورد تأیید شده است. با قیمت ۷۴٫۶۶ دلار، طرح B در هر چهار حالت ارزان‌تر است. با قیمت ۷۴٫۶۷ دلار، ممکن است طرح A ارزان‌تر باشد، هرچند هزینهٔ هر مورد پس از گرد کردن در هر دو طرح می‌تواند ۹٫۳۳ دلار باشد.",
+      "pending_source": "بررسی چهار حالت در گیت‌هاب"
     },
     "ar": {
       "title": "تكلفة حل تذكرة دعم بالذكاء الاصطناعي",
@@ -156,7 +162,10 @@
       "note": "استُخدم الذكاء الاصطناعي في المثال والبرمجة والكتابة والترجمة. لم تُجرَ مراجعة مستقلة.",
       "more": "أدوات ودراسات ذات صلة",
       "cost": "تكلفة النتيجة المقبولة",
-      "hub": "دراسات الذكاء الاصطناعي للأعمال"
+      "hub": "دراسات الذكاء الاصطناعي للأعمال",
+      "pending_question": "ماذا لو بقيت حلول قيد المتابعة في كلتا الخطتين؟",
+      "pending_example": "قارن أعلى تكلفة ممكنة للحل في إحدى الخطتين بأدنى تكلفة في الأخرى. في مثال افتراضي منفصل يبقى حل واحد قيد المتابعة في كل خطة. في الخطة A خمسة حلول مؤكدة بسعر إجمالي ٥٦ دولارًا وفي B ثمانية حلول مؤكدة. عند سعر ٧٤٫٦٦ دولارًا تكون B أرخص في الحالات الأربع. وعند ٧٤٫٦٧ دولارًا قد تكون A أرخص حتى لو ظهرت تكلفة الحل في كلتا الخطتين بعد التقريب بمبلغ ٩٫٣٣ دولارات.",
+      "pending_source": "راجع الحالات الأربع على غيت هب"
     }
   }
 }

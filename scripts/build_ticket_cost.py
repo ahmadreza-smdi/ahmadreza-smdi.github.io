@@ -139,6 +139,9 @@ def render(root, meta, lang, rows):
                        if v['first_repeat_hour'] else d['never']) for v in follow])
 
 
+    comparison = ('https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/'
+                  'resolution-cost-v1.0.0/examples/resolution/' +
+                  {'en': 'README.md', 'fa': 'README.fa.md', 'ar': 'README.ar.md'}[lang])
     calculator = 'compare-ai-offers/' if lang == 'ar' else 'ai-agent-cost-calculator/'
 
 
@@ -167,7 +170,9 @@ def render(root, meta, lang, rows):
 <p>{e('advice')}</p>
 <p>{e('limit')}</p>
 <p>{link(HOST+ROUTE+'Samadi-Ticket-Cost-1.0.zip','rebuild')}</p>
-<p>{e('unzip')}</p></section>
+<p>{e('unzip')}</p>
+<h3 id="pending">{e('pending_question')}</h3>
+<p>{e('pending_example')} {link(comparison,'pending_source')}</p></section>
 <section class="narrow" id="method"><h2>{e('method')}</h2>
 <p>{e('scope')} {link(HOST+ROUTE+'tickets.csv', 'data')}</p>
 <details><summary>{e('why')}</summary>

@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/ai-cost-per-resolution/"
 language: "ar"
 title: "تكلفة حل تذكرة دعم بالذكاء الاصطناعي | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/ai-cost-per-resolution/#page", "datePublished": "2026-12-29T02:04:44+03:30", "dateModified": "2026-12-29T02:04:44+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/ai-cost-per-resolution/#page", "datePublished": "2026-12-29T02:04:44+03:30", "dateModified": "2026-12-29T02:32:49+03:30"}]
 ---
 
 الدعم بالذكاء الاصطناعي · تجربة افتراضية
@@ -71,6 +71,10 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-cost-per-resolution/#page
 [تنزيل الحاسبة والبيانات والاختبارات (ZIP)](https://a-samadi.com/studies/ai-cost-per-resolution/Samadi-Ticket-Cost-1.0.zip)
 
 فكّ الضغط وافتح العربية.html. غيّر السعر أو عدد الحالات. تعمل الحاسبة دون اتصال.
+
+### ماذا لو بقيت حلول قيد المتابعة في كلتا الخطتين؟
+
+قارن أعلى تكلفة ممكنة للحل في إحدى الخطتين بأدنى تكلفة في الأخرى. في مثال افتراضي منفصل يبقى حل واحد قيد المتابعة في كل خطة. في الخطة A خمسة حلول مؤكدة بسعر إجمالي ٥٦ دولارًا وفي B ثمانية حلول مؤكدة. عند سعر ٧٤٫٦٦ دولارًا تكون B أرخص في الحالات الأربع. وعند ٧٤٫٦٧ دولارًا قد تكون A أرخص حتى لو ظهرت تكلفة الحل في كلتا الخطتين بعد التقريب بمبلغ ٩٫٣٣ دولارات. [راجع الحالات الأربع على غيت هب](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/resolution-cost-v1.0.0/examples/resolution/README.ar.md)
 
 ## كيف تتحقق من الحساب
 

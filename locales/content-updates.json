@@ -467,5 +467,20 @@
     "dateModified": "2026-12-29T00:41:23+03:30",
     "sourceCommit": "7e71b54fef93bbca1a41a128ff22d3b5b0da8702",
     "reason": "Linked supplier comparisons to a test of purchase rankings against a simple rule."
+  },
+  "studies/ai-cost-per-resolution/index.html": {
+    "dateModified": "2026-12-29T02:32:49+03:30",
+    "sourceCommit": "cd6e7a0dd4f2fb29a3d63479f336a0239d13731c",
+    "reason": "Added a separate fictional quote comparison for two plans with pending follow-up."
+  },
+  "fa/studies/ai-cost-per-resolution/index.html": {
+    "dateModified": "2026-12-29T02:32:49+03:30",
+    "sourceCommit": "cd6e7a0dd4f2fb29a3d63479f336a0239d13731c",
+    "reason": "Added a separate fictional quote comparison for two plans with pending follow-up."
+  },
+  "ar/studies/ai-cost-per-resolution/index.html": {
+    "dateModified": "2026-12-29T02:32:49+03:30",
+    "sourceCommit": "cd6e7a0dd4f2fb29a3d63479f336a0239d13731c",
+    "reason": "Added a separate fictional quote comparison for two plans with pending follow-up."
   }
 }
