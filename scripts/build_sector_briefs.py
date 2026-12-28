@@ -244,7 +244,8 @@ def render(root, meta, key, lang, amounts):
 <details><summary>{esc('reveal')}</summary><p>{esc('decision')}</p></details>
 <h3>{esc('repeat')}</h3><p>{esc('measure')}</p>
 <p>{link(here + spec['path'], d['link'])}</p>
-<h3 id="compare-files">{escape(comparison['question'], quote=False)}</h3><p>{escape(comparison['paragraph'], quote=False)} {case_links}</p></section>
+<h3 id="compare-files">{escape(comparison['question'], quote=False)}</h3><p>{escape(comparison['paragraph'], quote=False)} {case_links}</p>
+<p>{link(here+'studies/ai-vendor-scorecard/', d['nextCheck'])}</p></section>
 <section class="narrow" id="data"><h2>{esc('method')}</h2>
 <p>{esc('source')}</p>
 <p>{esc('read')}</p>

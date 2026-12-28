@@ -120,6 +120,7 @@ def main():
             "studies/ai-adoption-gap/index.html", "fa/studies/ai-adoption-gap/index.html",
             "studies/ai-citation-stability/index.html", "fa/studies/ai-citation-stability/index.html", "ar/studies/ai-citation-stability/index.html",
             "studies/ai-booking-confirmations/index.html", "fa/studies/ai-booking-confirmations/index.html", "ar/studies/ai-booking-confirmations/index.html",
+            "studies/ai-vendor-scorecard/index.html", "fa/studies/ai-vendor-scorecard/index.html", "ar/studies/ai-vendor-scorecard/index.html",
             "studies/ai-property-id-search/index.html", "fa/studies/ai-property-id-search/index.html", "ar/studies/ai-property-id-search/index.html",
             "studies/ai-real-estate-eu/index.html", "fa/studies/ai-real-estate-eu/index.html", "ar/studies/ai-real-estate-eu/index.html",
             "studies/ai-construction-eu/index.html", "fa/studies/ai-construction-eu/index.html", "ar/studies/ai-construction-eu/index.html",

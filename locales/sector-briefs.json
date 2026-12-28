@@ -28,7 +28,8 @@
       "other": "Compare other sectors",
       "licence": "Source tables updated 15 December 2026. Ahmadreza Samadi selected and compared the figures. Eurostat does not endorse this interpretation. AI assisted with analysis, code, writing and translation. No independent review.",
       "hub": "Which businesses actually use AI for a specific task? Compare the share of all firms with the share of AI users in three EU sectors. Each example includes a supplier test.",
-      "preview": "In 2026, {all} of EU {sector} firms with 10+ people reported AI use for {task}. Among AI users, the rate was {users}."
+      "preview": "In 2026, {all} of EU {sector} firms with 10+ people reported AI use for {task}. Among AI users, the rate was {users}.",
+      "nextCheck": "Which agreements should you check when two AI suppliers tie?"
     },
     "fa": {
       "scope": "شرکت‌های اتحادیهٔ اروپا · ۲۰۲۶",
@@ -57,7 +58,8 @@
       "other": "بخش‌های دیگر را مقایسه کنید",
       "licence": "جدول‌های منبع در ۱۵ دسامبر ۲۰۲۶ به‌روز شدند. احمدرضا صمدی ارقام را انتخاب و مقایسه کرده است. این تفسیر تأییدیهٔ یورواستات را ندارد. در تحلیل، برنامه‌نویسی، نگارش و ترجمه از هوش مصنوعی کمک گرفته شده است. بازبینی مستقل انجام نشده است.",
       "hub": "چند درصد از شرکت‌ها برای کاری مشخص از هوش مصنوعی استفاده می‌کنند؟ سهم کل شرکت‌ها و سهم کاربران هوش مصنوعی را در سه بخش اتحادیهٔ اروپا مقایسه کنید. برای هر بخش یک آزمون ارزیابی فروشنده آمده است.",
-      "preview": "در ۲۰۲۶، {all} شرکت‌های {sector} اتحادیهٔ اروپا با حداقل ۱۰ شاغل از هوش مصنوعی در {task} استفاده کردند. سهم میان کاربرانش {users} بود."
+      "preview": "در ۲۰۲۶، {all} شرکت‌های {sector} اتحادیهٔ اروپا با حداقل ۱۰ شاغل از هوش مصنوعی در {task} استفاده کردند. سهم میان کاربرانش {users} بود.",
+      "nextCheck": "وقتی امتیاز دو سامانه برابر است کدام موارد توافق را بررسی کنیم؟"
     },
     "ar": {
       "scope": "شركات الاتحاد الأوروبي · ٢٠٢٦",
@@ -86,7 +88,8 @@
       "other": "قارن بالقطاعات الأخرى",
       "licence": "حُدّثت جداول المصدر في ١٥ ديسمبر ٢٠٢٦. اختار أحمدرضا صمدي الأرقام وقارن بينها. لا يمثّل التفسير رأي يوروستات. استُخدم الذكاء الاصطناعي للمساعدة في التحليل والبرمجة والكتابة والترجمة. لم تُجرَ مراجعة مستقلة.",
       "hub": "ما نسبة الشركات التي تستخدم الذكاء الاصطناعي لمهمّة محدّدة؟ قارن بين جميع الشركات ومستخدمي الذكاء الاصطناعي في ثلاثة قطاعات أوروبية. لكلّ قطاع اختبار للمورّد.",
-      "preview": "في ٢٠٢٦ استخدمت {all} من شركات {sector} بالاتحاد الأوروبي ذات ١٠ عاملين فأكثر الذكاء الاصطناعي {task}. وبلغت النسبة بين مستخدميه {users}."
+      "preview": "في ٢٠٢٦ استخدمت {all} من شركات {sector} بالاتحاد الأوروبي ذات ١٠ عاملين فأكثر الذكاء الاصطناعي {task}. وبلغت النسبة بين مستخدميه {users}.",
+      "nextCheck": "إذا تعادل مورّدان فأي حالات الاتفاق تراجع؟"
     }
   },
   "sectors": {
@@ -512,5 +515,5 @@
       }
     }
   },
-  "modified": "2026-12-28T22:05:55+03:30"
+  "modified": "2026-12-28T22:25:52+03:30"
 }

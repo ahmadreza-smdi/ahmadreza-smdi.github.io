@@ -49,6 +49,7 @@ CORE_PATHS = (
 # An ordered reading path through the work, with one primary entry per page.
 BUSINESS_PATHS = (
     'studies/business-ai/',
+    'studies/ai-vendor-scorecard/',
     'studies/ai-citation-stability/',
     'studies/ai-real-estate-eu/',
     'studies/ai-construction-eu/',
@@ -72,6 +73,11 @@ BUSINESS_PATHS = (
 # Keep findings, scope and caveats together. Check every sentence against visible
 # source copy. A missing qualification needs review, never silent removal.
 SOURCE_NOTES = {
+    'studies/ai-vendor-scorecard/': (
+        'In Ahmadreza Samadi’s fictional comparison, 7 of the 28 ways to choose two of eight agreements include the one shared mistake. Every file has seven possible partners.',
+        'These are counts of possible pairs. If you draw uniformly within a row, the fraction gives the chance of including the wrong file. A reviewer can still miss the error after opening it.',
+        'No supplier took this test. These constructed examples cannot tell you how often two real systems share an error or which one to buy.',
+    ),
     'tools/ai-support-retest/': (
         'In one split of a GPT-4.1 simulation, 30 tasks passed twice. Eight of those failed at least one of the two remaining checks.',
         'These figures cannot predict customer incidents or rank today’s products.',
@@ -163,6 +169,7 @@ SOURCE_NOTES = {
     ),
 }
 STUDY_FILES = {
+    'studies/ai-vendor-scorecard/': ('two-checks.csv', 'review-method.zip', 'samadi-ai-vendor-scorecard-en.ris'),
     'writing/property-data-enrichment.html': ('/assets/resources/samadi-photo-returns-v1.csv', '/assets/resources/Samadi-Photo-Returns-1.0.zip'),
     'studies/ai-document-conflicts/': ('breakdown.csv', 'rebuild.zip'),
     'studies/business-ai-adoption/': ('report.pdf', 'reproduce.zip', 'samadi-business-ai-adoption-en.ris'),

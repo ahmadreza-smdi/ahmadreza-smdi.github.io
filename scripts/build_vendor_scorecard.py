@@ -1,0 +1,185 @@
+"""Build the three AI vendor scorecard studies manually from the local review table."""
+import argparse
+from collections import defaultdict
+import csv
+import hashlib
+from html import escape, unescape
+import json
+from pathlib import Path
+import re
+from build_sector_briefs import table
+
+ROOT = Path(__file__).resolve().parents[1]
+HOST = 'https://a-samadi.com/'
+LOCALES = {'en': '', 'fa': 'fa/', 'ar': 'ar/'}
+ORIGINAL = 'studies/ai-property-id-search/'
+SLUG = 'ai-vendor-scorecard'
+ROUTE = 'studies/' + SLUG + '/'
+GITHUB = 'https://github.com/ahmadreza-smdi/ai-decision-check/'
+VERSION = 'vendor-scorecard-v1.0.0'
+FILES = GITHUB + 'releases/download/' + VERSION + '/'
+GUIDES = {'en': 'README.md', 'fa': 'fa.md', 'ar': 'ar.md'}
+SOURCES = GITHUB + 'blob/' + VERSION + '/vendors/'
+
+
+def require(ok, message):
+    if not ok:
+        raise ValueError(message)
+
+
+def counts(root, meta):
+    for name in ('two-checks.csv', 'review-method.zip'):
+        source = root / ROUTE / name
+        require(hashlib.sha256(source.read_bytes()).hexdigest() == meta['hashes'][name],
+                'Recheck the agreement exercise inputs')
+    cases = defaultdict(list)
+    with (root / ROUTE / 'two-checks.csv').open(encoding='utf-8', newline='') as f:
+        for row in csv.DictReader(f):
+            cases[row['errors_A'], row['errors_B']].append(row)
+    require(len(cases) == 24 and all(len(rows) == 28 for rows in cases.values()),
+            'Expected 24 trial comparisons with 28 selections each')
+    fractions = {}
+    for pair, rows in cases.items():
+        direction = rows[0]['wrong_decision']
+        for label, amount in [('any', None), ('onlyyes', '2'), ('onlyno', '0'), ('each', '1')]:
+            picks = [r for r in rows if amount is None or r['approvals_picked'] == amount]
+            result = (sum(int(r['includes_error']) for r in picks), len(picks))
+            previous = fractions.setdefault((label, direction), result)
+            require(result == previous, 'The same decision type must have the same counts')
+    first = cases['C28 K37 D75', 'C28 G53 N27'][0]
+    require(first['wrong_id'] == 'C28' and
+            cases['C28 K37 D75', 'R94 G53 D75'][0]['wrong_id'] == 'D75',
+            'Check example files')
+    return first, fractions
+
+
+def render(root, meta, lang, first, fractions):
+    here = HOST + LOCALES[lang]
+    url = here + ROUTE
+    d = meta['languages'][lang]
+    number = lambda n: str(n).translate(str.maketrans('0123456789', meta['digits'][lang]))
+    template = (root / LOCALES[lang] / ORIGINAL / 'index.html').read_text(encoding='utf8')
+    pre = template.split('<main id="main">', 1)[0]
+    end = template[template.index('<!-- follow-subscribe:start -->'):]
+    byline = template.split('<p class="by">', 1)[1].split('</p>', 1)[0]
+    old = re.search(r'<title>(.*?)</title>', pre)[1]
+    description = re.search(r'<meta name="description" content="([^"]+)">', pre)[1]
+    author = unescape(old.split(' | ')[-1])
+    title = d['title'] + ' | ' + author
+    require(len(title) <= 60 and 120 <= len(d['desc']) <= 160 and author in d['desc'],
+            'Review search preview for ' + lang)
+    graphs = re.findall(r'<script type="application/ld\+json">(.*?)</script>', pre, re.S)
+    graph = json.loads(graphs[0].replace(ORIGINAL, ROUTE))
+    page, dataset, trail = graph['@graph']
+    page.update(name=title, description=d['desc'], datePublished=meta['published'],
+                dateModified=meta['published'])
+    trail['itemListElement'][-1].update(name=d['name'])
+    source = SOURCES + 'review-pairs.csv'
+    downloads = [dict({'@type': 'DataDownload'}, name=d[label],
+                      contentUrl=HOST + ROUTE + file, encodingFormat=mime)
+                 for label, file, mime in [('data', 'two-checks.csv', 'text/csv'),
+                                            ('rebuild', 'review-method.zip', 'application/zip')]]
+    dataset.update(name=d['title'], description=d['scope'], isBasedOn=[source],
+                   distribution=downloads)
+    pre = pre.replace(graphs[0], json.dumps(graph, indent=2, ensure_ascii=False)).replace(ORIGINAL, ROUTE)
+    require(pre.count(old) == pre.count(description) == 3, 'Review the share previews')
+    pre = pre.replace(old, escape(title)).replace(description, escape(d['desc']))
+    pre = re.sub(r'<span aria-current="page">[^<]+</span>', '<span aria-current="page">' +
+                 escape(d['name']) + '</span>', pre)
+    profile = here + 'about.html'
+    if '<link rel="author"' not in pre:
+        mark = '<meta name="author" content="' + escape(author) + '">'
+        pre = pre.replace(mark, mark + '<link rel="author" href="' + profile +
+                          '" hreflang="' + lang + '" title="' + escape(author) + '">')
+    require(profile in byline and pre.count('<link rel="author"') == 1 and
+            '<link rel="author" href="' + profile + '"' in pre and ORIGINAL not in pre,
+            'Verify the author, template and canonical')
+    e = lambda key: escape(d[key], quote=False)
+    link = lambda address, label: '<a href="' + escape(address) + '">' + escape(d[label]) + '</a>'
+    anchors = ' '.join(link('#' + target, label) for target, label in
+                       [('scorecard', 'cta'), ('try', 'try'), ('results', 'proof'), ('cite', 'cite')])
+    preview = table(d['caption'], d['states'].split('|'), [
+        (d['approval'], number(5), d['no']), (d['rejection'], number(3), d['no']),
+        (d['split'], number(4), d['yes'])])
+    example = table(d['ids'], d['keys'].split('|'), [
+        (d['approval'], first['approvals']), (d['rejection'], first['rejections'])])
+    for key in ('approvals', 'rejections'):
+        ids = first[key]
+        example = example.replace(ids, '<bdi dir="ltr">' + ids + '</bdi>')
+
+    def fraction(label, direction):
+        a, b = fractions[label, direction]
+        return d['ratio'].format(a=number(a), b=number(b))
+
+    results = table(d['policy'], d['cols'].split('|'), [
+        (d[key], fraction(key, 'approval'), fraction(key, 'rejection'))
+        for key in ('any', 'onlyyes', 'onlyno', 'each')])
+    filename = 'samadi-' + SLUG + '-' + lang + '.ris'
+    article = f"""<main id="main"><article>
+<div class="hero"><div class="wrap">
+<div><div class="eyebrow">{e('kicker')}</div>
+<h1>{e('head')}</h1>
+<p class="intro">{e('lead')}</p>
+<div class="actions">{anchors}</div>
+<p class="by">{byline}</p></div>
+<figure>{preview}
+<p>{e('hint')}</p></figure></div></div>
+<div class="wrap">
+<section class="block" id="try"><div><h2>{e('first')}</h2>
+<p>{e('body')}</p>
+<details><summary>{e('load')}</summary><p>{e('loadtext')} {link(here+'studies/ai-transport-storage-eu/#compare-files', 'compare')}</p></details>
+<details><summary>{e('list')}</summary><p>{e('listtext')} {link(here+'studies/ai-real-estate-eu/#compare-files', 'compare2')}</p></details>
+</div><figure>{example}</figure></section>
+<section class="narrow" id="results"><h2>{e('how')}</h2>
+<p>{e('scope')} {link(HOST+ROUTE+'two-checks.csv', 'data')}</p>
+{results}
+<p>{e('read')}</p>
+<p>{e('limit')}</p>
+<h3>{e('decision')}</h3><p>{e('advice')}</p></section>
+<section class="narrow" id="scorecard"><h2>{e('get')}</h2>
+<p>{e('step')}</p>
+<div class="actions">{link(FILES+'Samadi-Twelve-Decisions.html','reader')} {link(FILES+'Samadi-Twelve-Files-1.0.zip','test')} {link(FILES+'Samadi-Twelve-Decisions-1.0.zip','answers')}</div>
+<p>{link(SOURCES+GUIDES[lang],'link')}</p></section>
+<section class="narrow" id="method"><h2>{e('method')}</h2>
+<p>{e('formula')}</p>
+<p>{e('basis')} {link(source,'src')} · {link(HOST+ROUTE+'review-method.zip','rebuild')}</p>
+<p>{e('warning')}</p>
+<h3 id="cite">{e('cite')}</h3>
+<p>{escape(author)} ({number(2026)}). {link(url,'title')} · <a href="{url+filename}" download="{filename}">RIS</a></p>
+<p class="by">{e('note')}</p></section>
+<section class="narrow" id="related"><h2>{e('more')}</h2>
+<p>{link(here+'studies/ai-construction-eu/#compare-files','third')} · {link(here+'studies/business-ai/','hub')}</p></section>
+</div>
+"""
+    ris = ('TY  - ELEC\nAU  - Samadi, Ahmadreza\nTI  - ' + d['title'] + '\nPY  - 2026\nLA  - ' +
+           lang + '\nUR  - ' + url + '\nN1  - ' + d['warning'] + '\nER  -\n')
+    return pre + article + end, filename, ris
+
+
+def outputs(root):
+    meta = json.loads((root / 'locales/vendor-scorecard.json').read_text(encoding='utf-8'))
+    first, fractions = counts(root, meta)
+    out = {}
+    for lang, prefix in LOCALES.items():
+        page, name, reference = render(root, meta, lang, first, fractions)
+        out[prefix + ROUTE + 'index.html'] = page
+        out[prefix + ROUTE + name] = reference
+    return out
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    mode = parser.add_mutually_exclusive_group(required=True)
+    mode.add_argument('--check', action='store_true')
+    mode.add_argument('--write', action='store_true')
+    args = parser.parse_args()
+    pages = outputs(ROOT)
+    for path, content in pages.items():
+        dest = ROOT / path
+        require(dest.resolve() == dest, 'Unexpected symlink')
+        if args.write:
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            dest.write_bytes(content.encode('utf-8'))
+        elif not dest.is_file() or dest.read_bytes() != content.encode('utf-8'):
+            raise SystemExit('Stale vendor scorecard file ' + path)
+    print(f'Checked {len(pages)} vendor scorecard files.')

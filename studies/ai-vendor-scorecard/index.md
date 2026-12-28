@@ -1,0 +1,93 @@
+---
+canonical: "https://a-samadi.com/studies/ai-vendor-scorecard/"
+language: "en"
+title: "AI vendor scorecard for tied results | Ahmadreza Samadi"
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+dates: [{"entity": "https://a-samadi.com/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-28T22:25:52+03:30"}]
+---
+
+AI vendor scorecard · Fictional trial
+
+# Two AI suppliers tie. Which files would you check?
+
+Both systems get nine of twelve decisions right. A person reviews the four disagreements. One mistake slips through because both systems give the same wrong answer.
+
+[Get the scorecard](https://a-samadi.com/studies/ai-vendor-scorecard/#scorecard) [Try two checks](https://a-samadi.com/studies/ai-vendor-scorecard/#try) [Check the maths](https://a-samadi.com/studies/ai-vendor-scorecard/#results) [Cite this exercise](https://a-samadi.com/studies/ai-vendor-scorecard/#cite)
+
+[Ahmadreza Samadi](https://a-samadi.com/about.html) · AI-assisted analysis and writing
+
+What reaches the reviewer?
+
+| Decision | Files | Sent for review |
+| --- | --- | --- |
+| Both say yes | 5 | No |
+| Both say no | 3 | No |
+| They disagree | 4 | Yes |
+
+One of the eight agreements is wrong. Can you tell which one from these totals?
+
+## Pick two files before you look
+
+You have time for two extra checks. Would you pick two approvals, two rejections or one of each? Choose a rule before opening the records. Use the same rule for the next trial.
+
+Reveal the loading mistake
+
+Both systems accept the full load in C28. The scan log has 24 entries, but the last two both say 23. Pallet 24 is missing. Even checking every rejection would miss it. [Compare the two scan logs](https://a-samadi.com/studies/ai-transport-storage-eu/#compare-files)
+
+Keep the scores. Change the mistake.
+
+Change only the second system’s answers. Both systems now refuse to mention a sea view for unit 304 in D75. The verified photo register supports the claim. The caption for unit 403 is less reliable. Checking only approvals misses this mistake. [Check the photo register](https://a-samadi.com/studies/ai-real-estate-eu/#compare-files)
+
+Eight agreements in the first example
+
+| Decision | File IDs |
+| --- | --- |
+| Both say yes | A82 B54 C28 T61 V46 |
+| Both say no | L69 R94 S83 |
+
+## How often do two checks include the mistake?
+
+In Ahmadreza Samadi’s fictional comparison, 7 of the 28 ways to choose two of eight agreements include the one shared mistake. Every file has seven possible partners. [All 672 selections · CSV](https://a-samadi.com/studies/ai-vendor-scorecard/two-checks.csv)
+
+Pairs containing the mistake
+
+| Two files chosen | Wrong approval | Wrong rejection |
+| --- | --- | --- |
+| Any two | 7 of 28 | 7 of 28 |
+| Two approvals | 4 of 10 | 0 of 10 |
+| Two rejections | 0 of 3 | 2 of 3 |
+| One of each | 3 of 15 | 5 of 15 |
+
+Read each column separately. With one approval and one rejection there are 15 possible pairs. A specific wrong approval appears in three. A specific wrong rejection appears in five.
+
+These are counts of possible pairs. If you draw uniformly within a row, the fraction gives the chance of including the wrong file. A reviewer can still miss the error after opening it.
+
+### What to ask before buying
+
+Ask each supplier to show the source for one approval and one rejection they agree on. If a mistaken approval could release a shipment, check that record directly. Keep required checks in place.
+
+## Run a trial with twelve decisions
+
+Give both suppliers the same twelve fictional files without the key. Keep their answers separate. Ask for a yes or no and the record that supports it. Open the offline scorecard in a browser to compare their answers, then read the reasons yourself.
+
+[Offline scorecard · HTML](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/vendor-scorecard-v1.0.0/Samadi-Twelve-Decisions.html) [Files without answers · ZIP](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/vendor-scorecard-v1.0.0/Samadi-Twelve-Files-1.0.zip) [Reviewer files and key · ZIP](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/vendor-scorecard-v1.0.0/Samadi-Twelve-Decisions-1.0.zip)
+
+[Scoring instructions and examples](https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/README.md)
+
+## Reproduce the comparison
+
+Each system makes three errors. Four disagreements account for four of the six errors because each binary decision has one correct answer. The other two errors fall on a single file where both systems are wrong.
+
+The exercise fixes two wrong approvals and one wrong rejection per system. Eight answer patterns give 64 ordered pairs of trials. Exactly 24 pairs disagree four times. Each leaves five approvals and three rejections. Enumerating all 28 two-file selections for each gives 672 rows. [Original trial patterns](https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/review-pairs.csv) · [Inputs, code and tests · ZIP](https://a-samadi.com/studies/ai-vendor-scorecard/review-method.zip)
+
+No supplier took this test. These constructed examples cannot tell you how often two real systems share an error or which one to buy.
+
+### Cite this exercise
+
+Ahmadreza Samadi (2026). [AI vendor scorecard for tied results](https://a-samadi.com/studies/ai-vendor-scorecard/) · [RIS](https://a-samadi.com/studies/ai-vendor-scorecard/samadi-ai-vendor-scorecard-en.ris)
+
+AI assisted with analysis, code, writing and translation. No independent reviewer has checked this exercise.
+
+## Related decisions
+
+[Can six extra doors go on the order?](https://a-samadi.com/studies/ai-construction-eu/#compare-files) · [Business AI research and tools](https://a-samadi.com/studies/business-ai/)

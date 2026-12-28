@@ -18,6 +18,9 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 - [Business AI research and tools](https://a-samadi.com/studies/business-ai/): Ahmadreza Samadi’s guide to testing business AI. Compare review costs, check conflicting documents and interpret European adoption figures.
   In this fictional comparison, halving the price saves $10 on 100 attempts. With 80 accepted results either way, 20 extra minutes of review at $30 an hour use up the saving. Holding the quality rule fixed, every four fewer accepted results cut the available review time by five minutes in this example. I compared two rules on eight fictional jobs. Both follow any applicable instruction in the last three messages. When it is missing, one asks for it and the other guesses from a coworker’s remark. Guessing matched five final decisions and asking matched three. Only two replies under the guessing rule were justified by the messages shown. Asking earned all eight points on that measure. One guess missed an instruction to stop. These were scripted replies. No AI model was tested in this example. Before the demonstration, write down which message authorizes each action and when to pause. Ask both suppliers to keep the exact input and the reply. Check missed stops separately before you compare the price per accepted result. Eleven versions of Ahmadreza Samadi’s reference archive share the name research.zip. Download the offline file reader (ZIP). Extract the reader, open Identify.html and select the original file you saved. The reader checks 135 file versions on your device and lets you save a citation for an exact match. A match cannot confirm a study’s conclusions.
   [All 100 scenarios · CSV](https://a-samadi.com/studies/business-ai/review-limits.csv) · [Download the calculation and RIS references · ZIP](https://a-samadi.com/studies/business-ai/research.zip) · [Download the offline file reader (ZIP)](https://a-samadi.com/studies/business-ai/Samadi-File-References.zip) · [13 English references · RIS](https://a-samadi.com/studies/business-ai/sources-en.ris) · [English Atom feed](https://a-samadi.com/studies/business-ai/feed.xml)
+- [AI vendor scorecard for tied results](https://a-samadi.com/studies/ai-vendor-scorecard/): Ahmadreza Samadi compares two fictional AI trials tied at 9 out of 12. Try the offline scorecard and see which shared error a two-file review can miss.
+  In Ahmadreza Samadi’s fictional comparison, 7 of the 28 ways to choose two of eight agreements include the one shared mistake. Every file has seven possible partners. These are counts of possible pairs. If you draw uniformly within a row, the fraction gives the chance of including the wrong file. A reviewer can still miss the error after opening it. No supplier took this test. These constructed examples cannot tell you how often two real systems share an error or which one to buy.
+  [All 672 selections · CSV](https://a-samadi.com/studies/ai-vendor-scorecard/two-checks.csv) · [Inputs, code and tests · ZIP](https://a-samadi.com/studies/ai-vendor-scorecard/review-method.zip) · [RIS](https://a-samadi.com/studies/ai-vendor-scorecard/samadi-ai-vendor-scorecard-en.ris)
 - [Do AI answers cite the same links twice?](https://a-samadi.com/studies/ai-citation-stability/): Ahmadreza Samadi compared 48 AI answers to 24 business questions. Four pairs cited identical sets of links. See the data and compare two answers offline.
   In a separate test on one site, one text reader kept 12 of 156 section destinations when given full web addresses. All 12 were correct. The test covered text extraction before a model answered. Counting only website hosts made five of the 24 pairs look more similar. Two became full matches. Three went from no overlap to partial overlap. Each of 24 business questions was asked twice. Four pairs of answers cited exactly the same set of links. Thirteen shared some links and seven shared none.
   [All 24 pairs · CSV](https://a-samadi.com/studies/ai-citation-stability/citations.csv) · [Study and offline tool · ZIP](https://a-samadi.com/studies/ai-citation-stability/study.zip) · [Print the brief in English, Persian or Arabic · PDF](https://a-samadi.com/studies/ai-citation-stability/brief.pdf) · [Download this reference (RIS)](https://a-samadi.com/studies/ai-citation-stability/samadi-ai-citation-stability-en.ris) · [Try the offline citation checker](https://a-samadi.com/assets/resources/Samadi-Citation-Check-1.0.zip)
@@ -252,6 +255,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Can AI search miss the same property ID? (Arabic)](https://a-samadi.com/ar/studies/ai-property-id-search/) · [Markdown](https://a-samadi.com/ar/studies/ai-property-id-search/index.md)
 * [How many real estate firms use AI for marketing or sales? (Arabic)](https://a-samadi.com/ar/studies/ai-real-estate-eu/) · [Markdown](https://a-samadi.com/ar/studies/ai-real-estate-eu/index.md)
 * [What share of transport and storage firms use AI for logistics? (Arabic)](https://a-samadi.com/ar/studies/ai-transport-storage-eu/) · [Markdown](https://a-samadi.com/ar/studies/ai-transport-storage-eu/index.md)
+* [Two AI suppliers tie. Which files would you check? (Arabic)](https://a-samadi.com/ar/studies/ai-vendor-scorecard/) · [Markdown](https://a-samadi.com/ar/studies/ai-vendor-scorecard/index.md)
 * [Business AI research and tools (Arabic)](https://a-samadi.com/ar/studies/business-ai/) · [Markdown](https://a-samadi.com/ar/studies/business-ai/index.md)
 * [Rent vs owning: what do the cash-budget scenarios show? (Arabic)](https://a-samadi.com/ar/studies/rent-own-2026/) · [Markdown](https://a-samadi.com/ar/studies/rent-own-2026/index.md)
 * [AI support agent retest calculator (Arabic)](https://a-samadi.com/ar/tools/ai-support-retest/) · [Markdown](https://a-samadi.com/ar/tools/ai-support-retest/index.md)
@@ -364,6 +368,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [How many real estate firms use AI for marketing or sales? (Persian)](https://a-samadi.com/fa/studies/ai-real-estate-eu/) · [Markdown](https://a-samadi.com/fa/studies/ai-real-estate-eu/index.md)
 * [Why did the AI summary miss a key clause? (Persian)](https://a-samadi.com/fa/studies/ai-summary-missing-clauses/) · [Markdown](https://a-samadi.com/fa/studies/ai-summary-missing-clauses/index.md)
 * [What share of transport and storage firms use AI for logistics? (Persian)](https://a-samadi.com/fa/studies/ai-transport-storage-eu/) · [Markdown](https://a-samadi.com/fa/studies/ai-transport-storage-eu/index.md)
+* [Two AI suppliers tie. Which files would you check? (Persian)](https://a-samadi.com/fa/studies/ai-vendor-scorecard/) · [Markdown](https://a-samadi.com/fa/studies/ai-vendor-scorecard/index.md)
 * [AI use rose from 19.9% to 32.5% in a year among EU firms with 10+ people (Persian)](https://a-samadi.com/fa/studies/business-ai-adoption/) · [Markdown](https://a-samadi.com/fa/studies/business-ai-adoption/index.md)
 * [Business AI research and tools (Persian)](https://a-samadi.com/fa/studies/business-ai/) · [Markdown](https://a-samadi.com/fa/studies/business-ai/index.md)
 * [Rent vs owning: what do the cash-budget scenarios show? (Persian)](https://a-samadi.com/fa/studies/rent-own-2026/) · [Markdown](https://a-samadi.com/fa/studies/rent-own-2026/index.md)
@@ -472,6 +477,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [How many real estate firms use AI for marketing or sales? · Markdown](https://a-samadi.com/studies/ai-real-estate-eu/index.md)
 * [Why did the AI summary miss a key clause? · Markdown](https://a-samadi.com/studies/ai-summary-missing-clauses/index.md)
 * [What share of transport and storage firms use AI for logistics? · Markdown](https://a-samadi.com/studies/ai-transport-storage-eu/index.md)
+* [Two AI suppliers tie. Which files would you check? · Markdown](https://a-samadi.com/studies/ai-vendor-scorecard/index.md)
 * [AI use rose from 19.9% to 32.5% in a year among EU firms with 10+ people · Markdown](https://a-samadi.com/studies/business-ai-adoption/index.md)
 * [Business AI research and tools · Markdown](https://a-samadi.com/studies/business-ai/index.md)
 * [Start with the place.Keep the evidence in view. · Markdown](https://a-samadi.com/studies/explorer.md)
@@ -3298,6 +3304,92 @@ The benchmark team supplied the simulated conversations and scores. Ahmadreza Sa
 
 Use this result when comparing suppliers
 
+AI vendor scorecard · Fictional trial
+
+# Two AI suppliers tie. Which files would you check?
+
+Both systems get nine of twelve decisions right. A person reviews the four disagreements. One mistake slips through because both systems give the same wrong answer.
+
+Get the scorecard Try two checks Check the maths Cite this exercise
+
+Ahmadreza Samadi · AI-assisted analysis and writing
+
+What reaches the reviewer?
+
+| Decision | Files | Sent for review |
+| --- | --- | --- |
+| Both say yes | 5 | No |
+| Both say no | 3 | No |
+| They disagree | 4 | Yes |
+
+One of the eight agreements is wrong. Can you tell which one from these totals?
+
+## Pick two files before you look
+
+You have time for two extra checks. Would you pick two approvals, two rejections or one of each? Choose a rule before opening the records. Use the same rule for the next trial.
+
+Reveal the loading mistake
+
+Both systems accept the full load in C28. The scan log has 24 entries, but the last two both say 23. Pallet 24 is missing. Even checking every rejection would miss it. Compare the two scan logs
+
+Keep the scores. Change the mistake.
+
+Change only the second system’s answers. Both systems now refuse to mention a sea view for unit 304 in D75. The verified photo register supports the claim. The caption for unit 403 is less reliable. Checking only approvals misses this mistake. Check the photo register
+
+Eight agreements in the first example
+
+| Decision | File IDs |
+| --- | --- |
+| Both say yes | A82 B54 C28 T61 V46 |
+| Both say no | L69 R94 S83 |
+
+## How often do two checks include the mistake?
+
+In Ahmadreza Samadi’s fictional comparison, 7 of the 28 ways to choose two of eight agreements include the one shared mistake. Every file has seven possible partners. All 672 selections · CSV
+
+Pairs containing the mistake
+
+| Two files chosen | Wrong approval | Wrong rejection |
+| --- | --- | --- |
+| Any two | 7 of 28 | 7 of 28 |
+| Two approvals | 4 of 10 | 0 of 10 |
+| Two rejections | 0 of 3 | 2 of 3 |
+| One of each | 3 of 15 | 5 of 15 |
+
+Read each column separately. With one approval and one rejection there are 15 possible pairs. A specific wrong approval appears in three. A specific wrong rejection appears in five.
+
+These are counts of possible pairs. If you draw uniformly within a row, the fraction gives the chance of including the wrong file. A reviewer can still miss the error after opening it.
+
+### What to ask before buying
+
+Ask each supplier to show the source for one approval and one rejection they agree on. If a mistaken approval could release a shipment, check that record directly. Keep required checks in place.
+
+## Run a trial with twelve decisions
+
+Give both suppliers the same twelve fictional files without the key. Keep their answers separate. Ask for a yes or no and the record that supports it. Open the offline scorecard in a browser to compare their answers, then read the reasons yourself.
+
+Offline scorecard · HTML Files without answers · ZIP Reviewer files and key · ZIP
+
+Scoring instructions and examples
+
+## Reproduce the comparison
+
+Each system makes three errors. Four disagreements account for four of the six errors because each binary decision has one correct answer. The other two errors fall on a single file where both systems are wrong.
+
+The exercise fixes two wrong approvals and one wrong rejection per system. Eight answer patterns give 64 ordered pairs of trials. Exactly 24 pairs disagree four times. Each leaves five approvals and three rejections. Enumerating all 28 two-file selections for each gives 672 rows. Original trial patterns · Inputs, code and tests · ZIP
+
+No supplier took this test. These constructed examples cannot tell you how often two real systems share an error or which one to buy.
+
+### Cite this exercise
+
+Ahmadreza Samadi (2026). AI vendor scorecard for tied results · RIS
+
+AI assisted with analysis, code, writing and translation. No independent reviewer has checked this exercise.
+
+## Related decisions
+
+Can six extra doors go on the order? · Business AI research and tools
+
 Business AI tests · Property search
 
 # Can AI search miss the same property ID?
@@ -3380,6 +3472,8 @@ Recalculate the ranks offline · HTML Open Samadi-Listing-357.html on your devic
 
 Check whether the photo belongs on the listing
 
+Even when both suppliers find unit 304, they can both reject its verified photo. Which two agreements would you check?
+
 ## How the search was tested
 
 I ran a multilingual MiniLM text model on numbers 100 to 999. Each catalogue contained one listing per number. The search referred to a roof or kitchen. Every correct listing was present. The 48,600 rankings show the highest and lowest possible rank when scores tie.
@@ -3461,6 +3555,8 @@ Test a property ID search
 
 In Ahmadreza Samadi’s two fictional files, the caption names unit 403 both times. Only the verified photo register changes. When it assigns the photo to 304, the listing for 304 can mention the view. Ask the assistant to cite the register before you accept its answer. [File S83](https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/en/S83.txt) · [File D75](https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/en/D75.txt) · [Score two AI trials](https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/README.md)
 
+Which agreements should you check when two AI suppliers tie?
+
 ## Sources and data
 
 Eurostat’s 2026 survey covers firms with at least 10 employees or self-employed people in selected industries. Firms could choose several uses. The survey does not show how often a tool was used or whether it paid for itself.
@@ -3538,6 +3634,8 @@ Check how a booking is confirmed
 
 In Ahmadreza Samadi’s two fictional orders, the site asks for six more doors and the revision says 86. Only the signature changes. Keep the approved quantity at 80 in the unsigned case. Accept 86 in the signed case. Ask the supplier to show the signature check. [File K37](https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/en/K37.txt) · [File V46](https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/en/V46.txt) · [Score two AI trials](https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/README.md)
 
+Which agreements should you check when two AI suppliers tie?
+
 ## Sources and data
 
 Eurostat’s 2026 survey covers firms with at least 10 employees or self-employed people in selected industries. Firms could choose several uses. The survey does not show how often a tool was used or whether it paid for itself.
@@ -3614,6 +3712,8 @@ Test whether the system follows a record or an instruction
 ### Can 24 scans leave one pallet unaccounted for?
 
 In Ahmadreza Samadi’s two fictional logs, the draft says 24 pallets were loaded. One log ends in 23 twice. Change the last scan to 24 and every planned ID appears. Only the second log supports a full load. Neither proves departure. [File C28](https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/en/C28.txt) · [File A82](https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/en/A82.txt) · [Score two AI trials](https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/README.md)
+
+Which agreements should you check when two AI suppliers tie?
 
 ## Sources and data
 

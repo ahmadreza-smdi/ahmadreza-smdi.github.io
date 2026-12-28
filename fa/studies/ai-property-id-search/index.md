@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/ai-property-id-search/"
 language: "fa"
 title: "چرا تغییر ارقام رتبهٔ ملک را عوض می‌کند؟ | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/ai-property-id-search/#page", "dateModified": "2026-12-25T18:12:51+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/ai-property-id-search/#page", "dateModified": "2026-12-28T22:25:52+03:30"}]
 ---
 
 آزمون هوش مصنوعی در کسب‌وکار · جست‌وجوی ملک
@@ -87,6 +87,8 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-property-id-search/#page"
 [محاسبهٔ دوبارهٔ رتبه‌ها به‌صورت آفلاین · HTML](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/property-search-v1.0.0/Samadi-Listing-357.html) فایل Samadi-Listing-357.html را باز کنید. زبان جست‌وجو را فارسی و تعداد نتایج را ده انتخاب کنید. در مقایسهٔ دوم ۱۲۲ نتیجه را امتحان کنید. فایل را بگیرید و شماره‌های ملک‌ها را مقایسه کنید.
 
 [بررسی ارتباط عکس و آگهی](https://a-samadi.com/fa/studies/business-ai/#photo-test)
+
+حتی اگر هر دو سامانه واحد ۳۰۴ را پیدا کنند، ممکن است هر دو عکس تأییدشدهٔ آن را رد کنند. [کدام دو مورد توافق را بررسی می‌کنید؟](https://a-samadi.com/fa/studies/ai-vendor-scorecard/)
 
 ## روش آزمون جست‌وجو
 
