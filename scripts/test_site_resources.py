@@ -25,6 +25,44 @@ class Response:
 
 
 class Resources(unittest.TestCase):
+    def test_catalogue_cannot_publish_orphan_research_files(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory).resolve()
+            base = 'studies/ai-document-conflicts/'
+            current = root / base / 'index.html'
+            current.parent.mkdir(parents=True)
+            record = base + 'rubric.md'
+            (root / record).write_text('Grading instructions')
+            site = 'https://a-samadi.com/'
+            (root / 'sitemap.xml').write_text('<urlset><url><loc>' + site + base + '</loc></url></urlset>')
+            full = root / 'llms-full.txt'
+            full.write_text('[Criteria](' + site + record + ')')
+            a = '<a href="rubric.md">Criteria</a>'
+            for text in ('', a, '<main hidden>' + a + '</main>', '<main><template>' + a + '</template></main>',
+                         '<main aria-hidden="true">' + a + '</main>', '<main>' + a.replace('Criteria', '') + '</main>'):
+                current.write_text(text)
+                with self.assertRaisesRegex(ValueError, 'already be linked'):
+                    inventory(root)
+            current.write_text('<main>' + a + '</main>')
+            pages, found, refs, absent = inventory(root)
+            self.assertIn(record, found)
+            self.assertEqual(refs[record], {base + 'index.html', 'llms-full.txt'})
+            self.assertFalse(absent)
+            full.write_text('')
+            self.assertEqual(found, inventory(root)[1])
+            full.write_text('[Criteria](' + site + record + ')')
+            (root / record).unlink()
+            with self.assertRaisesRegex(ValueError, 'already be linked'):
+                inventory(root)
+            (root / record).write_text('Scoring')
+            (root / 'sitemap.xml').write_text('<urlset></urlset>')
+            with self.assertRaisesRegex(ValueError, 'Non-canonical companion'):
+                inventory(root)
+            full.write_text('[Other](' + site + base + 'other.md)')
+            (current.parent / 'other.md').write_text('review draft')
+            with self.assertRaisesRegex(ValueError, 'Non-canonical companion'):
+                inventory(root)
+
     def test_reachable_chain_and_broken_dependency(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

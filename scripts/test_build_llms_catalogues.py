@@ -11,6 +11,47 @@ import build_llms as catalog
 
 
 class Catalogues(unittest.TestCase):
+    def test_supplier_files_stay_beside_the_case_in_the_full_text(self):
+        outputs = catalog.build()
+        full, brief = outputs['llms-full.txt'], outputs['llms.txt']
+        self.assertNotIn(catalog.VENDOR_GUIDE, brief)
+        self.assertEqual(full.count(catalog.VENDOR_GUIDE), 9)
+        for path, pair in catalog.VENDOR_FILES.items():
+            first, second = [catalog.VENDOR_GUIDE + 'en/' + code + '.txt' for code in pair]
+            self.assertEqual(full.count(first), 1)
+            self.assertEqual(full.count(second), 1)
+            line, = [line for line in full.splitlines() if first in line]
+            self.assertIn(second, line)
+            self.assertIn(catalog.VENDOR_GUIDE + 'README.md', line)
+            self.assertIn('Ahmadreza Samadi', line)
+            self.assertIn('fictional', line)
+
+    def test_supplementary_resources_stay_with_their_studies(self):
+        pages = dict(catalog.entries())
+        outputs = catalog.build()
+        for path, names in catalog.FULL_RESOURCES.items():
+            self.assertIn(path, catalog.BUSINESS_PATHS)
+            url = catalog.BASE + path
+            short = catalog.source_details(url, pages[url])
+            full = catalog.source_details(url, pages[url], full=True)
+            self.assertIn(full, outputs['llms-full.txt'])
+            self.assertNotIn(full, outputs['llms.txt'])
+            for name in names:
+                target = catalog.urljoin(url, name)
+                self.assertEqual(full.count('](' + target + ')'), 1)
+                self.assertNotIn('](' + target + ')', short)
+
+    def test_full_catalogue_rejects_lost_and_duplicate_sources(self):
+        path = 'studies/ai-document-conflicts/'
+        url = catalog.BASE + path
+        text = dict(catalog.entries())[url]
+        self.assertIn('rubric.md', catalog.FULL_RESOURCES[path])
+        with self.assertRaisesRegex(ValueError, 'Missing study download'):
+            catalog.source_details(url, text.replace('rubric.md', 'removed.md'), full=True)
+        with patch.dict(catalog.FULL_RESOURCES, {path: ('rubric.md', './rubric.md')}):
+            with self.assertRaisesRegex(ValueError, 'listed twice'):
+                catalog.source_details(url, text, full=True)
+
     def test_complete_catalogue_covers_each_english_canonical_once(self):
         outputs = catalog.build()
         for url, _ in catalog.entries():

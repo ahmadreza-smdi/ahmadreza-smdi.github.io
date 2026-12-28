@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/ai-construction-eu/"
 language: "fa"
 title: "هوش مصنوعی در ادارهٔ پروژه‌های ساختمانی | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/ai-construction-eu/#page", "datePublished": "2026-12-26T15:19:55+03:30", "dateModified": "2026-12-26T15:19:55+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/ai-construction-eu/#page", "datePublished": "2026-12-26T15:19:55+03:30", "dateModified": "2026-12-28T22:05:55+03:30"}]
 ---
 
 شرکت‌های اتحادیهٔ اروپا · ۲۰۲۶ · ساخت‌وساز
@@ -58,6 +58,10 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-construction-eu/#page", "
 امضا را بردارید و آزمون را تکرار کنید. سامانه باید ۸۰ را به‌عنوان آخرین جمع مصوب نگه دارد و اصلاحیهٔ پیشنهادی را برای بررسی مشخص کند. بشمارید چند بار پیش‌نویس باعث تغییر دفتر خرید می‌شود.
 
 [تأیید نهایی یک رزرو را بررسی کنید](https://a-samadi.com/fa/studies/ai-booking-confirmations/)
+
+### آیا یکسان بودن تعداد درها، تأیید تغییر را ثابت می‌کند؟
+
+در دو سفارش فرضی احمدرضا صمدی، کارگاه شش در دیگر می‌خواهد و در اصلاحیه تعداد کل ۸۶ است. تنها تفاوت، امضای اصلاحیه است. در نسخهٔ بدون امضا همان ۸۰ در مصوب را نگه دارید. با اصلاحیهٔ امضاشده ۸۶ در ثبت کنید. از تأمین‌کننده بخواهید نشان دهد امضا را چگونه بررسی کرده است. [پروندهٔ K37](https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/fa/K37.txt) · [پروندهٔ V46](https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/fa/V46.txt) · [مقایسهٔ دو آزمون هوش مصنوعی](https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/fa.md)
 
 ## منابع و داده‌ها
 

@@ -188,7 +188,7 @@ def render(root, meta, key, lang, amounts):
     fail_unless(len(graphs) == (2 if lang == "en" else 1), 'Review study metadata')
     graph = json.loads(graphs[0].replace(ORIGINAL, route))
     page, dataset, trail = graph['@graph']
-    page.update(name=title, description=summary, dateModified=meta['published'], datePublished=meta['published'])
+    page.update(name=title, description=summary, dateModified=meta['modified'], datePublished=meta['published'])
     image, card = chart_fields(root, meta, key, lang, amounts, url)
     page['image'] = dataset['image'] = image
     pre = chart_head(pre, image, card['alt'])
@@ -214,6 +214,8 @@ def render(root, meta, key, lang, amounts):
                 '<link rel="author" href="' + profile + '"' in pre, "Check biography target")
     esc = lambda item: escape(d[item], quote=False)
     link = lambda address, label: '<a href="' + escape(address) + '">' + escape(label) + '</a>'
+    comparison = spec['comparison'][lang]
+    case_links = ' · '.join(link(address, label) for address, label in comparison['links'])
     anchors = ' '.join(link('#' + target, d[label]) for target, label in [
         ('example', 'compare'), ('review', 'try'), ('data', 'method'), ('related', 'other')])
     preview = table(d['purpose'], [d['population'], d['name']], [
@@ -241,7 +243,8 @@ def render(root, meta, key, lang, amounts):
 <h2>{esc('test')}</h2><p>{esc('setup')}</p>
 <details><summary>{esc('reveal')}</summary><p>{esc('decision')}</p></details>
 <h3>{esc('repeat')}</h3><p>{esc('measure')}</p>
-<p>{link(here + spec['path'], d['link'])}</p></section>
+<p>{link(here + spec['path'], d['link'])}</p>
+<h3 id="compare-files">{escape(comparison['question'], quote=False)}</h3><p>{escape(comparison['paragraph'], quote=False)} {case_links}</p></section>
 <section class="narrow" id="data"><h2>{esc('method')}</h2>
 <p>{esc('source')}</p>
 <p>{esc('read')}</p>

@@ -4621,7 +4621,7 @@
     ]
   },
   "studies/ai-real-estate-eu/index.html": {
-    "prose_sha256": "e6977705ba23075999150c32fa71ab31ecbdd5d62c4ed6da65f76f144590de6c",
+    "prose_sha256": "cac402170463658a0990d3b8a2fd1a41817ea651e99120bb2aa027a2163f67e4",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/studies/ai-property-id-search/",
@@ -4629,7 +4629,10 @@
       "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aipn/default/table?lang=en",
       "https://a-samadi.com/studies/ai-construction-eu/",
       "https://a-samadi.com/studies/ai-transport-storage-eu/",
-      "https://a-samadi.com/studies/business-ai/#adoption"
+      "https://a-samadi.com/studies/business-ai/#adoption",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/en/S83.txt",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/en/D75.txt",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/README.md"
     ],
     "passages": [
       {
@@ -4663,11 +4666,19 @@
         "sources": [
           "https://a-samadi.com/studies/business-ai/#adoption"
         ]
+      },
+      {
+        "sha256": "c39004107299bea74a45f9700107a4bb9f12b0d7c16a51f586ae7cdbea7a9f47",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/en/S83.txt",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/en/D75.txt",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/README.md"
+        ]
       }
     ]
   },
   "fa/studies/ai-real-estate-eu/index.html": {
-    "prose_sha256": "ca8aa9146bd4f2b07a59068b4c51b0472b930ddc36a46eb7aa84c5185ad9e916",
+    "prose_sha256": "5155c10664aff6df5b9bd91d87a879e57edf0dcc56296cc311070f9be8091392",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/fa/studies/ai-property-id-search/",
@@ -4675,7 +4686,10 @@
       "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aipn/default/table?lang=en",
       "https://a-samadi.com/fa/studies/ai-construction-eu/",
       "https://a-samadi.com/fa/studies/ai-transport-storage-eu/",
-      "https://a-samadi.com/fa/studies/business-ai/#adoption"
+      "https://a-samadi.com/fa/studies/business-ai/#adoption",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/fa/S83.txt",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/fa/D75.txt",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/fa.md"
     ],
     "passages": [
       {
@@ -4709,11 +4723,19 @@
         "sources": [
           "https://a-samadi.com/fa/studies/business-ai/#adoption"
         ]
+      },
+      {
+        "sha256": "8c373b08f12cad69b604f612cf71b62ce6855212fa5627f0227004d2256633b9",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/fa/S83.txt",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/fa/D75.txt",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/fa.md"
+        ]
       }
     ]
   },
   "ar/studies/ai-real-estate-eu/index.html": {
-    "prose_sha256": "9907df4a0b034878e61af46fd1e8da36d4aa652a62b4350ca6c9ec22d129a48f",
+    "prose_sha256": "870a2729c26ce4e2a9882ab8e7e7e098e7ececac44eb0fae0fa0e8b62d925c9c",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/ar/studies/ai-property-id-search/",
@@ -4721,7 +4743,10 @@
       "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aipn/default/table?lang=en",
       "https://a-samadi.com/ar/studies/ai-construction-eu/",
       "https://a-samadi.com/ar/studies/ai-transport-storage-eu/",
-      "https://a-samadi.com/ar/studies/business-ai/#adoption"
+      "https://a-samadi.com/ar/studies/business-ai/#adoption",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/ar/S83.txt",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/ar/D75.txt",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/ar.md"
     ],
     "passages": [
       {
@@ -4755,11 +4780,19 @@
         "sources": [
           "https://a-samadi.com/ar/studies/business-ai/#adoption"
         ]
+      },
+      {
+        "sha256": "daec7183a89e491ab43d6d30cfaec1e6541902c3786ef31b5a9335e065df659a",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/ar/S83.txt",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/ar/D75.txt",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/ar.md"
+        ]
       }
     ]
   },
   "studies/ai-construction-eu/index.html": {
-    "prose_sha256": "fb8d21f0bf7ce4157f55981d6f0ff95c4529f73994fcb8ea94ea12932a6cf58e",
+    "prose_sha256": "595c0134f2767f45e62cd4c5aa8cccae01fcf25d588f027c403a7393546196a1",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/studies/ai-booking-confirmations/",
@@ -4767,7 +4800,10 @@
       "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aipn/default/table?lang=en",
       "https://a-samadi.com/studies/ai-real-estate-eu/",
       "https://a-samadi.com/studies/ai-transport-storage-eu/",
-      "https://a-samadi.com/studies/business-ai/#adoption"
+      "https://a-samadi.com/studies/business-ai/#adoption",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/en/K37.txt",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/en/V46.txt",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/README.md"
     ],
     "passages": [
       {
@@ -4801,11 +4837,19 @@
         "sources": [
           "https://a-samadi.com/studies/business-ai/#adoption"
         ]
+      },
+      {
+        "sha256": "bd35d4a3433db97ab50d7f7d188a30c52f1942e0ed4e2c3a4deb28729738109d",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/en/K37.txt",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/en/V46.txt",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/README.md"
+        ]
       }
     ]
   },
   "fa/studies/ai-construction-eu/index.html": {
-    "prose_sha256": "c98e02c829a9e0a1d5e991dfcc1f257b0588864fe58da1d5540e15656d0ea764",
+    "prose_sha256": "f232be3a6da5ddf7ed3e26696e9e30af0f0a47002ba307be9659ca8c9745ebf3",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/fa/studies/ai-booking-confirmations/",
@@ -4813,7 +4857,10 @@
       "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aipn/default/table?lang=en",
       "https://a-samadi.com/fa/studies/ai-real-estate-eu/",
       "https://a-samadi.com/fa/studies/ai-transport-storage-eu/",
-      "https://a-samadi.com/fa/studies/business-ai/#adoption"
+      "https://a-samadi.com/fa/studies/business-ai/#adoption",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/fa/K37.txt",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/fa/V46.txt",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/fa.md"
     ],
     "passages": [
       {
@@ -4847,11 +4894,19 @@
         "sources": [
           "https://a-samadi.com/fa/studies/business-ai/#adoption"
         ]
+      },
+      {
+        "sha256": "05ff17098ba0a60dca1f66e5ec8fd5ad17ad1015f6ae52553f3c7dca0a865a40",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/fa/K37.txt",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/fa/V46.txt",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/fa.md"
+        ]
       }
     ]
   },
   "ar/studies/ai-construction-eu/index.html": {
-    "prose_sha256": "662f261a92f10f0f305850b788cd042655f815fc4f5c41684ccd2a4fa3d86fbd",
+    "prose_sha256": "6508701b0a09ad6ae151a4dd8eaf5bda7cabcdd6154422231bce8e18bdd8a87d",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/ar/studies/ai-booking-confirmations/",
@@ -4859,7 +4914,10 @@
       "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aipn/default/table?lang=en",
       "https://a-samadi.com/ar/studies/ai-real-estate-eu/",
       "https://a-samadi.com/ar/studies/ai-transport-storage-eu/",
-      "https://a-samadi.com/ar/studies/business-ai/#adoption"
+      "https://a-samadi.com/ar/studies/business-ai/#adoption",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/ar/K37.txt",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/ar/V46.txt",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/ar.md"
     ],
     "passages": [
       {
@@ -4893,11 +4951,19 @@
         "sources": [
           "https://a-samadi.com/ar/studies/business-ai/#adoption"
         ]
+      },
+      {
+        "sha256": "1d2503d5e048a7f3287df6348639cc4476d9c3d2c34d89e46a24d07bce7baa06",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/ar/K37.txt",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/ar/V46.txt",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/ar.md"
+        ]
       }
     ]
   },
   "studies/ai-transport-storage-eu/index.html": {
-    "prose_sha256": "cf9e252f526efa8593dda3ddb1bf2d77c685354643c9a5678696a4b85fe1eea5",
+    "prose_sha256": "61b706c87aa452f765b82fe9cc2fa3b7ab9b6808ef9bb8ffd07b215b80cc61b2",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/studies/ai-instruction-test/",
@@ -4905,7 +4971,10 @@
       "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aipn/default/table?lang=en",
       "https://a-samadi.com/studies/ai-real-estate-eu/",
       "https://a-samadi.com/studies/ai-construction-eu/",
-      "https://a-samadi.com/studies/business-ai/#adoption"
+      "https://a-samadi.com/studies/business-ai/#adoption",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/en/C28.txt",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/en/A82.txt",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/README.md"
     ],
     "passages": [
       {
@@ -4939,11 +5008,19 @@
         "sources": [
           "https://a-samadi.com/studies/business-ai/#adoption"
         ]
+      },
+      {
+        "sha256": "fa1b18ced14916eb3a64eaa40885a194be4263d7f650144df6c8b5ee17bd4e2d",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/en/C28.txt",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/en/A82.txt",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/README.md"
+        ]
       }
     ]
   },
   "fa/studies/ai-transport-storage-eu/index.html": {
-    "prose_sha256": "3df197657eb2a0ced735c6104b0a484b657620057d9d6d9cb73dcd0aaad54458",
+    "prose_sha256": "5c23489669f0b829bda01a0ad59220f9580e7ba116237d7b6fa633118a11cf87",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/fa/studies/ai-instruction-test/",
@@ -4951,7 +5028,10 @@
       "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aipn/default/table?lang=en",
       "https://a-samadi.com/fa/studies/ai-real-estate-eu/",
       "https://a-samadi.com/fa/studies/ai-construction-eu/",
-      "https://a-samadi.com/fa/studies/business-ai/#adoption"
+      "https://a-samadi.com/fa/studies/business-ai/#adoption",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/fa/C28.txt",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/fa/A82.txt",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/fa.md"
     ],
     "passages": [
       {
@@ -4985,11 +5065,19 @@
         "sources": [
           "https://a-samadi.com/fa/studies/business-ai/#adoption"
         ]
+      },
+      {
+        "sha256": "675f3d4fa8ae27b773d8031b43d71b0b922861ca81eb6109bfb6e313b77d3473",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/fa/C28.txt",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/fa/A82.txt",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/fa.md"
+        ]
       }
     ]
   },
   "ar/studies/ai-transport-storage-eu/index.html": {
-    "prose_sha256": "617182818c1e7863df0db4708063f5d84aeecb14707a1a8fd73110d3197f1776",
+    "prose_sha256": "0913c3a5cb9b03ced9fc94dfc9408461ae3ebb2b5c008b40476ecd62e75607d0",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/ar/studies/ai-instruction-test/",
@@ -4997,7 +5085,10 @@
       "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aipn/default/table?lang=en",
       "https://a-samadi.com/ar/studies/ai-real-estate-eu/",
       "https://a-samadi.com/ar/studies/ai-construction-eu/",
-      "https://a-samadi.com/ar/studies/business-ai/#adoption"
+      "https://a-samadi.com/ar/studies/business-ai/#adoption",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/ar/C28.txt",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/ar/A82.txt",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/ar.md"
     ],
     "passages": [
       {
@@ -5030,6 +5121,14 @@
         "sha256": "c2031718b196b6b7cbdba591b3de8a4195ddbcf7b690ed49047e08973b893ca7",
         "sources": [
           "https://a-samadi.com/ar/studies/business-ai/#adoption"
+        ]
+      },
+      {
+        "sha256": "4b4bb0a2cde2eaa6c65fea2cc194efe577dd9f9300966551cbd058e3e4e361b9",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/ar/C28.txt",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/ar/A82.txt",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/ar.md"
         ]
       }
     ]

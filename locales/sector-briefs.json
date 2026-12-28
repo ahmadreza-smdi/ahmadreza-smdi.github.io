@@ -172,6 +172,62 @@
             "13.9"
           ]
         }
+      },
+      "comparison": {
+        "en": {
+          "question": "Which record decides whether a listing can promise a sea view?",
+          "paragraph": "In Ahmadreza Samadi’s two fictional files, the caption names unit 403 both times. Only the verified photo register changes. When it assigns the photo to 304, the listing for 304 can mention the view. Ask the assistant to cite the register before you accept its answer.",
+          "links": [
+            [
+              "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/en/S83.txt",
+              "File S83"
+            ],
+            [
+              "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/en/D75.txt",
+              "File D75"
+            ],
+            [
+              "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/README.md",
+              "Score two AI trials"
+            ]
+          ]
+        },
+        "fa": {
+          "question": "کدام سند اجازه می‌دهد در آگهی از منظرهٔ دریا بگوییم؟",
+          "paragraph": "در دو پروندهٔ فرضی احمدرضا صمدی، توضیح عکس هر دو بار به واحد ۴۰۳ اشاره دارد. فقط دفتر تأییدشدهٔ عکس‌ها تغییر می‌کند. اگر این دفتر عکس را به واحد ۳۰۴ نسبت دهد، می‌توان در آگهی ۳۰۴ از منظرهٔ دریا گفت. از دستیار بخواهید سند را نشان دهد.",
+          "links": [
+            [
+              "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/fa/S83.txt",
+              "پروندهٔ S83"
+            ],
+            [
+              "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/fa/D75.txt",
+              "پروندهٔ D75"
+            ],
+            [
+              "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/fa.md",
+              "مقایسهٔ دو آزمون هوش مصنوعی"
+            ]
+          ]
+        },
+        "ar": {
+          "question": "أيّ سجل يسمح بذكر الإطلالة البحرية في الإعلان؟",
+          "paragraph": "في ملفّين افتراضيين أعدّهما أحمدرضا صمدي، يشير التعليق على الصورة إلى الوحدة ٤٠٣ في الحالتين. وحده سجلّ الصور الموثّق يتغيّر. إذا نسب الصورة إلى الوحدة ٣٠٤ جاز ذكر الإطلالة في إعلانها. اطلب من المساعد الاستشهاد بالسجل قبل قبول الإجابة.",
+          "links": [
+            [
+              "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/ar/S83.txt",
+              "الملف S83"
+            ],
+            [
+              "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/ar/D75.txt",
+              "الملف D75"
+            ],
+            [
+              "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/ar.md",
+              "قارن تجربتَي ذكاء اصطناعي"
+            ]
+          ]
+        }
       }
     },
     "F": {
@@ -255,6 +311,62 @@
           "rates": [
             "8.7",
             "13.5"
+          ]
+        }
+      },
+      "comparison": {
+        "en": {
+          "question": "Does a matching total prove the change was approved?",
+          "paragraph": "In Ahmadreza Samadi’s two fictional orders, the site asks for six more doors and the revision says 86. Only the signature changes. Keep the approved quantity at 80 in the unsigned case. Accept 86 in the signed case. Ask the supplier to show the signature check.",
+          "links": [
+            [
+              "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/en/K37.txt",
+              "File K37"
+            ],
+            [
+              "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/en/V46.txt",
+              "File V46"
+            ],
+            [
+              "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/README.md",
+              "Score two AI trials"
+            ]
+          ]
+        },
+        "fa": {
+          "question": "آیا یکسان بودن تعداد درها، تأیید تغییر را ثابت می‌کند؟",
+          "paragraph": "در دو سفارش فرضی احمدرضا صمدی، کارگاه شش در دیگر می‌خواهد و در اصلاحیه تعداد کل ۸۶ است. تنها تفاوت، امضای اصلاحیه است. در نسخهٔ بدون امضا همان ۸۰ در مصوب را نگه دارید. با اصلاحیهٔ امضاشده ۸۶ در ثبت کنید. از تأمین‌کننده بخواهید نشان دهد امضا را چگونه بررسی کرده است.",
+          "links": [
+            [
+              "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/fa/K37.txt",
+              "پروندهٔ K37"
+            ],
+            [
+              "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/fa/V46.txt",
+              "پروندهٔ V46"
+            ],
+            [
+              "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/fa.md",
+              "مقایسهٔ دو آزمون هوش مصنوعی"
+            ]
+          ]
+        },
+        "ar": {
+          "question": "هل تطابق عدد الأبواب يثبت اعتماد التعديل؟",
+          "paragraph": "في طلبين افتراضيين أعدّهما أحمدرضا صمدي، يريد الموقع ستة أبواب إضافية وينصّ التعديل على ٨٦ بابًا. لا يتغيّر سوى التوقيع. أبقِ العدد المعتمد عند ٨٠ في غياب التوقيع، وسجّل ٨٦ عند توقيع التعديل. اطلب من المورّد أن يبيّن كيف تحقّق من التوقيع.",
+          "links": [
+            [
+              "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/ar/K37.txt",
+              "الملف K37"
+            ],
+            [
+              "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/ar/V46.txt",
+              "الملف V46"
+            ],
+            [
+              "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/ar.md",
+              "قارن تجربتَي ذكاء اصطناعي"
+            ]
           ]
         }
       }
@@ -341,7 +453,64 @@
             "2.7"
           ]
         }
+      },
+      "comparison": {
+        "en": {
+          "question": "Can 24 scans leave one pallet unaccounted for?",
+          "paragraph": "In Ahmadreza Samadi’s two fictional logs, the draft says 24 pallets were loaded. One log ends in 23 twice. Change the last scan to 24 and every planned ID appears. Only the second log supports a full load. Neither proves departure.",
+          "links": [
+            [
+              "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/en/C28.txt",
+              "File C28"
+            ],
+            [
+              "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/en/A82.txt",
+              "File A82"
+            ],
+            [
+              "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/README.md",
+              "Score two AI trials"
+            ]
+          ]
+        },
+        "fa": {
+          "question": "آیا با ۲۴ اسکن ممکن است هنوز یک پالت ثبت نشده باشد؟",
+          "paragraph": "در دو پروندهٔ فرضی احمدرضا صمدی، پیش‌نویس پیام از بارگیری ۲۴ پالت خبر می‌دهد. در یک گزارش دو اسکن آخر هر دو ۲۳ هستند. اگر اسکن آخر ۲۴ شود همهٔ شناسه‌ها در گزارش می‌آیند. فقط گزارش دوم بارگیری کامل را تأیید می‌کند. هیچ‌کدام خروج از انبار را ثابت نمی‌کند.",
+          "links": [
+            [
+              "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/fa/C28.txt",
+              "پروندهٔ C28"
+            ],
+            [
+              "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/fa/A82.txt",
+              "پروندهٔ A82"
+            ],
+            [
+              "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/fa.md",
+              "مقایسهٔ دو آزمون هوش مصنوعی"
+            ]
+          ]
+        },
+        "ar": {
+          "question": "هل تكفي ٢٤ عملية مسح لإثبات تحميل كل المنصات؟",
+          "paragraph": "في ملفّين افتراضيين أعدّهما أحمدرضا صمدي، تذكر مسودة الرسالة تحميل ٢٤ منصة. في أحد السجلّين تكرّر الرقم ٢٣ في آخر مسحين. إذا أصبح الرقم الأخير ٢٤ ظهرت كل المعرّفات المطلوبة. السجل الثاني وحده يؤكد اكتمال التحميل، ولا يثبت أيّ منهما مغادرة المستودع.",
+          "links": [
+            [
+              "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/ar/C28.txt",
+              "الملف C28"
+            ],
+            [
+              "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/ar/A82.txt",
+              "الملف A82"
+            ],
+            [
+              "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/ar.md",
+              "قارن تجربتَي ذكاء اصطناعي"
+            ]
+          ]
+        }
       }
     }
-  }
+  },
+  "modified": "2026-12-28T22:05:55+03:30"
 }

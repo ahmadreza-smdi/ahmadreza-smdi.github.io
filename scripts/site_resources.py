@@ -54,6 +54,15 @@ def resolve(origin, ref, allowed_path=None):
 def inventory(root, allowed_path=None, page_seeds=None):
     root = root.resolve()
     html = {p.relative_to(root).as_posix() for p in pages(root)} if page_seeds is None else set(page_seeds)
+    # These are supporting records, never additional page mirrors. The catalogue
+    # cannot seed any of them. Each must already be a visible study download.
+    studies = {
+        'studies/ai-document-conflicts/': ('earlier.md', 'protocol.md', 'rubric.md', 'rules.md'),
+        'studies/business-ai-adoption/': ('analysis-plan.md', 'data-notes.md', 'findings.md', 'literature.md'),
+    }
+    owners = {base + name: base + 'index.html' for base, names in studies.items() for name in names}
+    cited_records = set()
+    linked_records = set()
     seen = set()
     references = defaultdict(set)
     missing = set()
@@ -91,6 +100,14 @@ def inventory(root, allowed_path=None, page_seeds=None):
         if origin in html or (page_seeds is not None and p.suffix == ".html" and not protected(origin)):
             html.add(origin)
             d = Document(raw)
+            if origin in owners.values():
+                for a in d.tags('a'):
+                    if (a.get('href') and a.text().strip() and a.within(lambda n: n.tag == 'main')
+                            and not a.within(lambda n: 'hidden' in n.attrs or n.get('aria-hidden') == 'true'
+                                             or n.tag in ('template', 'noscript'))):
+                        ref = resolve(origin, a.get('href'), allowed_path)
+                        if owners.get(ref) == origin:
+                            linked_records.add(ref)
             for e in d.elements:
                 for key in (
                     "href",
@@ -132,6 +149,9 @@ def inventory(root, allowed_path=None, page_seeds=None):
             expected = {mirror_path(p) for p in public_pages(root)}
             for dest in re.findall(r"\]\(https://a-samadi\.com/([a-z0-9/-]+\.md)\)", raw):
                 if dest not in expected:
+                    if dest in owners and mirror_path(owners[dest]) in expected:
+                        cited_records.add(dest)
+                        continue
                     raise ValueError("Non-canonical companion: " + dest)
                 refs.add(("/" + dest, True))
         if origin == "robots.txt":
@@ -151,4 +171,8 @@ def inventory(root, allowed_path=None, page_seeds=None):
                     queue.append(dest)
             elif explicit and not ref.startswith("?"):
                 missing.add((origin, dest))
+    for record in sorted(cited_records):
+        if record not in linked_records or record not in seen or owners[record] not in references[record]:
+            raise ValueError('Supplement must already be linked by its study: ' + record)
+        references[record].add('llms-full.txt')
     return html, seen, references, missing
