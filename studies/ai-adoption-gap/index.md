@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-adoption-gap/"
 language: "en"
 title: "Are small firms catching up on AI in Europe?"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-adoption-gap/#page", "dateModified": "2026-12-21T19:12:05+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-adoption-gap/#page", "dateModified": "2026-12-28T23:00:11+03:30"}]
 ---
 
 Business AI in Europe · 2025–26
@@ -59,6 +59,24 @@ Imagine two teams checking 20 orders each day. The first goes from verifying 4 o
 For a staffing decision, ask how many additional orders passed review, how much time people spent checking them and which errors got through. The order example is fictional.
 
 [How to measure the cost of a verified result](https://a-samadi.com/writing/ai-cost-per-verified-result.html)
+
+## How often do high costs and a lack of AI skills overlap?
+
+In 2026, the minimum overlap was 6.3% for small EU firms and 14.7% for large ones. Each figure refers only to firms in the surveyed industries that considered using AI but did not use it.
+
+Among those large firms, 44.5% cited high costs and 70.2% cited missing expertise. Add the two shares and subtract 100%. The remaining 14.7 percentage points must fall in both groups if the published rates are exact and use the same base.
+
+The survey table gives the two shares separately. The actual overlap could be higher. Before offering a discount, ask who would run the trial and what training they would need.
+
+[Eurostat survey figures](https://ec.europa.eu/eurostat/databrowser/view/isoc_e_airnus/default/table?lang=en) · [Check the calculation and try other cases](https://github.com/ahmadreza-smdi/ai-adoption-gap/blob/barriers-v1.0.0/barriers/README.md)
+
+Reasons for considering AI without using it · EU, 2026 (%)
+
+| People | Cost | Skills gap | Both, at least |
+| --- | --- | --- | --- |
+| 10–49 | 39.3 | 67.0 | 6.3 |
+| 50–249 | 43.4 | 69.1 | 12.5 |
+| 250 or more | 44.5 | 70.2 | 14.7 |
 
 ## Check your country’s figures
 
