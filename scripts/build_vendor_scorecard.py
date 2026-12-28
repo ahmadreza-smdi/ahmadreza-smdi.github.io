@@ -8,6 +8,7 @@ import json
 from pathlib import Path
 import re
 from build_sector_briefs import table
+from score_changes import section
 
 ROOT = Path(__file__).resolve().parents[1]
 HOST = 'https://a-samadi.com/'
@@ -72,7 +73,7 @@ def render(root, meta, lang, first, fractions):
     graph = json.loads(graphs[0].replace(ORIGINAL, ROUTE))
     page, dataset, trail = graph['@graph']
     page.update(name=title, description=d['desc'], datePublished=meta['published'],
-                dateModified=meta['published'])
+                dateModified=meta['modified'])
     trail['itemListElement'][-1].update(name=d['name'])
     source = SOURCES + 'review-pairs.csv'
     downloads = [dict({'@type': 'DataDownload'}, name=d[label],
@@ -140,6 +141,7 @@ def render(root, meta, lang, first, fractions):
 <p>{e('step')}</p>
 <div class="actions">{link(FILES+'Samadi-Twelve-Decisions.html','reader')} {link(FILES+'Samadi-Twelve-Files-1.0.zip','test')} {link(FILES+'Samadi-Twelve-Decisions-1.0.zip','answers')}</div>
 <p>{link(SOURCES+GUIDES[lang],'link')}</p></section>
+{section(root, ROUTE, lang)}
 <section class="narrow" id="method"><h2>{e('method')}</h2>
 <p>{e('formula')}</p>
 <p>{e('basis')} {link(source,'src')} · {link(HOST+ROUTE+'review-method.zip','rebuild')}</p>

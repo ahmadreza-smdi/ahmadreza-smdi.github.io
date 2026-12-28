@@ -23,7 +23,7 @@
       "author": {
         "@id": "https://a-samadi.com/#person"
       },
-      "dateModified": "2026-12-28T22:25:52+03:30",
+      "dateModified": "2026-12-28T23:43:37+03:30",
       "isAccessibleForFree": true,
       "breadcrumb": {
         "@id": "https://a-samadi.com/studies/ai-vendor-scorecard/#breadcrumbs"
@@ -193,6 +193,14 @@
 <p>Give both suppliers the same twelve fictional files without the key. Keep their answers separate. Ask for a yes or no and the record that supports it. Open the offline scorecard in a browser to compare their answers, then read the reasons yourself.</p>
 <div class="actions"><a href="https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/vendor-scorecard-v1.0.0/Samadi-Twelve-Decisions.html">Offline scorecard · HTML</a> <a href="https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/vendor-scorecard-v1.0.0/Samadi-Twelve-Files-1.0.zip">Files without answers · ZIP</a> <a href="https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/vendor-scorecard-v1.0.0/Samadi-Twelve-Decisions-1.0.zip">Reviewer files and key · ZIP</a></div>
 <p><a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/README.md">Scoring instructions and examples</a></p></section>
+<section class="narrow" id="score-changes"><h2>How do I compare two AI vendors on my own data?</h2>
+<p>Give both suppliers the same cases. Set a pass rule before you start. Record one pass or fail per case ID for each supplier. Count a loss when A passes and B fails, and a gain when B passes and A fails.</p>
+<table data-markdown-table><caption>Two suppliers each pass 9 of the same 12 cases</caption><thead><tr><th scope="col">Case</th><th scope="col">Lost</th><th scope="col">Gained</th><th scope="col">Changed</th></tr></thead><tbody><tr><th scope="row">Fewest losses</th><td>0</td><td>0</td><td>0</td></tr>
+<tr><th scope="row">Worked example</th><td>2</td><td>2</td><td>4</td></tr>
+<tr><th scope="row">Most losses</th><td>3</td><td>3</td><td>6</td></tr></tbody></table>
+<p>Supplier B fails three cases. Any number from zero to three of those could be cases A passed. Each loss requires a gain to keep the scores tied. The outer rows show what the totals alone allow.</p>
+<p>In the first example, four cases change status. With equal scores, two must be losses and two must be gains. Before switching suppliers, ask for the two lost case IDs and check what each error would cost.</p>
+<p><a href="https://a-samadi.com/studies/ai-vendor-scorecard/two-checks.csv">Check the first row (CSV)</a> · <a href="https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip" download>Try your own scores offline (ZIP)</a></p></section>
 <section class="narrow" id="method"><h2>Reproduce the comparison</h2>
 <p>Each system makes three errors. Four disagreements account for four of the six errors because each binary decision has one correct answer. The other two errors fall on a single file where both systems are wrong.</p>
 <p>The exercise fixes two wrong approvals and one wrong rejection per system. Eight answer patterns give 64 ordered pairs of trials. Exactly 24 pairs disagree four times. Each leaves five approvals and three rejections. Enumerating all 28 two-file selections for each gives 672 rows. <a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/review-pairs.csv">Original trial patterns</a> · <a href="https://a-samadi.com/studies/ai-vendor-scorecard/review-method.zip">Inputs, code and tests · ZIP</a></p>

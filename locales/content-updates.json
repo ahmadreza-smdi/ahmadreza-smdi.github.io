@@ -58,9 +58,9 @@
     "reason": "Revised the visible explanation or reading links using the existing page and its sources."
   },
   "press.html": {
-    "dateModified": "2026-12-06T23:02:04+03:30",
-    "sourceCommit": "097e3fbaa2012f4b6cf8fdf01071b11a3b75669f",
-    "reason": "Match the last recorded change in the visible page content."
+    "dateModified": "2026-12-28T23:43:37+03:30",
+    "sourceCommit": "5db9d50af4d8a6a8f1d4a2303b4b177a46ad8c40",
+    "reason": "Added matched case counts, an offline comparison and references to the two examples."
   },
   "fa/press.html": {
     "dateModified": "2026-10-28T21:13:31+03:30",
@@ -437,5 +437,35 @@
     "dateModified": "2026-12-28T23:00:11+03:30",
     "sourceCommit": "aed983406bdad6d86b4d0d2f4e7e20f8d29f866b",
     "reason": "Added EU cost and expertise overlap by firm size with links to Eurostat and the calculation."
+  },
+  "ar/studies/ai-multilingual-search-evaluation/index.html": {
+    "dateModified": "2026-12-28T23:43:37+03:30",
+    "sourceCommit": "5db9d50af4d8a6a8f1d4a2303b4b177a46ad8c40",
+    "reason": "Added matched case counts, an offline comparison and references to the two examples."
+  },
+  "ar/studies/ai-vendor-scorecard/index.html": {
+    "dateModified": "2026-12-28T23:43:37+03:30",
+    "sourceCommit": "5db9d50af4d8a6a8f1d4a2303b4b177a46ad8c40",
+    "reason": "Added matched case counts, an offline comparison and references to the two examples."
+  },
+  "fa/studies/ai-multilingual-search-evaluation/index.html": {
+    "dateModified": "2026-12-28T23:43:37+03:30",
+    "sourceCommit": "5db9d50af4d8a6a8f1d4a2303b4b177a46ad8c40",
+    "reason": "Added matched case counts, an offline comparison and references to the two examples."
+  },
+  "fa/studies/ai-vendor-scorecard/index.html": {
+    "dateModified": "2026-12-28T23:43:37+03:30",
+    "sourceCommit": "5db9d50af4d8a6a8f1d4a2303b4b177a46ad8c40",
+    "reason": "Added matched case counts, an offline comparison and references to the two examples."
+  },
+  "studies/ai-multilingual-search-evaluation/index.html": {
+    "dateModified": "2026-12-28T23:43:37+03:30",
+    "sourceCommit": "5db9d50af4d8a6a8f1d4a2303b4b177a46ad8c40",
+    "reason": "Added matched case counts, an offline comparison and references to the two examples."
+  },
+  "studies/ai-vendor-scorecard/index.html": {
+    "dateModified": "2026-12-28T23:43:37+03:30",
+    "sourceCommit": "5db9d50af4d8a6a8f1d4a2303b4b177a46ad8c40",
+    "reason": "Added matched case counts, an offline comparison and references to the two examples."
   }
 }

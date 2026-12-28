@@ -24,7 +24,7 @@
       "author": {
         "@id": "https://a-samadi.com/#person"
       },
-      "dateModified": "2026-12-28T22:25:52+03:30",
+      "dateModified": "2026-12-28T23:43:37+03:30",
       "isAccessibleForFree": true,
       "breadcrumb": {
         "@id": "https://a-samadi.com/fa/studies/ai-vendor-scorecard/#breadcrumbs"
@@ -186,6 +186,14 @@
 <p>۱۲ پروندهٔ فرضی یکسان را بدون پاسخ‌نامه به هر دو فروشنده بدهید. پاسخ‌ها را جدا نگه دارید. برای هر مورد یک پاسخ بله یا خیر و سند آن را بخواهید. برگهٔ آفلاین را در مرورگر باز کنید، پاسخ‌ها را مقایسه کنید و دلیل‌ها را خودتان بخوانید.</p>
 <div class="actions"><a href="https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/vendor-scorecard-v1.0.0/Samadi-Twelve-Decisions.html">برگهٔ آفلاین · HTML</a> <a href="https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/vendor-scorecard-v1.0.0/Samadi-Twelve-Files-1.0.zip">پرونده‌های بدون پاسخ · ZIP</a> <a href="https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/vendor-scorecard-v1.0.0/Samadi-Twelve-Decisions-1.0.zip">راهنمای ارزیاب و پاسخ‌نامه · ZIP</a></div>
 <p><a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/fa.md">روش امتیازدهی و مثال‌ها</a></p></section>
+<section class="narrow" id="score-changes"><h2>چطور دو عرضه‌کنندهٔ هوش مصنوعی را با داده‌های خودم مقایسه کنم؟</h2>
+<p>پیش از آزمون معیار قبولی را بنویسید. به هر دو عرضه‌کننده پرونده‌های یکسان بدهید. برای هر شناسه، نتیجهٔ هر دو را به‌صورت قبول یا رد ثبت کنید. اگر اولی قبول شود و دومی رد، یک افت داریم. حالت برعکس یک بهبود است.</p>
+<table data-markdown-table><caption>هر دو در ۹ مورد از همان ۱۲ پرونده قبول می‌شوند</caption><thead><tr><th scope="col">حالت</th><th scope="col">افت</th><th scope="col">بهبود</th><th scope="col">کل تغییرها</th></tr></thead><tbody><tr><th scope="row">کمترین افت</th><td>۰</td><td>۰</td><td>۰</td></tr>
+<tr><th scope="row">مثال بررسی‌شده</th><td>۲</td><td>۲</td><td>۴</td></tr>
+<tr><th scope="row">بیشترین افت</th><td>۳</td><td>۳</td><td>۶</td></tr></tbody></table>
+<p>عرضه‌کنندهٔ دوم در سه مورد رد شده است. ممکن است اولی در هیچ‌کدام، یک، دو یا هر سه مورد قبول شده باشد. برای برابری امتیازها، هر افت باید با یک بهبود جبران شود. ردیف اول و آخر فقط از روی دو امتیاز به دست آمده‌اند.</p>
+<p>در مثال اول، نتیجه در چهار پرونده تغییر کرد. چون امتیازها برابرند، دو افت و دو بهبود داریم. پیش از تغییر عرضه‌کننده، شناسهٔ هر دو پرونده‌ای را که افت داشته‌اند بخواهید و پیامد خطا را بررسی کنید.</p>
+<p><a href="https://a-samadi.com/studies/ai-vendor-scorecard/two-checks.csv">بررسی ردیف اول (CSV)</a> · <a href="https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip" download>مقایسهٔ آفلاین با امتیازهای خودتان (ZIP)</a></p></section>
 <section class="narrow" id="method"><h2>محاسبات را تکرار کنید</h2>
 <p>هر سامانه سه خطا دارد. در هر تصمیم دوگزینه‌ای فقط یک پاسخ درست است. پس چهار مورد اختلاف، چهار خطا از مجموع شش خطا را توضیح می‌دهند. دو خطای دیگر به همان یک پرونده‌ای مربوط می‌شوند که هر دو سامانه در آن اشتباه کرده‌اند.</p>
 <p>در این تمرین برای هر سامانه دو تأیید نادرست و یک رد نادرست در نظر گرفته‌ایم. از هشت الگوی پاسخ، ۶۴ جفت مرتب به دست می‌آید. دقیقاً ۲۴ جفت چهار اختلاف دارند. در هر کدام، پنج تأیید و سه رد مشترک می‌ماند. برای هر جفت ۲۸ انتخاب دوپرونده‌ای وجود دارد که در مجموع ۶۷۲ ردیف می‌شود. <a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/review-pairs.csv">الگوهای اولیهٔ پاسخ</a> · <a href="https://a-samadi.com/studies/ai-vendor-scorecard/review-method.zip">ورودی‌ها، کد و آزمون‌ها · ZIP</a></p>

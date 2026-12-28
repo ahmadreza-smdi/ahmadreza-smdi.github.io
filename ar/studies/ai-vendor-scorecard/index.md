@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/ai-vendor-scorecard/"
 language: "ar"
 title: "مقارنة مورّدي الذكاء الاصطناعي عند التعادل | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-28T22:25:52+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-28T23:43:37+03:30"}]
 ---
 
 بطاقة تقييم مورّدي الذكاء الاصطناعي · اختبار افتراضي
@@ -73,6 +73,24 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#page", 
 [بطاقة التقييم دون اتصال · HTML](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/vendor-scorecard-v1.0.0/Samadi-Twelve-Decisions.html) [الملفات دون الإجابات · ZIP](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/vendor-scorecard-v1.0.0/Samadi-Twelve-Files-1.0.zip) [ملفات المراجع والإجابات · ZIP](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/vendor-scorecard-v1.0.0/Samadi-Twelve-Decisions-1.0.zip)
 
 [طريقة احتساب الدرجات والأمثلة](https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/ar.md)
+
+## كيف أقارن بين مورّدين للذكاء الاصطناعي باستخدام بياناتي؟
+
+حدّد معيار النجاح مسبقًا وأعطِ المورّدين الحالات نفسها. سجّل لكل معرّف نجاحًا أو إخفاقًا لكل مورّد. إذا نجح الأول وأخفق الثاني فهذه حالة تراجع، والعكس حالة تحسّن.
+
+نجح كل مورّد في ٩ حالات من أصل ١٢ في الاختبار نفسه
+
+| الحالة | تراجع | تحسّن | مجموع التغييرات |
+| --- | --- | --- | --- |
+| أقل تراجع | ٠ | ٠ | ٠ |
+| المثال المحسوب | ٢ | ٢ | ٤ |
+| أكبر تراجع | ٣ | ٣ | ٦ |
+
+أخفق المورّد الثاني في ثلاث حالات. ربما نجح الأول في أي عدد منها بين صفر وثلاث. لكل تراجع تحسّن يقابله حتى تبقى الدرجتان متساويتين. يعتمد الصفّان الأول والأخير على الدرجتين وحدهما.
+
+في المثال الأول تغيّرت النتيجة في أربع حالات. وبما أن الدرجتين متساويتان، تراجعت حالتان وتحسّنت حالتان. قبل تغيير المورّد، اطلب معرّفَي الحالتين اللتين تراجعتا وراجع عواقب كل خطأ.
+
+[تحقّق من الصف الأول (CSV)](https://a-samadi.com/studies/ai-vendor-scorecard/two-checks.csv) · [جرّب درجاتك دون اتصال (ZIP)](https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip)
 
 ## أعد حساب النتائج
 

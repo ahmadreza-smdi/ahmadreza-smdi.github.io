@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/ai-vendor-scorecard/"
 language: "fa"
 title: "مقایسه دو فروشنده هوش مصنوعی با امتیاز برابر | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-28T22:25:52+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-28T23:43:37+03:30"}]
 ---
 
 برگهٔ ارزیابی فروشندگان هوش مصنوعی · آزمون فرضی
@@ -73,6 +73,24 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-vendor-scorecard/#page", 
 [برگهٔ آفلاین · HTML](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/vendor-scorecard-v1.0.0/Samadi-Twelve-Decisions.html) [پرونده‌های بدون پاسخ · ZIP](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/vendor-scorecard-v1.0.0/Samadi-Twelve-Files-1.0.zip) [راهنمای ارزیاب و پاسخ‌نامه · ZIP](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/vendor-scorecard-v1.0.0/Samadi-Twelve-Decisions-1.0.zip)
 
 [روش امتیازدهی و مثال‌ها](https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/fa.md)
+
+## چطور دو عرضه‌کنندهٔ هوش مصنوعی را با داده‌های خودم مقایسه کنم؟
+
+پیش از آزمون معیار قبولی را بنویسید. به هر دو عرضه‌کننده پرونده‌های یکسان بدهید. برای هر شناسه، نتیجهٔ هر دو را به‌صورت قبول یا رد ثبت کنید. اگر اولی قبول شود و دومی رد، یک افت داریم. حالت برعکس یک بهبود است.
+
+هر دو در ۹ مورد از همان ۱۲ پرونده قبول می‌شوند
+
+| حالت | افت | بهبود | کل تغییرها |
+| --- | --- | --- | --- |
+| کمترین افت | ۰ | ۰ | ۰ |
+| مثال بررسی‌شده | ۲ | ۲ | ۴ |
+| بیشترین افت | ۳ | ۳ | ۶ |
+
+عرضه‌کنندهٔ دوم در سه مورد رد شده است. ممکن است اولی در هیچ‌کدام، یک، دو یا هر سه مورد قبول شده باشد. برای برابری امتیازها، هر افت باید با یک بهبود جبران شود. ردیف اول و آخر فقط از روی دو امتیاز به دست آمده‌اند.
+
+در مثال اول، نتیجه در چهار پرونده تغییر کرد. چون امتیازها برابرند، دو افت و دو بهبود داریم. پیش از تغییر عرضه‌کننده، شناسهٔ هر دو پرونده‌ای را که افت داشته‌اند بخواهید و پیامد خطا را بررسی کنید.
+
+[بررسی ردیف اول (CSV)](https://a-samadi.com/studies/ai-vendor-scorecard/two-checks.csv) · [مقایسهٔ آفلاین با امتیازهای خودتان (ZIP)](https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip)
 
 ## محاسبات را تکرار کنید
 

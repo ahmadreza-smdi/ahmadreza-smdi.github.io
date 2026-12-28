@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/press.html"
 language: "en"
 title: "Ahmadreza Samadi press kit, biography and founder roles"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-28T20:35:33+03:30"}]
+dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-28T23:43:37+03:30"}]
 ---
 
 Ahmadreza Samadi
@@ -91,6 +91,14 @@ In Ahmadreza Samadi’s Arabic search experiment, changing only the digits in a 
 Ahmadreza Samadi (2026). [Can AI search miss the same property ID?](https://a-samadi.com/studies/ai-property-id-search/)
 
 [How to cite the cost example](https://a-samadi.com/studies/business-ai/#cite) · [13 English references · RIS](https://a-samadi.com/studies/business-ai/sources-en.ris)
+
+### How many answers got worse when the score went up?
+
+In Ahmadreza Samadi’s search test, four questions gained a useful answer and one lost it. The total rose from 123 to 126 out of 144. The test used fictional questions, one model, a fixed answer key and three visible results. In a separate exercise, two fictional suppliers each passed nine of twelve cases. Switching from A to B cost two passes and gained two others.
+
+[Compare the tied suppliers](https://a-samadi.com/studies/ai-vendor-scorecard/#score-changes) · [Check the search results](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#score-changes)
+
+[Offline calculator and references (ZIP)](https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip) Open the HTML file in your language. For citations, choose “additions” for these two studies or “all” for the full selection of 15 English, 15 Persian or 10 Arabic references. Translations cover the same work.
 
 ### Does a reported 90.0% pass a strict 90% target?
 

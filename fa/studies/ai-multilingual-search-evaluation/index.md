@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/"
 language: "fa"
 title: "ارزیابی جست‌وجوی چندزبانه | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#page", "datePublished": "2026-12-28T23:23:05+03:30", "dateModified": "2026-12-28T23:23:05+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#page", "datePublished": "2026-12-28T23:23:05+03:30", "dateModified": "2026-12-28T23:43:37+03:30"}]
 ---
 
 ارزیابی جست‌وجوی چندزبانه در یک مرکز راهنمای فرضی
@@ -76,6 +76,24 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-multilingual-search-evalu
 [ابزار آفلاین با قالب HTML](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/review-judgments-v1.0.0/Samadi-Search-Judgments.html) [داده‌ها، کد و آزمون‌ها در فایل ZIP](https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Search-Judgments-1.0.zip)
 
 [راهنما و مثال‌ها](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/fa.md) · [بستهٔ مطالعه در گیت‌هاب](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/review-judgments-v1.0.0/Samadi-Search-Judgments-1.0.zip)
+
+## با افزایش امتیاز جست‌وجو، چند پرسش ممکن است پاسخ خود را از دست بدهند؟
+
+اگر یکی از سه مقالهٔ اول به پرسش پاسخ بدهد، آن پرسش قبول می‌شود. پیش از ویرایش ۱۲۳ پرسش و پس از آن ۱۲۶ پرسش قبول شدند. چند پرسش ممکن است دیگر پاسخ نداشته باشند؟
+
+همان ۱۴۴ پرسش با یک کلید پاسخ ثابت
+
+| حالت | افت | بهبود | کل تغییرها |
+| --- | --- | --- | --- |
+| کمترین افت | ۰ | ۳ | ۳ |
+| مثال بررسی‌شده | ۱ | ۴ | ۵ |
+| بیشترین افت | ۱۸ | ۲۱ | ۳۹ |
+
+پس از ویرایش ۱۸ پرسش بی‌پاسخ ماندند. ممکن بود هر ۱۸ پرسش قبلاً پاسخ داشته باشند. در این صورت هر ۲۱ پرسشی که قبلاً بی‌پاسخ بودند باید پاسخ گرفته باشند. ردیف اول و آخر فقط بر پایهٔ دو امتیاز محاسبه شده‌اند و رتبه‌ها را در نظر نمی‌گیرند.
+
+در اجرای آزمون با کلید اصلی، وضعیت پنج پرسش تغییر کرد. افزایش خالص سه‌تایی را از پنج کم کنید و حاصل را بر دو تقسیم کنید. فقط یک پرسش پاسخ خود را از دست داد (q095). تنها تغییر بین قبولی و رد را بشمارید. جابه‌جایی مقاله‌ها به‌تنهایی کافی نیست.
+
+[بررسی ردیف اول (CSV)](https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv) · [مقایسهٔ آفلاین با امتیازهای خودتان (ZIP)](https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip)
 
 ## پاسخ‌ها را چطور شمردم؟
 

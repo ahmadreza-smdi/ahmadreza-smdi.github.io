@@ -1,0 +1,92 @@
+{
+  "en": {
+    "digits": "0123456789",
+    "labels": [
+      "Fewest losses",
+      "Worked example",
+      "Most losses"
+    ],
+    "columns": [
+      "Case",
+      "Lost",
+      "Gained",
+      "Changed"
+    ],
+    "data": "Check the first row (CSV)",
+    "download": "Try your own scores offline (ZIP)",
+    "vendor": [
+      "How do I compare two AI vendors on my own data?",
+      "Give both suppliers the same cases. Set a pass rule before you start. Record one pass or fail per case ID for each supplier. Count a loss when A passes and B fails, and a gain when B passes and A fails.",
+      "Two suppliers each pass 9 of the same 12 cases",
+      "Supplier B fails three cases. Any number from zero to three of those could be cases A passed. Each loss requires a gain to keep the scores tied. The outer rows show what the totals alone allow.",
+      "In the first example, four cases change status. With equal scores, two must be losses and two must be gains. Before switching suppliers, ask for the two lost case IDs and check what each error would cost."
+    ],
+    "search": [
+      "How many answers can a better search score hide?",
+      "A question passes if one of the first three articles answers it. With 123 passes before the edit and 126 after, how many questions could have lost their answer?",
+      "The same 144 questions under one answer key",
+      "After the edit, 18 questions fail. All 18 could have passed before. In that case all 21 earlier failures would have to become passes. The outer rows use only the two scores. They ignore the rankings.",
+      "In the actual run with the original key, five questions changed status. Subtract the net gain of three from five and divide by two. That leaves one loss, q095. Only a switch between pass and fail counts as a change here."
+    ]
+  },
+  "fa": {
+    "digits": "۰۱۲۳۴۵۶۷۸۹",
+    "labels": [
+      "کمترین افت",
+      "مثال بررسی‌شده",
+      "بیشترین افت"
+    ],
+    "columns": [
+      "حالت",
+      "افت",
+      "بهبود",
+      "کل تغییرها"
+    ],
+    "data": "بررسی ردیف اول (CSV)",
+    "download": "مقایسهٔ آفلاین با امتیازهای خودتان (ZIP)",
+    "vendor": [
+      "چطور دو عرضه‌کنندهٔ هوش مصنوعی را با داده‌های خودم مقایسه کنم؟",
+      "پیش از آزمون معیار قبولی را بنویسید. به هر دو عرضه‌کننده پرونده‌های یکسان بدهید. برای هر شناسه، نتیجهٔ هر دو را به‌صورت قبول یا رد ثبت کنید. اگر اولی قبول شود و دومی رد، یک افت داریم. حالت برعکس یک بهبود است.",
+      "هر دو در ۹ مورد از همان ۱۲ پرونده قبول می‌شوند",
+      "عرضه‌کنندهٔ دوم در سه مورد رد شده است. ممکن است اولی در هیچ‌کدام، یک، دو یا هر سه مورد قبول شده باشد. برای برابری امتیازها، هر افت باید با یک بهبود جبران شود. ردیف اول و آخر فقط از روی دو امتیاز به دست آمده‌اند.",
+      "در مثال اول، نتیجه در چهار پرونده تغییر کرد. چون امتیازها برابرند، دو افت و دو بهبود داریم. پیش از تغییر عرضه‌کننده، شناسهٔ هر دو پرونده‌ای را که افت داشته‌اند بخواهید و پیامد خطا را بررسی کنید."
+    ],
+    "search": [
+      "با افزایش امتیاز جست‌وجو، چند پرسش ممکن است پاسخ خود را از دست بدهند؟",
+      "اگر یکی از سه مقالهٔ اول به پرسش پاسخ بدهد، آن پرسش قبول می‌شود. پیش از ویرایش ۱۲۳ پرسش و پس از آن ۱۲۶ پرسش قبول شدند. چند پرسش ممکن است دیگر پاسخ نداشته باشند؟",
+      "همان ۱۴۴ پرسش با یک کلید پاسخ ثابت",
+      "پس از ویرایش ۱۸ پرسش بی‌پاسخ ماندند. ممکن بود هر ۱۸ پرسش قبلاً پاسخ داشته باشند. در این صورت هر ۲۱ پرسشی که قبلاً بی‌پاسخ بودند باید پاسخ گرفته باشند. ردیف اول و آخر فقط بر پایهٔ دو امتیاز محاسبه شده‌اند و رتبه‌ها را در نظر نمی‌گیرند.",
+      "در اجرای آزمون با کلید اصلی، وضعیت پنج پرسش تغییر کرد. افزایش خالص سه‌تایی را از پنج کم کنید و حاصل را بر دو تقسیم کنید. فقط یک پرسش پاسخ خود را از دست داد (q095). تنها تغییر بین قبولی و رد را بشمارید. جابه‌جایی مقاله‌ها به‌تنهایی کافی نیست."
+    ]
+  },
+  "ar": {
+    "digits": "٠١٢٣٤٥٦٧٨٩",
+    "labels": [
+      "أقل تراجع",
+      "المثال المحسوب",
+      "أكبر تراجع"
+    ],
+    "columns": [
+      "الحالة",
+      "تراجع",
+      "تحسّن",
+      "مجموع التغييرات"
+    ],
+    "data": "تحقّق من الصف الأول (CSV)",
+    "download": "جرّب درجاتك دون اتصال (ZIP)",
+    "vendor": [
+      "كيف أقارن بين مورّدين للذكاء الاصطناعي باستخدام بياناتي؟",
+      "حدّد معيار النجاح مسبقًا وأعطِ المورّدين الحالات نفسها. سجّل لكل معرّف نجاحًا أو إخفاقًا لكل مورّد. إذا نجح الأول وأخفق الثاني فهذه حالة تراجع، والعكس حالة تحسّن.",
+      "نجح كل مورّد في ٩ حالات من أصل ١٢ في الاختبار نفسه",
+      "أخفق المورّد الثاني في ثلاث حالات. ربما نجح الأول في أي عدد منها بين صفر وثلاث. لكل تراجع تحسّن يقابله حتى تبقى الدرجتان متساويتين. يعتمد الصفّان الأول والأخير على الدرجتين وحدهما.",
+      "في المثال الأول تغيّرت النتيجة في أربع حالات. وبما أن الدرجتين متساويتان، تراجعت حالتان وتحسّنت حالتان. قبل تغيير المورّد، اطلب معرّفَي الحالتين اللتين تراجعتا وراجع عواقب كل خطأ."
+    ],
+    "search": [
+      "كم سؤالًا قد يفقد إجابته رغم ارتفاع درجة البحث؟",
+      "ينجح السؤال إذا أجابت عنه مقالة واحدة على الأقل من أول ثلاث مقالات. نجح ١٢٣ سؤالًا قبل التعديل و١٢٦ بعده. كم سؤالًا كان من الممكن أن يفقد إجابته؟",
+      "الأسئلة نفسها وعددها ١٤٤ مع ثبات مفتاح الإجابة",
+      "بقي ١٨ سؤالًا بلا إجابة بعد التعديل. من الممكن، إذا نظرنا إلى الدرجتين وحدهما، أن تكون لهذه الأسئلة كلها إجابات من قبل. حينها يجب أن تحصل الأسئلة الـ٢١ التي كانت بلا إجابة على إجابات. يتجاهل الصفّان الأول والأخير ترتيب المقالات.",
+      "في الاختبار بمفتاح الإجابة الأصلي تغيّرت حالة خمسة أسئلة. اطرح الزيادة الصافية، وهي ثلاثة، من خمسة واقسم الناتج على اثنين. فقد سؤال واحد إجابته (q095). احسب فقط الانتقال بين النجاح والإخفاق، فانتقال المقالة من مرتبة إلى أخرى لا يكفي."
+    ]
+  }
+}
