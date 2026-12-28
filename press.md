@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/press.html"
 language: "en"
 title: "Ahmadreza Samadi press kit, biography and founder roles"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-26T15:19:55+03:30"}]
+dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-28T20:35:33+03:30"}]
 ---
 
 Ahmadreza Samadi
@@ -91,6 +91,10 @@ In Ahmadreza Samadi’s Arabic search experiment, changing only the digits in a 
 Ahmadreza Samadi (2026). [Can AI search miss the same property ID?](https://a-samadi.com/studies/ai-property-id-search/)
 
 [How to cite the cost example](https://a-samadi.com/studies/business-ai/#cite) · [13 English references · RIS](https://a-samadi.com/studies/business-ai/sources-en.ris)
+
+### Does a reported 90.0% pass a strict 90% target?
+
+In Ahmadreza Samadi’s simulation with 3,080 English BANKING77 requests, 2,040 of a classifier’s 2,267 automatic decisions matched the reference labels. That rounds to 90.0%. The minimum was 2,041 matches. The model left 813 requests for people. No reviewers were tested. [When 90.0% falls short in an AI support trial](https://github.com/ahmadreza-smdi/ai-workflow-cost/tree/support-target-v1.0.0/examples/target) · [Download the citation (RIS)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/support-target-v1.0.0/Samadi-Support-Target.ris)
 
 ### Which example should I cite?
 

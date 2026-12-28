@@ -136,6 +136,12 @@
             "second_question": " to see the detail a fictional assistant missed in a customer’s order. Then ask a different question. Is passing twice enough? ",
             "calculator": "Try the support agent retest calculator",
             "after": " to see what later runs caught in a separate simulation."
+          },
+          "support_trial": {
+            "heading": "How many support requests will the AI leave for people?",
+            "before": "In a simulation with 3,080 requests, one classifier beat the 90% accuracy target on the cases it handled. It handed off 818 others. A team with room for 817 reviews would fall one short. With one extra slot, the same predictions meet both requirements. ",
+            "label": "Try both handoff limits",
+            "after": " in the offline calculator. I chose these example limits after the test. For a real trial, set yours first."
           }
         },
         "fa": {

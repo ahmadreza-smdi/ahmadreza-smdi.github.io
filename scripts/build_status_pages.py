@@ -211,6 +211,14 @@ def render(data, page, language):
                 f'{escape(sample["second_question"])}'
                 f'<a href="{BASE}tools/ai-support-retest/">{escape(sample["calculator"])}</a>'
                 f'{escape(sample["after"])}</p>')
+        if section["id"] == "focus" and "support_trial" in copy:
+            trial = copy["support_trial"]
+            parts.extend([
+                f'<h3 id="handoff-limit">{escape(trial["heading"])}</h3>',
+                f'<p>{escape(trial["before"])}'
+                f'<a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/support-target-v1.0.0">{escape(trial["label"])}</a>'
+                f'{escape(trial["after"])}</p>',
+            ])
         if len(section["links"]) == 1:
             parts.append('<p>' + link(section["links"][0], language) + '</p>')
         else:
