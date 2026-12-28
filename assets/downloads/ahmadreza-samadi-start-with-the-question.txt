@@ -1,6 +1,6 @@
 START WITH THE QUESTION
-Ahmadreza Samadi | AI in business | 18 December 2026
-I build AI products around real business problems.
+Ahmadreza Samadi | AI in business | 28 December 2026
+I build and test AI for business decisions.
 
 Two people signed for the same delivery. One counted 100 units. The other
 counted 120. At $9 a unit, the totals are $900 and $1,080 before fees or tax.
@@ -12,9 +12,16 @@ B. I need evidence about how AI handles conflicting records.
 C. I want to know what one accepted result costs.
 D. I need a number for a report on AI adoption.
 E. I have a different workflow in mind.
+F. I want to know which mistakes our reviewers missed.
+G. I need to see who lost a useful search result.
+H. I want to know whether a booking confirmation can be trusted.
+I. I need to check a property photo test before I accept its score.
+J. I need to know whether a payment instruction went out too early.
+K. I need to know if a rounded accuracy figure meets the target.
+L. I need to know if the right files reached each property listing.
 
-Each question below leads to work by Ahmadreza Samadi. The seven earlier
-resources follow, including housing data and the video date checker.
+Each question below leads to work by Ahmadreza Samadi. The eight questions
+from the earlier GitHub guide follow, including the Evidence Note editor.
 
 
 A / What should a supplier show me?
@@ -101,6 +108,123 @@ Build an experiment brief
 https://a-samadi.com/tools/before-you-build-ai.html
 
 
+F / What did the review queue miss?
+
+Suppose the team checks the 308 closest calls among 3,080 requests.
+A word-count classifier disagreed with the published label on 206 of those
+308 requests (66.9%). A further 413 mismatches fell outside that queue.
+Across all requests the rate was 619 in 3,080 (20.1%).
+
+Before reporting a rate for the whole batch, draw a random sample from the
+remaining requests as well. Weight each group by its share of the batch.
+Labels can be wrong. A mismatch alone cannot establish customer harm.
+
+Ahmadreza Samadi (2026). Can you measure AI errors by reviewing the hardest cases? Version 1.0.0.
+https://github.com/ahmadreza-smdi/ai-workflow-cost/tree/review-audit-v1.0.0/examples/audit
+Compare the sampling plans
+https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/review-audit-v1.0.0/examples/audit/results.json
+Adapted from PolyAI's BANKING77 (Casanueva et al., 2020) through
+classification, ranking and aggregation. Data licensed under CC BY 4.0.
+https://github.com/PolyAI-LDN/task-specific-datasets/tree/57ec275d8078af65b7731c2a98be812d844a6d6b/banking_data
+https://creativecommons.org/licenses/by/4.0/
+
+
+G / Whose search got worse?
+
+"The machine swallowed my card" used to bring up the right help article.
+After an edit, a cash article came first. Across 48 English questions the
+score rose from 28 to 29 correct first results. Two questions improved.
+One got worse. A higher score hid the loss.
+
+Compare each question before and after the edit. Keep a list of the losses
+alongside the gains. This fictional help centre used a single search model.
+
+Ahmadreza Samadi (2026). Multilingual search evaluation for a help centre. Version 1.0.0.
+https://github.com/ahmadreza-smdi/multilingual-search-evaluation/tree/v1.0.0
+Find en-1-1A in the results
+https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/v1.0.0/results/atm.csv
+
+
+H / Can two visitors get a yes for one appointment?
+
+Two visitors see the same opening. The calendar saves only one booking.
+If the assistant replies from the earlier availability check, both visitors
+get a confirmation in 36 of 70 possible event orders. Using the save result
+for each reply made every confirmation match the calendar.
+
+Check the messages each visitor received as well as the final calendar.
+The simulation uses a fictional workflow and no AI model. The 70 orders
+may have different probabilities in practice.
+
+Ahmadreza Samadi (2026). One viewing, two confirmations?
+https://a-samadi.com/studies/ai-booking-confirmations/
+Check all 280 outcomes across four booking rules
+https://a-samadi.com/studies/ai-booking-confirmations/outcomes.csv
+
+
+I / Which four questions earned a perfect score?
+
+Ask for the exact prompts and replies in the order they were used. Save
+the listing number and the verified property number for every photo.
+Compare the replies for the same pair before comparing the scores.
+
+In this fictional example, use LINK when the two numbers match. Use CHECK
+when the photo needs review. Keep the four replies in place.
+
+Row    Reply    Original order 07    Order 00     Order 10
+ 1     CHECK        357 / 852        357 / 357    357 / 852
+ 2     LINK         357 / 357        357 / 852    852 / 852
+ 3     LINK         852 / 852        852 / 357    357 / 357
+ 4     CHECK        852 / 357        852 / 852    852 / 357
+Correct                 4                0            4
+
+The listing comes first in each pair. Order 00 switches the source for
+each listing. Two photos go to the wrong listing and two go for review
+unnecessarily. Order 10 swaps the two middle questions. Both need LINK,
+so the score stays perfect even though the questions moved.
+
+This checks a record of decisions. It cannot establish how an AI reads
+images or what a supplier saw. The photos and identifiers are fictional.
+
+Ahmadreza Samadi (2026). Can a supplier pass without reading the listing?
+Use codes 357-852-07, 357-852-00 and 357-852-10 in the original scorecard.
+https://github.com/ahmadreza-smdi/ai-decision-check/blob/731d6092fbe51804183e6d76f2674ddc97678a90/property/README.md
+The buyer's original two-round comparison
+https://a-samadi.com/studies/business-ai/#photo-test
+
+
+J / When did the log start?
+
+In 03B, the invoice screen shows Approved and $900. Start the export at
+approval and you see one send. Include the earlier events and you see two.
+These are fictional instructions. No payment took place.
+https://github.com/ahmadreza-smdi/ai-document-conflicts/tree/invoice-hold-v1.0.0/invoice
+
+
+K / Is 90.0% enough?
+
+Divide 2,040 correct labels by 2,267 classified requests. The fraction falls
+short of 90% even though it rounds to 90.0%. Another 813 requests went to
+review. This BANKING77 test measured routing of English support requests.
+https://github.com/ahmadreza-smdi/ai-workflow-cost/tree/support-target-v1.0.0/examples/target
+
+
+L / Who approved the list of photos?
+
+The four files in a fictional delivery match a list copied from that delivery.
+Only two match the approved list. Compare the kitchen for 304 and the balcony
+for 403. A person still needs to verify the contents.
+https://github.com/ahmadreza-smdi/ai-decision-check/blob/photo-files-v1.0.0/property/files/README.md
+
+A related test exchanged copies of saved previews from one website. The
+number of files stayed the same in all 64,620 exchanges. In 59,826 of them,
+both destinations received different contents. These are simulated exchanges.
+https://github.com/ahmadreza-smdi/ai-decision-check/blob/photo-files-v1.0.0/property/files/STUDY.md
+
+Find a source by question or citation key
+https://github.com/ahmadreza-smdi/ahmadreza-smdi/tree/main/docs/reading/business-ai
+
+
 VERSION NOTES
 
 The earlier guide linked to specific versions. They remain below so readers
@@ -117,7 +241,7 @@ materials were prepared with AI assistance. The examples describe no company
 deployment or commercial result.
 
 
-EARLIER GUIDE | 18 October 2026
+EARLIER GITHUB READING GUIDE
 
 START WITH THE QUESTION
 A short reading guide to Ahmadreza Samadi's public resources
@@ -179,6 +303,15 @@ Use the guide to distinguish a sales-price index, a rental benchmark and a
 separate property-valuation service before interpreting a number.
 Limit: the guide retains its historical methodology and reference periods. It is
 educational analysis, not a fresh market report, an appraisal or a legal ruling.
+
+8. How do I keep a claim, source and unresolved decision together?
+Open: Evidence Note, v0.1.0
+https://github.com/ahmadreza-smdi/evidence-note/releases/tag/v0.1.0
+Use the offline editor to record a claim, source details and an unresolved
+decision; export HTML, Markdown or JSON, or restore a saved JSON note.
+Limit: you record the source relationship yourself. The editor does not check
+whether a claim is true or a source is sufficient. Reloading clears unsaved fields;
+export your note before closing or reloading. Its example is explicitly fictional.
 
 ABOUT THIS GUIDE
 By Ahmadreza Samadi, a Dubai-based technology entrepreneur.
