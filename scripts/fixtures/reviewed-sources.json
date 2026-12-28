@@ -2647,7 +2647,9 @@
       "https://a-samadi.com/studies/business-ai/",
       "https://a-samadi.com/studies/ai-adoption-gap/samadi-ai-adoption-gap-en.ris",
       "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?lang=EN&freq=A&sizeclas=10-49&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&geo=EU27_2020&sinceTimePeriod=2025&untilTimePeriod=2026",
-      "https://www.youtube.com/watch?v=NWkIy-IHyzI&t=210s"
+      "https://www.youtube.com/watch?v=NWkIy-IHyzI&t=210s",
+      "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_airnus/default/table?lang=en",
+      "https://github.com/ahmadreza-smdi/ai-adoption-gap/blob/barriers-v1.0.0/barriers/README.md"
     ],
     "passages": [
       {
@@ -2711,9 +2713,16 @@
         "sources": [
           "https://www.youtube.com/watch?v=NWkIy-IHyzI&t=210s"
         ]
+      },
+      {
+        "sha256": "896507a3141b8b4faedc7cd0367f51c0cd65d021cf62b5b7e142a9e904e0c552",
+        "sources": [
+          "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_airnus/default/table?lang=en",
+          "https://github.com/ahmadreza-smdi/ai-adoption-gap/blob/barriers-v1.0.0/barriers/README.md"
+        ]
       }
     ],
-    "prose_sha256": "50ca57498cc74a4ff6b0bdbc830d512db8f6c9dc3a601a66293dfbb9a9fc8d5c"
+    "prose_sha256": "62b6ff1313ec1b12cf462ccd0f288e983b468ecbc0e299561b1bd142cce79334"
   },
   "fa/studies/ai-adoption-gap/index.html": {
     "references": [
@@ -2729,7 +2738,9 @@
       "https://a-samadi.com/fa/studies/business-ai/",
       "https://a-samadi.com/fa/studies/ai-adoption-gap/samadi-ai-adoption-gap-fa.ris",
       "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?lang=EN&freq=A&sizeclas=10-49&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&geo=EU27_2020&sinceTimePeriod=2025&untilTimePeriod=2026",
-      "https://www.youtube.com/watch?v=NWkIy-IHyzI&t=210s"
+      "https://www.youtube.com/watch?v=NWkIy-IHyzI&t=210s",
+      "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_airnus/default/table?lang=en",
+      "https://github.com/ahmadreza-smdi/ai-adoption-gap/blob/barriers-v1.0.0/barriers/README.fa.md"
     ],
     "passages": [
       {
@@ -2793,9 +2804,16 @@
         "sources": [
           "https://www.youtube.com/watch?v=NWkIy-IHyzI&t=210s"
         ]
+      },
+      {
+        "sha256": "38730b10e871b923dd4a4f6b1ddb47ce365806177cf3dc1e7ae39f138b12fb6b",
+        "sources": [
+          "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_airnus/default/table?lang=en",
+          "https://github.com/ahmadreza-smdi/ai-adoption-gap/blob/barriers-v1.0.0/barriers/README.fa.md"
+        ]
       }
     ],
-    "prose_sha256": "ed3fdc4580509ea8d8ecd5fca4171d5d09f1c872de5c80d4921f1fa45c574801"
+    "prose_sha256": "f7f6141bb4eeb2f01a286769d018119dc15b26a2de2c8c8524c6a20d6447e382"
   },
   "studies/business-ai/index.html": {
     "references": [
