@@ -859,6 +859,12 @@
             "label": "bakery film and transcript",
             "after": ". The bakery and its orders are fictional."
           }
+        },
+        "support_trial": {
+          "heading": "Does a reported 90.0% pass a strict 90% target?",
+          "before": "In Ahmadreza Samadi’s simulation with 3,080 English BANKING77 requests, 2,040 of a classifier’s 2,267 automatic decisions matched the reference labels. That rounds to 90.0%. The minimum was 2,041 matches. The model left 813 requests for people. No reviewers were tested. ",
+          "study": "When 90.0% falls short in an AI support trial",
+          "citation": "Download the citation (RIS)"
         }
       },
       "fa": {

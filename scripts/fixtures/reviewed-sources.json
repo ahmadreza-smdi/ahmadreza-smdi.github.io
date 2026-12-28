@@ -4534,11 +4534,12 @@
     "prose_sha256": "f7c7cdc248df5639db29165cf36d2b1c7e598ea03938705eb4570c01e84f29e2"
   },
   "now.html": {
-    "prose_sha256": "b29352ed7493496627c5a973ad65a363941ecb10c0b769f580d62e52f9a3f789",
+    "prose_sha256": "f9f545c1289400623067403dd22a2de1ded5a3d39998d67d5ce1e66dd0399327",
     "references": [
       "https://a-samadi.com/watch/business-ai-evaluation-cases.html",
       "https://a-samadi.com/tools/ai-support-retest/",
-      "https://a-samadi.com/writing/property-data-enrichment.html#photo-retest"
+      "https://a-samadi.com/writing/property-data-enrichment.html#photo-retest",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/support-target-v1.0.0"
     ],
     "passages": [
       {
@@ -4553,11 +4554,17 @@
         "sources": [
           "https://a-samadi.com/writing/property-data-enrichment.html#photo-retest"
         ]
+      },
+      {
+        "sha256": "e35764f16a76add12be45b84feed8d4b320bf91118f1e416b2556af13059a863",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/support-target-v1.0.0"
+        ]
       }
     ]
   },
   "press.html": {
-    "prose_sha256": "a259e932b976fff31d692183bef0cd45249523011171a631e8b6d32830c8944e",
+    "prose_sha256": "0f7485192525a646f0ef37361a09c03d9b6c053ca65a02a6440214f8fc9c7e85",
     "references": [
       "/studies/business-ai/#photo-test",
       "/studies/business-ai/#documents",
@@ -4566,7 +4573,9 @@
       "https://a-samadi.com/tools/ai-support-retest/",
       "https://a-samadi.com/watch/business-ai-evaluation-cases.html",
       "/studies/business-ai/#cite",
-      "/studies/business-ai/sources-en.ris"
+      "/studies/business-ai/sources-en.ris",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/tree/support-target-v1.0.0/examples/target",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/support-target-v1.0.0/Samadi-Support-Target.ris"
     ],
     "passages": [
       {
@@ -4600,6 +4609,13 @@
         "sources": [
           "/studies/business-ai/#cite",
           "/studies/business-ai/sources-en.ris"
+        ]
+      },
+      {
+        "sha256": "7a9dbdbc2308c6146c3246ba659c9667b209f4dd7cac207d93ecba976ebe4fa5",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/tree/support-target-v1.0.0/examples/target",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/support-target-v1.0.0/Samadi-Support-Target.ris"
         ]
       }
     ]

@@ -159,8 +159,15 @@ def brand_identity(data, lang):
             f'<p>Ahmadreza Samadi (2026). <a href="/studies/ai-property-id-search/">{escape(labels["identifier_paper"])}</a></p>',
             f'<p><a href="/studies/business-ai/#cite">{escape(labels["cite_guide"])}</a> · '
             f'<a href="/studies/business-ai/sources-en.ris" download>{escape(labels["cite_ris"])}</a></p>',
-            f'<h3>{escape(labels["example_heading"])}</h3>',
         ])
+        trial = labels['support_trial']
+        parts.extend([
+            f'<h3 id="routing-accuracy">{escape(trial["heading"])}</h3>',
+            f'<p>{escape(trial["before"])}'
+            f'<a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/tree/support-target-v1.0.0/examples/target">{escape(trial["study"])}</a> · '
+            f'<a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/support-target-v1.0.0/Samadi-Support-Target.ris">{escape(trial["citation"])}</a></p>',
+        ])
+        parts.append(f'<h3>{escape(labels["example_heading"])}</h3>')
         for example, target in (
             ('photos', 'writing/property-data-enrichment.html#photo-retest'),
             ('support', 'tools/ai-support-retest/'),

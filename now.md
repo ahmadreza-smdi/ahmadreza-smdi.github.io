@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/now.html"
 language: "en"
 title: "How I test AI for business decisions | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/now.html#page", "dateModified": "2026-12-26T13:26:59+03:30"}]
+dates: [{"entity": "https://a-samadi.com/now.html#page", "dateModified": "2026-12-28T20:35:33+03:30"}]
 ---
 
 Ahmadreza Samadi
@@ -12,7 +12,7 @@ Ahmadreza Samadi
 
 I build AI products around real business problems.
 
-Updated 26 December 2026
+Updated 28 December 2026
 
 ## AI real estate intelligence
 
@@ -35,6 +35,10 @@ I’d ask for the message authorizing that choice. Then I’d show the assistant
 In my test of eight fictional jobs, a rule that guessed matched five final decisions. Three of those five matches relied on a clue from a coworker who had no authority to decide. I’d score the decision and its evidence separately. These were scripted replies prepared with AI assistance. No AI model was scored. [Check the eight jobs](https://a-samadi.com/studies/ai-instruction-test/)
 
 What did the demo leave out? [Watch the bakery demo](https://a-samadi.com/watch/business-ai-evaluation-cases.html) to see the detail a fictional assistant missed in a customer’s order. Then ask a different question. Is passing twice enough? [Try the support agent retest calculator](https://a-samadi.com/tools/ai-support-retest/) to see what later runs caught in a separate simulation.
+
+### How many support requests will the AI leave for people?
+
+In a simulation with 3,080 requests, one classifier beat the 90% accuracy target on the cases it handled. It handed off 818 others. A team with room for 817 reviews would fall one short. With one extra slot, the same predictions meet both requirements. [Try both handoff limits](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/support-target-v1.0.0) in the offline calculator. I chose these example limits after the test. For a real trial, set yours first.
 
 - [AI and business systems](https://a-samadi.com/topics/business-systems-dubai.html)
 
