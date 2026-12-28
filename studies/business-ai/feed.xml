@@ -3,7 +3,7 @@
   <id>https://a-samadi.com/studies/business-ai/feed.xml</id>
   <title>Business AI research · Ahmadreza Samadi</title>
   <subtitle>Studies, tests and a buyer’s guide for teams using AI at work.</subtitle>
-  <updated>2026-12-28T18:35:55Z</updated>
+  <updated>2026-12-28T18:55:52Z</updated>
   <link href="https://a-samadi.com/studies/business-ai/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://a-samadi.com/studies/business-ai/" rel="alternate" type="text/html" />
   <author>
@@ -13,23 +13,37 @@
   <entry>
     <id>https://a-samadi.com/studies/ai-construction-eu/</id>
     <title>How common is AI for administration in construction?</title>
-    <updated>2026-12-28T18:35:55Z</updated>
+    <updated>2026-12-28T18:55:52Z</updated>
     <link href="https://a-samadi.com/studies/ai-construction-eu/" rel="alternate" type="text/html" hreflang="en" />
     <summary>Ahmadreza Samadi · In 2026, 8.7% of EU construction firms with 10+ people reported AI use for administration or management. Among AI users, the rate was 36.6%.</summary>
   </entry>
   <entry>
+    <id>https://a-samadi.com/studies/ai-property-id-search/</id>
+    <title>Can AI search miss the same property ID?</title>
+    <updated>2026-12-28T18:55:52Z</updated>
+    <link href="https://a-samadi.com/studies/ai-property-id-search/" rel="alternate" type="text/html" hreflang="en" />
+    <summary>Ahmadreza Samadi tested 900 fictional listings. Switching to Arabic-Indic digits in a search moved property 357 from first to 762nd. Try the same test.</summary>
+  </entry>
+  <entry>
     <id>https://a-samadi.com/studies/ai-real-estate-eu/</id>
     <title>How many real estate firms use AI for marketing or sales?</title>
-    <updated>2026-12-28T18:35:55Z</updated>
+    <updated>2026-12-28T18:55:52Z</updated>
     <link href="https://a-samadi.com/studies/ai-real-estate-eu/" rel="alternate" type="text/html" hreflang="en" />
     <summary>Ahmadreza Samadi · In 2026, 13.6% of EU real estate firms with 10+ people reported AI use for marketing or sales. Among AI users, the rate was 36.7%.</summary>
   </entry>
   <entry>
     <id>https://a-samadi.com/studies/ai-transport-storage-eu/</id>
     <title>What share of transport and storage firms use AI for logistics?</title>
-    <updated>2026-12-28T18:35:55Z</updated>
+    <updated>2026-12-28T18:55:52Z</updated>
     <link href="https://a-samadi.com/studies/ai-transport-storage-eu/" rel="alternate" type="text/html" hreflang="en" />
     <summary>Ahmadreza Samadi · In 2026, 4.0% of EU transport and storage firms with 10+ people reported AI use for logistics. Among AI users, the rate was 18.1%.</summary>
+  </entry>
+  <entry>
+    <id>https://a-samadi.com/studies/ai-vendor-scorecard/</id>
+    <title>Two AI suppliers tie. Which files would you check?</title>
+    <updated>2026-12-28T18:55:52Z</updated>
+    <link href="https://a-samadi.com/studies/ai-vendor-scorecard/" rel="alternate" type="text/html" hreflang="en" />
+    <summary>Ahmadreza Samadi compares two fictional AI trials tied at 9 out of 12. Try the offline scorecard and see which shared error a two-file review can miss.</summary>
   </entry>
   <entry>
     <id>https://a-samadi.com/studies/business-ai/</id>
@@ -51,13 +65,6 @@
     <updated>2026-12-25T16:38:51Z</updated>
     <link href="https://a-samadi.com/studies/ai-booking-confirmations/" rel="alternate" type="text/html" hreflang="en" />
     <summary>Ahmadreza Samadi tests four rules for an AI booking assistant. See how one calendar entry can leave two people expecting a viewing. Includes code and data.</summary>
-  </entry>
-  <entry>
-    <id>https://a-samadi.com/studies/ai-property-id-search/</id>
-    <title>Can AI search miss the same property ID?</title>
-    <updated>2026-12-25T14:42:51Z</updated>
-    <link href="https://a-samadi.com/studies/ai-property-id-search/" rel="alternate" type="text/html" hreflang="en" />
-    <summary>Ahmadreza Samadi tested 900 fictional listings. Switching to Arabic-Indic digits in a search moved property 357 from first to 762nd. Try the same test.</summary>
   </entry>
   <entry>
     <id>https://a-samadi.com/studies/ai-adoption-gap/</id>

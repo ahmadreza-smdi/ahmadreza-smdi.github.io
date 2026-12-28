@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/ai-construction-eu/"
 language: "ar"
 title: "الذكاء الاصطناعي وإدارة أعمال البناء | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/ai-construction-eu/#page", "datePublished": "2026-12-26T15:19:55+03:30", "dateModified": "2026-12-28T22:05:55+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/ai-construction-eu/#page", "datePublished": "2026-12-26T15:19:55+03:30", "dateModified": "2026-12-28T22:25:52+03:30"}]
 ---
 
 شركات الاتحاد الأوروبي · ٢٠٢٦ · البناء
@@ -62,6 +62,8 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-construction-eu/#page", "
 ### هل تطابق عدد الأبواب يثبت اعتماد التعديل؟
 
 في طلبين افتراضيين أعدّهما أحمدرضا صمدي، يريد الموقع ستة أبواب إضافية وينصّ التعديل على ٨٦ بابًا. لا يتغيّر سوى التوقيع. أبقِ العدد المعتمد عند ٨٠ في غياب التوقيع، وسجّل ٨٦ عند توقيع التعديل. اطلب من المورّد أن يبيّن كيف تحقّق من التوقيع. [الملف K37](https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/ar/K37.txt) · [الملف V46](https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/ar/V46.txt) · [قارن تجربتَي ذكاء اصطناعي](https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/ar.md)
+
+[إذا تعادل مورّدان فأي حالات الاتفاق تراجع؟](https://a-samadi.com/ar/studies/ai-vendor-scorecard/)
 
 ## المصادر والبيانات
 

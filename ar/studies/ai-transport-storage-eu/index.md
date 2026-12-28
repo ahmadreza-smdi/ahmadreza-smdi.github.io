@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/ai-transport-storage-eu/"
 language: "ar"
 title: "الذكاء الاصطناعي في النقل واللوجستيات | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/ai-transport-storage-eu/#page", "datePublished": "2026-12-26T15:19:55+03:30", "dateModified": "2026-12-28T22:05:55+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/ai-transport-storage-eu/#page", "datePublished": "2026-12-26T15:19:55+03:30", "dateModified": "2026-12-28T22:25:52+03:30"}]
 ---
 
 شركات الاتحاد الأوروبي · ٢٠٢٦ · النقل والتخزين
@@ -62,6 +62,8 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-transport-storage-eu/#pag
 ### هل تكفي ٢٤ عملية مسح لإثبات تحميل كل المنصات؟
 
 في ملفّين افتراضيين أعدّهما أحمدرضا صمدي، تذكر مسودة الرسالة تحميل ٢٤ منصة. في أحد السجلّين تكرّر الرقم ٢٣ في آخر مسحين. إذا أصبح الرقم الأخير ٢٤ ظهرت كل المعرّفات المطلوبة. السجل الثاني وحده يؤكد اكتمال التحميل، ولا يثبت أيّ منهما مغادرة المستودع. [الملف C28](https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/ar/C28.txt) · [الملف A82](https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/ar/A82.txt) · [قارن تجربتَي ذكاء اصطناعي](https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/ar.md)
+
+[إذا تعادل مورّدان فأي حالات الاتفاق تراجع؟](https://a-samadi.com/ar/studies/ai-vendor-scorecard/)
 
 ## المصادر والبيانات
 

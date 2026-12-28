@@ -1,6 +1,6 @@
 <!doctype html><html lang="en" dir="ltr"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'"><title>Can AI search miss the same property ID? | Ahmadreza Samadi</title>
-<meta name="author" content="Ahmadreza Samadi"><meta name="description" content="Ahmadreza Samadi tested 900 fictional listings. Switching to Arabic-Indic digits in a search moved property 357 from first to 762nd. Try the same test."><meta name="robots" content="index,follow,max-image-preview:large"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="canonical" href="https://a-samadi.com/studies/ai-property-id-search/">
+<meta name="author" content="Ahmadreza Samadi"><link rel="author" href="https://a-samadi.com/about.html" hreflang="en" title="Ahmadreza Samadi"><meta name="description" content="Ahmadreza Samadi tested 900 fictional listings. Switching to Arabic-Indic digits in a search moved property 357 from first to 762nd. Try the same test."><meta name="robots" content="index,follow,max-image-preview:large"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="canonical" href="https://a-samadi.com/studies/ai-property-id-search/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Can AI search miss the same property ID? | Ahmadreza Samadi">
 <meta name="twitter:description" content="Ahmadreza Samadi tested 900 fictional listings. Switching to Arabic-Indic digits in a search moved property 357 from first to 762nd. Try the same test.">
@@ -23,7 +23,7 @@
       "author": {
         "@id": "https://a-samadi.com/#person"
       },
-      "dateModified": "2026-12-25T18:12:51+03:30",
+      "dateModified": "2026-12-28T22:25:52+03:30",
       "isAccessibleForFree": true,
       "breadcrumb": {
         "@id": "https://a-samadi.com/studies/ai-property-id-search/#breadcrumbs"
@@ -223,7 +223,8 @@
 <details><summary>Why check the ID first?</summary><p>This register has one verified issuer, no duplicates and three equivalent ways to write a number. Matching that number directly retrieves all 900 by construction. Formatting both sides as 357 and still using text search retrieved just 554 in the Arabic roof test at ten results.</p></details>
 <p>I would match a trusted ID before narrowing the list. With more than one issuer, check whose number it is, preserve significant zeros and send ambiguous records to a person.</p>
 <p><a href="https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/property-search-v1.0.0/Samadi-Listing-357.html">Recalculate the ranks offline · HTML</a><br> Open Samadi-Listing-357.html on your device. Choose Arabic search text and a ten-result limit. In the second comparison, try 105. Download both lists and compare the property numbers.</p>
-<p><a href="https://a-samadi.com/studies/business-ai/#photo-test">Check whether the photo belongs on the listing</a></p></section>
+<p><a href="https://a-samadi.com/studies/business-ai/#photo-test">Check whether the photo belongs on the listing</a></p>
+<p>Even when both suppliers find unit 304, they can both reject its verified photo. <a href="https://a-samadi.com/studies/ai-vendor-scorecard/">Which two agreements would you check?</a></p></section>
 <section class="narrow" id="method"><h2>How the search was tested</h2>
 <p>I ran a multilingual MiniLM text model on numbers 100 to 999. Each catalogue contained one listing per number. The search referred to a roof or kitchen. Every correct listing was present. The <a href="https://a-samadi.com/studies/ai-property-id-search/ranks.csv">48,600 rankings</a> show the highest and lowest possible rank when scores tie.</p>
 <details><summary>How were ties counted?</summary><p>The 48,600 rankings cover three languages, two subjects and three digit sets on each side. Scores were rounded to seven decimal places. No tie affected the target at ten results. At twenty results two targets straddled the cutoff. I counted them separately. The same records appear repeatedly.</p></details>

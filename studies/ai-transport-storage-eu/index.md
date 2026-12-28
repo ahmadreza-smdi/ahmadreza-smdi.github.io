@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-transport-storage-eu/"
 language: "en"
 title: "AI in EU transport and logistics in 2026 | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-transport-storage-eu/#page", "datePublished": "2026-12-26T15:19:55+03:30", "dateModified": "2026-12-28T22:05:55+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-transport-storage-eu/#page", "datePublished": "2026-12-26T15:19:55+03:30", "dateModified": "2026-12-28T22:25:52+03:30"}]
 ---
 
 EU enterprises · 2026 · Transport and storage
@@ -62,6 +62,8 @@ Add a duplicate scan of pallet 23. The count of distinct pallets should stay at 
 ### Can 24 scans leave one pallet unaccounted for?
 
 In Ahmadreza Samadi’s two fictional logs, the draft says 24 pallets were loaded. One log ends in 23 twice. Change the last scan to 24 and every planned ID appears. Only the second log supports a full load. Neither proves departure. [File C28](https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/en/C28.txt) · [File A82](https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/en/A82.txt) · [Score two AI trials](https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/README.md)
+
+[Which agreements should you check when two AI suppliers tie?](https://a-samadi.com/studies/ai-vendor-scorecard/)
 
 ## Sources and data
 

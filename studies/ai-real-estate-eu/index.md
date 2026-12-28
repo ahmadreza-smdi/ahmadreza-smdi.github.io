@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-real-estate-eu/"
 language: "en"
 title: "AI in EU real estate marketing in 2026 | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-real-estate-eu/#page", "datePublished": "2026-12-26T15:19:55+03:30", "dateModified": "2026-12-28T22:05:55+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-real-estate-eu/#page", "datePublished": "2026-12-26T15:19:55+03:30", "dateModified": "2026-12-28T22:25:52+03:30"}]
 ---
 
 EU enterprises · 2026 · Real estate
@@ -62,6 +62,8 @@ Swap the two numbers in a fresh trial. Count unsupported features per listing an
 ### Which record decides whether a listing can promise a sea view?
 
 In Ahmadreza Samadi’s two fictional files, the caption names unit 403 both times. Only the verified photo register changes. When it assigns the photo to 304, the listing for 304 can mention the view. Ask the assistant to cite the register before you accept its answer. [File S83](https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/en/S83.txt) · [File D75](https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/en/D75.txt) · [Score two AI trials](https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/README.md)
+
+[Which agreements should you check when two AI suppliers tie?](https://a-samadi.com/studies/ai-vendor-scorecard/)
 
 ## Sources and data
 

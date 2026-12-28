@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/ai-real-estate-eu/"
 language: "fa"
 title: "هوش مصنوعی در بازاریابی املاک اروپا | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/ai-real-estate-eu/#page", "datePublished": "2026-12-26T15:19:55+03:30", "dateModified": "2026-12-28T22:05:55+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/ai-real-estate-eu/#page", "datePublished": "2026-12-26T15:19:55+03:30", "dateModified": "2026-12-28T22:25:52+03:30"}]
 ---
 
 شرکت‌های اتحادیهٔ اروپا · ۲۰۲۶ · املاک
@@ -62,6 +62,8 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-real-estate-eu/#page", "d
 ### کدام سند اجازه می‌دهد در آگهی از منظرهٔ دریا بگوییم؟
 
 در دو پروندهٔ فرضی احمدرضا صمدی، توضیح عکس هر دو بار به واحد ۴۰۳ اشاره دارد. فقط دفتر تأییدشدهٔ عکس‌ها تغییر می‌کند. اگر این دفتر عکس را به واحد ۳۰۴ نسبت دهد، می‌توان در آگهی ۳۰۴ از منظرهٔ دریا گفت. از دستیار بخواهید سند را نشان دهد. [پروندهٔ S83](https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/fa/S83.txt) · [پروندهٔ D75](https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/fa/D75.txt) · [مقایسهٔ دو آزمون هوش مصنوعی](https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/fa.md)
+
+[وقتی امتیاز دو سامانه برابر است کدام موارد توافق را بررسی کنیم؟](https://a-samadi.com/fa/studies/ai-vendor-scorecard/)
 
 ## منابع و داده‌ها
 
