@@ -23,7 +23,7 @@
       "author": {
         "@id": "https://a-samadi.com/#person"
       },
-      "dateModified": "2026-12-29T06:01:22+03:30",
+      "dateModified": "2026-12-29T08:57:11+03:30",
       "isAccessibleForFree": true,
       "breadcrumb": {
         "@id": "https://a-samadi.com/studies/ai-document-accuracy/#breadcrumbs"
@@ -57,7 +57,8 @@
         "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/document-scores-v1.0.0",
         "https://github.com/DocuPipe/DocuBench/tree/62566c81e84089f23bf93b6ba4cccc2ec32d2259/schemas",
         "https://github.com/DocuPipe/DocuBench/tree/62566c81e84089f23bf93b6ba4cccc2ec32d2259/results",
-        "https://github.com/ahmadreza-smdi/ai-decision-check/blob/document-fallback-v1.0.0/document-fallback/README.md"
+        "https://github.com/ahmadreza-smdi/ai-decision-check/blob/document-fallback-v1.0.0/document-fallback/README.md",
+        "https://github.com/DocuPipe/DocuBench/tree/62566c81e84089f23bf93b6ba4cccc2ec32d2259/labels"
       ],
       "url": "https://a-samadi.com/studies/ai-document-accuracy/",
       "distribution": [
@@ -89,6 +90,18 @@
           "@type": "DataDownload",
           "name": "Inspect the cases offline with the reader, data and code (ZIP)",
           "contentUrl": "https://a-samadi.com/studies/ai-document-accuracy/Samadi-JSON-Schema-1.0.zip",
+          "encodingFormat": "application/zip"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "Compare the three pairs by file (CSV)",
+          "contentUrl": "https://a-samadi.com/studies/ai-document-accuracy/field-agreement.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "Test a third check offline with the data and code (ZIP)",
+          "contentUrl": "https://a-samadi.com/studies/ai-document-accuracy/Samadi-Field-Agreement-1.0.zip",
           "encodingFormat": "application/zip"
         }
       ],
@@ -196,7 +209,7 @@
 <div><div class="eyebrow">Document AI · A test for buyers</div>
 <h1>A 97% average. Did 95% of files score at least 95%?</h1>
 <p class="intro">No. In DocuBench, DocuPipe high had the highest average score at 97.02%. Only 62 of 72 documents reached 95%. That’s a pass rate of 86.11%. To meet this example rule, seven more files would have to pass.</p>
-<div class="actions"><a href="#results">Compare two batches</a> <a href="#next">Test your rule</a> <a href="#cite">Cite this analysis</a></div>
+<div class="actions"><a href="#results">Compare two batches</a> <a href="#agreement">When three agree</a> <a href="#next">Test your rule</a> <a href="#cite">Cite this analysis</a></div>
 <p class="by"><a href="https://a-samadi.com/about.html">Ahmadreza Samadi</a> · AI-assisted analysis and writing</p></div>
 <figure><table data-markdown-table><caption>DocuPipe high · 72 files at each cutoff</caption><thead><tr><th scope="col">Minimum score</th><th scope="col">Passed</th><th scope="col">Below</th></tr></thead><tbody><tr><th scope="row">90%</th><td>65</td><td>7</td></tr>
 <tr><th scope="row">95%</th><td>62</td><td>10</td></tr>
@@ -229,6 +242,16 @@
 <p><a href="https://a-samadi.com/studies/ai-document-accuracy/Samadi-JSON-Schema-1.0.zip">Inspect the cases offline with the reader, data and code (ZIP)</a></p>
 <p>Extract the ZIP and open Schema.html. Choose “Pass lost” to inspect the switch that hurt.</p>
 <p><a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/document-fallback-v1.0.0/document-fallback/README.md">Earlier study of switching on failure alone</a> · <a href="https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/document-fallback-v1.0.0/Samadi-Document-Fallback.html">Download the earlier fallback calculator (HTML)</a></p></section>
+<section class="block" id="agreement"><div><h2>Can three AI systems agree on a value that differs from the document reference?</h2>
+<p>Yes. All three systems returned the same value for 491 fields. Seven of those values differed from the reference under exact comparison. Six of the seven matched under a looser rule.</p>
+<p>Should a third system check the quantity on an order? First decide what counts as a match. Removing punctuation makes the text “1.2” match “12”. That could change the quantity you order.</p>
+<p>Claude Sonnet 5 and GPT-5.5 agreed on 496 fields. Requiring Gemini 3.5 Flash to agree added five reviews. Three of the five concerned a value that differed from the reference. The other two matched it.</p>
+</div><figure><table data-markdown-table><caption>What happens to 600 fields under the exact rule?</caption><thead><tr><th scope="col">Fields</th><th scope="col">Two agree</th><th scope="col">Three agree</th></tr></thead><tbody><tr><th scope="row">Sent for review</th><td>104</td><td>109</td></tr>
+<tr><th scope="row">Kept without review</th><td>496</td><td>491</td></tr>
+<tr><th scope="row">Kept but different from reference</th><td>10</td><td>7</td></tr></tbody></table>
+<p><a href="https://a-samadi.com/studies/ai-document-accuracy/field-agreement.csv">Compare the three pairs by file (CSV)</a></p>
+<p><a href="https://a-samadi.com/studies/ai-document-accuracy/Samadi-Field-Agreement-1.0.zip">Test a third check offline with the data and code (ZIP)</a></p>
+<p>Extract the ZIP and open Agreement.html. Change the rule or enter counts from a trial. The calculator needs no document text.</p></figure></section>
 <section class="narrow" id="next"><h2>What should I ask a supplier for?</h2>
 <p>Before the trial, agree on the files, the scoring rule, the cutoff and the required share. Ask for the unrounded score for every file, including failures. Check critical fields separately. An invoice can score highly with the wrong bank account.</p>
 <p><a href="https://a-samadi.com/studies/ai-document-accuracy/Samadi-Document-Pass-Rates-1.0.zip">Download the offline calculator, scores and code (ZIP)</a></p>
@@ -237,6 +260,9 @@
 <p>I counted scores for the same 72 documents under ten configurations in DocuBench v0.2.0. DocuPipe high averaged 97.02%. At a 95% cutoff, 62 of 72 passed. The example requires 69.</p>
 <p>I chose these thresholds after seeing the results. I used published scores and ran no models. DocuPipe publishes the benchmark and is one of the participants.</p>
 <p>I checked each successful run against its document schema without format checks or type conversion. For 46 schemas with no version I used draft 2020-12. Repeating those checks with draft 7 gave the same outcomes. The other 26 specified draft 7.</p>
+<p>I counted 600 nonblank reference fields outside lists. They came from 53 of the 72 DocuBench documents. Each of the seven remaining differences came from a different file. I did not measure review time or check whether anyone corrected them.</p>
+<p>I compared values at the same field path. A missing answer went to review. The second rule ignored case, spaces and punctuation and rounded numbers to six decimal places. A difference may be formatting. Check important fields against the original document.</p>
+<p><a href="https://github.com/DocuPipe/DocuBench/tree/62566c81e84089f23bf93b6ba4cccc2ec32d2259/labels">DocuBench reference answers</a> · <a href="#agreement">When three agree</a></p>
 <p><a href="https://github.com/DocuPipe/DocuBench/tree/62566c81e84089f23bf93b6ba4cccc2ec32d2259/schemas">Document schemas</a> · <a href="https://github.com/DocuPipe/DocuBench/tree/62566c81e84089f23bf93b6ba4cccc2ec32d2259/results">Published outputs</a> · <a href="https://github.com/DocuPipe/DocuBench/blob/62566c81e84089f23bf93b6ba4cccc2ec32d2259/docs/scoring.md">Scoring rules</a></p>
 <details><summary>How did I count the passes?</summary>
 <p>I kept zero scores and excluded the final summary row. Each published document score reflects the fields the benchmark checks. I compared that score directly with the minimum and counted equality as a pass. For the display test I rounded half up.</p>

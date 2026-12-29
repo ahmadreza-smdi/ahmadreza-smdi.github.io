@@ -24,7 +24,7 @@
       "author": {
         "@id": "https://a-samadi.com/#person"
       },
-      "dateModified": "2026-12-29T06:01:22+03:30",
+      "dateModified": "2026-12-29T08:57:11+03:30",
       "isAccessibleForFree": true,
       "breadcrumb": {
         "@id": "https://a-samadi.com/fa/studies/ai-document-accuracy/#breadcrumbs"
@@ -103,7 +103,8 @@
         "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/document-scores-v1.0.0",
         "https://github.com/DocuPipe/DocuBench/tree/62566c81e84089f23bf93b6ba4cccc2ec32d2259/schemas",
         "https://github.com/DocuPipe/DocuBench/tree/62566c81e84089f23bf93b6ba4cccc2ec32d2259/results",
-        "https://github.com/ahmadreza-smdi/ai-decision-check/blob/document-fallback-v1.0.0/document-fallback/README.fa.md"
+        "https://github.com/ahmadreza-smdi/ai-decision-check/blob/document-fallback-v1.0.0/document-fallback/README.fa.md",
+        "https://github.com/DocuPipe/DocuBench/tree/62566c81e84089f23bf93b6ba4cccc2ec32d2259/labels"
       ],
       "url": "https://a-samadi.com/fa/studies/ai-document-accuracy/",
       "distribution": [
@@ -135,6 +136,18 @@
           "@type": "DataDownload",
           "name": "مرور آفلاین نمونه‌ها همراه با داده و کد (ZIP)",
           "contentUrl": "https://a-samadi.com/studies/ai-document-accuracy/Samadi-JSON-Schema-1.0.zip",
+          "encodingFormat": "application/zip"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "مقایسهٔ سه جفت سامانه به تفکیک فایل (CSV)",
+          "contentUrl": "https://a-samadi.com/studies/ai-document-accuracy/field-agreement.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "آزمون آفلاین سامانهٔ سوم با داده و کد (ZIP)",
+          "contentUrl": "https://a-samadi.com/studies/ai-document-accuracy/Samadi-Field-Agreement-1.0.zip",
           "encodingFormat": "application/zip"
         }
       ],
@@ -189,7 +202,7 @@
 <div><div class="eyebrow">استخراج اطلاعات از سند با هوش مصنوعی · آزمون خریدار</div>
 <h1>با میانگین ۹۷٪، آیا ۹۵٪ سندها دست‌کم ۹۵٪ امتیاز گرفتند؟</h1>
 <p class="intro">خیر. در آزمون DocuBench بالاترین میانگین متعلق به تنظیم DocuPipe high بود، با امتیاز ۹۷٫۰۲٪. فقط ۶۲ سند از ۷۲ سند به ۹۵٪ رسیدند. نرخ قبولی ۸۶٫۱۱٪ شد. برای رسیدن به حد نصاب فرضی، هفت سند دیگر باید قبول می‌شدند.</p>
-<div class="actions"><a href="#results">مقایسهٔ دو مجموعه</a> <a href="#next">آزمون معیار خودتان</a> <a href="#cite">ارجاع به این تحلیل</a></div>
+<div class="actions"><a href="#results">مقایسهٔ دو مجموعه</a> <a href="#agreement">توافق سه سامانه</a> <a href="#next">آزمون معیار خودتان</a> <a href="#cite">ارجاع به این تحلیل</a></div>
 <p class="by"><a href="https://a-samadi.com/fa/about.html">احمدرضا صمدی</a> · تحلیل و نگارش با کمک هوش مصنوعی</p></div>
 <figure><table data-markdown-table><caption>DocuPipe high · در هر ردیف همان ۷۲ سند</caption><thead><tr><th scope="col">حداقل امتیاز</th><th scope="col">قبول</th><th scope="col">زیر حد</th></tr></thead><tbody><tr><th scope="row">۹۰٪</th><td>۶۵</td><td>۷</td></tr>
 <tr><th scope="row">۹۵٪</th><td>۶۲</td><td>۱۰</td></tr>
@@ -222,6 +235,16 @@
 <p><a href="https://a-samadi.com/studies/ai-document-accuracy/Samadi-JSON-Schema-1.0.zip">مرور آفلاین نمونه‌ها همراه با داده و کد (ZIP)</a></p>
 <p>فایل فشرده را باز کنید و در Schema.html زبان فارسی و سپس «قبولی از دست رفته» را انتخاب کنید.</p>
 <p><a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/document-fallback-v1.0.0/document-fallback/README.fa.md">مطالعهٔ قبلی دربارهٔ تغییر سامانه فقط پس از اعلام شکست</a> · <a href="https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/document-fallback-v1.0.0/Samadi-Document-Fallback.html">دریافت ماشین‌حساب قاعدهٔ قبلی (HTML)</a></p></section>
+<section class="block" id="agreement"><div><h2>آیا سه سامانهٔ هوش مصنوعی می‌توانند بر مقداری توافق کنند که با پاسخ مرجع سند فرق دارد؟</h2>
+<p>بله. هر سه سامانه برای ۴۹۱ فیلد مقدار یکسانی برگرداندند. در مقایسهٔ دقیق، هفت مقدار با مرجع فرق داشت. با قاعده‌ای آسان‌گیرانه‌تر، شش مورد از آن هفت مورد با مرجع مطابقت داشت.</p>
+<p>آیا مقدار سفارش را باید با سامانهٔ سوم بررسی کرد؟ ابتدا مشخص کنید چه چیزی را برابر می‌دانید. با حذف نشانه‌گذاری، دو متن «۱٫۲» و «۱۲» یکسان می‌شوند. چنین تغییری می‌تواند مقدار سفارش را عوض کند.</p>
+<p>Claude Sonnet 5 و GPT-5.5 بر سر ۴۹۶ فیلد توافق داشتند. شرط تأیید Gemini 3.5 Flash پنج فیلد دیگر را به صف بررسی فرستاد. در سه مورد مقدار با مرجع فرق داشت. دو مورد دیگر مطابق مرجع بودند.</p>
+</div><figure><table data-markdown-table><caption>در مقایسهٔ دقیق چه اتفاقی برای ۶۰۰ فیلد می‌افتد؟</caption><thead><tr><th scope="col">فیلدها</th><th scope="col">توافق دو سامانه</th><th scope="col">توافق سه سامانه</th></tr></thead><tbody><tr><th scope="row">ارسال برای بررسی</th><td>۱۰۴</td><td>۱۰۹</td></tr>
+<tr><th scope="row">بدون بررسی</th><td>۴۹۶</td><td>۴۹۱</td></tr>
+<tr><th scope="row">بدون بررسی و متفاوت با مرجع</th><td>۱۰</td><td>۷</td></tr></tbody></table>
+<p><a href="https://a-samadi.com/studies/ai-document-accuracy/field-agreement.csv">مقایسهٔ سه جفت سامانه به تفکیک فایل (CSV)</a></p>
+<p><a href="https://a-samadi.com/studies/ai-document-accuracy/Samadi-Field-Agreement-1.0.zip">آزمون آفلاین سامانهٔ سوم با داده و کد (ZIP)</a></p>
+<p>فایل فشرده را باز کنید و Agreement.html را اجرا کنید. قاعده را عوض کنید یا تعدادها را از آزمون خودتان وارد کنید. ماشین‌حساب به متن سند نیاز ندارد.</p></figure></section>
 <section class="narrow" id="next"><h2>از تأمین‌کننده چه بخواهم؟</h2>
 <p>پیش از آزمون دربارهٔ سندها، روش امتیازدهی، حداقل امتیاز و سهم قبولی توافق کنید. امتیاز گردنشدهٔ هر سند، حتی موارد ناموفق، را بخواهید. فیلدهای حساس را جدا بررسی کنید. فاکتوری با شماره‌حساب اشتباه هم ممکن است امتیاز بالایی بگیرد.</p>
 <p><a href="https://a-samadi.com/studies/ai-document-accuracy/Samadi-Document-Pass-Rates-1.0.zip">دریافت محاسبه‌گر آفلاین، امتیازها و کد (ZIP)</a></p>
@@ -230,6 +253,9 @@
 <p>امتیاز همان ۷۲ سند را در ده تنظیم در DocuBench v0.2.0 شمردم. میانگین DocuPipe high برابر ۹۷٫۰۲٪ بود. با حداقل امتیاز ۹۵٪، از ۷۲ سند ۶۲ سند قبول شدند. در این مثال ۶۹ قبولی لازم است.</p>
 <p>حد نصاب‌ها را پس از دیدن نتایج انتخاب کردم. از امتیازهای منتشرشده استفاده کردم و مدلی اجرا نکردم. شرکت DocuPipe هم منتشرکنندهٔ آزمون و هم یکی از شرکت‌کنندگان آن است.</p>
 <p>خروجی هر اجرای موفق را با طرح‌وارهٔ همان سند، بدون بررسی قالب یا تبدیل نوع، سنجیدم. برای ۴۶ طرح‌وارهٔ بدون نسخه از پیش‌نویس ۲۰۲۰-۱۲ استفاده کردم. با تکرار آزمون با پیش‌نویس ۷ همان نتیجه به دست آمد. ۲۶ طرح‌وارهٔ دیگر پیش‌نویس ۷ را مشخص کرده بودند.</p>
+<p>۶۰۰ فیلد مرجع غیرخالی را خارج از فهرست‌ها شمردم. این فیلدها از ۵۳ سند از ۷۲ سند DocuBench به دست آمدند. هر یک از هفت تفاوت باقی‌مانده در سندی جداگانه بود. زمان بررسی را اندازه نگرفتم و مشخص نکردم که آیا کسی این تفاوت‌ها را برطرف کرده است.</p>
+<p>مقادیر را در مسیر یکسان هر فیلد مقایسه کردم. پاسخ غایب به بررسی رفت. قاعدهٔ دوم بزرگی حروف، فاصله و نشانه‌گذاری را نادیده گرفت و اعداد را تا شش رقم اعشار گرد کرد. تفاوت می‌تواند فقط در قالب باشد. فیلدهای مهم را با سند اصلی تطبیق دهید.</p>
+<p><a href="https://github.com/DocuPipe/DocuBench/tree/62566c81e84089f23bf93b6ba4cccc2ec32d2259/labels">پاسخ‌های مرجع DocuBench</a> · <a href="#agreement">توافق سه سامانه</a></p>
 <p><a href="https://github.com/DocuPipe/DocuBench/tree/62566c81e84089f23bf93b6ba4cccc2ec32d2259/schemas">طرح‌واره‌های اسناد</a> · <a href="https://github.com/DocuPipe/DocuBench/tree/62566c81e84089f23bf93b6ba4cccc2ec32d2259/results">خروجی‌های منتشرشده</a> · <a href="https://github.com/DocuPipe/DocuBench/blob/62566c81e84089f23bf93b6ba4cccc2ec32d2259/docs/scoring.md">قواعد امتیازدهی</a></p>
 <details><summary>قبولی‌ها را چطور شمردم؟</summary>
 <p>امتیازهای صفر را نگه داشتم و ردیف جمع‌بندی آخر را کنار گذاشتم. امتیاز هر سند به فیلدهای بررسی‌شده در آزمون بستگی دارد. امتیاز را مستقیم با حداقل مقایسه کردم و امتیاز مساوی را هم قبول شمردم. در آزمایش نمایش، نیم‌درصد را رو به بالا گرد کردم.</p>

@@ -82,6 +82,10 @@ SOURCE_NOTES = {
     'studies/ai-document-accuracy/': (
         'I counted scores for the same 72 documents under ten configurations in DocuBench v0.2.0. DocuPipe high averaged 97.02%. At a 95% cutoff, 62 of 72 passed. The example requires 69.',
         'Yes. Of 132 outputs that passed JSON Schema validation, 48 scored below 95% against the reference answers. Three AI systems processed the same 72 DocuBench documents.',
+        'Yes. All three systems returned the same value for 491 fields. Seven of those values differed from the reference under exact comparison. Six of the seven matched under a looser rule.',
+        'Claude Sonnet 5 and GPT-5.5 agreed on 496 fields. Requiring Gemini 3.5 Flash to agree added five reviews. Three of the five concerned a value that differed from the reference. The other two matched it.',
+        'I counted 600 nonblank reference fields outside lists. They came from 53 of the 72 DocuBench documents. Each of the seven remaining differences came from a different file. I did not measure review time or check whether anyone corrected them.',
+        'I compared values at the same field path. A missing answer went to review. The second rule ignored case, spaces and punctuation and rounded numbers to six decimal places. A difference may be formatting. Check important fields against the original document.',
         'I chose these thresholds after seeing the results. I used published scores and ran no models. DocuPipe publishes the benchmark and is one of the participants.',
         'These 72 deliberately difficult documents cannot predict a production pass rate. A passing score alone cannot justify automatic approval.',
     ),
@@ -222,7 +226,8 @@ SOURCE_NOTES = {
 }
 STUDY_FILES = {
     'studies/ai-document-accuracy/': ('pass-rates.csv', 'same-average.csv', 'Samadi-Document-Pass-Rates-1.0.zip', 'samadi-ai-document-accuracy-en.ris',
-        'schema-results.csv', 'Samadi-JSON-Schema-1.0.zip'),
+        'schema-results.csv', 'Samadi-JSON-Schema-1.0.zip',
+        'field-agreement.csv', 'Samadi-Field-Agreement-1.0.zip'),
     'studies/ai-retry-cost/': ('handoffs.csv', 'Samadi-Retry-Handoffs-1.0.zip', 'samadi-ai-retry-cost-en.ris'),
     'studies/ai-cost-per-resolution/': ('tickets.csv', 'Samadi-Ticket-Cost-1.0.zip', 'samadi-ai-cost-per-resolution-en.ris',
         'seven-quotes.csv', 'Samadi-Finish-Tickets-1.0.zip'),

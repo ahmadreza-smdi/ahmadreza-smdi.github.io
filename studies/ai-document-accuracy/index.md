@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-document-accuracy/"
 language: "en"
 title: "Document AI accuracy vs pass rate | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-document-accuracy/#page", "datePublished": "2026-12-29T05:12:12+03:30", "dateModified": "2026-12-29T06:01:22+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-document-accuracy/#page", "datePublished": "2026-12-29T05:12:12+03:30", "dateModified": "2026-12-29T08:57:11+03:30"}]
 ---
 
 Document AI · A test for buyers
@@ -12,7 +12,7 @@ Document AI · A test for buyers
 
 No. In DocuBench, DocuPipe high had the highest average score at 97.02%. Only 62 of 72 documents reached 95%. That’s a pass rate of 86.11%. To meet this example rule, seven more files would have to pass.
 
-[Compare two batches](https://a-samadi.com/studies/ai-document-accuracy/#results) [Test your rule](https://a-samadi.com/studies/ai-document-accuracy/#next) [Cite this analysis](https://a-samadi.com/studies/ai-document-accuracy/#cite)
+[Compare two batches](https://a-samadi.com/studies/ai-document-accuracy/#results) [When three agree](https://a-samadi.com/studies/ai-document-accuracy/#agreement) [Test your rule](https://a-samadi.com/studies/ai-document-accuracy/#next) [Cite this analysis](https://a-samadi.com/studies/ai-document-accuracy/#cite)
 
 [Ahmadreza Samadi](https://a-samadi.com/about.html) · AI-assisted analysis and writing
 
@@ -86,6 +86,28 @@ Extract the ZIP and open Schema.html. Choose “Pass lost” to inspect the swit
 
 [Earlier study of switching on failure alone](https://github.com/ahmadreza-smdi/ai-decision-check/blob/document-fallback-v1.0.0/document-fallback/README.md) · [Download the earlier fallback calculator (HTML)](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/document-fallback-v1.0.0/Samadi-Document-Fallback.html)
 
+## Can three AI systems agree on a value that differs from the document reference?
+
+Yes. All three systems returned the same value for 491 fields. Seven of those values differed from the reference under exact comparison. Six of the seven matched under a looser rule.
+
+Should a third system check the quantity on an order? First decide what counts as a match. Removing punctuation makes the text “1.2” match “12”. That could change the quantity you order.
+
+Claude Sonnet 5 and GPT-5.5 agreed on 496 fields. Requiring Gemini 3.5 Flash to agree added five reviews. Three of the five concerned a value that differed from the reference. The other two matched it.
+
+What happens to 600 fields under the exact rule?
+
+| Fields | Two agree | Three agree |
+| --- | --- | --- |
+| Sent for review | 104 | 109 |
+| Kept without review | 496 | 491 |
+| Kept but different from reference | 10 | 7 |
+
+[Compare the three pairs by file (CSV)](https://a-samadi.com/studies/ai-document-accuracy/field-agreement.csv)
+
+[Test a third check offline with the data and code (ZIP)](https://a-samadi.com/studies/ai-document-accuracy/Samadi-Field-Agreement-1.0.zip)
+
+Extract the ZIP and open Agreement.html. Change the rule or enter counts from a trial. The calculator needs no document text.
+
 ## What should I ask a supplier for?
 
 Before the trial, agree on the files, the scoring rule, the cutoff and the required share. Ask for the unrounded score for every file, including failures. Check critical fields separately. An invoice can score highly with the wrong bank account.
@@ -101,6 +123,12 @@ I counted scores for the same 72 documents under ten configurations in DocuBench
 I chose these thresholds after seeing the results. I used published scores and ran no models. DocuPipe publishes the benchmark and is one of the participants.
 
 I checked each successful run against its document schema without format checks or type conversion. For 46 schemas with no version I used draft 2020-12. Repeating those checks with draft 7 gave the same outcomes. The other 26 specified draft 7.
+
+I counted 600 nonblank reference fields outside lists. They came from 53 of the 72 DocuBench documents. Each of the seven remaining differences came from a different file. I did not measure review time or check whether anyone corrected them.
+
+I compared values at the same field path. A missing answer went to review. The second rule ignored case, spaces and punctuation and rounded numbers to six decimal places. A difference may be formatting. Check important fields against the original document.
+
+[DocuBench reference answers](https://github.com/DocuPipe/DocuBench/tree/62566c81e84089f23bf93b6ba4cccc2ec32d2259/labels) · [When three agree](https://a-samadi.com/studies/ai-document-accuracy/#agreement)
 
 [Document schemas](https://github.com/DocuPipe/DocuBench/tree/62566c81e84089f23bf93b6ba4cccc2ec32d2259/schemas) · [Published outputs](https://github.com/DocuPipe/DocuBench/tree/62566c81e84089f23bf93b6ba4cccc2ec32d2259/results) · [Scoring rules](https://github.com/DocuPipe/DocuBench/blob/62566c81e84089f23bf93b6ba4cccc2ec32d2259/docs/scoring.md)
 
