@@ -126,12 +126,10 @@ def render(root, config, results, lang):
 <div class="pair">{card}</div>
 <div class="explain">
 <section id="comparison"><h2>{e('compare')}</h2>
-<p>{example}</p><p>{reverse}</p><p>{margin}</p>
-<p><a href="{SITE+ROUTE+PAIRS}">{e('paircsv')}</a> · <a href="{page}#method">{e('audit')}</a></p></section>
+<p>{example}</p><p>{reverse}</p><p>{margin} · <a href="{SITE+ROUTE+PAIRS}">{e('paircsv')}</a> · <a href="{page}#method">{e('audit')}</a></p></section>
 <section id="technology"><h2>{e('technology')}</h2>
-<p>{e('scope')}</p><p>{e('intro')}</p>
-{by_type}
-<p><a href="{SITE+ROUTE+TABLE}">{e('csv')}</a> · <a href="{escape(TABLE_URL)}">{e('official')}</a></p></section>
+<p>{e('scope')}</p><p>{e('intro')} · <a href="{SITE+ROUTE+TABLE}">{e('csv')}</a> · <a href="{escape(TABLE_URL)}">{e('official')}</a></p>
+{by_type}</section>
 <section id="countries"><h2>{e('threshold')}</h2>
 <p>{result}</p><p>{half}</p>
 {by_place}
@@ -142,7 +140,7 @@ def render(root, config, results, lang):
 <p>{rounded}</p><p>{e('method')}</p>
 <p><a href="{SITE+ROUTE+KIT}" download>{e('download')}</a> · <a href="{escape(SOURCE)}">{e('source')}</a> · <a href="{SCOPE}">{e('about')}</a></p></section>
 <section id="cite"><h2>{e('sources')}</h2>
-<p>{e('cite')}</p><p><a href="{SITE+ROUTE}samadi-ai-use-{lang}.ris" dir="ltr">RIS</a> · <a href="{escape(TABLE_URL)}">{e('official')}</a></p></section>
+<p>{e('cite')} · <a href="{SITE+ROUTE}samadi-ai-use-{lang}.ris" dir="ltr">RIS</a> · <a href="{escape(TABLE_URL)}">{e('official')}</a></p></section>
 </div>
 </div>
 """ + mark + tail

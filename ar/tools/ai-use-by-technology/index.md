@@ -34,15 +34,13 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/ai-use-by-technology/#page", "
 
 في مقارنة أجراها أحمدرضا صمدي بين ٢٧ دولة في الاتحاد الأوروبي، انعكس ترتيب الدولتين في ١٣٤ من أصل ٣٥١ مقارنة عند تغيير المجموعة. بقي الترتيب نفسه في ٢١٣ مقارنة وتساوت النسب في أحد المقياسين على الأقل في ٤ مقارنات.
 
-في ١٠٩ من حالات انعكاس الترتيب تجاوز الفارق نقطة مئوية واحدة في كلا المقياسين. هذه العتبة للتوضيح. تتكرر كل دولة في عدة مقارنات ولم تُختبر الدلالة الإحصائية.
-
-[٣٥١ زوجًا من الدول (CSV)](https://a-samadi.com/tools/ai-use-by-technology/country-pairs.csv) · [التحقق من الحساب](https://a-samadi.com/ar/tools/ai-use-by-technology/#method)
+في ١٠٩ من حالات انعكاس الترتيب تجاوز الفارق نقطة مئوية واحدة في كلا المقياسين. هذه العتبة للتوضيح. تتكرر كل دولة في عدة مقارنات ولم تُختبر الدلالة الإحصائية. · [٣٥١ زوجًا من الدول (CSV)](https://a-samadi.com/tools/ai-use-by-technology/country-pairs.csv) · [التحقق من الحساب](https://a-samadi.com/ar/tools/ai-use-by-technology/#method)
 
 ## ما التقنيات التي استخدمتها شركات الاتحاد الأوروبي؟
 
 يشمل المسح قطاعات مختارة وشركات يعمل فيها عشرة أشخاص على الأقل بمن فيهم الموظفون والعاملون لحسابهم الخاص. لا تكشف النسب عدد المنتجات التي اشترتها الشركات أو جودة العمل أو العائد على الإنفاق.
 
-قارن النسبتين في كل صف. قد تستخدم الشركة أكثر من تقنية ويؤدي جمع النسب إلى احتسابها أكثر من مرة. يبيّن الصفان الأخيران نسبة الشركات التي تستخدم تقنيتين على الأقل أو ثلاث تقنيات على الأقل.
+قارن النسبتين في كل صف. قد تستخدم الشركة أكثر من تقنية ويؤدي جمع النسب إلى احتسابها أكثر من مرة. يبيّن الصفان الأخيران نسبة الشركات التي تستخدم تقنيتين على الأقل أو ثلاث تقنيات على الأقل. · [٢٨٠ مقارنة (CSV)](https://a-samadi.com/tools/ai-use-by-technology/technology-use.csv) · [جدول يوروستات](https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en)
 
 شركات الاتحاد الأوروبي في ٢٠٢٦
 
@@ -111,8 +109,6 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/ai-use-by-technology/#page", "
 ١٥٫٢٪
 
 ٤٦٫٨٪
-
-[٢٨٠ مقارنة (CSV)](https://a-samadi.com/tools/ai-use-by-technology/technology-use.csv) · [جدول يوروستات](https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en)
 
 ## أين تستخدم أغلبية الشركات التي تعتمد الذكاء الاصطناعي ثلاث تقنيات على الأقل؟
 
@@ -314,6 +310,4 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/ai-use-by-technology/#page", "
 
 ## طريقة الاستشهاد
 
-انسب النسب إلى يوروستات. وللاستشهاد بالمقارنة اذكر اسم أحمدرضا صمدي ورابط هذه الصفحة والتاريخ. المقارنة من حسابي ولا تعني أن يوروستات اعتمدها.
-
-[RIS](https://a-samadi.com/tools/ai-use-by-technology/samadi-ai-use-ar.ris) · [جدول يوروستات](https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en)
+انسب النسب إلى يوروستات. وللاستشهاد بالمقارنة اذكر اسم أحمدرضا صمدي ورابط هذه الصفحة والتاريخ. المقارنة من حسابي ولا تعني أن يوروستات اعتمدها. · [RIS](https://a-samadi.com/tools/ai-use-by-technology/samadi-ai-use-ar.ris) · [جدول يوروستات](https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en)

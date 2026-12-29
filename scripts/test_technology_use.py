@@ -68,6 +68,21 @@ class TechnologyUseTests(unittest.TestCase):
             self.assertIn(build.PAIRS, body)
             self.assertIn(build.SITE + prefix + build.ROUTE, body)
 
+    def test_links_stay_with_their_explanations(self):
+        for lang, prefix in build.LANG.items():
+            doc = build.Document(self.files[prefix + build.ROUTE + 'index.html'].decode())
+            for resource, section in [(tech.TABLE, 'technology'), (build.PAIRS, 'comparison'),
+                                      (f'samadi-ai-use-{lang}.ris', 'cite')]:
+                with self.subTest(lang=lang, resource=resource):
+                    target = build.SITE + build.ROUTE + resource
+                    links = [a for a in doc.tags('a') if a.get('href') == target]
+                    self.assertEqual(len(links), 1)
+                    paragraph = links[0].parent
+                    self.assertEqual(paragraph.tag, 'p')
+                    self.assertEqual(paragraph.parent.get('id'), section)
+                    self.assertTrue(any(isinstance(t, str) and any(c.isalpha() for c in t)
+                                        for t in paragraph.children))
+
     def test_offline_copy(self):
         with ZipFile(io.BytesIO(self.files[build.ROUTE + build.KIT])) as archive:
             self.assertEqual(archive.read('isoc_e_aits.json'), self.raw)
