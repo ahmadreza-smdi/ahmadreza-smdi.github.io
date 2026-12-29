@@ -1,0 +1,72 @@
+{
+  "hashes": {
+    "Samadi-Listing-Covers-1.0.zip": "b14eff40381fc88a507ee0271aa3cd88c3a1a7ea370c90d86195292b805178a0",
+    "listing-covers.csv": "8a6832dc881ba1a5238ac09dace748cf4b07e52e2242b9ba614e0da29dff77fe"
+  },
+  "files": {
+    "README.md": "b0f44a380b103e1ac6f0a2ea4a1f143799a67d9ddbd35bccceff74930bf86988",
+    "Check.html": "db9abc3426434ac54c7966b7d53e036d44fd047f1ff1fb72b22440743ec9100f",
+    "listing-covers.csv": "8a6832dc881ba1a5238ac09dace748cf4b07e52e2242b9ba614e0da29dff77fe",
+    "approved.csv": "07bd7a48f98e826f005ebdfdd3194d77e26537929025efdbad153c4900944bf4",
+    "swapped.csv": "5d4a2d94561c6516b488a62f3a4f60825b7480baa63a705efc7b7a9161a02bb4",
+    "covers.csv": "7fb4b8f4e1ab60aa3f5c203ceaa6aec982d5175d28eb3932a6350e5fd7f48d5b",
+    "check_order.py": "ecd9444a5af7c171ec5b22d2a39c5222de9bea05deff4865993a1af354d6c87c",
+    "test_order.py": "92da15e65fb41a7b6153c1aa84f96b3c746cf365cf8ad606d965df5fc50c7439"
+  },
+  "languages": {
+    "en": {
+      "jumpCases": "Check the cover photo",
+      "headingCases": "Can a listing have the right photos and the wrong cover?",
+      "answerCases": "Yes. In Ahmadreza Samadi’s fictional test, four of 12 arrangements put the right photos on both listings. Only one of those four also put the approved photo first on both.",
+      "taskCases": "Both listings should open with the same lobby photo. Unit 304 also needs its kitchen and 403 its balcony. Put the lobby first on both, then swap the kitchen and balcony. Both covers still pass.",
+      "captionCases": "All 12 arrangements of four photo copies",
+      "headsCases": "Correct on both listings~Arrangements",
+      "allCases": "Photos and covers",
+      "photosCases": "Photos only",
+      "coverCases": "Covers only",
+      "noneCases": "Neither check passes",
+      "limitCases": "I counted the two lobby copies as identical and allowed both to land on one listing. These are possible arrangements. The test compares IDs. It measures no AI model or supplier error rate.",
+      "stepCases": "Keep the approved list from before delivery. Ask for the listing ID, display position and photo ID on every row. In a longer gallery, two later photos can trade places while both checks pass. Compare every position and verify the live page.",
+      "getCases": "Check the photo order offline (ZIP)",
+      "csvCases": "All 12 arrangements (CSV)",
+      "useCases": "Extract the ZIP and open Check.html. Compare anonymous IDs and positions. To check the files themselves, use the earlier example with four text files standing in for photos.",
+      "sourceCases": "Compare files by listing on GitHub"
+    },
+    "fa": {
+      "jumpCases": "بررسی عکس اول",
+      "headingCases": "آیا ممکن است عکس‌های آگهی درست باشند اما عکس اول اشتباه باشد؟",
+      "answerCases": "بله. در آزمون فرضی احمدرضا صمدی، از ۱۲ چیدمان فقط چهار چیدمان عکس‌های درست را به هر دو آگهی رساندند. فقط در یکی از آن چهار حالت، عکس تأییدشده در هر دو آگهی اول بود.",
+      "taskCases": "عکس اول هر دو آگهی باید همان عکس لابی باشد. عکس دوم واحد ۳۰۴ باید آشپزخانه و عکس دوم واحد ۴۰۳ باید بالکن باشد. لابی را در جای اول نگه دارید و دو عکس دیگر را جابه‌جا کنید. بررسی عکس اول همچنان هر دو آگهی را تأیید می‌کند.",
+      "captionCases": "هر ۱۲ چیدمان چهار نسخه عکس",
+      "headsCases": "نتیجه در هر دو آگهی~تعداد چیدمان",
+      "allCases": "عکس‌ها و عکس اول",
+      "photosCases": "فقط مجموعه عکس‌ها",
+      "coverCases": "فقط عکس اول",
+      "noneCases": "هیچ‌کدام",
+      "limitCases": "دو نسخه عکس لابی را یکسان در نظر گرفتم و رسیدن هر دو به یک آگهی را هم شمردم. این‌ها حالت‌های ممکن‌اند. آزمون شناسه‌ها را مقایسه می‌کند و نرخ خطای مدل یا تأمین‌کننده را نمی‌سنجد.",
+      "stepCases": "فهرست تأییدشده پیش از تحویل را نگه دارید. برای هر ردیف شناسه آگهی، جایگاه نمایش و شناسه عکس را بخواهید. اگر عکس‌ها بیشتر باشند، ممکن است دو عکس بعدی جابه‌جا شوند و هر دو بررسی همچنان موفق باشند. تک‌تک جایگاه‌ها را مقایسه کنید و صفحه منتشرشده را ببینید.",
+      "getCases": "بررسی آفلاین ترتیب عکس‌ها (ZIP)",
+      "csvCases": "هر ۱۲ چیدمان (CSV)",
+      "useCases": "فایل فشرده را استخراج و Check.html را باز کنید. شناسه‌های ناشناس و جایگاه‌ها را مقایسه کنید. برای بررسی خود فایل‌ها از مثال قبلی استفاده کنید که در آن چهار فایل متنی جای عکس‌ها را گرفته‌اند.",
+      "sourceCases": "مقایسه فایل‌ها به تفکیک آگهی در گیت‌هاب"
+    },
+    "ar": {
+      "jumpCases": "افحص صورة الغلاف",
+      "headingCases": "هل يمكن أن تكون صور الإعلان صحيحة وصورة الغلاف خاطئة؟",
+      "answerCases": "نعم. في اختبار أحمدرضا صمدي الافتراضي، وُضعت الصور الصحيحة في كلا الإعلانين في أربعة ترتيبات من أصل ١٢. وفي ترتيب واحد فقط من تلك الأربعة ظهرت الصورة المعتمدة أولًا في الإعلانين.",
+      "taskCases": "يجب أن يبدأ الإعلانان بصورة البهو نفسها. تحتاج الوحدة ٣٠٤ أيضًا إلى صورة مطبخها والوحدة ٤٠٣ إلى صورة شرفتها. اترك البهو أولًا وبدّل صورتي المطبخ والشرفة. سيجتاز الإعلانان فحص الغلاف.",
+      "captionCases": "جميع ترتيبات النسخ الأربع للصور",
+      "headsCases": "ما صحّ في كلا الإعلانين~الترتيبات",
+      "allCases": "الصور والغلاف",
+      "photosCases": "الصور فقط",
+      "coverCases": "الغلاف فقط",
+      "noneCases": "لم ينجح أيّ فحص",
+      "limitCases": "اعتبرت نسختي صورة البهو متطابقتين واحتسبت أيضًا وضعهما معًا في إعلان واحد. هذه احتمالات ترتيب ممكنة. يقارن الاختبار المعرّفات ولا يقيس أداء نموذج أو معدّل أخطاء المورّد.",
+      "stepCases": "احتفظ بالقائمة المعتمدة قبل التسليم. اطلب معرّف الإعلان وموضع العرض ومعرّف الصورة في كل صف. في معرض أطول قد تتبادل صورتان بعد الغلاف موضعيهما وينجح الفحصان. قارن كل موضع وتحقّق من الصفحة المنشورة.",
+      "getCases": "تحقّق من ترتيب الصور دون اتصال (ZIP)",
+      "csvCases": "الترتيبات الـ١٢ (CSV)",
+      "useCases": "استخرج الملفات وافتح Check.html لمقارنة المعرّفات المجهولة ومواضع الصور. لفحص الملفات نفسها استخدم المثال السابق الذي تمثّل فيه أربعة ملفات نصية الصور.",
+      "sourceCases": "قارن ملفات كل إعلان على GitHub"
+    }
+  }
+}

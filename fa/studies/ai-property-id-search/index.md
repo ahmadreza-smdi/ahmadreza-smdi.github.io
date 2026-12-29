@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/ai-property-id-search/"
 language: "fa"
 title: "چرا تغییر ارقام رتبهٔ ملک را عوض می‌کند؟ | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/ai-property-id-search/#page", "dateModified": "2026-12-29T05:12:12+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/ai-property-id-search/#page", "dateModified": "2026-12-29T07:57:13+03:30"}]
 ---
 
 آزمون هوش مصنوعی در کسب‌وکار · جست‌وجوی ملک
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-property-id-search/#page"
 
 در یک آزمایش جست‌وجوی متنی میان ۹۰۰ آگهی فرضی، در درخواست فارسی برای عکس پشت‌بام فقط شکل ارقام را از 357 به ۳۵۷ تغییر دادم. آگهی درست از رتبهٔ اول به ۵۰۶ رسید. کمتر آگهی‌ای این‌قدر افت کرد.
 
-[چه چیزی تغییر کرد؟](https://a-samadi.com/fa/studies/ai-property-id-search/#example) [تعداد بررسی‌ها](https://a-samadi.com/fa/studies/ai-property-id-search/#workload) [آزمون را تکرار کنید](https://a-samadi.com/fa/studies/ai-property-id-search/#review) [روش](https://a-samadi.com/fa/studies/ai-property-id-search/#method) [داده و کد](https://a-samadi.com/fa/studies/ai-property-id-search/#data)
+[چه چیزی تغییر کرد؟](https://a-samadi.com/fa/studies/ai-property-id-search/#example) [تعداد بررسی‌ها](https://a-samadi.com/fa/studies/ai-property-id-search/#workload) [آزمون را تکرار کنید](https://a-samadi.com/fa/studies/ai-property-id-search/#review) [بررسی عکس اول](https://a-samadi.com/fa/studies/ai-property-id-search/#covers) [روش](https://a-samadi.com/fa/studies/ai-property-id-search/#method) [داده و کد](https://a-samadi.com/fa/studies/ai-property-id-search/#data)
 
 [احمدرضا صمدی](https://a-samadi.com/fa/about.html) · تحلیل و نگارش با کمک هوش مصنوعی
 
@@ -101,6 +101,29 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-property-id-search/#page"
 حتی اگر هر دو سامانه واحد ۳۰۴ را پیدا کنند، ممکن است هر دو عکس تأییدشدهٔ آن را رد کنند. [کدام دو مورد توافق را بررسی می‌کنید؟](https://a-samadi.com/fa/studies/ai-vendor-scorecard/)
 
 اگر مالک دوباره همان اشتباه عکس را گزارش کند چه؟ [ببینید چه زمانی درخواست مجدد انتخاب طرح پشتیبانی ارزان‌تر را عوض می‌کند.](https://a-samadi.com/fa/studies/ai-cost-per-resolution/)
+
+## آیا ممکن است عکس‌های آگهی درست باشند اما عکس اول اشتباه باشد؟
+
+بله. در آزمون فرضی احمدرضا صمدی، از ۱۲ چیدمان فقط چهار چیدمان عکس‌های درست را به هر دو آگهی رساندند. فقط در یکی از آن چهار حالت، عکس تأییدشده در هر دو آگهی اول بود.
+
+عکس اول هر دو آگهی باید همان عکس لابی باشد. عکس دوم واحد ۳۰۴ باید آشپزخانه و عکس دوم واحد ۴۰۳ باید بالکن باشد. لابی را در جای اول نگه دارید و دو عکس دیگر را جابه‌جا کنید. بررسی عکس اول همچنان هر دو آگهی را تأیید می‌کند.
+
+هر ۱۲ چیدمان چهار نسخه عکس
+
+| نتیجه در هر دو آگهی | تعداد چیدمان |
+| --- | --- |
+| عکس‌ها و عکس اول | ۱ |
+| فقط مجموعه عکس‌ها | ۳ |
+| فقط عکس اول | ۱ |
+| هیچ‌کدام | ۷ |
+
+دو نسخه عکس لابی را یکسان در نظر گرفتم و رسیدن هر دو به یک آگهی را هم شمردم. این‌ها حالت‌های ممکن‌اند. آزمون شناسه‌ها را مقایسه می‌کند و نرخ خطای مدل یا تأمین‌کننده را نمی‌سنجد.
+
+فهرست تأییدشده پیش از تحویل را نگه دارید. برای هر ردیف شناسه آگهی، جایگاه نمایش و شناسه عکس را بخواهید. اگر عکس‌ها بیشتر باشند، ممکن است دو عکس بعدی جابه‌جا شوند و هر دو بررسی همچنان موفق باشند. تک‌تک جایگاه‌ها را مقایسه کنید و صفحه منتشرشده را ببینید.
+
+[بررسی آفلاین ترتیب عکس‌ها (ZIP)](https://a-samadi.com/studies/ai-property-id-search/Samadi-Listing-Covers-1.0.zip) · [هر ۱۲ چیدمان (CSV)](https://a-samadi.com/studies/ai-property-id-search/listing-covers.csv)
+
+فایل فشرده را استخراج و Check.html را باز کنید. شناسه‌های ناشناس و جایگاه‌ها را مقایسه کنید. برای بررسی خود فایل‌ها از مثال قبلی استفاده کنید که در آن چهار فایل متنی جای عکس‌ها را گرفته‌اند. [مقایسه فایل‌ها به تفکیک آگهی در گیت‌هاب](https://github.com/ahmadreza-smdi/ai-decision-check/blob/photo-files-v1.0.0/property/files/README.fa.md)
 
 ## روش آزمون جست‌وجو
 

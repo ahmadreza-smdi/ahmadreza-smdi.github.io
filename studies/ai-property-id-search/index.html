@@ -23,7 +23,7 @@
       "author": {
         "@id": "https://a-samadi.com/#person"
       },
-      "dateModified": "2026-12-29T05:12:12+03:30",
+      "dateModified": "2026-12-29T07:57:13+03:30",
       "isAccessibleForFree": true,
       "breadcrumb": {
         "@id": "https://a-samadi.com/studies/ai-property-id-search/#breadcrumbs"
@@ -41,7 +41,33 @@
         {
           "@id": "https://a-samadi.com/ar/studies/ai-property-id-search/#page"
         }
-      ]
+      ],
+      "hasPart": {
+        "@type": "CreativeWork",
+        "@id": "https://a-samadi.com/studies/ai-property-id-search/#covers",
+        "url": "https://a-samadi.com/studies/ai-property-id-search/#covers",
+        "inLanguage": "en",
+        "name": "Can a listing have the right photos and the wrong cover?",
+        "description": "Yes. In Ahmadreza Samadi’s fictional test, four of 12 arrangements put the right photos on both listings. Only one of those four also put the approved photo first on both.",
+        "author": {
+          "@id": "https://a-samadi.com/#person"
+        },
+        "isBasedOn": "https://github.com/ahmadreza-smdi/ai-decision-check/blob/photo-files-v1.0.0/property/files/References.csv",
+        "encoding": [
+          {
+            "@type": "MediaObject",
+            "name": "Check the photo order offline (ZIP)",
+            "contentUrl": "https://a-samadi.com/studies/ai-property-id-search/Samadi-Listing-Covers-1.0.zip",
+            "encodingFormat": "application/zip"
+          },
+          {
+            "@type": "MediaObject",
+            "name": "All 12 arrangements (CSV)",
+            "contentUrl": "https://a-samadi.com/studies/ai-property-id-search/listing-covers.csv",
+            "encodingFormat": "text/csv"
+          }
+        ]
+      }
     },
     {
       "@type": "Dataset",
@@ -198,7 +224,7 @@
 <div><div class="eyebrow">Business AI tests · Property search</div>
 <h1>Can AI search miss the same property ID?</h1>
 <p class="intro">In a text search of 900 fictional listings, changing 357 to ٣٥٧ in an Arabic request for a roof photo moved the right listing from first to 762nd. Few listings fell that far.</p>
-<div class="actions"><a href="#example">What changed?</a> <a href="#workload">Review workload</a> <a href="#review">Try the test</a> <a href="#method">Method</a> <a href="#data">Data and code</a></div>
+<div class="actions"><a href="#example">What changed?</a> <a href="#workload">Review workload</a> <a href="#review">Try the test</a> <a href="#covers">Check the cover photo</a> <a href="#method">Method</a> <a href="#data">Data and code</a></div>
 <p class="by"><a href="https://a-samadi.com/about.html">Ahmadreza Samadi</a> · AI-assisted analysis and writing</p></div>
 <figure><figcaption class="kicker">Same number, same catalogue</figcaption><table data-markdown-table><caption>Arabic roof search · 900 listings</caption><thead><tr><th scope="col">Digits typed</th><th scope="col">First ID</th><th scope="col">Rank of 357</th></tr></thead><tbody><tr><th scope="row">357</th><td>357</td><td>1</td></tr>
 <tr><th scope="row">٣٥٧</th><td>358</td><td>762</td></tr></tbody></table>
@@ -238,6 +264,19 @@
 <p><a href="https://a-samadi.com/studies/business-ai/#photo-test">Check whether the photo belongs on the listing</a></p>
 <p>Even when both suppliers find unit 304, they can both reject its verified photo. <a href="https://a-samadi.com/studies/ai-vendor-scorecard/">Which two agreements would you check?</a></p><p>What if the owner reports the same photo error again? <a href="https://a-samadi.com/studies/ai-cost-per-resolution/">Check when a second request changes the cheaper support offer.</a></p>
 </section>
+<!-- listing-covers:start -->
+<section class="block" id="covers"><div><h2>Can a listing have the right photos and the wrong cover?</h2>
+<p>Yes. In Ahmadreza Samadi’s fictional test, four of 12 arrangements put the right photos on both listings. Only one of those four also put the approved photo first on both.</p>
+<p>Both listings should open with the same lobby photo. Unit 304 also needs its kitchen and 403 its balcony. Put the lobby first on both, then swap the kitchen and balcony. Both covers still pass.</p></div>
+<figure><table data-markdown-table><caption>All 12 arrangements of four photo copies</caption><thead><tr><th scope="col">Correct on both listings</th><th scope="col">Arrangements</th></tr></thead><tbody><tr><th scope="row">Photos and covers</th><td>1</td></tr>
+<tr><th scope="row">Photos only</th><td>3</td></tr>
+<tr><th scope="row">Covers only</th><td>1</td></tr>
+<tr><th scope="row">Neither check passes</th><td>7</td></tr></tbody></table><p>I counted the two lobby copies as identical and allowed both to land on one listing. These are possible arrangements. The test compares IDs. It measures no AI model or supplier error rate.</p></figure></section>
+<div class="narrow">
+<p>Keep the approved list from before delivery. Ask for the listing ID, display position and photo ID on every row. In a longer gallery, two later photos can trade places while both checks pass. Compare every position and verify the live page.</p>
+<p><a href="https://a-samadi.com/studies/ai-property-id-search/Samadi-Listing-Covers-1.0.zip">Check the photo order offline (ZIP)</a> · <a href="https://a-samadi.com/studies/ai-property-id-search/listing-covers.csv">All 12 arrangements (CSV)</a></p>
+<p>Extract the ZIP and open Check.html. Compare anonymous IDs and positions. To check the files themselves, use the earlier example with four text files standing in for photos. <a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/photo-files-v1.0.0/property/files/README.md">Compare files by listing on GitHub</a></p></div>
+<!-- listing-covers:end -->
 <section class="narrow" id="method"><h2>How the search was tested</h2>
 <p>I ran a multilingual MiniLM text model on numbers 100 to 999. Each catalogue contained one listing per number. The search referred to a roof or kitchen. Every correct listing was present. The <a href="https://a-samadi.com/studies/ai-property-id-search/ranks.csv">48,600 rankings</a> show the highest and lowest possible rank when scores tie.</p>
 <details><summary>How were ties counted?</summary><p>The 48,600 rankings cover three languages, two subjects and three digit sets on each side. Scores were rounded to seven decimal places. No tie affected the target at ten results. At twenty results two targets straddled the cutoff. I counted them separately. The same records appear repeatedly.</p></details>

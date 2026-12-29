@@ -252,6 +252,7 @@ def render(root, meta, key, lang, amounts):
     fail_unless(len(graphs) == (2 if lang == "en" else 1), 'Review study metadata')
     graph = json.loads(graphs[0].replace(ORIGINAL, route))
     page, dataset, trail = graph['@graph']
+    page.pop('hasPart', None)  # Companion work belongs to the source study only.
     page.update(name=title, description=summary, dateModified=meta['modified'], datePublished=meta['published'])
     image, card = chart_fields(root, meta, key, lang, amounts, url)
     page['image'] = dataset['image'] = image

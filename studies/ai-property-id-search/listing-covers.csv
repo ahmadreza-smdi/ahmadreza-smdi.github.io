@@ -1,0 +1,13 @@
+cover_304,second_304,cover_403,second_403,photos_match_by_listing,covers_match,full_order_matches
+balcony,kitchen,lobby,lobby,0,0,0
+balcony,lobby,kitchen,lobby,0,0,0
+balcony,lobby,lobby,kitchen,0,0,0
+kitchen,balcony,lobby,lobby,0,0,0
+kitchen,lobby,balcony,lobby,1,0,0
+kitchen,lobby,lobby,balcony,1,0,0
+lobby,balcony,kitchen,lobby,0,0,0
+lobby,balcony,lobby,kitchen,0,1,0
+lobby,kitchen,balcony,lobby,1,0,0
+lobby,kitchen,lobby,balcony,1,1,1
+lobby,lobby,balcony,kitchen,0,0,0
+lobby,lobby,kitchen,balcony,0,0,0

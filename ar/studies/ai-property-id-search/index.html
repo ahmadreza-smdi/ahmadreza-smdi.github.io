@@ -25,7 +25,7 @@
       "author": {
         "@id": "https://a-samadi.com/#person"
       },
-      "dateModified": "2026-12-29T05:12:12+03:30",
+      "dateModified": "2026-12-29T07:57:13+03:30",
       "isAccessibleForFree": true,
       "breadcrumb": {
         "@id": "https://a-samadi.com/ar/studies/ai-property-id-search/#breadcrumbs"
@@ -38,6 +38,32 @@
       },
       "translationOfWork": {
         "@id": "https://a-samadi.com/studies/ai-property-id-search/#page"
+      },
+      "hasPart": {
+        "@type": "CreativeWork",
+        "@id": "https://a-samadi.com/ar/studies/ai-property-id-search/#covers",
+        "url": "https://a-samadi.com/ar/studies/ai-property-id-search/#covers",
+        "inLanguage": "ar",
+        "name": "هل يمكن أن تكون صور الإعلان صحيحة وصورة الغلاف خاطئة؟",
+        "description": "نعم. في اختبار أحمدرضا صمدي الافتراضي، وُضعت الصور الصحيحة في كلا الإعلانين في أربعة ترتيبات من أصل ١٢. وفي ترتيب واحد فقط من تلك الأربعة ظهرت الصورة المعتمدة أولًا في الإعلانين.",
+        "author": {
+          "@id": "https://a-samadi.com/#person"
+        },
+        "isBasedOn": "https://github.com/ahmadreza-smdi/ai-decision-check/blob/photo-files-v1.0.0/property/files/References.csv",
+        "encoding": [
+          {
+            "@type": "MediaObject",
+            "name": "تحقّق من ترتيب الصور دون اتصال (ZIP)",
+            "contentUrl": "https://a-samadi.com/studies/ai-property-id-search/Samadi-Listing-Covers-1.0.zip",
+            "encodingFormat": "application/zip"
+          },
+          {
+            "@type": "MediaObject",
+            "name": "الترتيبات الـ١٢ (CSV)",
+            "contentUrl": "https://a-samadi.com/studies/ai-property-id-search/listing-covers.csv",
+            "encodingFormat": "text/csv"
+          }
+        ]
       }
     },
     {
@@ -193,7 +219,7 @@
 <div><div class="eyebrow">اختبارات الذكاء الاصطناعي في الأعمال · البحث العقاري</div>
 <h1>هل يختفي الإعلان بتغيير شكل الأرقام؟</h1>
 <p class="intro">في اختبار بحث نصي شمل ٩٠٠ إعلان افتراضي، غيّرتُ 357 إلى ٣٥٧ في طلب بالعربية للعثور على صورة السطح. تراجع الإعلان الصحيح من المرتبة الأولى إلى ٧٦٢. قلّما تراجع إعلان إلى هذا الحد.</p>
-<div class="actions"><a href="#example">ماذا تغيّر؟</a> <a href="#workload">عدد الفحوص</a> <a href="#review">جرّب الاختبار</a> <a href="#method">الطريقة</a> <a href="#data">البيانات والكود</a></div>
+<div class="actions"><a href="#example">ماذا تغيّر؟</a> <a href="#workload">عدد الفحوص</a> <a href="#review">جرّب الاختبار</a> <a href="#covers">افحص صورة الغلاف</a> <a href="#method">الطريقة</a> <a href="#data">البيانات والكود</a></div>
 <p class="by"><a href="https://a-samadi.com/ar/about.html">أحمدرضا صمدي</a> · تحليل وكتابة بمساعدة الذكاء الاصطناعي</p></div>
 <figure><figcaption class="kicker">رقم واحد وسجل واحد</figcaption><table data-markdown-table><caption>البحث بالعربية عن صورة السطح بين ٩٠٠ إعلان</caption><thead><tr><th scope="col">صيغة الرقم</th><th scope="col">أول رقم</th><th scope="col">ترتيب 357</th></tr></thead><tbody><tr><th scope="row">357</th><td>٣٥٧</td><td>١</td></tr>
 <tr><th scope="row">٣٥٧</th><td>٣٥٨</td><td>٧٦٢</td></tr></tbody></table>
@@ -233,6 +259,19 @@
 <p><a href="https://a-samadi.com/ar/studies/business-ai/#photo-test">اختبر ارتباط الصورة بالإعلان</a></p>
 <p>حتى لو عثر النظامان على الشقة ٣٠٤، قد يرفضان معًا صورتها الموثّقة. <a href="https://a-samadi.com/ar/studies/ai-vendor-scorecard/">أي حالتين من حالات الاتفاق تراجع؟</a></p><p>ماذا لو أبلغ المالك عن الخطأ نفسه في الصورة مرة أخرى؟ <a href="https://a-samadi.com/ar/studies/ai-cost-per-resolution/">متى يغيّر تكرار الطلب اختيار عرض الدعم الأقل تكلفة؟</a></p>
 </section>
+<!-- listing-covers:start -->
+<section class="block" id="covers"><div><h2>هل يمكن أن تكون صور الإعلان صحيحة وصورة الغلاف خاطئة؟</h2>
+<p>نعم. في اختبار أحمدرضا صمدي الافتراضي، وُضعت الصور الصحيحة في كلا الإعلانين في أربعة ترتيبات من أصل ١٢. وفي ترتيب واحد فقط من تلك الأربعة ظهرت الصورة المعتمدة أولًا في الإعلانين.</p>
+<p>يجب أن يبدأ الإعلانان بصورة البهو نفسها. تحتاج الوحدة ٣٠٤ أيضًا إلى صورة مطبخها والوحدة ٤٠٣ إلى صورة شرفتها. اترك البهو أولًا وبدّل صورتي المطبخ والشرفة. سيجتاز الإعلانان فحص الغلاف.</p></div>
+<figure><table data-markdown-table><caption>جميع ترتيبات النسخ الأربع للصور</caption><thead><tr><th scope="col">ما صحّ في كلا الإعلانين</th><th scope="col">الترتيبات</th></tr></thead><tbody><tr><th scope="row">الصور والغلاف</th><td>١</td></tr>
+<tr><th scope="row">الصور فقط</th><td>٣</td></tr>
+<tr><th scope="row">الغلاف فقط</th><td>١</td></tr>
+<tr><th scope="row">لم ينجح أيّ فحص</th><td>٧</td></tr></tbody></table><p>اعتبرت نسختي صورة البهو متطابقتين واحتسبت أيضًا وضعهما معًا في إعلان واحد. هذه احتمالات ترتيب ممكنة. يقارن الاختبار المعرّفات ولا يقيس أداء نموذج أو معدّل أخطاء المورّد.</p></figure></section>
+<div class="narrow">
+<p>احتفظ بالقائمة المعتمدة قبل التسليم. اطلب معرّف الإعلان وموضع العرض ومعرّف الصورة في كل صف. في معرض أطول قد تتبادل صورتان بعد الغلاف موضعيهما وينجح الفحصان. قارن كل موضع وتحقّق من الصفحة المنشورة.</p>
+<p><a href="https://a-samadi.com/studies/ai-property-id-search/Samadi-Listing-Covers-1.0.zip">تحقّق من ترتيب الصور دون اتصال (ZIP)</a> · <a href="https://a-samadi.com/studies/ai-property-id-search/listing-covers.csv">الترتيبات الـ١٢ (CSV)</a></p>
+<p>استخرج الملفات وافتح Check.html لمقارنة المعرّفات المجهولة ومواضع الصور. لفحص الملفات نفسها استخدم المثال السابق الذي تمثّل فيه أربعة ملفات نصية الصور. <a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/photo-files-v1.0.0/property/files/README.ar.md">قارن ملفات كل إعلان على GitHub</a></p></div>
+<!-- listing-covers:end -->
 <section class="narrow" id="method"><h2>كيف اختبرت البحث؟</h2>
 <p>استخدمت نموذج MiniLM النصي المتعدد اللغات للأرقام من ١٠٠ إلى ٩٩٩. في كل سجل إعلان واحد لكل رقم. تناول نص البحث السطح أو المطبخ وكان الإعلان الصحيح موجودًا في السجل دائمًا. تبيّن لك <a href="https://a-samadi.com/studies/ai-property-id-search/ranks.csv">الترتيبات البالغ عددها ٤٨٬٦٠٠</a> أفضل رتبة ممكنة وأسوأها عند تعادل الدرجات.</p>
 <details><summary>كيف حُسب التعادل؟</summary><p>تغطي الترتيبات البالغ عددها ٤٨٬٦٠٠ ثلاث لغات وموضوعين وثلاث صيغ للأرقام في كل طرف. قرّبت الدرجات إلى سبع منازل عشرية. لم يؤثر التعادل في ظهور الإعلان الصحيح عند عشر نتائج. وعند عشرين نتيجة فصلت حالتين لم يحسمهما الترتيب. تتكرر السجلات نفسها في الاختبار.</p></details>

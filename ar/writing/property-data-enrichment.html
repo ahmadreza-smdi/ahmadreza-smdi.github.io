@@ -47,10 +47,10 @@
         "breadcrumb": {
           "@id": "https://a-samadi.com/ar/writing/property-data-enrichment.html#breadcrumbs"
         },
-        "dateModified": "2026-12-26T13:26:59+03:30"
+        "dateModified": "2026-12-29T07:57:13+03:30"
       },
       "datePublished": "2026-10-10T20:30:06+03:30",
-      "dateModified": "2026-12-26T13:26:59+03:30",
+      "dateModified": "2026-12-29T07:57:13+03:30",
       "inLanguage": "ar",
       "translationOfWork": {
         "@id": "https://a-samadi.com/writing/property-data-enrichment.html#article"
@@ -226,7 +226,7 @@
 <p><span class="eyebrow">دليل عملي · بيانات العقارات</span></p>
 <h1>كيف يربط إثراء البيانات العقارية الصورة بالعقار الصحيح؟</h1>
 <p class="lead">قد تكون الصورة حقيقية لكنها تظهر في إعلان عقار آخر. هل يربط الذكاء الاصطناعي كل صورة بالإعلان الصحيح؟ في هذا الاختبار الافتراضي نستخدم نظام ترقيم واحدًا للعقارات. ثبّت رقم الإعلان على ٣٥٧ وتحقّق من مصدر كل صورة. ينبغي للنظام أن يُرفق صورة العقار ٣٥٧ بالإعلان وأن يُحيل صورة العقار ٨٥٢ إلى المراجعة. <a href="https://a-samadi.com/ar/studies/business-ai/#photo-test">جرّب الحالات الأربع</a>.</p>
-<p class="byline">بقلم <a href="/ar/about.html" rel="author">أحمدرضا صمدي</a> · <time datetime="2026-10-10T20:30:06+03:30">١٠ أكتوبر ٢٠٢٦</time> · <a href="/writing/property-data-enrichment.html" hreflang="en">النسخة الإنجليزية</a> · تحديث <time datetime="2026-12-26T13:26:59+03:30">٢٦ ديسمبر ٢٠٢٦</time></p>
+<p class="byline">بقلم <a href="/ar/about.html" rel="author">أحمدرضا صمدي</a> · <time datetime="2026-10-10T20:30:06+03:30">١٠ أكتوبر ٢٠٢٦</time> · <a href="/writing/property-data-enrichment.html" hreflang="en">النسخة الإنجليزية</a> · تحديث <time datetime="2026-12-29T07:57:13+03:30">٢٩ ديسمبر ٢٠٢٦</time></p>
 <p><a href="https://a-samadi.com/ar/writing/property-data-enrichment.html#photo-retest">كيف يخفي فرز الإجابات أربعة أخطاء عند ربط الصور بالإعلانات؟</a></p>
 <section id="article-at-a-glance"><h2>في لمحة</h2>
 <p>يربط إثراء البيانات العقارية الملاحظة بمعلومات داعمة عن العقار. تحقّق من أن المصادر تصف العقار نفسه، وأبقِ التواريخ ومراجع المصادر مرتبطة بالمعلومات، وأظهر الادعاءات التي لم تُحسم. يساعد جمع السجلات على تنظيم المراجعة؛ لكنه لا يحوّل مطابقة غير مؤكدة أو عبارة لم يُتحقق منها إلى حقيقة مؤكدة.</p>
@@ -263,6 +263,7 @@
 <p><a href="https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/photo-retest-v1.0.0/Samadi-Photo-Retest.zip">نزّل ملف الاختبار للعمل دون اتصال (ZIP)</a>. يختبر التمرين طريقة استخدام المعرّفات بعد التحقّق منها. ولا يمكنه تحديد المبنى الظاهر في الصورة.</p>
 <p>قبل حساب النتيجة، طابِق كل إجابة مع معرّف سؤالها. في المثال الافتراضي نفسه، فرزنا إجابات كل جولة تصاعديًا حسب رقم الإعلان وأبقينا ترتيب الصفوف المتساوية. صار ترتيب الجولة الثالثة هو الصف الثاني ثم الرابع ثم الأول ثم الثالث. عند لصق عمود الإجابات وحده بجانب الأسئلة الأصلية، ارتفعت النتيجة الظاهرة من ٨ إلى ١٢ من أصل ١٢. أخفى ذلك صورتين أُرفقتا بإعلانين خاطئين وحالتين أُحيلتا إلى المراجعة دون حاجة. <a href="/assets/resources/samadi-photo-returns-v1.csv" download>راجع الصفوف الاثني عشر <bdi dir="ltr">(CSV)</bdi></a> · <a href="/assets/resources/Samadi-Photo-Returns-1.0.zip" download>جرّب مطابقة الإجابات دون اتصال <bdi dir="ltr">(ZIP)</bdi></a>.</p>
 
+<p>أيّ صورة ظهرت أولًا في الإعلان؟ في مثال افتراضي منفصل اخترنا صورة البهو نفسها غلافًا لإعلانين. إذا بدّلنا صورتي المطبخ والشرفة، يظلّ الغلافان صحيحين. <a href="https://a-samadi.com/ar/studies/ai-property-id-search/#covers">راجع الترتيبات الـ١٢ للصور واختبر قائمتك</a>.</p>
 <p>ماذا يحدث قبل أن تصل القائمة إلى المراجع؟ في اختباري لنص عربي تغيّر ترتيب الإعلان الصحيح من الأول إلى ٧٦٢ حين كتبت 357 بصيغة ٣٥٧. <a href="https://a-samadi.com/ar/studies/ai-property-id-search/">جرّب الرقم نفسه بثلاث صيغ</a></p>
 </section>
 <h2>كيف يرتبط هذا بعملي؟</h2>

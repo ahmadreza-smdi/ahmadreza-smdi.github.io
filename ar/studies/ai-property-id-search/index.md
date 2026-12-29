@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/ai-property-id-search/"
 language: "ar"
 title: "هل يختفي الإعلان بتغيير شكل الأرقام؟ | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/ai-property-id-search/#page", "dateModified": "2026-12-29T05:12:12+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/ai-property-id-search/#page", "dateModified": "2026-12-29T07:57:13+03:30"}]
 ---
 
 اختبارات الذكاء الاصطناعي في الأعمال · البحث العقاري
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-property-id-search/#page"
 
 في اختبار بحث نصي شمل ٩٠٠ إعلان افتراضي، غيّرتُ 357 إلى ٣٥٧ في طلب بالعربية للعثور على صورة السطح. تراجع الإعلان الصحيح من المرتبة الأولى إلى ٧٦٢. قلّما تراجع إعلان إلى هذا الحد.
 
-[ماذا تغيّر؟](https://a-samadi.com/ar/studies/ai-property-id-search/#example) [عدد الفحوص](https://a-samadi.com/ar/studies/ai-property-id-search/#workload) [جرّب الاختبار](https://a-samadi.com/ar/studies/ai-property-id-search/#review) [الطريقة](https://a-samadi.com/ar/studies/ai-property-id-search/#method) [البيانات والكود](https://a-samadi.com/ar/studies/ai-property-id-search/#data)
+[ماذا تغيّر؟](https://a-samadi.com/ar/studies/ai-property-id-search/#example) [عدد الفحوص](https://a-samadi.com/ar/studies/ai-property-id-search/#workload) [جرّب الاختبار](https://a-samadi.com/ar/studies/ai-property-id-search/#review) [افحص صورة الغلاف](https://a-samadi.com/ar/studies/ai-property-id-search/#covers) [الطريقة](https://a-samadi.com/ar/studies/ai-property-id-search/#method) [البيانات والكود](https://a-samadi.com/ar/studies/ai-property-id-search/#data)
 
 [أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · تحليل وكتابة بمساعدة الذكاء الاصطناعي
 
@@ -101,6 +101,29 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-property-id-search/#page"
 حتى لو عثر النظامان على الشقة ٣٠٤، قد يرفضان معًا صورتها الموثّقة. [أي حالتين من حالات الاتفاق تراجع؟](https://a-samadi.com/ar/studies/ai-vendor-scorecard/)
 
 ماذا لو أبلغ المالك عن الخطأ نفسه في الصورة مرة أخرى؟ [متى يغيّر تكرار الطلب اختيار عرض الدعم الأقل تكلفة؟](https://a-samadi.com/ar/studies/ai-cost-per-resolution/)
+
+## هل يمكن أن تكون صور الإعلان صحيحة وصورة الغلاف خاطئة؟
+
+نعم. في اختبار أحمدرضا صمدي الافتراضي، وُضعت الصور الصحيحة في كلا الإعلانين في أربعة ترتيبات من أصل ١٢. وفي ترتيب واحد فقط من تلك الأربعة ظهرت الصورة المعتمدة أولًا في الإعلانين.
+
+يجب أن يبدأ الإعلانان بصورة البهو نفسها. تحتاج الوحدة ٣٠٤ أيضًا إلى صورة مطبخها والوحدة ٤٠٣ إلى صورة شرفتها. اترك البهو أولًا وبدّل صورتي المطبخ والشرفة. سيجتاز الإعلانان فحص الغلاف.
+
+جميع ترتيبات النسخ الأربع للصور
+
+| ما صحّ في كلا الإعلانين | الترتيبات |
+| --- | --- |
+| الصور والغلاف | ١ |
+| الصور فقط | ٣ |
+| الغلاف فقط | ١ |
+| لم ينجح أيّ فحص | ٧ |
+
+اعتبرت نسختي صورة البهو متطابقتين واحتسبت أيضًا وضعهما معًا في إعلان واحد. هذه احتمالات ترتيب ممكنة. يقارن الاختبار المعرّفات ولا يقيس أداء نموذج أو معدّل أخطاء المورّد.
+
+احتفظ بالقائمة المعتمدة قبل التسليم. اطلب معرّف الإعلان وموضع العرض ومعرّف الصورة في كل صف. في معرض أطول قد تتبادل صورتان بعد الغلاف موضعيهما وينجح الفحصان. قارن كل موضع وتحقّق من الصفحة المنشورة.
+
+[تحقّق من ترتيب الصور دون اتصال (ZIP)](https://a-samadi.com/studies/ai-property-id-search/Samadi-Listing-Covers-1.0.zip) · [الترتيبات الـ١٢ (CSV)](https://a-samadi.com/studies/ai-property-id-search/listing-covers.csv)
+
+استخرج الملفات وافتح Check.html لمقارنة المعرّفات المجهولة ومواضع الصور. لفحص الملفات نفسها استخدم المثال السابق الذي تمثّل فيه أربعة ملفات نصية الصور. [قارن ملفات كل إعلان على GitHub](https://github.com/ahmadreza-smdi/ai-decision-check/blob/photo-files-v1.0.0/property/files/README.ar.md)
 
 ## كيف اختبرت البحث؟
 

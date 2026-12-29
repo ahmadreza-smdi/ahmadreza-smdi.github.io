@@ -87,6 +87,7 @@ def render(root, meta, lang, rows, bands):
     graphs = re.findall(r'<script type="application/ld\+json">(.*?)</script>', pre, re.S)
     graph = json.loads(graphs[0].replace(ORIGINAL, ROUTE))
     page, dataset, trail = graph['@graph']
+    page.pop('hasPart', None)  # Companion work belongs to the source study only.
     page.update(name=title, description=d['desc'], datePublished=meta['published'],
                 dateModified=meta['modified'])
     trail['itemListElement'][-1].update(name=d['name'])

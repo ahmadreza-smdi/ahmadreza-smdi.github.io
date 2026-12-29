@@ -25,7 +25,7 @@
       "author": {
         "@id": "https://a-samadi.com/#person"
       },
-      "dateModified": "2026-12-29T05:12:12+03:30",
+      "dateModified": "2026-12-29T07:57:13+03:30",
       "isAccessibleForFree": true,
       "breadcrumb": {
         "@id": "https://a-samadi.com/fa/studies/ai-property-id-search/#breadcrumbs"
@@ -38,6 +38,32 @@
       },
       "translationOfWork": {
         "@id": "https://a-samadi.com/studies/ai-property-id-search/#page"
+      },
+      "hasPart": {
+        "@type": "CreativeWork",
+        "@id": "https://a-samadi.com/fa/studies/ai-property-id-search/#covers",
+        "url": "https://a-samadi.com/fa/studies/ai-property-id-search/#covers",
+        "inLanguage": "fa",
+        "name": "آیا ممکن است عکس‌های آگهی درست باشند اما عکس اول اشتباه باشد؟",
+        "description": "بله. در آزمون فرضی احمدرضا صمدی، از ۱۲ چیدمان فقط چهار چیدمان عکس‌های درست را به هر دو آگهی رساندند. فقط در یکی از آن چهار حالت، عکس تأییدشده در هر دو آگهی اول بود.",
+        "author": {
+          "@id": "https://a-samadi.com/#person"
+        },
+        "isBasedOn": "https://github.com/ahmadreza-smdi/ai-decision-check/blob/photo-files-v1.0.0/property/files/References.csv",
+        "encoding": [
+          {
+            "@type": "MediaObject",
+            "name": "بررسی آفلاین ترتیب عکس‌ها (ZIP)",
+            "contentUrl": "https://a-samadi.com/studies/ai-property-id-search/Samadi-Listing-Covers-1.0.zip",
+            "encodingFormat": "application/zip"
+          },
+          {
+            "@type": "MediaObject",
+            "name": "هر ۱۲ چیدمان (CSV)",
+            "contentUrl": "https://a-samadi.com/studies/ai-property-id-search/listing-covers.csv",
+            "encodingFormat": "text/csv"
+          }
+        ]
       }
     },
     {
@@ -193,7 +219,7 @@
 <div><div class="eyebrow">آزمون هوش مصنوعی در کسب‌وکار · جست‌وجوی ملک</div>
 <h1>چرا تغییر ارقام رتبهٔ ملک را عوض می‌کند؟</h1>
 <p class="intro">در یک آزمایش جست‌وجوی متنی میان ۹۰۰ آگهی فرضی، در درخواست فارسی برای عکس پشت‌بام فقط شکل ارقام را از 357 به ۳۵۷ تغییر دادم. آگهی درست از رتبهٔ اول به ۵۰۶ رسید. کمتر آگهی‌ای این‌قدر افت کرد.</p>
-<div class="actions"><a href="#example">چه چیزی تغییر کرد؟</a> <a href="#workload">تعداد بررسی‌ها</a> <a href="#review">آزمون را تکرار کنید</a> <a href="#method">روش</a> <a href="#data">داده و کد</a></div>
+<div class="actions"><a href="#example">چه چیزی تغییر کرد؟</a> <a href="#workload">تعداد بررسی‌ها</a> <a href="#review">آزمون را تکرار کنید</a> <a href="#covers">بررسی عکس اول</a> <a href="#method">روش</a> <a href="#data">داده و کد</a></div>
 <p class="by"><a href="https://a-samadi.com/fa/about.html">احمدرضا صمدی</a> · تحلیل و نگارش با کمک هوش مصنوعی</p></div>
 <figure><figcaption class="kicker">همان شماره و همان فهرست</figcaption><table data-markdown-table><caption>جست‌وجوی فارسی عکس پشت‌بام در ۹۰۰ آگهی</caption><thead><tr><th scope="col">ارقام ورودی</th><th scope="col">شمارهٔ اول</th><th scope="col">رتبهٔ ۳۵۷</th></tr></thead><tbody><tr><th scope="row">357</th><td>۳۵۷</td><td>۱</td></tr>
 <tr><th scope="row">۳۵۷</th><td>۴۵۱</td><td>۵۰۶</td></tr></tbody></table>
@@ -233,6 +259,19 @@
 <p><a href="https://a-samadi.com/fa/studies/business-ai/#photo-test">بررسی ارتباط عکس و آگهی</a></p>
 <p>حتی اگر هر دو سامانه واحد ۳۰۴ را پیدا کنند، ممکن است هر دو عکس تأییدشدهٔ آن را رد کنند. <a href="https://a-samadi.com/fa/studies/ai-vendor-scorecard/">کدام دو مورد توافق را بررسی می‌کنید؟</a></p><p>اگر مالک دوباره همان اشتباه عکس را گزارش کند چه؟ <a href="https://a-samadi.com/fa/studies/ai-cost-per-resolution/">ببینید چه زمانی درخواست مجدد انتخاب طرح پشتیبانی ارزان‌تر را عوض می‌کند.</a></p>
 </section>
+<!-- listing-covers:start -->
+<section class="block" id="covers"><div><h2>آیا ممکن است عکس‌های آگهی درست باشند اما عکس اول اشتباه باشد؟</h2>
+<p>بله. در آزمون فرضی احمدرضا صمدی، از ۱۲ چیدمان فقط چهار چیدمان عکس‌های درست را به هر دو آگهی رساندند. فقط در یکی از آن چهار حالت، عکس تأییدشده در هر دو آگهی اول بود.</p>
+<p>عکس اول هر دو آگهی باید همان عکس لابی باشد. عکس دوم واحد ۳۰۴ باید آشپزخانه و عکس دوم واحد ۴۰۳ باید بالکن باشد. لابی را در جای اول نگه دارید و دو عکس دیگر را جابه‌جا کنید. بررسی عکس اول همچنان هر دو آگهی را تأیید می‌کند.</p></div>
+<figure><table data-markdown-table><caption>هر ۱۲ چیدمان چهار نسخه عکس</caption><thead><tr><th scope="col">نتیجه در هر دو آگهی</th><th scope="col">تعداد چیدمان</th></tr></thead><tbody><tr><th scope="row">عکس‌ها و عکس اول</th><td>۱</td></tr>
+<tr><th scope="row">فقط مجموعه عکس‌ها</th><td>۳</td></tr>
+<tr><th scope="row">فقط عکس اول</th><td>۱</td></tr>
+<tr><th scope="row">هیچ‌کدام</th><td>۷</td></tr></tbody></table><p>دو نسخه عکس لابی را یکسان در نظر گرفتم و رسیدن هر دو به یک آگهی را هم شمردم. این‌ها حالت‌های ممکن‌اند. آزمون شناسه‌ها را مقایسه می‌کند و نرخ خطای مدل یا تأمین‌کننده را نمی‌سنجد.</p></figure></section>
+<div class="narrow">
+<p>فهرست تأییدشده پیش از تحویل را نگه دارید. برای هر ردیف شناسه آگهی، جایگاه نمایش و شناسه عکس را بخواهید. اگر عکس‌ها بیشتر باشند، ممکن است دو عکس بعدی جابه‌جا شوند و هر دو بررسی همچنان موفق باشند. تک‌تک جایگاه‌ها را مقایسه کنید و صفحه منتشرشده را ببینید.</p>
+<p><a href="https://a-samadi.com/studies/ai-property-id-search/Samadi-Listing-Covers-1.0.zip">بررسی آفلاین ترتیب عکس‌ها (ZIP)</a> · <a href="https://a-samadi.com/studies/ai-property-id-search/listing-covers.csv">هر ۱۲ چیدمان (CSV)</a></p>
+<p>فایل فشرده را استخراج و Check.html را باز کنید. شناسه‌های ناشناس و جایگاه‌ها را مقایسه کنید. برای بررسی خود فایل‌ها از مثال قبلی استفاده کنید که در آن چهار فایل متنی جای عکس‌ها را گرفته‌اند. <a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/photo-files-v1.0.0/property/files/README.fa.md">مقایسه فایل‌ها به تفکیک آگهی در گیت‌هاب</a></p></div>
+<!-- listing-covers:end -->
 <section class="narrow" id="method"><h2>روش آزمون جست‌وجو</h2>
 <p>برای شماره‌های ۱۰۰ تا ۹۹۹ از مدل متنی چندزبانهٔ MiniLM استفاده کردم. هر فهرست برای هر شماره یک آگهی داشت. متن جست‌وجو دربارهٔ پشت‌بام یا آشپزخانه بود. آگهی درست همیشه در فهرست اصلی وجود داشت. در <a href="https://a-samadi.com/studies/ai-property-id-search/ranks.csv">۴۸٬۶۰۰ رتبهٔ ثبت‌شده</a> می‌توانید بهترین و بدترین رتبهٔ ممکن را در حالت تساوی امتیازها ببینید.</p>
 <details><summary>امتیازهای برابر چگونه شمرده شدند؟</summary><p>۴۸٬۶۰۰ رتبه‌بندی از سه زبان، دو موضوع و سه شکل رقم در هر طرف به دست آمد. امتیازها را تا هفت رقم اعشار گرد کردم. در مرز ده نتیجه، تساوی بر حضور آگهی درست اثر نگذاشت. در مرز بیست نتیجه دو مورد نامشخص بود که جدا شمردم. رکوردها تکرار شده‌اند.</p></details>
