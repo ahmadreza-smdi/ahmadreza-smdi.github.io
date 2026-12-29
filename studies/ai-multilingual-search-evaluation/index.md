@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-multilingual-search-evaluation/"
 language: "en"
 title: "Multilingual search evaluation | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-multilingual-search-evaluation/#page", "datePublished": "2026-12-28T23:23:05+03:30", "dateModified": "2026-12-29T07:38:14+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-multilingual-search-evaluation/#page", "datePublished": "2026-12-28T23:23:05+03:30", "dateModified": "2026-12-29T08:27:15+03:30"}]
 ---
 
 Multilingual search evaluation · Fictional help centre
@@ -12,7 +12,7 @@ Multilingual search evaluation · Fictional help centre
 
 When I changed one example in a help centre, the first three results answered 126 questions instead of 123. Four questions gained a useful article. One lost it.
 
-[Find the loss](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#question) [See all 64 cases](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#results) [Choose a review order](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#review-order) [Try the checker](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#checker) [Check a tie](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#export) [Cite this result](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#cite)
+[Find the loss](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#question) [See all 64 cases](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#results) [Choose a review order](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#review-order) [Try the checker](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#checker) [Check a tie](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#export) [Check a fix](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#repair) [Cite this result](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#cite)
 
 [Ahmadreza Samadi](https://a-samadi.com/about.html) · AI-assisted analysis and writing
 
@@ -147,6 +147,29 @@ After the edit, 18 questions fail. All 18 could have passed before. In that case
 In the actual run with the original key, five questions changed status. Subtract the net gain of three from five and divide by two. That leaves one loss, q095. Only a switch between pass and fail counts as a change here.
 
 [Check the first row (CSV)](https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv) · [Try your own scores offline (ZIP)](https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip)
+
+## Can a search fix pass while the old error remains?
+
+Yes. Compare a proposed fix with both earlier versions. A question the last edit already got wrong can disappear from a test that checks only recent successes.
+
+A cash machine kept a customer’s card. The original search found the card page. After I added a phrase about cash, it showed the cash page instead. The same thing happened in Persian.
+
+Which addition keeps all 85 earlier successes?
+
+| Added phrase | Correct out of 144 | Old losses still open |
+| --- | --- | --- |
+| Taxi destination | 83 | 2 |
+| Bank card | 86 | 0 |
+
+The original got 79 right. The cash edit fixed six and lost two. Both additions kept all 83 recent successes. Only the card example restored both lost answers and got one more right.
+
+In Ahmadreza Samadi’s 133 follow-up trials, 44 changes kept every correct answer from the last version. Only four of those 44 kept every answer that had worked in either earlier version.
+
+This separate test checks only the first result. I tried seven additions after each of 19 edits with one model. Just four distinct questions account for all the original losses. The fictional cases cannot predict a supplier’s error rate.
+
+[Compare three versions offline (HTML)](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/search-repair-v1.0.0/Samadi-Search-Repair.html) · [All 133 trials (CSV)](https://a-samadi.com/studies/ai-multilingual-search-evaluation/repair-checks.csv)
+
+Save the file and open it in your browser. Select Bank card to see which questions returned. For your own test, use anonymous IDs and the same answer key in all three runs. [Original cases and Python checker](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/search-repair-v1.0.0/REPAIR.md)
 
 ## How I counted the answers
 

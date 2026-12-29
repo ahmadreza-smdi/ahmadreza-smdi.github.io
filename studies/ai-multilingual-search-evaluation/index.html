@@ -23,7 +23,7 @@
       "author": {
         "@id": "https://a-samadi.com/#person"
       },
-      "dateModified": "2026-12-29T07:38:14+03:30",
+      "dateModified": "2026-12-29T08:27:15+03:30",
       "isAccessibleForFree": true,
       "breadcrumb": {
         "@id": "https://a-samadi.com/studies/ai-multilingual-search-evaluation/#breadcrumbs"
@@ -57,7 +57,9 @@
         "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/results/same-total.csv",
         "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/results/review-first.csv",
         "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/ranking-ties-v1.0.0/ranking-ties/scores.csv",
-        "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/ranking-ties-v1.0.0/ranking-ties/edits.csv"
+        "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/ranking-ties-v1.0.0/ranking-ties/edits.csv",
+        "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/search-repair-v1.0.0/results/repairs.csv",
+        "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/search-repair-v1.0.0/results/retention.csv"
       ],
       "url": "https://a-samadi.com/studies/ai-multilingual-search-evaluation/",
       "distribution": [
@@ -96,6 +98,12 @@
           "name": "Check your score export offline (ZIP)",
           "contentUrl": "https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Export-Depth-1.0.zip",
           "encodingFormat": "application/zip"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "All 133 trials (CSV)",
+          "contentUrl": "https://a-samadi.com/studies/ai-multilingual-search-evaluation/repair-checks.csv",
+          "encodingFormat": "text/csv"
         }
       ],
       "version": "1.0",
@@ -202,7 +210,7 @@
 <div><div class="eyebrow">Multilingual search evaluation · Fictional help centre</div>
 <h1>Search improved. Which question lost its answer?</h1>
 <p class="intro">When I changed one example in a help centre, the first three results answered 126 questions instead of 123. Four questions gained a useful article. One lost it.</p>
-<div class="actions"><a href="#question">Find the loss</a> <a href="#results">See all 64 cases</a> <a href="#review-order">Choose a review order</a> <a href="#checker">Try the checker</a> <a href="#export">Check a tie</a> <a href="#cite">Cite this result</a></div>
+<div class="actions"><a href="#question">Find the loss</a> <a href="#results">See all 64 cases</a> <a href="#review-order">Choose a review order</a> <a href="#checker">Try the checker</a> <a href="#export">Check a tie</a> <a href="#repair">Check a fix</a> <a href="#cite">Cite this result</a></div>
 <p class="by"><a href="https://a-samadi.com/about.html">Ahmadreza Samadi</a> · AI-assisted analysis and writing</p></div>
 <figure><table data-markdown-table><caption>Each trial starts at 123 of 144. Only the first uses the original key.</caption><thead><tr><th scope="col">Final count</th><th scope="col">Gained</th><th scope="col">Lost</th></tr></thead><tbody><tr><th scope="row">126 · Original</th><td>4</td><td>1</td></tr>
 <tr><th scope="row">127 · Example A</th><td>5</td><td>1</td></tr>
@@ -265,6 +273,15 @@
 <p>After the edit, 18 questions fail. All 18 could have passed before. In that case all 21 earlier failures would have to become passes. The outer rows use only the two scores. They ignore the rankings.</p>
 <p>In the actual run with the original key, five questions changed status. Subtract the net gain of three from five and divide by two. That leaves one loss, q095. Only a switch between pass and fail counts as a change here.</p>
 <p><a href="https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv">Check the first row (CSV)</a> · <a href="https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip" download>Try your own scores offline (ZIP)</a></p></section>
+<section class="block" id="repair"><div><h2>Can a search fix pass while the old error remains?</h2>
+<p>Yes. Compare a proposed fix with both earlier versions. A question the last edit already got wrong can disappear from a test that checks only recent successes.</p><p>A cash machine kept a customer’s card. The original search found the card page. After I added a phrase about cash, it showed the cash page instead. The same thing happened in Persian.</p></div>
+<figure><table data-markdown-table><caption>Which addition keeps all 85 earlier successes?</caption><thead><tr><th scope="col">Added phrase</th><th scope="col">Correct out of 144</th><th scope="col">Old losses still open</th></tr></thead><tbody><tr><th scope="row">Taxi destination</th><td>83</td><td>2</td></tr>
+<tr><th scope="row">Bank card</th><td>86</td><td>0</td></tr></tbody></table><p>The original got 79 right. The cash edit fixed six and lost two. Both additions kept all 83 recent successes. Only the card example restored both lost answers and got one more right.</p></figure></section>
+<div class="narrow">
+<p>In Ahmadreza Samadi’s 133 follow-up trials, 44 changes kept every correct answer from the last version. Only four of those 44 kept every answer that had worked in either earlier version.</p>
+<p>This separate test checks only the first result. I tried seven additions after each of 19 edits with one model. Just four distinct questions account for all the original losses. The fictional cases cannot predict a supplier’s error rate.</p>
+<p><a href="https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/search-repair-v1.0.0/Samadi-Search-Repair.html">Compare three versions offline (HTML)</a> · <a href="https://a-samadi.com/studies/ai-multilingual-search-evaluation/repair-checks.csv">All 133 trials (CSV)</a></p>
+<p>Save the file and open it in your browser. Select Bank card to see which questions returned. For your own test, use anonymous IDs and the same answer key in all three runs. <a href="https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/search-repair-v1.0.0/REPAIR.md">Original cases and Python checker</a></p></div>
 <section class="narrow" id="method"><h2>How I counted the answers</h2>
 <p>A question counts once if at least one displayed article helps. I compared the same questions before and after the edit. The remaining twelve unjudged pairs cannot change the count because those screens already contain a useful article.</p>
 <p>I chose edit 281 after examining one model’s rankings. I tested the alternatives after seeing the original results. No human review time or customer satisfaction was measured. <a href="https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/display-depth-v1.0.0/depth/results/screen/cases.csv">Source rankings</a> · <a href="https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/same_total.py">Repeat the calculation</a></p>

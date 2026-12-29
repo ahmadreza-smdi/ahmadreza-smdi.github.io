@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/now.html"
 language: "en"
 title: "How I test AI for business decisions | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/now.html#page", "dateModified": "2026-12-29T06:09:04+03:30"}]
+dates: [{"entity": "https://a-samadi.com/now.html#page", "dateModified": "2026-12-29T08:27:15+03:30"}]
 ---
 
 Ahmadreza Samadi
@@ -45,6 +45,8 @@ In a simulation with 3,080 requests, one classifier beat the 90% accuracy target
 In my fictional trial, both suppliers got 9 of 12 decisions right. Checking all four disagreements would still miss a mistake. Both confirmed a full load after 24 scans. Pallet 23 appeared twice and 24 never appeared. [Try the two-file review](https://a-samadi.com/studies/ai-vendor-scorecard/#try) on the same twelve cases.
 
 Before a trial I ask how many cases the team can review. I used one UK retailer’s historical data to predict who would buy again. Across four lists of 100, adding spending history to the model helped it find six more repeat purchases. When I cut each list to 50, it found one fewer than the model without spending history. [See which half of the list made the difference](https://a-samadi.com/studies/ai-repeat-purchase/#next).
+
+A customer asks about a card stuck in a cash machine. Search points to the cash page. If the last version already made that mistake, comparing only with that version can miss it. In a separate fictional test, I kept every question that had worked in either of two earlier versions. [Compare two proposed search fixes](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#repair).
 
 - [AI and business systems](https://a-samadi.com/topics/business-systems-dubai.html)
 

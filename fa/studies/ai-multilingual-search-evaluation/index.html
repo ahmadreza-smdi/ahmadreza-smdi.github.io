@@ -24,7 +24,7 @@
       "author": {
         "@id": "https://a-samadi.com/#person"
       },
-      "dateModified": "2026-12-29T07:38:14+03:30",
+      "dateModified": "2026-12-29T08:27:15+03:30",
       "isAccessibleForFree": true,
       "breadcrumb": {
         "@id": "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#breadcrumbs"
@@ -103,7 +103,9 @@
         "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/results/same-total.csv",
         "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/results/review-first.csv",
         "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/ranking-ties-v1.0.0/ranking-ties/scores.csv",
-        "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/ranking-ties-v1.0.0/ranking-ties/edits.csv"
+        "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/ranking-ties-v1.0.0/ranking-ties/edits.csv",
+        "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/search-repair-v1.0.0/results/repairs.csv",
+        "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/search-repair-v1.0.0/results/retention.csv"
       ],
       "url": "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/",
       "distribution": [
@@ -142,6 +144,12 @@
           "name": "بررسی آفلاین خروجی امتیازها (ZIP)",
           "contentUrl": "https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Export-Depth-1.0.zip",
           "encodingFormat": "application/zip"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "هر ۱۳۳ آزمون (CSV)",
+          "contentUrl": "https://a-samadi.com/studies/ai-multilingual-search-evaluation/repair-checks.csv",
+          "encodingFormat": "text/csv"
         }
       ],
       "version": "1.0",
@@ -195,7 +203,7 @@
 <div><div class="eyebrow">ارزیابی جست‌وجوی چندزبانه در یک مرکز راهنمای فرضی</div>
 <h1>جست‌وجو بهتر شد. کدام پرسش بی‌پاسخ ماند؟</h1>
 <p class="intro">یک مثال را در مرکز راهنما تغییر دادم. تعداد پرسش‌هایی که در سه نتیجهٔ اول پاسخ مفید داشتند از ۱۲۳ به ۱۲۶ رسید. چهار پرسش صاحب پاسخ شدند و یک پرسش پاسخ قبلی‌اش را از دست داد.</p>
-<div class="actions"><a href="#question">پیدا کردن پاسخ گمشده</a> <a href="#results">بررسی ۶۴ حالت</a> <a href="#review-order">ترتیب بررسی</a> <a href="#checker">دریافت ابزار</a> <a href="#export">بررسی امتیازهای برابر</a> <a href="#cite">ارجاع به این نتیجه</a></div>
+<div class="actions"><a href="#question">پیدا کردن پاسخ گمشده</a> <a href="#results">بررسی ۶۴ حالت</a> <a href="#review-order">ترتیب بررسی</a> <a href="#checker">دریافت ابزار</a> <a href="#export">بررسی امتیازهای برابر</a> <a href="#repair">بررسی اصلاح</a> <a href="#cite">ارجاع به این نتیجه</a></div>
 <p class="by"><a href="https://a-samadi.com/fa/about.html">احمدرضا صمدی</a> · تحلیل و نگارش با کمک هوش مصنوعی</p></div>
 <figure><table data-markdown-table><caption>هر سه حالت با ۱۲۳ پرسش موفق از ۱۴۴ پرسش شروع می‌شوند. فقط ردیف اول بر اساس کلید اصلی است.</caption><thead><tr><th scope="col">تعداد نهایی</th><th scope="col">موفقیت تازه</th><th scope="col">پاسخ ازدست‌رفته</th></tr></thead><tbody><tr><th scope="row">۱۲۶ در آزمون اصلی</th><td>۴</td><td>۱</td></tr>
 <tr><th scope="row">۱۲۷ در مثال الف</th><td>۵</td><td>۱</td></tr>
@@ -258,6 +266,15 @@
 <p>پس از ویرایش ۱۸ پرسش بی‌پاسخ ماندند. ممکن بود هر ۱۸ پرسش قبلاً پاسخ داشته باشند. در این صورت هر ۲۱ پرسشی که قبلاً بی‌پاسخ بودند باید پاسخ گرفته باشند. ردیف اول و آخر فقط بر پایهٔ دو امتیاز محاسبه شده‌اند و رتبه‌ها را در نظر نمی‌گیرند.</p>
 <p>در اجرای آزمون با کلید اصلی، وضعیت پنج پرسش تغییر کرد. افزایش خالص سه‌تایی را از پنج کم کنید و حاصل را بر دو تقسیم کنید. فقط یک پرسش پاسخ خود را از دست داد (q095). تنها تغییر بین قبولی و رد را بشمارید. جابه‌جایی مقاله‌ها به‌تنهایی کافی نیست.</p>
 <p><a href="https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv">بررسی ردیف اول (CSV)</a> · <a href="https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip" download>مقایسهٔ آفلاین با امتیازهای خودتان (ZIP)</a></p></section>
+<section class="block" id="repair"><div><h2>آیا ممکن است آزمون اصلاح جست‌وجو موفق باشد اما خطای قبلی بماند؟</h2>
+<p>بله. نتیجهٔ اصلاح را با هر دو نسخهٔ قبلی مقایسه کنید. اگر فقط پاسخ‌های درست آخرین نسخه را بررسی کنید، پرسشی را که همان نسخه اشتباه جواب داده کنار می‌گذارید.</p><p>خودپرداز کارت مشتری را نگه داشت. جست‌وجوی اولیه صفحهٔ مربوط به کارت را پیدا کرد. وقتی عبارتی دربارهٔ پول نقد اضافه کردم، جست‌وجو صفحهٔ پول نقد را نشان داد. در فارسی هم همین اتفاق افتاد.</p></div>
+<figure><table data-markdown-table><caption>با افزودن کدام مثال هر ۸۵ پاسخ درست قبلی حفظ می‌شوند؟</caption><thead><tr><th scope="col">موضوع مثال</th><th scope="col">درست از ۱۴۴</th><th scope="col">خطای قبلی باقی‌مانده</th></tr></thead><tbody><tr><th scope="row">مقصد تاکسی</th><td>۸۳</td><td>۲</td></tr>
+<tr><th scope="row">کارت بانکی</th><td>۸۶</td><td>۰</td></tr></tbody></table><p>نسخهٔ اولیه ۷۹ پاسخ درست داشت. تغییر اول شش پاسخ را درست کرد و دو پاسخ درست از دست رفت. هر دو مثال بعدی هر ۸۳ پاسخ درست را حفظ کردند. فقط مثال کارت هر دو پاسخ قبلی را برگرداند و یک پاسخ دیگر را هم درست کرد.</p></figure></section>
+<div class="narrow">
+<p>در ۱۳۳ آزمون تکمیلی احمدرضا صمدی، ۴۴ تغییر همهٔ پاسخ‌های درست آخرین نسخه را حفظ کردند. از این ۴۴ مورد، فقط چهار تغییر همهٔ پاسخ‌هایی را که دست‌کم در یکی از دو نسخهٔ قبلی درست بودند حفظ کردند.</p>
+<p>این آزمون جداگانه فقط نتیجهٔ اول را می‌سنجد. پس از هر یک از ۱۹ تغییر، هفت مثال را با یک مدل امتحان کردم. همهٔ پاسخ‌های درست از دست رفته در تغییر اول مربوط به چهار پرسش متفاوت بودند. این مثال‌های فرضی نرخ خطای تأمین‌کننده را پیش‌بینی نمی‌کنند.</p>
+<p><a href="https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/search-repair-v1.0.0/Samadi-Search-Repair.html">مقایسهٔ آفلاین سه نسخه (HTML)</a> · <a href="https://a-samadi.com/studies/ai-multilingual-search-evaluation/repair-checks.csv">هر ۱۳۳ آزمون (CSV)</a></p>
+<p>فایل را ذخیره و در مرورگر باز کنید. فارسی و سپس کارت بانکی را انتخاب کنید تا پرسش‌های بازیابی‌شده را ببینید. برای آزمون خود از شناسه‌های ناشناس و یک کلید پاسخ ثابت در هر سه اجرا استفاده کنید. <a href="https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/search-repair-v1.0.0/fa.md#repair">مثال‌های اصلی و ابزار پایتون</a></p></div>
 <section class="narrow" id="method"><h2>پاسخ‌ها را چطور شمردم؟</h2>
 <p>اگر دست‌کم یک مقالهٔ مفید نمایش داده شود، آن پرسش را یک بار می‌شمارم. پیش و پس از تغییر، همان پرسش‌ها را مقایسه کردم. دوازده جفت ارزیابی‌نشدهٔ دیگر در تعداد نهایی اثری ندارند چون در همان فهرست‌ها یک مقالهٔ مفید وجود دارد.</p>
 <p>تغییر شمارهٔ ۲۸۱ را پس از دیدن رتبه‌بندی یک مدل انتخاب کردم. بعد از دیدن نتایج اولیه، حالت‌های جایگزین را بررسی کردم. زمان بررسی انسانی و رضایت مشتری اندازه‌گیری نشده است. <a href="https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/display-depth-v1.0.0/depth/results/screen/cases.csv">رتبه‌های اولیه</a> · <a href="https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/same_total.py">تکرار محاسبه</a></p>

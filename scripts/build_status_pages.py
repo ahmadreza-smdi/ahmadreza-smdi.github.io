@@ -229,6 +229,11 @@ def render(data, page, language):
                 f'<p>{escape(checks["capacity"])}'
                 f'<a href="/studies/ai-repeat-purchase/#next">{escape(checks["compare"])}</a>.</p>',
             ])
+        if section["id"] == "focus" and "repair_example" in copy:
+            example = copy["repair_example"]
+            parts.append(
+                f'<p>{escape(example["lead"])}'
+                f'<a href="/studies/ai-multilingual-search-evaluation/#repair">{escape(example["link"])}</a>.</p>')
         if section["id"] == "public-tools-data" and "document_check" in copy:
             sample = copy["document_check"]
             parts.append(

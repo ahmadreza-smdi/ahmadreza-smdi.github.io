@@ -24,7 +24,7 @@
       "author": {
         "@id": "https://a-samadi.com/#person"
       },
-      "dateModified": "2026-12-29T07:38:14+03:30",
+      "dateModified": "2026-12-29T08:27:15+03:30",
       "isAccessibleForFree": true,
       "breadcrumb": {
         "@id": "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#breadcrumbs"
@@ -103,7 +103,9 @@
         "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/results/same-total.csv",
         "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/results/review-first.csv",
         "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/ranking-ties-v1.0.0/ranking-ties/scores.csv",
-        "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/ranking-ties-v1.0.0/ranking-ties/edits.csv"
+        "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/ranking-ties-v1.0.0/ranking-ties/edits.csv",
+        "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/search-repair-v1.0.0/results/repairs.csv",
+        "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/search-repair-v1.0.0/results/retention.csv"
       ],
       "url": "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/",
       "distribution": [
@@ -142,6 +144,12 @@
           "name": "افحص الدرجات دون اتصال (ZIP)",
           "contentUrl": "https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Export-Depth-1.0.zip",
           "encodingFormat": "application/zip"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "التجارب الـ١٣٣ (CSV)",
+          "contentUrl": "https://a-samadi.com/studies/ai-multilingual-search-evaluation/repair-checks.csv",
+          "encodingFormat": "text/csv"
         }
       ],
       "version": "1.0",
@@ -195,7 +203,7 @@
 <div><div class="eyebrow">تقييم البحث متعدد اللغات في مركز مساعدة افتراضي</div>
 <h1>تحسّن البحث. أيّ سؤال فقد إجابته؟</h1>
 <p class="intro">غيّرت مثالًا في مركز المساعدة فارتفع عدد الأسئلة التي وجدت إجابة مفيدة ضمن النتائج الثلاث الأولى من ١٢٣ إلى ١٢٦. حصلت أربعة أسئلة على إجابة وفقد سؤال واحد إجابته السابقة.</p>
-<div class="actions"><a href="#question">اكتشف الإجابة المفقودة</a> <a href="#results">استعرض ٦٤ حالة</a> <a href="#review-order">رتّب الفحوص</a> <a href="#checker">تنزيل الأداة</a> <a href="#export">افحص التعادل</a> <a href="#cite">الاستشهاد بهذه النتيجة</a></div>
+<div class="actions"><a href="#question">اكتشف الإجابة المفقودة</a> <a href="#results">استعرض ٦٤ حالة</a> <a href="#review-order">رتّب الفحوص</a> <a href="#checker">تنزيل الأداة</a> <a href="#export">افحص التعادل</a> <a href="#repair">فحص الإصلاح</a> <a href="#cite">الاستشهاد بهذه النتيجة</a></div>
 <p class="by"><a href="https://a-samadi.com/ar/about.html">أحمدرضا صمدي</a> · تحليل وكتابة بمساعدة الذكاء الاصطناعي</p></div>
 <figure><table data-markdown-table><caption>تبدأ كل تجربة بنجاح ١٢٣ سؤالًا من أصل ١٤٤. الصف الأول وحده يستند إلى المفتاح الأصلي.</caption><thead><tr><th scope="col">العدد النهائي</th><th scope="col">نجاح جديد</th><th scope="col">فقدان إجابة</th></tr></thead><tbody><tr><th scope="row">١٢٦ في الاختبار الأصلي</th><td>٤</td><td>١</td></tr>
 <tr><th scope="row">١٢٧ في المثال أ</th><td>٥</td><td>١</td></tr>
@@ -258,6 +266,15 @@
 <p>بقي ١٨ سؤالًا بلا إجابة بعد التعديل. من الممكن، إذا نظرنا إلى الدرجتين وحدهما، أن تكون لهذه الأسئلة كلها إجابات من قبل. حينها يجب أن تحصل الأسئلة الـ٢١ التي كانت بلا إجابة على إجابات. يتجاهل الصفّان الأول والأخير ترتيب المقالات.</p>
 <p>في الاختبار بمفتاح الإجابة الأصلي تغيّرت حالة خمسة أسئلة. اطرح الزيادة الصافية، وهي ثلاثة، من خمسة واقسم الناتج على اثنين. فقد سؤال واحد إجابته (q095). احسب فقط الانتقال بين النجاح والإخفاق، فانتقال المقالة من مرتبة إلى أخرى لا يكفي.</p>
 <p><a href="https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv">تحقّق من الصف الأول (CSV)</a> · <a href="https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip" download>جرّب درجاتك دون اتصال (ZIP)</a></p></section>
+<section class="block" id="repair"><div><h2>هل يمكن أن ينجح التعديل في الاختبار ويبقى الخطأ القديم؟</h2>
+<p>نعم. قارن التعديل المقترح بالنسختين السابقتين. إذا اختبرت فقط ما نجح في آخر نسخة، فقد تستبعد سؤالًا أخطأت تلك النسخة في إجابته.</p><p>احتجز جهاز الصراف بطاقة عميل. وجد البحث أولًا صفحة البطاقة. حين أضفت عبارة عن النقود ظهرت صفحة النقود بدلًا منها. وحدث ذلك بالفارسية أيضًا.</p></div>
+<figure><table data-markdown-table><caption>أيّ إضافة تُبقي الإجابات السابقة الصحيحة وعددها ٨٥؟</caption><thead><tr><th scope="col">موضوع العبارة</th><th scope="col">الصحيح من ١٤٤</th><th scope="col">أخطاء سابقة باقية</th></tr></thead><tbody><tr><th scope="row">وجهة الرحلة</th><td>٨٣</td><td>٢</td></tr>
+<tr><th scope="row">البطاقة المصرفية</th><td>٨٦</td><td>٠</td></tr></tbody></table><p>أصابت النسخة الأصلية في ٧٩ إجابة. صحح تعديل النقود ست إجابات وخسر اثنتين. حافظت الإضافتان على الإجابات الصحيحة الـ٨٣. وحده مثال البطاقة استعاد الإجابتين وأضاف إجابة صحيحة أخرى.</p></figure></section>
+<div class="narrow">
+<p>في ١٣٣ تجربة متابعة أجراها أحمدرضا صمدي، حافظ ٤٤ تعديلًا على كل الإجابات الصحيحة في آخر نسخة. ومن هذه التعديلات حافظت أربعة فقط على كل إجابة كانت صحيحة في إحدى النسختين السابقتين على الأقل.</p>
+<p>يفحص هذا الاختبار المنفصل أول نتيجة فقط. جرّبت سبع إضافات بعد كل تعديل من ١٩ تعديلًا بنموذج واحد. تعود الخسائر الأصلية كلها إلى أربعة أسئلة مختلفة فقط. لا تتنبأ هذه الأمثلة الافتراضية بمعدل خطأ المورّد.</p>
+<p><a href="https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/search-repair-v1.0.0/Samadi-Search-Repair.html">قارن ثلاث نسخ دون اتصال (HTML)</a> · <a href="https://a-samadi.com/studies/ai-multilingual-search-evaluation/repair-checks.csv">التجارب الـ١٣٣ (CSV)</a></p>
+<p>احفظ الملف وافتحه في المتصفح. اختر العربية ثم البطاقة المصرفية لرؤية السؤالين اللذين عادت إجابتهما الصحيحة. استخدم معرّفات مجهولة ومفتاح إجابات ثابتًا في الاختبارات الثلاثة. <a href="https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/search-repair-v1.0.0/ar.md#repair">الأمثلة الأصلية وأداة بايثون</a></p></div>
 <section class="narrow" id="method"><h2>كيف أحصيت الإجابات؟</h2>
 <p>أحسب السؤال مرة واحدة إذا ظهرت مقالة مفيدة واحدة على الأقل. قارنت الأسئلة نفسها قبل التعديل وبعده. لا تؤثر الأزواج الاثنا عشر المتبقية في العدد لأن كل قائمة منها تضم مقالة مفيدة بالفعل.</p>
 <p>اخترت التعديل رقم ٢٨١ بعد الاطلاع على ترتيب نموذج واحد. اختبرت البدائل بعد رؤية النتائج الأصلية. لم أقس زمن المراجعة البشرية أو رضا العملاء. <a href="https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/display-depth-v1.0.0/depth/results/screen/cases.csv">الترتيب الأصلي</a> · <a href="https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/same_total.py">أعد الحساب</a></p>
