@@ -20,6 +20,16 @@ class Catalogues(unittest.TestCase):
             self.assertEqual(full.count('](' + link + ')'), 1)
             self.assertIn('](' + link + ')', line)
 
+    def test_press_order_counts_keep_the_time_assumption_and_citation(self):
+        full = catalog.build()['llms-full.txt']
+        line, = [line for line in full.splitlines() if '696 order change requests' in line]
+        for field in ('Ahmadreza Samadi', '403 of 456', 'simulated GPT-4.1', 'one minute per check',
+                      '4 hours and 53 minutes', 'No reviewers were timed.'):
+            self.assertIn(field, line)
+        for link in catalog.ORDER_REVIEW_SOURCES:
+            self.assertEqual(full.count('](' + link + ')'), 1)
+            self.assertIn('](' + link + ')', line)
+
     def test_supplier_files_stay_beside_the_case_in_the_full_text(self):
         outputs = catalog.build()
         full, brief = outputs['llms-full.txt'], outputs['llms.txt']

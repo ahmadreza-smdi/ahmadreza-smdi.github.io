@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/press.html"
 language: "en"
 title: "Ahmadreza Samadi press kit, biography and founder roles"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-29T18:56:06+03:30"}]
+dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-29T20:07:56+03:30"}]
 ---
 
 Ahmadreza Samadi
@@ -125,6 +125,10 @@ In Ahmadreza Samadi’s simulation with 3,080 English BANKING77 requests, 2,040 
 ### How can 14 extra reviews hide 448 changes in who decides?
 
 In Ahmadreza Samadi’s follow-up on 3,080 English BANKING77 requests, two models would have sent 843 and 857 requests to a person. The difference was just 14, but only 626 requests appeared on both lists. For 448 requests, one model decided automatically while the other asked for help. No staff were tested. [What to ask for in an AI pilot](https://a-samadi.com/tools/ai-pilot-checklist/#human-review) · [Check split 4 at 90%](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/handoff-audit-v1.0.0/examples/handoffs/README.md)
+
+### How much review time can a conversation count miss?
+
+Ahmadreza Samadi counted 696 order change requests across 403 of 456 simulated GPT-4.1 conversations in the τ²-bench retail study. At one minute per check, reviewing each request would take 4 hours and 53 minutes longer than checking each conversation with a request once. No reviewers were timed. [Compare the review budgets](https://a-samadi.com/studies/ai-time-savings/#review-time) · [Download the study citation (RIS)](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/approval-workload-v1.0.0/citation.ris)
 
 ### Which example should I cite?
 

@@ -58,9 +58,9 @@
     "reason": "Revised the visible explanation or reading links using the existing page and its sources."
   },
   "press.html": {
-    "dateModified": "2026-12-29T18:56:06+03:30",
-    "sourceCommit": "96fada3655cbf9f5870092099e5f71faae6f1d5e",
-    "reason": "Added reproducible handoff counts with a source and the buyer checklist."
+    "dateModified": "2026-12-29T20:07:56+03:30",
+    "sourceCommit": "dc105b670b50002e349440e7add47012cf28a81c",
+    "reason": "Linked the simulated retail workload calculation and its research citation."
   },
   "fa/press.html": {
     "dateModified": "2026-10-28T21:13:31+03:30",
@@ -534,9 +534,9 @@
     "reason": "Showed why a buyer should ask which disputed bedroom counts reached a reviewer."
   },
   "now.html": {
-    "dateModified": "2026-12-29T16:02:06+03:30",
-    "sourceCommit": "230520cb9febfd24b74a1e3ac8bd6726767c6acc",
-    "reason": "Showed a supplier comparison and linked its question-level evidence and pilot checklist."
+    "dateModified": "2026-12-29T20:07:56+03:30",
+    "sourceCommit": "dc105b670b50002e349440e7add47012cf28a81c",
+    "reason": "Traced four change requests across three orders in one simulated conversation and linked the review time comparison."
   },
   "studies/ai-document-accuracy/index.html": {
     "dateModified": "2026-12-29T16:57:26+03:30",

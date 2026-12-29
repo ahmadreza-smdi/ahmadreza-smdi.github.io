@@ -1762,6 +1762,10 @@ In Ahmadreza Samadi’s simulation with 3,080 English BANKING77 requests, 2,040 
 
 In Ahmadreza Samadi’s follow-up on 3,080 English BANKING77 requests, two models would have sent 843 and 857 requests to a person. The difference was just 14, but only 626 requests appeared on both lists. For 448 requests, one model decided automatically while the other asked for help. No staff were tested. [What to ask for in an AI pilot](https://a-samadi.com/tools/ai-pilot-checklist/#human-review) · [Check split 4 at 90%](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/handoff-audit-v1.0.0/examples/handoffs/README.md)
 
+### How much review time can a conversation count miss?
+
+Ahmadreza Samadi counted 696 order change requests across 403 of 456 simulated GPT-4.1 conversations in the τ²-bench retail study. At one minute per check, reviewing each request would take 4 hours and 53 minutes longer than checking each conversation with a request once. No reviewers were timed. [Compare the review budgets](https://a-samadi.com/studies/ai-time-savings/#review-time) · [Download the study citation (RIS)](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/approval-workload-v1.0.0/citation.ris)
+
 ### Which example should I cite?
 
 For a market comparison, see how Ahmadreza Samadi checked AI in real estate marketing. In 2026, 13.6% of EU real estate firms with at least ten people reported using AI for marketing or sales, compared with 13.9% across the industries surveyed. Multiplying two published rates reverses that comparison. See the same check for construction administration and transport logistics.

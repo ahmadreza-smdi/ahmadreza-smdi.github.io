@@ -143,6 +143,12 @@
             "label": "Try both handoff limits",
             "after": " in the offline calculator. I chose these example limits after the test. For a real trial, set yours first."
           },
+          "order_reviews": {
+            "before": "What counts as one review? In ",
+            "case": "one simulated conversation",
+            "summary": ", a shopping assistant requested an exchange and a return on one order, a cancellation on another and a return on a third. That gives the team one conversation, three orders or four requests to check. I tried all three ways of counting to see ",
+            "link": "when two hours of review would be enough"
+          },
           "trial_checks": {
             "heading": "Why check the cases where two AI suppliers agree?",
             "agreement": "In my fictional trial, both suppliers got 9 of 12 decisions right. Checking all four disagreements would still miss a mistake. Both confirmed a full load after 24 scans. Pallet 23 appeared twice and 24 never appeared. ",

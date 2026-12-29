@@ -228,6 +228,13 @@ def render(data, page, language):
                 f'<a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/support-target-v1.0.0">{escape(trial["label"])}</a>'
                 f'{escape(trial["after"])}</p>',
             ])
+        if section["id"] == "focus" and "order_reviews" in copy:
+            orders = copy["order_reviews"]
+            parts.append(
+                f'<p>{escape(orders["before"])}'
+                f'<a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/approval-workload-v1.0.0/approvals/README.md#follow-one-conversation">{escape(orders["case"])}</a>'
+                f'{escape(orders["summary"])}'
+                f'<a href="/studies/ai-time-savings/#review-time">{escape(orders["link"])}</a>.</p>')
         if section["id"] == "focus" and "trial_checks" in copy:
             checks = copy["trial_checks"]
             parts.extend([
