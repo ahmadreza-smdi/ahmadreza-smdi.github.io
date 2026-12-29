@@ -66,6 +66,8 @@ PRIVATE_COMPARISONS["ar/tools/compare-ai-offers/index.html"] = (ROOT / "ar/tools
 PRIVATE_COMPARISONS["ar/tools/ai-support-retest/index.html"] = (ROOT / "tools/ai-support-retest/screen.js").resolve()
 PRIVATE_COMPARISONS["fa/tools/ai-support-retest/index.html"] = (ROOT / "tools/ai-support-retest/screen.js").resolve()
 PRIVATE_COMPARISONS["tools/ai-support-retest/index.html"] = (ROOT / "tools/ai-support-retest/screen.js").resolve()
+for prefix in ('', 'fa/', 'ar/'):
+    PRIVATE_COMPARISONS[prefix + 'tools/ai-review-capacity/index.html'] = (ROOT / 'tools/ai-review-capacity/capacity.js').resolve()
 
 def public_pages():
     pages = {}
@@ -152,11 +154,11 @@ def main():
             src = scripts[0]
             # Both localized calculators share a cached script. Require the
             # published URL to match the current bytes on every release.
-            if expected == ROOT / 'tools/ai-agent-cost-calculator/cost.js':
+            if expected in (ROOT / 'tools/ai-agent-cost-calculator/cost.js', ROOT / 'tools/ai-review-capacity/capacity.js'):
                 version = sha256(expected.read_bytes()).hexdigest()[:12]
                 src, _, query = src.partition('?')
                 if query != 'v=' + version:
-                    raise ValueError(f'{path}: update cost.js?v={version}')
+                    raise ValueError(f'{path}: update {expected.name}?v={version}')
             if (path.parent / src).resolve() != expected:
                 raise ValueError(f'{path}: comparison pages must load only the local comparison script')
             continue

@@ -118,11 +118,14 @@ def review_example(root, meta, lang):
              'blob/approval-workload-v1.0.0/approvals/' + suffix)
     study = ('https://github.com/sierra-research/tau2-bench/tree/'
              '9daa383b5fe51615248e320759c86a9e100ba5fa/data/tau2/results/final')
+    check = HOST + LOCALES[lang] + 'tools/ai-review-capacity/#example'
+    link = escape(meta['languages'][lang]['reviewCapacity'])
     return (f'<section class="narrow" id="review-time"><h2>{escape(d["question"])}</h2>\n'
             f'<p>{escape(d["lead"].format(**values), quote=False)}</p>\n{grid}\n'
             f'<p>{escape(d["explanation"].format(**values), quote=False)}</p>\n'
             f'<p><a href="{guide}">{escape(d["guide"])}</a> · '
-            f'<a href="{study}">{escape(d["source"])}</a></p></section>')
+            f'<a href="{study}">{escape(d["source"])}</a></p>\n'
+            f'<p><a href="{check}">{link}</a></p></section>')
 
 
 def render(root, meta, lang, rows):

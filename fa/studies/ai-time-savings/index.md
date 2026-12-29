@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/ai-time-savings/"
 language: "fa"
 title: "آیا هوش مصنوعی هزینه را کم می‌کند؟ | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/ai-time-savings/#page", "datePublished": "2026-12-29T01:04:09+03:30", "dateModified": "2026-12-29T19:50:18+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/ai-time-savings/#page", "datePublished": "2026-12-29T01:04:09+03:30", "dateModified": "2026-12-29T20:22:19+03:30"}]
 ---
 
 هزینهٔ هوش مصنوعی · مثال عددی
@@ -88,6 +88,8 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-time-savings/#page", "dat
 در یک گفت‌وگو برای سه سفارش چهار درخواست ثبت شد. اگر فقط اجراهای موفق را ببینیم، به نظر می‌رسد دو ساعت برای ۸ گروه کافی است. پیش از برآورد هزینه، گزارش کامل را بخواهید. زمان فرضی است. در آزمون خود از گفت‌وگوهای یکسان استفاده کنید و همهٔ تأییدهای لازم را حفظ کنید.
 
 [بررسی محاسبات و امتحان زمان‌های دیگر](https://github.com/ahmadreza-smdi/ai-decision-check/blob/approval-workload-v1.0.0/approvals/README.fa.md) · [داده‌های شبیه‌سازی فروشگاهی ژوئن ۲۰۲۵ در گیت‌هاب](https://github.com/sierra-research/tau2-bench/tree/9daa383b5fe51615248e320759c86a9e100ba5fa/data/tau2/results/final)
+
+[آیا با وجود کافی بودن کل ساعت‌ها، یک نوبت شلوغ وقت کم می‌آورد؟ ظرفیت بازبینی را حساب کنید](https://a-samadi.com/fa/tools/ai-review-capacity/#example)
 
 ## از میانگین چه می‌فهمیم؟
 

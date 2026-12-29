@@ -1,6 +1,6 @@
 {
   "published": "2026-12-29T01:04:09+03:30",
-  "modified": "2026-12-29T19:50:18+03:30",
+  "modified": "2026-12-29T20:22:19+03:30",
   "hashes": {
     "schedules.csv": "a9654a4afdef19f207d342069eafa765507957f2d435879209ce6f5eea79c19b",
     "Samadi-AI-Invoices-1.0.zip": "a19c9ef5cde0d33148f999ecf47ad3d24ce93d0bbcaddcb7b905c4cfcad4a5e5"
@@ -81,7 +81,8 @@
         "explanation": "One conversation covered three orders and four requests. A report limited to successful runs makes {passed} batches look manageable. Ask for the full log before estimating the bill. The time is hypothetical. Use the same conversations for each rule and keep all required approvals in your trial.",
         "guide": "Check the calculation and try a different review time",
         "source": "June 2025 retail simulations on GitHub"
-      }
+      },
+      "reviewCapacity": "Can one busy batch miss its deadline even when total hours look sufficient? Try the human review capacity calculator"
     },
     "fa": {
       "title": "آیا هوش مصنوعی هزینه را کم می‌کند؟",
@@ -153,7 +154,8 @@
         "explanation": "در یک گفت‌وگو برای سه سفارش چهار درخواست ثبت شد. اگر فقط اجراهای موفق را ببینیم، به نظر می‌رسد دو ساعت برای {passed} گروه کافی است. پیش از برآورد هزینه، گزارش کامل را بخواهید. زمان فرضی است. در آزمون خود از گفت‌وگوهای یکسان استفاده کنید و همهٔ تأییدهای لازم را حفظ کنید.",
         "guide": "بررسی محاسبات و امتحان زمان‌های دیگر",
         "source": "داده‌های شبیه‌سازی فروشگاهی ژوئن ۲۰۲۵ در گیت‌هاب"
-      }
+      },
+      "reviewCapacity": "آیا با وجود کافی بودن کل ساعت‌ها، یک نوبت شلوغ وقت کم می‌آورد؟ ظرفیت بازبینی را حساب کنید"
     },
     "ar": {
       "title": "هل يقلل الذكاء الاصطناعي فاتورتك؟",
@@ -225,7 +227,8 @@
         "explanation": "شملت محادثة واحدة ثلاثة طلبات شراء وأربعة طلبات تغيير. عند الاقتصار على التشغيلات الناجحة تبدو الساعتان كافيتين في {passed} دفعات. اطلب السجل الكامل قبل تقدير الفاتورة. الوقت افتراضي. استخدم المحادثات نفسها لكل طريقة وحافظ على الموافقات المطلوبة في تجربتك.",
         "guide": "تحقق من الحساب وجرّب مدة مراجعة مختلفة",
         "source": "محاكاة التجزئة لشهر يونيو ٢٠٢٥ على غيت هب"
-      }
+      },
+      "reviewCapacity": "هل تتأخر دفعة رغم أن مجموع الساعات يكفي؟ احسب وقت المراجعة لكل دفعة"
     }
   },
   "review_sha256": "e59520cfd602bdc6e814aaa4240ebaf2365671ef77e4be25abf8963d4ddc65bb"

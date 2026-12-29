@@ -246,6 +246,8 @@ def online(page, lang, config, example, handoff):
     items = items[:file_end] + example + items[file_end:]
     capacity = items.index('<section class="question" id="capacity"')
     pos = items.index('</section>', capacity)
+    capacity_url = SITE + LANG[lang] + 'tools/ai-review-capacity/#example'
+    handoff += f'<p><a href="{capacity_url}">{escape(d["reviewCapacity"])}</a></p>\n'
     items = items[:pos] + handoff + items[pos:]
     search = items.index('<section class="question" id="search"')
     pos = items.index('</section>', search)

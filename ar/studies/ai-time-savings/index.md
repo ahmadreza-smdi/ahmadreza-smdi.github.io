@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/ai-time-savings/"
 language: "ar"
 title: "هل يقلل الذكاء الاصطناعي فاتورتك؟ | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/ai-time-savings/#page", "datePublished": "2026-12-29T01:04:09+03:30", "dateModified": "2026-12-29T19:50:18+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/ai-time-savings/#page", "datePublished": "2026-12-29T01:04:09+03:30", "dateModified": "2026-12-29T20:22:19+03:30"}]
 ---
 
 تكلفة الذكاء الاصطناعي · مثال حسابي
@@ -88,6 +88,8 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-time-savings/#page", "dat
 شملت محادثة واحدة ثلاثة طلبات شراء وأربعة طلبات تغيير. عند الاقتصار على التشغيلات الناجحة تبدو الساعتان كافيتين في ٨ دفعات. اطلب السجل الكامل قبل تقدير الفاتورة. الوقت افتراضي. استخدم المحادثات نفسها لكل طريقة وحافظ على الموافقات المطلوبة في تجربتك.
 
 [تحقق من الحساب وجرّب مدة مراجعة مختلفة](https://github.com/ahmadreza-smdi/ai-decision-check/blob/approval-workload-v1.0.0/approvals/README.ar.md) · [محاكاة التجزئة لشهر يونيو ٢٠٢٥ على غيت هب](https://github.com/sierra-research/tau2-bench/tree/9daa383b5fe51615248e320759c86a9e100ba5fa/data/tau2/results/final)
+
+[هل تتأخر دفعة رغم أن مجموع الساعات يكفي؟ احسب وقت المراجعة لكل دفعة](https://a-samadi.com/ar/tools/ai-review-capacity/#example)
 
 ## ماذا يخبرنا المتوسط؟
 

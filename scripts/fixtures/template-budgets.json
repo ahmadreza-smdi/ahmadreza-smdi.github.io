@@ -427,7 +427,7 @@
   "calculator": {
     "max_bytes": 278528,
     "max_task_ms": 300,
-    "code_sha256": "d4d26f73b8947f0478bd774036715188a250f00cabb8d5af57e002ccff655949",
+    "code_sha256": "d259e378fb3a85c22e78b378a769d38a4186f35b1c536bd561b45230062b91b1",
     "samples": {
       "tools/dubai-purchase-cost.html": {
         "html_sha256": "08f5f5cd01793da49290f5eb57adfa6a029a87e1d813c606e576dc5d178c1007",
@@ -548,6 +548,39 @@
         ],
         "measured_html_sha256": "423e4355b7922dd40f20f511340ee74d730a4460eb47a3268cbe5280027e8ccd",
         "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
+      },
+      "tools/ai-review-capacity/index.html": {
+        "html_sha256": "05c97c7897ef5fd84dd52c1f1bcc809a1898c3328c36af6271ef31469c212fef",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "review_note": "Five in-app browser loads at 1200 px on 29 December 2026. A local parent recorded long tasks through font readiness, two frames and 300 ms. Zero means no long task was reported."
+      },
+      "fa/tools/ai-review-capacity/index.html": {
+        "html_sha256": "b2155662cfcd376ad55efd3b07f96dd9359cc25f46cf852d4353ffff787fbbe0",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "review_note": "Five in-app browser loads at 1200 px on 29 December 2026. A local parent recorded long tasks through font readiness, two frames and 300 ms. Zero means no long task was reported."
+      },
+      "ar/tools/ai-review-capacity/index.html": {
+        "html_sha256": "7d6acee3999f8b78a86649e0fa374616a4d6e20b6534fdf0cbd27c58193052a3",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "review_note": "Five in-app browser loads at 1200 px on 29 December 2026. A local parent recorded long tasks through font readiness, two frames and 300 ms. Zero means no long task was reported."
       }
     }
   },

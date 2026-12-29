@@ -22,7 +22,10 @@ class WorkloadTests(unittest.TestCase):
             section = study.review_example(study.ROOT, self.meta, lang)
             self.assertEqual(raw.count(section), 1)
             self.assertEqual(section.count('<th scope="row">'), 4)
-            self.assertEqual(section.count('href='), 2)
+            self.assertEqual(section.count('href='), 3)
+            link = study.HOST + prefix + 'tools/ai-review-capacity/#example'
+            self.assertIn(f'href="{link}"', section)
+            self.assertIn('sierra-research/tau2-bench/tree/', section)
             self.assertIn('approval-workload-v1.0.0', section)
 
     def test_reject_drift(self):
