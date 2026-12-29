@@ -25,7 +25,7 @@
       "author": {
         "@id": "https://a-samadi.com/#person"
       },
-      "dateModified": "2026-12-29T07:57:13+03:30",
+      "dateModified": "2026-12-30T00:41:20+03:30",
       "isAccessibleForFree": true,
       "breadcrumb": {
         "@id": "https://a-samadi.com/ar/studies/ai-property-id-search/#breadcrumbs"
@@ -219,7 +219,7 @@
 <div><div class="eyebrow">اختبارات الذكاء الاصطناعي في الأعمال · البحث العقاري</div>
 <h1>هل يختفي الإعلان بتغيير شكل الأرقام؟</h1>
 <p class="intro">في اختبار بحث نصي شمل ٩٠٠ إعلان افتراضي، غيّرتُ 357 إلى ٣٥٧ في طلب بالعربية للعثور على صورة السطح. تراجع الإعلان الصحيح من المرتبة الأولى إلى ٧٦٢. قلّما تراجع إعلان إلى هذا الحد.</p>
-<div class="actions"><a href="#example">ماذا تغيّر؟</a> <a href="#workload">عدد الفحوص</a> <a href="#review">جرّب الاختبار</a> <a href="#covers">افحص صورة الغلاف</a> <a href="#method">الطريقة</a> <a href="#data">البيانات والكود</a></div>
+<div class="actions"><a href="#example">ماذا تغيّر؟</a> <a href="#workload">عدد الفحوص</a> <a href="#lookup">متى نتوقف؟</a> <a href="#review">جرّب الاختبار</a> <a href="#covers">افحص صورة الغلاف</a> <a href="#method">الطريقة</a> <a href="#data">البيانات والكود</a></div>
 <p class="by"><a href="https://a-samadi.com/ar/about.html">أحمدرضا صمدي</a> · تحليل وكتابة بمساعدة الذكاء الاصطناعي</p></div>
 <figure><figcaption class="kicker">رقم واحد وسجل واحد</figcaption><table data-markdown-table><caption>البحث بالعربية عن صورة السطح بين ٩٠٠ إعلان</caption><thead><tr><th scope="col">صيغة الرقم</th><th scope="col">أول رقم</th><th scope="col">ترتيب 357</th></tr></thead><tbody><tr><th scope="row">357</th><td>٣٥٧</td><td>١</td></tr>
 <tr><th scope="row">٣٥٧</th><td>٣٥٨</td><td>٧٦٢</td></tr></tbody></table>
@@ -249,6 +249,16 @@
 <p>فكّ الضغط وافتح ملف <bdi dir="ltr">Samadi-Search-Work.html</bdi> واختر «العربية» ثم «طلبات بالعربية». يمكنك تغيير عدد النتائج أو ميزانية الفحوص.</p><p>إلى أي خانة يستطيع فريقك متابعة المراجعة؟ <a href="https://a-samadi.com/ar/studies/ai-repeat-purchase/#next">اكتشف لماذا يتغيّر النموذج الأفضل عند مراجعة ٥٠ حالة بدلًا من ١٠٠ في اختبار لتجارة التجزئة.</a></p>
 <p>هل تقل الفاتورة إذا قلّ عدد المراجعات؟ <a href="https://a-samadi.com/ar/studies/ai-time-savings/">قارن بين فريقين يوفّر كل منهما ٢٦ دقيقة يوميًا.</a></p>
 <p>في مثال منفصل عن الدعم، قارن تكلفة استعادة صورة بتصحيح مخطط. <a href="https://a-samadi.com/ar/studies/ai-retry-cost/">أي عشر نجاحات عند إعادة المحاولة توفّر المال؟</a></p>
+</section>
+<section class="narrow" id="lookup"><h2>كم نتيجة بحث نفحص قبل الرجوع إلى ملف العقار؟</h2>
+<p>في محاكاة أحمدرضا صمدي لتسعمئة عملية بحث بالعربية عن عقارات، وفّر فحص ثلاث نتائج على الأكثر ٧٣ دقيقة و٢٠ ثانية مقارنة بفحص عشر نتائج على الأكثر. وفّرت القائمة الأطول ١٧٣ مراجعة للملفات لكنها أضافت ٢٬٩٥٦ عملية فحص.</p>
+<p>نفترض أن مطابقة كل معرّف تستغرق خمس ثوانٍ، وأن العثور على السجل في الملف يستغرق دقيقة. نتوقف عند أول تطابق صحيح. إذا لم نجده، نرجع إلى الملف. يعني الحد صفر الرجوع مباشرة إلى الملفات. إذا كان المعرّف الموثوق يتيح فتح السجل مباشرة، فابدأ به.</p>
+<table data-markdown-table><caption>طلبات بالعربية بأرقام مثل 357. يشمل كل صف الطلبات الافتراضية التسعمئة نفسها.</caption><thead><tr><th scope="col">حد النتائج</th><th scope="col">فحص المعرّفات</th><th scope="col">فتح الملفات</th></tr></thead><tbody><tr><th scope="row">٠</th><td>٠</td><td>٩٠٠</td></tr><tr><th scope="row">٣</th><td>٢١٦٦</td><td>٥١٩</td></tr><tr><th scope="row">٦</th><td>٣٥٩٨</td><td>٤١٢</td></tr><tr><th scope="row">١٠</th><td>٥١٢٢</td><td>٣٤٦</td></tr></tbody></table>
+<p>عند حد ثلاث نتائج، يستغرق فحص ٢٬١٦٦ معرّفًا وفتح ٥١٩ ملفًا ما مجموعه ٤١٬٩٧٠ ثانية. يرتفع الوقت عند حد عشر نتائج إلى ٤٦٬٣٧٠ ثانية. يستغرق فتح الملفات كلها مباشرة ٥٤٬٠٠٠ ثانية.</p>
+<p>اكتب الآن ٣٥٧ بدلًا من 357 وأبقِ الفهرس كما هو. يتطلب حد عشر نتائج فحص ٨٬١٤٦ معرّفًا وفتح ٧٤٥ ملفًا. يستغرق ذلك ٨٥٬٤٣٠ ثانية، أي أطول من فتح كل الملفات مباشرة. بين الحدود من صفر إلى عشر نتائج، ينتقل أقل وقت من حد ثلاث نتائج إلى صفر.</p>
+<p>قِس وقت الحالات الصعبة على حدة. إذا استغرق فتح كل ملف متبقٍ بعد ثلاث نتائج ٩٠ ثانية، يصبح المجموع ٥٧٬٥٤٠ ثانية. عندها يكون فتح الملفات مباشرة أسرع إذا بقي متوسطه دقيقة واحدة. افترضنا الأزمنة بعد الاطلاع على الترتيب. لم نحسب زمن استجابة النظام أو أخطاء المراجع.</p>
+<p><a href="https://a-samadi.com/studies/ai-property-id-search/Samadi-Property-Review-1.0.zip">جرّب وقتك وأجر الساعة دون اتصال (ZIP)</a> · <a href="https://a-samadi.com/studies/ai-property-id-search/review-lookup.csv">الخيارات الـ٤٤ (CSV)</a> · <a href="https://a-samadi.com/studies/ai-property-id-search/paired_ids.csv">تحقق من ترتيب النتائج الأصلي</a></p>
+<p><a href="https://a-samadi.com/ar/writing/ai-human-review-real-estate.html">متى يتحقق المختص من معلومات العقار؟</a></p>
 </section>
 <section class="narrow" id="review"><h2>هل يصل السجل الصحيح إلى المراجع؟</h2>
 <p>اطلب القائمة قبل التحقق النهائي من الرقم. ثبّت السجل والكلمات وغيّر شكل أرقام البحث فقط. دوّن المرتبة في الحالتين وسجّل غياب الإعلان إن لم تجده.</p>

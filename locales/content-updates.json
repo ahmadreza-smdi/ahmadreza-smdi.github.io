@@ -414,19 +414,19 @@
     "reason": "Compared the reported task rate with a multiplication shortcut and checked rounding and country coverage."
   },
   "ar/studies/ai-property-id-search/index.html": {
-    "dateModified": "2026-12-29T07:57:13+03:30",
-    "sourceCommit": "f0b83feaabf47a7cac47582f52aa91427883a840",
-    "reason": "Compared cover and listing checks for twelve fictional arrangements of four photo copies."
+    "dateModified": "2026-12-30T00:41:20+03:30",
+    "sourceCommit": "5554075e20bbecdb466270058a320dbdf354894d",
+    "reason": "Compare stopping after a short list with opening the original property file, using fictional rankings and explicit timing assumptions."
   },
   "fa/studies/ai-property-id-search/index.html": {
-    "dateModified": "2026-12-29T07:57:13+03:30",
-    "sourceCommit": "f0b83feaabf47a7cac47582f52aa91427883a840",
-    "reason": "Compared cover and listing checks for twelve fictional arrangements of four photo copies."
+    "dateModified": "2026-12-30T00:41:20+03:30",
+    "sourceCommit": "5554075e20bbecdb466270058a320dbdf354894d",
+    "reason": "Compare stopping after a short list with opening the original property file, using fictional rankings and explicit timing assumptions."
   },
   "studies/ai-property-id-search/index.html": {
-    "dateModified": "2026-12-29T07:57:13+03:30",
-    "sourceCommit": "f0b83feaabf47a7cac47582f52aa91427883a840",
-    "reason": "Compared cover and listing checks for twelve fictional arrangements of four photo copies."
+    "dateModified": "2026-12-30T00:41:20+03:30",
+    "sourceCommit": "5554075e20bbecdb466270058a320dbdf354894d",
+    "reason": "Compare stopping after a short list with opening the original property file, using fictional rankings and explicit timing assumptions."
   },
   "studies/ai-adoption-gap/index.html": {
     "dateModified": "2026-12-29T11:43:50+03:30",
@@ -529,9 +529,9 @@
     "reason": "Linked the photo assignment test to a separate comparison of listing covers."
   },
   "ar/writing/ai-human-review-real-estate.html": {
-    "dateModified": "2026-12-29T18:56:06+03:30",
-    "sourceCommit": "96fada3655cbf9f5870092099e5f71faae6f1d5e",
-    "reason": "Showed why a buyer should ask which disputed bedroom counts reached a reviewer."
+    "dateModified": "2026-12-30T00:41:20+03:30",
+    "sourceCommit": "5554075e20bbecdb466270058a320dbdf354894d",
+    "reason": "Compare stopping after a short list with opening the original property file, using fictional rankings and explicit timing assumptions."
   },
   "now.html": {
     "dateModified": "2026-12-29T22:11:46+03:30",
@@ -677,5 +677,10 @@
     "dateModified": "2026-12-30T00:13:27+03:30",
     "sourceCommit": "41dfa2078ceae1cf294b24731fe39612dd1ad6ac",
     "reason": "Compare both spending rules for one month of API credit rollover with the lower annual cost without rollover."
+  },
+  "fa/writing/avm-vs-appraisal.html": {
+    "dateModified": "2026-12-30T00:41:20+03:30",
+    "sourceCommit": "5554075e20bbecdb466270058a320dbdf354894d",
+    "reason": "Compare stopping after a short list with opening the original property file, using fictional rankings and explicit timing assumptions."
   }
 }

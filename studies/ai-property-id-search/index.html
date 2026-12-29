@@ -23,7 +23,7 @@
       "author": {
         "@id": "https://a-samadi.com/#person"
       },
-      "dateModified": "2026-12-29T07:57:13+03:30",
+      "dateModified": "2026-12-30T00:41:20+03:30",
       "isAccessibleForFree": true,
       "breadcrumb": {
         "@id": "https://a-samadi.com/studies/ai-property-id-search/#breadcrumbs"
@@ -224,7 +224,7 @@
 <div><div class="eyebrow">Business AI tests · Property search</div>
 <h1>Can AI search miss the same property ID?</h1>
 <p class="intro">In a text search of 900 fictional listings, changing 357 to ٣٥٧ in an Arabic request for a roof photo moved the right listing from first to 762nd. Few listings fell that far.</p>
-<div class="actions"><a href="#example">What changed?</a> <a href="#workload">Review workload</a> <a href="#review">Try the test</a> <a href="#covers">Check the cover photo</a> <a href="#method">Method</a> <a href="#data">Data and code</a></div>
+<div class="actions"><a href="#example">What changed?</a> <a href="#workload">Review workload</a> <a href="#lookup">When to stop</a> <a href="#review">Try the test</a> <a href="#covers">Check the cover photo</a> <a href="#method">Method</a> <a href="#data">Data and code</a></div>
 <p class="by"><a href="https://a-samadi.com/about.html">Ahmadreza Samadi</a> · AI-assisted analysis and writing</p></div>
 <figure><figcaption class="kicker">Same number, same catalogue</figcaption><table data-markdown-table><caption>Arabic roof search · 900 listings</caption><thead><tr><th scope="col">Digits typed</th><th scope="col">First ID</th><th scope="col">Rank of 357</th></tr></thead><tbody><tr><th scope="row">357</th><td>357</td><td>1</td></tr>
 <tr><th scope="row">٣٥٧</th><td>358</td><td>762</td></tr></tbody></table>
@@ -254,6 +254,16 @@
 <p>Extract the ZIP and open Samadi-Search-Work.html. Choose Arabic requests. The calculator lets you change the list size or the number of checks.</p><p>How far down the list can your team look? <a href="https://a-samadi.com/studies/ai-repeat-purchase/#next">See why the better model changes when the team reviews 50 cases instead of 100 in a retail test.</a></p>
 <p>Would fewer checks reduce your bill? <a href="https://a-samadi.com/studies/ai-time-savings/">Compare two teams that each save 26 minutes a day.</a></p>
 <p>For a separate support example, compare the cost of restoring a photo with correcting a floor plan. <a href="https://a-samadi.com/studies/ai-retry-cost/">Which ten successful retries save money?</a></p>
+</section>
+<section class="narrow" id="lookup"><h2>How many AI search results are worth checking before opening the property file?</h2>
+<p>In Ahmadreza Samadi’s simulation of 900 Arabic property searches, checking up to three results took 73 minutes and 20 seconds less than checking up to ten. The longer list saved 173 file lookups but added 2,956 checks. The answer depends on how long each task takes.</p>
+<p>Take five seconds to compare a candidate ID and one minute to find the record in the original files. Stop at the first correct ID. If it never appears, open the file. A limit of zero means going straight to the files. Use an exact lookup first whenever a trusted ID resolves the record.</p>
+<table data-markdown-table><caption>Arabic queries with digits such as 357. Each row covers the same 900 fictional requests.</caption><thead><tr><th scope="col">Limit</th><th scope="col">IDs checked</th><th scope="col">Files opened</th></tr></thead><tbody><tr><th scope="row">0</th><td>0</td><td>900</td></tr><tr><th scope="row">3</th><td>2166</td><td>519</td></tr><tr><th scope="row">6</th><td>3598</td><td>412</td></tr><tr><th scope="row">10</th><td>5122</td><td>346</td></tr></tbody></table>
+<p>At three results, 2,166 checks and 519 file lookups cost 41,970 seconds. At ten, the same work takes 46,370 seconds. Going straight to the files takes 54,000 seconds.</p>
+<p>Now type ٣٥٧ instead of 357 and keep the catalogue unchanged. Ten results require 8,146 checks and 745 file lookups. At 85,430 seconds this is slower than opening every file. For Persian queries the lowest time among limits zero through ten moved from six results to zero when 357 became ۳۵۷.</p>
+<p>Time the difficult cases separately. If files left after three checks take 90 seconds to retrieve, stopping at three now takes 57,540 seconds in total. The direct route still takes 54,000 if it averages one minute per case. These times are assumptions chosen after inspecting the ranks. They exclude system latency and errors in human review.</p>
+<p><a href="https://a-samadi.com/studies/ai-property-id-search/Samadi-Property-Review-1.0.zip">Compare your own times and hourly rate offline (ZIP)</a> · <a href="https://a-samadi.com/studies/ai-property-id-search/review-lookup.csv">All 44 options (CSV)</a> · <a href="https://a-samadi.com/studies/ai-property-id-search/paired_ids.csv">Check the original ranks</a></p>
+<p><a href="https://a-samadi.com/writing/ai-human-review-real-estate.html">When should a person check a property claim?</a></p>
 </section>
 <section class="narrow" id="review"><h2>Can your reviewer find the right record?</h2>
 <p>Ask to see the list before the final ID check. Keep the catalogue and the words fixed. Change only how the query number is written. Record the target’s rank both times, including a missing result.</p>

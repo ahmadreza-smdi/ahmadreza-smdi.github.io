@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/ai-property-id-search/"
 language: "fa"
 title: "چرا تغییر ارقام رتبهٔ ملک را عوض می‌کند؟ | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/ai-property-id-search/#page", "dateModified": "2026-12-29T07:57:13+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/ai-property-id-search/#page", "dateModified": "2026-12-30T00:41:20+03:30"}]
 ---
 
 آزمون هوش مصنوعی در کسب‌وکار · جست‌وجوی ملک
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-property-id-search/#page"
 
 در یک آزمایش جست‌وجوی متنی میان ۹۰۰ آگهی فرضی، در درخواست فارسی برای عکس پشت‌بام فقط شکل ارقام را از 357 به ۳۵۷ تغییر دادم. آگهی درست از رتبهٔ اول به ۵۰۶ رسید. کمتر آگهی‌ای این‌قدر افت کرد.
 
-[چه چیزی تغییر کرد؟](https://a-samadi.com/fa/studies/ai-property-id-search/#example) [تعداد بررسی‌ها](https://a-samadi.com/fa/studies/ai-property-id-search/#workload) [آزمون را تکرار کنید](https://a-samadi.com/fa/studies/ai-property-id-search/#review) [بررسی عکس اول](https://a-samadi.com/fa/studies/ai-property-id-search/#covers) [روش](https://a-samadi.com/fa/studies/ai-property-id-search/#method) [داده و کد](https://a-samadi.com/fa/studies/ai-property-id-search/#data)
+[چه چیزی تغییر کرد؟](https://a-samadi.com/fa/studies/ai-property-id-search/#example) [تعداد بررسی‌ها](https://a-samadi.com/fa/studies/ai-property-id-search/#workload) [تا کجا جست‌وجو کنیم؟](https://a-samadi.com/fa/studies/ai-property-id-search/#lookup) [آزمون را تکرار کنید](https://a-samadi.com/fa/studies/ai-property-id-search/#review) [بررسی عکس اول](https://a-samadi.com/fa/studies/ai-property-id-search/#covers) [روش](https://a-samadi.com/fa/studies/ai-property-id-search/#method) [داده و کد](https://a-samadi.com/fa/studies/ai-property-id-search/#data)
 
 [احمدرضا صمدی](https://a-samadi.com/fa/about.html) · تحلیل و نگارش با کمک هوش مصنوعی
 
@@ -81,6 +81,31 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-property-id-search/#page"
 آیا با بررسی‌های کمتر، مبلغ فاکتور هم کم می‌شود؟ [دو تیم را مقایسه کنید که هر کدام روزی ۲۶ دقیقه وقت آزاد می‌کنند.](https://a-samadi.com/fa/studies/ai-time-savings/)
 
 در مثالی جداگانه از پشتیبانی، هزینهٔ بازگرداندن عکس را با اصلاح نقشه مقایسه کنید. [حل کدام ده مورد در تلاش دوم هزینه را کم می‌کند؟](https://a-samadi.com/fa/studies/ai-retry-cost/)
+
+## پیش از مراجعه به پروندهٔ ملک، چند نتیجهٔ جست‌وجو را بررسی کنیم؟
+
+در شبیه‌سازی احمدرضا صمدی با ۹۰۰ جست‌وجوی فارسی، بررسی حداکثر شش نتیجه در مجموع ۲۷ دقیقه و ۱۰ ثانیه کمتر از بررسی حداکثر ده نتیجه وقت گرفت. با ده نتیجه، ۸۷ بار کمتر به پرونده رجوع می‌کنیم، اما باید ۱٬۳۷۰ شناسهٔ بیشتر را بررسی کنیم.
+
+فرض کنیم تطبیق هر شناسه پنج ثانیه و یافتن سابقه در پرونده یک دقیقه طول بکشد. با دیدن شناسهٔ درست، بررسی را تمام می‌کنیم. اگر آن را ندیدیم، به پرونده رجوع می‌کنیم. حد صفر یعنی از ابتدا سراغ پرونده برویم. اگر با یک شناسهٔ معتبر می‌توان مستقیم به سابقه رسید، همان راه را اول امتحان کنید.
+
+پرسش فارسی با ارقامی مانند 357. هر ردیف همان ۹۰۰ درخواست فرضی را پوشش می‌دهد.
+
+| حد نتایج | بررسی شناسه | مراجعه به پرونده |
+| --- | --- | --- |
+| ۰ | ۰ | ۹۰۰ |
+| ۳ | ۲۱۸۹ | ۵۰۸ |
+| ۶ | ۳۵۶۶ | ۳۷۵ |
+| ۱۰ | ۴۹۳۶ | ۲۸۸ |
+
+با حد شش نتیجه، ۳٬۵۶۶ بررسی و ۳۷۵ مراجعه به پرونده در مجموع ۴۰٬۳۳۰ ثانیه زمان می‌برد. با ده نتیجه، زمان به ۴۱٬۹۶۰ ثانیه می‌رسد. مراجعهٔ مستقیم به همهٔ پرونده‌ها ۵۴٬۰۰۰ ثانیه طول می‌کشد.
+
+حالا در پرسش به‌جای 357 بنویسید ۳۵۷ و فهرست اصلی را ثابت نگه دارید. با حد ده نتیجه، ۸٬۳۳۷ بررسی و ۷۶۷ مراجعه به پرونده لازم است. جمع زمان به ۸۷٬۷۰۵ ثانیه می‌رسد. در مقایسهٔ حدهای صفر تا ده، کمترین زمان از شش نتیجه به صفر می‌رسد.
+
+زمان پرونده‌های دشوار را جدا بگیرید. اگر یافتن هر پروندهٔ باقی‌مانده پس از شش نتیجه ۱۰۰ ثانیه طول بکشد، کل زمان به ۵۵٬۳۳۰ ثانیه می‌رسد. اگر میانگین مراجعهٔ مستقیم یک دقیقه بماند، این بار مراجعهٔ مستقیم سریع‌تر است. این زمان‌ها پس از دیدن رتبه‌ها فرض شده‌اند. تأخیر سامانه و خطای بازبین در محاسبه نیامده‌اند.
+
+[مقایسهٔ آفلاین با زمان و دستمزد ساعتی خودتان (ZIP)](https://a-samadi.com/studies/ai-property-id-search/Samadi-Property-Review-1.0.zip) · [هر ۴۴ حالت (CSV)](https://a-samadi.com/studies/ai-property-id-search/review-lookup.csv) · [بررسی رتبه‌های اولیه](https://a-samadi.com/studies/ai-property-id-search/paired_ids.csv)
+
+[برآورد خودکار قیمت ملک چه تفاوتی با ارزیابی کارشناس دارد؟](https://a-samadi.com/fa/writing/avm-vs-appraisal.html)
 
 ## بازبین به آگهی درست دسترسی دارد؟
 
