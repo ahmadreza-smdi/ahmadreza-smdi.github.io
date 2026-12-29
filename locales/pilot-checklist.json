@@ -35,8 +35,8 @@
       "rule": "This checklist organizes questions. It cannot certify a supplier or predict savings.",
       "data": "Examples use fictional scenarios, DocuBench document scores and historical UCI Online Retail records. They come from separate tests.",
       "source": "Evidence",
-      "link": "Make a meeting agenda with the AI pilot checklist",
-      "bridge": "Which claims still need evidence?",
+      "link": "See four possible decisions at the same score",
+      "bridge": "Which missing grade should you request first? In a fictional bakery trial, two suppliers finish on five passes each. Only one failed the mandatory pickup test.",
       "items": [
         [
           "Did every case get a result?",
@@ -82,7 +82,8 @@
         ]
       ],
       "download": "Download the three editions (ZIP)",
-      "instructions": "To print only the questions that still need evidence, extract the ZIP and open Checklist-en.html. Mark your choices there and select Print agenda."
+      "instructions": "To print only the questions that still need evidence, extract the ZIP and open Checklist-en.html. Mark your choices there and select Print agenda.",
+      "checker": "Check missing grades offline (HTML)"
     },
     "fa": {
       "title": "چک‌لیست ارزیابی آزمایشی هوش مصنوعی",
@@ -104,8 +105,8 @@
       "rule": "این فهرست به پرسش‌ها نظم می‌دهد. صلاحیت فروشنده را تأیید نمی‌کند و میزان صرفه‌جویی را پیش‌بینی نمی‌کند.",
       "data": "مثال‌ها از سناریوهای فرضی، امتیاز اسناد در داکیوبنچ و داده‌های تاریخی خرده‌فروشی آنلاین دانشگاه کالیفرنیا در ارواین می‌آیند. هر آزمایش جداگانه است.",
       "source": "مدرک",
-      "link": "با چک‌لیست آزمایش هوش مصنوعی دستور جلسه بسازید",
-      "bridge": "برای کدام ادعاها هنوز مدرک لازم دارید؟",
+      "link": "چهار نتیجهٔ ممکن با امتیاز یکسان را ببینید",
+      "bridge": "اول کدام نتیجهٔ غایب را بخواهید؟ در آزمون فرضی نانوایی هر دو فروشنده پنج قبولی دارند، ولی فقط یکی در آزمون الزامی تحویل رد شده است.",
       "items": [
         [
           "آیا هر مورد نتیجه دارد؟",
@@ -151,7 +152,8 @@
         ]
       ],
       "download": "دریافت هر سه نسخه (ZIP)",
-      "instructions": "برای چاپ پرسش‌هایی که هنوز مدرک لازم دارند، فایل فشرده را استخراج کنید. فایل Checklist-fa.html را باز کنید، گزینه‌ها را انتخاب کنید و دستور جلسه را چاپ کنید."
+      "instructions": "برای چاپ پرسش‌هایی که هنوز مدرک لازم دارند، فایل فشرده را استخراج کنید. فایل Checklist-fa.html را باز کنید، گزینه‌ها را انتخاب کنید و دستور جلسه را چاپ کنید.",
+      "checker": "بررسی آفلاین نتایج غایب (HTML)"
     },
     "ar": {
       "title": "قائمة تحقق لتجربة الذكاء الاصطناعي قبل الشراء",
@@ -173,8 +175,8 @@
       "rule": "تنظّم هذه القائمة الأسئلة. لا تمنح المورّد اعتمادا ولا تتنبأ بالوفر.",
       "data": "تستند الأمثلة إلى سيناريوهات افتراضية ودرجات مستندات من دوكيوبنش وسجلات تاريخية لتجارة التجزئة عبر الإنترنت من جامعة كاليفورنيا في إرفاين. لكل اختبار بياناته الخاصة.",
       "source": "الدليل",
-      "link": "أعدّ جدول الاجتماع بقائمة تحقق تجربة الذكاء الاصطناعي",
-      "bridge": "أي ادعاءات ما زالت بحاجة إلى دليل؟",
+      "link": "قارن أربعة قرارات ممكنة عند تساوي الدرجات",
+      "bridge": "أي نتيجة غائبة تطلب أولا؟ في تجربة مخبز افتراضية حقق كل مورّد خمسة نجاحات. أخفق واحد فقط في اختبار الاستلام الإلزامي.",
       "items": [
         [
           "هل لكل حالة نتيجة؟",
@@ -220,7 +222,9 @@
         ]
       ],
       "download": "نزّل النسخ الثلاث (ZIP)",
-      "instructions": "لطباعة الأسئلة التي تنتظر دليلا فقط، فك ضغط الملف وافتح Checklist-ar.html وحدد اختياراتك ثم اختر طباعة جدول الاجتماع."
+      "instructions": "لطباعة الأسئلة التي تنتظر دليلا فقط، فك ضغط الملف وافتح Checklist-ar.html وحدد اختياراتك ثم اختر طباعة جدول الاجتماع.",
+      "checker": "افحص النتائج الغائبة دون اتصال (HTML)"
     }
-  }
+  },
+  "modified": "2026-12-29T10:03:59+03:30"
 }

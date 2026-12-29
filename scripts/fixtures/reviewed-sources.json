@@ -6226,7 +6226,7 @@
     ]
   },
   "ar/studies/ai-vendor-scorecard/index.html": {
-    "prose_sha256": "14e2564426689c6708e4c2d1e2583b629dcc79943a88f53aa358b1cfb7243198",
+    "prose_sha256": "64f4ed0d4d7ffa6c9bbbb28232607e84f2fe09c950aa29e590316f86e2a132d6",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/ar/studies/ai-transport-storage-eu/#compare-files",
@@ -6235,6 +6235,9 @@
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/ar.md",
       "https://a-samadi.com/studies/ai-vendor-scorecard/Samadi-Vendor-Template-1.0.zip",
       "https://a-samadi.com/studies/ai-vendor-scorecard/case-coverage.csv",
+      "https://a-samadi.com/studies/ai-vendor-scorecard/pilot-outcomes.csv",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/pilot-evidence-v1.0.0/Samadi-Pilot-Evidence.html",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/pilot-evidence-v1.0.0/pilot/README.ar.md",
       "https://a-samadi.com/studies/ai-vendor-scorecard/two-checks.csv",
       "https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip",
       "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#review-order",
@@ -6284,6 +6287,19 @@
         "sources": [
           "https://a-samadi.com/studies/ai-vendor-scorecard/Samadi-Vendor-Template-1.0.zip",
           "https://a-samadi.com/studies/ai-vendor-scorecard/case-coverage.csv"
+        ]
+      },
+      {
+        "sha256": "cc74acacdbbfa604c5150576bd1c91b1a473e35f6377745ac1d78a24308c0b29",
+        "sources": [
+          "https://a-samadi.com/studies/ai-vendor-scorecard/pilot-outcomes.csv",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/pilot-evidence-v1.0.0/Samadi-Pilot-Evidence.html"
+        ]
+      },
+      {
+        "sha256": "89273b1a1b701245786f88ba5e84413702240f1716a355d9b762e91693e44c7f",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/pilot-evidence-v1.0.0/pilot/README.ar.md"
         ]
       },
       {
@@ -6341,7 +6357,7 @@
     ]
   },
   "fa/studies/ai-vendor-scorecard/index.html": {
-    "prose_sha256": "2507b2cc3be417cb5de4a37e521404ff5c96439900b5c5a905f20fdc204b1f27",
+    "prose_sha256": "13c978b59261c7012023a4c75878960d873e1f7ec0b73e01c1f36b06ec796b49",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/fa/studies/ai-transport-storage-eu/#compare-files",
@@ -6350,6 +6366,9 @@
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/fa.md",
       "https://a-samadi.com/studies/ai-vendor-scorecard/Samadi-Vendor-Template-1.0.zip",
       "https://a-samadi.com/studies/ai-vendor-scorecard/case-coverage.csv",
+      "https://a-samadi.com/studies/ai-vendor-scorecard/pilot-outcomes.csv",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/pilot-evidence-v1.0.0/Samadi-Pilot-Evidence.html",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/pilot-evidence-v1.0.0/pilot/README.fa.md",
       "https://a-samadi.com/studies/ai-vendor-scorecard/two-checks.csv",
       "https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip",
       "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#review-order",
@@ -6399,6 +6418,19 @@
         "sources": [
           "https://a-samadi.com/studies/ai-vendor-scorecard/Samadi-Vendor-Template-1.0.zip",
           "https://a-samadi.com/studies/ai-vendor-scorecard/case-coverage.csv"
+        ]
+      },
+      {
+        "sha256": "d65d4912a1283af2c670f07dc1411d3c44b7e8e31d2e7e84fcdaaaa6d41519cd",
+        "sources": [
+          "https://a-samadi.com/studies/ai-vendor-scorecard/pilot-outcomes.csv",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/pilot-evidence-v1.0.0/Samadi-Pilot-Evidence.html"
+        ]
+      },
+      {
+        "sha256": "db58e96a438eb5c37f02321551abe2068c06fc0559cb97bad1d4e112f4d8e50f",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/pilot-evidence-v1.0.0/pilot/README.fa.md"
         ]
       },
       {
@@ -6456,7 +6488,7 @@
     ]
   },
   "studies/ai-vendor-scorecard/index.html": {
-    "prose_sha256": "534fc4b356f36dc750afab7e75600cec96888da0f020bb08f3ae88b0ab843567",
+    "prose_sha256": "6c36206d5feb096ecd9b1ac94f800fc753b8cabb901731bac7c86601f5bda64e",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/studies/ai-transport-storage-eu/#compare-files",
@@ -6465,6 +6497,9 @@
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/README.md",
       "https://a-samadi.com/studies/ai-vendor-scorecard/Samadi-Vendor-Template-1.0.zip",
       "https://a-samadi.com/studies/ai-vendor-scorecard/case-coverage.csv",
+      "https://a-samadi.com/studies/ai-vendor-scorecard/pilot-outcomes.csv",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/pilot-evidence-v1.0.0/Samadi-Pilot-Evidence.html",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/pilot-evidence-v1.0.0/pilot/README.md",
       "https://a-samadi.com/studies/ai-vendor-scorecard/two-checks.csv",
       "https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip",
       "https://a-samadi.com/studies/ai-multilingual-search-evaluation/#review-order",
@@ -6514,6 +6549,19 @@
         "sources": [
           "https://a-samadi.com/studies/ai-vendor-scorecard/Samadi-Vendor-Template-1.0.zip",
           "https://a-samadi.com/studies/ai-vendor-scorecard/case-coverage.csv"
+        ]
+      },
+      {
+        "sha256": "5b95517d4cd5a62e80f422bd4acc198580521dab48ccf7fd0933e40096a09f62",
+        "sources": [
+          "https://a-samadi.com/studies/ai-vendor-scorecard/pilot-outcomes.csv",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/pilot-evidence-v1.0.0/Samadi-Pilot-Evidence.html"
+        ]
+      },
+      {
+        "sha256": "13e2e45dbd86bef3d0a7d953f63908028306e54fb6c632377dbde9a2aeadcc6d",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/pilot-evidence-v1.0.0/pilot/README.md"
         ]
       },
       {
@@ -8181,11 +8229,13 @@
     "prose_sha256": "19c2e0a05fdba85c86a98aac703a0d173f1407d9216ac0ebe44525a98ed5a95f"
   },
   "tools/ai-pilot-checklist/index.html": {
-    "prose_sha256": "7e50458732c09ba40b89f38ce15dcadaeb537c01789c7bfa6e19e597b558d8c1",
+    "prose_sha256": "d925d41808cd21696d6c23ec1d410d77c2fe49d904cbe3f829e9dbe4ac8abdea",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip",
       "https://a-samadi.com/studies/ai-vendor-scorecard/#template",
+      "https://a-samadi.com/studies/ai-vendor-scorecard/#missing-results",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/pilot-evidence-v1.0.0/Samadi-Pilot-Evidence.html",
       "https://a-samadi.com/studies/ai-document-accuracy/#decision",
       "https://a-samadi.com/studies/ai-multilingual-search-evaluation/#question",
       "https://a-samadi.com/studies/ai-cost-per-resolution/#decision",
@@ -8210,6 +8260,13 @@
         "sha256": "d61a2235f4a49ccfd606f796b3e0e183ed3846e0ae0527a910ee3e71607ad126",
         "sources": [
           "https://a-samadi.com/studies/ai-vendor-scorecard/#template"
+        ]
+      },
+      {
+        "sha256": "d62bd1f01cf440ba0cc9fc8ee87146b4f19a3a68044dd7421afbaf8460ddd469",
+        "sources": [
+          "https://a-samadi.com/studies/ai-vendor-scorecard/#missing-results",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/pilot-evidence-v1.0.0/Samadi-Pilot-Evidence.html"
         ]
       },
       {
@@ -8251,11 +8308,13 @@
     ]
   },
   "fa/tools/ai-pilot-checklist/index.html": {
-    "prose_sha256": "15543cb558724f856053470453e06b6000aabbf0b911807003cdadb1f861797b",
+    "prose_sha256": "de8a53fffa00ba4a98286e300d095a8ee5921cf997fa07459a8868c69f96a363",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip",
       "https://a-samadi.com/fa/studies/ai-vendor-scorecard/#template",
+      "https://a-samadi.com/fa/studies/ai-vendor-scorecard/#missing-results",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/pilot-evidence-v1.0.0/Samadi-Pilot-Evidence.html",
       "https://a-samadi.com/fa/studies/ai-document-accuracy/#decision",
       "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#question",
       "https://a-samadi.com/fa/studies/ai-cost-per-resolution/#decision",
@@ -8280,6 +8339,13 @@
         "sha256": "af42836d01e6c2ac4578b88fdaf3df19deaaee3215406383ea0dc8a69111e4d3",
         "sources": [
           "https://a-samadi.com/fa/studies/ai-vendor-scorecard/#template"
+        ]
+      },
+      {
+        "sha256": "41ae59022d019c53b1f060c8373c30ad6d63e72d06d0d9c93d7457c23df08683",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-vendor-scorecard/#missing-results",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/pilot-evidence-v1.0.0/Samadi-Pilot-Evidence.html"
         ]
       },
       {
@@ -8321,11 +8387,13 @@
     ]
   },
   "ar/tools/ai-pilot-checklist/index.html": {
-    "prose_sha256": "5b471f73d9260a2304c322ce9c4ab1dc74d4834ee857b5df44f88a861520dd5a",
+    "prose_sha256": "9aa9555f2e21015792bd69b0018c12461d8a8936260a118de708b00c3e2cf16e",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip",
       "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#template",
+      "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#missing-results",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/pilot-evidence-v1.0.0/Samadi-Pilot-Evidence.html",
       "https://a-samadi.com/ar/studies/ai-document-accuracy/#decision",
       "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#question",
       "https://a-samadi.com/ar/studies/ai-cost-per-resolution/#decision",
@@ -8350,6 +8418,13 @@
         "sha256": "b067a976127dee69a2e8c74027e1e31243302d24ff0e33836da8e0a0eefe4d7e",
         "sources": [
           "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#template"
+        ]
+      },
+      {
+        "sha256": "fa0cdfd33b752aa9fdc723ee6e3fcd2387a5635ac1b57f5bf9efe2f59cc1e360",
+        "sources": [
+          "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#missing-results",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/pilot-evidence-v1.0.0/Samadi-Pilot-Evidence.html"
         ]
       },
       {

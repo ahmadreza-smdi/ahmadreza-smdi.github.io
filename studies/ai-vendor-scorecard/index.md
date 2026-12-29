@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-vendor-scorecard/"
 language: "en"
 title: "AI vendor scorecard for tied results | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-29T09:31:54+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-29T10:03:59+03:30"}]
 ---
 
 AI vendor scorecard · Fictional trial
@@ -94,6 +94,35 @@ Write down the case IDs and mandatory passes before the trial. Grade both suppli
 [Download the editable template and examples (ZIP)](https://a-samadi.com/studies/ai-vendor-scorecard/Samadi-Vendor-Template-1.0.zip) · [All 36 combinations (CSV)](https://a-samadi.com/studies/ai-vendor-scorecard/case-coverage.csv)
 
 Extract the ZIP and open Compare.html. Choose “Enter my own IDs” to use anonymous codes. Save the list of missing grades and required failures before closing.
+
+## Can two AI vendors both score 5/6 and still have a winner?
+
+Yes. In Ahmadreza Samadi’s fictional bakery trial, both suppliers passed five orders and failed one. The buyer required every supplier to pass the after-hours pickup test. A failed that test. B failed an ordinary gift note request. Only B qualified.
+
+The buyer marked two of the six orders as mandatory before testing. A mandatory failure rules a supplier out. If both qualify, compare their pass counts. Equal counts then mean a tie.
+
+Both missing grades turn out to be failures
+
+| Who failed a mandatory order? | Result | Pairs |
+| --- | --- | --- |
+| Neither | Tie | 16 |
+| Only B | A wins | 8 |
+| Only A | B wins | 8 |
+| Both | Neither qualifies | 4 |
+
+The table counts 36 ordered pairs of omissions. Each supplier could omit any of six orders, including the same one. The 16 ties come from four ordinary choices for A times four for B. These counts do not estimate the chances of any outcome.
+
+## Which missing grade should I ask for first?
+
+Ask for A’s answer about pickup first. If A failed that mandatory order, B qualifies even if the missing gift note grade is a failure. If A passed, you still need B’s answer to tell a win from a tie.
+
+In 16 of the 36 pairs, exactly one missing grade covers a mandatory order. Only a failure on that order settles the comparison by itself. In the other 20 pairs, either first answer leaves more than one possibility. Collect both grades for the final record.
+
+Check all four ways the two missing grades could turn out for each pair. The CSV lists 144 completions. A 1 in either of the last two columns means that supplier’s grade alone would settle the result. No supplier took part.
+
+[All 144 completions (CSV)](https://a-samadi.com/studies/ai-vendor-scorecard/pilot-outcomes.csv) · [Check missing grades offline (HTML)](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/pilot-evidence-v1.0.0/Samadi-Pilot-Evidence.html)
+
+To try the bakery example, open the checker and replace the shipping example with the plan and two reports from the editable template above. [Decision rule and source code on GitHub](https://github.com/ahmadreza-smdi/ai-decision-check/blob/pilot-evidence-v1.0.0/pilot/README.md)
 
 ## How do I compare two AI vendors on my own data?
 

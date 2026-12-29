@@ -23,7 +23,7 @@
       "author": {
         "@id": "https://a-samadi.com/#person"
       },
-      "dateModified": "2026-12-29T09:31:54+03:30",
+      "dateModified": "2026-12-29T10:03:59+03:30",
       "isAccessibleForFree": true,
       "breadcrumb": {
         "@id": "https://a-samadi.com/studies/ai-vendor-scorecard/#breadcrumbs"
@@ -80,6 +80,12 @@
           "name": "Download the editable template and examples (ZIP)",
           "contentUrl": "https://a-samadi.com/studies/ai-vendor-scorecard/Samadi-Vendor-Template-1.0.zip",
           "encodingFormat": "application/zip"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "All 144 completions (CSV)",
+          "contentUrl": "https://a-samadi.com/studies/ai-vendor-scorecard/pilot-outcomes.csv",
+          "encodingFormat": "text/csv"
         }
       ],
       "version": "1.0",
@@ -221,6 +227,19 @@
 <p>Write down the case IDs and mandatory passes before the trial. Grade both suppliers against the same rules. Paste the three lists into the offline template. If both omit the same case, only the original list reveals the gap.</p>
 <p><a href="https://a-samadi.com/studies/ai-vendor-scorecard/Samadi-Vendor-Template-1.0.zip">Download the editable template and examples (ZIP)</a> · <a href="https://a-samadi.com/studies/ai-vendor-scorecard/case-coverage.csv">All 36 combinations (CSV)</a></p>
 <p>Extract the ZIP and open Compare.html. Choose “Enter my own IDs” to use anonymous codes. Save the list of missing grades and required failures before closing.</p></div>
+<section class="block" id="missing-results"><div><h2>Can two AI vendors both score 5/6 and still have a winner?</h2>
+<p>Yes. In Ahmadreza Samadi’s fictional bakery trial, both suppliers passed five orders and failed one. The buyer required every supplier to pass the after-hours pickup test. A failed that test. B failed an ordinary gift note request. Only B qualified.</p>
+<p>The buyer marked two of the six orders as mandatory before testing. A mandatory failure rules a supplier out. If both qualify, compare their pass counts. Equal counts then mean a tie.</p></div>
+<figure><table data-markdown-table><caption>Both missing grades turn out to be failures</caption><thead><tr><th scope="col">Who failed a mandatory order?</th><th scope="col">Result</th><th scope="col">Pairs</th></tr></thead><tbody><tr><th scope="row">Neither</th><td>Tie</td><td>16</td></tr>
+<tr><th scope="row">Only B</th><td>A wins</td><td>8</td></tr>
+<tr><th scope="row">Only A</th><td>B wins</td><td>8</td></tr>
+<tr><th scope="row">Both</th><td>Neither qualifies</td><td>4</td></tr></tbody></table><p>The table counts 36 ordered pairs of omissions. Each supplier could omit any of six orders, including the same one. The 16 ties come from four ordinary choices for A times four for B. These counts do not estimate the chances of any outcome.</p></figure></section>
+<section class="narrow" id="ask-first"><h2>Which missing grade should I ask for first?</h2>
+<p>Ask for A’s answer about pickup first. If A failed that mandatory order, B qualifies even if the missing gift note grade is a failure. If A passed, you still need B’s answer to tell a win from a tie.</p>
+<p>In 16 of the 36 pairs, exactly one missing grade covers a mandatory order. Only a failure on that order settles the comparison by itself. In the other 20 pairs, either first answer leaves more than one possibility. Collect both grades for the final record.</p>
+<p>Check all four ways the two missing grades could turn out for each pair. The CSV lists 144 completions. A 1 in either of the last two columns means that supplier’s grade alone would settle the result. No supplier took part.</p>
+<p><a href="https://a-samadi.com/studies/ai-vendor-scorecard/pilot-outcomes.csv">All 144 completions (CSV)</a> · <a href="https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/pilot-evidence-v1.0.0/Samadi-Pilot-Evidence.html">Check missing grades offline (HTML)</a></p>
+<p>To try the bakery example, open the checker and replace the shipping example with the plan and two reports from the editable template above. <a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/pilot-evidence-v1.0.0/pilot/README.md">Decision rule and source code on GitHub</a></p></section>
 <section class="narrow" id="score-changes"><h2>How do I compare two AI vendors on my own data?</h2>
 <p>Give both suppliers the same cases. Set a pass rule before you start. Record one pass or fail per case ID for each supplier. Count a loss when A passes and B fails, and a gain when B passes and A fails.</p>
 <table data-markdown-table><caption>Two suppliers each pass 9 of the same 12 cases</caption><thead><tr><th scope="col">Case</th><th scope="col">Lost</th><th scope="col">Gained</th><th scope="col">Changed</th></tr></thead><tbody><tr><th scope="row">Fewest losses</th><td>0</td><td>0</td><td>0</td></tr>

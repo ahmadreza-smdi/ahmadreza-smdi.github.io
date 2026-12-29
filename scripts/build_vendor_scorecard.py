@@ -10,6 +10,7 @@ from study_citations import with_citation, without_citation
 import re
 from build_sector_briefs import table
 from score_changes import section
+import pilot_outcomes as pilot
 
 ROOT = Path(__file__).resolve().parents[1]
 HOST = 'https://a-samadi.com/'
@@ -124,6 +125,16 @@ def render(root, meta, lang, first, fractions):
                                             ('rebuild', 'review-method.zip', 'application/zip'),
                                             ('csvCases', 'case-coverage.csv', 'text/csv'),
                                             ('getCases', 'Samadi-Vendor-Template-1.0.zip', 'application/zip')]]
+    o = d['outcomes']
+    _, split, single = pilot.outcome_table(root)
+    pairs = sum(split.values())
+    values = dict(pairs=number(pairs), ties=number(split['tie']), single=number(single),
+                  rest=number(pairs - single), all=number(4 * pairs))
+    show = lambda key: escape(o[key].format(**values), quote=False)
+    result_table = table(o['caption'], o['columns'], [
+        (*row, number(split[key])) for row, key in zip(o['rows'], ('tie', 'A', 'B', 'neither'), strict=True)])
+    downloads.append(dict({'@type': 'DataDownload'}, name=o['csv'].format(**values),
+                          contentUrl=HOST + ROUTE + pilot.FILE, encodingFormat='text/csv'))
     dataset.update(name=d['title'], description=d['scope'], isBasedOn=[source],
                    distribution=downloads)
     pre = pre.replace(graphs[0], json.dumps(graph, indent=2, ensure_ascii=False)).replace(ORIGINAL, ROUTE)
@@ -198,6 +209,16 @@ def render(root, meta, lang, first, fractions):
 <p>{e('stepCases')}</p>
 <p>{link(HOST+ROUTE+'Samadi-Vendor-Template-1.0.zip','getCases')} · {link(HOST+ROUTE+'case-coverage.csv','csvCases')}</p>
 <p>{e('useCases')}</p></div>
+<section class="block" id="missing-results"><div><h2>{show('title')}</h2>
+<p>{show('answer')}</p>
+<p>{show('rule')}</p></div>
+<figure>{result_table}<p>{show('count')}</p></figure></section>
+<section class="narrow" id="ask-first"><h2>{show('next')}</h2>
+<p>{show('ask')}</p>
+<p>{show('general')}</p>
+<p>{show('show')}</p>
+<p><a href="{HOST+ROUTE+pilot.FILE}">{show('csv')}</a> · <a href="{pilot.CHECKER}">{show('checker')}</a></p>
+<p>{show('hint')} <a href="{pilot.GUIDE+pilot.NAMES[lang]}">{show('guide')}</a></p></section>
 {section(root, ROUTE, lang)}
 <div class="narrow"><p>{e('bridgeOrder')} {link(here+'studies/ai-multilingual-search-evaluation/#review-order','linkOrder')}</p></div>
 <section class="narrow" id="method"><h2>{e('method')}</h2>
@@ -227,6 +248,7 @@ def outputs(root):
         page, name, reference = render(root, meta, lang, first, fractions)
         out[prefix + ROUTE + 'index.html'] = page
         out[prefix + ROUTE + name] = reference
+    out[ROUTE + pilot.FILE] = pilot.outcome_table(root)[0]
     return out
 
 

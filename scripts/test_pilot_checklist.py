@@ -1,5 +1,9 @@
 """Check the evidence links and printable download without browser or network access."""
+import csv
 import io
+from itertools import product
+from collections import Counter
+import pilot_outcomes as cases
 import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -29,10 +33,36 @@ class PilotChecklistTest(unittest.TestCase):
                 for page in [web, desk]:
                     self.assertEqual([e.get('lang') for e in page.tags('html')], [lang])
                     self.assertEqual([a.get('href') for a in page.tags('a')
-                                      if '/studies/ai-' in a.get('href')], targets)
+                                      if '/studies/ai-' in a.get('href')],
+                                     targets[:1] + [SITE + prefix + cases.ROUTE + '#missing-results'] +
+                                     targets[1:] if page is web else targets)
+                    self.assertEqual(sum(a.get('href') == cases.CHECKER for a in page.tags('a')),
+                                     int(page is web))
                 samples = lambda doc: [p.text() for p in doc.tags('p') if p.get('class') == 'sample']
                 self.assertEqual(len(samples(web)), 7)
                 self.assertEqual(samples(web), samples(desk))
+
+    def test_two_missing_grades(self):
+        raw, breakdown, resolved = cases.outcome_table(pilot.ROOT)
+        entries = list(csv.DictReader(io.StringIO(raw)))
+        self.assertEqual(len(entries), 144)
+        ids = ['B01', 'B02', 'N01', 'N02', 'D01', 'D02']
+        grades = ['pass', 'fail']
+        expected = list(product(ids, ids, grades, grades))
+        mandatory = {'B02', 'D02'}
+        self.assertEqual([(r['missing_a'], r['missing_b'], r['grade_a'], r['grade_b'])
+                          for r in entries], expected)
+        for r in entries:
+            eligible = [s for s in 'ab' if r['missing_' + s] not in mandatory or r['grade_' + s] == 'pass']
+            winners = [s for s in eligible if r['grade_' + s] == 'pass'] or eligible
+            result = ('tie' if len(winners) == 2 else winners[0].upper() if winners else 'neither')
+            self.assertEqual(r['outcome'], result)
+            for s, other in [('a', 'b'), ('b', 'a')]:
+                self.assertEqual(int(r['settled_by_' + s + '_alone']),
+                                 int(s not in eligible and r['missing_' + other] not in mandatory))
+        self.assertEqual(Counter(r['outcome'] for r in entries
+                                 if r['grade_a'] == r['grade_b'] == 'fail'), breakdown)
+        self.assertEqual((breakdown, resolved), ({'A': 8, 'B': 8, 'tie': 16, 'neither': 4}, 16))
 
     def test_mismatched_table_stops_output(self):
         cfg = json.loads((pilot.ROOT / 'locales/pilot-checklist.json').read_text(encoding='utf-8'))

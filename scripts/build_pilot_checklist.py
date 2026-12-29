@@ -12,6 +12,7 @@ from zipfile import ZipFile, ZipInfo
 import re
 
 from seo_document import Document, SITE
+import pilot_outcomes as pilot
 
 ROOT = Path(__file__).resolve().parents[1]
 ROUTE = 'tools/ai-pilot-checklist/'
@@ -127,7 +128,8 @@ def render(root, config, lang, values):
     old = crumb['itemListElement'][-1]['name']
     crumb['itemListElement'][-1]['name'] = d['short']
     tool.update(name=d['title'], description=d['description'], dateCreated=config['created'],
-                citation=references, downloadUrl=SITE + ROUTE + PACKAGE, softwareVersion='1.0')
+                dateModified=config['modified'], citation=references,
+                downloadUrl=SITE + ROUTE + PACKAGE, softwareVersion='1.0')
     extra = extra.replace(escape(old), e('short'))
     extra = re.sub(r'(<a class="skip" href="#main">)[^<]+', lambda m: m[1]+e('skip'), extra)
     tail = re.sub(r'(<a href="#main">)[^<]+', lambda m: m[1]+e('back'), tail)
@@ -181,6 +183,11 @@ def online(page, lang, config):
     start = start.replace(' ' + escape(d['privacy']), '')
     items = body.split('<div class="questions">')[1]
     items = re.sub(r'<div class="choice" hidden>.*?</div>\n', '', items, flags=re.S)
+    require(items.lstrip().startswith('<section class="question" id="orders"'), 'Review question order')
+    result = SITE + LANG[lang] + pilot.ROUTE + '#missing-results'
+    more = (f'<p>{escape(d["bridge"])} <a href="{result}">{escape(d["link"])}</a> · '
+            f'<a href="{pilot.CHECKER}">{escape(d["checker"])}</a></p>\n')
+    items = items.replace('</section>', more + '</section>', 1)
     menu = ''.join(f'<li><a href="#{key}">{escape(d["items"][n][0])}</a></li>'
                    for n, (key, _, _, _) in enumerate(CHECKS))
     require('screen.js' not in start and '<select' not in items, 'Review static checklist')

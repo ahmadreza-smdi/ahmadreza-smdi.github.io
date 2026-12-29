@@ -84,6 +84,7 @@ SOURCE_NOTES = {
         'Review seven claims before buying an AI system. For each one, choose whether you need evidence, have checked it or can leave it out of this pilot.',
         'Examples use fictional scenarios, DocuBench document scores and historical UCI Online Retail records. They come from separate tests.',
         'This checklist organizes questions. It cannot certify a supplier or predict savings.',
+        'Which missing grade should you request first? In a fictional bakery trial, two suppliers finish on five passes each. Only one failed the mandatory pickup test.',
     ),
     'studies/ai-document-accuracy/': (
         'I counted scores for the same 72 documents under ten configurations in DocuBench v0.2.0. DocuPipe high averaged 97.02%. At a 95% cutoff, 62 of 72 passed. The example requires 69.',
@@ -136,6 +137,9 @@ SOURCE_NOTES = {
         'There are six choices for the first omission and six for the second. These are counts of possible combinations. No supplier took part.',
         'These are counts of possible pairs. If you draw uniformly within a row, the fraction gives the chance of including the wrong file. A reviewer can still miss the error after opening it.',
         'No supplier took this test. These constructed examples cannot tell you how often two real systems share an error or which one to buy.',
+        'Yes. In Ahmadreza Samadi’s fictional bakery trial, both suppliers passed five orders and failed one. The buyer required every supplier to pass the after-hours pickup test. A failed that test. B failed an ordinary gift note request. Only B qualified.',
+        'In 16 of the 36 pairs, exactly one missing grade covers a mandatory order. Only a failure on that order settles the comparison by itself. In the other 20 pairs, either first answer leaves more than one possibility. Collect both grades for the final record.',
+        'The table counts 36 ordered pairs of omissions. Each supplier could omit any of six orders, including the same one. The 16 ties come from four ordinary choices for A times four for B. These counts do not estimate the chances of any outcome.',
     ),
     'tools/ai-support-retest/': (
         'In one split of a GPT-4.1 simulation, 30 tasks passed twice. Eight of those failed at least one of the two remaining checks.',
@@ -244,7 +248,7 @@ STUDY_FILES = {
         'review-order.csv', 'Samadi-Review-Order-1.0.zip', 'export-depth.csv', 'Samadi-Export-Depth-1.0.zip',
         'repair-checks.csv'),
     'studies/ai-vendor-scorecard/': ('two-checks.csv', 'review-method.zip', 'samadi-ai-vendor-scorecard-en.ris', '/assets/resources/Samadi-Score-Changes-1.0.zip',
-        'case-coverage.csv', 'Samadi-Vendor-Template-1.0.zip'),
+        'case-coverage.csv', 'Samadi-Vendor-Template-1.0.zip', 'pilot-outcomes.csv'),
     'writing/property-data-enrichment.html': ('/assets/resources/samadi-photo-returns-v1.csv', '/assets/resources/Samadi-Photo-Returns-1.0.zip'),
     'studies/ai-document-conflicts/': ('breakdown.csv', 'rebuild.zip'),
     'studies/business-ai-adoption/': ('report.pdf', 'reproduce.zip', 'samadi-business-ai-adoption-en.ris'),

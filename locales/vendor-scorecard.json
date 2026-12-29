@@ -92,7 +92,45 @@
       "csvCases": "All 36 combinations (CSV)",
       "useCases": "Extract the ZIP and open Compare.html. Choose “Enter my own IDs” to use anonymous codes. Save the list of missing grades and required failures before closing.",
       "pilot_bridge": "Which claims still need evidence?",
-      "pilot_link": "Make a meeting agenda with the AI pilot checklist"
+      "pilot_link": "Make a meeting agenda with the AI pilot checklist",
+      "outcomes": {
+        "title": "Can two AI vendors both score 5/6 and still have a winner?",
+        "answer": "Yes. In Ahmadreza Samadi’s fictional bakery trial, both suppliers passed five orders and failed one. The buyer required every supplier to pass the after-hours pickup test. A failed that test. B failed an ordinary gift note request. Only B qualified.",
+        "rule": "The buyer marked two of the six orders as mandatory before testing. A mandatory failure rules a supplier out. If both qualify, compare their pass counts. Equal counts then mean a tie.",
+        "caption": "Both missing grades turn out to be failures",
+        "columns": [
+          "Who failed a mandatory order?",
+          "Result",
+          "Pairs"
+        ],
+        "rows": [
+          [
+            "Neither",
+            "Tie"
+          ],
+          [
+            "Only B",
+            "A wins"
+          ],
+          [
+            "Only A",
+            "B wins"
+          ],
+          [
+            "Both",
+            "Neither qualifies"
+          ]
+        ],
+        "count": "The table counts {pairs} ordered pairs of omissions. Each supplier could omit any of six orders, including the same one. The {ties} ties come from four ordinary choices for A times four for B. These counts do not estimate the chances of any outcome.",
+        "next": "Which missing grade should I ask for first?",
+        "ask": "Ask for A’s answer about pickup first. If A failed that mandatory order, B qualifies even if the missing gift note grade is a failure. If A passed, you still need B’s answer to tell a win from a tie.",
+        "general": "In {single} of the {pairs} pairs, exactly one missing grade covers a mandatory order. Only a failure on that order settles the comparison by itself. In the other {rest} pairs, either first answer leaves more than one possibility. Collect both grades for the final record.",
+        "show": "Check all four ways the two missing grades could turn out for each pair. The CSV lists {all} completions. A 1 in either of the last two columns means that supplier’s grade alone would settle the result. No supplier took part.",
+        "csv": "All {all} completions (CSV)",
+        "checker": "Check missing grades offline (HTML)",
+        "guide": "Decision rule and source code on GitHub",
+        "hint": "To try the bakery example, open the checker and replace the shipping example with the plan and two reports from the editable template above."
+      }
     },
     "fa": {
       "title": "مقایسه دو فروشنده هوش مصنوعی با امتیاز برابر",
@@ -174,7 +212,45 @@
       "csvCases": "هر ۳۶ حالت (CSV)",
       "useCases": "فایل را از حالت فشرده خارج کنید و Compare.html را باز کنید. «ورود شناسه‌های خودم» را انتخاب کنید و فقط کدهای ناشناس بدهید. پیش از بستن، فهرست موارد ارزیابی‌نشده و موارد رد الزامی را ذخیره کنید.",
       "pilot_bridge": "برای کدام ادعاها هنوز مدرک لازم دارید؟",
-      "pilot_link": "با چک‌لیست آزمایش هوش مصنوعی دستور جلسه بسازید"
+      "pilot_link": "با چک‌لیست آزمایش هوش مصنوعی دستور جلسه بسازید",
+      "outcomes": {
+        "title": "آیا با پنج قبولی از شش سفارش برای هر دو فروشنده، باز هم یکی برنده می‌شود؟",
+        "answer": "بله. در آزمایش فرضی نانوایی احمدرضا صمدی، هر دو فروشنده پنج سفارش را درست و یکی را اشتباه پاسخ دادند. خریدار قبولی در آزمون تحویل پس از ساعت تعطیلی را الزامی کرده بود. فروشندهٔ اول در این آزمون رد شد و فروشندهٔ دوم در یک درخواست عادی برای تغییر متن کارت هدیه. فقط فروشندهٔ دوم واجد شرایط بود.",
+        "rule": "خریدار پیش از آزمایش دو سفارش از شش سفارش را الزامی تعیین کرد. رد شدن در هرکدام فروشنده را حذف می‌کند. اگر هر دو واجد شرایط باشند، تعداد قبولی‌ها را مقایسه کنید. در این صورت تعداد برابر به معنای تساوی است.",
+        "caption": "هر دو نتیجهٔ غایب پس از بررسی مردودی هستند",
+        "columns": [
+          "چه کسی در مورد الزامی رد شد؟",
+          "نتیجه",
+          "تعداد جفت‌ها"
+        ],
+        "rows": [
+          [
+            "هیچ‌کدام",
+            "تساوی"
+          ],
+          [
+            "فقط دومی",
+            "برتری اولی"
+          ],
+          [
+            "فقط اولی",
+            "برتری دومی"
+          ],
+          [
+            "هر دو",
+            "حذف هر دو"
+          ]
+        ],
+        "count": "جدول {pairs} جفت مرتب از سفارش‌های حذف‌شده را نشان می‌دهد. هر فروشنده می‌توانست یکی از شش سفارش را حذف کند، حتی اگر دیگری همان سفارش را حذف کرده بود. چهار انتخاب عادی برای هر طرف، {ties} تساوی می‌دهد. این شمارش احتمال وقوع نتایج را نشان نمی‌دهد.",
+        "next": "اول کدام نتیجهٔ غایب را بخواهم؟",
+        "ask": "اول پاسخ فروشندهٔ اول دربارهٔ تحویل را بخواهید. اگر در آن مورد الزامی رد شده باشد، فروشندهٔ دوم حتی با رد شدن در مورد کارت هدیه واجد شرایط است. اگر فروشندهٔ اول قبول شده باشد، برای تشخیص برنده یا تساوی به نتیجهٔ فروشندهٔ دوم هم نیاز دارید.",
+        "general": "در {single} جفت از {pairs} جفت، فقط یکی از دو نتیجهٔ غایب مربوط به سفارشی الزامی است. تنها مردودی در همان مورد می‌تواند به‌تنهایی تکلیف مقایسه را روشن کند. در {rest} جفت دیگر با دانستن هر یک از دو نتیجه باز هم چند حالت ممکن می‌ماند. برای ثبت نهایی هر دو نتیجه را بگیرید.",
+        "show": "برای هر جفت، چهار حالت قبولی و مردودی دو مورد غایب را بررسی کنید. فایل داده‌ها {all} حالت کامل دارد. عدد ۱ در هر یک از دو ستون آخر یعنی دانستن نتیجهٔ همان فروشنده به‌تنهایی تکلیف مقایسه را روشن می‌کند. هیچ فروشنده‌ای در این آزمایش شرکت نکرد.",
+        "csv": "هر {all} حالت کامل (CSV)",
+        "checker": "بررسی آفلاین نتایج غایب (HTML)",
+        "guide": "قاعدهٔ تصمیم و کد منبع در گیت‌هاب",
+        "hint": "برای امتحان کردن مثال نانوایی، ابزار را باز کنید و به جای مثال ارسال بسته، برنامه و دو گزارش الگوی قابل ویرایش بالا را وارد کنید."
+      }
     },
     "ar": {
       "title": "مقارنة مورّدي الذكاء الاصطناعي عند التعادل",
@@ -256,8 +332,46 @@
       "csvCases": "التركيبات الـ٣٦ (CSV)",
       "useCases": "فكّ الضغط وافتح Compare.html. اختر «إدخال معرّفاتي» واستخدم رموزًا مجهولة فقط. احفظ قائمة التقييمات الناقصة والإخفاقات الإلزامية قبل الإغلاق.",
       "pilot_bridge": "أي ادعاءات ما زالت بحاجة إلى دليل؟",
-      "pilot_link": "أعدّ جدول الاجتماع بقائمة تحقق تجربة الذكاء الاصطناعي"
+      "pilot_link": "أعدّ جدول الاجتماع بقائمة تحقق تجربة الذكاء الاصطناعي",
+      "outcomes": {
+        "title": "هل يمكن أن يفوز مورّد إذا نجح كل منهما في خمسة طلبات من ستة؟",
+        "answer": "نعم. في تجربة المخبز الافتراضية التي أعدّها أحمدرضا صمدي، نجح كل مورّد في خمسة طلبات وأخفق في واحد. اشترط المشتري النجاح في اختبار الاستلام بعد الإغلاق. أخفق المورّد الأول في هذا الاختبار وأخفق الثاني في طلب عادي لتغيير نص بطاقة هدية. تأهل الثاني وحده.",
+        "rule": "حدّد المشتري طلبين إلزاميين من أصل ستة قبل الاختبار. يُستبعد المورّد إذا أخفق في أي منهما. إذا تأهل الاثنان نقارن عدد النجاحات. عندها فقط يعني تساوي العدد تعادلا.",
+        "caption": "تبيّن أن النتيجتين الغائبتين كانتا إخفاقين",
+        "columns": [
+          "من أخفق في طلب إلزامي؟",
+          "النتيجة",
+          "عدد الأزواج"
+        ],
+        "rows": [
+          [
+            "لا أحد",
+            "تعادل"
+          ],
+          [
+            "الثاني فقط",
+            "فوز الأول"
+          ],
+          [
+            "الأول فقط",
+            "فوز الثاني"
+          ],
+          [
+            "الاثنان",
+            "استبعاد الاثنين"
+          ]
+        ],
+        "count": "يشمل الجدول {pairs} زوجا مرتبا من الطلبات الغائبة. يمكن لكل مورّد أن يغفل أي طلب من الستة حتى لو أغفل الآخر الطلب نفسه. لكل طرف أربعة اختيارات عادية، فتنتج {ties} حالة تعادل. لا تقيس هذه الأعداد احتمالات النتائج.",
+        "next": "أي نتيجة غائبة أطلب أولا؟",
+        "ask": "اطلب أولا إجابة المورّد الأول عن الاستلام. إذا أخفق في هذا الطلب الإلزامي تأهل الثاني حتى لو أخفق في طلب بطاقة الهدية. إذا نجح الأول فستحتاج إلى نتيجة الثاني لمعرفة إن كان الأول قد فاز أم تعادل الاثنان.",
+        "general": "في {single} زوجا من أصل {pairs}، يرتبط طلب غائب واحد فقط بشرط إلزامي. وحده الإخفاق في ذلك الطلب يحسم المقارنة بمفرده. في الأزواج الأخرى وعددها {rest} تبقى عدة نتائج ممكنة بعد معرفة أي من الدرجتين. اجمع الدرجتين للسجل النهائي.",
+        "show": "افحص الاحتمالات الأربعة للنجاح والإخفاق لكل زوج. يعرض ملف البيانات {all} حالة مكتملة. ظهور الرقم ١ في أحد العمودين الأخيرين يعني أن معرفة نتيجة ذلك المورّد وحدها تحسم المقارنة. لم يشارك أي مورّد في التجربة.",
+        "csv": "جميع الحالات المكتملة وعددها {all} (CSV)",
+        "checker": "افحص النتائج الغائبة دون اتصال (HTML)",
+        "guide": "قاعدة القرار والشفرة المصدرية على غيت هب",
+        "hint": "لتجربة مثال المخبز افتح الأداة واستبدل مثال الشحن بالخطة والتقريرين من النموذج القابل للتعديل أعلاه."
+      }
     }
   },
-  "modified": "2026-12-29T09:31:54+03:30"
+  "modified": "2026-12-29T10:03:59+03:30"
 }
