@@ -128,7 +128,9 @@ class FirmSizeTest(unittest.TestCase):
         for prefix in site.LANG.values():
             text = (site.ROOT / prefix / site.ROUTE / 'index.html').read_text(encoding='utf-8')
             self.assertEqual(text.count('id="peers"'), 1)
-            self.assertEqual(text.count('href="#peers"'), 1)
+            page_url = 'https://a-samadi.com/' + prefix + site.ROUTE
+            self.assertEqual(text.count(f'href="{page_url}#peers"'), 1)
+            self.assertNotIn('href="#peers"', text)
             self.assertEqual(text.count('firm-size-v1.0.0/'), 3)
             self.assertIn('Samadi-AI-Peers.html', text)
             self.assertIn('comparisons.csv', text)

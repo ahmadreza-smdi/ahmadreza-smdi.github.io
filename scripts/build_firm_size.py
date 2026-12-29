@@ -129,13 +129,13 @@ def render(root, config, results, lang, peer_data):
 <p>{line}</p>
 <ul>{''.join(body)}</ul>
 <p>{peer('row').format(share=fraction(rates[r['geo']]))}</p>
-<p class="note"><a href="{escape(SOURCE + BY_COUNTRY + r['geo'])}">{name} · {e('source')}</a> · <a href="#countries">{e('countriesLink')}</a></p></section>"""
+<p class="note"><a href="{escape(SOURCE + BY_COUNTRY + r['geo'])}">{name} · {e('source')}</a> · <a href="{here + ROUTE}#countries">{e('countriesLink')}</a></p></section>"""
 
     def anchor(r):
         return 'country-' + ('eu' if r['geo'] == EU else r['geo'].lower())
 
     def jump(r):
-        return f'<a href="#{anchor(r)}">{escape(d["places"][r["geo"]])}</a>'
+        return f'<a href="{here + ROUTE}#{anchor(r)}">{escape(d["places"][r["geo"]])}</a>'
 
     menu = ' · '.join(map(jump, results))
     cards = '\n'.join(map(card, results))
@@ -147,7 +147,7 @@ def render(root, config, results, lang, peer_data):
 <h1>{e('title')}</h1>
 <p>{e('answer')}</p><p>{e('scope')}</p>
 <p class="note">{byline}</p>
-<p><a href="#countries">{e('countries')}</a> · <a href="#spain">{e('why')}</a> · <a href="#peers">{peer('jump')}</a> · <a href="#method">{e('method')}</a></p>
+<p><a href="{here + ROUTE}#countries">{e('countries')}</a> · <a href="{here + ROUTE}#spain">{e('why')}</a> · <a href="{here + ROUTE}#peers">{peer('jump')}</a> · <a href="{here + ROUTE}#method">{e('method')}</a></p>
 </div>
 <h2>{e('tally')}</h2><p>{e('unit')}</p>
 <div class="pair">
@@ -159,7 +159,7 @@ def render(root, config, results, lang, peer_data):
 <p>{e('close')}</p><p>{e('limit')}</p></section>
 <section id="spain"><h2>{e('why')}</h2>
 <p>{e('spain')}</p><p>{e('action')}</p>
-<p><a href="#country-es">{escape(d["places"]["ES"])}</a> · <a href="{here}tools/ai-pilot-checklist/">{e('pilot')}</a></p></section>
+<p><a href="{here + ROUTE}#country-es">{escape(d["places"]["ES"])}</a> · <a href="{here}tools/ai-pilot-checklist/">{e('pilot')}</a></p></section>
 <section id="peers"><h2>{peer('title')}</h2>
 <p>{sample}</p><p>{change}</p><p>{peer('limit')}</p>
 <p><a href="{guide}">{peer('guide')}</a> · <a href="{downloads}Samadi-AI-Peers.html">{peer('reader')}</a> · <a href="{downloads}comparisons.csv">{peer('csv')}</a></p></section>

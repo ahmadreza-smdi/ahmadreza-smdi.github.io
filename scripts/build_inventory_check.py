@@ -143,6 +143,10 @@ def render(root, config, ledger, lang):
     start = content.index('<div class="pair" id="stock-demo"')
     stop = content.index('<div class="explain">', start)
     article = content[:start] + example + content[stop:]
+    # Keep the offline copy local. Expand the three overview links on the web.
+    # A full URL on the short example link makes Readability drop that section.
+    for fragment in ('rule', 'levels', 'files'):
+        article = article.replace(f'href="#{fragment}"', f'href="{here + ROUTE}#{fragment}"')
     online = pre + script + graph + end + extra + article + mark + tail
     return online.encode(), content.replace(byline, escape(author) + ' · ' + e('credit'))
 

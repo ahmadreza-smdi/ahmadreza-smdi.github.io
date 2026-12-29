@@ -8,9 +8,9 @@
       "locales": {
         "en": {
           "title": "How I test AI for business decisions | Ahmadreza Samadi",
-          "description": "Ahmadreza Samadi on building AI at Appraiva, leading digital strategy at Royal Abraj Group and testing whether an assistant saw the instruction it followed.",
-          "heading": "What I’m working on",
-          "lead": "I build AI products around real business problems.",
+          "description": "Ahmadreza Samadi builds AI at Appraiva and runs Royal Abraj Group in Dubai. See how he tests an AI supplier’s claims when a signed quote goes missing.",
+          "heading": "How I test AI for business decisions",
+          "lead": "I build AI products around real business problems. When a supplier shows me a better score, I ask which documents the old system found that the new one missed.",
           "sections": [
             {
               "id": "appraiva",
@@ -163,6 +163,13 @@
             "lead": "How often did a booking assistant say yes without saving a booking? In my fictional test, 36 of 106 confirmations were wrong. ",
             "link": "Use my business AI data finder",
             "tail": " to check the count or find a column in 40 CSV files from 18 studies."
+          },
+          "comparison": {
+            "example": "I tried two search methods on 60 fictional questions. With two results per question, the number of complete files rose from 22 to 25. Four files became complete. One lost the signed quote for six window decals.",
+            "result": "The order confirmation still showed the correct $180 total. The quote had slipped to third place. In the main test with three results, all 32 previously complete files stayed complete.",
+            "source": "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/retrieval-regression-v1.0.0/regression/README.md",
+            "label": "Compare the two rankings",
+            "plan": "Try my AI pilot checklist"
           }
         },
         "fa": {
@@ -273,9 +280,9 @@
         },
         "ar": {
           "title": "كيف أختبر الذكاء الاصطناعي في قرارات العمل | أحمدرضا صمدي",
-          "description": "يشرح أحمدرضا صمدي كيف يختبر مساعد الذكاء الاصطناعي قبل الاعتماد عليه في العمل. هل اطّلع المساعد على التعليمات أم صادف أنّ تخمينه كان صحيحاً؟",
-          "heading": "ما أعمل عليه الآن",
-          "lead": "أبني منتجات الذكاء الاصطناعي انطلاقاً من مشكلات الأعمال الفعلية.",
+          "description": "يطوّر أحمدرضا صمدي أدوات الذكاء الاصطناعي في Appraiva ويدير مجموعة رويال أبراج في دبي. كيف يختبر وعود المورّد حين تتحسّن النتائج ويختفي عرض سعر؟",
+          "heading": "كيف أختبر الذكاء الاصطناعي في قرارات العمل؟",
+          "lead": "أبني منتجات الذكاء الاصطناعي انطلاقاً من مشكلات الأعمال الفعلية. عندما يعرض عليّ مورّد نتيجة أفضل، أسأله عن المستندات التي كان النظام السابق يجدها وغابت عن نتائج النظام الجديد.",
           "sections": [
             {
               "id": "appraiva",
@@ -384,7 +391,14 @@
               "path": "studies/business-ai/",
               "label": "اختبر المورّد"
             }
-          ]
+          ],
+          "comparison": {
+            "example": "تخيّل عرض سعر موقّعًا لستة ملصقات على الزجاج. في اختباري لستين سؤالًا افتراضيًا، ارتفع عدد الأسئلة التي ظهرت كل مستنداتها في أول نتيجتين من ٢٢ إلى ٢٥ بعد تغيير طريقة البحث. اكتملت أربعة ملفات وفقد ملف واحد عرض السعر الموقّع.",
+            "result": "ظلّ تأكيد الطلب يُظهر المبلغ الصحيح وهو ١٨٠ دولارًا. انتقل عرض السعر إلى المرتبة الثالثة. وفي الاختبار الأساسي بثلاث نتائج، احتفظت الملفات المكتملة وعددها ٣٢ بجميع مستنداتها.",
+            "source": "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/retrieval-regression-v1.0.0/regression/README.ar.md",
+            "label": "قارن ترتيب المستندات بالطريقتين",
+            "plan": "جرّب قائمة التحقق قبل شراء أداة للذكاء الاصطناعي"
+          }
         }
       }
     },

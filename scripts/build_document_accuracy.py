@@ -236,7 +236,7 @@ def render(root, meta, lang, rows):
             'Verify the author, template and canonical')
     e = lambda key: escape(d[key], quote=False)
     link = lambda address, label: '<a href="' + escape(address) + '">' + escape(d[label]) + '</a>'
-    anchors = ' '.join(link('#' + target, label) for target, label in
+    anchors = ' '.join(link(url + '#' + target, label) for target, label in
                        [('results', 'cta'), ('agreement', 'agreeLink'), ('next', 'try'), ('cite', 'cite')])
 
     high, groups, conform, pairs = rows
@@ -309,7 +309,7 @@ def render(root, meta, lang, rows):
 <p>{e('validate')}</p>
 <p>{e('agreeScope')}</p>
 <p>{e('agreeMethod')}</p>
-<p>{link(tree+'labels','agreeRefs')} · {link('#agreement','agreeLink')}</p>
+<p>{link(tree+'labels','agreeRefs')} · {link(url + '#agreement','agreeLink')}</p>
 <p>{link(schemas,'schemas')} · {link(outputs,'outputs')} · {link(upstream+'docs/scoring.md','scoring')}</p>
 <details><summary>{e('why')}</summary>
 <p>{e('proof')}</p>

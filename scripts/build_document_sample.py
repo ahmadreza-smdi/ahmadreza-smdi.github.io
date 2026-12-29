@@ -172,8 +172,8 @@ def render(root, config, results, lang, summary):
 </div>
 <div class="explain">
 <section id="compare"><h2>{e('split')}</h2>
-<p>{e('subset')}</p><p>{e('gap')} <a href="#amounts">{e('jumpAmounts')}</a></p><p>{e('caution')}</p>
-<p><a href="{SITE + ROUTE + TABLE}">{e('table')}</a> · <a href="#reader">{e('read')}</a></p></section>
+<p>{e('subset')}</p><p>{e('gap')} <a href="{here + ROUTE}#amounts">{e('jumpAmounts')}</a></p><p>{e('caution')}</p>
+<p><a href="{SITE + ROUTE + TABLE}">{e('table')}</a> · <a href="{here + ROUTE}#reader">{e('read')}</a></p></section>
 <section id="chairs"><h2>{e('question')}</h2>
 <p>{e('bill')}</p><p>{e('trace')}</p>
 <p><a href="{SITE + TRIAL}rebuild.zip">{e('archive1')}</a></p></section>

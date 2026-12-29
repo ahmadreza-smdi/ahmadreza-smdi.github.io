@@ -209,7 +209,7 @@
 <div><div class="eyebrow">Document AI · A test for buyers</div>
 <h1>A 97% average. Did 95% of files score at least 95%?</h1>
 <p class="intro">No. In DocuBench, DocuPipe high had the highest average score at 97.02%. Only 62 of 72 documents reached 95%. That’s a pass rate of 86.11%. To meet this example rule, seven more files would have to pass.</p>
-<div class="actions"><a href="#results">Compare two batches</a> <a href="#agreement">When three agree</a> <a href="#next">Test your rule</a> <a href="#cite">Cite this analysis</a></div>
+<div class="actions"><a href="https://a-samadi.com/studies/ai-document-accuracy/#results">Compare two batches</a> <a href="https://a-samadi.com/studies/ai-document-accuracy/#agreement">When three agree</a> <a href="https://a-samadi.com/studies/ai-document-accuracy/#next">Test your rule</a> <a href="https://a-samadi.com/studies/ai-document-accuracy/#cite">Cite this analysis</a></div>
 <p class="by"><a href="https://a-samadi.com/about.html">Ahmadreza Samadi</a> · AI-assisted analysis and writing</p></div>
 <figure><table data-markdown-table><caption>DocuPipe high · 72 files at each cutoff</caption><thead><tr><th scope="col">Minimum score</th><th scope="col">Passed</th><th scope="col">Below</th></tr></thead><tbody><tr><th scope="row">90%</th><td>65</td><td>7</td></tr>
 <tr><th scope="row">95%</th><td>62</td><td>10</td></tr>
@@ -263,7 +263,7 @@
 <p>I checked each successful run against its document schema without format checks or type conversion. For 46 schemas with no version I used draft 2020-12. Repeating those checks with draft 7 gave the same outcomes. The other 26 specified draft 7.</p>
 <p>I counted 600 nonblank reference fields outside lists. They came from 53 of the 72 DocuBench documents. Each of the seven remaining differences came from a different file. I did not measure review time or check whether anyone corrected them.</p>
 <p>I compared values at the same field path. A missing answer went to review. The second rule ignored case, spaces and punctuation and rounded numbers to six decimal places. A difference may be formatting. Check important fields against the original document.</p>
-<p><a href="https://github.com/DocuPipe/DocuBench/tree/62566c81e84089f23bf93b6ba4cccc2ec32d2259/labels">DocuBench reference answers</a> · <a href="#agreement">When three agree</a></p>
+<p><a href="https://github.com/DocuPipe/DocuBench/tree/62566c81e84089f23bf93b6ba4cccc2ec32d2259/labels">DocuBench reference answers</a> · <a href="https://a-samadi.com/studies/ai-document-accuracy/#agreement">When three agree</a></p>
 <p><a href="https://github.com/DocuPipe/DocuBench/tree/62566c81e84089f23bf93b6ba4cccc2ec32d2259/schemas">Document schemas</a> · <a href="https://github.com/DocuPipe/DocuBench/tree/62566c81e84089f23bf93b6ba4cccc2ec32d2259/results">Published outputs</a> · <a href="https://github.com/DocuPipe/DocuBench/blob/62566c81e84089f23bf93b6ba4cccc2ec32d2259/docs/scoring.md">Scoring rules</a></p>
 <details><summary>How did I count the passes?</summary>
 <p>I kept zero scores and excluded the final summary row. Each published document score reflects the fields the benchmark checks. I compared that score directly with the minimum and counted equality as a pass. For the display test I rounded half up.</p>
