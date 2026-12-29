@@ -1,0 +1,82 @@
+---
+canonical: "https://a-samadi.com/tools/ai-pilot-checklist/"
+language: "en"
+title: "AI pilot checklist for buyers | Ahmadreza Samadi"
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+---
+
+# AI pilot checklist for buyers
+
+A supplier says every order passed. Did they test every order you sent? Start with your own list of cases and match each one to a result.
+
+Review seven claims before buying an AI system. For each one, choose whether you need evidence, have checked it or can leave it out of this pilot.
+
+[Ahmadreza Samadi](https://a-samadi.com/about.html) · Prepared with AI assistance.
+
+## Pilot checklist
+
+- [Did every case get a result?](https://a-samadi.com/tools/ai-pilot-checklist/#orders)
+
+- [How many files passed?](https://a-samadi.com/tools/ai-pilot-checklist/#files)
+
+- [Which answers disappeared?](https://a-samadi.com/tools/ai-pilot-checklist/#search)
+
+- [Did the fix last?](https://a-samadi.com/tools/ai-pilot-checklist/#fixes)
+
+- [What work did a retry replace?](https://a-samadi.com/tools/ai-pilot-checklist/#retries)
+
+- [Would the invoice fall?](https://a-samadi.com/tools/ai-pilot-checklist/#invoice)
+
+- [Does the model win at our review capacity?](https://a-samadi.com/tools/ai-pilot-checklist/#capacity)
+
+## Your meeting agenda
+
+To print only the questions that still need evidence, extract the ZIP and open Checklist-en.html. Mark your choices there and select Print agenda.
+
+[Download the three editions (ZIP)](https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip)
+
+## Did every case get a result?
+
+Ask for the original case IDs and both suppliers’ answers, including failures. Mark any missing required case as unresolved.
+
+In a fictional bakery trial, each supplier graded 5 of 6 orders. Only 4 had a grade from both. [Compare the two order lists](https://a-samadi.com/studies/ai-vendor-scorecard/#template)
+
+## How many files passed?
+
+Set a minimum score for each file. Count passes from the original scores before rounding.
+
+In DocuBench, DocuPipe high met the 95% threshold on 62 of 72 files. Rounding first would show 63 passes. [Check the file near the cutoff](https://a-samadi.com/studies/ai-document-accuracy/#decision)
+
+## Which answers disappeared?
+
+Repeat the same questions before and after the change. Compare the results people can actually see.
+
+In one fictional help centre test, 4 questions gained an answer in the first three results and 1 lost one. A customer looking for help with a broken cup would have to scroll further. [Find the missing cup answer](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#question)
+
+## Did the fix last?
+
+Join repeat requests to the original issue, even under a new ticket number. Allow the same follow-up period for both teams.
+
+In a fictional seven-day check, one team fixed 9 issues. Only 6 stayed fixed through the deadline. The other team had 9 lasting fixes. [Trace the reopened tickets](https://a-samadi.com/studies/ai-cost-per-resolution/#decision)
+
+## What work did a retry replace?
+
+Count the fees for all retries. Compare them with the cost of the staff work they avoided.
+
+In this fictional batch the retries cost $75 and recovered ten requests. When two of the ten avoided expensive handoffs, the bill rose by $11. When three did, the bill fell by $1. [Compare photo and floor plan costs](https://a-samadi.com/studies/ai-retry-cost/#results)
+
+## Would the invoice fall?
+
+Apply the actual billing rule to each day of work. Subtract the AI fee from the charges avoided.
+
+Two fictional teams each saved 520 minutes in a month. With daily half-hour billing, one saved $150 after the fee and the other paid $135 more, before setup costs. [Rebuild the two invoices](https://a-samadi.com/studies/ai-time-savings/#results)
+
+## Does the model win at our review capacity?
+
+Compare the lists at the number of cases your team can review. Keep the dates and the outcome rule fixed.
+
+Across four historical retail lists, adding spending history identified 6 more repeat purchases with 100 places per list. With 50 places it identified 1 fewer. [Compare the two list sizes](https://a-samadi.com/studies/ai-repeat-purchase/#capacity)
+
+Examples use fictional scenarios, DocuBench document scores and historical UCI Online Retail records. They come from separate tests.
+
+This checklist organizes questions. It cannot certify a supplier or predict savings.

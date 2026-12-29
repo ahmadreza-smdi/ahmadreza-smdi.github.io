@@ -69,6 +69,9 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
   [Download the blank offline worksheet · ZIP](https://a-samadi.com/studies/ai-document-conflicts/blank-check.zip) · [10 packs · ZIP](https://a-samadi.com/studies/ai-document-conflicts/individual-packs.zip) · [PDF](https://a-samadi.com/studies/ai-document-conflicts/ten-packs.pdf) · [Text](https://a-samadi.com/studies/ai-document-conflicts/ten-packs.txt)
 - [AI support agent retest calculator](https://a-samadi.com/tools/ai-support-retest/): Ahmadreza Samadi’s calculator compares one pass with two for an AI support agent. Use four trials to see which failures a retest catches and how much work it adds.
   In one split of a GPT-4.1 simulation, 30 tasks passed twice. Eight of those failed at least one of the two remaining checks. These figures cannot predict customer incidents or rank today’s products. The benchmark team supplied the simulated conversations and scores. Ahmadreza Samadi compared the two decision rules. This analysis has no independent review or endorsement.
+- [AI pilot checklist for buyers](https://a-samadi.com/tools/ai-pilot-checklist/): Use Ahmadreza Samadi’s AI pilot checklist to test seven supplier claims. Ask for the missing records, check the calculations and print a meeting agenda.
+  Review seven claims before buying an AI system. For each one, choose whether you need evidence, have checked it or can leave it out of this pilot. Examples use fictional scenarios, DocuBench document scores and historical UCI Online Retail records. They come from separate tests. This checklist organizes questions. It cannot certify a supplier or predict savings.
+  [Download the three editions (ZIP)](https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip)
 - [Check AI answers against records](https://a-samadi.com/tools/review-ai-answers/): Judge three business replies, then check why seven shared judgments changed in Ahmadreza Samadi’s study of conflicting documents. Try it without signing up.
   In my document study, two AI judges gave the same initial label to 709 of 720 public replies. A later consistency check changed seven of those shared judgments. The later check happened after the totals were visible. The judges and assistants came from one provider. No human independently validated the labels. These changes cannot establish a general error rate.
   [Download the public calculations (ZIP)](https://a-samadi.com/studies/ai-document-conflicts/rebuild.zip)
@@ -282,6 +285,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Two AI suppliers tie. Which files would you check? (Arabic)](https://a-samadi.com/ar/studies/ai-vendor-scorecard/) · [Markdown](https://a-samadi.com/ar/studies/ai-vendor-scorecard/index.md)
 * [Business AI research and tools (Arabic)](https://a-samadi.com/ar/studies/business-ai/) · [Markdown](https://a-samadi.com/ar/studies/business-ai/index.md)
 * [Rent vs owning: what do the cash-budget scenarios show? (Arabic)](https://a-samadi.com/ar/studies/rent-own-2026/) · [Markdown](https://a-samadi.com/ar/studies/rent-own-2026/index.md)
+* [AI pilot checklist for buyers (Arabic)](https://a-samadi.com/ar/tools/ai-pilot-checklist/) · [Markdown](https://a-samadi.com/ar/tools/ai-pilot-checklist/index.md)
 * [AI support agent retest calculator (Arabic)](https://a-samadi.com/ar/tools/ai-support-retest/) · [Markdown](https://a-samadi.com/ar/tools/ai-support-retest/index.md)
 * [Before youbuild the AI. (Arabic)](https://a-samadi.com/ar/tools/before-you-build-ai.html) · [Markdown](https://a-samadi.com/ar/tools/before-you-build-ai.md)
 * [حاسبة تكلفة وكيل الذكاء الاصطناعي (Arabic)](https://a-samadi.com/ar/tools/compare-ai-offers/) · [Markdown](https://a-samadi.com/ar/tools/compare-ai-offers/index.md)
@@ -404,6 +408,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Rent vs owning: what do the cash-budget scenarios show? (Persian)](https://a-samadi.com/fa/studies/rent-own-2026/) · [Markdown](https://a-samadi.com/fa/studies/rent-own-2026/index.md)
 * [AI agent cost calculator for accepted results (Persian)](https://a-samadi.com/fa/tools/ai-agent-cost-calculator/) · [Markdown](https://a-samadi.com/fa/tools/ai-agent-cost-calculator/index.md)
 * [Does your AI speak up? (Persian)](https://a-samadi.com/fa/tools/ai-document-test/) · [Markdown](https://a-samadi.com/fa/tools/ai-document-test/index.md)
+* [AI pilot checklist for buyers (Persian)](https://a-samadi.com/fa/tools/ai-pilot-checklist/) · [Markdown](https://a-samadi.com/fa/tools/ai-pilot-checklist/index.md)
 * [AI support agent retest calculator (Persian)](https://a-samadi.com/fa/tools/ai-support-retest/) · [Markdown](https://a-samadi.com/fa/tools/ai-support-retest/index.md)
 * [Before youbuild the AI. (Persian)](https://a-samadi.com/fa/tools/before-you-build-ai.html) · [Markdown](https://a-samadi.com/fa/tools/before-you-build-ai.md)
 * [AI in real estate (Persian)](https://a-samadi.com/fa/topics/ai-real-estate.html) · [Markdown](https://a-samadi.com/fa/topics/ai-real-estate.md)
@@ -522,6 +527,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Rent vs owning: what do the cash-budget scenarios show? · Markdown](https://a-samadi.com/studies/rent-own-2026/index.md)
 * [AI agent cost calculator for accepted results · Markdown](https://a-samadi.com/tools/ai-agent-cost-calculator/index.md)
 * [Does your AI speak up? · Markdown](https://a-samadi.com/tools/ai-document-test/index.md)
+* [AI pilot checklist for buyers · Markdown](https://a-samadi.com/tools/ai-pilot-checklist/index.md)
 * [AI support agent retest calculator · Markdown](https://a-samadi.com/tools/ai-support-retest/index.md)
 * [Before youbuild the AI. · Markdown](https://a-samadi.com/tools/before-you-build-ai.md)
 * [Dubai purchase-cost calculator:what cash does the purchase require? · Markdown](https://a-samadi.com/tools/dubai-purchase-cost.md)
@@ -3360,6 +3366,82 @@ Download the citation · RIS
 
 AI assisted with the code, analysis, writing and translations. No independent human review has been completed.
 
+# AI pilot checklist for buyers
+
+A supplier says every order passed. Did they test every order you sent? Start with your own list of cases and match each one to a result.
+
+Review seven claims before buying an AI system. For each one, choose whether you need evidence, have checked it or can leave it out of this pilot.
+
+Ahmadreza Samadi · Prepared with AI assistance.
+
+## Pilot checklist
+
+• Did every case get a result?
+
+• How many files passed?
+
+• Which answers disappeared?
+
+• Did the fix last?
+
+• What work did a retry replace?
+
+• Would the invoice fall?
+
+• Does the model win at our review capacity?
+
+## Your meeting agenda
+
+To print only the questions that still need evidence, extract the ZIP and open Checklist-en.html. Mark your choices there and select Print agenda.
+
+Download the three editions (ZIP)
+
+## Did every case get a result?
+
+Ask for the original case IDs and both suppliers’ answers, including failures. Mark any missing required case as unresolved.
+
+In a fictional bakery trial, each supplier graded 5 of 6 orders. Only 4 had a grade from both. Compare the two order lists
+
+## How many files passed?
+
+Set a minimum score for each file. Count passes from the original scores before rounding.
+
+In DocuBench, DocuPipe high met the 95% threshold on 62 of 72 files. Rounding first would show 63 passes. Check the file near the cutoff
+
+## Which answers disappeared?
+
+Repeat the same questions before and after the change. Compare the results people can actually see.
+
+In one fictional help centre test, 4 questions gained an answer in the first three results and 1 lost one. A customer looking for help with a broken cup would have to scroll further. Find the missing cup answer
+
+## Did the fix last?
+
+Join repeat requests to the original issue, even under a new ticket number. Allow the same follow-up period for both teams.
+
+In a fictional seven-day check, one team fixed 9 issues. Only 6 stayed fixed through the deadline. The other team had 9 lasting fixes. Trace the reopened tickets
+
+## What work did a retry replace?
+
+Count the fees for all retries. Compare them with the cost of the staff work they avoided.
+
+In this fictional batch the retries cost $75 and recovered ten requests. When two of the ten avoided expensive handoffs, the bill rose by $11. When three did, the bill fell by $1. Compare photo and floor plan costs
+
+## Would the invoice fall?
+
+Apply the actual billing rule to each day of work. Subtract the AI fee from the charges avoided.
+
+Two fictional teams each saved 520 minutes in a month. With daily half-hour billing, one saved $150 after the fee and the other paid $135 more, before setup costs. Rebuild the two invoices
+
+## Does the model win at our review capacity?
+
+Compare the lists at the number of cases your team can review. Keep the dates and the outcome rule fixed.
+
+Across four historical retail lists, adding spending history identified 6 more repeat purchases with 100 places per list. With 50 places it identified 1 fewer. Compare the two list sizes
+
+Examples use fictional scenarios, DocuBench document scores and historical UCI Online Retail records. They come from separate tests.
+
+This checklist organizes questions. It cannot certify a supplier or predict savings.
+
 # AI support agent retest calculator
 
 A support agent passed the same task twice. Would you let it answer a customer? In one split of a GPT-4.1 simulation, 30 tasks passed twice. Eight of those failed at least one of the two remaining checks. Use four runs per task to see what a second test changes.
@@ -3512,6 +3594,8 @@ Ahmadreza Samadi (2026). AI vendor scorecard for tied results · RIS
 AI assisted with analysis, code, writing and translation. No independent reviewer has checked this exercise.
 
 ## Related decisions
+
+Which claims still need evidence? Make a meeting agenda with the AI pilot checklist
 
 Ask how many documents reached your minimum score. Does a 97% average mean 95% of files passed?
 
@@ -4112,6 +4196,8 @@ Ahmadreza Samadi (2026). Document AI accuracy vs pass rate · RIS
 Prepared with AI assistance. No independent review.
 
 ## Related comparisons
+
+Check six more claims alongside the document pass rate
 
 Can two AI systems agree and both be wrong? · Compare AI suppliers
 

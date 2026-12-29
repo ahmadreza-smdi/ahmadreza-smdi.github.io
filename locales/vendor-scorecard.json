@@ -90,7 +90,9 @@
       "stepCases": "Write down the case IDs and mandatory passes before the trial. Grade both suppliers against the same rules. Paste the three lists into the offline template. If both omit the same case, only the original list reveals the gap.",
       "getCases": "Download the editable template and examples (ZIP)",
       "csvCases": "All 36 combinations (CSV)",
-      "useCases": "Extract the ZIP and open Compare.html. Choose “Enter my own IDs” to use anonymous codes. Save the list of missing grades and required failures before closing."
+      "useCases": "Extract the ZIP and open Compare.html. Choose “Enter my own IDs” to use anonymous codes. Save the list of missing grades and required failures before closing.",
+      "pilot_bridge": "Which claims still need evidence?",
+      "pilot_link": "Make a meeting agenda with the AI pilot checklist"
     },
     "fa": {
       "title": "مقایسه دو فروشنده هوش مصنوعی با امتیاز برابر",
@@ -170,7 +172,9 @@
       "stepCases": "پیش از آزمون شناسه‌ها و مواردی را که قبولی در آن‌ها الزامی است ثبت کنید. هر دو تأمین‌کننده را با معیار یکسان بسنجید. سه فهرست را در ابزار آفلاین وارد کنید. اگر هر دو یک مورد را حذف کنند، فقط فهرست اولیه آن را نشان می‌دهد.",
       "getCases": "دریافت الگوی قابل ویرایش و مثال‌ها (ZIP)",
       "csvCases": "هر ۳۶ حالت (CSV)",
-      "useCases": "فایل را از حالت فشرده خارج کنید و Compare.html را باز کنید. «ورود شناسه‌های خودم» را انتخاب کنید و فقط کدهای ناشناس بدهید. پیش از بستن، فهرست موارد ارزیابی‌نشده و موارد رد الزامی را ذخیره کنید."
+      "useCases": "فایل را از حالت فشرده خارج کنید و Compare.html را باز کنید. «ورود شناسه‌های خودم» را انتخاب کنید و فقط کدهای ناشناس بدهید. پیش از بستن، فهرست موارد ارزیابی‌نشده و موارد رد الزامی را ذخیره کنید.",
+      "pilot_bridge": "برای کدام ادعاها هنوز مدرک لازم دارید؟",
+      "pilot_link": "با چک‌لیست آزمایش هوش مصنوعی دستور جلسه بسازید"
     },
     "ar": {
       "title": "مقارنة مورّدي الذكاء الاصطناعي عند التعادل",
@@ -250,8 +254,10 @@
       "stepCases": "سجّل معرّفات الحالات وشروط النجاح الإلزامية قبل التجربة. قيّم المورّدين بالمعايير نفسها والصق القوائم الثلاث في النموذج دون اتصال. إذا أغفل الاثنان الحالة نفسها، فلن يكشفها سوى السجلّ الأصلي.",
       "getCases": "تنزيل النموذج القابل للتعديل والأمثلة (ZIP)",
       "csvCases": "التركيبات الـ٣٦ (CSV)",
-      "useCases": "فكّ الضغط وافتح Compare.html. اختر «إدخال معرّفاتي» واستخدم رموزًا مجهولة فقط. احفظ قائمة التقييمات الناقصة والإخفاقات الإلزامية قبل الإغلاق."
+      "useCases": "فكّ الضغط وافتح Compare.html. اختر «إدخال معرّفاتي» واستخدم رموزًا مجهولة فقط. احفظ قائمة التقييمات الناقصة والإخفاقات الإلزامية قبل الإغلاق.",
+      "pilot_bridge": "أي ادعاءات ما زالت بحاجة إلى دليل؟",
+      "pilot_link": "أعدّ جدول الاجتماع بقائمة تحقق تجربة الذكاء الاصطناعي"
     }
   },
-  "modified": "2026-12-29T07:05:18+03:30"
+  "modified": "2026-12-29T09:31:54+03:30"
 }

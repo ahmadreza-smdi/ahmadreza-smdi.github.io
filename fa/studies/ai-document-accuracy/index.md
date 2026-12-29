@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/ai-document-accuracy/"
 language: "fa"
 title: "دقت استخراج اسناد و نرخ قبولی | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/ai-document-accuracy/#page", "datePublished": "2026-12-29T05:12:12+03:30", "dateModified": "2026-12-29T08:57:11+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/ai-document-accuracy/#page", "datePublished": "2026-12-29T05:12:12+03:30", "dateModified": "2026-12-29T09:31:54+03:30"}]
 ---
 
 استخراج اطلاعات از سند با هوش مصنوعی · آزمون خریدار
@@ -149,5 +149,7 @@ Claude Sonnet 5 و GPT-5.5 بر سر ۴۹۶ فیلد توافق داشتند. ش
 با کمک هوش مصنوعی تهیه شده و بازبینی مستقل نشده است.
 
 ## مقایسه‌های مرتبط
+
+[شش ادعای دیگر را در کنار نرخ قبولی اسناد بررسی کنید](https://a-samadi.com/fa/tools/ai-pilot-checklist/)
 
 [ممکن است هر دو سامانه روی پاسخی اشتباه توافق کنند؟](https://a-samadi.com/fa/studies/ai-vendor-scorecard/) · [مقایسهٔ تأمین‌کنندگان هوش مصنوعی](https://a-samadi.com/fa/studies/business-ai/)

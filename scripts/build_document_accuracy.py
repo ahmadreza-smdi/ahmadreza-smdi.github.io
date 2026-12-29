@@ -320,6 +320,7 @@ def render(root, meta, lang, rows):
 <p>{escape(author)} ({number(2026)}). {link(url,'title')} · <a href="{url+filename}" download="{filename}">RIS</a></p>
 <p class="by">{e('note')}</p></section>
 <section class="narrow" id="related"><h2>{e('more')}</h2>
+<p>{link(here+'tools/ai-pilot-checklist/','pilot')}</p>
 <p>{link(here+'studies/ai-vendor-scorecard/','cost')} · {link(here+'studies/business-ai/','hub')}</p></section>
 </div>
 """

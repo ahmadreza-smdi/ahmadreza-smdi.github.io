@@ -1,0 +1,226 @@
+{
+  "created": "2026-12-29T09:31:54+03:30",
+  "inputs": {
+    "studies/ai-vendor-scorecard/case-coverage.csv": "5798ef84feb958a866af6a3482031891776b7dd3e4272d3a8b48b91bf5d44457",
+    "studies/ai-document-accuracy/pass-rates.csv": "73ce96a3859373c614a26324852154c7f9efffadadf768276536ab37e8ba4f20",
+    "studies/ai-multilingual-search-evaluation/same-total.csv": "75e8c4cd85f16984436e6fd9e075c1582b54eeb67e598b3163dc574c9b8e314b",
+    "studies/ai-cost-per-resolution/tickets.csv": "35d53d3ed4f5f7164499021040fc19301c42d66bb6d1c05816a05146a89b6460",
+    "studies/ai-retry-cost/handoffs.csv": "06bcc92ca84b0ae11858496e271dc9e842709734af1c0263143c5624bb1b1c87",
+    "studies/ai-time-savings/schedules.csv": "a9654a4afdef19f207d342069eafa765507957f2d435879209ce6f5eea79c19b",
+    "studies/ai-repeat-purchase/summary.csv": "873a9655520686bc35c2e2bfcad14bfac3c7cafe7c1c4062053b06f6db712510"
+  },
+  "digits": {
+    "en": "0123456789",
+    "fa": "۰۱۲۳۴۵۶۷۸۹",
+    "ar": "٠١٢٣٤٥٦٧٨٩"
+  },
+  "languages": {
+    "en": {
+      "title": "AI pilot checklist for buyers",
+      "description": "Use Ahmadreza Samadi’s AI pilot checklist to test seven supplier claims. Ask for the missing records, check the calculations and print a meeting agenda.",
+      "short": "Pilot checklist",
+      "skip": "Skip to the checklist",
+      "back": "Back to the checklist",
+      "lead": "A supplier says every order passed. Did they test every order you sent? Start with your own list of cases and match each one to a result.",
+      "how": "Review seven claims before buying an AI system. For each one, choose whether you need evidence, have checked it or can leave it out of this pilot.",
+      "credit": "Prepared with AI assistance.",
+      "privacy": "Your choices stay in this tab. The page has no save feature.",
+      "meeting": "Your meeting agenda",
+      "waiting": "Need evidence",
+      "seen": "Evidence checked",
+      "skipCase": "Outside this pilot",
+      "empty": "No questions left on the agenda. Check the evidence against your own criteria before deciding.",
+      "print": "Print agenda",
+      "noscript": "The questions and examples work on paper. Turn on JavaScript for a shorter agenda.",
+      "rule": "This checklist organizes questions. It cannot certify a supplier or predict savings.",
+      "data": "Examples use fictional scenarios, DocuBench document scores and historical UCI Online Retail records. They come from separate tests.",
+      "source": "Evidence",
+      "link": "Make a meeting agenda with the AI pilot checklist",
+      "bridge": "Which claims still need evidence?",
+      "items": [
+        [
+          "Did every case get a result?",
+          "Ask for the original case IDs and both suppliers’ answers, including failures. Mark any missing required case as unresolved.",
+          "In a fictional bakery trial, each supplier graded {0} of {1} orders. Only {2} had a grade from both.",
+          "Compare the two order lists"
+        ],
+        [
+          "How many files passed?",
+          "Set a minimum score for each file. Count passes from the original scores before rounding.",
+          "In DocuBench, DocuPipe high met the {0}% threshold on {1} of {2} files. Rounding first would show {3} passes.",
+          "Check the file near the cutoff"
+        ],
+        [
+          "Which answers disappeared?",
+          "Repeat the same questions before and after the change. Compare the results people can actually see.",
+          "In one fictional help centre test, {0} questions gained an answer in the first three results and {1} lost one. A customer looking for help with a broken cup would have to scroll further.",
+          "Find the missing cup answer"
+        ],
+        [
+          "Did the fix last?",
+          "Join repeat requests to the original issue, even under a new ticket number. Allow the same follow-up period for both teams.",
+          "In a fictional seven-day check, one team fixed {0} issues. Only {1} stayed fixed through the deadline. The other team had {2} lasting fixes.",
+          "Trace the reopened tickets"
+        ],
+        [
+          "What work did a retry replace?",
+          "Count the fees for all retries. Compare them with the cost of the staff work they avoided.",
+          "In this fictional batch the retries cost ${0} and recovered ten requests. When two of the ten avoided expensive handoffs, the bill rose by ${1}. When three did, the bill fell by ${2}.",
+          "Compare photo and floor plan costs"
+        ],
+        [
+          "Would the invoice fall?",
+          "Apply the actual billing rule to each day of work. Subtract the AI fee from the charges avoided.",
+          "Two fictional teams each saved {0} minutes in a month. With daily half-hour billing, one saved ${1} after the fee and the other paid ${2} more, before setup costs.",
+          "Rebuild the two invoices"
+        ],
+        [
+          "Does the model win at our review capacity?",
+          "Compare the lists at the number of cases your team can review. Keep the dates and the outcome rule fixed.",
+          "Across four historical retail lists, adding spending history identified {0} more repeat purchases with 100 places per list. With 50 places it identified {1} fewer.",
+          "Compare the two list sizes"
+        ]
+      ],
+      "download": "Download the three editions (ZIP)",
+      "instructions": "To print only the questions that still need evidence, extract the ZIP and open Checklist-en.html. Mark your choices there and select Print agenda."
+    },
+    "fa": {
+      "title": "چک‌لیست ارزیابی آزمایشی هوش مصنوعی",
+      "description": "با چک‌لیست احمدرضا صمدی هفت ادعای فروشندهٔ هوش مصنوعی را بررسی کنید. مدارک لازم برای هر ادعا را از فروشنده بخواهید و دستور جلسه را چاپ کنید.",
+      "short": "چک‌لیست آزمایش",
+      "skip": "رفتن به چک‌لیست",
+      "back": "بازگشت به چک‌لیست",
+      "lead": "فروشنده می‌گوید همهٔ سفارش‌ها قبول شده‌اند. آیا همهٔ سفارش‌هایی را که فرستادید آزمایش کرده است؟ از فهرست خودتان شروع کنید و نتیجهٔ هر مورد را پیدا کنید.",
+      "how": "پیش از خرید سامانهٔ هوش مصنوعی هفت ادعا را بررسی کنید. برای هرکدام مشخص کنید که مدرک لازم دارید، مدرک را بررسی کرده‌اید یا موضوع خارج از محدودهٔ این آزمایش است.",
+      "credit": "تهیه‌شده با کمک هوش مصنوعی.",
+      "privacy": "انتخاب‌ها در همین زبانه می‌مانند. صفحه گزینه‌ای برای ذخیره ندارد.",
+      "meeting": "دستور جلسهٔ شما",
+      "waiting": "نیاز به مدرک",
+      "seen": "مدرک بررسی شد",
+      "skipCase": "خارج از محدودهٔ آزمایش",
+      "empty": "پرسشی در دستور جلسه نمانده است. پیش از تصمیم‌گیری مدارک را با معیارهای خودتان بسنجید.",
+      "print": "چاپ دستور جلسه",
+      "noscript": "پرسش‌ها و مثال‌ها روی کاغذ هم قابل استفاده‌اند. برای کوتاه کردن دستور جلسه جاوااسکریپت را فعال کنید.",
+      "rule": "این فهرست به پرسش‌ها نظم می‌دهد. صلاحیت فروشنده را تأیید نمی‌کند و میزان صرفه‌جویی را پیش‌بینی نمی‌کند.",
+      "data": "مثال‌ها از سناریوهای فرضی، امتیاز اسناد در داکیوبنچ و داده‌های تاریخی خرده‌فروشی آنلاین دانشگاه کالیفرنیا در ارواین می‌آیند. هر آزمایش جداگانه است.",
+      "source": "مدرک",
+      "link": "با چک‌لیست آزمایش هوش مصنوعی دستور جلسه بسازید",
+      "bridge": "برای کدام ادعاها هنوز مدرک لازم دارید؟",
+      "items": [
+        [
+          "آیا هر مورد نتیجه دارد؟",
+          "شناسه‌های اولیه و پاسخ هر دو فروشنده را همراه با خطاها بخواهید. اگر نتیجهٔ موردی الزامی غایب است، آن را باز نگه دارید.",
+          "در آزمایش فرضی یک نانوایی، هر فروشنده به {0} سفارش از {1} سفارش امتیاز داد. فقط {2} سفارش از هر دو امتیاز گرفتند.",
+          "مقایسهٔ دو فهرست سفارش"
+        ],
+        [
+          "چند پرونده قبول شدند؟",
+          "برای هر پرونده حداقل امتیاز تعیین کنید. تعداد قبولی‌ها را پیش از گرد کردن از روی امتیازهای اصلی بشمارید.",
+          "در داکیوبنچ، تنظیم بالای داکیوپایپ با حد نصاب {0} درصد، در {1} پرونده از {2} پرونده قبول شد. با گرد کردن اولیه تعداد قبولی‌ها به {3} می‌رسید.",
+          "بررسی پروندهٔ نزدیک به حد نصاب"
+        ],
+        [
+          "کدام پاسخ‌ها از دست رفتند؟",
+          "پیش و پس از تغییر، همان پرسش‌ها را تکرار کنید. نتایجی را مقایسه کنید که کاربر واقعاً می‌بیند.",
+          "در آزمایش یک مرکز راهنمای فرضی، پاسخ {0} پرسش به سه نتیجهٔ اول رسید و پاسخ {1} پرسش از آن‌ها خارج شد. مشتری برای پیدا کردن راهنمای فنجان شکسته باید پایین‌تر می‌رفت.",
+          "پیدا کردن پاسخ مربوط به فنجان"
+        ],
+        [
+          "آیا مشکل دوباره پیش آمد؟",
+          "درخواست تکراری را حتی اگر شمارهٔ تازه‌ای دارد به مشکل اولیه وصل کنید. برای هر دو گروه مهلت پیگیری یکسان بگذارید.",
+          "در یک بررسی فرضی هفت‌روزه، گروه اول {0} مشکل را رفع کرد. فقط {1} مورد تا پایان مهلت برنگشت. در گروه دوم این تعداد {2} بود.",
+          "پیگیری درخواست‌های بازشدهٔ مجدد"
+        ],
+        [
+          "تلاش دوباره جای کدام کار را گرفت؟",
+          "هزینهٔ تمام تلاش‌های دوباره را حساب کنید. فقط هزینهٔ کاری را کسر کنید که واقعاً بر عهدهٔ یک نفر می‌افتاد.",
+          "در این مثال فرضی، تکرارها {0} دلار هزینه داشتند. از ده موفقیت، اگر دو مورد جای کار گران‌تر را می‌گرفتند، هزینه {1} دلار بیشتر می‌شد. با سه مورد، {2} دلار صرفه‌جویی می‌شد.",
+          "مقایسهٔ هزینهٔ اصلاح عکس و نقشه"
+        ],
+        [
+          "آیا مبلغ صورت‌حساب کم می‌شود؟",
+          "قانون واقعی صدور صورت‌حساب را برای کار هر روز اعمال کنید. هزینهٔ هوش مصنوعی را از مبلغ صرفه‌جویی کم کنید.",
+          "دو گروه فرضی هرکدام در یک ماه {0} دقیقه وقت آزاد کردند. با محاسبهٔ روزانه بر مبنای هر نیم ساعت شروع‌شده، پس از کسر هزینهٔ ابزار و پیش از هزینهٔ راه‌اندازی، یکی {1} دلار کمتر و دیگری {2} دلار بیشتر پرداخت.",
+          "محاسبهٔ دو صورت‌حساب"
+        ],
+        [
+          "با ظرفیت بررسی ما هم مدل برنده است؟",
+          "فهرست‌ها را با همان تعداد موردی مقایسه کنید که گروه شما فرصت بررسی دارد. تاریخ‌ها و تعریف نتیجه را ثابت بگذارید.",
+          "در مجموع چهار فهرست تاریخی خرده‌فروشی، اضافه کردن سابقهٔ مبلغ خرید با ظرفیت ۱۰۰ نفر در هر فهرست، {0} خرید مجدد بیشتر پیدا کرد. با ظرفیت ۵۰ نفر، {1} مورد کمتر پیدا کرد.",
+          "مقایسهٔ دو اندازهٔ فهرست"
+        ]
+      ],
+      "download": "دریافت هر سه نسخه (ZIP)",
+      "instructions": "برای چاپ پرسش‌هایی که هنوز مدرک لازم دارند، فایل فشرده را استخراج کنید. فایل Checklist-fa.html را باز کنید، گزینه‌ها را انتخاب کنید و دستور جلسه را چاپ کنید."
+    },
+    "ar": {
+      "title": "قائمة تحقق لتجربة الذكاء الاصطناعي قبل الشراء",
+      "description": "راجع سبعة ادعاءات للمورّد باستخدام قائمة أحمدرضا صمدي لتجربة الذكاء الاصطناعي. حدّد الأدلة المطلوبة واطبع جدول الاجتماع.",
+      "short": "قائمة التحقق",
+      "skip": "انتقل إلى قائمة التحقق",
+      "back": "العودة إلى قائمة التحقق",
+      "lead": "يقول المورّد إن كل الطلبات اجتازت الاختبار. هل اختبر كل طلب أرسلته؟ ابدأ بقائمتك الأصلية وابحث عن نتيجة كل طلب.",
+      "how": "راجع سبعة ادعاءات قبل شراء نظام ذكاء اصطناعي. حدّد لكل ادعاء إن كنت تحتاج إلى دليل أو راجعت الدليل أو كان السؤال خارج نطاق التجربة.",
+      "credit": "أُعدّت بمساعدة الذكاء الاصطناعي.",
+      "privacy": "تبقى اختياراتك في علامة التبويب هذه. لا توفر الصفحة خيار الحفظ.",
+      "meeting": "جدول اجتماعك",
+      "waiting": "أحتاج إلى دليل",
+      "seen": "راجعت الدليل",
+      "skipCase": "خارج نطاق التجربة",
+      "empty": "لم تبقَ أسئلة على جدول الاجتماع. قارن الأدلة بمعاييرك قبل اتخاذ القرار.",
+      "print": "اطبع جدول الاجتماع",
+      "noscript": "يمكن استخدام الأسئلة والأمثلة على الورق. فعّل جافاسكربت لاختصار جدول الاجتماع.",
+      "rule": "تنظّم هذه القائمة الأسئلة. لا تمنح المورّد اعتمادا ولا تتنبأ بالوفر.",
+      "data": "تستند الأمثلة إلى سيناريوهات افتراضية ودرجات مستندات من دوكيوبنش وسجلات تاريخية لتجارة التجزئة عبر الإنترنت من جامعة كاليفورنيا في إرفاين. لكل اختبار بياناته الخاصة.",
+      "source": "الدليل",
+      "link": "أعدّ جدول الاجتماع بقائمة تحقق تجربة الذكاء الاصطناعي",
+      "bridge": "أي ادعاءات ما زالت بحاجة إلى دليل؟",
+      "items": [
+        [
+          "هل لكل حالة نتيجة؟",
+          "اطلب معرّفات الحالات الأصلية وإجابات المورّدين بما فيها الإخفاقات. أبقِ أي حالة إلزامية تفتقر إلى نتيجة مفتوحة.",
+          "في تجربة مخبز افتراضي، قيّم كل مورّد {0} طلبات من أصل {1}. ولم يحصل سوى {2} طلبات على تقييم من الاثنين.",
+          "قارن قائمتي الطلبات"
+        ],
+        [
+          "كم ملفا اجتاز الاختبار؟",
+          "حدّد درجة دنيا لكل ملف. احسب عدد الملفات الناجحة من الدرجات الأصلية قبل التقريب.",
+          "في دوكيوبنش، بلغ إعداد دوكيوبايب العالي حدّ {0} بالمئة في {1} ملفا من أصل {2}. لو قرّبنا الدرجات أولا لظهر {3} ملفا ناجحا.",
+          "راجع الملف القريب من الحدّ"
+        ],
+        [
+          "أي الإجابات اختفت؟",
+          "كرّر الأسئلة نفسها قبل التغيير وبعده. قارن النتائج التي يراها المستخدم بالفعل.",
+          "في تجربة مركز مساعدة افتراضي، ظهرت إجابات {0} أسئلة ضمن النتائج الثلاث الأولى بعد التغيير، واختفت إجابة سؤال واحد منها. على صاحب الكوب المكسور البحث أسفل القائمة.",
+          "اعثر على إجابة سؤال الكوب"
+        ],
+        [
+          "هل دام الإصلاح؟",
+          "اربط كل طلب متكرر بالمشكلة الأصلية حتى لو حمل رقما جديدا. استخدم مدّة المتابعة نفسها للفريقين.",
+          "في متابعة افتراضية لسبعة أيام، عالج الفريق الأول {0} مشكلات. لم تتكرر {1} منها إلى نهاية المهلة. وبلغ عدد الإصلاحات التي استمر أثرها لدى الفريق الآخر {2}.",
+          "تتبّع الطلبات التي أُعيد فتحها"
+        ],
+        [
+          "أي عمل وفّرته إعادة المحاولة؟",
+          "احسب تكلفة جميع المحاولات الإضافية. اطرح فقط تكلفة العمل الذي كان سيتولاه شخص فعلا.",
+          "في المثال الافتراضي بلغت تكلفة إعادة المحاولة {0} دولارا. من بين عشر محاولات ناجحة، إذا وفّرت اثنتان عملا مرتفع التكلفة زادت الفاتورة {1} دولارا. وإذا وفّرته ثلاث كان الوفر دولارا واحدا.",
+          "قارن تكلفة تصحيح الصور والمخططات"
+        ],
+        [
+          "هل تنخفض الفاتورة؟",
+          "طبّق طريقة الفوترة الفعلية على عمل كل يوم. اطرح رسوم الذكاء الاصطناعي من المبلغ الذي وفّرته.",
+          "وفّر كل فريق من فريقين افتراضيين {0} دقيقة في شهر. عند احتساب كل نصف ساعة بدأت يوميا، وبعد رسوم الأداة وقبل تكلفة الإعداد، وفّر فريق {1} دولارا ودفع الآخر {2} دولارا إضافية.",
+          "أعد حساب الفاتورتين"
+        ],
+        [
+          "هل يتفوّق النموذج ضمن قدرتنا على المراجعة؟",
+          "قارن القوائم عند عدد الحالات التي يستطيع فريقك مراجعتها. ثبّت التواريخ وتعريف النتيجة.",
+          "في مجموع أربع قوائم تاريخية لتجارة التجزئة، ساعدت إضافة سجل الإنفاق في العثور على {0} عمليات شراء متكررة إضافية عند اختيار ١٠٠ شخص لكل قائمة. وعند اختيار ٥٠ تراجع العدد بعملية واحدة.",
+          "قارن حجمي القائمة"
+        ]
+      ],
+      "download": "نزّل النسخ الثلاث (ZIP)",
+      "instructions": "لطباعة الأسئلة التي تنتظر دليلا فقط، فك ضغط الملف وافتح Checklist-ar.html وحدد اختياراتك ثم اختر طباعة جدول الاجتماع."
+    }
+  }
+}

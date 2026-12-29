@@ -1,6 +1,6 @@
 {
   "published": "2026-12-29T05:12:12+03:30",
-  "modified": "2026-12-29T08:57:11+03:30",
+  "modified": "2026-12-29T09:31:54+03:30",
   "hashes": {
     "pass-rates.csv": "73ce96a3859373c614a26324852154c7f9efffadadf768276536ab37e8ba4f20",
     "same-average.csv": "c8bb81c882bafad43040980787bc237db1a969c5b7e1e4508d6f6de5b4f00b9e",
@@ -93,7 +93,8 @@
       "agreeDownload": "Test a third check offline with the data and code (ZIP)",
       "agreeData": "Compare the three pairs by file (CSV)",
       "agreeRefs": "DocuBench reference answers",
-      "agreeLink": "When three agree"
+      "agreeLink": "When three agree",
+      "pilot": "Check six more claims alongside the document pass rate"
     },
     "fa": {
       "note": "با کمک هوش مصنوعی تهیه شده و بازبینی مستقل نشده است.",
@@ -172,7 +173,8 @@
       "agreeDownload": "آزمون آفلاین سامانهٔ سوم با داده و کد (ZIP)",
       "agreeData": "مقایسهٔ سه جفت سامانه به تفکیک فایل (CSV)",
       "agreeRefs": "پاسخ‌های مرجع DocuBench",
-      "agreeLink": "توافق سه سامانه"
+      "agreeLink": "توافق سه سامانه",
+      "pilot": "شش ادعای دیگر را در کنار نرخ قبولی اسناد بررسی کنید"
     },
     "ar": {
       "note": "أُعدّ بمساعدة الذكاء الاصطناعي ولم يخضع لمراجعة مستقلة.",
@@ -251,7 +253,8 @@
       "agreeDownload": "اختبر فائدة النظام الثالث دون اتصال مع البيانات والشفرة (ZIP)",
       "agreeData": "قارن الأزواج الثلاثة حسب الملف (CSV)",
       "agreeRefs": "الإجابات المرجعية في DocuBench",
-      "agreeLink": "عند اتّفاق ثلاثة"
+      "agreeLink": "عند اتّفاق ثلاثة",
+      "pilot": "راجع ستة ادعاءات أخرى إلى جانب نسبة نجاح المستندات"
     }
   }
 }
