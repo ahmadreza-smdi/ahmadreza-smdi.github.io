@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/press.html"
 language: "en"
 title: "Ahmadreza Samadi press kit, biography and founder roles"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-29T07:23:53+03:30"}]
+dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-29T11:43:50+03:30"}]
 ---
 
 Ahmadreza Samadi
@@ -277,6 +277,8 @@ For written questions about published work or factual corrections, email [ahmadr
 - [Why an AI summary can miss a clause, with a 60-case source check](https://a-samadi.com/studies/ai-summary-missing-clauses/)
 
 - [AI use in small and large firms across Europe, with 27 country comparisons](https://a-samadi.com/studies/ai-adoption-gap/)
+
+- [Where did AI use grow fastest? Compare three firm sizes in the EU, 2024–26](https://a-samadi.com/tools/ai-use-by-firm-size/)
 
 - [Business AI buyer’s guide with review costs, supplier tests and study references](https://a-samadi.com/studies/business-ai/)
 

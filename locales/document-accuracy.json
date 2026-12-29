@@ -1,6 +1,6 @@
 {
   "published": "2026-12-29T05:12:12+03:30",
-  "modified": "2026-12-29T11:07:32+03:30",
+  "modified": "2026-12-29T11:43:50+03:30",
   "hashes": {
     "pass-rates.csv": "73ce96a3859373c614a26324852154c7f9efffadadf768276536ab37e8ba4f20",
     "same-average.csv": "c8bb81c882bafad43040980787bc237db1a969c5b7e1e4508d6f6de5b4f00b9e",
@@ -96,7 +96,8 @@
       "agreeLink": "When three agree",
       "pilot": "Check six more claims alongside the document pass rate",
       "finder": "Find the four document accuracy tables and check their columns",
-      "sample": "See which 9 silent choices a two-document test would leave out"
+      "sample": "See which 9 silent choices a two-document test would leave out",
+      "firmSize": "Check the row and year. Which 2026 AI use figure applies to a Spanish firm of 80 people?"
     },
     "fa": {
       "note": "با کمک هوش مصنوعی تهیه شده و بازبینی مستقل نشده است.",
@@ -178,7 +179,8 @@
       "agreeLink": "توافق سه سامانه",
       "pilot": "شش ادعای دیگر را در کنار نرخ قبولی اسناد بررسی کنید",
       "finder": "چهار جدول دقت اسناد و نام ستون‌های آن‌ها را پیدا کنید",
-      "sample": "کدام ۹ انتخاب بدون ذکر اختلاف از آزمون دو سندی حذف می‌شود؟"
+      "sample": "کدام ۹ انتخاب بدون ذکر اختلاف از آزمون دو سندی حذف می‌شود؟",
+      "firmSize": "ردیف و سال را بررسی کنید. کدام نرخ استفاده از هوش مصنوعی در سال ۲۰۲۶ به یک شرکت ۸۰ نفره در اسپانیا مربوط است؟"
     },
     "ar": {
       "note": "أُعدّ بمساعدة الذكاء الاصطناعي ولم يخضع لمراجعة مستقلة.",
@@ -260,7 +262,8 @@
       "agreeLink": "عند اتّفاق ثلاثة",
       "pilot": "راجع ستة ادعاءات أخرى إلى جانب نسبة نجاح المستندات",
       "finder": "اعثر على جداول دقة المستندات الأربعة وافحص أعمدتها",
-      "sample": "اكتشف الردود التسعة التي سيستبعدها اختبار يقتصر على حالات المستندين"
+      "sample": "اكتشف الردود التسعة التي سيستبعدها اختبار يقتصر على حالات المستندين",
+      "firmSize": "تحقق من الصف والسنة. أي نسبة لاستخدام الذكاء الاصطناعي في ٢٠٢٦ تنطبق على شركة إسبانية يعمل فيها ٨٠ شخصا؟"
     }
   }
 }

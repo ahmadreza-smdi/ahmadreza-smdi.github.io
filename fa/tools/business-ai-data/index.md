@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/tools/business-ai-data/"
 language: "fa"
 title: "جست‌وجوی داده‌های هوش مصنوعی در کسب‌وکار | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/tools/business-ai-data/#tool", "dateModified": "2026-12-29T11:07:32+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/tools/business-ai-data/#tool", "dateModified": "2026-12-29T11:43:50+03:30"}]
 ---
 
 # جست‌وجوی داده‌های هوش مصنوعی در کسب‌وکار
@@ -137,6 +137,8 @@ dates: [{"entity": "https://a-samadi.com/fa/tools/business-ai-data/#tool", "date
 یک حالت تخصیص قیمت به مسائل · ۷ ردیف داده · [seven-quotes.csv](https://a-samadi.com/studies/ai-cost-per-resolution/seven-quotes.csv) · [پژوهش](https://a-samadi.com/fa/studies/ai-cost-per-resolution/)
 
 ## استفاده از هوش مصنوعی در بنگاه‌ها
+
+[مقایسهٔ شرکت‌های کوچک، متوسط و بزرگ در ۲۷ کشور اتحادیهٔ اروپا از ۲۰۲۴ تا ۲۰۲۶](https://a-samadi.com/fa/tools/ai-use-by-firm-size/#countries)
 
 گروه پیمایش به تفکیک سال و کاربرد · ۱۱۹۲ ردیف داده · [groups.csv](https://a-samadi.com/studies/business-ai-adoption/groups.csv) · [پژوهش](https://a-samadi.com/fa/studies/business-ai-adoption/)
 

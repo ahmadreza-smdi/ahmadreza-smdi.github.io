@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/ai-document-accuracy/"
 language: "fa"
 title: "دقت استخراج اسناد و نرخ قبولی | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/ai-document-accuracy/#page", "datePublished": "2026-12-29T05:12:12+03:30", "dateModified": "2026-12-29T11:07:32+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/ai-document-accuracy/#page", "datePublished": "2026-12-29T05:12:12+03:30", "dateModified": "2026-12-29T11:43:50+03:30"}]
 ---
 
 استخراج اطلاعات از سند با هوش مصنوعی · آزمون خریدار
@@ -155,5 +155,7 @@ Claude Sonnet 5 و GPT-5.5 بر سر ۴۹۶ فیلد توافق داشتند. ش
 [چهار جدول دقت اسناد و نام ستون‌های آن‌ها را پیدا کنید](https://a-samadi.com/fa/tools/business-ai-data/#ai-document-accuracy-pass-rates)
 
 [کدام ۹ انتخاب بدون ذکر اختلاف از آزمون دو سندی حذف می‌شود؟](https://a-samadi.com/fa/tools/ai-document-sample/#compare)
+
+[ردیف و سال را بررسی کنید. کدام نرخ استفاده از هوش مصنوعی در سال ۲۰۲۶ به یک شرکت ۸۰ نفره در اسپانیا مربوط است؟](https://a-samadi.com/fa/tools/ai-use-by-firm-size/#spain)
 
 [ممکن است هر دو سامانه روی پاسخی اشتباه توافق کنند؟](https://a-samadi.com/fa/studies/ai-vendor-scorecard/) · [مقایسهٔ تأمین‌کنندگان هوش مصنوعی](https://a-samadi.com/fa/studies/business-ai/)

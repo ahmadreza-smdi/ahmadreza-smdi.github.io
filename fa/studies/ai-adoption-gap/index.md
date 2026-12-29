@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/ai-adoption-gap/"
 language: "fa"
 title: "آیا شکاف استفاده از هوش مصنوعی در اروپا کمتر شد؟"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/ai-adoption-gap/#page", "dateModified": "2026-12-28T23:00:11+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/ai-adoption-gap/#page", "dateModified": "2026-12-29T11:43:50+03:30"}]
 ---
 
 هوش مصنوعی در شرکت‌های اروپایی · ۲۰۲۵ تا ۲۰۲۶
@@ -81,6 +81,8 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-adoption-gap/#page", "dat
 ## آمار کشور مورد نظر را بررسی کنید
 
 برای دیدن چهار نرخ و محاسبهٔ تغییر، نام کشور را انتخاب کنید. فاصله برابر با سهم گروه بزرگ منهای سهم گروه کوچک است. هلند به دلیل وجود علامت هشدار در جدول منبع جداگانه آمده است.
+
+[استفاده از هوش مصنوعی در کدام گروه بیشتر افزایش یافت؟ تغییرات دو سال را برای سه اندازهٔ شرکت مقایسه کنید.](https://a-samadi.com/fa/tools/ai-use-by-firm-size/)
 
 ### افزایش فاصله در ۱۹ کشور
 

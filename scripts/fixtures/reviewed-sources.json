@@ -2767,72 +2767,83 @@
     "prose_sha256": "e9b1c0e3ea92b83067dc09e78100c170ff07ccdb581a92dfaafe61c57f6c6049"
   },
   "studies/ai-adoption-gap/index.html": {
+    "prose_sha256": "673eea50de6ba67c40194a672b3624064d207c12860860dc756bd4672959f2c6",
     "references": [
-      "https://a-samadi.com/studies/ai-adoption-gap/countries.csv",
-      "https://a-samadi.com/studies/ai-adoption-gap/reproduce.zip",
       "https://a-samadi.com/about.html",
-      "https://a-samadi.com/writing/ai-cost-per-verified-result.html",
-      "https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20261215-2",
-      "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en",
-      "https://a-samadi.com/studies/ai-adoption-gap/",
-      "https://a-samadi.com/studies/business-ai-adoption/",
-      "https://a-samadi.com/studies/business-ai-adoption/reproduce.zip",
-      "https://a-samadi.com/studies/business-ai/",
-      "https://a-samadi.com/studies/ai-adoption-gap/samadi-ai-adoption-gap-en.ris",
       "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?lang=EN&freq=A&sizeclas=10-49&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&geo=EU27_2020&sinceTimePeriod=2025&untilTimePeriod=2026",
       "https://www.youtube.com/watch?v=NWkIy-IHyzI&t=210s",
+      "https://a-samadi.com/writing/ai-cost-per-verified-result.html",
       "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_airnus/default/table?lang=en",
-      "https://github.com/ahmadreza-smdi/ai-adoption-gap/blob/barriers-v1.0.0/barriers/README.md"
+      "https://github.com/ahmadreza-smdi/ai-adoption-gap/blob/barriers-v1.0.0/barriers/README.md",
+      "https://a-samadi.com/tools/ai-use-by-firm-size/",
+      "#country-bg",
+      "#data",
+      "#country-hr",
+      "#data",
+      "#country-cz",
+      "#data",
+      "#country-ee",
+      "#data",
+      "#country-fr",
+      "#data",
+      "#country-de",
+      "#data",
+      "#country-el",
+      "#data",
+      "#country-hu",
+      "#data",
+      "#country-ie",
+      "#data",
+      "#country-it",
+      "#data",
+      "#country-lv",
+      "#data",
+      "#country-lt",
+      "#data",
+      "#country-lu",
+      "#data",
+      "#country-mt",
+      "#data",
+      "#country-pl",
+      "#data",
+      "#country-pt",
+      "#data",
+      "#country-ro",
+      "#data",
+      "#country-sk",
+      "#data",
+      "#country-es",
+      "#data",
+      "#country-at",
+      "#data",
+      "#country-be",
+      "#data",
+      "#country-cy",
+      "#data",
+      "#country-dk",
+      "#data",
+      "#country-fi",
+      "#data",
+      "#country-si",
+      "#data",
+      "#country-se",
+      "#data",
+      "#country-nl",
+      "#data",
+      "https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20261215-2",
+      "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en",
+      "https://a-samadi.com/studies/business-ai/",
+      "https://a-samadi.com/studies/ai-adoption-gap/",
+      "https://a-samadi.com/studies/ai-adoption-gap/samadi-ai-adoption-gap-en.ris",
+      "https://a-samadi.com/studies/business-ai-adoption/",
+      "https://a-samadi.com/studies/business-ai-adoption/reproduce.zip",
+      "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en"
     ],
     "passages": [
       {
         "sha256": "ab7bbb9683c8c4964b1ec15c9481a968098c588d3e9b7563acd8aa2a9db54959",
         "sources": [
           "https://a-samadi.com/about.html"
-        ]
-      },
-      {
-        "sha256": "b054674dbdedaeba349ce0eaa91e78c50964606dc4395898e49195e81328fe8e",
-        "sources": [
-          "https://a-samadi.com/writing/ai-cost-per-verified-result.html"
-        ]
-      },
-      {
-        "sha256": "b38e7581409fb78eb287a62879bc781be89590770d77da96bf6a4c9e03f0bc86",
-        "sources": [
-          "https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20261215-2"
-        ]
-      },
-      {
-        "sha256": "9af8e6afe422f0a8ff1e651a910e83a90559f0fcd1d02d272fedf98e027c805e",
-        "sources": [
-          "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en"
-        ]
-      },
-      {
-        "sha256": "a44cdbd7ef283ebf21c80f2aad1d30424b8bf3dd59726b4c076cb7fae9303c81",
-        "sources": [
-          "https://a-samadi.com/studies/ai-adoption-gap/"
-        ]
-      },
-      {
-        "sha256": "e7ce255427876daf50c6abd27eb3c8ae0ee155857ae6ffd27a6c243173d1486d",
-        "sources": [
-          "https://a-samadi.com/studies/business-ai-adoption/",
-          "https://a-samadi.com/studies/business-ai-adoption/reproduce.zip",
-          "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en"
-        ]
-      },
-      {
-        "sha256": "16adc90c277159bf3f0c86244e2d71530ebd3226fdc3aad491d592af186dc909",
-        "sources": [
-          "https://a-samadi.com/studies/business-ai/"
-        ]
-      },
-      {
-        "sha256": "ccb0c84391a706d3af48ee3dba494f792d0a853c8b20d95c4b471cae36c56357",
-        "sources": [
-          "https://a-samadi.com/studies/ai-adoption-gap/samadi-ai-adoption-gap-en.ris"
         ]
       },
       {
@@ -2848,48 +2859,215 @@
         ]
       },
       {
+        "sha256": "b054674dbdedaeba349ce0eaa91e78c50964606dc4395898e49195e81328fe8e",
+        "sources": [
+          "https://a-samadi.com/writing/ai-cost-per-verified-result.html"
+        ]
+      },
+      {
         "sha256": "896507a3141b8b4faedc7cd0367f51c0cd65d021cf62b5b7e142a9e904e0c552",
         "sources": [
           "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_airnus/default/table?lang=en",
           "https://github.com/ahmadreza-smdi/ai-adoption-gap/blob/barriers-v1.0.0/barriers/README.md"
         ]
-      }
-    ],
-    "prose_sha256": "62b6ff1313ec1b12cf462ccd0f288e983b468ecbc0e299561b1bd142cce79334"
-  },
-  "fa/studies/ai-adoption-gap/index.html": {
-    "references": [
-      "https://a-samadi.com/studies/ai-adoption-gap/countries.csv",
-      "https://a-samadi.com/studies/ai-adoption-gap/reproduce.zip",
-      "https://a-samadi.com/fa/about.html",
-      "https://a-samadi.com/fa/writing/ai-cost-per-verified-result.html",
-      "https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20261215-2",
-      "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en",
-      "https://a-samadi.com/fa/studies/ai-adoption-gap/",
-      "https://a-samadi.com/fa/studies/business-ai-adoption/",
-      "https://a-samadi.com/studies/business-ai-adoption/reproduce.zip",
-      "https://a-samadi.com/fa/studies/business-ai/",
-      "https://a-samadi.com/fa/studies/ai-adoption-gap/samadi-ai-adoption-gap-fa.ris",
-      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?lang=EN&freq=A&sizeclas=10-49&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&geo=EU27_2020&sinceTimePeriod=2025&untilTimePeriod=2026",
-      "https://www.youtube.com/watch?v=NWkIy-IHyzI&t=210s",
-      "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_airnus/default/table?lang=en",
-      "https://github.com/ahmadreza-smdi/ai-adoption-gap/blob/barriers-v1.0.0/barriers/README.fa.md"
-    ],
-    "passages": [
+      },
       {
-        "sha256": "3b53395284fbd99878ee40e766cb83b08ce42592a16cc4532cc815367dbe0d35",
+        "sha256": "59a6bc3b92300593460e9a6cc86c11a6c9d5eb4a41ea00d36aa65ecbaaa3eba6",
         "sources": [
-          "https://a-samadi.com/fa/about.html"
+          "https://a-samadi.com/tools/ai-use-by-firm-size/"
         ]
       },
       {
-        "sha256": "4d2b3b0d1656139b313e26886e457e153b794cd42a53930942f356cf5605e612",
+        "sha256": "940b37758beb56bf53dae135baf383706e47dd0ad048488b5a00db1af2a10fe6",
         "sources": [
-          "https://a-samadi.com/fa/writing/ai-cost-per-verified-result.html"
+          "#country-bg",
+          "#data"
         ]
       },
       {
-        "sha256": "24169b228fb871db7450b256faafc9f16b03835203f6bf3a9671abd496b9b2b0",
+        "sha256": "08e96cb07c4271e7539989dba2ee12ae05513cb15efbfce83177f2db59b9e7b9",
+        "sources": [
+          "#country-hr",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "4a268268225b89163b6475cb4c769e89b66bccb2712b7d5cd2fa8fee6589d36a",
+        "sources": [
+          "#country-cz",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "2ab830de49a0ab1502a6f44b26661af46fed333a3f04a93371074dcd3f9cec49",
+        "sources": [
+          "#country-ee",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "f697b4cd3fb092694667a36d4b3bbb4ef8250a607e2b56c58fd32bf125f2afdd",
+        "sources": [
+          "#country-fr",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "bc9386080edf164fb0dd4016734758339ff3692aa46c6f9a7f77b286249ef747",
+        "sources": [
+          "#country-de",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "340ef8cb4ba54d6e83009cb8cd55b5bca7e58fbf74a25ed4f4b14d584ba18f7a",
+        "sources": [
+          "#country-el",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "69e972b8cc8ec24ace1714a292629c2e4cc2415c65156ea3c22e526100e073bf",
+        "sources": [
+          "#country-hu",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "03eb52b5100be3756552d1651b91026530360e86a887fa977eb07686cc77e302",
+        "sources": [
+          "#country-ie",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "ad1e84ca7d314460f9ebd92b2a085fb47e05a5479c88e8a2a3c7832bfd65dffe",
+        "sources": [
+          "#country-it",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "3eae8d275468f93d55303e3e69ff38a50007524a956b2cfde7fb3d48fdfb8ee7",
+        "sources": [
+          "#country-lv",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "a8bb6852a73b09672590123e22a3248b69d26c8c14c296d53463b2cc8ef72736",
+        "sources": [
+          "#country-lt",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "746cb4c1458dbf8904724d4bee4662c18e62fe4e682b94cbbe78c16c16841726",
+        "sources": [
+          "#country-lu",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "42f2f5781c703f611dcac2ded89ee9f7c6c5e1251dedc9f793bd974648caeb03",
+        "sources": [
+          "#country-mt",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "4ae759f08b0c418732262e1ec98fbe6eefa08cc14ce7f73f9b173274a3fa6a5d",
+        "sources": [
+          "#country-pl",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "590d27cb807f0ebdb4e05d94d263fd99d15146762bb83e8d7f7af564130fe310",
+        "sources": [
+          "#country-pt",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "e82e3464ea4f63b74b1531d260e0582234de36e6a81bc79a1957082eb25bc106",
+        "sources": [
+          "#country-ro",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "2ea5934a8fe885cf170b69b44c5909bcd060faf68c65d08820ce5ff729993841",
+        "sources": [
+          "#country-sk",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "a8ae2cd27e719ae93c46d471ea00d95c647254093e8dd73c897e71025d448e3b",
+        "sources": [
+          "#country-es",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "67eb5b5883fe8d9f49ef1ef93d9f0738ee1bdfc59e2b1803cecd9c1ecc420518",
+        "sources": [
+          "#country-at",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "92cd022ad4ac784930a96e23f21e8fde4c9b898e0f6703502aa4f85ec630dc5e",
+        "sources": [
+          "#country-be",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "3e48e64ae81f7a28e2da1d4737495ce3a8434f715a1bb8d261904c97c2e31f10",
+        "sources": [
+          "#country-cy",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "fef31f040c6b2718c6530f80784d41a4c955b095f63de4848afc0614ea10c5a2",
+        "sources": [
+          "#country-dk",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "6f888353bd61ff1b194c9460c4d918b572f8c3a1570d8d05f3cd413d98d8d704",
+        "sources": [
+          "#country-fi",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "b2d996a499ff69a49eb88376fde41a0d8ec50469991ce0838d89b09f5eda0196",
+        "sources": [
+          "#country-si",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "0507626145d885e184310d39525bd3910e8a6cf404b6963c2de3565b2aa071fe",
+        "sources": [
+          "#country-se",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "99e71c7fc6ee48035121a26c83e2e1d491382f6aef47ce98b44564692ce4d9a1",
+        "sources": [
+          "#country-nl",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "b38e7581409fb78eb287a62879bc781be89590770d77da96bf6a4c9e03f0bc86",
         "sources": [
           "https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20261215-2"
         ]
@@ -2901,29 +3079,111 @@
         ]
       },
       {
-        "sha256": "164f90e751457278e2d5ad62ed986bd7af73e79a2504f50f5bb730b9a5dbcc32",
+        "sha256": "16adc90c277159bf3f0c86244e2d71530ebd3226fdc3aad491d592af186dc909",
         "sources": [
-          "https://a-samadi.com/fa/studies/ai-adoption-gap/"
+          "https://a-samadi.com/studies/business-ai/"
         ]
       },
       {
-        "sha256": "b50d03d5101ac52ce45f88182ac1583bf34a320cef1ffbe9ac28e8d3ec75e7ba",
+        "sha256": "a44cdbd7ef283ebf21c80f2aad1d30424b8bf3dd59726b4c076cb7fae9303c81",
         "sources": [
-          "https://a-samadi.com/fa/studies/business-ai-adoption/",
+          "https://a-samadi.com/studies/ai-adoption-gap/"
+        ]
+      },
+      {
+        "sha256": "ccb0c84391a706d3af48ee3dba494f792d0a853c8b20d95c4b471cae36c56357",
+        "sources": [
+          "https://a-samadi.com/studies/ai-adoption-gap/samadi-ai-adoption-gap-en.ris"
+        ]
+      },
+      {
+        "sha256": "e7ce255427876daf50c6abd27eb3c8ae0ee155857ae6ffd27a6c243173d1486d",
+        "sources": [
+          "https://a-samadi.com/studies/business-ai-adoption/",
           "https://a-samadi.com/studies/business-ai-adoption/reproduce.zip",
           "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en"
         ]
-      },
+      }
+    ]
+  },
+  "fa/studies/ai-adoption-gap/index.html": {
+    "prose_sha256": "807991a5b4a060bb9bdcd419737d7ce6b3a96bf4abadc545bbc0c82bac532040",
+    "references": [
+      "https://a-samadi.com/fa/about.html",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?lang=EN&freq=A&sizeclas=10-49&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&geo=EU27_2020&sinceTimePeriod=2025&untilTimePeriod=2026",
+      "https://www.youtube.com/watch?v=NWkIy-IHyzI&t=210s",
+      "https://a-samadi.com/fa/writing/ai-cost-per-verified-result.html",
+      "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_airnus/default/table?lang=en",
+      "https://github.com/ahmadreza-smdi/ai-adoption-gap/blob/barriers-v1.0.0/barriers/README.fa.md",
+      "https://a-samadi.com/fa/tools/ai-use-by-firm-size/",
+      "#country-de",
+      "#data",
+      "#country-ee",
+      "#data",
+      "#country-sk",
+      "#data",
+      "#country-es",
+      "#data",
+      "#country-it",
+      "#data",
+      "#country-ie",
+      "#data",
+      "#country-bg",
+      "#data",
+      "#country-ro",
+      "#data",
+      "#country-fr",
+      "#data",
+      "#country-lv",
+      "#data",
+      "#country-pl",
+      "#data",
+      "#country-lu",
+      "#data",
+      "#country-lt",
+      "#data",
+      "#country-mt",
+      "#data",
+      "#country-hu",
+      "#data",
+      "#country-pt",
+      "#data",
+      "#country-cz",
+      "#data",
+      "#country-hr",
+      "#data",
+      "#country-el",
+      "#data",
+      "#country-at",
+      "#data",
+      "#country-si",
+      "#data",
+      "#country-be",
+      "#data",
+      "#country-dk",
+      "#data",
+      "#country-se",
+      "#data",
+      "#country-fi",
+      "#data",
+      "#country-cy",
+      "#data",
+      "#country-nl",
+      "#data",
+      "https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20261215-2",
+      "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en",
+      "https://a-samadi.com/fa/studies/business-ai/",
+      "https://a-samadi.com/fa/studies/ai-adoption-gap/",
+      "https://a-samadi.com/fa/studies/ai-adoption-gap/samadi-ai-adoption-gap-fa.ris",
+      "https://a-samadi.com/fa/studies/business-ai-adoption/",
+      "https://a-samadi.com/studies/business-ai-adoption/reproduce.zip",
+      "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en"
+    ],
+    "passages": [
       {
-        "sha256": "4289f893735ded08db2487a3a3f12515827b4ae9abce62715f82fa152f2a5231",
+        "sha256": "3b53395284fbd99878ee40e766cb83b08ce42592a16cc4532cc815367dbe0d35",
         "sources": [
-          "https://a-samadi.com/fa/studies/business-ai/"
-        ]
-      },
-      {
-        "sha256": "77e27fd8b3da9008a3aea5b27b417d3e1ebce315d99ea62a561640baf51761db",
-        "sources": [
-          "https://a-samadi.com/fa/studies/ai-adoption-gap/samadi-ai-adoption-gap-fa.ris"
+          "https://a-samadi.com/fa/about.html"
         ]
       },
       {
@@ -2939,14 +3199,252 @@
         ]
       },
       {
+        "sha256": "4d2b3b0d1656139b313e26886e457e153b794cd42a53930942f356cf5605e612",
+        "sources": [
+          "https://a-samadi.com/fa/writing/ai-cost-per-verified-result.html"
+        ]
+      },
+      {
         "sha256": "38730b10e871b923dd4a4f6b1ddb47ce365806177cf3dc1e7ae39f138b12fb6b",
         "sources": [
           "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_airnus/default/table?lang=en",
           "https://github.com/ahmadreza-smdi/ai-adoption-gap/blob/barriers-v1.0.0/barriers/README.fa.md"
         ]
+      },
+      {
+        "sha256": "638c56c4b2431f388eab487c0d71844d765dd1b9f5f815b77644288ed6aece92",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-use-by-firm-size/"
+        ]
+      },
+      {
+        "sha256": "702898032a522b60853bfb1b7fc6d41221a6321d8e953cbf385998af84b0a026",
+        "sources": [
+          "#country-de",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "24b71d360682bb4345b4c054a3d0f2dc8c247503fa64a8972b95b8c8ec6b5cbf",
+        "sources": [
+          "#country-ee",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "5e8260fa0739e8be751fcb9c5532d2947ac422593440116645f0327e0c8965d6",
+        "sources": [
+          "#country-sk",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "8b1f638c8fb47e417ea200055736b7ffe8d26e46cf7537e80c9c3570e9ab51b9",
+        "sources": [
+          "#country-es",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "1139664ac26e00ba02784c013a3cbffcd2e2f05adc026bd461252db90e27156b",
+        "sources": [
+          "#country-it",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "fa092864589cd30d0858d2d5ddc1c065b616c199cf6f9aad08e22e08ec3d6eb3",
+        "sources": [
+          "#country-ie",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "8488fd976a29cb607d7dd7715b12779ce304c94635021854188e0575c4ad3abf",
+        "sources": [
+          "#country-bg",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "300a7bb3ad750de4fab8d2caa4d900e3fc4cea7cc733540a1f180c4a30717309",
+        "sources": [
+          "#country-ro",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "76bd3cf4e020462fd8bd041038c026d8c2576926c555b0d904098077076f2897",
+        "sources": [
+          "#country-fr",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "24eeaec47cc2d3515b665d035eb2f78a14ae41995c34230beee53bba1cf8bab4",
+        "sources": [
+          "#country-lv",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "40cdc34ba03ebede8bdf2037ef94c4cd131b8d22db64ddab9f854aa399116802",
+        "sources": [
+          "#country-pl",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "4ce542c24be60ab78c7fd82a9d1ec4b4b697cfc33adebf05f76a21fe9872d08a",
+        "sources": [
+          "#country-lu",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "8b2995c0ef79a9ef97b06ffca1dfaf21590225a8fd8ff6bef22f0acfa8255fba",
+        "sources": [
+          "#country-lt",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "0ffdfd922824eae05e19e8119084710842b3d98899c50d72b8804a44bf58b449",
+        "sources": [
+          "#country-mt",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "66477842866a2865afa9c474e270d7c0964273e407d04b1e9794e44da6d70926",
+        "sources": [
+          "#country-hu",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "aaa564482019a03f629b0a525d10466b8687c735692317154884571de7e8a6ea",
+        "sources": [
+          "#country-pt",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "f7f63e42bf9728e151a0c0a4278957fe149cf1018e7d5173de1cb94f4f4b588c",
+        "sources": [
+          "#country-cz",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "af497666c805414a5366db159ea3bc66a139af5d7593fff3f64caecd12631e6f",
+        "sources": [
+          "#country-hr",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "de87686df975752560e7ea8fc9e1a1f2b9094ffa9577905e231aba767e4758b7",
+        "sources": [
+          "#country-el",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "af42225558caafdb8e49bad4ae217ee345d00a1f63452f990615c80f8bf3e25e",
+        "sources": [
+          "#country-at",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "b661ae26941089616e696bb8ed9cbaccb4cfe2231e7e398eb5593c0cde01cf2d",
+        "sources": [
+          "#country-si",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "49528115b6205c47ad139ce8774f19da11aea05d9fd2079cfac5e1f26e0af395",
+        "sources": [
+          "#country-be",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "f317a673dc5d212cb7f162d5bb944d9da9b69a0714353435362b36c62d0e7b62",
+        "sources": [
+          "#country-dk",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "15e2d626225f0b5da5dd2ee35f61861226f6bff5fb8942135b1f5857ea5638f7",
+        "sources": [
+          "#country-se",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "1c4c21dab8620e1b8b2b22e986fb1b6d5bbb9e0bbb209882961abd317e218417",
+        "sources": [
+          "#country-fi",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "1819008236efe1ffaa6d9e5ce72b41b1d6770bce5e526aea5444d7221bc2cf4a",
+        "sources": [
+          "#country-cy",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "a49a195bc77810ce94eb350e00f2cd557243ad2f86a4a7c523052289912a2e5d",
+        "sources": [
+          "#country-nl",
+          "#data"
+        ]
+      },
+      {
+        "sha256": "24169b228fb871db7450b256faafc9f16b03835203f6bf3a9671abd496b9b2b0",
+        "sources": [
+          "https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20261215-2"
+        ]
+      },
+      {
+        "sha256": "9af8e6afe422f0a8ff1e651a910e83a90559f0fcd1d02d272fedf98e027c805e",
+        "sources": [
+          "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en"
+        ]
+      },
+      {
+        "sha256": "4289f893735ded08db2487a3a3f12515827b4ae9abce62715f82fa152f2a5231",
+        "sources": [
+          "https://a-samadi.com/fa/studies/business-ai/"
+        ]
+      },
+      {
+        "sha256": "164f90e751457278e2d5ad62ed986bd7af73e79a2504f50f5bb730b9a5dbcc32",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-adoption-gap/"
+        ]
+      },
+      {
+        "sha256": "77e27fd8b3da9008a3aea5b27b417d3e1ebce315d99ea62a561640baf51761db",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-adoption-gap/samadi-ai-adoption-gap-fa.ris"
+        ]
+      },
+      {
+        "sha256": "b50d03d5101ac52ce45f88182ac1583bf34a320cef1ffbe9ac28e8d3ec75e7ba",
+        "sources": [
+          "https://a-samadi.com/fa/studies/business-ai-adoption/",
+          "https://a-samadi.com/studies/business-ai-adoption/reproduce.zip",
+          "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en"
+        ]
       }
-    ],
-    "prose_sha256": "f7f6141bb4eeb2f01a286769d018119dc15b26a2de2c8c8524c6a20d6447e382"
+    ]
   },
   "studies/business-ai/index.html": {
     "references": [
@@ -5083,7 +5581,7 @@
     ]
   },
   "press.html": {
-    "prose_sha256": "61b38d73fb125f8f501f8f05d9f17549b2314df92c7f5d586fec84ad95a0b849",
+    "prose_sha256": "7e789c1c589e66ee860e59e17ce6d3bda6845e0db6591c37c533e6359a1d83a5",
     "references": [
       "#founder-roles",
       "/studies/business-ai/#photo-test",
@@ -7838,7 +8336,7 @@
     ]
   },
   "studies/ai-document-accuracy/index.html": {
-    "prose_sha256": "46bc933d9fe338d14a4aa49f42c0eda383cf76f007e6b7adfc8a7d895d37f3ff",
+    "prose_sha256": "4e75d1717ba6cf814b671ae3cde6e080fe2b80972f5502fc1b95315c10f336b9",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/studies/ai-document-accuracy/same-average.csv",
@@ -7864,6 +8362,7 @@
       "https://a-samadi.com/tools/ai-pilot-checklist/",
       "https://a-samadi.com/tools/business-ai-data/#ai-document-accuracy-pass-rates",
       "https://a-samadi.com/tools/ai-document-sample/#compare",
+      "https://a-samadi.com/tools/ai-use-by-firm-size/#spain",
       "https://a-samadi.com/studies/ai-vendor-scorecard/",
       "https://a-samadi.com/studies/business-ai/"
     ],
@@ -7978,6 +8477,12 @@
         ]
       },
       {
+        "sha256": "d8c9d5e58f40db1533eb6f28ac2bba598260bd0d473dc44210a9bfd2862fb2ae",
+        "sources": [
+          "https://a-samadi.com/tools/ai-use-by-firm-size/#spain"
+        ]
+      },
+      {
         "sha256": "fba144c6360bdddacf5d9e2007beb10c2f3c31f65e5a9092c03f76257f3cb7d6",
         "sources": [
           "https://a-samadi.com/studies/ai-vendor-scorecard/",
@@ -7987,7 +8492,7 @@
     ]
   },
   "fa/studies/ai-document-accuracy/index.html": {
-    "prose_sha256": "5033686dd86df879c5b8dcc94b5b261dbd6c98afc4184206b70be468761d8c0e",
+    "prose_sha256": "8ab5bfc109a4c00e979516b8f1e3b3a2bf8af9ec347f3b6508640b28f62a842e",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/studies/ai-document-accuracy/same-average.csv",
@@ -8013,6 +8518,7 @@
       "https://a-samadi.com/fa/tools/ai-pilot-checklist/",
       "https://a-samadi.com/fa/tools/business-ai-data/#ai-document-accuracy-pass-rates",
       "https://a-samadi.com/fa/tools/ai-document-sample/#compare",
+      "https://a-samadi.com/fa/tools/ai-use-by-firm-size/#spain",
       "https://a-samadi.com/fa/studies/ai-vendor-scorecard/",
       "https://a-samadi.com/fa/studies/business-ai/"
     ],
@@ -8127,6 +8633,12 @@
         ]
       },
       {
+        "sha256": "59324d9ffb77477494487cd5af4fdf610a8ee4466d0e121e04452e132e5456fe",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-use-by-firm-size/#spain"
+        ]
+      },
+      {
         "sha256": "7e53ed540516fc43e80365053d5a9fde33a8f801cce739f84dc46eb0ae19c012",
         "sources": [
           "https://a-samadi.com/fa/studies/ai-vendor-scorecard/",
@@ -8136,7 +8648,7 @@
     ]
   },
   "ar/studies/ai-document-accuracy/index.html": {
-    "prose_sha256": "54292f3c15929cb4b1bf4175b020bc4ec892c72acb19045ef0e91291cafddb90",
+    "prose_sha256": "9d418ff74367e6730553cae58f37b3e97aadb4fa60b4a0748503e676c34c01c8",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/studies/ai-document-accuracy/same-average.csv",
@@ -8162,6 +8674,7 @@
       "https://a-samadi.com/ar/tools/ai-pilot-checklist/",
       "https://a-samadi.com/ar/tools/business-ai-data/#ai-document-accuracy-pass-rates",
       "https://a-samadi.com/ar/tools/ai-document-sample/#compare",
+      "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#spain",
       "https://a-samadi.com/ar/studies/ai-vendor-scorecard/",
       "https://a-samadi.com/ar/studies/business-ai/"
     ],
@@ -8273,6 +8786,12 @@
         "sha256": "d8a904476837a02e8effda4e4e1d120be62cc2ff00d7b8a11d24e24c3a64c899",
         "sources": [
           "https://a-samadi.com/ar/tools/ai-document-sample/#compare"
+        ]
+      },
+      {
+        "sha256": "cb4e86041a6e4d70c9f5e0a467d3d1eea7693eb204ac068ce21cb492c082ae24",
+        "sources": [
+          "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#spain"
         ]
       },
       {
@@ -8557,7 +9076,7 @@
     ]
   },
   "tools/business-ai-data/index.html": {
-    "prose_sha256": "c4a2b5c402b79395ab92575c316ed88b0a6adc16bb346b528c0ed40c62aa48e8",
+    "prose_sha256": "d1900738936cd6782c1455cde0ccb9bf5da83a498b210cce4db641d381e1dcbc",
     "references": [
       "https://a-samadi.com/about.html",
       "#rates",
@@ -8630,6 +9149,7 @@
       "https://a-samadi.com/studies/ai-cost-per-resolution/",
       "https://a-samadi.com/studies/ai-cost-per-resolution/seven-quotes.csv",
       "https://a-samadi.com/studies/ai-cost-per-resolution/",
+      "https://a-samadi.com/tools/ai-use-by-firm-size/#countries",
       "https://a-samadi.com/studies/business-ai-adoption/groups.csv",
       "https://a-samadi.com/studies/business-ai-adoption/",
       "https://a-samadi.com/studies/business-ai-adoption/flags.csv",
@@ -8909,6 +9429,12 @@
         ]
       },
       {
+        "sha256": "5e9fb1a2887d7b3330113e5d7fe477ea0813d10fc82ad65659a70263a33b0143",
+        "sources": [
+          "https://a-samadi.com/tools/ai-use-by-firm-size/#countries"
+        ]
+      },
+      {
         "sha256": "ce5c867f0a3e268ae766372c8748240e0b7f9c91e1d2acae334b8d97126c6095",
         "sources": [
           "https://a-samadi.com/studies/business-ai-adoption/groups.csv",
@@ -8976,7 +9502,7 @@
     ]
   },
   "fa/tools/business-ai-data/index.html": {
-    "prose_sha256": "82b361662f25449b7186bc7287bac0fae2bc0645b6b56b5c0dae6e687df78b63",
+    "prose_sha256": "2c5d9181402a874a9b9caafa5b67ddb2ad75dfa58203276c07c59afba57e4ed3",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "#rates",
@@ -9049,6 +9575,7 @@
       "https://a-samadi.com/fa/studies/ai-cost-per-resolution/",
       "https://a-samadi.com/studies/ai-cost-per-resolution/seven-quotes.csv",
       "https://a-samadi.com/fa/studies/ai-cost-per-resolution/",
+      "https://a-samadi.com/fa/tools/ai-use-by-firm-size/#countries",
       "https://a-samadi.com/studies/business-ai-adoption/groups.csv",
       "https://a-samadi.com/fa/studies/business-ai-adoption/",
       "https://a-samadi.com/studies/business-ai-adoption/flags.csv",
@@ -9328,6 +9855,12 @@
         ]
       },
       {
+        "sha256": "c9966588ba9530de410b12b7324f69bafedd8aaccbeb9218837dfe384b5aa42a",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-use-by-firm-size/#countries"
+        ]
+      },
+      {
         "sha256": "a161f7baa31f7997280645dbae4b7071b895840d280de9f032119e44d0a31447",
         "sources": [
           "https://a-samadi.com/studies/business-ai-adoption/groups.csv",
@@ -9395,7 +9928,7 @@
     ]
   },
   "ar/tools/business-ai-data/index.html": {
-    "prose_sha256": "5a8b1c65a8b6755afae1d950b72c7e2c698f85d59741d87c4088847d880765cb",
+    "prose_sha256": "43a2d30f82319e09b3977d9776fb61132875a8968f372d33261c6ba02df51335",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "#rates",
@@ -9468,6 +10001,7 @@
       "https://a-samadi.com/ar/studies/ai-cost-per-resolution/",
       "https://a-samadi.com/studies/ai-cost-per-resolution/seven-quotes.csv",
       "https://a-samadi.com/ar/studies/ai-cost-per-resolution/",
+      "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#countries",
       "https://a-samadi.com/studies/business-ai-adoption/groups.csv",
       "https://a-samadi.com/studies/business-ai-adoption/",
       "https://a-samadi.com/studies/business-ai-adoption/flags.csv",
@@ -9747,6 +10281,12 @@
         ]
       },
       {
+        "sha256": "29c9a2c9133d301876ad2cbfff1f074c3d1ac741fe98e5b2040719a6816eef80",
+        "sources": [
+          "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#countries"
+        ]
+      },
+      {
         "sha256": "353940373603e3bb14652141a21a2af00a5fa7790b5213ea3631d38731718172",
         "sources": [
           "https://a-samadi.com/studies/business-ai-adoption/groups.csv",
@@ -10022,6 +10562,1233 @@
         "sha256": "d78c78a6c97ad8769ce902011acdb893f071d48734ec928f1d8c0fe954954a4b",
         "sources": [
           "https://a-samadi.com/ar/tools/business-ai-data/#documents"
+        ]
+      }
+    ]
+  },
+  "tools/ai-use-by-firm-size/index.html": {
+    "prose_sha256": "f068d01226f3b4dc364d1929fc8711bef0508964e91c8337318028f3b9905fc1",
+    "references": [
+      "https://a-samadi.com/about.html",
+      "#countries",
+      "#spain",
+      "#method",
+      "#country-es",
+      "https://a-samadi.com/tools/ai-pilot-checklist/",
+      "https://a-samadi.com/tools/ai-use-by-firm-size/Samadi-AI-by-Size-1.0.zip",
+      "https://a-samadi.com/tools/ai-use-by-firm-size/ai-by-size.csv",
+      "#country-eu",
+      "#country-at",
+      "#country-be",
+      "#country-bg",
+      "#country-cy",
+      "#country-cz",
+      "#country-de",
+      "#country-dk",
+      "#country-ee",
+      "#country-el",
+      "#country-es",
+      "#country-fi",
+      "#country-fr",
+      "#country-hr",
+      "#country-hu",
+      "#country-ie",
+      "#country-it",
+      "#country-lt",
+      "#country-lu",
+      "#country-lv",
+      "#country-mt",
+      "#country-nl",
+      "#country-pl",
+      "#country-pt",
+      "#country-ro",
+      "#country-se",
+      "#country-si",
+      "#country-sk",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN",
+      "https://ec.europa.eu/eurostat/cache/metadata/en/isoc_e_esms.htm",
+      "https://a-samadi.com/studies/ai-adoption-gap/",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=EU27_2020",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=AT",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=BE",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=BG",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=CY",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=CZ",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=DE",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=DK",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=EE",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=EL",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=ES",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=FI",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=FR",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=HR",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=HU",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=IE",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=IT",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=LT",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=LU",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=LV",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=MT",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=NL",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=PL",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=PT",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=RO",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=SE",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=SI",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=SK",
+      "#countries",
+      "https://a-samadi.com/studies/business-ai-adoption/groups.csv",
+      "https://a-samadi.com/studies/business-ai-adoption/flags.csv",
+      "https://a-samadi.com/studies/business-ai-adoption/dictionary.csv",
+      "https://a-samadi.com/studies/business-ai-adoption/country-waves.csv",
+      "https://a-samadi.com/studies/ai-adoption-gap/countries.csv",
+      "https://a-samadi.com/tools/business-ai-data/#adoption"
+    ],
+    "passages": [
+      {
+        "sha256": "9dff54655559fe778cf1df23fc4bf44f35a191ed38745cf854d9684da8ffa772",
+        "sources": [
+          "https://a-samadi.com/about.html"
+        ]
+      },
+      {
+        "sha256": "41667d95808975d5e298617be17c4e50773c19bf692550e6e7be9b8bfd6dad34",
+        "sources": [
+          "#countries",
+          "#spain",
+          "#method"
+        ]
+      },
+      {
+        "sha256": "f86279f74d8acdffdaf0fac07659ea9dad370492b24066f3c126b1acf82d7e15",
+        "sources": [
+          "#country-es",
+          "https://a-samadi.com/tools/ai-pilot-checklist/"
+        ]
+      },
+      {
+        "sha256": "2545b59d702a1fa7039d16d6a51658d1eed0f0b32a1eab36064ed19cc4dd24ee",
+        "sources": [
+          "https://a-samadi.com/tools/ai-use-by-firm-size/Samadi-AI-by-Size-1.0.zip",
+          "https://a-samadi.com/tools/ai-use-by-firm-size/ai-by-size.csv"
+        ]
+      },
+      {
+        "sha256": "480ec9a9a21f90a51e768515e3cfbde65ddff9f868845bb61d50b6ef1bcd09b3",
+        "sources": [
+          "#country-eu",
+          "#country-at",
+          "#country-be",
+          "#country-bg",
+          "#country-cy",
+          "#country-cz",
+          "#country-de",
+          "#country-dk",
+          "#country-ee",
+          "#country-el",
+          "#country-es",
+          "#country-fi",
+          "#country-fr",
+          "#country-hr",
+          "#country-hu",
+          "#country-ie",
+          "#country-it",
+          "#country-lt",
+          "#country-lu",
+          "#country-lv",
+          "#country-mt",
+          "#country-nl",
+          "#country-pl",
+          "#country-pt",
+          "#country-ro",
+          "#country-se",
+          "#country-si",
+          "#country-sk"
+        ]
+      },
+      {
+        "sha256": "2427f4e5f9216567d3d3f71750df9e579461fe8eb3ca930de32f0272a0249ab6",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN",
+          "https://ec.europa.eu/eurostat/cache/metadata/en/isoc_e_esms.htm",
+          "https://a-samadi.com/studies/ai-adoption-gap/"
+        ]
+      },
+      {
+        "sha256": "d28eab169cd704f57e9c4d120f421615b72361745e06fdb1b232d9b3f1a44818",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=EU27_2020",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "68e079bc326b482589b683d6fd41acf575fd13db38c99953a5598e1c738b505e",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=AT",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "53428e450d1e8b48121d22dd3a823f0adf0bf34f32e1dd51a87b35e365143b42",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=BE",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "80d464445483a05c745a9f522a75f147f1d0401b895b8ef829eb67d6c8ab8dd9",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=BG",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "251f0d6307a8ecb40c7290ee642f2fb0320d0d3a8f5ca1cb44e1f14b1f7cef33",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=CY",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "0f3bb310eff33b13d557f4e0a6f92ef39291f37716ef70e7af17527bf9b630e2",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=CZ",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "c70b7e3cac9b8de5065c87063ab6a9e7bf51be6b37b7f9e653dcdce33665b148",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=DE",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "a71aac53724e8a605c230b162065b14596858e33b044d34907d32a189d90c654",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=DK",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "53ac828a368387b3e9edd3380f5038b2aaaf2216b8074b24c5d69bd01b1f3fcf",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=EE",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "0feae118c469a72b2a09db0e69164584c4919087c5fd5d4c317c6da17b78f035",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=EL",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "84adf2eeff6bfedcdd8ae5c9a31c4a4254e5911c314f93dc979204509df1e908",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=ES",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "e6b518c5f87a5ad66ca41abaeb7f10febd2a8f2e0e40973935d92ec64108f358",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=FI",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "e4e1ca149f8e4993c64b12ce1bca2327ff0cb4db09ae01f60474eff0dd17c260",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=FR",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "c4010a294f654704471c26fa7f36adabf36f2e0f6c6e9a2c774dd46a37a32173",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=HR",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "4162dab45a1777277310f1373230ef2480a8607a14560c216d290a3c1174df54",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=HU",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "295028be5a95ff7a328fa4371854b1437a3d9479ab2b3fec58acd3cc39197c09",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=IE",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "ae958fc9aefee57141b3492ba9d22e0f544e527aa1b1d41463cfaf8cbd9fb38d",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=IT",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "6afeee33507c804599f48f504c2039dbfce090d22b0824c3ccda50e8c5a71a0d",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=LT",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "3f1ef4ddb8f340ebabc1c6bebeca89c509741e0d6f7e873613ed79a023e2207b",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=LU",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "0a28a08f0f916654e5e98211d7d7d597890b18a23902437cedf48eb7bf85d82f",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=LV",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "3c574767836df957f0a7f57e3cd755e7d20d06c64ac17f0dda870c1c178ec3cb",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=MT",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "f6a4e2f137c42e86a9678e276f3e3f067819eeb5af1b9bec31ff478f08128a8c",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=NL",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "22d1037133e45cb25caf040e2bf518f0f7f108d17553bf056f308fdcc6a83f70",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=PL",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "4a013afc2a51ad5f64545f2d367c1c815f027e22333fab6c675e0bee1aea3e85",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=PT",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "c34d4b9cd57dc99c67553ae3c198686e2eb87a20ee28fbd49d7af2051efe2576",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=RO",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "d3726391f8472086711c1716a1e8f80effd7b97d514ee8ba5e6129b2cdbc8305",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=SE",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "5a8485690e33fff64170f0392a1163ad3587c6cb43112ac83757127caa80e345",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=SI",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "38f484809f8bcefa6e1020f433adb5c9feac362630718d4022aa0456b27643e0",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=SK",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "d353824d40e1d18270fca46c640a193e920e748afccd941f668c3b7452f84901",
+        "sources": [
+          "https://a-samadi.com/studies/business-ai-adoption/groups.csv"
+        ]
+      },
+      {
+        "sha256": "5808dd731b5a34aa06620f260e7e8b566f97b8a764e1c0b37e43337da1859319",
+        "sources": [
+          "https://a-samadi.com/studies/business-ai-adoption/flags.csv"
+        ]
+      },
+      {
+        "sha256": "7bb3b7b55c1cbcffc64412e872c12bab7f64bb8cf618fbe7a7432000b219a9fd",
+        "sources": [
+          "https://a-samadi.com/studies/business-ai-adoption/dictionary.csv"
+        ]
+      },
+      {
+        "sha256": "74c782a81d6e95639526a0f37a1866aa42f398458880e98cb0c37d3a8fd05e3d",
+        "sources": [
+          "https://a-samadi.com/studies/business-ai-adoption/country-waves.csv"
+        ]
+      },
+      {
+        "sha256": "af403a39f14ca2a556fb26047cde0d3d1c787bc63762f9998cd85c7c85b78c29",
+        "sources": [
+          "https://a-samadi.com/studies/ai-adoption-gap/countries.csv"
+        ]
+      },
+      {
+        "sha256": "a82b5e21d7b02debb3b1c6e720d7cb2c3ce44bc2d78b668a10a38ca7c2bfd42c",
+        "sources": [
+          "https://a-samadi.com/tools/business-ai-data/#adoption"
+        ]
+      }
+    ]
+  },
+  "fa/tools/ai-use-by-firm-size/index.html": {
+    "prose_sha256": "da52c4cb5ad72104d398ede229c8a82fc48bd57c23ade7eb7e316efd90f5ce2d",
+    "references": [
+      "https://a-samadi.com/fa/about.html",
+      "#countries",
+      "#spain",
+      "#method",
+      "#country-es",
+      "https://a-samadi.com/fa/tools/ai-pilot-checklist/",
+      "https://a-samadi.com/tools/ai-use-by-firm-size/Samadi-AI-by-Size-1.0.zip",
+      "https://a-samadi.com/tools/ai-use-by-firm-size/ai-by-size.csv",
+      "#country-eu",
+      "#country-at",
+      "#country-be",
+      "#country-bg",
+      "#country-cy",
+      "#country-cz",
+      "#country-de",
+      "#country-dk",
+      "#country-ee",
+      "#country-el",
+      "#country-es",
+      "#country-fi",
+      "#country-fr",
+      "#country-hr",
+      "#country-hu",
+      "#country-ie",
+      "#country-it",
+      "#country-lt",
+      "#country-lu",
+      "#country-lv",
+      "#country-mt",
+      "#country-nl",
+      "#country-pl",
+      "#country-pt",
+      "#country-ro",
+      "#country-se",
+      "#country-si",
+      "#country-sk",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN",
+      "https://ec.europa.eu/eurostat/cache/metadata/en/isoc_e_esms.htm",
+      "https://a-samadi.com/fa/studies/ai-adoption-gap/",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=EU27_2020",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=AT",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=BE",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=BG",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=CY",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=CZ",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=DE",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=DK",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=EE",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=EL",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=ES",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=FI",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=FR",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=HR",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=HU",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=IE",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=IT",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=LT",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=LU",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=LV",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=MT",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=NL",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=PL",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=PT",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=RO",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=SE",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=SI",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=SK",
+      "#countries",
+      "https://a-samadi.com/studies/business-ai-adoption/groups.csv",
+      "https://a-samadi.com/studies/business-ai-adoption/flags.csv",
+      "https://a-samadi.com/studies/business-ai-adoption/dictionary.csv",
+      "https://a-samadi.com/studies/business-ai-adoption/country-waves.csv",
+      "https://a-samadi.com/studies/ai-adoption-gap/countries.csv",
+      "https://a-samadi.com/fa/tools/business-ai-data/#adoption"
+    ],
+    "passages": [
+      {
+        "sha256": "81551901c5ccaf49919135767aa6be8b552afae032e8ca0200062a91eab4e0dc",
+        "sources": [
+          "https://a-samadi.com/fa/about.html"
+        ]
+      },
+      {
+        "sha256": "273c8b6df3db67fd9d85522adecbbc6dfb129e028b38cabb9e65166a110484c6",
+        "sources": [
+          "#countries",
+          "#spain",
+          "#method"
+        ]
+      },
+      {
+        "sha256": "6afefa3a382964933c685b31cef94c6a2ab87e9fa4102775d694390ca93b9bdf",
+        "sources": [
+          "#country-es",
+          "https://a-samadi.com/fa/tools/ai-pilot-checklist/"
+        ]
+      },
+      {
+        "sha256": "4b7ad8216f3213336e729c1409832f35d5dce2a657c4b5d26945a59195ea5f2c",
+        "sources": [
+          "https://a-samadi.com/tools/ai-use-by-firm-size/Samadi-AI-by-Size-1.0.zip",
+          "https://a-samadi.com/tools/ai-use-by-firm-size/ai-by-size.csv"
+        ]
+      },
+      {
+        "sha256": "33f2b1d582191baefa8fab3295f5eb367cd5caff38d218caa8a269a74ec63e2d",
+        "sources": [
+          "#country-eu",
+          "#country-at",
+          "#country-be",
+          "#country-bg",
+          "#country-cy",
+          "#country-cz",
+          "#country-de",
+          "#country-dk",
+          "#country-ee",
+          "#country-el",
+          "#country-es",
+          "#country-fi",
+          "#country-fr",
+          "#country-hr",
+          "#country-hu",
+          "#country-ie",
+          "#country-it",
+          "#country-lt",
+          "#country-lu",
+          "#country-lv",
+          "#country-mt",
+          "#country-nl",
+          "#country-pl",
+          "#country-pt",
+          "#country-ro",
+          "#country-se",
+          "#country-si",
+          "#country-sk"
+        ]
+      },
+      {
+        "sha256": "bbdff76f05252ab37a4ea283411e5e48b106922c3bfeb47fc9466f2003ae991b",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN",
+          "https://ec.europa.eu/eurostat/cache/metadata/en/isoc_e_esms.htm",
+          "https://a-samadi.com/fa/studies/ai-adoption-gap/"
+        ]
+      },
+      {
+        "sha256": "c1969493137d4a17fd26df66c015b4f80f832f4b86be3ad24bfa93bd763bd2a5",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=EU27_2020",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "ca43298cda76dccf070c15d1ebd126319d6389246d5683b2681c49719a5d8e14",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=AT",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "cff5b2b2174423644ca0e4954024d047c989dbd18efdd47bc9fc445dcfdba512",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=BE",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "9a9eaa52df6fb470b9d20b70ff6a9ae06e916c2d2bbd14c4f9112aeefa28d10d",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=BG",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "e69d529c8fea59d486c9dd7184cefe06478b88d4c16f7fcf5c7c85e86f63f196",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=CY",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "a4cf87965bf59b01996e911729c5728b44bef1d0824eed8aa4aff1a76fac87d6",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=CZ",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "6f743b8489c0a11dbf8944cc994b8b8576529729a7d3fdfee6cc8314fdf331d7",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=DE",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "d039458acea9347340fd702438cddb1e9b553454f3bd2c268a46c100e2b68d34",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=DK",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "2a40bd88adfc1a99748200d6536c1e666582ac2ac3aa0ef670e3fd429827a1a6",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=EE",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "accce181092204d93f2062d1c80de7e73e3c379d4ed989c0ebfac52699e0466b",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=EL",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "876e5922004d939865913d23ed2e248a8093272c77b3750a268f2a785747c036",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=ES",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "71b44e8570ad52f5d69faaa1777a07bcbbfb8bf9f92780c362802e8f604a49bf",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=FI",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "de3a566a54e1fc28c6d26f288dc3fbf493b61e40d1ead267fd50db34a6723853",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=FR",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "fc7d7785bd543a27a5104b9303d06ce51b427f2f90d723d3e17cb492aae194b4",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=HR",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "4945d155dab2d4e45be8f3ae2e5ab83c31418b3e2ad27e8bd38f65f01b009e34",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=HU",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "f984d83a1800fb46038973cd3949b5c0cd379ec7a056c932eb9d4a143113b173",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=IE",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "1408299a09554142fc550c9d52c508b61f4d5889e08e3eb5414a482648d077f9",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=IT",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "769e9f49a1fbcbd1d848a94ffe1148da880d105137895fd8c080409e241214cc",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=LT",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "528fb6fd469438d01a1d6f511bfe4f315eba35512859ac070c959b2e9183e0cb",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=LU",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "5b286d3c0aa7b1fc47e28728cc4dd263bcdddcda6dd363cb79a450fc56436583",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=LV",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "9b36a46a65fcacc8acde5de71d33fbddee867ad53ce2535b5c4ee4dfc792f92a",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=MT",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "105210d4d5524fda91a58ec63db7801ad57799a20d9770c1a0ef9088d22bc6ec",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=NL",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "1fbcab2876afb8c761a2bed004f164e91cda1cfcb9bbb9ea8560121c2335afe9",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=PL",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "d0810c0804dcebe15e5083e520dc384ac37a3f0efacb3512fa13e2c9c655335e",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=PT",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "cea82e30ce9b8a55d44c4d528aa21674b39c0ce6443b6c9c39445d008d0d0eb3",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=RO",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "a02f36af7954aa60464b18fee9e8f5bb75d60acd6430be1c74759fdbb6a3d5f9",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=SE",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "1a6fc318039e8526e05190c8e24458af8410b6e0c0f9eff34e1baa3907320d6b",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=SI",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "e84e4ce5361d41badc1f27383644a532a5414aa7c3af56d23b71f6e66ee4c481",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=SK",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "c1a6ea8d427b942a00e02de50bcf3aa780e37f34a57036d4d306b09d7ac5c9d5",
+        "sources": [
+          "https://a-samadi.com/studies/business-ai-adoption/groups.csv"
+        ]
+      },
+      {
+        "sha256": "4b1cd329dc61eb6beb2cb3f98b4b5999cdaea13df8491681f0cd9112bb959f72",
+        "sources": [
+          "https://a-samadi.com/studies/business-ai-adoption/flags.csv"
+        ]
+      },
+      {
+        "sha256": "ecf1701acb7b725de66856a438d41636dca47f3364120cc43be7d82ea3f0082e",
+        "sources": [
+          "https://a-samadi.com/studies/business-ai-adoption/dictionary.csv"
+        ]
+      },
+      {
+        "sha256": "ad111efba4909cd3ae37d57e7a8d6e6b0daeb86d3a99b5dd743dd48d8f34df77",
+        "sources": [
+          "https://a-samadi.com/studies/business-ai-adoption/country-waves.csv"
+        ]
+      },
+      {
+        "sha256": "56a9e09b62a987892fdce75e02215df35552c3735945552c293267dbae169330",
+        "sources": [
+          "https://a-samadi.com/studies/ai-adoption-gap/countries.csv"
+        ]
+      },
+      {
+        "sha256": "d83863fa20a09beeceee631b1a542eb59e921678bcbbddeee2a6a6baea745787",
+        "sources": [
+          "https://a-samadi.com/fa/tools/business-ai-data/#adoption"
+        ]
+      }
+    ]
+  },
+  "ar/tools/ai-use-by-firm-size/index.html": {
+    "prose_sha256": "f47524adcab1d839a79cd058a78d1afa30f48902737729bb67a468f6b11a52ee",
+    "references": [
+      "https://a-samadi.com/ar/about.html",
+      "#countries",
+      "#spain",
+      "#method",
+      "#country-es",
+      "https://a-samadi.com/ar/tools/ai-pilot-checklist/",
+      "https://a-samadi.com/tools/ai-use-by-firm-size/Samadi-AI-by-Size-1.0.zip",
+      "https://a-samadi.com/tools/ai-use-by-firm-size/ai-by-size.csv",
+      "#country-eu",
+      "#country-at",
+      "#country-be",
+      "#country-bg",
+      "#country-cy",
+      "#country-cz",
+      "#country-de",
+      "#country-dk",
+      "#country-ee",
+      "#country-el",
+      "#country-es",
+      "#country-fi",
+      "#country-fr",
+      "#country-hr",
+      "#country-hu",
+      "#country-ie",
+      "#country-it",
+      "#country-lt",
+      "#country-lu",
+      "#country-lv",
+      "#country-mt",
+      "#country-nl",
+      "#country-pl",
+      "#country-pt",
+      "#country-ro",
+      "#country-se",
+      "#country-si",
+      "#country-sk",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN",
+      "https://ec.europa.eu/eurostat/cache/metadata/en/isoc_e_esms.htm",
+      "https://a-samadi.com/studies/ai-adoption-gap/",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=EU27_2020",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=AT",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=BE",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=BG",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=CY",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=CZ",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=DE",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=DK",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=EE",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=EL",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=ES",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=FI",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=FR",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=HR",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=HU",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=IE",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=IT",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=LT",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=LU",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=LV",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=MT",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=NL",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=PL",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=PT",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=RO",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=SE",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=SI",
+      "#countries",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=SK",
+      "#countries",
+      "https://a-samadi.com/studies/business-ai-adoption/groups.csv",
+      "https://a-samadi.com/studies/business-ai-adoption/flags.csv",
+      "https://a-samadi.com/studies/business-ai-adoption/dictionary.csv",
+      "https://a-samadi.com/studies/business-ai-adoption/country-waves.csv",
+      "https://a-samadi.com/studies/ai-adoption-gap/countries.csv",
+      "https://a-samadi.com/ar/tools/business-ai-data/#adoption"
+    ],
+    "passages": [
+      {
+        "sha256": "31a7ad1a5160ef983f0cfed396f31eafb5e49d5be102cace4b42e52adc6825dc",
+        "sources": [
+          "https://a-samadi.com/ar/about.html"
+        ]
+      },
+      {
+        "sha256": "cbe9b7a359b7f39b62b15c53ff586a8ec8beb07379639ad2ed10b47e74d15b02",
+        "sources": [
+          "#countries",
+          "#spain",
+          "#method"
+        ]
+      },
+      {
+        "sha256": "7df51b638a40f1eb9edff4451279867a0e9a9376a816b9bc37abb069b60120cf",
+        "sources": [
+          "#country-es",
+          "https://a-samadi.com/ar/tools/ai-pilot-checklist/"
+        ]
+      },
+      {
+        "sha256": "3fbfeca1b7082453a04361c2f360da2dff893ad875372eb7b3bde110518ea8a8",
+        "sources": [
+          "https://a-samadi.com/tools/ai-use-by-firm-size/Samadi-AI-by-Size-1.0.zip",
+          "https://a-samadi.com/tools/ai-use-by-firm-size/ai-by-size.csv"
+        ]
+      },
+      {
+        "sha256": "0a6814591e8449c6b467958a997bb9173fb673b774b891f20c91abc38190b7fb",
+        "sources": [
+          "#country-eu",
+          "#country-at",
+          "#country-be",
+          "#country-bg",
+          "#country-cy",
+          "#country-cz",
+          "#country-de",
+          "#country-dk",
+          "#country-ee",
+          "#country-el",
+          "#country-es",
+          "#country-fi",
+          "#country-fr",
+          "#country-hr",
+          "#country-hu",
+          "#country-ie",
+          "#country-it",
+          "#country-lt",
+          "#country-lu",
+          "#country-lv",
+          "#country-mt",
+          "#country-nl",
+          "#country-pl",
+          "#country-pt",
+          "#country-ro",
+          "#country-se",
+          "#country-si",
+          "#country-sk"
+        ]
+      },
+      {
+        "sha256": "0630bd9af1756cb331220d912f4c003922a9608491557a3d04f4c55daf704a86",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN",
+          "https://ec.europa.eu/eurostat/cache/metadata/en/isoc_e_esms.htm",
+          "https://a-samadi.com/studies/ai-adoption-gap/"
+        ]
+      },
+      {
+        "sha256": "54a5ddbaf6134b97900bb27f1b2278f5b14bd6026e98e4cf99f4846e794ff3aa",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=EU27_2020",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "576401ee961f1c880434343b75e2dcba253a93ddc2705d91a662f1465b88cf90",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=AT",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "30e1e02024f0f491b48fe84895511fedbef786d3284183f0c18139e23d7025b7",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=BE",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "6a6d6f70d88c0537e701039a9b58d73df20fe529492fa0901e2517c58c2f9133",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=BG",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "0099d2d3c9e7bc381ad0f942d0be19d1beae803645847a0d0891a55db07e3268",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=CY",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "615c3b507803fc9e10496d1dc354e20ed0b3480dcc9f5dab0d66f8f12e099db9",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=CZ",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "8e9e0364a50634fed06ee78983e0d7dc507185fc0635642bfa875533e112aac1",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=DE",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "36676676362e07d9647ae6345f83781adc4af8e667c6dc304c333e0469c7eab3",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=DK",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "5dc0ead3ed3b081ce6ec567adefef4b5cbe6de37482f682233dae6d0d1ad71d2",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=EE",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "e91febbd0d5e6c4410877b60c0dcc60fe44e5fe1a61346693d4882cd5fd2051e",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=EL",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "df9ff48cd7cb56df07a7adbc1e366671f40b613aacc0f7f24b634bfc7674e6d9",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=ES",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "90159c061753ed870f5f3c96e336c4261a05f082c69b688663641a541a36e609",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=FI",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "f9c790d9c12412ac1a0c263c9b96069b3763b940892a5f31ed4f581b0dbf6a70",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=FR",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "f1507c272dde7cddbdd963fff7168ea137f549657037296f68de7f9c2e492f99",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=HR",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "86ab0498da372b1a0e9172322eefbae7141415c0ca079a9b4c7d40d925bc51e1",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=HU",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "8f0f45e14476a7a6d5740dfa612488549329223c5b1c1cad4461563a856a6c43",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=IE",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "394853bf08a99411f5dd90c9ac736a843e316ecb9a76a5c12f22fe0dbb85cad3",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=IT",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "a3e79d28b18e112b33310aa2576ea4275b66c3effd458fa3558dc092e36d24ce",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=LT",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "fba917d74a0381da619d321ea15ca0cddb3bfc66aa65729a9ad5a737ddde6d52",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=LU",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "da946f4a69d8680b93d6bd21c9f029543d9c6c8e8a94891786afdfc4414a7f22",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=LV",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "8c4e965bb8de358f833ace1c4897e4593443240fa17d6532772c6acd2647a6d9",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=MT",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "d5feb373a8842e3296378fb450cbee10e9d4c4c1afd2e99051e94c3e02d19d03",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=NL",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "6f718b65dcb9fca5d35ec3706dc3fbd695f5ce8bf5fc24b0c2d1ba2c843d7fc1",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=PL",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "d4797011b7657cdc89d40cd5f7fcc3d56e1a0532aa53a355c6a03e231effdb5b",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=PT",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "c93a1091fcf29ad7bef6a276fcaeee37ab92009f5c834b444e91e418d4fe7150",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=RO",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "51ef96586c5575c6156a8fb4d571f5ae786aede528a65207e1ea124fda911490",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=SE",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "46de1be1117352f3c2bedaa0b6701e81f7e609dd533a61b210f236ec173afa29",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=SI",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "3eff55dc6e8ce443b2d66b909030ffd2c872e0d1947d9aa0c5fff420657cfe9d",
+        "sources": [
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=SK",
+          "#countries"
+        ]
+      },
+      {
+        "sha256": "95799f70404e2e989bd5ecedcd9cd0769aa09d178abc94bfb64ba6810dab0c8b",
+        "sources": [
+          "https://a-samadi.com/studies/business-ai-adoption/groups.csv"
+        ]
+      },
+      {
+        "sha256": "aed441b43c1b1231d13af4497389d55afb13cbce6d68d13ac3a5b8134e10a017",
+        "sources": [
+          "https://a-samadi.com/studies/business-ai-adoption/flags.csv"
+        ]
+      },
+      {
+        "sha256": "720a568ba032135da536f72b5e8b717f7048c9285c9c0b2d24e312ff48d2fe33",
+        "sources": [
+          "https://a-samadi.com/studies/business-ai-adoption/dictionary.csv"
+        ]
+      },
+      {
+        "sha256": "7a46a8f1b3ffb23f402de6172a4832cc7583f749d90bf0c1a52ad00012651432",
+        "sources": [
+          "https://a-samadi.com/studies/business-ai-adoption/country-waves.csv"
+        ]
+      },
+      {
+        "sha256": "9cf24bcc0f1bf77d6e7798fe39380338a0066aebda103159792f25c1e4c9819d",
+        "sources": [
+          "https://a-samadi.com/studies/ai-adoption-gap/countries.csv"
+        ]
+      },
+      {
+        "sha256": "339c15f45c079ac9053cedd9c61af359e1a3204cc75634194d68db9234276040",
+        "sources": [
+          "https://a-samadi.com/ar/tools/business-ai-data/#adoption"
         ]
       }
     ]

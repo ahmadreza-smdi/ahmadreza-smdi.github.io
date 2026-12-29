@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-document-accuracy/"
 language: "en"
 title: "Document AI accuracy vs pass rate | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-document-accuracy/#page", "datePublished": "2026-12-29T05:12:12+03:30", "dateModified": "2026-12-29T11:07:32+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-document-accuracy/#page", "datePublished": "2026-12-29T05:12:12+03:30", "dateModified": "2026-12-29T11:43:50+03:30"}]
 ---
 
 Document AI · A test for buyers
@@ -155,5 +155,7 @@ Prepared with AI assistance. No independent review.
 [Find the four document accuracy tables and check their columns](https://a-samadi.com/tools/business-ai-data/#ai-document-accuracy-pass-rates)
 
 [See which 9 silent choices a two-document test would leave out](https://a-samadi.com/tools/ai-document-sample/#compare)
+
+[Check the row and year. Which 2026 AI use figure applies to a Spanish firm of 80 people?](https://a-samadi.com/tools/ai-use-by-firm-size/#spain)
 
 [Can two AI systems agree and both be wrong?](https://a-samadi.com/studies/ai-vendor-scorecard/) · [Compare AI suppliers](https://a-samadi.com/studies/business-ai/)

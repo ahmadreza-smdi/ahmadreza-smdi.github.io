@@ -170,6 +170,8 @@ def render(root, config, items, results, lang):
     for (anchor, group), title in zip(SECTIONS, d['sections'], strict=True):
         menu.append(f'<li><a href="#{anchor}">{escape(title)}</a></li>')
         directory.append(f'<section id="{anchor}"><h2>{escape(title)}</h2>')
+        if anchor == 'adoption':
+            directory.append(f'<p><a href="{here}tools/ai-use-by-firm-size/#countries">{e("firmSize")}</a></p>')
         if anchor == 'documents':
             directory.append(f'<p><a href="{here}tools/ai-document-sample/#chairs">{e("sample")}</a></p>')
         for i in group:
