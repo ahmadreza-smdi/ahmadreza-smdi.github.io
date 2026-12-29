@@ -72,6 +72,7 @@ BUSINESS_PATHS = (
     'tools/ai-use-by-firm-size/',
     'tools/ai-inventory-check/',
     'tools/ai-document-sample/',
+    'tools/ai-review-capacity/',
     'tools/ai-duplicate-charges/',
     'tools/rag-hit-rate/',
     'tools/review-ai-answers/',
@@ -86,6 +87,11 @@ BUSINESS_PATHS = (
 # Keep findings, scope and caveats together. Check every sentence against visible
 # source copy. A missing qualification needs review, never silent removal.
 SOURCE_NOTES = {
+    'tools/ai-review-capacity/': (
+        'At one minute per check, 720 minutes cover 717 requests to change an order. But if each batch has its own deadline, 2 of the four simulated batches need a combined 6 extra minutes.',
+        'The first and fourth periods leave 9 minutes unused. The second needs 5 extra minutes and the third needs 1. Pooling all four periods would show 3 minutes left.',
+        'The counts come from 1824 simulated τ²-bench retail runs across four model configurations. Each batch covers 114 runs, including unsuccessful ones. Timing, prices and deadlines are assumptions chosen after inspecting the data.',
+    ),
     'tools/ai-duplicate-charges/': (
         'In this fictional example, 6 of 10 pairs of confirmed duplicates prove A costs less. Any three confirmed duplicates settle the choice.',
         'A starts at 204 cents and B at 186. Because both have three accepted quotes, confirmed duplicates in A must exceed 18 cents to prove A is cheaper.',
@@ -281,6 +287,7 @@ SOURCE_NOTES = {
     ),
 }
 STUDY_FILES = {
+    'tools/ai-review-capacity/': ('Samadi-Review-Capacity-1.0.zip', 'capacity.csv'),
     'tools/ai-duplicate-charges/': ('Samadi-Duplicate-Charges-1.0.zip', 'checks.csv'),
     'tools/rag-hit-rate/': ('Samadi-Retrieval-Depth-1.0.zip', 'depth.csv'),
     'tools/ai-inventory-check/': ('Samadi-Two-Orders-1.0.zip', 'ledger.csv'),
