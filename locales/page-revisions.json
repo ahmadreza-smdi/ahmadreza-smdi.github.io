@@ -1668,5 +1668,20 @@
       "fa/studies/ai-vendor-scorecard/index.html",
       "ar/studies/ai-vendor-scorecard/index.html"
     ]
+  },
+  {
+    "source_base": "8e3212bc2cd8c65a58ff291b7f4c470c55e5e3be",
+    "modified": "2026-12-29T15:25:15+03:30",
+    "paths": [
+      "tools/ai-document-sample/index.html",
+      "fa/tools/ai-document-sample/index.html",
+      "ar/tools/ai-document-sample/index.html",
+      "studies/ai-multilingual-search-evaluation/index.html",
+      "fa/studies/ai-multilingual-search-evaluation/index.html",
+      "ar/studies/ai-multilingual-search-evaluation/index.html",
+      "tools/ai-pilot-checklist/index.html",
+      "fa/tools/ai-pilot-checklist/index.html",
+      "ar/tools/ai-pilot-checklist/index.html"
+    ]
   }
 ]

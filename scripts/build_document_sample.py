@@ -108,6 +108,7 @@ def amount_section(lang, d, num, summary):
     return f"""<section id="amounts"><h2>{phrase('amountQuestion')}</h2>
 <p>{phrase('amountAnswer')}</p>
 <p>{phrase('deposit')}</p>
+<p><a href="{SITE + LANG[lang]}tools/rag-hit-rate/#deposit">{phrase('ragDepth')}</a></p>
 <p>{phrase('quarter')}</p>
 <p>{phrase('rule')}</p><ul>{lines}</ul>
 <p>{phrase('choice')}</p>

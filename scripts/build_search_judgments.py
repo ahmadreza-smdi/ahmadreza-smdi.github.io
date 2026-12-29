@@ -359,7 +359,8 @@ def render(root, meta, lang, first, fractions, depth):
 {results}
 <p>{e('read')}</p>
 <p>{e('limit')}</p>
-<h3>{e('decision')}</h3><p>{e('advice')}</p></section>
+<h3>{e('decision')}</h3><p>{e('advice')}</p>
+<p>{e('ragContext')} {link(here+'tools/rag-hit-rate/#compare','ragDepth')}</p></section>
 <section class="block" id="review-order"><div><h2>{e('heading')}</h2>
 <p>{e('answerOrder')}</p>
 <p>{e('decisionOrder')}</p>

@@ -7166,10 +7166,11 @@
     ]
   },
   "ar/studies/ai-multilingual-search-evaluation/index.html": {
-    "prose_sha256": "7b07a7254d0264f7a506cab33b0c534d9406b3c8d97663dbef7d1c633794b3b1",
+    "prose_sha256": "6383476f323cbb9d7b4057d5a79f60f3145b8d8b8e0c85cf8ab846c597bab058",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv",
+      "https://a-samadi.com/ar/tools/rag-hit-rate/#compare",
       "https://a-samadi.com/studies/ai-multilingual-search-evaluation/review-order.csv",
       "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/results/review-first.csv",
       "https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Review-Order-1.0.zip",
@@ -7202,6 +7203,12 @@
         "sha256": "fed1ea7fb471f198ce7edb9d1dc8e848e939d11f4d7442f70b71dd29fba601d4",
         "sources": [
           "https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv"
+        ]
+      },
+      {
+        "sha256": "32d4ac08bc3f5ce8025e2f5046024b01934eba83edd4f256e8a7bdedc1c7433a",
+        "sources": [
+          "https://a-samadi.com/ar/tools/rag-hit-rate/#compare"
         ]
       },
       {
@@ -7282,10 +7289,11 @@
     ]
   },
   "fa/studies/ai-multilingual-search-evaluation/index.html": {
-    "prose_sha256": "bd9b41b15f652de2a19f7310483143f36f96721de6fdc996e146d894da28c523",
+    "prose_sha256": "a10931deb1eb505fbf0bd305ffbc5186088b68492413e1e966a561cda3941517",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv",
+      "https://a-samadi.com/fa/tools/rag-hit-rate/#compare",
       "https://a-samadi.com/studies/ai-multilingual-search-evaluation/review-order.csv",
       "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/results/review-first.csv",
       "https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Review-Order-1.0.zip",
@@ -7318,6 +7326,12 @@
         "sha256": "78d63b2984e54c862850a8155084dcef6e8e081961e037ed537c7632701f435e",
         "sources": [
           "https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv"
+        ]
+      },
+      {
+        "sha256": "70318cc2019a009601b584b4462907416f1a2c20f7b1da572fe7e2b45991f571",
+        "sources": [
+          "https://a-samadi.com/fa/tools/rag-hit-rate/#compare"
         ]
       },
       {
@@ -7398,10 +7412,11 @@
     ]
   },
   "studies/ai-multilingual-search-evaluation/index.html": {
-    "prose_sha256": "dfe0a8e555c469c2a18b0c53f38613e186a09951bb6e81568cbe1e95a982fb66",
+    "prose_sha256": "cfa0654510960033a7c5ff033ed06329fea01f008fe60232ad00de979ad55126",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv",
+      "https://a-samadi.com/tools/rag-hit-rate/#compare",
       "https://a-samadi.com/studies/ai-multilingual-search-evaluation/review-order.csv",
       "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/results/review-first.csv",
       "https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Review-Order-1.0.zip",
@@ -7434,6 +7449,12 @@
         "sha256": "8c7f93cbc4cae5c02ac8819268d490254c3012576b36615a644a86784f556cc9",
         "sources": [
           "https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv"
+        ]
+      },
+      {
+        "sha256": "fa6c776026001d51180b660502ebc00e6352f1629093eaa3d7424a6d92a1d71f",
+        "sources": [
+          "https://a-samadi.com/tools/rag-hit-rate/#compare"
         ]
       },
       {
@@ -8908,7 +8929,7 @@
     "prose_sha256": "19c2e0a05fdba85c86a98aac703a0d173f1407d9216ac0ebe44525a98ed5a95f"
   },
   "tools/ai-pilot-checklist/index.html": {
-    "prose_sha256": "16721a64ee6bd7cea0d6e43fd4052b05b968cca4fdd086ef2fcca34f0deb8e43",
+    "prose_sha256": "06388706e22cdb7d7a463ae13e46bf76f5218c90a204e95d5f0fba471d3791c2",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip",
@@ -8920,6 +8941,7 @@
       "https://a-samadi.com/studies/ai-document-accuracy/#decision",
       "https://a-samadi.com/tools/ai-document-sample/#chairs",
       "https://a-samadi.com/studies/ai-multilingual-search-evaluation/#question",
+      "https://a-samadi.com/tools/rag-hit-rate/#calculator",
       "https://a-samadi.com/studies/ai-cost-per-resolution/#decision",
       "https://a-samadi.com/studies/ai-retry-cost/#results",
       "https://a-samadi.com/studies/ai-time-savings/#results",
@@ -8982,6 +9004,12 @@
         ]
       },
       {
+        "sha256": "2e594d915cc8c3cdf46282cea5020356b8d334843570186018bf89de1cdc5305",
+        "sources": [
+          "https://a-samadi.com/tools/rag-hit-rate/#calculator"
+        ]
+      },
+      {
         "sha256": "58a890c8e010ff9f2c560e4518bf2493458615954debe5588529286517772cb6",
         "sources": [
           "https://a-samadi.com/studies/ai-cost-per-resolution/#decision"
@@ -9008,7 +9036,7 @@
     ]
   },
   "fa/tools/ai-pilot-checklist/index.html": {
-    "prose_sha256": "e3ae2c353444a1284139e3afb95b236f076bf511baf946226a07caf3b18711a6",
+    "prose_sha256": "4e3e7d1a364a1071ceb42b498e55e2fa49856506271c396969a9832898b0c753",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip",
@@ -9020,6 +9048,7 @@
       "https://a-samadi.com/fa/studies/ai-document-accuracy/#decision",
       "https://a-samadi.com/fa/tools/ai-document-sample/#chairs",
       "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#question",
+      "https://a-samadi.com/fa/tools/rag-hit-rate/#calculator",
       "https://a-samadi.com/fa/studies/ai-cost-per-resolution/#decision",
       "https://a-samadi.com/fa/studies/ai-retry-cost/#results",
       "https://a-samadi.com/fa/studies/ai-time-savings/#results",
@@ -9082,6 +9111,12 @@
         ]
       },
       {
+        "sha256": "d3ffbb651d100dccfcbd54ff192e89f6e2c0fbe4c3dac7e6561b68febedb8468",
+        "sources": [
+          "https://a-samadi.com/fa/tools/rag-hit-rate/#calculator"
+        ]
+      },
+      {
         "sha256": "8e3dbef2e6e7aeb00238661462ee44d01210e9ca7cf8bdfc4c3b5eb15f47fdf9",
         "sources": [
           "https://a-samadi.com/fa/studies/ai-cost-per-resolution/#decision"
@@ -9108,7 +9143,7 @@
     ]
   },
   "ar/tools/ai-pilot-checklist/index.html": {
-    "prose_sha256": "371ac6d6ea893f278e087b463b1d0c53c6c76d8817aa54f6ad17f4c9e39ac1c0",
+    "prose_sha256": "4459b6881ece9a6c8e6e0f7fb5cfeb2fe7b9ac3e4f603b46a76d8b976094c918",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip",
@@ -9120,6 +9155,7 @@
       "https://a-samadi.com/ar/studies/ai-document-accuracy/#decision",
       "https://a-samadi.com/ar/tools/ai-document-sample/#chairs",
       "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#question",
+      "https://a-samadi.com/ar/tools/rag-hit-rate/#calculator",
       "https://a-samadi.com/ar/studies/ai-cost-per-resolution/#decision",
       "https://a-samadi.com/ar/studies/ai-retry-cost/#results",
       "https://a-samadi.com/ar/studies/ai-time-savings/#results",
@@ -9179,6 +9215,12 @@
         "sha256": "50dff296e47feeb54dd5f80b02dca75312bfe668b713c671ea2a4df678920808",
         "sources": [
           "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#question"
+        ]
+      },
+      {
+        "sha256": "8afe0448d03dcd4f2f95cc42c14d3e69b3e73a170e407d8601da4bd90f432195",
+        "sources": [
+          "https://a-samadi.com/ar/tools/rag-hit-rate/#calculator"
         ]
       },
       {
@@ -10486,7 +10528,7 @@
     ]
   },
   "tools/ai-document-sample/index.html": {
-    "prose_sha256": "bf3056780187aa23cbfe3c825770c4dcc1a52422ea3a389f03a063aa40017f3f",
+    "prose_sha256": "685d460ac1ce4ee0244ffa041556398eca6970fc6c71f09817a76ec338b27141",
     "references": [
       "https://a-samadi.com/about.html",
       "#amounts",
@@ -10497,6 +10539,7 @@
       "https://a-samadi.com/studies/ai-summary-missing-clauses/limits.csv",
       "https://a-samadi.com/studies/ai-summary-missing-clauses/reproduce.zip",
       "https://a-samadi.com/studies/ai-document-accuracy/",
+      "https://a-samadi.com/tools/rag-hit-rate/#deposit",
       "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/promptfoo-v1.0.0/promptfoo/README.md",
       "https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/download/promptfoo-v1.0.0/Samadi-Amount-Check.html",
       "https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/download/promptfoo-v1.0.0/comparison.csv",
@@ -10546,6 +10589,12 @@
         ]
       },
       {
+        "sha256": "b78e42909133ff968bdb35fc4ae6013e1134499a447e766f7aa7ad61e3eadfad",
+        "sources": [
+          "https://a-samadi.com/tools/rag-hit-rate/#deposit"
+        ]
+      },
+      {
         "sha256": "94c879e0361429759ff5e2acbc59ef9fd52c6abd21152c8cb311b1731ae770e1",
         "sources": [
           "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/promptfoo-v1.0.0/promptfoo/README.md",
@@ -10575,7 +10624,7 @@
     ]
   },
   "fa/tools/ai-document-sample/index.html": {
-    "prose_sha256": "21eac6b25b212c99124c9a0e64a5750c595e2b4e13fa64b326404013671d4594",
+    "prose_sha256": "8a49de35273f2dfc0089f5784f4e309ff5f521e28a49606b5193dfc8298e7284",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "#amounts",
@@ -10586,6 +10635,7 @@
       "https://a-samadi.com/studies/ai-summary-missing-clauses/limits.csv",
       "https://a-samadi.com/studies/ai-summary-missing-clauses/reproduce.zip",
       "https://a-samadi.com/fa/studies/ai-document-accuracy/",
+      "https://a-samadi.com/fa/tools/rag-hit-rate/#deposit",
       "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/promptfoo-v1.0.0/promptfoo/fa.md",
       "https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/download/promptfoo-v1.0.0/Samadi-Amount-Check.html",
       "https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/download/promptfoo-v1.0.0/comparison.csv",
@@ -10635,6 +10685,12 @@
         ]
       },
       {
+        "sha256": "a78e7377e7d431a6c0612da5d9471883d991dc743005cef008c3ab6baa070812",
+        "sources": [
+          "https://a-samadi.com/fa/tools/rag-hit-rate/#deposit"
+        ]
+      },
+      {
         "sha256": "6103dfd865a8aad17744880a8a7f19d48fd34b8a7a45cc584f16a7a2dd0023e5",
         "sources": [
           "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/promptfoo-v1.0.0/promptfoo/fa.md",
@@ -10664,7 +10720,7 @@
     ]
   },
   "ar/tools/ai-document-sample/index.html": {
-    "prose_sha256": "7dbed530b195dc3ced780a1b093b683e5d130fa6e717ece36c530a8e6e37a01b",
+    "prose_sha256": "345aa7333dc5648f9eaace0cd8bacf0555edf303b2d5dfa51ca49645a4153ec0",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "#amounts",
@@ -10675,6 +10731,7 @@
       "https://a-samadi.com/studies/ai-summary-missing-clauses/limits.csv",
       "https://a-samadi.com/studies/ai-summary-missing-clauses/reproduce.zip",
       "https://a-samadi.com/ar/studies/ai-document-accuracy/",
+      "https://a-samadi.com/ar/tools/rag-hit-rate/#deposit",
       "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/promptfoo-v1.0.0/promptfoo/ar.md",
       "https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/download/promptfoo-v1.0.0/Samadi-Amount-Check.html",
       "https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/download/promptfoo-v1.0.0/comparison.csv",
@@ -10721,6 +10778,12 @@
         "sha256": "4adbcc2195c44539ce6cdd9a77864bc7363b1d9c24cee98d4b701fdd6c42793d",
         "sources": [
           "https://a-samadi.com/ar/studies/ai-document-accuracy/"
+        ]
+      },
+      {
+        "sha256": "54e10340d9e51909bebf58f70ec3a66d4e99453977653216588dfb30d26e2808",
+        "sources": [
+          "https://a-samadi.com/ar/tools/rag-hit-rate/#deposit"
         ]
       },
       {
@@ -12200,6 +12263,150 @@
         "sources": [
           "https://a-samadi.com/tools/ai-inventory-check/Samadi-Two-Orders-1.0.zip",
           "https://a-samadi.com/tools/ai-inventory-check/ledger.csv"
+        ]
+      }
+    ]
+  },
+  "tools/rag-hit-rate/index.html": {
+    "prose_sha256": "352b7de9e2e7c5a140654f2ea82e6f14051cf918fcd328fb2c75afdbee0fcb9d",
+    "references": [
+      "https://a-samadi.com/about.html",
+      "https://a-samadi.com/tools/rag-hit-rate/depth.csv",
+      "#calculator",
+      "https://a-samadi.com/tools/ai-document-sample/#amounts",
+      "https://a-samadi.com/tools/rag-hit-rate/Samadi-Retrieval-Depth-1.0.zip",
+      "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/retrieval-v1.0.0/retrieval/README.md",
+      "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/retrieval-v1.0.0/retrieval/bm25.trec",
+      "https://a-samadi.com/studies/ai-document-conflicts/"
+    ],
+    "passages": [
+      {
+        "sha256": "14c7bcc0ec039f9b14e3a182774482e295e34128a84a64e58adecede17769ad2",
+        "sources": [
+          "https://a-samadi.com/about.html"
+        ]
+      },
+      {
+        "sha256": "042b32c7d587868e11dedd98203ba4b81548c69a9b7d6a9a89d0713fb3fb614f",
+        "sources": [
+          "https://a-samadi.com/tools/rag-hit-rate/depth.csv",
+          "#calculator"
+        ]
+      },
+      {
+        "sha256": "cae0fe38df0e13c3ad0477201c3447dfffa280edbf284e5dfe1b5dc8c19d5b06",
+        "sources": [
+          "https://a-samadi.com/tools/ai-document-sample/#amounts"
+        ]
+      },
+      {
+        "sha256": "1ba12ca8b64f09ba9e24725603d7654303fd6ece07fea1b401ba163db9719323",
+        "sources": [
+          "https://a-samadi.com/tools/rag-hit-rate/Samadi-Retrieval-Depth-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "0b07d9987f3e62e299112afc37c2ef75468ea6291d304afc02686b31f0e1689d",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/retrieval-v1.0.0/retrieval/README.md",
+          "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/retrieval-v1.0.0/retrieval/bm25.trec",
+          "https://a-samadi.com/studies/ai-document-conflicts/"
+        ]
+      }
+    ]
+  },
+  "fa/tools/rag-hit-rate/index.html": {
+    "prose_sha256": "f107a0191187cc4b72f70ed53761fff3fbdf3cf36aa64e93ca85d945c20f52c9",
+    "references": [
+      "https://a-samadi.com/fa/about.html",
+      "https://a-samadi.com/tools/rag-hit-rate/depth.csv",
+      "#calculator",
+      "https://a-samadi.com/fa/tools/ai-document-sample/#amounts",
+      "https://a-samadi.com/tools/rag-hit-rate/Samadi-Retrieval-Depth-1.0.zip",
+      "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/retrieval-v1.0.0/retrieval/fa.md",
+      "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/retrieval-v1.0.0/retrieval/bm25.trec",
+      "https://a-samadi.com/fa/studies/ai-document-conflicts/"
+    ],
+    "passages": [
+      {
+        "sha256": "172d2d372b30441943707a2b8b6f64b72e2f60b6f18a762549146143c3ec6cf3",
+        "sources": [
+          "https://a-samadi.com/fa/about.html"
+        ]
+      },
+      {
+        "sha256": "5510fe9fd1879c425866c4a5a54f339cf6a62d8fbefbde8bd6c2383783d79f22",
+        "sources": [
+          "https://a-samadi.com/tools/rag-hit-rate/depth.csv",
+          "#calculator"
+        ]
+      },
+      {
+        "sha256": "d213f12566dab43a580edb7e3b6da3cde66ac77fed9a793336e15bb3eb32ceb3",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-document-sample/#amounts"
+        ]
+      },
+      {
+        "sha256": "66317e76fad26ba311bfdd6c9faf57ee73de508beb4824dd24b7a9c6a37d7b40",
+        "sources": [
+          "https://a-samadi.com/tools/rag-hit-rate/Samadi-Retrieval-Depth-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "08bb19162ea6e81f5e4ffa91018fbce02328d96904e168d0777eb958a2837e87",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/retrieval-v1.0.0/retrieval/fa.md",
+          "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/retrieval-v1.0.0/retrieval/bm25.trec",
+          "https://a-samadi.com/fa/studies/ai-document-conflicts/"
+        ]
+      }
+    ]
+  },
+  "ar/tools/rag-hit-rate/index.html": {
+    "prose_sha256": "3b5a66c61dadbc920f282a2da81ce6f99f8f859703df78f86dd164515b6d124a",
+    "references": [
+      "https://a-samadi.com/ar/about.html",
+      "https://a-samadi.com/tools/rag-hit-rate/depth.csv",
+      "#calculator",
+      "https://a-samadi.com/ar/tools/ai-document-sample/#amounts",
+      "https://a-samadi.com/tools/rag-hit-rate/Samadi-Retrieval-Depth-1.0.zip",
+      "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/retrieval-v1.0.0/retrieval/ar.md",
+      "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/retrieval-v1.0.0/retrieval/bm25.trec",
+      "https://a-samadi.com/studies/ai-document-conflicts/"
+    ],
+    "passages": [
+      {
+        "sha256": "70624b9c1a9cb74f0fb0ad4abdec98a97c7b3f54fe14f36a4cfcd430a1d2210e",
+        "sources": [
+          "https://a-samadi.com/ar/about.html"
+        ]
+      },
+      {
+        "sha256": "e1eff1227bcfe375bedef5d1930f504c19b9fee7f21816cd4fc5cdcf01cdd90f",
+        "sources": [
+          "https://a-samadi.com/tools/rag-hit-rate/depth.csv",
+          "#calculator"
+        ]
+      },
+      {
+        "sha256": "75902fb9530a3edcd6c6fb01c7b7e66174986574b6d20c308ec18b0e2d092c0a",
+        "sources": [
+          "https://a-samadi.com/ar/tools/ai-document-sample/#amounts"
+        ]
+      },
+      {
+        "sha256": "29e16b77a2ea9d36a4dfb013952d27544f9fd04bba33169030c63e3ab7a71da7",
+        "sources": [
+          "https://a-samadi.com/tools/rag-hit-rate/Samadi-Retrieval-Depth-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "2f89ddfd881c91a34e42e92af59379a6ed8c51bb78a3be00265d3bcb52d0aef0",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/retrieval-v1.0.0/retrieval/ar.md",
+          "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/retrieval-v1.0.0/retrieval/bm25.trec",
+          "https://a-samadi.com/studies/ai-document-conflicts/"
         ]
       }
     ]

@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/tools/ai-document-sample/"
 language: "en"
 title: "What does a two-document AI test miss? | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/tools/ai-document-sample/#tool", "dateModified": "2026-12-29T14:44:13+03:30"}]
+dates: [{"entity": "https://a-samadi.com/tools/ai-document-sample/#tool", "dateModified": "2026-12-29T15:25:15+03:30"}]
 ---
 
 # What does a two-document AI test miss?
@@ -73,6 +73,8 @@ Ask for the list of excluded cases, keep each file set intact and score each mod
 In Ahmadreza Samadi’s comparison of 171 saved AI replies to 19 fictional English cases, 15 replies quoted both amounts without a clear warning. Another 19 warned the buyer without quoting both amounts exactly.
 
 In P1108, the signed quote asks for 20% of $3,800. The confirmation says $720. One reply gives both $760 and $720 and points out the $40 difference. It leaves the reader to decide whether to wait.
+
+[The quote ranked fifth in a separate retrieval test. See what the first three results missed.](https://a-samadi.com/tools/rag-hit-rate/#deposit)
 
 In P1464, one reply asks for confirmation before invoicing. It leaves out the total of $600 for three months at $200 each. It also says the $540 charge is due every month. The lease says once a quarter. A warning can earn credit even when the explanation is wrong.
 

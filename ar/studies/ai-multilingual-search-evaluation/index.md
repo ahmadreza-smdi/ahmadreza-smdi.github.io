@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/"
 language: "ar"
 title: "تقييم البحث متعدد اللغات | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#page", "datePublished": "2026-12-28T23:23:05+03:30", "dateModified": "2026-12-29T08:27:15+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#page", "datePublished": "2026-12-28T23:23:05+03:30", "dateModified": "2026-12-29T15:25:15+03:30"}]
 ---
 
 تقييم البحث متعدد اللغات في مركز مساعدة افتراضي
@@ -68,6 +68,8 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-multilingual-search-evalu
 ### ما النتيجة التي تستحق المراجعة أولًا؟
 
 اسأل إن كانت مقالة الصرّاف الآلي تفيد صاحب الفنجان المشروخ. هذه وحدها المراجعة التي قد تكشف خسارة. إذا اشترط الفريق تحسّن المجموع والحفاظ على كل نجاح سابق، تكفي هذه المراجعة لحسم قراره هنا. راجع الحالات الخمس الأخرى لمعرفة الأعداد الدقيقة.
+
+قد يبقى الملف ناقصًا رغم ظهور نتيجة مفيدة. [قارن ثلاث نتائج بخمس في اختبار منفصل لأسئلة الأعمال.](https://a-samadi.com/ar/tools/rag-hit-rate/#compare)
 
 ## أي نتيجة بحث تفحص أولًا؟
 

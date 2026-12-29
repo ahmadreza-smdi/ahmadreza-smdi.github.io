@@ -1,0 +1,21 @@
+*{box-sizing:border-box}body{margin:0;background:#f1f7f6;color:#122f40;font:1rem/1.53 system-ui,Arial,sans-serif}
+main{width:min(100%,60rem);margin:auto;padding:clamp(.85rem,3vw,2rem);overflow-wrap:anywhere}
+header,header label,.actions{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap}
+header{justify-content:space-between;border-block-end:1px solid #bacece;padding-block-end:1rem}
+h1,h2,p{margin:0}h1{font-size:clamp(2rem,4.4vw,3.55rem);line-height:1.16;max-width:19em;margin-block:1.3rem .6rem}
+:dir(rtl) h1{line-height:1.42}h2{font-size:1.3rem}p{margin-block:.65rem}
+button,select,textarea{font:inherit;color:#123543;background:#fff;border:1px solid #53707c;border-radius:.6rem;min-height:2.85rem;max-width:100%;padding:.46rem .8rem}
+button,select{cursor:pointer}button{font-weight:600}button:hover,select:hover{background:#e2f6f1}#apply{color:white;background:#075e55}#apply:hover{background:#043f39}
+textarea{width:100%;font:1rem/1.6 ui-monospace,monospace;display:block;margin-block:.6rem}
+:focus-visible{outline:3px solid #ae4b09;outline-offset:3px}section{background:white;border:1px solid #c8d8d6;border-radius:1.2rem;padding:clamp(.8rem,2.4vw,1.6rem);margin-block:1.1rem}
+.grid,.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;margin-block:.9rem}
+.stats{grid-template-columns:repeat(3,minmax(0,1fr))}.grid select{display:block;width:100%;margin-top:.25rem}
+.stats>div{background:#e8f3fc;border-radius:.8rem;padding:.88rem;display:flex;flex-direction:column;justify-content:space-between}
+.stats>div:nth-child(3){background:#d6f4eb}
+.stats strong{display:block;font-size:clamp(1.4rem,3vw,2.1rem);font-variant-numeric:tabular-nums}
+#caption,footer{color:#345665}#caption{font-weight:600}#error{color:#842d0e;font-weight:bold}
+dl{margin-block:.65rem 0}dl>div{border-top:1px solid #d6e5e7;padding:.65rem 0}dt{font-weight:bold}dd{margin:0;overflow-wrap:anywhere}
+#question{font-weight:600;margin-bottom:.75rem}summary{cursor:pointer;font-weight:650;font-size:1.17rem}
+a{color:#005d72;font-weight:650;text-underline-offset:.2em}
+@media(max-width:39rem){.grid,.stats{grid-template-columns:1fr;gap:.5rem}.stats>div{flex-direction:row;align-items:center;gap:.8rem;padding:.55rem .8rem}.stats strong{white-space:nowrap}h1{font-size:1.95rem}}
+@media(max-width:23rem){.stats>div{flex-direction:column;align-items:flex-start;gap:.2rem}}

@@ -108,7 +108,9 @@
       "getRepair": "Compare three versions offline (HTML)",
       "csvRepair": "All 133 trials (CSV)",
       "useRepair": "Save the file and open it in your browser. Select Bank card to see which questions returned. For your own test, use anonymous IDs and the same answer key in all three runs.",
-      "linkRepair": "Original cases and Python checker"
+      "linkRepair": "Original cases and Python checker",
+      "ragDepth": "Compare three results with five on a separate set of business questions.",
+      "ragContext": "One useful result can leave a file incomplete."
     },
     "fa": {
       "title": "ارزیابی جست‌وجوی چندزبانه",
@@ -203,7 +205,9 @@
       "getRepair": "مقایسهٔ آفلاین سه نسخه (HTML)",
       "csvRepair": "هر ۱۳۳ آزمون (CSV)",
       "useRepair": "فایل را ذخیره و در مرورگر باز کنید. فارسی و سپس کارت بانکی را انتخاب کنید تا پرسش‌های بازیابی‌شده را ببینید. برای آزمون خود از شناسه‌های ناشناس و یک کلید پاسخ ثابت در هر سه اجرا استفاده کنید.",
-      "linkRepair": "مثال‌های اصلی و ابزار پایتون"
+      "linkRepair": "مثال‌های اصلی و ابزار پایتون",
+      "ragDepth": "سه و پنج نتیجهٔ اول را در آزمون دیگری با پرسش‌های کسب‌وکار مقایسه کنید.",
+      "ragContext": "حتی با یافتن یک نتیجهٔ مفید، ممکن است پرونده ناقص بماند."
     },
     "ar": {
       "title": "تقييم البحث متعدد اللغات",
@@ -298,8 +302,10 @@
       "getRepair": "قارن ثلاث نسخ دون اتصال (HTML)",
       "csvRepair": "التجارب الـ١٣٣ (CSV)",
       "useRepair": "احفظ الملف وافتحه في المتصفح. اختر العربية ثم البطاقة المصرفية لرؤية السؤالين اللذين عادت إجابتهما الصحيحة. استخدم معرّفات مجهولة ومفتاح إجابات ثابتًا في الاختبارات الثلاثة.",
-      "linkRepair": "الأمثلة الأصلية وأداة بايثون"
+      "linkRepair": "الأمثلة الأصلية وأداة بايثون",
+      "ragDepth": "قارن ثلاث نتائج بخمس في اختبار منفصل لأسئلة الأعمال.",
+      "ragContext": "قد يبقى الملف ناقصًا رغم ظهور نتيجة مفيدة."
     }
   },
-  "modified": "2026-12-29T08:27:15+03:30"
+  "modified": "2026-12-29T15:25:15+03:30"
 }

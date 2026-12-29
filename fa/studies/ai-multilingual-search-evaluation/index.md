@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/"
 language: "fa"
 title: "ارزیابی جست‌وجوی چندزبانه | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#page", "datePublished": "2026-12-28T23:23:05+03:30", "dateModified": "2026-12-29T08:27:15+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#page", "datePublished": "2026-12-28T23:23:05+03:30", "dateModified": "2026-12-29T15:25:15+03:30"}]
 ---
 
 ارزیابی جست‌وجوی چندزبانه در یک مرکز راهنمای فرضی
@@ -68,6 +68,8 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-multilingual-search-evalu
 ### اول کدام نتیجه را بررسی کنیم؟
 
 بپرسید آیا راهنمای خودپرداز به مشتری‌ای که فنجانش ترک خورده کمک می‌کند. فقط همین مورد ممکن است افت را آشکار کند. اگر شرط انتشار، بهبود نتیجه و حفظ همهٔ موفقیت‌های قبلی باشد، در این مثال یک بررسی کافی است. برای گزارش تعداد دقیق، پنج مورد دیگر را هم بررسی کنید.
+
+حتی با یافتن یک نتیجهٔ مفید، ممکن است پرونده ناقص بماند. [سه و پنج نتیجهٔ اول را در آزمون دیگری با پرسش‌های کسب‌وکار مقایسه کنید.](https://a-samadi.com/fa/tools/rag-hit-rate/#compare)
 
 ## اول کدام نتیجهٔ جست‌وجو را بررسی کنیم؟
 

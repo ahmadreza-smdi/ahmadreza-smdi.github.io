@@ -214,6 +214,10 @@ def online(page, lang, config, example):
     file_start = items.index('<section class="question" id="files"')
     file_end = items.index('</section>', file_start)
     items = items[:file_end] + example + items[file_end:]
+    search = items.index('<section class="question" id="search"')
+    pos = items.index('</section>', search)
+    depth = SITE + LANG[lang] + 'tools/rag-hit-rate/#calculator'
+    items = items[:pos] + f'<p><a href="{depth}">{escape(d["ragDepth"])}</a></p>\n' + items[pos:]
     menu = ''.join(f'<li><a href="#{key}">{escape(d["items"][n][0])}</a></li>'
                    for n, (key, _, _, _) in enumerate(CHECKS))
     require('screen.js' not in start and '<select' not in items, 'Review static checklist')

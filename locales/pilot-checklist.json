@@ -87,7 +87,8 @@
       "finder": "Find the source tables for a pilot report",
       "stock": "Can an AI sales assistant promise the same stock twice? Try two orders against 12 free units.",
       "sample": "Ask which cases the supplier left out. Three models gave {total} replies about conflicting fictional records in English. One model picked a side without flagging the conflict in {silent} replies. Testing only two-document cases would have missed {missed} of those replies.",
-      "chairs": "Compare the $270 calculation with the $300 invoice"
+      "chairs": "Compare the $270 calculation with the $300 invoice",
+      "ragDepth": "Ask for the ranked record IDs. Which missing sources would two more results recover?"
     },
     "fa": {
       "title": "چک‌لیست ارزیابی آزمایشی هوش مصنوعی",
@@ -161,7 +162,8 @@
       "finder": "جدول‌های منبع گزارش آزمایشی را پیدا کنید",
       "stock": "آیا دستیار فروش برای یک موجودی دوبار تعهد می‌دهد؟ دو سفارش را با ۱۲ عدد موجودی آزاد بسنجید.",
       "sample": "از فروشنده بپرسید کدام موارد را از آزمون کنار گذاشته است. سه مدل به پرسش‌هایی دربارهٔ اسناد فرضی و متناقض انگلیسی در مجموع {total} پاسخ دادند. یکی از مدل‌ها در {silent} پاسخ بدون اشاره به تناقض یکی از دو روایت را پذیرفت. اگر فقط موارد دارای دو سند را می‌آزمودیم، {missed} مورد از این پاسخ‌ها را نمی‌دیدیم.",
-      "chairs": "مبلغ محاسبه‌شدهٔ ۲۷۰ دلار را با فاکتور ۳۰۰ دلاری مقایسه کنید"
+      "chairs": "مبلغ محاسبه‌شدهٔ ۲۷۰ دلار را با فاکتور ۳۰۰ دلاری مقایسه کنید",
+      "ragDepth": "شناسهٔ اسناد را به ترتیب رتبه بخواهید. با دو نتیجهٔ بیشتر کدام اسناد پیدا می‌شوند؟"
     },
     "ar": {
       "title": "قائمة تحقق لتجربة الذكاء الاصطناعي قبل الشراء",
@@ -235,9 +237,10 @@
       "finder": "اعثر على جداول بيانات تقرير التجربة",
       "stock": "هل يعِد مساعد المبيعات عميلين بالمخزون نفسه؟ جرّب طلبين مع ١٢ قطعة متاحة.",
       "sample": "اسأل المورّد عن الحالات التي استبعدها. قدّمت ثلاثة نماذج {total} ردود بشأن مستندات افتراضية متعارضة بالإنجليزية. رجّح أحد النماذج رواية على أخرى في {silent} ردًا من دون التنبيه إلى التعارض. لو اقتصر الاختبار على الحالات التي تضم مستندين فقط، لغاب عنه {missed} من هذه الردود.",
-      "chairs": "قارن المبلغ المحسوب وهو ٢٧٠ دولارًا بالفاتورة البالغة ٣٠٠ دولار"
+      "chairs": "قارن المبلغ المحسوب وهو ٢٧٠ دولارًا بالفاتورة البالغة ٣٠٠ دولار",
+      "ragDepth": "اطلب معرّفات المستندات مرتبة. ما المصادر التي ستظهر عند إضافة نتيجتين؟"
     }
   },
-  "modified": "2026-12-29T13:59:59+03:30",
+  "modified": "2026-12-29T15:25:15+03:30",
   "sample_sha256": "7ed4844f2fcd8c9fe65481fb3c22e83bd68413a8a564a4b7f7993fc9ae443744"
 }

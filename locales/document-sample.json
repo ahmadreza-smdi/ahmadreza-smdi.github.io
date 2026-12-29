@@ -63,7 +63,8 @@
       "choice": "The extra sentence produced the most exact matches. The three-step request produced the most warnings. These small differences emerged after reviewing the results. For your own test, score the amounts, the units and the instruction to wait separately.",
       "github": "See the Promptfoo method on GitHub",
       "tryCheck": "Download the offline comparison",
-      "checkData": "Download {replies} results (CSV)"
+      "checkData": "Download {replies} results (CSV)",
+      "ragDepth": "The quote ranked fifth in a separate retrieval test. See what the first three results missed."
     },
     "fa": {
       "title": "آزمون دو سندی هوش مصنوعی چه کم دارد؟",
@@ -122,7 +123,8 @@
       "choice": "با افزودن یک جمله، بیشترین تعداد تطابق دقیق به دست آمد. با درخواست سه‌مرحله‌ای، تعداد هشدارهای روشن بیشتر بود. این تفاوت‌های کوچک پس از بررسی نتایج به چشم آمدند. در آزمون خودتان به مبلغ، واحد و توصیه به صبر کردن جداگانه امتیاز بدهید.",
       "github": "روش آزمون با Promptfoo در گیت‌هاب",
       "tryCheck": "دریافت ابزار مقایسهٔ آفلاین",
-      "checkData": "دریافت {replies} نتیجه در قالب CSV"
+      "checkData": "دریافت {replies} نتیجه در قالب CSV",
+      "ragDepth": "در یک آزمون جداگانه، پیشنهاد امضاشده رتبهٔ پنجم را گرفت. ببینید در سه نتیجهٔ اول چه چیزی جا افتاد."
     },
     "ar": {
       "title": "ماذا يغفل اختبار الذكاء الاصطناعي بمستندين؟",
@@ -181,7 +183,8 @@
       "choice": "حقّقت إضافة جملة واحدة أكبر عدد من المطابقات الحرفية. وسجّل طلب الخطوات الثلاث أكبر عدد من التحذيرات. ظهرت هذه الفروق الصغيرة عند مراجعة النتائج. في اختبارك، قيّم المبالغ والوحدات وطلب الانتظار كلًّا على حدة.",
       "github": "طريقة الاختبار باستخدام Promptfoo على GitHub",
       "tryCheck": "نزّل أداة المقارنة للعمل دون اتصال",
-      "checkData": "نزّل نتائج الردود البالغ عددها {replies} بصيغة CSV"
+      "checkData": "نزّل نتائج الردود البالغ عددها {replies} بصيغة CSV",
+      "ragDepth": "في اختبار استرجاع منفصل، جاء عرض السعر خامسًا. ما الذي غاب عن النتائج الثلاث الأولى؟"
     }
   },
   "reader": {
@@ -318,5 +321,5 @@
       "digits": "٠١٢٣٤٥٦٧٨٩"
     }
   },
-  "modified": "2026-12-29T14:44:13+03:30"
+  "modified": "2026-12-29T15:25:15+03:30"
 }
