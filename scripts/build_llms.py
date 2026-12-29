@@ -103,6 +103,7 @@ SOURCE_NOTES = {
     ),
     'tools/ai-use-by-firm-size/': (
         'In Ahmadreza Samadi’s comparison of Eurostat data, large firms reported the highest AI use in all 25 EU countries with comparable figures in 2026. Medium-sized firms recorded the largest increase in percentage points in 13 of those countries in 2025–26, up from four in 2024–25.',
+        'In 11 of 25 comparable EU countries, three different firm sizes led on these measures in 2026. Switching from percentage points to relative growth changed the leader in 21 countries.',
         'Eurostat counts firms in selected industries that report using at least one listed AI technology. Size includes employees and self-employed people. These surveys measure use. They cannot establish productivity gains or profit.',
         'The Netherlands has a series break for small firms in 2025. Portugal has no published 2026 rate for medium firms. Both countries are outside both counts so the same 25 countries enter each comparison.',
     ),
