@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-document-accuracy/"
 language: "en"
 title: "Document AI accuracy vs pass rate | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-document-accuracy/#page", "datePublished": "2026-12-29T05:12:12+03:30", "dateModified": "2026-12-29T11:43:50+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-document-accuracy/#page", "datePublished": "2026-12-29T05:12:12+03:30", "dateModified": "2026-12-29T12:51:45+03:30"}]
 ---
 
 Document AI · A test for buyers
@@ -93,6 +93,8 @@ Yes. All three systems returned the same value for 491 fields. Seven of those va
 Should a third system check the quantity on an order? First decide what counts as a match. Removing punctuation makes the text “1.2” match “12”. That could change the quantity you order.
 
 Claude Sonnet 5 and GPT-5.5 agreed on 496 fields. Requiring Gemini 3.5 Flash to agree added five reviews. Three of the five concerned a value that differed from the reference. The other two matched it.
+
+[The AI read both order quantities correctly. Can the warehouse promise 10 units and 5 more when only 12 are free?](https://a-samadi.com/tools/ai-inventory-check/#rule)
 
 What happens to 600 fields under the exact rule?
 

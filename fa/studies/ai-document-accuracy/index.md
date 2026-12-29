@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/ai-document-accuracy/"
 language: "fa"
 title: "دقت استخراج اسناد و نرخ قبولی | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/ai-document-accuracy/#page", "datePublished": "2026-12-29T05:12:12+03:30", "dateModified": "2026-12-29T11:43:50+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/ai-document-accuracy/#page", "datePublished": "2026-12-29T05:12:12+03:30", "dateModified": "2026-12-29T12:51:45+03:30"}]
 ---
 
 استخراج اطلاعات از سند با هوش مصنوعی · آزمون خریدار
@@ -93,6 +93,8 @@ DocuPipe high · در هر ردیف همان ۷۲ سند
 آیا مقدار سفارش را باید با سامانهٔ سوم بررسی کرد؟ ابتدا مشخص کنید چه چیزی را برابر می‌دانید. با حذف نشانه‌گذاری، دو متن «۱٫۲» و «۱۲» یکسان می‌شوند. چنین تغییری می‌تواند مقدار سفارش را عوض کند.
 
 Claude Sonnet 5 و GPT-5.5 بر سر ۴۹۶ فیلد توافق داشتند. شرط تأیید Gemini 3.5 Flash پنج فیلد دیگر را به صف بررسی فرستاد. در سه مورد مقدار با مرجع فرق داشت. دو مورد دیگر مطابق مرجع بودند.
+
+[هوش مصنوعی تعداد هر دو سفارش را درست خوانده است. اگر فقط ۱۲ عدد آزاد باشد، آیا انبار می‌تواند تحویل ۱۰ عدد و ۵ عدد دیگر را تأیید کند؟](https://a-samadi.com/fa/tools/ai-inventory-check/#rule)
 
 در مقایسهٔ دقیق چه اتفاقی برای ۶۰۰ فیلد می‌افتد؟
 

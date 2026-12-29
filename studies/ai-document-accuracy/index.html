@@ -23,7 +23,7 @@
       "author": {
         "@id": "https://a-samadi.com/#person"
       },
-      "dateModified": "2026-12-29T11:43:50+03:30",
+      "dateModified": "2026-12-29T12:51:45+03:30",
       "isAccessibleForFree": true,
       "breadcrumb": {
         "@id": "https://a-samadi.com/studies/ai-document-accuracy/#breadcrumbs"
@@ -246,6 +246,7 @@
 <p>Yes. All three systems returned the same value for 491 fields. Seven of those values differed from the reference under exact comparison. Six of the seven matched under a looser rule.</p>
 <p>Should a third system check the quantity on an order? First decide what counts as a match. Removing punctuation makes the text “1.2” match “12”. That could change the quantity you order.</p>
 <p>Claude Sonnet 5 and GPT-5.5 agreed on 496 fields. Requiring Gemini 3.5 Flash to agree added five reviews. Three of the five concerned a value that differed from the reference. The other two matched it.</p>
+<p><a href="https://a-samadi.com/tools/ai-inventory-check/#rule">The AI read both order quantities correctly. Can the warehouse promise 10 units and 5 more when only 12 are free?</a></p>
 </div><figure><table data-markdown-table><caption>What happens to 600 fields under the exact rule?</caption><thead><tr><th scope="col">Fields</th><th scope="col">Two agree</th><th scope="col">Three agree</th></tr></thead><tbody><tr><th scope="row">Sent for review</th><td>104</td><td>109</td></tr>
 <tr><th scope="row">Kept without review</th><td>496</td><td>491</td></tr>
 <tr><th scope="row">Kept but different from reference</th><td>10</td><td>7</td></tr></tbody></table>

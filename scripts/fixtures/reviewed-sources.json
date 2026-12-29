@@ -8336,7 +8336,7 @@
     ]
   },
   "studies/ai-document-accuracy/index.html": {
-    "prose_sha256": "4e75d1717ba6cf814b671ae3cde6e080fe2b80972f5502fc1b95315c10f336b9",
+    "prose_sha256": "0cd0ab90df1fc46f8ed15ffed3d057be7cd66bd2f2031f9696784a33ad119a21",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/studies/ai-document-accuracy/same-average.csv",
@@ -8347,6 +8347,7 @@
       "https://a-samadi.com/studies/ai-document-accuracy/Samadi-JSON-Schema-1.0.zip",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/document-fallback-v1.0.0/document-fallback/README.md",
       "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/document-fallback-v1.0.0/Samadi-Document-Fallback.html",
+      "https://a-samadi.com/tools/ai-inventory-check/#rule",
       "https://a-samadi.com/studies/ai-document-accuracy/field-agreement.csv",
       "https://a-samadi.com/studies/ai-document-accuracy/Samadi-Field-Agreement-1.0.zip",
       "https://a-samadi.com/studies/ai-document-accuracy/Samadi-Document-Pass-Rates-1.0.zip",
@@ -8409,6 +8410,12 @@
         "sources": [
           "https://github.com/ahmadreza-smdi/ai-decision-check/blob/document-fallback-v1.0.0/document-fallback/README.md",
           "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/document-fallback-v1.0.0/Samadi-Document-Fallback.html"
+        ]
+      },
+      {
+        "sha256": "fcc33e5d44a7e61aa52a4b2f3268af6b11adc91ea790e991e14be46f0ccc776d",
+        "sources": [
+          "https://a-samadi.com/tools/ai-inventory-check/#rule"
         ]
       },
       {
@@ -8492,7 +8499,7 @@
     ]
   },
   "fa/studies/ai-document-accuracy/index.html": {
-    "prose_sha256": "8ab5bfc109a4c00e979516b8f1e3b3a2bf8af9ec347f3b6508640b28f62a842e",
+    "prose_sha256": "b6e168465d6b01e5c33f3c9c56f8a4acedd438e88dd9e93baee58e456a49607f",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/studies/ai-document-accuracy/same-average.csv",
@@ -8503,6 +8510,7 @@
       "https://a-samadi.com/studies/ai-document-accuracy/Samadi-JSON-Schema-1.0.zip",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/document-fallback-v1.0.0/document-fallback/README.fa.md",
       "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/document-fallback-v1.0.0/Samadi-Document-Fallback.html",
+      "https://a-samadi.com/fa/tools/ai-inventory-check/#rule",
       "https://a-samadi.com/studies/ai-document-accuracy/field-agreement.csv",
       "https://a-samadi.com/studies/ai-document-accuracy/Samadi-Field-Agreement-1.0.zip",
       "https://a-samadi.com/studies/ai-document-accuracy/Samadi-Document-Pass-Rates-1.0.zip",
@@ -8565,6 +8573,12 @@
         "sources": [
           "https://github.com/ahmadreza-smdi/ai-decision-check/blob/document-fallback-v1.0.0/document-fallback/README.fa.md",
           "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/document-fallback-v1.0.0/Samadi-Document-Fallback.html"
+        ]
+      },
+      {
+        "sha256": "14622f790b7f5cde316828461b4d945e1479e5b287df85a7ca7182472de19837",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-inventory-check/#rule"
         ]
       },
       {
@@ -8648,7 +8662,7 @@
     ]
   },
   "ar/studies/ai-document-accuracy/index.html": {
-    "prose_sha256": "9d418ff74367e6730553cae58f37b3e97aadb4fa60b4a0748503e676c34c01c8",
+    "prose_sha256": "47b47d05225a3ecdb2345fae27c834806a25624e7fff7e352e1c7cee71c81599",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/studies/ai-document-accuracy/same-average.csv",
@@ -8659,6 +8673,7 @@
       "https://a-samadi.com/studies/ai-document-accuracy/Samadi-JSON-Schema-1.0.zip",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/document-fallback-v1.0.0/document-fallback/README.ar.md",
       "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/document-fallback-v1.0.0/Samadi-Document-Fallback.html",
+      "https://a-samadi.com/ar/tools/ai-inventory-check/#rule",
       "https://a-samadi.com/studies/ai-document-accuracy/field-agreement.csv",
       "https://a-samadi.com/studies/ai-document-accuracy/Samadi-Field-Agreement-1.0.zip",
       "https://a-samadi.com/studies/ai-document-accuracy/Samadi-Document-Pass-Rates-1.0.zip",
@@ -8721,6 +8736,12 @@
         "sources": [
           "https://github.com/ahmadreza-smdi/ai-decision-check/blob/document-fallback-v1.0.0/document-fallback/README.ar.md",
           "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/document-fallback-v1.0.0/Samadi-Document-Fallback.html"
+        ]
+      },
+      {
+        "sha256": "08f09cdcb678385584462a6d45af8d3ced81d4f5fbf5291a79ed4ddc14616211",
+        "sources": [
+          "https://a-samadi.com/ar/tools/ai-inventory-check/#rule"
         ]
       },
       {
@@ -8818,11 +8839,12 @@
     "prose_sha256": "19c2e0a05fdba85c86a98aac703a0d173f1407d9216ac0ebe44525a98ed5a95f"
   },
   "tools/ai-pilot-checklist/index.html": {
-    "prose_sha256": "b80a1a801065ce5b4315cd520972d771f98e70a689fbc189ed96757f4962c0a2",
+    "prose_sha256": "358e6ba062495a9b642d598b65e08e2b1fdce5f956544d1a7e8d130890e19f8a",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip",
       "https://a-samadi.com/tools/business-ai-data/",
+      "https://a-samadi.com/tools/ai-inventory-check/",
       "https://a-samadi.com/studies/ai-vendor-scorecard/#template",
       "https://a-samadi.com/studies/ai-vendor-scorecard/#missing-results",
       "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/pilot-evidence-v1.0.0/Samadi-Pilot-Evidence.html",
@@ -8850,6 +8872,12 @@
         "sha256": "fe640228c9344fbec012aac8628d4d951e34fd1b7c88eb22967546da1ba20480",
         "sources": [
           "https://a-samadi.com/tools/business-ai-data/"
+        ]
+      },
+      {
+        "sha256": "f0ce0ab3f7e5284658511eb86c69a8ffcdca7772c875637b4adf84aa02be5011",
+        "sources": [
+          "https://a-samadi.com/tools/ai-inventory-check/"
         ]
       },
       {
@@ -8904,11 +8932,12 @@
     ]
   },
   "fa/tools/ai-pilot-checklist/index.html": {
-    "prose_sha256": "e17a35fc5c6f9a7bfa57f5f5bacba165061b970c7f74cd727ca4266434f12ec0",
+    "prose_sha256": "e3b9772589e3d531f1a63a897b0ecf8a1a6b4f12c8adb5bb3bfec7ddf6089b3e",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip",
       "https://a-samadi.com/fa/tools/business-ai-data/",
+      "https://a-samadi.com/fa/tools/ai-inventory-check/",
       "https://a-samadi.com/fa/studies/ai-vendor-scorecard/#template",
       "https://a-samadi.com/fa/studies/ai-vendor-scorecard/#missing-results",
       "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/pilot-evidence-v1.0.0/Samadi-Pilot-Evidence.html",
@@ -8936,6 +8965,12 @@
         "sha256": "1bbd784088c20aa3313f89a5273553d39c7495e4689c55ffed6e2bf95b27ae0d",
         "sources": [
           "https://a-samadi.com/fa/tools/business-ai-data/"
+        ]
+      },
+      {
+        "sha256": "ea4bf3444378c58ef0817d8effbf60e0ae37a3db8ed04812c4c47ba87e490f6f",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-inventory-check/"
         ]
       },
       {
@@ -8990,11 +9025,12 @@
     ]
   },
   "ar/tools/ai-pilot-checklist/index.html": {
-    "prose_sha256": "f133dc1e8d68548bfd66dc6e5492974105dca4b3bc0d56adde06bf720c8b81c4",
+    "prose_sha256": "612dc15217d0e28b3b7e82ec45397f0debaacb694ce3ebdcc44b9d5c1c0f3867",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip",
       "https://a-samadi.com/ar/tools/business-ai-data/",
+      "https://a-samadi.com/ar/tools/ai-inventory-check/",
       "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#template",
       "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#missing-results",
       "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/pilot-evidence-v1.0.0/Samadi-Pilot-Evidence.html",
@@ -9022,6 +9058,12 @@
         "sha256": "62db36b5677c59faa68e60ed3b265e61e8072a079100bade68c907ca6702981c",
         "sources": [
           "https://a-samadi.com/ar/tools/business-ai-data/"
+        ]
+      },
+      {
+        "sha256": "1e3d17e913a8858636b32211a74449046c3636da1aff4c9bc61a343745359acc",
+        "sources": [
+          "https://a-samadi.com/ar/tools/ai-inventory-check/"
         ]
       },
       {
@@ -11828,6 +11870,192 @@
         "sha256": "339c15f45c079ac9053cedd9c61af359e1a3204cc75634194d68db9234276040",
         "sources": [
           "https://a-samadi.com/ar/tools/business-ai-data/#adoption"
+        ]
+      }
+    ]
+  },
+  "tools/ai-inventory-check/index.html": {
+    "prose_sha256": "6bc9a7ffdc6a5bc96e1469cbcceb2100a6a53c8061fe3e80909a203ec5225d62",
+    "references": [
+      "https://a-samadi.com/about.html",
+      "#rule",
+      "#levels",
+      "#files",
+      "#orders-10-5",
+      "https://a-samadi.com/tools/ai-inventory-check/Samadi-Two-Orders-1.0.zip",
+      "https://a-samadi.com/topics/business-systems-dubai.html",
+      "https://a-samadi.com/tools/ai-pilot-checklist/",
+      "https://a-samadi.com/tools/ai-inventory-check/Samadi-Two-Orders-1.0.zip",
+      "https://a-samadi.com/tools/ai-inventory-check/ledger.csv"
+    ],
+    "passages": [
+      {
+        "sha256": "8739325e13dd96075b36ecdf589e352aabb588967b134d0a531e61547d79aa72",
+        "sources": [
+          "https://a-samadi.com/about.html"
+        ]
+      },
+      {
+        "sha256": "606eeadfde56646d3723b5ffee481b0e2f280810ac6051ac2b6ecb60cb276ab5",
+        "sources": [
+          "#rule",
+          "#levels",
+          "#files"
+        ]
+      },
+      {
+        "sha256": "034e68ce662a0314f456d578147bfc38a631f9e74bb66f501bb84d2a791b3af7",
+        "sources": [
+          "#orders-10-5"
+        ]
+      },
+      {
+        "sha256": "565f99dd4806439be49023724a88477d45131efe1d54a2909a04a8ec370c5206",
+        "sources": [
+          "https://a-samadi.com/tools/ai-inventory-check/Samadi-Two-Orders-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "b66bc1814caa2e05bdea380bb732ca1e20b546184f43cde7c2f12e013af1a484",
+        "sources": [
+          "https://a-samadi.com/topics/business-systems-dubai.html"
+        ]
+      },
+      {
+        "sha256": "dbbf3f51a8a745e1dd6414267aeff189c1bf1a8bb6e0ebd1b7e5268f00a69a1f",
+        "sources": [
+          "https://a-samadi.com/tools/ai-pilot-checklist/"
+        ]
+      },
+      {
+        "sha256": "c374f44f861d03752612ae6e02c7e50f81bedab6889eed47324692e6f9a1227e",
+        "sources": [
+          "https://a-samadi.com/tools/ai-inventory-check/Samadi-Two-Orders-1.0.zip",
+          "https://a-samadi.com/tools/ai-inventory-check/ledger.csv"
+        ]
+      }
+    ]
+  },
+  "fa/tools/ai-inventory-check/index.html": {
+    "prose_sha256": "66b6aac835c0dad7e1a3914938ef3a0e23daa2b962a0f0312b8b0b47aa3f0299",
+    "references": [
+      "https://a-samadi.com/fa/about.html",
+      "#rule",
+      "#levels",
+      "#files",
+      "#orders-10-5",
+      "https://a-samadi.com/tools/ai-inventory-check/Samadi-Two-Orders-1.0.zip",
+      "https://a-samadi.com/fa/topics/business-systems-dubai.html",
+      "https://a-samadi.com/fa/tools/ai-pilot-checklist/",
+      "https://a-samadi.com/tools/ai-inventory-check/Samadi-Two-Orders-1.0.zip",
+      "https://a-samadi.com/tools/ai-inventory-check/ledger.csv"
+    ],
+    "passages": [
+      {
+        "sha256": "73b6bef4a639f5d400ad2b43c3f01ec6a46ae3f515b613a05d17f3a09498b930",
+        "sources": [
+          "https://a-samadi.com/fa/about.html"
+        ]
+      },
+      {
+        "sha256": "c2022482ebef02d0a12343c796c1f3a6ec78a496d5928ca3b91df1cbf6e386e9",
+        "sources": [
+          "#rule",
+          "#levels",
+          "#files"
+        ]
+      },
+      {
+        "sha256": "8c75485f9fb52e7c7adbd5340f92f43ed7b1308afec87dc9b7fb69c636327e3c",
+        "sources": [
+          "#orders-10-5"
+        ]
+      },
+      {
+        "sha256": "ba1fb73f6bf230d523ae5259678e1cdb47b2b66a12bd32fd560f0b0780e1e90d",
+        "sources": [
+          "https://a-samadi.com/tools/ai-inventory-check/Samadi-Two-Orders-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "5917966adefccd3720af0173a10daf867086f4bd909eb9b78517ab2865917d89",
+        "sources": [
+          "https://a-samadi.com/fa/topics/business-systems-dubai.html"
+        ]
+      },
+      {
+        "sha256": "9f5e35ba0facde3635c0788d271f784a3e15528864bdd7b40c874b56efcccf5a",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-pilot-checklist/"
+        ]
+      },
+      {
+        "sha256": "5ae82b89621776ee6b66d08b900e588ba32375eaedcc6533c404af7684bb1e24",
+        "sources": [
+          "https://a-samadi.com/tools/ai-inventory-check/Samadi-Two-Orders-1.0.zip",
+          "https://a-samadi.com/tools/ai-inventory-check/ledger.csv"
+        ]
+      }
+    ]
+  },
+  "ar/tools/ai-inventory-check/index.html": {
+    "prose_sha256": "6df319b176cb6101bc70ff1f31db3368fd70f3d4e63c6895c7b114b14c757293",
+    "references": [
+      "https://a-samadi.com/ar/about.html",
+      "#rule",
+      "#levels",
+      "#files",
+      "#orders-10-5",
+      "https://a-samadi.com/tools/ai-inventory-check/Samadi-Two-Orders-1.0.zip",
+      "https://a-samadi.com/ar/topics/business-systems-dubai.html",
+      "https://a-samadi.com/ar/tools/ai-pilot-checklist/",
+      "https://a-samadi.com/tools/ai-inventory-check/Samadi-Two-Orders-1.0.zip",
+      "https://a-samadi.com/tools/ai-inventory-check/ledger.csv"
+    ],
+    "passages": [
+      {
+        "sha256": "b7ba82a33e6625fc7c0c2acbbacef1126c15b543b9f591e58ebd378929a25ccd",
+        "sources": [
+          "https://a-samadi.com/ar/about.html"
+        ]
+      },
+      {
+        "sha256": "021d111fb749d37b7f69f7c5cc7575ff57b36c08a527ad4263a2d82f6a38d0e3",
+        "sources": [
+          "#rule",
+          "#levels",
+          "#files"
+        ]
+      },
+      {
+        "sha256": "43a9fde5e80805e4c992b05409a86c5be6675804cd9df09381780a37ad810f44",
+        "sources": [
+          "#orders-10-5"
+        ]
+      },
+      {
+        "sha256": "03418e98166760451f0eecdbf2a712386735de883c71df02dcf61c4b8b55bf87",
+        "sources": [
+          "https://a-samadi.com/tools/ai-inventory-check/Samadi-Two-Orders-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "dc89af7a215a72873028685bfec87dde12b9e4774c4f3cdba719d75eae8ceef6",
+        "sources": [
+          "https://a-samadi.com/ar/topics/business-systems-dubai.html"
+        ]
+      },
+      {
+        "sha256": "0e4bee6ff3f636b0dcd8768be1639e1daa761985c7f40c6ad03f4eed31028ac4",
+        "sources": [
+          "https://a-samadi.com/ar/tools/ai-pilot-checklist/"
+        ]
+      },
+      {
+        "sha256": "0a036bd300c092d3c1f30cc6058da6eccc6aa57558e495266d6b4abb5ee6e742",
+        "sources": [
+          "https://a-samadi.com/tools/ai-inventory-check/Samadi-Two-Orders-1.0.zip",
+          "https://a-samadi.com/tools/ai-inventory-check/ledger.csv"
         ]
       }
     ]

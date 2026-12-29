@@ -294,6 +294,7 @@ def render(root, meta, lang, rows):
 <p>{e('agreeBrief')}</p>
 <p>{e('agreeExample')}</p>
 <p>{e('agreeResult')}</p>
+<p>{link(here+'tools/ai-inventory-check/#rule','stock')}</p>
 </div><figure>{agreement}
 <p>{link(HOST+ROUTE+'field-agreement.csv','agreeData')}</p>
 <p>{link(HOST+ROUTE+'Samadi-Field-Agreement-1.0.zip','agreeDownload')}</p>
