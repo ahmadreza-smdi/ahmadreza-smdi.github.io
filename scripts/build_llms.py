@@ -69,6 +69,7 @@ BUSINESS_PATHS = (
     'tools/ai-support-retest/',
     'tools/ai-pilot-checklist/',
     'tools/business-ai-data/',
+    'tools/ai-document-sample/',
     'tools/review-ai-answers/',
     'writing/compare-two-documents/',
     'writing/connected-ai-apps.html',
@@ -81,6 +82,11 @@ BUSINESS_PATHS = (
 # Keep findings, scope and caveats together. Check every sentence against visible
 # source copy. A missing qualification needs review, never silent removal.
 SOURCE_NOTES = {
+    'tools/ai-document-sample/': (
+        'In Ahmadreza Samadi’s analysis of fictional English records, testing only two-document cases would miss 9 of the 13 replies that silently picked one side of a conflict. The original question went to three models with every record present.',
+        'All 13 silent choices came from GPT-6-Luna. The other models were GPT-6.2-Sol and GPT-6.3-Astra. The published key marks 11 cases in the second group as hard and just one in the first. The comparison cannot isolate an effect of document count.',
+        'Three models from one provider answered short English questions. AI systems graded the replies. This is a later analysis of existing results with no new model run or independent human review. The counts cannot estimate a supplier’s error rate.',
+    ),
     'tools/business-ai-data/': (
         'Ahmadreza Samadi’s data finder covers 40 CSV files from 18 business AI studies. Pick a question below or search all 440 column entries in the offline edition.',
         'In Ahmadreza Samadi’s fictional test of the one-slot rule, 36 of 106 positive replies promised a booking the calendar had not saved. That is 34.0% of confirmations. Each of the 70 runs had two visitors.',
@@ -241,6 +247,7 @@ SOURCE_NOTES = {
     ),
 }
 STUDY_FILES = {
+    'tools/ai-document-sample/': ('Samadi-Document-Sample-1.0.zip', 'comparison.csv'),
     'tools/business-ai-data/': ('Samadi-Data-Finder-1.0.zip', 'confirmation-rates.csv', 'datapackage.json'),
     'tools/ai-pilot-checklist/': ('Samadi-AI-Pilot-Checklist-1.0.zip',),
     'studies/ai-document-accuracy/': ('pass-rates.csv', 'same-average.csv', 'Samadi-Document-Pass-Rates-1.0.zip', 'samadi-ai-document-accuracy-en.ris',

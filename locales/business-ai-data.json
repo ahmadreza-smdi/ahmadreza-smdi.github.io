@@ -80,7 +80,8 @@
       "unavailable": "This browser could not check the file. Search by column or name instead.",
       "wait": "Checking the file…",
       "unmatched": "No exact match in this edition. Try the original download.",
-      "match": "Exact match in this edition."
+      "match": "Exact match in this edition.",
+      "sample": "Would a test with only two documents have caught the $300 chair invoice?"
     },
     "fa": {
       "title": "جست‌وجوی داده‌های هوش مصنوعی در کسب‌وکار",
@@ -136,7 +137,8 @@
       "unavailable": "مرورگر نتوانست فایل را بررسی کند. نام فایل یا ستون را جست‌وجو کنید.",
       "wait": "در حال بررسی فایل…",
       "unmatched": "در این نسخه تطابق کامل پیدا نشد. فایل اصلی دانلودشده را امتحان کنید.",
-      "match": "تطابق کامل در این نسخه پیدا شد."
+      "match": "تطابق کامل در این نسخه پیدا شد.",
+      "sample": "آیا آزمون محدود به دو سند، صورتحساب ۳۰۰ دلاری صندلی‌ها را در بر می‌گرفت؟"
     },
     "ar": {
       "title": "دليل بيانات الذكاء الاصطناعي في الأعمال",
@@ -192,7 +194,9 @@
       "unavailable": "تعذر فحص الملف في هذا المتصفح. ابحث باسم العمود أو الملف.",
       "wait": "جارٍ فحص الملف…",
       "unmatched": "لا توجد مطابقة تامة في هذا الإصدار. جرّب الملف الأصلي الذي نزّلته.",
-      "match": "مطابقة تامة في هذا الإصدار."
+      "match": "مطابقة تامة في هذا الإصدار.",
+      "sample": "هل كان اختبار بمستندين سيشمل فاتورة الكراسي البالغة ٣٠٠ دولار؟"
     }
-  }
+  },
+  "modified": "2026-12-29T11:07:32+03:30"
 }

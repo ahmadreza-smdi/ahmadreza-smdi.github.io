@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/tools/business-ai-data/"
 language: "en"
 title: "Business AI data finder | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/tools/business-ai-data/#tool", "dateModified": "2026-12-29T10:42:51+03:30"}]
+dates: [{"entity": "https://a-samadi.com/tools/business-ai-data/#tool", "dateModified": "2026-12-29T11:07:32+03:30"}]
 ---
 
 # Business AI data finder
@@ -83,6 +83,8 @@ Persian test input and expected action · 24 data rows · [answers-fa.csv](https
 Arabic test input and expected action · 24 data rows · [answers-ar.csv](https://a-samadi.com/studies/ai-instruction-test/answers-ar.csv) · [Study in Arabic](https://a-samadi.com/ar/studies/ai-instruction-test/)
 
 ## Documents and sources
+
+[Would a test with only two documents have caught the $300 chair invoice?](https://a-samadi.com/tools/ai-document-sample/#chairs)
 
 Count for a condition and response category · 161 data rows · [breakdown.csv](https://a-samadi.com/studies/ai-document-conflicts/breakdown.csv) · [Study](https://a-samadi.com/studies/ai-document-conflicts/)
 

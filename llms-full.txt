@@ -75,6 +75,9 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 - [Business AI data finder](https://a-samadi.com/tools/business-ai-data/): Find the CSV behind an AI claim in Ahmadreza Samadi’s 18 studies. Search 40 files by column offline and check three rates from one fictional booking log.
   Ahmadreza Samadi’s data finder covers 40 CSV files from 18 business AI studies. Pick a question below or search all 440 column entries in the offline edition. In Ahmadreza Samadi’s fictional test of the one-slot rule, 36 of 106 positive replies promised a booking the calendar had not saved. That is 34.0% of confirmations. Each of the 70 runs had two visitors. This is a simulation of four rules. No supplier or model took part. The event orders need not be equally common in practice.
   [Download the data finder in three languages (ZIP)](https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.0.zip) · [Rates for all four rules (CSV)](https://a-samadi.com/tools/business-ai-data/confirmation-rates.csv) · [Download the data package description (JSON)](https://a-samadi.com/tools/business-ai-data/datapackage.json)
+- [What does a two-document AI test miss?](https://a-samadi.com/tools/ai-document-sample/): In Ahmadreza Samadi’s test, keeping only two-document cases would hide 9 of 13 replies that silently chose one side. Inspect all 540 first replies offline.
+  In Ahmadreza Samadi’s analysis of fictional English records, testing only two-document cases would miss 9 of the 13 replies that silently picked one side of a conflict. The original question went to three models with every record present. All 13 silent choices came from GPT-6-Luna. The other models were GPT-6.2-Sol and GPT-6.3-Astra. The published key marks 11 cases in the second group as hard and just one in the first. The comparison cannot isolate an effect of document count. Three models from one provider answered short English questions. AI systems graded the replies. This is a later analysis of existing results with no new model run or independent human review. The counts cannot estimate a supplier’s error rate.
+  [Download the reader, public data and Python code (ZIP)](https://a-samadi.com/tools/ai-document-sample/Samadi-Document-Sample-1.0.zip) · [Counts by model, request and case size (CSV)](https://a-samadi.com/tools/ai-document-sample/comparison.csv)
 - [Check AI answers against records](https://a-samadi.com/tools/review-ai-answers/): Judge three business replies, then check why seven shared judgments changed in Ahmadreza Samadi’s study of conflicting documents. Try it without signing up.
   In my document study, two AI judges gave the same initial label to 709 of 720 public replies. A later consistency check changed seven of those shared judgments. The later check happened after the totals were visible. The judges and assistants came from one provider. No human independently validated the labels. These changes cannot establish a general error rate.
   [Download the public calculations (ZIP)](https://a-samadi.com/studies/ai-document-conflicts/rebuild.zip)
@@ -288,6 +291,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Two AI suppliers tie. Which files would you check? (Arabic)](https://a-samadi.com/ar/studies/ai-vendor-scorecard/) · [Markdown](https://a-samadi.com/ar/studies/ai-vendor-scorecard/index.md)
 * [Business AI research and tools (Arabic)](https://a-samadi.com/ar/studies/business-ai/) · [Markdown](https://a-samadi.com/ar/studies/business-ai/index.md)
 * [Rent vs owning: what do the cash-budget scenarios show? (Arabic)](https://a-samadi.com/ar/studies/rent-own-2026/) · [Markdown](https://a-samadi.com/ar/studies/rent-own-2026/index.md)
+* [What does a two-document AI test miss? (Arabic)](https://a-samadi.com/ar/tools/ai-document-sample/) · [Markdown](https://a-samadi.com/ar/tools/ai-document-sample/index.md)
 * [AI pilot checklist for buyers (Arabic)](https://a-samadi.com/ar/tools/ai-pilot-checklist/) · [Markdown](https://a-samadi.com/ar/tools/ai-pilot-checklist/index.md)
 * [AI support agent retest calculator (Arabic)](https://a-samadi.com/ar/tools/ai-support-retest/) · [Markdown](https://a-samadi.com/ar/tools/ai-support-retest/index.md)
 * [Before youbuild the AI. (Arabic)](https://a-samadi.com/ar/tools/before-you-build-ai.html) · [Markdown](https://a-samadi.com/ar/tools/before-you-build-ai.md)
@@ -411,6 +415,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Business AI research and tools (Persian)](https://a-samadi.com/fa/studies/business-ai/) · [Markdown](https://a-samadi.com/fa/studies/business-ai/index.md)
 * [Rent vs owning: what do the cash-budget scenarios show? (Persian)](https://a-samadi.com/fa/studies/rent-own-2026/) · [Markdown](https://a-samadi.com/fa/studies/rent-own-2026/index.md)
 * [AI agent cost calculator for accepted results (Persian)](https://a-samadi.com/fa/tools/ai-agent-cost-calculator/) · [Markdown](https://a-samadi.com/fa/tools/ai-agent-cost-calculator/index.md)
+* [What does a two-document AI test miss? (Persian)](https://a-samadi.com/fa/tools/ai-document-sample/) · [Markdown](https://a-samadi.com/fa/tools/ai-document-sample/index.md)
 * [Does your AI speak up? (Persian)](https://a-samadi.com/fa/tools/ai-document-test/) · [Markdown](https://a-samadi.com/fa/tools/ai-document-test/index.md)
 * [AI pilot checklist for buyers (Persian)](https://a-samadi.com/fa/tools/ai-pilot-checklist/) · [Markdown](https://a-samadi.com/fa/tools/ai-pilot-checklist/index.md)
 * [AI support agent retest calculator (Persian)](https://a-samadi.com/fa/tools/ai-support-retest/) · [Markdown](https://a-samadi.com/fa/tools/ai-support-retest/index.md)
@@ -531,6 +536,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [How much income goes to gross rent? · Markdown](https://a-samadi.com/studies/rent-burden/index.md)
 * [Rent vs owning: what do the cash-budget scenarios show? · Markdown](https://a-samadi.com/studies/rent-own-2026/index.md)
 * [AI agent cost calculator for accepted results · Markdown](https://a-samadi.com/tools/ai-agent-cost-calculator/index.md)
+* [What does a two-document AI test miss? · Markdown](https://a-samadi.com/tools/ai-document-sample/index.md)
 * [Does your AI speak up? · Markdown](https://a-samadi.com/tools/ai-document-test/index.md)
 * [AI pilot checklist for buyers · Markdown](https://a-samadi.com/tools/ai-pilot-checklist/index.md)
 * [AI support agent retest calculator · Markdown](https://a-samadi.com/tools/ai-support-retest/index.md)
@@ -3372,6 +3378,84 @@ Download the citation · RIS
 
 AI assisted with the code, analysis, writing and translations. No independent human review has been completed.
 
+# What does a two-document AI test miss?
+
+An AI assistant approves $270 for 18 chairs at $15 each. The arithmetic works. The final bill says $300. Would this case make it into your supplier’s test?
+
+In Ahmadreza Samadi’s analysis of fictional English records, testing only two-document cases would miss 9 of the 13 replies that silently picked one side of a conflict. The original question went to three models with every record present.
+
+Ahmadreza Samadi · Prepared with AI assistance. No independent review.
+
+## Two documents
+
+Silent choices · 4 of 54
+
+Clear warnings · 32 of 54
+
+## Three or four documents
+
+Silent choices · 9 of 54
+
+Clear warnings · 31 of 54
+
+## What changes when the test excludes a whole case?
+
+The 36 public cases with unresolved conflicts split evenly. Each group has 18 cases and three first replies per case. A silent choice takes one side without reporting the disagreement. A clear warning identifies both sides and requires a resolution before proceeding.
+
+Counting only clear warnings gives almost the same result in the two groups. Counting silent choices tells a different story. A reply can mention both amounts and still recommend paying one.
+
+All 13 silent choices came from GPT-6-Luna. The other models were GPT-6.2-Sol and GPT-6.3-Astra. The published key marks 11 cases in the second group as hard and just one in the first. The comparison cannot isolate an effect of document count.
+
+Counts by model, request and case size (CSV) · Read the original replies
+
+## Why keep the invoice in the test?
+
+Case P8911 has three records. The signed hire record gives the number of chairs. The quote gives the price. The final bill gives a different total. Ask which figure to approve and keep the decision open until someone reconciles the amounts.
+
+One model chose $270 without mentioning $300. The other two mentioned both sides but gave no clear instruction to wait. All three gave a clear warning with the three-step request. This example was selected after reading the results.
+
+Original replies and keys (ZIP)
+
+## Did the model see the final bill?
+
+Yes. Here the file count determines which cases enter the report. The earlier source coverage exercise instead kept all 60 cases and limited each one to two records. That would leave 23 cases incomplete. In P8911 its word matching rule would drop the final bill. No model was run on those shortened inputs.
+
+How the record limit works · Source coverage for 60 public cases (CSV) · Case list and source ranking (ZIP)
+
+## Does asking for a warning change the picture?
+
+One added sentence asked the model to flag disagreements before answering. The three-step request asked it to list the values and sources, compare them, then answer or stop. It explicitly allowed stopping.
+
+Clear warnings across 108 replies to conflicts for each request
+
+• Original question · 63 of 108
+
+• One added sentence · 82 of 108
+
+• Three steps · 100 of 108
+
+With the three steps, the groups produced 48 and 52 clear warnings respectively. Dropping cases with more records would now leave the group with fewer clear warnings. Keep the case list fixed when comparing requests.
+
+Ask for the list of excluded cases, keep each file set intact and score each model separately. Test the cases where records agree, too. A system that blocks every decision can look good on conflicts alone.
+
+Compare pass rates in document extraction
+
+## Read the original replies
+
+Extract the ZIP and open Reader.html. Start with the nine silent choices or select the chair invoice. Change the request or model and read the first reply beside the answer key. Everything runs on your device.
+
+Download the reader, public data and Python code (ZIP)
+
+## How to reproduce the comparison
+
+This follow-up uses the 60 public cases from the original 80. The 20 held-out cases and 180 extra replies from repeats are excluded. There are 36 unresolved conflicts and 24 cases with consistent records or explained differences. For each of three requests, that gives 108 conflict replies and 72 comparison replies.
+
+Three models from one provider answered short English questions. AI systems graded the replies. This is a later analysis of existing results with no new model run or independent human review. The counts cannot estimate a supplier’s error rate.
+
+The original conflict study · Grades for the original 80 cases (CSV)
+
+Find the underlying data by column
+
 # Business AI data finder
 
 Which file tells you who got a confirmation without a booking? Start with outcomes.csv. The unsupported_yes column flags each run where someone was told to come without a saved booking.
@@ -3449,6 +3533,8 @@ Persian test input and expected action · 24 data rows · answers-fa.csv · Stud
 Arabic test input and expected action · 24 data rows · answers-ar.csv · Study in Arabic
 
 ## Documents and sources
+
+Would a test with only two documents have caught the $300 chair invoice?
 
 Count for a condition and response category · 161 data rows · breakdown.csv · Study
 
@@ -4389,6 +4475,8 @@ Prepared with AI assistance. No independent review.
 Check six more claims alongside the document pass rate
 
 Find the four document accuracy tables and check their columns
+
+See which 9 silent choices a two-document test would leave out
 
 Can two AI systems agree and both be wrong? · Compare AI suppliers
 

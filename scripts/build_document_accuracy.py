@@ -322,6 +322,7 @@ def render(root, meta, lang, rows):
 <section class="narrow" id="related"><h2>{e('more')}</h2>
 <p>{link(here+'tools/ai-pilot-checklist/','pilot')}</p>
 <p>{link(here+'tools/business-ai-data/#ai-document-accuracy-pass-rates','finder')}</p>
+<p>{link(here+'tools/ai-document-sample/#compare','sample')}</p>
 <p>{link(here+'studies/ai-vendor-scorecard/','cost')} · {link(here+'studies/business-ai/','hub')}</p></section>
 </div>
 """

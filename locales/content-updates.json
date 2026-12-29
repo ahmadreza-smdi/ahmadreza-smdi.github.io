@@ -539,19 +539,19 @@
     "reason": "Linked to the business AI data finder and its source tables."
   },
   "studies/ai-document-accuracy/index.html": {
-    "dateModified": "2026-12-29T10:42:51+03:30",
-    "sourceCommit": "6c1f5e1277857a39b13286cae6d7d6192a73c0e7",
-    "reason": "Linked to the business AI data finder and its source tables."
+    "dateModified": "2026-12-29T11:07:32+03:30",
+    "sourceCommit": "093a46d53ea36a420dfbb318d826986471633f2c",
+    "reason": "Linked to the document sample comparison and chair invoice example."
   },
   "fa/studies/ai-document-accuracy/index.html": {
-    "dateModified": "2026-12-29T10:42:51+03:30",
-    "sourceCommit": "6c1f5e1277857a39b13286cae6d7d6192a73c0e7",
-    "reason": "Linked to the business AI data finder and its source tables."
+    "dateModified": "2026-12-29T11:07:32+03:30",
+    "sourceCommit": "093a46d53ea36a420dfbb318d826986471633f2c",
+    "reason": "Linked to the document sample comparison and chair invoice example."
   },
   "ar/studies/ai-document-accuracy/index.html": {
-    "dateModified": "2026-12-29T10:42:51+03:30",
-    "sourceCommit": "6c1f5e1277857a39b13286cae6d7d6192a73c0e7",
-    "reason": "Linked to the business AI data finder and its source tables."
+    "dateModified": "2026-12-29T11:07:32+03:30",
+    "sourceCommit": "093a46d53ea36a420dfbb318d826986471633f2c",
+    "reason": "Linked to the document sample comparison and chair invoice example."
   },
   "tools/ai-pilot-checklist/index.html": {
     "dateModified": "2026-12-29T10:42:51+03:30",
@@ -567,5 +567,20 @@
     "dateModified": "2026-12-29T10:42:51+03:30",
     "sourceCommit": "6c1f5e1277857a39b13286cae6d7d6192a73c0e7",
     "reason": "Linked to the business AI data finder and its source tables."
+  },
+  "tools/business-ai-data/index.html": {
+    "dateModified": "2026-12-29T11:07:32+03:30",
+    "sourceCommit": "093a46d53ea36a420dfbb318d826986471633f2c",
+    "reason": "Linked to the document sample comparison and chair invoice example."
+  },
+  "fa/tools/business-ai-data/index.html": {
+    "dateModified": "2026-12-29T11:07:32+03:30",
+    "sourceCommit": "093a46d53ea36a420dfbb318d826986471633f2c",
+    "reason": "Linked to the document sample comparison and chair invoice example."
+  },
+  "ar/tools/business-ai-data/index.html": {
+    "dateModified": "2026-12-29T11:07:32+03:30",
+    "sourceCommit": "093a46d53ea36a420dfbb318d826986471633f2c",
+    "reason": "Linked to the document sample comparison and chair invoice example."
   }
 }

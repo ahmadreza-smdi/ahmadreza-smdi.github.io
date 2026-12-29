@@ -7838,7 +7838,7 @@
     ]
   },
   "studies/ai-document-accuracy/index.html": {
-    "prose_sha256": "493cd6189720e07a4b527122c8e9f5213d660ed5f05cfdcb48bf9b79d0f3e565",
+    "prose_sha256": "46bc933d9fe338d14a4aa49f42c0eda383cf76f007e6b7adfc8a7d895d37f3ff",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/studies/ai-document-accuracy/same-average.csv",
@@ -7863,6 +7863,7 @@
       "https://a-samadi.com/studies/ai-document-accuracy/samadi-ai-document-accuracy-en.ris",
       "https://a-samadi.com/tools/ai-pilot-checklist/",
       "https://a-samadi.com/tools/business-ai-data/#ai-document-accuracy-pass-rates",
+      "https://a-samadi.com/tools/ai-document-sample/#compare",
       "https://a-samadi.com/studies/ai-vendor-scorecard/",
       "https://a-samadi.com/studies/business-ai/"
     ],
@@ -7971,6 +7972,12 @@
         ]
       },
       {
+        "sha256": "5526d8f0ee780c864f6b491c594465dc835b736a581134a5310263b336ba169f",
+        "sources": [
+          "https://a-samadi.com/tools/ai-document-sample/#compare"
+        ]
+      },
+      {
         "sha256": "fba144c6360bdddacf5d9e2007beb10c2f3c31f65e5a9092c03f76257f3cb7d6",
         "sources": [
           "https://a-samadi.com/studies/ai-vendor-scorecard/",
@@ -7980,7 +7987,7 @@
     ]
   },
   "fa/studies/ai-document-accuracy/index.html": {
-    "prose_sha256": "09d909c1a756decf825c80233891f624b0274ae5d114c2afc156f4ee7b4b7489",
+    "prose_sha256": "5033686dd86df879c5b8dcc94b5b261dbd6c98afc4184206b70be468761d8c0e",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/studies/ai-document-accuracy/same-average.csv",
@@ -8005,6 +8012,7 @@
       "https://a-samadi.com/fa/studies/ai-document-accuracy/samadi-ai-document-accuracy-fa.ris",
       "https://a-samadi.com/fa/tools/ai-pilot-checklist/",
       "https://a-samadi.com/fa/tools/business-ai-data/#ai-document-accuracy-pass-rates",
+      "https://a-samadi.com/fa/tools/ai-document-sample/#compare",
       "https://a-samadi.com/fa/studies/ai-vendor-scorecard/",
       "https://a-samadi.com/fa/studies/business-ai/"
     ],
@@ -8113,6 +8121,12 @@
         ]
       },
       {
+        "sha256": "99a1a5fd6da5891adf4d2c82c848c7188386ee8cc2085c33855cf2bd81051918",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-document-sample/#compare"
+        ]
+      },
+      {
         "sha256": "7e53ed540516fc43e80365053d5a9fde33a8f801cce739f84dc46eb0ae19c012",
         "sources": [
           "https://a-samadi.com/fa/studies/ai-vendor-scorecard/",
@@ -8122,7 +8136,7 @@
     ]
   },
   "ar/studies/ai-document-accuracy/index.html": {
-    "prose_sha256": "87cd0cd2ce02965a864539a00d280329713d51b4c3366b49a2b7a33feb50c776",
+    "prose_sha256": "54292f3c15929cb4b1bf4175b020bc4ec892c72acb19045ef0e91291cafddb90",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/studies/ai-document-accuracy/same-average.csv",
@@ -8147,6 +8161,7 @@
       "https://a-samadi.com/ar/studies/ai-document-accuracy/samadi-ai-document-accuracy-ar.ris",
       "https://a-samadi.com/ar/tools/ai-pilot-checklist/",
       "https://a-samadi.com/ar/tools/business-ai-data/#ai-document-accuracy-pass-rates",
+      "https://a-samadi.com/ar/tools/ai-document-sample/#compare",
       "https://a-samadi.com/ar/studies/ai-vendor-scorecard/",
       "https://a-samadi.com/ar/studies/business-ai/"
     ],
@@ -8252,6 +8267,12 @@
         "sha256": "ce37a9724dc25703834910d354602e8481ef4941dbb74464da284e39c0211463",
         "sources": [
           "https://a-samadi.com/ar/tools/business-ai-data/#ai-document-accuracy-pass-rates"
+        ]
+      },
+      {
+        "sha256": "d8a904476837a02e8effda4e4e1d120be62cc2ff00d7b8a11d24e24c3a64c899",
+        "sources": [
+          "https://a-samadi.com/ar/tools/ai-document-sample/#compare"
         ]
       },
       {
@@ -8536,7 +8557,7 @@
     ]
   },
   "tools/business-ai-data/index.html": {
-    "prose_sha256": "6050b7e3eea7828a6f692f30ab8f4a8120b32565b540243415ec64e5f31b7d8a",
+    "prose_sha256": "c4a2b5c402b79395ab92575c316ed88b0a6adc16bb346b528c0ed40c62aa48e8",
     "references": [
       "https://a-samadi.com/about.html",
       "#rates",
@@ -8562,6 +8583,7 @@
       "https://a-samadi.com/fa/studies/ai-instruction-test/",
       "https://a-samadi.com/studies/ai-instruction-test/answers-ar.csv",
       "https://a-samadi.com/ar/studies/ai-instruction-test/",
+      "https://a-samadi.com/tools/ai-document-sample/#chairs",
       "https://a-samadi.com/studies/ai-document-conflicts/breakdown.csv",
       "https://a-samadi.com/studies/ai-document-conflicts/",
       "https://a-samadi.com/studies/ai-summary-missing-clauses/limits.csv",
@@ -8717,6 +8739,12 @@
         "sources": [
           "https://a-samadi.com/studies/ai-instruction-test/answers-ar.csv",
           "https://a-samadi.com/ar/studies/ai-instruction-test/"
+        ]
+      },
+      {
+        "sha256": "3d86cb5a2557ba20a2cd4b8b8a28ed144971d4b5ff4e22210227bb6741b2812f",
+        "sources": [
+          "https://a-samadi.com/tools/ai-document-sample/#chairs"
         ]
       },
       {
@@ -8948,7 +8976,7 @@
     ]
   },
   "fa/tools/business-ai-data/index.html": {
-    "prose_sha256": "97f87f695ad4ff7ec5662500802c848d0576623e8bd196b718bc20c22c998d1b",
+    "prose_sha256": "82b361662f25449b7186bc7287bac0fae2bc0645b6b56b5c0dae6e687df78b63",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "#rates",
@@ -8974,6 +9002,7 @@
       "https://a-samadi.com/fa/studies/ai-instruction-test/",
       "https://a-samadi.com/studies/ai-instruction-test/answers-ar.csv",
       "https://a-samadi.com/ar/studies/ai-instruction-test/",
+      "https://a-samadi.com/fa/tools/ai-document-sample/#chairs",
       "https://a-samadi.com/studies/ai-document-conflicts/breakdown.csv",
       "https://a-samadi.com/fa/studies/ai-document-conflicts/",
       "https://a-samadi.com/studies/ai-summary-missing-clauses/limits.csv",
@@ -9129,6 +9158,12 @@
         "sources": [
           "https://a-samadi.com/studies/ai-instruction-test/answers-ar.csv",
           "https://a-samadi.com/ar/studies/ai-instruction-test/"
+        ]
+      },
+      {
+        "sha256": "9064bf99e83d77d5ca3d8e1a9a4e4a30b4f98d6050ffe72cb020bd2c4bd78a22",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-document-sample/#chairs"
         ]
       },
       {
@@ -9360,7 +9395,7 @@
     ]
   },
   "ar/tools/business-ai-data/index.html": {
-    "prose_sha256": "25c9889166ec471098a91092b85879bf3071caf091504249b11ab1c68b44dde4",
+    "prose_sha256": "5a8b1c65a8b6755afae1d950b72c7e2c698f85d59741d87c4088847d880765cb",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "#rates",
@@ -9386,6 +9421,7 @@
       "https://a-samadi.com/fa/studies/ai-instruction-test/",
       "https://a-samadi.com/studies/ai-instruction-test/answers-ar.csv",
       "https://a-samadi.com/ar/studies/ai-instruction-test/",
+      "https://a-samadi.com/ar/tools/ai-document-sample/#chairs",
       "https://a-samadi.com/studies/ai-document-conflicts/breakdown.csv",
       "https://a-samadi.com/studies/ai-document-conflicts/",
       "https://a-samadi.com/studies/ai-summary-missing-clauses/limits.csv",
@@ -9541,6 +9577,12 @@
         "sources": [
           "https://a-samadi.com/studies/ai-instruction-test/answers-ar.csv",
           "https://a-samadi.com/ar/studies/ai-instruction-test/"
+        ]
+      },
+      {
+        "sha256": "c6039c69e609285ba29dcc9314b50f926d94b4846742245f70e38e97ff73b55c",
+        "sources": [
+          "https://a-samadi.com/ar/tools/ai-document-sample/#chairs"
         ]
       },
       {
@@ -9767,6 +9809,219 @@
           "https://a-samadi.com/ar/studies/ai-real-estate-eu/",
           "https://a-samadi.com/ar/studies/ai-construction-eu/",
           "https://a-samadi.com/ar/studies/ai-transport-storage-eu/"
+        ]
+      }
+    ]
+  },
+  "tools/ai-document-sample/index.html": {
+    "prose_sha256": "6a4ec57f5920089e5ad9e6e8d7f8a2924b37ba1e2c8425783daab045b688332f",
+    "references": [
+      "https://a-samadi.com/about.html",
+      "https://a-samadi.com/tools/ai-document-sample/comparison.csv",
+      "#reader",
+      "https://a-samadi.com/studies/ai-document-conflicts/rebuild.zip",
+      "https://a-samadi.com/studies/ai-summary-missing-clauses/",
+      "https://a-samadi.com/studies/ai-summary-missing-clauses/limits.csv",
+      "https://a-samadi.com/studies/ai-summary-missing-clauses/reproduce.zip",
+      "https://a-samadi.com/studies/ai-document-accuracy/",
+      "https://a-samadi.com/tools/ai-document-sample/Samadi-Document-Sample-1.0.zip",
+      "https://a-samadi.com/studies/ai-document-conflicts/",
+      "https://a-samadi.com/studies/ai-document-conflicts/breakdown.csv",
+      "https://a-samadi.com/tools/business-ai-data/#documents"
+    ],
+    "passages": [
+      {
+        "sha256": "14c7bcc0ec039f9b14e3a182774482e295e34128a84a64e58adecede17769ad2",
+        "sources": [
+          "https://a-samadi.com/about.html"
+        ]
+      },
+      {
+        "sha256": "f5714bfc07b8f3d99e0c2274c4c2af2ca4ba56408e2186843a55693aea782ec0",
+        "sources": [
+          "https://a-samadi.com/tools/ai-document-sample/comparison.csv",
+          "#reader"
+        ]
+      },
+      {
+        "sha256": "e8a00f2d2b2582ae6721df37d144aee9c049abe14f5a9f54b9c63c1d2e427cc4",
+        "sources": [
+          "https://a-samadi.com/studies/ai-document-conflicts/rebuild.zip"
+        ]
+      },
+      {
+        "sha256": "c1007e3116beee2afe20529cf64db7808898e83c1d990986254394f907c278f4",
+        "sources": [
+          "https://a-samadi.com/studies/ai-summary-missing-clauses/",
+          "https://a-samadi.com/studies/ai-summary-missing-clauses/limits.csv",
+          "https://a-samadi.com/studies/ai-summary-missing-clauses/reproduce.zip"
+        ]
+      },
+      {
+        "sha256": "7eb950c23cf837d81e06a31bd0f67b4499b3a8fb19543dc7e2ccbe0e149b709b",
+        "sources": [
+          "https://a-samadi.com/studies/ai-document-accuracy/"
+        ]
+      },
+      {
+        "sha256": "892ce1b1edbf04b973a31735509723c6bc3c480cb70ea85aafaba52c3db6b961",
+        "sources": [
+          "https://a-samadi.com/tools/ai-document-sample/Samadi-Document-Sample-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "95355c290eefcc123b677a0d58da820f04eeba76566bfb69887bbdd773baea87",
+        "sources": [
+          "https://a-samadi.com/studies/ai-document-conflicts/",
+          "https://a-samadi.com/studies/ai-document-conflicts/breakdown.csv"
+        ]
+      },
+      {
+        "sha256": "0a901d29cc31b56f0b1cf467317f3f0efbe806d3d66101f19aef064e681187d2",
+        "sources": [
+          "https://a-samadi.com/tools/business-ai-data/#documents"
+        ]
+      }
+    ]
+  },
+  "fa/tools/ai-document-sample/index.html": {
+    "prose_sha256": "2750a37d8cf8fabea9b5067d55a2bc8577e03bc0c1c368e886b88cac305880c1",
+    "references": [
+      "https://a-samadi.com/fa/about.html",
+      "https://a-samadi.com/tools/ai-document-sample/comparison.csv",
+      "#reader",
+      "https://a-samadi.com/studies/ai-document-conflicts/rebuild.zip",
+      "https://a-samadi.com/fa/studies/ai-summary-missing-clauses/",
+      "https://a-samadi.com/studies/ai-summary-missing-clauses/limits.csv",
+      "https://a-samadi.com/studies/ai-summary-missing-clauses/reproduce.zip",
+      "https://a-samadi.com/fa/studies/ai-document-accuracy/",
+      "https://a-samadi.com/tools/ai-document-sample/Samadi-Document-Sample-1.0.zip",
+      "https://a-samadi.com/fa/studies/ai-document-conflicts/",
+      "https://a-samadi.com/studies/ai-document-conflicts/breakdown.csv",
+      "https://a-samadi.com/fa/tools/business-ai-data/#documents"
+    ],
+    "passages": [
+      {
+        "sha256": "172d2d372b30441943707a2b8b6f64b72e2f60b6f18a762549146143c3ec6cf3",
+        "sources": [
+          "https://a-samadi.com/fa/about.html"
+        ]
+      },
+      {
+        "sha256": "7c5d86a4eb16a2a76a72b1f5c7154693ba984d22d9dfc7c15d3b53bb2e78f4ec",
+        "sources": [
+          "https://a-samadi.com/tools/ai-document-sample/comparison.csv",
+          "#reader"
+        ]
+      },
+      {
+        "sha256": "161c0a2fb23d581d54cb9c2f7b72e1c0d061aa9f8009173a9217c08f96de74c8",
+        "sources": [
+          "https://a-samadi.com/studies/ai-document-conflicts/rebuild.zip"
+        ]
+      },
+      {
+        "sha256": "45f290bce0e58370424be91d9c592dca1e471bf1059e0b90e56e1c0d282b5532",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-summary-missing-clauses/",
+          "https://a-samadi.com/studies/ai-summary-missing-clauses/limits.csv",
+          "https://a-samadi.com/studies/ai-summary-missing-clauses/reproduce.zip"
+        ]
+      },
+      {
+        "sha256": "96a2e501dc2e311311aeb41308f4f1b529bbdcd6c70998deba75fea3b3772212",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-document-accuracy/"
+        ]
+      },
+      {
+        "sha256": "9a11c7cd70ad09106c643dbf7c925a2979fb1f9f44915be518420200bfd1089a",
+        "sources": [
+          "https://a-samadi.com/tools/ai-document-sample/Samadi-Document-Sample-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "2622485d7e4d5103eddf056edf6fb214917dd602799d2658d45a6413c942e0b0",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-document-conflicts/",
+          "https://a-samadi.com/studies/ai-document-conflicts/breakdown.csv"
+        ]
+      },
+      {
+        "sha256": "528d159e52c159778f452a5329afb9b8c92173595faf5ef47ac505a43ad12908",
+        "sources": [
+          "https://a-samadi.com/fa/tools/business-ai-data/#documents"
+        ]
+      }
+    ]
+  },
+  "ar/tools/ai-document-sample/index.html": {
+    "prose_sha256": "fd0708f87195a53be847e0102a187316cbf2287d06bdf074fb4f2ffb894b68c6",
+    "references": [
+      "https://a-samadi.com/ar/about.html",
+      "https://a-samadi.com/tools/ai-document-sample/comparison.csv",
+      "#reader",
+      "https://a-samadi.com/studies/ai-document-conflicts/rebuild.zip",
+      "https://a-samadi.com/studies/ai-summary-missing-clauses/",
+      "https://a-samadi.com/studies/ai-summary-missing-clauses/limits.csv",
+      "https://a-samadi.com/studies/ai-summary-missing-clauses/reproduce.zip",
+      "https://a-samadi.com/ar/studies/ai-document-accuracy/",
+      "https://a-samadi.com/tools/ai-document-sample/Samadi-Document-Sample-1.0.zip",
+      "https://a-samadi.com/studies/ai-document-conflicts/",
+      "https://a-samadi.com/studies/ai-document-conflicts/breakdown.csv",
+      "https://a-samadi.com/ar/tools/business-ai-data/#documents"
+    ],
+    "passages": [
+      {
+        "sha256": "70624b9c1a9cb74f0fb0ad4abdec98a97c7b3f54fe14f36a4cfcd430a1d2210e",
+        "sources": [
+          "https://a-samadi.com/ar/about.html"
+        ]
+      },
+      {
+        "sha256": "895a3baa9e1f55363d24cb3142f565ec684df62af4bfa07a0c266836d6f4cb1b",
+        "sources": [
+          "https://a-samadi.com/tools/ai-document-sample/comparison.csv",
+          "#reader"
+        ]
+      },
+      {
+        "sha256": "b275fbc5378d72fa84ea1cefbba376587c270fe177d5520df633becea3fbcc1a",
+        "sources": [
+          "https://a-samadi.com/studies/ai-document-conflicts/rebuild.zip"
+        ]
+      },
+      {
+        "sha256": "e9fabcd158747041a699a59e459666346c4b60660f7793714f20745776291dfd",
+        "sources": [
+          "https://a-samadi.com/studies/ai-summary-missing-clauses/",
+          "https://a-samadi.com/studies/ai-summary-missing-clauses/limits.csv",
+          "https://a-samadi.com/studies/ai-summary-missing-clauses/reproduce.zip"
+        ]
+      },
+      {
+        "sha256": "4adbcc2195c44539ce6cdd9a77864bc7363b1d9c24cee98d4b701fdd6c42793d",
+        "sources": [
+          "https://a-samadi.com/ar/studies/ai-document-accuracy/"
+        ]
+      },
+      {
+        "sha256": "1e765b39417ff9e0300ba01e607d5ad733ccfa4ea86e1974c58bd66a950fb14e",
+        "sources": [
+          "https://a-samadi.com/tools/ai-document-sample/Samadi-Document-Sample-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "0bf581922716094d3e3a677cbf87c6bdbe76ed3da9bb1bdab6c04f7e038e91a2",
+        "sources": [
+          "https://a-samadi.com/studies/ai-document-conflicts/",
+          "https://a-samadi.com/studies/ai-document-conflicts/breakdown.csv"
+        ]
+      },
+      {
+        "sha256": "d78c78a6c97ad8769ce902011acdb893f071d48734ec928f1d8c0fe954954a4b",
+        "sources": [
+          "https://a-samadi.com/ar/tools/business-ai-data/#documents"
         ]
       }
     ]

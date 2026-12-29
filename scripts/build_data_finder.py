@@ -170,6 +170,8 @@ def render(root, config, items, results, lang):
     for (anchor, group), title in zip(SECTIONS, d['sections'], strict=True):
         menu.append(f'<li><a href="#{anchor}">{escape(title)}</a></li>')
         directory.append(f'<section id="{anchor}"><h2>{escape(title)}</h2>')
+        if anchor == 'documents':
+            directory.append(f'<p><a href="{here}tools/ai-document-sample/#chairs">{e("sample")}</a></p>')
         for i in group:
             item = items[i]
             name = escape(item['path'].rsplit('/', 1)[1])
@@ -200,7 +202,7 @@ def render(root, config, items, results, lang):
 </article>""")
         directory.append('</section>')
     tool.update(name=d['title'], description=d['desc'], dateCreated=config['created'],
-                dateModified=config['created'], citation=list(citations), downloadUrl=SITE + ROUTE + KIT,
+                dateModified=config['modified'], citation=list(citations), downloadUrl=SITE + ROUTE + KIT,
                 softwareVersion='1.0')
     graph = json.dumps(meta, indent=2, ensure_ascii=False)
     byline = f'<a href="{here}about.html">{escape(author)}</a> · {e("credit")}'
