@@ -29,7 +29,7 @@
     }
   },
   "ar/writing/ai-human-review-real-estate.html": {
-    "prose_sha256": "76cbfff91af49991b227d4584372a91f492ac3b6d9bb92c84e10aa1806fc44ec",
+    "prose_sha256": "c9f68b0a9fc7597563b26db460e05e23d3821f0155c98dfd3934ac31e9f9edb9",
     "references": [
       "https://www.nist.gov/itl/ai-risk-management-framework",
       "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
@@ -38,6 +38,7 @@
       "/ar/tools/before-you-build-ai.html",
       "/ideas.html",
       "https://a-samadi.com/ar/studies/ai-document-accuracy/#agreement",
+      "https://a-samadi.com/ar/tools/ai-pilot-checklist/#human-review",
       "https://a-samadi.com/ar/writing/photo-evidence.txt",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/README.ar.md",
       "https://a-samadi.com/ar/studies/ai-property-id-search/",
@@ -76,6 +77,12 @@
         "sha256": "c64129e119646bee50e6a80b97f5626629115effdea75afd6ecaabb188001bb4",
         "sources": [
           "https://a-samadi.com/ar/studies/ai-document-accuracy/#agreement"
+        ]
+      },
+      {
+        "sha256": "d2bbb7bb39cf3609b6a67e64776991d0b2b48960db24dee8f75d26018f98e839",
+        "sources": [
+          "https://a-samadi.com/ar/tools/ai-pilot-checklist/#human-review"
         ]
       },
       {
@@ -876,7 +883,7 @@
     }
   },
   "fa/writing/ai-home-value-estimates.html": {
-    "prose_sha256": "a9681080447575870303b123fb2d1ed51c5f581081c139d4a888a5839ab07d11",
+    "prose_sha256": "a90394401a497da28f4d4c0c2717aaa1e46e9ff5b2256bf82603900bd44e4ea6",
     "references": [
       "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
       "https://www.zillow.com/zestimate/",
@@ -890,6 +897,7 @@
       "https://www.urban.org/sites/default/files/2025-10/Final_AVMs_Perpetuate_Long-Standing_Racial_Disparities_in_Home_Values_0.pdf",
       "/fa/work/appraiva.html",
       "https://a-samadi.com/fa/studies/ai-document-accuracy/#agreement",
+      "https://a-samadi.com/fa/tools/ai-pilot-checklist/#human-review",
       "https://a-samadi.com/fa/studies/business-ai/",
       "/fa/writing/ai-human-review-real-estate.html",
       "https://www.instagram.com/p/DeAjnLzCmCR/",
@@ -957,6 +965,12 @@
         "sha256": "5b3a55e3960f20fac860cf81d7545a7d5992e2166ac8c72bbeba1bed554a00f9",
         "sources": [
           "https://a-samadi.com/fa/studies/ai-document-accuracy/#agreement"
+        ]
+      },
+      {
+        "sha256": "64ee4f161f9e06bc7e51669366230cb292be9c6c83690a30602508ca7f023b2c",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-pilot-checklist/#human-review"
         ]
       },
       {
@@ -5590,7 +5604,7 @@
     ]
   },
   "press.html": {
-    "prose_sha256": "0de87ebfccc2a8601fca5d506a266c5b52c9de6f3b1be954688ed4039f723570",
+    "prose_sha256": "53d0278c0da0119d4e85f46e0e21d479eb99df472b0d16f4d3438fd24e079ed4",
     "references": [
       "https://a-samadi.com/press.html#founder-roles",
       "/studies/business-ai/#photo-test",
@@ -5617,6 +5631,8 @@
       "/studies/ai-repeat-purchase/samadi-ai-repeat-purchase-en.ris",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/tree/support-target-v1.0.0/examples/target",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/support-target-v1.0.0/Samadi-Support-Target.ris",
+      "/tools/ai-pilot-checklist/#human-review",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/handoff-audit-v1.0.0/examples/handoffs/README.md",
       "https://a-samadi.com/studies/ai-real-estate-eu/#rates",
       "https://a-samadi.com/studies/ai-construction-eu/#rates",
       "https://a-samadi.com/studies/ai-transport-storage-eu/#rates",
@@ -5759,6 +5775,13 @@
         "sources": [
           "https://github.com/ahmadreza-smdi/ai-workflow-cost/tree/support-target-v1.0.0/examples/target",
           "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/support-target-v1.0.0/Samadi-Support-Target.ris"
+        ]
+      },
+      {
+        "sha256": "0a7411992f6bef7b8879bdfcb27906257cb177d2041d60f61f1820de995b73e4",
+        "sources": [
+          "/tools/ai-pilot-checklist/#human-review",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/handoff-audit-v1.0.0/examples/handoffs/README.md"
         ]
       },
       {

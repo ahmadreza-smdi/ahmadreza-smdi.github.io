@@ -870,6 +870,12 @@
             "after": ", moving a $12 quote from one ticket to another turns an $8 advantage for plan A into a $6 advantage for plan B. The other six quotes are $5 each."
           }
         },
+        "handoff": {
+          "heading": "How can 14 extra reviews hide 448 changes in who decides?",
+          "finding": "In Ahmadreza Samadi’s follow-up on {total:,} English BANKING77 requests, two models would have sent {left} and {right} requests to a person. The difference was just {gap}, but only {overlap} requests appeared on both lists. For {switched} requests, one model decided automatically while the other asked for help. No staff were tested.",
+          "check": "What to ask for in an AI pilot",
+          "source": "Check split 4 at 90%"
+        },
         "support_trial": {
           "heading": "Does a reported 90.0% pass a strict 90% target?",
           "before": "In Ahmadreza Samadi’s simulation with 3,080 English BANKING77 requests, 2,040 of a classifier’s 2,267 automatic decisions matched the reference labels. That rounds to 90.0%. The minimum was 2,041 matches. The model left 813 requests for people. No reviewers were tested. ",
