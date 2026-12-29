@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/now.html"
 language: "en"
 title: "How I test AI for business decisions | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/now.html#page", "dateModified": "2026-12-29T20:07:56+03:30"}]
+dates: [{"entity": "https://a-samadi.com/now.html#page", "dateModified": "2026-12-29T21:36:05+03:30"}]
 ---
 
 Ahmadreza Samadi
@@ -43,6 +43,8 @@ What did the demo leave out? [Watch the bakery demo](https://a-samadi.com/watch/
 In a simulation with 3,080 requests, one classifier beat the 90% accuracy target on the cases it handled. It handed off 818 others. A team with room for 817 reviews would fall one short. With one extra slot, the same predictions meet both requirements. [Try both handoff limits](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/support-target-v1.0.0) in the offline calculator. I chose these example limits after the test. For a real trial, set yours first.
 
 What counts as one review? In [one simulated conversation](https://github.com/ahmadreza-smdi/ai-decision-check/blob/approval-workload-v1.0.0/approvals/README.md#follow-one-conversation), a shopping assistant requested an exchange and a return on one order, a cancellation on another and a return on a third. That gives the team one conversation, three orders or four requests to check. I tried all three ways of counting to see [when two hours of review would be enough](https://a-samadi.com/studies/ai-time-savings/#review-time).
+
+Would you open 280 conversations to investigate 280 tool errors? I found those replies in 236 runs of a retail simulation. You can [compare errors per call and per run](https://a-samadi.com/tools/ai-tool-error-rate/), then [count how many reviews overlap with failed tasks](https://a-samadi.com/studies/ai-time-savings/#tool-errors).
 
 ### Why check the cases where two AI suppliers agree?
 

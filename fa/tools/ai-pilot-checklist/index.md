@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/tools/ai-pilot-checklist/"
 language: "fa"
 title: "چک‌لیست ارزیابی آزمایشی هوش مصنوعی | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/tools/ai-pilot-checklist/#tool", "dateModified": "2026-12-29T20:22:19+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/tools/ai-pilot-checklist/#tool", "dateModified": "2026-12-29T21:36:05+03:30"}]
 ---
 
 # چک‌لیست ارزیابی آزمایشی هوش مصنوعی
@@ -91,6 +91,8 @@ dates: [{"entity": "https://a-samadi.com/fa/tools/ai-pilot-checklist/#tool", "da
 شناسهٔ درخواست‌هایی را بخواهید که هر سامانه به کارشناس ارجاع داده است. در شبیه‌سازی با ۳۰۸۰ درخواست پشتیبانی، سامانهٔ A تعداد ۸۴۳ و سامانهٔ B تعداد ۸۵۷ درخواست را ارجاع داد. از این میان، ۶۲۶ درخواست مشترک بود. فرض کنید یک کارشناس در ۱۵ مورد اشتباه کند و بقیه را درست پاسخ دهد. اگر همهٔ اشتباه‌ها در موارد مشترک باشد، سامانهٔ A در مجموع ۱۴ پاسخ درست بیشتر دارد. اگر همان اشتباه‌ها فقط در مواردی رخ دهد که تنها سامانهٔ A ارجاع داده است، سامانهٔ B با یک پاسخ درست بیشتر برنده می‌شود. [محاسبهٔ ارجاع‌ها را در تقسیم‌بندی چهارم با حد نصاب ۹۰٪ بررسی کنید](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/handoff-audit-v1.0.0/examples/handoffs/README.fa.md)
 
 [تعداد درخواست‌های هر نوبت را از تأمین‌کننده بخواهید و زمان بازبینی شلوغ‌ترین نوبت را حساب کنید](https://a-samadi.com/fa/tools/ai-review-capacity/#example)
+
+[اگر ابزار ۲۸۰ بار خطا برگرداند، چند اجرا به بازبینی نیاز دارند؟](https://a-samadi.com/fa/tools/ai-tool-error-rate/)
 
 مثال‌ها از سناریوهای فرضی، امتیاز اسناد در داکیوبنچ و داده‌های تاریخی خرده‌فروشی آنلاین دانشگاه کالیفرنیا در ارواین می‌آیند. هر آزمایش جداگانه است.
 

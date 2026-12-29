@@ -170,10 +170,12 @@ def error_example(root, meta, lang):
     repo = 'https://github.com/ahmadreza-smdi/ai-decision-check/'
     guide = repo + 'blob/tool-errors-v1.0.0/tool-errors/' + suffix
     source = repo + 'releases/tag/tool-errors-v1.0.0'
+    rates = HOST + LOCALES[lang] + 'tools/ai-tool-error-rate/'
     return (f'<section class="narrow" id="tool-errors"><h2>{text("question")}</h2>\n'
             f'<p>{text("lead")}</p>\n{grid}\n<p>{text("explanation")}</p>\n'
             f'<p><a href="{guide}">{text("guide")}</a> · '
-            f'<a href="{source}">{text("source")}</a></p></section>')
+            f'<a href="{source}">{text("source")}</a></p>\n'
+            f'<p><a href="{rates}">{text("rates")}</a></p></section>')
 
 
 def render(root, meta, lang, rows):

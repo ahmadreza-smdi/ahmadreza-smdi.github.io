@@ -84,6 +84,9 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 - [Human review calculator for AI agents](https://a-samadi.com/tools/ai-review-capacity/): Calculate review time and labour cost for AI agent requests. Compare four shifts with a shared pool of hours using Ahmadreza Samadi’s retail example.
   At one minute per check, 720 minutes cover 717 requests to change an order. But if each batch has its own deadline, 2 of the four simulated batches need a combined 6 extra minutes. The first and fourth periods leave 9 minutes unused. The second needs 5 extra minutes and the third needs 1. Pooling all four periods would show 3 minutes left. The counts come from 1824 simulated τ²-bench retail runs across four model configurations. Each batch covers 114 runs, including unsuccessful ones. Timing, prices and deadlines are assumptions chosen after inspecting the data.
   [Get the offline calculator (ZIP)](https://a-samadi.com/tools/ai-review-capacity/Samadi-Review-Capacity-1.0.zip) · [Download all 16 batches (CSV)](https://a-samadi.com/tools/ai-review-capacity/capacity.csv)
+- [AI agent tool error rate calculator](https://a-samadi.com/tools/ai-tool-error-rate/): Compare errors per tool call with the share of AI agent runs affected. Explore six order changes in a retail simulation or enter your own counts.
+  In 1,824 simulated retail runs, 280 of 2,757 order change calls returned an error (10.2%). Of the 1,607 runs that requested a change, 236 had at least one such reply (14.7%). Seven runs had errors on two different kinds of change. Count each of those runs once across all six kinds and the total falls from 243 to 236. The June 2025 τ²-bench retail archive repeats 114 simulated tasks four times for each of four configurations. The calculation covers six order changes. Of the 236 flagged runs, 131 passed the task. This test does not measure customer harm or production reliability.
+  [Download the offline calculator, code and data (ZIP)](https://a-samadi.com/tools/ai-tool-error-rate/Samadi-Tool-Rates-1.0.zip) · [Get all counts and rates (CSV)](https://a-samadi.com/tools/ai-tool-error-rate/rates.csv)
 - [Did you count the same AI cost twice?](https://a-samadi.com/tools/ai-duplicate-charges/): Compare AI cost per successful task with Ahmadreza Samadi’s calculator. See when checking two duplicate charges changes the cheaper plan in a fictional example.
   In this fictional example, 6 of 10 pairs of confirmed duplicates prove A costs less. Any three confirmed duplicates settle the choice. A starts at 204 cents and B at 186. Because both have three accepted quotes, confirmed duplicates in A must exceed 18 cents to prove A is cheaper. Only A includes summary costs in this report. These are invented prices and traces. The mistake is in our report. We have no evidence of a provider billing twice.
   [Download the offline calculator and data (ZIP)](https://a-samadi.com/tools/ai-duplicate-charges/Samadi-Duplicate-Charges-1.0.zip) · [Check all 32 rows (CSV)](https://a-samadi.com/tools/ai-duplicate-charges/checks.csv)
@@ -216,6 +219,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [AI pilot checklist for buyers (Arabic)](https://a-samadi.com/ar/tools/ai-pilot-checklist/) · [Markdown](https://a-samadi.com/ar/tools/ai-pilot-checklist/index.md)
 * [Human review calculator for AI agents (Arabic)](https://a-samadi.com/ar/tools/ai-review-capacity/) · [Markdown](https://a-samadi.com/ar/tools/ai-review-capacity/index.md)
 * [AI support agent retest calculator (Arabic)](https://a-samadi.com/ar/tools/ai-support-retest/) · [Markdown](https://a-samadi.com/ar/tools/ai-support-retest/index.md)
+* [AI agent tool error rate calculator (Arabic)](https://a-samadi.com/ar/tools/ai-tool-error-rate/) · [Markdown](https://a-samadi.com/ar/tools/ai-tool-error-rate/index.md)
 * [AI use by firm size in 27 EU countries (Arabic)](https://a-samadi.com/ar/tools/ai-use-by-firm-size/) · [Markdown](https://a-samadi.com/ar/tools/ai-use-by-firm-size/index.md)
 * [Before youbuild the AI. (Arabic)](https://a-samadi.com/ar/tools/before-you-build-ai.html) · [Markdown](https://a-samadi.com/ar/tools/before-you-build-ai.md)
 * [Business AI data finder (Arabic)](https://a-samadi.com/ar/tools/business-ai-data/) · [Markdown](https://a-samadi.com/ar/tools/business-ai-data/index.md)
@@ -346,6 +350,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [AI pilot checklist for buyers (Persian)](https://a-samadi.com/fa/tools/ai-pilot-checklist/) · [Markdown](https://a-samadi.com/fa/tools/ai-pilot-checklist/index.md)
 * [Human review calculator for AI agents (Persian)](https://a-samadi.com/fa/tools/ai-review-capacity/) · [Markdown](https://a-samadi.com/fa/tools/ai-review-capacity/index.md)
 * [AI support agent retest calculator (Persian)](https://a-samadi.com/fa/tools/ai-support-retest/) · [Markdown](https://a-samadi.com/fa/tools/ai-support-retest/index.md)
+* [AI agent tool error rate calculator (Persian)](https://a-samadi.com/fa/tools/ai-tool-error-rate/) · [Markdown](https://a-samadi.com/fa/tools/ai-tool-error-rate/index.md)
 * [AI use by firm size in 27 EU countries (Persian)](https://a-samadi.com/fa/tools/ai-use-by-firm-size/) · [Markdown](https://a-samadi.com/fa/tools/ai-use-by-firm-size/index.md)
 * [Before youbuild the AI. (Persian)](https://a-samadi.com/fa/tools/before-you-build-ai.html) · [Markdown](https://a-samadi.com/fa/tools/before-you-build-ai.md)
 * [Business AI data finder (Persian)](https://a-samadi.com/fa/tools/business-ai-data/) · [Markdown](https://a-samadi.com/fa/tools/business-ai-data/index.md)
@@ -472,6 +477,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [AI pilot checklist for buyers · Markdown](https://a-samadi.com/tools/ai-pilot-checklist/index.md)
 * [Human review calculator for AI agents · Markdown](https://a-samadi.com/tools/ai-review-capacity/index.md)
 * [AI support agent retest calculator · Markdown](https://a-samadi.com/tools/ai-support-retest/index.md)
+* [AI agent tool error rate calculator · Markdown](https://a-samadi.com/tools/ai-tool-error-rate/index.md)
 * [AI use by firm size in 27 EU countries · Markdown](https://a-samadi.com/tools/ai-use-by-firm-size/index.md)
 * [Before youbuild the AI. · Markdown](https://a-samadi.com/tools/before-you-build-ai.md)
 * [Business AI data finder · Markdown](https://a-samadi.com/tools/business-ai-data/index.md)

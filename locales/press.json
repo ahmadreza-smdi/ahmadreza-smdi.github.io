@@ -882,6 +882,12 @@
           "check": "Compare the review budgets",
           "source": "Download the study citation (RIS)"
         },
+        "tool_rates": {
+          "heading": "How often did a tool report an error?",
+          "finding": "In a retail simulation, Ahmadreza Samadi counted 280 error replies in 2,757 order change calls (10.2%). Those replies affected 236 of the 1,607 runs that requested a change (14.7%). A flagged reply can be a correct refusal.",
+          "calculator": "Compare six order changes",
+          "budget": "Check the review workload"
+        },
         "support_trial": {
           "heading": "Does a reported 90.0% pass a strict 90% target?",
           "before": "In Ahmadreza Samadi’s simulation with 3,080 English BANKING77 requests, 2,040 of a classifier’s 2,267 automatic decisions matched the reference labels. That rounds to 90.0%. The minimum was 2,041 matches. The model left 813 requests for people. No reviewers were tested. ",

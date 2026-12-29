@@ -427,7 +427,7 @@
   "calculator": {
     "max_bytes": 278528,
     "max_task_ms": 300,
-    "code_sha256": "d259e378fb3a85c22e78b378a769d38a4186f35b1c536bd561b45230062b91b1",
+    "code_sha256": "c61a698247bbdd382e4b6d09a8509d51937a21fa5ddd66e117c68a232bfe6ec3",
     "samples": {
       "tools/dubai-purchase-cost.html": {
         "html_sha256": "08f5f5cd01793da49290f5eb57adfa6a029a87e1d813c606e576dc5d178c1007",
@@ -573,6 +573,39 @@
       },
       "ar/tools/ai-review-capacity/index.html": {
         "html_sha256": "7d6acee3999f8b78a86649e0fa374616a4d6e20b6534fdf0cbd27c58193052a3",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "review_note": "Five in-app browser loads at 1200 px on 29 December 2026. A local parent recorded long tasks through font readiness, two frames and 300 ms. Zero means no long task was reported."
+      },
+      "tools/ai-tool-error-rate/index.html": {
+        "html_sha256": "53196d54cc3f889451daf754d730b514d150efd898b08463104c8f6da39169c0",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "review_note": "Five in-app browser loads at 1200 px on 29 December 2026. A local parent recorded long tasks through font readiness, two frames and 300 ms. Zero means no long task was reported."
+      },
+      "fa/tools/ai-tool-error-rate/index.html": {
+        "html_sha256": "fafc4383309db3f6a3eb4e32a86c17d846e9cac0f636094579bcbf3307e90772",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "review_note": "Five in-app browser loads at 1200 px on 29 December 2026. A local parent recorded long tasks through font readiness, two frames and 300 ms. Zero means no long task was reported."
+      },
+      "ar/tools/ai-tool-error-rate/index.html": {
+        "html_sha256": "285d871d92b0315933606df5195501c51e2c6dc8799c75e9d5759758d4baed2d",
         "longest_task_ms": [
           0,
           0,

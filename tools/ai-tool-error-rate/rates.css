@@ -1,0 +1,17 @@
+#rates [hidden]{display:none!important}
+#rates button{font:600 .94rem var(--head);border:1px solid #27706a;background:#daf9ec;color:#104848;border-radius:.72rem;min-height:44px;margin-top:1rem;padding:.65rem 1rem;cursor:pointer}
+#rates button:hover{background:#b6f1db}
+#rates .metric{margin:1rem 0 1.25rem}
+#rates .metric small{grid-column:1/-1}
+#rates small.note{display:block;margin-top:.7rem}
+#rates input{padding-block:.24rem}
+#message{font-weight:650;color:#ffdea2}
+table{width:100%;margin:1rem 0;border-spacing:0;font:inherit;font-size:.94rem;line-height:1.55;font-variant-numeric:tabular-nums}
+th,td{border-bottom:1px solid #bfd7d4;text-align:start;padding:.55rem .45rem}
+thead th{color:#134943;background:#d7f0e9}
+tbody th{font-weight:600}
+td bdi{display:block}
+td strong{color:#11584c}
+tr:last-child{background:#e2eef9}
+@media(max-width:480px){th,td{padding:.45rem .2rem}table{font-size:.87rem;table-layout:fixed}#rates .metric{grid-template-columns:1fr}#rates .metric b{justify-self:start}}
+@media print{tr{break-inside:avoid}}

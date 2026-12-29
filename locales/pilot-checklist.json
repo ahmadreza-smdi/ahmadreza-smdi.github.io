@@ -91,7 +91,8 @@
       "ragDepth": "Ask for the ranked record IDs. Which missing sources would two more results recover?",
       "handoff": "Ask for the IDs of the cases each system sent to a person. In a simulation with {total} support requests, A referred {a} and B referred {b}. Both referred {shared} of the same requests. Suppose one reviewer makes {mistakes} mistakes and gets the rest right. If all the mistakes fall on shared cases, A finishes with {lead} more correct answers. Move the mistakes to cases only A referred and B wins by one.",
       "handoffGuide": "Check the handoff calculation for split 4 at 90%",
-      "reviewCapacity": "Ask for counts by shift. Test the busiest shift in the AI review calculator"
+      "reviewCapacity": "Ask for counts by shift. Test the busiest shift in the AI review calculator",
+      "toolRates": "How many runs need review if the tool returns 280 errors?"
     },
     "fa": {
       "title": "چک‌لیست ارزیابی آزمایشی هوش مصنوعی",
@@ -169,7 +170,8 @@
       "ragDepth": "شناسهٔ اسناد را به ترتیب رتبه بخواهید. با دو نتیجهٔ بیشتر کدام اسناد پیدا می‌شوند؟",
       "handoff": "شناسهٔ درخواست‌هایی را بخواهید که هر سامانه به کارشناس ارجاع داده است. در شبیه‌سازی با {total} درخواست پشتیبانی، سامانهٔ A تعداد {a} و سامانهٔ B تعداد {b} درخواست را ارجاع داد. از این میان، {shared} درخواست مشترک بود. فرض کنید یک کارشناس در {mistakes} مورد اشتباه کند و بقیه را درست پاسخ دهد. اگر همهٔ اشتباه‌ها در موارد مشترک باشد، سامانهٔ A در مجموع {lead} پاسخ درست بیشتر دارد. اگر همان اشتباه‌ها فقط در مواردی رخ دهد که تنها سامانهٔ A ارجاع داده است، سامانهٔ B با یک پاسخ درست بیشتر برنده می‌شود.",
       "handoffGuide": "محاسبهٔ ارجاع‌ها را در تقسیم‌بندی چهارم با حد نصاب ۹۰٪ بررسی کنید",
-      "reviewCapacity": "تعداد درخواست‌های هر نوبت را از تأمین‌کننده بخواهید و زمان بازبینی شلوغ‌ترین نوبت را حساب کنید"
+      "reviewCapacity": "تعداد درخواست‌های هر نوبت را از تأمین‌کننده بخواهید و زمان بازبینی شلوغ‌ترین نوبت را حساب کنید",
+      "toolRates": "اگر ابزار ۲۸۰ بار خطا برگرداند، چند اجرا به بازبینی نیاز دارند؟"
     },
     "ar": {
       "title": "قائمة تحقق لتجربة الذكاء الاصطناعي قبل الشراء",
@@ -247,10 +249,11 @@
       "ragDepth": "اطلب معرّفات المستندات مرتبة. ما المصادر التي ستظهر عند إضافة نتيجتين؟",
       "handoff": "اطلب معرّفات الطلبات التي أحالها كل نظام إلى موظف. في محاكاة شملت {total} طلب دعم، أحال النظام A ما مجموعه {a} طلبًا وأحال النظام B ما مجموعه {b} طلبًا. كان بين القائمتين {shared} طلبًا مشتركًا. افترض أن موظفًا واحدًا أخطأ في {mistakes} طلبًا وأصاب في البقية. إذا وقعت الأخطاء كلها في الطلبات المشتركة، يتقدّم النظام A بفارق {lead} إجابة صحيحة. وإذا وقعت الأخطاء كلها في طلبات أحالها النظام A وحده، يتقدّم النظام B بإجابة صحيحة واحدة.",
       "handoffGuide": "راجع حساب الإحالات في التقسيم الرابع عند حدّ دقة ٩٠٪",
-      "reviewCapacity": "اطلب عدد الحالات في كل فترة واحسب وقت المراجعة في الفترة الأكثر ازدحامًا"
+      "reviewCapacity": "اطلب عدد الحالات في كل فترة واحسب وقت المراجعة في الفترة الأكثر ازدحامًا",
+      "toolRates": "كم تجربة تحتاج إلى مراجعة إذا أعادت الأداة ٢٨٠ رسالة خطأ؟"
     }
   },
-  "modified": "2026-12-29T20:22:19+03:30",
+  "modified": "2026-12-29T21:36:05+03:30",
   "sample_sha256": "7ed4844f2fcd8c9fe65481fb3c22e83bd68413a8a564a4b7f7993fc9ae443744",
   "handoff_sha256": "61c4b259ee0896a37ccdf47e07a051043fc140109bb36f6ef382c692665731a7"
 }

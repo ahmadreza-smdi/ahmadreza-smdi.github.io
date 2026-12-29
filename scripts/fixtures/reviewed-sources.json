@@ -5495,7 +5495,7 @@
     ]
   },
   "now.html": {
-    "prose_sha256": "ef87909949ba98db188611a7212751e854b8eeb662d5bfe02a072f4d5bc8db0d",
+    "prose_sha256": "566f5f7d39d1cf719e07408131b71d5d6dfd6cb8a1225e3a539a682cc5ae1ae0",
     "references": [
       "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/retrieval-regression-v1.0.0/regression/README.md",
       "https://a-samadi.com/tools/ai-pilot-checklist/",
@@ -5507,6 +5507,8 @@
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/support-target-v1.0.0",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/approval-workload-v1.0.0/approvals/README.md#follow-one-conversation",
       "/studies/ai-time-savings/#review-time",
+      "/tools/ai-tool-error-rate/",
+      "/studies/ai-time-savings/#tool-errors",
       "/studies/ai-vendor-scorecard/#try",
       "/studies/ai-repeat-purchase/#next",
       "/studies/ai-multilingual-search-evaluation/#repair",
@@ -5563,6 +5565,13 @@
         ]
       },
       {
+        "sha256": "0f0e4f59e320c76fbe15a0e30d211529ab44c9f97e484b1bd9d255d6dfd12cb6",
+        "sources": [
+          "/tools/ai-tool-error-rate/",
+          "/studies/ai-time-savings/#tool-errors"
+        ]
+      },
+      {
         "sha256": "0b52be18183d2e6728acd69a9e83fcd31f3e2e73721231901ab714716944d153",
         "sources": [
           "/studies/ai-vendor-scorecard/#try"
@@ -5613,7 +5622,7 @@
     ]
   },
   "press.html": {
-    "prose_sha256": "e252459433319636da98dbf4454556a3d88bf05d202a25d8bbf51311978a6031",
+    "prose_sha256": "e3a6f2be413172dc21df5eca9b4107d4511be7455196bc0591687e2c8cb25f09",
     "references": [
       "https://a-samadi.com/press.html#founder-roles",
       "/studies/business-ai/#photo-test",
@@ -5644,6 +5653,8 @@
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/handoff-audit-v1.0.0/examples/handoffs/README.md",
       "/studies/ai-time-savings/#review-time",
       "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/approval-workload-v1.0.0/citation.ris",
+      "/tools/ai-tool-error-rate/#example",
+      "/studies/ai-time-savings/#tool-errors",
       "https://a-samadi.com/studies/ai-real-estate-eu/#rates",
       "https://a-samadi.com/studies/ai-construction-eu/#rates",
       "https://a-samadi.com/studies/ai-transport-storage-eu/#rates",
@@ -5800,6 +5811,13 @@
         "sources": [
           "/studies/ai-time-savings/#review-time",
           "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/approval-workload-v1.0.0/citation.ris"
+        ]
+      },
+      {
+        "sha256": "ef457cc6e879c5d0d2a4f6efbc491be0c811fd04d0d4e66ef298e676c356a5b0",
+        "sources": [
+          "/tools/ai-tool-error-rate/#example",
+          "/studies/ai-time-savings/#tool-errors"
         ]
       },
       {
@@ -7798,7 +7816,7 @@
     ]
   },
   "ar/studies/ai-time-savings/index.html": {
-    "prose_sha256": "d2a7612e78217edc74c591c22a201dd1dc5751f6fd7fa895b7cb22991e1d7565",
+    "prose_sha256": "1d99cc3681723ab477eab9372f7beeca27671a2bdd7c85712a9de01303960328",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/studies/ai-time-savings/Samadi-AI-Invoices-1.0.zip",
@@ -7807,6 +7825,7 @@
       "https://a-samadi.com/ar/tools/ai-review-capacity/#example",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/tool-errors-v1.0.0/tool-errors/README.ar.md",
       "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/tool-errors-v1.0.0",
+      "https://a-samadi.com/ar/tools/ai-tool-error-rate/",
       "https://a-samadi.com/studies/ai-time-savings/schedules.csv",
       "https://www.gov.uk/government/publications/microsoft-365-copilot-experiment-cross-government-findings-report/microsoft-365-copilot-experiment-cross-government-findings-report-html#time-savings",
       "https://www.gov.uk/government/publications/the-government-efficiency-framework/the-government-efficiency-framework--2#efficiency-categories",
@@ -7850,6 +7869,12 @@
         ]
       },
       {
+        "sha256": "ff25ad4714a5c3c3533f952ff07ee290ede474b578c035e4007821911e60af82",
+        "sources": [
+          "https://a-samadi.com/ar/tools/ai-tool-error-rate/"
+        ]
+      },
+      {
         "sha256": "58b48294df301be7dc1cb63fc24aeb495e2f59cb31c1c9d0643abb5e6671385b",
         "sources": [
           "https://a-samadi.com/studies/ai-time-savings/schedules.csv"
@@ -7890,7 +7915,7 @@
     ]
   },
   "fa/studies/ai-time-savings/index.html": {
-    "prose_sha256": "76b2aa80b92fb96895d61b1d280049b2095a3f21431f71330f36944298a14019",
+    "prose_sha256": "917ab9d7b3ec685a5d47a88837a5372c9d058857562d5b1cb969e600f03bc62f",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/studies/ai-time-savings/Samadi-AI-Invoices-1.0.zip",
@@ -7899,6 +7924,7 @@
       "https://a-samadi.com/fa/tools/ai-review-capacity/#example",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/tool-errors-v1.0.0/tool-errors/README.fa.md",
       "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/tool-errors-v1.0.0",
+      "https://a-samadi.com/fa/tools/ai-tool-error-rate/",
       "https://a-samadi.com/studies/ai-time-savings/schedules.csv",
       "https://www.gov.uk/government/publications/microsoft-365-copilot-experiment-cross-government-findings-report/microsoft-365-copilot-experiment-cross-government-findings-report-html#time-savings",
       "https://www.gov.uk/government/publications/the-government-efficiency-framework/the-government-efficiency-framework--2#efficiency-categories",
@@ -7942,6 +7968,12 @@
         ]
       },
       {
+        "sha256": "a39e05a57852298b6dfb748545f164fc04829736e1bba599ce8dc8ae161f30a0",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-tool-error-rate/"
+        ]
+      },
+      {
         "sha256": "2f058f83f08720859a4b0203cda03253ed920c16161196fbe589ca9bf481261d",
         "sources": [
           "https://a-samadi.com/studies/ai-time-savings/schedules.csv"
@@ -7982,7 +8014,7 @@
     ]
   },
   "studies/ai-time-savings/index.html": {
-    "prose_sha256": "c24f1afc5768dff6c71281a80463c0e6913d824580901ba5363ff1ff5c4d3965",
+    "prose_sha256": "42eb8dce20c8cd06ac45dcac890111637abc9724cf22aee5c3112952a92c9f43",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/studies/ai-time-savings/Samadi-AI-Invoices-1.0.zip",
@@ -7991,6 +8023,7 @@
       "https://a-samadi.com/tools/ai-review-capacity/#example",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/tool-errors-v1.0.0/tool-errors/README.md",
       "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/tool-errors-v1.0.0",
+      "https://a-samadi.com/tools/ai-tool-error-rate/",
       "https://a-samadi.com/studies/ai-time-savings/schedules.csv",
       "https://www.gov.uk/government/publications/microsoft-365-copilot-experiment-cross-government-findings-report/microsoft-365-copilot-experiment-cross-government-findings-report-html#time-savings",
       "https://www.gov.uk/government/publications/the-government-efficiency-framework/the-government-efficiency-framework--2#efficiency-categories",
@@ -8031,6 +8064,12 @@
         "sources": [
           "https://github.com/ahmadreza-smdi/ai-decision-check/blob/tool-errors-v1.0.0/tool-errors/README.md",
           "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/tool-errors-v1.0.0"
+        ]
+      },
+      {
+        "sha256": "532d89f9d7abb109f90519bcd3b966a5666cc4fc170bbf083e0803e77d46e2d0",
+        "sources": [
+          "https://a-samadi.com/tools/ai-tool-error-rate/"
         ]
       },
       {
@@ -9138,7 +9177,7 @@
     "prose_sha256": "19c2e0a05fdba85c86a98aac703a0d173f1407d9216ac0ebe44525a98ed5a95f"
   },
   "tools/ai-pilot-checklist/index.html": {
-    "prose_sha256": "089ca4be37884617972e57dd0f3ab7cad07120041e3ccb3804216ba5944c48ef",
+    "prose_sha256": "47546aae074355400505f48f0d7cd6f51373c8db67ce0637d7cf5ba51212e079",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip",
@@ -9156,7 +9195,8 @@
       "https://a-samadi.com/studies/ai-time-savings/#results",
       "https://a-samadi.com/studies/ai-repeat-purchase/#capacity",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/handoff-audit-v1.0.0/examples/handoffs/README.md",
-      "https://a-samadi.com/tools/ai-review-capacity/#example"
+      "https://a-samadi.com/tools/ai-review-capacity/#example",
+      "https://a-samadi.com/tools/ai-tool-error-rate/"
     ],
     "passages": [
       {
@@ -9255,11 +9295,17 @@
         "sources": [
           "https://a-samadi.com/tools/ai-review-capacity/#example"
         ]
+      },
+      {
+        "sha256": "7bd60c67caded30268a7a16ca6e5995839bc32bbdb93af0b8e59e00a8656c94f",
+        "sources": [
+          "https://a-samadi.com/tools/ai-tool-error-rate/"
+        ]
       }
     ]
   },
   "fa/tools/ai-pilot-checklist/index.html": {
-    "prose_sha256": "1f441aeb25167c7a1483d4a042b07d30621f54627147779ec7c8f024e874d193",
+    "prose_sha256": "72b70cfd13c30844f3a0b7e2fea02779d448e8ae10dcf687e6794d2571180b1a",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip",
@@ -9277,7 +9323,8 @@
       "https://a-samadi.com/fa/studies/ai-time-savings/#results",
       "https://a-samadi.com/fa/studies/ai-repeat-purchase/#capacity",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/handoff-audit-v1.0.0/examples/handoffs/README.fa.md",
-      "https://a-samadi.com/fa/tools/ai-review-capacity/#example"
+      "https://a-samadi.com/fa/tools/ai-review-capacity/#example",
+      "https://a-samadi.com/fa/tools/ai-tool-error-rate/"
     ],
     "passages": [
       {
@@ -9376,11 +9423,17 @@
         "sources": [
           "https://a-samadi.com/fa/tools/ai-review-capacity/#example"
         ]
+      },
+      {
+        "sha256": "df6650fff91820beb620b06dad13260ac4d47a213c5472f8f0b1bbb898482d01",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-tool-error-rate/"
+        ]
       }
     ]
   },
   "ar/tools/ai-pilot-checklist/index.html": {
-    "prose_sha256": "f2a33983ffbe35d2b1ff277dd62169a56d1fa91a3c660cc60e03298c96053c7c",
+    "prose_sha256": "b077b4df46b240da690811e6e697d935417e5b2ec79d9fdba40423a007f52d64",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip",
@@ -9398,7 +9451,8 @@
       "https://a-samadi.com/ar/studies/ai-time-savings/#results",
       "https://a-samadi.com/ar/studies/ai-repeat-purchase/#capacity",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/handoff-audit-v1.0.0/examples/handoffs/README.ar.md",
-      "https://a-samadi.com/ar/tools/ai-review-capacity/#example"
+      "https://a-samadi.com/ar/tools/ai-review-capacity/#example",
+      "https://a-samadi.com/ar/tools/ai-tool-error-rate/"
     ],
     "passages": [
       {
@@ -9496,6 +9550,12 @@
         "sha256": "4848fc2a73bf2e19e1873f442aed1fff087253123acd319845e437e09b7302fe",
         "sources": [
           "https://a-samadi.com/ar/tools/ai-review-capacity/#example"
+        ]
+      },
+      {
+        "sha256": "af2790f0ea463a98a814e90abb5f9db22a47e1647280b7b74e24f72086cdb818",
+        "sources": [
+          "https://a-samadi.com/ar/tools/ai-tool-error-rate/"
         ]
       }
     ]
@@ -13065,6 +13125,129 @@
         "sources": [
           "https://a-samadi.com/tools/ai-review-capacity/Samadi-Review-Capacity-1.0.zip",
           "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/approval-workload-v1.0.0/citation.ris"
+        ]
+      }
+    ]
+  },
+  "tools/ai-tool-error-rate/index.html": {
+    "prose_sha256": "8fcf639bbc50a8ffb2974d6a60fec1fa37790b7ef0b454f248a004041712e912",
+    "references": [
+      "https://a-samadi.com/about.html",
+      "https://a-samadi.com/tools/ai-tool-error-rate/rates.csv",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/tool-errors-v1.0.0/tool-errors/README.md",
+      "https://a-samadi.com/studies/ai-time-savings/#tool-errors",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/tool-errors-v1.0.0",
+      "https://a-samadi.com/tools/ai-tool-error-rate/Samadi-Tool-Rates-1.0.zip",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/tool-errors-v1.0.0/Samadi-Tool-Errors.ris"
+    ],
+    "passages": [
+      {
+        "sha256": "14c7bcc0ec039f9b14e3a182774482e295e34128a84a64e58adecede17769ad2",
+        "sources": [
+          "https://a-samadi.com/about.html"
+        ]
+      },
+      {
+        "sha256": "2dd3a7b1c7e18341135621ebeaab8b250224bba728477f51131f0666521482be",
+        "sources": [
+          "https://a-samadi.com/tools/ai-tool-error-rate/rates.csv",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/tool-errors-v1.0.0/tool-errors/README.md"
+        ]
+      },
+      {
+        "sha256": "4daa0347edaa5de90aaafddf36494f069e220cbf3797279a385625597f7090e9",
+        "sources": [
+          "https://a-samadi.com/studies/ai-time-savings/#tool-errors",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/tool-errors-v1.0.0"
+        ]
+      },
+      {
+        "sha256": "21434f9eff4249719533c5114ab10c8002d76b1953540e1b38895d2ab712e053",
+        "sources": [
+          "https://a-samadi.com/tools/ai-tool-error-rate/Samadi-Tool-Rates-1.0.zip",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/tool-errors-v1.0.0/Samadi-Tool-Errors.ris"
+        ]
+      }
+    ]
+  },
+  "fa/tools/ai-tool-error-rate/index.html": {
+    "prose_sha256": "128e1a2c6d96982678b224526d6f89b9ba32c103bbc438ac2251a58f1f255ada",
+    "references": [
+      "https://a-samadi.com/fa/about.html",
+      "https://a-samadi.com/tools/ai-tool-error-rate/rates.csv",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/tool-errors-v1.0.0/tool-errors/README.fa.md",
+      "https://a-samadi.com/fa/studies/ai-time-savings/#tool-errors",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/tool-errors-v1.0.0",
+      "https://a-samadi.com/tools/ai-tool-error-rate/Samadi-Tool-Rates-1.0.zip",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/tool-errors-v1.0.0/Samadi-Tool-Errors.ris"
+    ],
+    "passages": [
+      {
+        "sha256": "172d2d372b30441943707a2b8b6f64b72e2f60b6f18a762549146143c3ec6cf3",
+        "sources": [
+          "https://a-samadi.com/fa/about.html"
+        ]
+      },
+      {
+        "sha256": "4fcb1670f394687be6cc1878aca7e9c66682da1b22fdb8913ff459fc04765e6d",
+        "sources": [
+          "https://a-samadi.com/tools/ai-tool-error-rate/rates.csv",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/tool-errors-v1.0.0/tool-errors/README.fa.md"
+        ]
+      },
+      {
+        "sha256": "05d0d48c8b25400b415b778a3eb7fd1a8369b7aa977f4cc7d525331f77cda423",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-time-savings/#tool-errors",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/tool-errors-v1.0.0"
+        ]
+      },
+      {
+        "sha256": "8d1bcba09217115afcbdc45b4cc8d7ef0d69fe0c7d1656b7160c984e41f476df",
+        "sources": [
+          "https://a-samadi.com/tools/ai-tool-error-rate/Samadi-Tool-Rates-1.0.zip",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/tool-errors-v1.0.0/Samadi-Tool-Errors.ris"
+        ]
+      }
+    ]
+  },
+  "ar/tools/ai-tool-error-rate/index.html": {
+    "prose_sha256": "f12b288e0af97935374d142d1cb95412d799462d70ed648e384a9a8258088270",
+    "references": [
+      "https://a-samadi.com/ar/about.html",
+      "https://a-samadi.com/tools/ai-tool-error-rate/rates.csv",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/tool-errors-v1.0.0/tool-errors/README.ar.md",
+      "https://a-samadi.com/ar/studies/ai-time-savings/#tool-errors",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/tool-errors-v1.0.0",
+      "https://a-samadi.com/tools/ai-tool-error-rate/Samadi-Tool-Rates-1.0.zip",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/tool-errors-v1.0.0/Samadi-Tool-Errors.ris"
+    ],
+    "passages": [
+      {
+        "sha256": "70624b9c1a9cb74f0fb0ad4abdec98a97c7b3f54fe14f36a4cfcd430a1d2210e",
+        "sources": [
+          "https://a-samadi.com/ar/about.html"
+        ]
+      },
+      {
+        "sha256": "cec6e49e84f90af058e60792c6c3b2231e261a5366c74fb8fe2c7a30ddfd8524",
+        "sources": [
+          "https://a-samadi.com/tools/ai-tool-error-rate/rates.csv",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/tool-errors-v1.0.0/tool-errors/README.ar.md"
+        ]
+      },
+      {
+        "sha256": "62cc908afd4470b5a4b6cc589d9aaa8fe070690ce48d49be1d285a498bddbeb1",
+        "sources": [
+          "https://a-samadi.com/ar/studies/ai-time-savings/#tool-errors",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/tool-errors-v1.0.0"
+        ]
+      },
+      {
+        "sha256": "419515b50b8f31ce4790ba65b4a1fa7834c106277ab43108477f69aa714f5b41",
+        "sources": [
+          "https://a-samadi.com/tools/ai-tool-error-rate/Samadi-Tool-Rates-1.0.zip",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/tool-errors-v1.0.0/Samadi-Tool-Errors.ris"
         ]
       }
     ]

@@ -1,6 +1,6 @@
 {
   "published": "2026-12-29T01:04:09+03:30",
-  "modified": "2026-12-29T21:07:37+03:30",
+  "modified": "2026-12-29T21:36:05+03:30",
   "hashes": {
     "schedules.csv": "a9654a4afdef19f207d342069eafa765507957f2d435879209ce6f5eea79c19b",
     "Samadi-AI-Invoices-1.0.zip": "a19c9ef5cde0d33148f999ecf47ad3d24ce93d0bbcaddcb7b905c4cfcad4a5e5"
@@ -99,7 +99,8 @@
         ],
         "explanation": "Why not add {fail} and {flags}? The two lists share {both} runs. Join them by model, round and case, then count each run once. A tool can flag a request it correctly refused. The minute is an assumption. No reviewer was timed.",
         "guide": "Compare two passing runs",
-        "source": "Download data and the offline reader"
+        "source": "Download data and the offline reader",
+        "rates": "Calculate error rates by tool call and by run"
       }
     },
     "fa": {
@@ -190,7 +191,8 @@
         ],
         "explanation": "چرا {fail} و {flags} را با هم جمع نکنیم؟ چون {both} اجرا در هر دو فهرست آمده‌اند. فهرست‌ها را با نام مدل، شمارهٔ دور و شناسهٔ پرونده به هم وصل کنید و هر اجرا را فقط یک بار بشمارید. گاهی ابزار درخواستی را به‌درستی رد می‌کند و خطا ثبت می‌شود. زمان یک دقیقه فرضی است و عملکرد هیچ بازبینی زمان‌سنجی نشده است.",
         "guide": "مقایسهٔ دو اجرای قبول‌شده",
-        "source": "دریافت داده‌ها و نمایشگر آفلاین"
+        "source": "دریافت داده‌ها و نمایشگر آفلاین",
+        "rates": "محاسبهٔ نرخ خطا به‌ازای هر فراخوانی ابزار و هر اجرا"
       }
     },
     "ar": {
@@ -281,7 +283,8 @@
         ],
         "explanation": "لماذا لا نجمع {fail} و{flags}؟ لأن {both} محاولات تظهر في القائمتين. اربط السجلات باسم النموذج ورقم الجولة ومعرّف المهمة واحسب كل محاولة مرة واحدة. قد ترفض الأداة طلبًا على نحو صحيح وتسجّل خطأ. الدقيقة افتراض ولم نقس وقت أي مراجع.",
         "guide": "قارن محاولتين ناجحتين",
-        "source": "تنزيل البيانات والعارض للعمل دون اتصال"
+        "source": "تنزيل البيانات والعارض للعمل دون اتصال",
+        "rates": "احسب معدل الخطأ لكل استدعاء أداة ولكل تجربة"
       }
     }
   },
