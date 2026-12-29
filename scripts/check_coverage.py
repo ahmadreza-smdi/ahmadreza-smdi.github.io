@@ -71,14 +71,18 @@ def languages(group, actual, canonical):
         require(set(expected.values()) <= canonical, "noncanonical language link")
 
 
-def person(items, held=False):
+def person(items, held=False, path=None):
     own = [n for n in items if n.get("@id") == PERSON_ID]
     people = [n for n in items if n.get("@type") == "Person"]
     require(own and (people or held), "missing personal identity")
     for node in people:
         require(node.get("@id") == PERSON_ID and node.get("name") == "Ahmadreza Samadi",
                 "conflicting personal identity")
-        for key, expected in identity().items():
+        expected_fields = identity()
+        if path == "ar/about.html":
+            from site_structure import roles_with_employers
+            expected_fields["worksFor"] = roles_with_employers(expected_fields["worksFor"])
+        for key, expected in expected_fields.items():
             if held and key not in node:
                 continue
             actual = node.get(key)
@@ -175,7 +179,7 @@ def main():
         items = graph(doc)
         try:
             breadcrumbs(path, source, items, available, path in held)
-            person(items, path in held)
+            person(items, path in held, path)
             about = {SITE + p for p in ("about.html", "fa/about.html", "ar/about.html")}
             require(any(urldefrag(urljoin(url, a.get("href")))[0] in about and a.get("href")
                         and a.text() and not a.within(lambda parent: "hidden" in parent.attrs

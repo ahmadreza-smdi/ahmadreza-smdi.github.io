@@ -38,6 +38,28 @@ def identity():
     }
 
 
+def roles_with_employers(roles):
+    """Expand only the public fields approved for a translated biography."""
+    source = (ROOT / "about.html").read_text(encoding="utf-8")
+    fields = ("@type", "@id", "name", "url", "description")
+    companies = {}
+    for match in SCHEMA.finditer(source):
+        for node in json.loads(match[2]).get("@graph", []):
+            if node.get("@type") != "Organization":
+                continue
+            key = node["@id"]
+            if key in companies:
+                raise ValueError("Duplicate employer in source biography")
+            companies[key] = {field: node[field] for field in fields}
+    expanded = []
+    for role in roles:
+        ref = role["worksFor"]
+        if set(ref) != {"@id"} or ref["@id"] not in companies:
+            raise ValueError("Expected one known employer reference")
+        expanded.append({**role, "worksFor": companies[ref["@id"]]})
+    return expanded
+
+
 def schema_block(node):
     body = json.dumps({"@context": "https://schema.org", **node}, ensure_ascii=False, indent=2)
     return ('<!-- local-graph:start --><script type="application/ld+json">\n'

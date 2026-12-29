@@ -7,6 +7,34 @@ from check_coverage import (Document, PERSON_ID, SITE, blob, breadcrumbs, freeze
 
 
 class CoverageTests(unittest.TestCase):
+    def test_profile_employer_expansion(self):
+        from copy import deepcopy
+        from site_structure import roles_with_employers
+        subject = {"@id": PERSON_ID, "@type": "Person", "name": "Ahmadreza Samadi", **identity()}
+        original = deepcopy(subject)
+        subject["worksFor"] = roles_with_employers(subject["worksFor"])
+        person([subject], path="ar/about.html")
+        self.assertEqual([r["worksFor"]["name"] for r in subject["worksFor"]],
+                         ["Appraiva", "Royal Abraj Group"])
+        self.assertNotIn("startDate", subject["worksFor"][0])
+        self.assertEqual(subject["worksFor"][1]["startDate"], "2022")
+        for field in ("@type", "@id", "name", "url", "description", "other"):
+            for i in (0, 1):
+                damaged = deepcopy(subject)
+                damaged["worksFor"][i]["worksFor"][field] = "changed"
+                with self.assertRaises(ValueError):
+                    person([damaged], path="ar/about.html")
+        for field in ("roleName", "startDate"):
+            damaged = deepcopy(subject)
+            damaged["worksFor"][0][field] = "changed"
+            with self.assertRaises(ValueError):
+                person([damaged], path="ar/about.html")
+        with self.assertRaises(ValueError):
+            person([subject], path="fa/about.html")
+        with self.assertRaises(ValueError):
+            person([original], path="ar/about.html")
+        person([original], path="fa/about.html")
+
     def test_trail_and_destination(self):
         text = '<main><nav class="byline" aria-label="Breadcrumb"><a href="/">Home</a> / Here</nav></main>'
         path = 'here.html'
