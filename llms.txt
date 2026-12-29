@@ -69,6 +69,9 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 - [AI pilot checklist for buyers](https://a-samadi.com/tools/ai-pilot-checklist/): Use Ahmadreza Samadi’s AI pilot checklist to test seven supplier claims. Ask for the missing records, check the calculations and print a meeting agenda.
   Review seven claims before buying an AI system. For each one, choose whether you need evidence, have checked it or can leave it out of this pilot. Examples use fictional scenarios, DocuBench document scores and historical UCI Online Retail records. They come from separate tests. This checklist organizes questions. It cannot certify a supplier or predict savings. Which missing grade should you request first? In a fictional bakery trial, two suppliers finish on five passes each. Only one failed the mandatory pickup test.
   [Download the three editions (ZIP)](https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip)
+- [Business AI data finder](https://a-samadi.com/tools/business-ai-data/): Find the CSV behind an AI claim in Ahmadreza Samadi’s 18 studies. Search 40 files by column offline and check three rates from one fictional booking log.
+  Ahmadreza Samadi’s data finder covers 40 CSV files from 18 business AI studies. Pick a question below or search all 440 column entries in the offline edition. In Ahmadreza Samadi’s fictional test of the one-slot rule, 36 of 106 positive replies promised a booking the calendar had not saved. That is 34.0% of confirmations. Each of the 70 runs had two visitors. This is a simulation of four rules. No supplier or model took part. The event orders need not be equally common in practice.
+  [Download the data finder in three languages (ZIP)](https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.0.zip) · [Rates for all four rules (CSV)](https://a-samadi.com/tools/business-ai-data/confirmation-rates.csv) · [Download the data package description (JSON)](https://a-samadi.com/tools/business-ai-data/datapackage.json)
 - [Check AI answers against records](https://a-samadi.com/tools/review-ai-answers/): Judge three business replies, then check why seven shared judgments changed in Ahmadreza Samadi’s study of conflicting documents. Try it without signing up.
   In my document study, two AI judges gave the same initial label to 709 of 720 public replies. A later consistency check changed seven of those shared judgments. The later check happened after the totals were visible. The judges and assistants came from one provider. No human independently validated the labels. These changes cannot establish a general error rate.
 - [ChatGPT prompt to compare two documents for differences](https://a-samadi.com/writing/compare-two-documents/): A ChatGPT prompt to compare two documents, a worked invoice example and a check for differences the answer may miss before you approve a payment.
@@ -192,6 +195,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [AI pilot checklist for buyers (Arabic)](https://a-samadi.com/ar/tools/ai-pilot-checklist/) · [Markdown](https://a-samadi.com/ar/tools/ai-pilot-checklist/index.md)
 * [AI support agent retest calculator (Arabic)](https://a-samadi.com/ar/tools/ai-support-retest/) · [Markdown](https://a-samadi.com/ar/tools/ai-support-retest/index.md)
 * [Before youbuild the AI. (Arabic)](https://a-samadi.com/ar/tools/before-you-build-ai.html) · [Markdown](https://a-samadi.com/ar/tools/before-you-build-ai.md)
+* [Business AI data finder (Arabic)](https://a-samadi.com/ar/tools/business-ai-data/) · [Markdown](https://a-samadi.com/ar/tools/business-ai-data/index.md)
 * [حاسبة تكلفة وكيل الذكاء الاصطناعي (Arabic)](https://a-samadi.com/ar/tools/compare-ai-offers/) · [Markdown](https://a-samadi.com/ar/tools/compare-ai-offers/index.md)
 * [AI in real estate (Arabic)](https://a-samadi.com/ar/topics/ai-real-estate.html) · [Markdown](https://a-samadi.com/ar/topics/ai-real-estate.md)
 * [AI and business systems (Arabic)](https://a-samadi.com/ar/topics/business-systems-dubai.html) · [Markdown](https://a-samadi.com/ar/topics/business-systems-dubai.md)
@@ -315,6 +319,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [AI pilot checklist for buyers (Persian)](https://a-samadi.com/fa/tools/ai-pilot-checklist/) · [Markdown](https://a-samadi.com/fa/tools/ai-pilot-checklist/index.md)
 * [AI support agent retest calculator (Persian)](https://a-samadi.com/fa/tools/ai-support-retest/) · [Markdown](https://a-samadi.com/fa/tools/ai-support-retest/index.md)
 * [Before youbuild the AI. (Persian)](https://a-samadi.com/fa/tools/before-you-build-ai.html) · [Markdown](https://a-samadi.com/fa/tools/before-you-build-ai.md)
+* [Business AI data finder (Persian)](https://a-samadi.com/fa/tools/business-ai-data/) · [Markdown](https://a-samadi.com/fa/tools/business-ai-data/index.md)
 * [AI in real estate (Persian)](https://a-samadi.com/fa/topics/ai-real-estate.html) · [Markdown](https://a-samadi.com/fa/topics/ai-real-estate.md)
 * [AI and business systems (Persian)](https://a-samadi.com/fa/topics/business-systems-dubai.html) · [Markdown](https://a-samadi.com/fa/topics/business-systems-dubai.md)
 * [Tech, explained (Persian)](https://a-samadi.com/fa/topics/tech-explained.html) · [Markdown](https://a-samadi.com/fa/topics/tech-explained.md)
@@ -434,6 +439,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [AI pilot checklist for buyers · Markdown](https://a-samadi.com/tools/ai-pilot-checklist/index.md)
 * [AI support agent retest calculator · Markdown](https://a-samadi.com/tools/ai-support-retest/index.md)
 * [Before youbuild the AI. · Markdown](https://a-samadi.com/tools/before-you-build-ai.md)
+* [Business AI data finder · Markdown](https://a-samadi.com/tools/business-ai-data/index.md)
 * [Dubai purchase-cost calculator:what cash does the purchase require? · Markdown](https://a-samadi.com/tools/dubai-purchase-cost.md)
 * [Dubai rental yield:what remains after costs? · Markdown](https://a-samadi.com/tools/dubai-rental-yield.md)
 * [Rent is income.Cash flow is what remains. · Markdown](https://a-samadi.com/tools/rental-cash-flow.md)

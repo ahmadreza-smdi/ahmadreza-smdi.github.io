@@ -68,6 +68,7 @@ BUSINESS_PATHS = (
     'tools/ai-document-test/',
     'tools/ai-support-retest/',
     'tools/ai-pilot-checklist/',
+    'tools/business-ai-data/',
     'tools/review-ai-answers/',
     'writing/compare-two-documents/',
     'writing/connected-ai-apps.html',
@@ -80,6 +81,11 @@ BUSINESS_PATHS = (
 # Keep findings, scope and caveats together. Check every sentence against visible
 # source copy. A missing qualification needs review, never silent removal.
 SOURCE_NOTES = {
+    'tools/business-ai-data/': (
+        'Ahmadreza Samadi’s data finder covers 40 CSV files from 18 business AI studies. Pick a question below or search all 440 column entries in the offline edition.',
+        'In Ahmadreza Samadi’s fictional test of the one-slot rule, 36 of 106 positive replies promised a booking the calendar had not saved. That is 34.0% of confirmations. Each of the 70 runs had two visitors.',
+        'This is a simulation of four rules. No supplier or model took part. The event orders need not be equally common in practice.',
+    ),
     'tools/ai-pilot-checklist/': (
         'Review seven claims before buying an AI system. For each one, choose whether you need evidence, have checked it or can leave it out of this pilot.',
         'Examples use fictional scenarios, DocuBench document scores and historical UCI Online Retail records. They come from separate tests.',
@@ -235,6 +241,7 @@ SOURCE_NOTES = {
     ),
 }
 STUDY_FILES = {
+    'tools/business-ai-data/': ('Samadi-Data-Finder-1.0.zip', 'confirmation-rates.csv', 'datapackage.json'),
     'tools/ai-pilot-checklist/': ('Samadi-AI-Pilot-Checklist-1.0.zip',),
     'studies/ai-document-accuracy/': ('pass-rates.csv', 'same-average.csv', 'Samadi-Document-Pass-Rates-1.0.zip', 'samadi-ai-document-accuracy-en.ris',
         'schema-results.csv', 'Samadi-JSON-Schema-1.0.zip',

@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/ai-vendor-scorecard/"
 language: "ar"
 title: "مقارنة مورّدي الذكاء الاصطناعي عند التعادل | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-29T10:03:59+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-29T10:42:51+03:30"}]
 ---
 
 بطاقة تقييم مورّدي الذكاء الاصطناعي · اختبار افتراضي
@@ -161,6 +161,8 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#page", 
 ## قرارات ذات صلة
 
 أي ادعاءات ما زالت بحاجة إلى دليل؟ [أعدّ جدول الاجتماع بقائمة تحقق تجربة الذكاء الاصطناعي](https://a-samadi.com/ar/tools/ai-pilot-checklist/)
+
+[ابحث في دليل البيانات عن أعمدة التغطية والنتائج النهائية](https://a-samadi.com/ar/tools/business-ai-data/#ai-vendor-scorecard-case-coverage)
 
 اسأل كم مستندًا حقّق أدنى درجة اشترطتها. [هل يعني متوسط ٩٧٪ أن ٩٥٪ من المستندات نجحت؟](https://a-samadi.com/ar/studies/ai-document-accuracy/)
 

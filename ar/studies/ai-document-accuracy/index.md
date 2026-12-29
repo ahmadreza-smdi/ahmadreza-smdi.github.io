@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/ai-document-accuracy/"
 language: "ar"
 title: "دقة استخراج البيانات ونسبة نجاح المستندات | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/ai-document-accuracy/#page", "datePublished": "2026-12-29T05:12:12+03:30", "dateModified": "2026-12-29T09:31:54+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/ai-document-accuracy/#page", "datePublished": "2026-12-29T05:12:12+03:30", "dateModified": "2026-12-29T10:42:51+03:30"}]
 ---
 
 استخراج البيانات بالذكاء الاصطناعي · اختبار للمشترين
@@ -151,5 +151,7 @@ DocuPipe high · المستندات الـ٧٢ نفسها في كل صف
 ## مقارنات ذات صلة
 
 [راجع ستة ادعاءات أخرى إلى جانب نسبة نجاح المستندات](https://a-samadi.com/ar/tools/ai-pilot-checklist/)
+
+[اعثر على جداول دقة المستندات الأربعة وافحص أعمدتها](https://a-samadi.com/ar/tools/business-ai-data/#ai-document-accuracy-pass-rates)
 
 [هل يمكن أن يتفق نظامان على إجابة خاطئة؟](https://a-samadi.com/ar/studies/ai-vendor-scorecard/) · [مقارنة مورّدي الذكاء الاصطناعي](https://a-samadi.com/ar/studies/business-ai/)

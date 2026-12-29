@@ -158,6 +158,11 @@
           "repair_example": {
             "lead": "A customer asks about a card stuck in a cash machine. Search points to the cash page. If the last version already made that mistake, comparing only with that version can miss it. In a separate fictional test, I kept every question that had worked in either of two earlier versions. ",
             "link": "Compare two proposed search fixes"
+          },
+          "finder_example": {
+            "lead": "How often did a booking assistant say yes without saving a booking? In my fictional test, 36 of 106 confirmations were wrong. ",
+            "link": "Use my business AI data finder",
+            "tail": " to check the count or find a column in 40 CSV files from 18 studies."
           }
         },
         "fa": {

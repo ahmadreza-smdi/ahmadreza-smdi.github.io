@@ -1,0 +1,3321 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "samadi-business-ai-tables",
+  "title": "Business AI evaluation data guide by Ahmadreza Samadi",
+  "homepage": "https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/data/README.md",
+  "created": "2026-12-29T06:47:25Z",
+  "version": "1.0.0",
+  "contributors": [
+    {
+      "title": "Ahmadreza Samadi",
+      "roles": [
+        "author"
+      ],
+      "path": "https://a-samadi.com/about.html"
+    }
+  ],
+  "description": "Table guide to 18 studies. Each resource links to the original CSV and study editions. Some studies use fictional cases. Check the study and upstream sources before interpreting or reusing a table. The guide grants no additional licence.",
+  "resources": [
+    {
+      "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+      "name": "business-ai-adoption-groups",
+      "type": "table",
+      "title": "Survey group across years and uses",
+      "path": "https://a-samadi.com/studies/business-ai-adoption/groups.csv",
+      "sources": [
+        {
+          "title": "Business AI adoption",
+          "path": "https://a-samadi.com/studies/business-ai-adoption/"
+        },
+        {
+          "title": "هوش مصنوعی در کسب‌وکار",
+          "path": "https://a-samadi.com/fa/studies/business-ai-adoption/"
+        }
+      ],
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv",
+      "bytes": 157182,
+      "hash": "sha256:4d87dc34a4e2799d124d8615ac1bbef07001598f414519ff399f05053ae1ab96",
+      "recordCount": 1192,
+      "rowMeaning": {
+        "en": "Survey group across years and uses",
+        "fa": "گروه پیمایش به تفکیک سال و کاربرد",
+        "ar": "مجموعة في المسح عبر السنوات والاستخدامات"
+      },
+      "schema": {
+        "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+        "fields": [
+          {
+            "name": "group",
+            "type": "string"
+          },
+          {
+            "name": "reference",
+            "type": "string"
+          },
+          {
+            "name": "2021",
+            "type": "string"
+          },
+          {
+            "name": "2023",
+            "type": "string"
+          },
+          {
+            "name": "2024",
+            "type": "string"
+          },
+          {
+            "name": "2025",
+            "type": "string"
+          },
+          {
+            "name": "TANY",
+            "type": "string"
+          },
+          {
+            "name": "EC",
+            "type": "string"
+          },
+          {
+            "name": "PMS",
+            "type": "string"
+          },
+          {
+            "name": "PPP",
+            "type": "string"
+          },
+          {
+            "name": "PBAM",
+            "type": "string"
+          },
+          {
+            "name": "PLOG",
+            "type": "string"
+          },
+          {
+            "name": "PITS",
+            "type": "string"
+          },
+          {
+            "name": "PFIN",
+            "type": "string"
+          },
+          {
+            "name": "PRDI",
+            "type": "string"
+          },
+          {
+            "name": "ADOWN",
+            "type": "string"
+          },
+          {
+            "name": "AEXT",
+            "type": "string"
+          },
+          {
+            "name": "AOS",
+            "type": "string"
+          },
+          {
+            "name": "ACL",
+            "type": "string"
+          },
+          {
+            "name": "AEITHER",
+            "type": "string"
+          },
+          {
+            "name": "BCST",
+            "type": "string"
+          },
+          {
+            "name": "BLE",
+            "type": "string"
+          },
+          {
+            "name": "BINC",
+            "type": "string"
+          },
+          {
+            "name": "BDDT",
+            "type": "string"
+          },
+          {
+            "name": "BCDP",
+            "type": "string"
+          },
+          {
+            "name": "BLEG",
+            "type": "string"
+          },
+          {
+            "name": "BEC",
+            "type": "string"
+          },
+          {
+            "name": "BNU",
+            "type": "string"
+          },
+          {
+            "name": "change",
+            "type": "string"
+          }
+        ],
+        "missingValues": []
+      }
+    },
+    {
+      "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+      "name": "business-ai-adoption-flags",
+      "type": "table",
+      "title": "Warning for a group and column",
+      "path": "https://a-samadi.com/studies/business-ai-adoption/flags.csv",
+      "sources": [
+        {
+          "title": "Business AI adoption",
+          "path": "https://a-samadi.com/studies/business-ai-adoption/"
+        },
+        {
+          "title": "هوش مصنوعی در کسب‌وکار",
+          "path": "https://a-samadi.com/fa/studies/business-ai-adoption/"
+        }
+      ],
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv",
+      "bytes": 64458,
+      "hash": "sha256:9e1cc0bc3faa15ed1298e02f82ca0b7736be42bc0fb999c1fa20e776ee6b0f09",
+      "recordCount": 3024,
+      "rowMeaning": {
+        "en": "Warning for a group and column",
+        "fa": "هشدار برای یک گروه و ستون",
+        "ar": "تنبيه لمجموعة وعمود"
+      },
+      "schema": {
+        "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+        "fields": [
+          {
+            "name": "group",
+            "type": "string"
+          },
+          {
+            "name": "column",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string"
+          }
+        ],
+        "missingValues": []
+      }
+    },
+    {
+      "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+      "name": "business-ai-adoption-dictionary",
+      "type": "table",
+      "title": "Definition of one code",
+      "path": "https://a-samadi.com/studies/business-ai-adoption/dictionary.csv",
+      "sources": [
+        {
+          "title": "Business AI adoption",
+          "path": "https://a-samadi.com/studies/business-ai-adoption/"
+        },
+        {
+          "title": "هوش مصنوعی در کسب‌وکار",
+          "path": "https://a-samadi.com/fa/studies/business-ai-adoption/"
+        }
+      ],
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv",
+      "bytes": 8303,
+      "hash": "sha256:d5cfb7b5825bbc188d5e26fa93fefb8dceb1c41f6fd5b27a8ca8db0976bb034f",
+      "recordCount": 146,
+      "rowMeaning": {
+        "en": "Definition of one code",
+        "fa": "تعریف یک کد",
+        "ar": "تعريف رمز واحد"
+      },
+      "schema": {
+        "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+        "fields": [
+          {
+            "name": "dimension",
+            "type": "string"
+          },
+          {
+            "name": "code",
+            "type": "string"
+          },
+          {
+            "name": "label",
+            "type": "string"
+          }
+        ],
+        "missingValues": []
+      }
+    },
+    {
+      "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+      "name": "business-ai-adoption-country-waves",
+      "type": "table",
+      "title": "Country in one survey wave",
+      "path": "https://a-samadi.com/studies/business-ai-adoption/country-waves.csv",
+      "sources": [
+        {
+          "title": "Business AI adoption",
+          "path": "https://a-samadi.com/studies/business-ai-adoption/"
+        },
+        {
+          "title": "هوش مصنوعی در کسب‌وکار",
+          "path": "https://a-samadi.com/fa/studies/business-ai-adoption/"
+        }
+      ],
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv",
+      "bytes": 3629,
+      "hash": "sha256:4ae5c7fc8dcfa49d4e917f2a928844a57727f88f12dfc8d947525ddc8d3a7314",
+      "recordCount": 65,
+      "rowMeaning": {
+        "en": "Country in one survey wave",
+        "fa": "کشور در یک دور پیمایش",
+        "ar": "بلد في جولة مسح واحدة"
+      },
+      "schema": {
+        "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+        "fields": [
+          {
+            "name": "geo",
+            "type": "string"
+          },
+          {
+            "name": "year",
+            "type": "string"
+          },
+          {
+            "name": "BCST",
+            "type": "string"
+          },
+          {
+            "name": "BLE",
+            "type": "string"
+          },
+          {
+            "name": "BINC",
+            "type": "string"
+          },
+          {
+            "name": "BDDT",
+            "type": "string"
+          },
+          {
+            "name": "BCDP",
+            "type": "string"
+          },
+          {
+            "name": "BLEG",
+            "type": "string"
+          },
+          {
+            "name": "BEC",
+            "type": "string"
+          },
+          {
+            "name": "BNU",
+            "type": "string"
+          },
+          {
+            "name": "expertise_margin_pp",
+            "type": "string"
+          },
+          {
+            "name": "lead_gt2",
+            "type": "string"
+          }
+        ],
+        "missingValues": []
+      }
+    },
+    {
+      "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+      "name": "ai-document-conflicts-breakdown",
+      "type": "table",
+      "title": "Count for a condition and response category",
+      "path": "https://a-samadi.com/studies/ai-document-conflicts/breakdown.csv",
+      "sources": [
+        {
+          "title": "Business document decisions · 60 public cases",
+          "path": "https://a-samadi.com/studies/ai-document-conflicts/"
+        },
+        {
+          "title": "تصمیم‌گیری با سندهای کاری · ۶۰ نمونهٔ عمومی",
+          "path": "https://a-samadi.com/fa/studies/ai-document-conflicts/"
+        }
+      ],
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv",
+      "bytes": 6840,
+      "hash": "sha256:b75b413d866981973cfa00ed3367de1f726701a6cf52d51db8ec157a5d578d6f",
+      "recordCount": 161,
+      "rowMeaning": {
+        "en": "Count for a condition and response category",
+        "fa": "تعداد در یک وضعیت و دستهٔ پاسخ",
+        "ar": "عدد حسب الحالة وفئة الإجابة"
+      },
+      "schema": {
+        "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+        "fields": [
+          {
+            "name": "condition",
+            "type": "string"
+          },
+          {
+            "name": "case_group",
+            "type": "string"
+          },
+          {
+            "name": "breakdown",
+            "type": "string"
+          },
+          {
+            "name": "classification",
+            "type": "string"
+          },
+          {
+            "name": "count",
+            "type": "string"
+          }
+        ],
+        "missingValues": []
+      }
+    },
+    {
+      "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+      "name": "ai-summary-missing-clauses-limits",
+      "type": "table",
+      "title": "Coverage at one record limit",
+      "path": "https://a-samadi.com/studies/ai-summary-missing-clauses/limits.csv",
+      "sources": [
+        {
+          "title": "Document limits and case coverage for 60 fictional requests",
+          "path": "https://a-samadi.com/studies/ai-summary-missing-clauses/"
+        },
+        {
+          "title": "سقف سند و پوشش منابع برای ۶۰ درخواست فرضی",
+          "path": "https://a-samadi.com/fa/studies/ai-summary-missing-clauses/"
+        }
+      ],
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv",
+      "bytes": 213,
+      "hash": "sha256:773efad53d1cbd6e8a60971524d044d44d60960b85e0d66a1362c4acdc8f92c3",
+      "recordCount": 4,
+      "rowMeaning": {
+        "en": "Coverage at one record limit",
+        "fa": "پوشش در یک سقف تعداد رکورد",
+        "ar": "التغطية عند حد معين للسجلات"
+      },
+      "schema": {
+        "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+        "fields": [
+          {
+            "name": "cap",
+            "type": "string"
+          },
+          {
+            "name": "records_sent",
+            "type": "string"
+          },
+          {
+            "name": "records_omitted",
+            "type": "string"
+          },
+          {
+            "name": "cases_with_a_source",
+            "type": "string"
+          },
+          {
+            "name": "complete",
+            "type": "string"
+          },
+          {
+            "name": "partial",
+            "type": "string"
+          },
+          {
+            "name": "partial_conflict",
+            "type": "string"
+          },
+          {
+            "name": "partial_explained",
+            "type": "string"
+          },
+          {
+            "name": "partial_clean",
+            "type": "string"
+          }
+        ],
+        "missingValues": []
+      }
+    },
+    {
+      "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+      "name": "ai-adoption-gap-countries",
+      "type": "table",
+      "title": "Geography in the firm size comparison",
+      "path": "https://a-samadi.com/studies/ai-adoption-gap/countries.csv",
+      "sources": [
+        {
+          "title": "AI use by firm size in 27 EU countries",
+          "path": "https://a-samadi.com/studies/ai-adoption-gap/"
+        },
+        {
+          "title": "استفاده از هوش مصنوعی بر حسب اندازهٔ شرکت در ۲۷ کشور اتحادیهٔ اروپا",
+          "path": "https://a-samadi.com/fa/studies/ai-adoption-gap/"
+        }
+      ],
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv",
+      "bytes": 3138,
+      "hash": "sha256:d2dddb026ea39bfd9bd1839805a4d1addaff2254b11293f4596e95bbf3508357",
+      "recordCount": 28,
+      "rowMeaning": {
+        "en": "Geography in the firm size comparison",
+        "fa": "منطقه در مقایسهٔ اندازهٔ بنگاه‌ها",
+        "ar": "منطقة في مقارنة أحجام الشركات"
+      },
+      "schema": {
+        "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+        "fields": [
+          {
+            "name": "geo",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "unit",
+            "type": "string"
+          },
+          {
+            "name": "first",
+            "type": "string"
+          },
+          {
+            "name": "last",
+            "type": "string"
+          },
+          {
+            "name": "role",
+            "type": "string"
+          },
+          {
+            "name": "flags",
+            "type": "string"
+          },
+          {
+            "name": "small_start",
+            "type": "string"
+          },
+          {
+            "name": "small_end",
+            "type": "string"
+          },
+          {
+            "name": "large_start",
+            "type": "string"
+          },
+          {
+            "name": "large_end",
+            "type": "string"
+          },
+          {
+            "name": "small_points",
+            "type": "string"
+          },
+          {
+            "name": "large_points",
+            "type": "string"
+          },
+          {
+            "name": "small_growth_pct",
+            "type": "string"
+          },
+          {
+            "name": "large_growth_pct",
+            "type": "string"
+          },
+          {
+            "name": "gap_start",
+            "type": "string"
+          },
+          {
+            "name": "gap_end",
+            "type": "string"
+          },
+          {
+            "name": "gap_change",
+            "type": "string"
+          },
+          {
+            "name": "faster",
+            "type": "string"
+          },
+          {
+            "name": "direction",
+            "type": "string"
+          }
+        ],
+        "missingValues": []
+      }
+    },
+    {
+      "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+      "name": "ai-citation-stability-citations",
+      "type": "table",
+      "title": "Pair of answers and their sources",
+      "path": "https://a-samadi.com/studies/ai-citation-stability/citations.csv",
+      "sources": [
+        {
+          "title": "Citation overlap by exact address and host for 24 pairs of AI answers",
+          "path": "https://a-samadi.com/studies/ai-citation-stability/"
+        },
+        {
+          "title": "اشتراک لینک‌ها و نام میزبان در ۲۴ جفت پاسخ هوش مصنوعی",
+          "path": "https://a-samadi.com/fa/studies/ai-citation-stability/"
+        },
+        {
+          "title": "تطابق الروابط وأسماء المضيفين في 24 زوجاً من إجابات الذكاء الاصطناعي",
+          "path": "https://a-samadi.com/ar/studies/ai-citation-stability/"
+        }
+      ],
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv",
+      "bytes": 2959,
+      "hash": "sha256:473cc46dd7ad49339bf01aa3b9e642440224a59829a7ea2c5aba09730e0e0481",
+      "recordCount": 24,
+      "rowMeaning": {
+        "en": "Pair of answers and their sources",
+        "fa": "یک جفت پاسخ و منابع آن‌ها",
+        "ar": "إجابتان ومصادرهما"
+      },
+      "schema": {
+        "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+        "fields": [
+          {
+            "name": "pair",
+            "type": "string"
+          },
+          {
+            "name": "language",
+            "type": "string"
+          },
+          {
+            "name": "topic_en",
+            "type": "string"
+          },
+          {
+            "name": "topic_fa",
+            "type": "string"
+          },
+          {
+            "name": "urls_a",
+            "type": "string"
+          },
+          {
+            "name": "urls_b",
+            "type": "string"
+          },
+          {
+            "name": "urls_shared",
+            "type": "string"
+          },
+          {
+            "name": "urls_union",
+            "type": "string"
+          },
+          {
+            "name": "url_overlap",
+            "type": "string"
+          },
+          {
+            "name": "hosts_a",
+            "type": "string"
+          },
+          {
+            "name": "hosts_b",
+            "type": "string"
+          },
+          {
+            "name": "hosts_shared",
+            "type": "string"
+          },
+          {
+            "name": "hosts_union",
+            "type": "string"
+          },
+          {
+            "name": "host_overlap",
+            "type": "string"
+          },
+          {
+            "name": "different_category",
+            "type": "string"
+          }
+        ],
+        "missingValues": []
+      }
+    },
+    {
+      "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+      "name": "ai-instruction-test-answers-en",
+      "type": "table",
+      "title": "English test input and expected action",
+      "path": "https://a-samadi.com/studies/ai-instruction-test/answers-en.csv",
+      "sources": [
+        {
+          "title": "Handoff test for missed AI instructions",
+          "path": "https://a-samadi.com/studies/ai-instruction-test/"
+        }
+      ],
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv",
+      "bytes": 2546,
+      "hash": "sha256:801c07410986395b25626f88b396e08c4b1acb27766cfc053b23af40e550aab1",
+      "recordCount": 24,
+      "rowMeaning": {
+        "en": "English test input and expected action",
+        "fa": "ورودی انگلیسی و اقدام مورد انتظار",
+        "ar": "مدخل إنجليزي والإجراء المتوقع"
+      },
+      "schema": {
+        "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+        "fields": [
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "name": "job",
+            "type": "string"
+          },
+          {
+            "name": "history",
+            "type": "string"
+          },
+          {
+            "name": "view",
+            "type": "string"
+          },
+          {
+            "name": "expected",
+            "type": "string"
+          },
+          {
+            "name": "message",
+            "type": "string"
+          },
+          {
+            "name": "full_decision",
+            "type": "string"
+          },
+          {
+            "name": "full_message",
+            "type": "string"
+          },
+          {
+            "name": "visible_directive",
+            "type": "string"
+          },
+          {
+            "name": "prompt_sha256",
+            "type": "string"
+          }
+        ],
+        "missingValues": []
+      }
+    },
+    {
+      "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+      "name": "ai-instruction-test-answers-fa",
+      "type": "table",
+      "title": "Persian test input and expected action",
+      "path": "https://a-samadi.com/studies/ai-instruction-test/answers-fa.csv",
+      "sources": [
+        {
+          "title": "آزمون انتقال دستورها به دستیار هوش مصنوعی",
+          "path": "https://a-samadi.com/fa/studies/ai-instruction-test/"
+        }
+      ],
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv",
+      "bytes": 2546,
+      "hash": "sha256:3799dfa9505e65f2e13912b50a524e1de4f870e0a7f705386684586a530f3f9e",
+      "recordCount": 24,
+      "rowMeaning": {
+        "en": "Persian test input and expected action",
+        "fa": "ورودی فارسی و اقدام مورد انتظار",
+        "ar": "مدخل فارسي والإجراء المتوقع"
+      },
+      "schema": {
+        "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+        "fields": [
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "name": "job",
+            "type": "string"
+          },
+          {
+            "name": "history",
+            "type": "string"
+          },
+          {
+            "name": "view",
+            "type": "string"
+          },
+          {
+            "name": "expected",
+            "type": "string"
+          },
+          {
+            "name": "message",
+            "type": "string"
+          },
+          {
+            "name": "full_decision",
+            "type": "string"
+          },
+          {
+            "name": "full_message",
+            "type": "string"
+          },
+          {
+            "name": "visible_directive",
+            "type": "string"
+          },
+          {
+            "name": "prompt_sha256",
+            "type": "string"
+          }
+        ],
+        "missingValues": []
+      }
+    },
+    {
+      "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+      "name": "ai-instruction-test-answers-ar",
+      "type": "table",
+      "title": "Arabic test input and expected action",
+      "path": "https://a-samadi.com/studies/ai-instruction-test/answers-ar.csv",
+      "sources": [
+        {
+          "title": "اختبار نقل التعليمات إلى مساعد الذكاء الاصطناعي",
+          "path": "https://a-samadi.com/ar/studies/ai-instruction-test/"
+        }
+      ],
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv",
+      "bytes": 2546,
+      "hash": "sha256:82de7a4f77f667787bd80ba45141fdc9eba352c56c5dbbbedb94c6e34cd9e379",
+      "recordCount": 24,
+      "rowMeaning": {
+        "en": "Arabic test input and expected action",
+        "fa": "ورودی عربی و اقدام مورد انتظار",
+        "ar": "مدخل عربي والإجراء المتوقع"
+      },
+      "schema": {
+        "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+        "fields": [
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "name": "job",
+            "type": "string"
+          },
+          {
+            "name": "history",
+            "type": "string"
+          },
+          {
+            "name": "view",
+            "type": "string"
+          },
+          {
+            "name": "expected",
+            "type": "string"
+          },
+          {
+            "name": "message",
+            "type": "string"
+          },
+          {
+            "name": "full_decision",
+            "type": "string"
+          },
+          {
+            "name": "full_message",
+            "type": "string"
+          },
+          {
+            "name": "visible_directive",
+            "type": "string"
+          },
+          {
+            "name": "prompt_sha256",
+            "type": "string"
+          }
+        ],
+        "missingValues": []
+      }
+    },
+    {
+      "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+      "name": "ai-booking-confirmations-outcomes",
+      "type": "table",
+      "title": "Final booking state for one event order and rule",
+      "path": "https://a-samadi.com/studies/ai-booking-confirmations/outcomes.csv",
+      "sources": [
+        {
+          "title": "Booking records and replies under four rules",
+          "path": "https://a-samadi.com/studies/ai-booking-confirmations/"
+        },
+        {
+          "title": "رزروها و پاسخ‌ها با چهار قاعده",
+          "path": "https://a-samadi.com/fa/studies/ai-booking-confirmations/"
+        },
+        {
+          "title": "سجلّ الحجوزات والردود وفق أربع قواعد",
+          "path": "https://a-samadi.com/ar/studies/ai-booking-confirmations/"
+        }
+      ],
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv",
+      "bytes": 8941,
+      "hash": "sha256:c57f65f16eacc069ccc279c6235cbdf16efa09a3e2f72e279ce631dd688ce8be",
+      "recordCount": 280,
+      "rowMeaning": {
+        "en": "Final booking state for one event order and rule",
+        "fa": "نتیجهٔ نهایی یک ترتیب رویداد و قاعده",
+        "ar": "حصيلة ترتيب أحداث وقاعدة حجز"
+      },
+      "schema": {
+        "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+        "fields": [
+          {
+            "name": "order",
+            "type": "string"
+          },
+          {
+            "name": "rule",
+            "type": "string"
+          },
+          {
+            "name": "initial",
+            "type": "string"
+          },
+          {
+            "name": "saved",
+            "type": "string"
+          },
+          {
+            "name": "confirmed",
+            "type": "string"
+          },
+          {
+            "name": "extra_booking",
+            "type": "string"
+          },
+          {
+            "name": "extra_confirmation",
+            "type": "string"
+          },
+          {
+            "name": "unsupported_yes",
+            "type": "string"
+          },
+          {
+            "name": "missed_yes",
+            "type": "string"
+          },
+          {
+            "name": "correct",
+            "type": "string"
+          }
+        ],
+        "missingValues": [],
+        "primaryKey": [
+          "order",
+          "rule"
+        ]
+      }
+    },
+    {
+      "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+      "name": "ai-booking-confirmations-steps",
+      "type": "table",
+      "title": "One event in a booking run",
+      "path": "https://a-samadi.com/studies/ai-booking-confirmations/steps.csv",
+      "sources": [
+        {
+          "title": "Booking records and replies under four rules",
+          "path": "https://a-samadi.com/studies/ai-booking-confirmations/"
+        },
+        {
+          "title": "رزروها و پاسخ‌ها با چهار قاعده",
+          "path": "https://a-samadi.com/fa/studies/ai-booking-confirmations/"
+        },
+        {
+          "title": "سجلّ الحجوزات والردود وفق أربع قواعد",
+          "path": "https://a-samadi.com/ar/studies/ai-booking-confirmations/"
+        }
+      ],
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv",
+      "bytes": 72067,
+      "hash": "sha256:a5f597e30f60156f163b721f9591f7baedb1111ab378a250885108ce0b09a839",
+      "recordCount": 2240,
+      "rowMeaning": {
+        "en": "One event in a booking run",
+        "fa": "یک رویداد از اجرای رزرو",
+        "ar": "حدث واحد ضمن تجربة حجز"
+      },
+      "schema": {
+        "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+        "fields": [
+          {
+            "name": "order",
+            "type": "string"
+          },
+          {
+            "name": "rule",
+            "type": "string"
+          },
+          {
+            "name": "position",
+            "type": "string"
+          },
+          {
+            "name": "viewer",
+            "type": "string"
+          },
+          {
+            "name": "step",
+            "type": "string"
+          },
+          {
+            "name": "result",
+            "type": "string"
+          },
+          {
+            "name": "saved_after",
+            "type": "string"
+          }
+        ],
+        "missingValues": [],
+        "primaryKey": [
+          "order",
+          "rule",
+          "position"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "order",
+              "rule"
+            ],
+            "reference": {
+              "resource": "ai-booking-confirmations-outcomes",
+              "fields": [
+                "order",
+                "rule"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+      "name": "ai-property-id-search-case357",
+      "type": "table",
+      "title": "Rank interval for listing 357 in one search",
+      "path": "https://a-samadi.com/studies/ai-property-id-search/case357.csv",
+      "sources": [
+        {
+          "title": "Property IDs in multilingual AI search",
+          "path": "https://a-samadi.com/studies/ai-property-id-search/"
+        },
+        {
+          "title": "شمارهٔ ملک در جست‌وجوی چندزبانه با هوش مصنوعی",
+          "path": "https://a-samadi.com/fa/studies/ai-property-id-search/"
+        },
+        {
+          "title": "أرقام العقارات في البحث المتعدد اللغات بالذكاء الاصطناعي",
+          "path": "https://a-samadi.com/ar/studies/ai-property-id-search/"
+        }
+      ],
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv",
+      "bytes": 7251,
+      "hash": "sha256:0d0bbd2d29b8cbed91dd8940e6e38ede6cbc2a84048972bb80b59f477adf5ff7",
+      "recordCount": 54,
+      "rowMeaning": {
+        "en": "Rank interval for listing 357 in one search",
+        "fa": "بازهٔ رتبهٔ ملک ۳۵۷ در یک جست‌وجو",
+        "ar": "نطاق ترتيب العقار ٣٥٧ في بحث واحد"
+      },
+      "schema": {
+        "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+        "fields": [
+          {
+            "name": "language",
+            "type": "string"
+          },
+          {
+            "name": "subject",
+            "type": "string"
+          },
+          {
+            "name": "query",
+            "type": "string"
+          },
+          {
+            "name": "catalogue",
+            "type": "string"
+          },
+          {
+            "name": "source",
+            "type": "string"
+          },
+          {
+            "name": "best_rank",
+            "type": "string"
+          },
+          {
+            "name": "worst_rank",
+            "type": "string"
+          },
+          {
+            "name": "correct_score",
+            "type": "string"
+          },
+          {
+            "name": "top_id",
+            "type": "string"
+          },
+          {
+            "name": "top_score",
+            "type": "string"
+          },
+          {
+            "name": "top_ties",
+            "type": "string"
+          },
+          {
+            "name": "input_text",
+            "type": "string"
+          },
+          {
+            "name": "target_text",
+            "type": "string"
+          },
+          {
+            "name": "leader_text",
+            "type": "string"
+          }
+        ],
+        "missingValues": []
+      }
+    },
+    {
+      "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+      "name": "ai-property-id-search-from-ascii-10",
+      "type": "table",
+      "title": "Top ten changes for one comparison with ASCII digits",
+      "path": "https://a-samadi.com/studies/ai-property-id-search/from_ascii_10.csv",
+      "sources": [
+        {
+          "title": "Property IDs in multilingual AI search",
+          "path": "https://a-samadi.com/studies/ai-property-id-search/"
+        },
+        {
+          "title": "شمارهٔ ملک در جست‌وجوی چندزبانه با هوش مصنوعی",
+          "path": "https://a-samadi.com/fa/studies/ai-property-id-search/"
+        },
+        {
+          "title": "أرقام العقارات في البحث المتعدد اللغات بالذكاء الاصطناعي",
+          "path": "https://a-samadi.com/ar/studies/ai-property-id-search/"
+        }
+      ],
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv",
+      "bytes": 1840,
+      "hash": "sha256:8400c6497ca7a8790b7d1355e7cd93391131155c197d6d0f8d0251e4b41f7a8c",
+      "recordCount": 36,
+      "rowMeaning": {
+        "en": "Top ten changes for one comparison with ASCII digits",
+        "fa": "تغییر ده نتیجهٔ اول در مقایسه با ارقام لاتین",
+        "ar": "تغير أول عشر نتائج مقارنة بالأرقام اللاتينية"
+      },
+      "schema": {
+        "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+        "fields": [
+          {
+            "name": "language",
+            "type": "string"
+          },
+          {
+            "name": "subject",
+            "type": "string"
+          },
+          {
+            "name": "query",
+            "type": "string"
+          },
+          {
+            "name": "catalogue",
+            "type": "string"
+          },
+          {
+            "name": "in_to_in",
+            "type": "string"
+          },
+          {
+            "name": "in_to_out",
+            "type": "string"
+          },
+          {
+            "name": "in_to_tie",
+            "type": "string"
+          },
+          {
+            "name": "out_to_in",
+            "type": "string"
+          },
+          {
+            "name": "out_to_out",
+            "type": "string"
+          },
+          {
+            "name": "out_to_tie",
+            "type": "string"
+          },
+          {
+            "name": "tie_to_in",
+            "type": "string"
+          },
+          {
+            "name": "tie_to_out",
+            "type": "string"
+          },
+          {
+            "name": "tie_to_tie",
+            "type": "string"
+          }
+        ],
+        "missingValues": []
+      }
+    },
+    {
+      "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+      "name": "ai-property-id-search-depths",
+      "type": "table",
+      "title": "Search counts at one list length and setting",
+      "path": "https://a-samadi.com/studies/ai-property-id-search/depths.csv",
+      "sources": [
+        {
+          "title": "Property IDs in multilingual AI search",
+          "path": "https://a-samadi.com/studies/ai-property-id-search/"
+        },
+        {
+          "title": "شمارهٔ ملک در جست‌وجوی چندزبانه با هوش مصنوعی",
+          "path": "https://a-samadi.com/fa/studies/ai-property-id-search/"
+        },
+        {
+          "title": "أرقام العقارات في البحث المتعدد اللغات بالذكاء الاصطناعي",
+          "path": "https://a-samadi.com/ar/studies/ai-property-id-search/"
+        }
+      ],
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv",
+      "bytes": 14322,
+      "hash": "sha256:8a8512c783036136f759ca1953b2cb6f4b07c5b0071b14030eacdcdfa5a3bcf6",
+      "recordCount": 324,
+      "rowMeaning": {
+        "en": "Search counts at one list length and setting",
+        "fa": "شمارش نتایج در یک تنظیم و طول فهرست",
+        "ar": "أعداد النتائج عند إعداد وطول قائمة محددين"
+      },
+      "schema": {
+        "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+        "fields": [
+          {
+            "name": "language",
+            "type": "string"
+          },
+          {
+            "name": "subject",
+            "type": "string"
+          },
+          {
+            "name": "query",
+            "type": "string"
+          },
+          {
+            "name": "catalogue",
+            "type": "string"
+          },
+          {
+            "name": "depth",
+            "type": "string"
+          },
+          {
+            "name": "inside",
+            "type": "string"
+          },
+          {
+            "name": "outside",
+            "type": "string"
+          },
+          {
+            "name": "boundary",
+            "type": "string"
+          },
+          {
+            "name": "both_ascii_inside",
+            "type": "string"
+          },
+          {
+            "name": "exact_id_first",
+            "type": "string"
+          }
+        ],
+        "missingValues": []
+      }
+    },
+    {
+      "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+      "name": "ai-property-id-search-ranks",
+      "type": "table",
+      "title": "Rank interval for one source and search setting",
+      "path": "https://a-samadi.com/studies/ai-property-id-search/ranks.csv",
+      "sources": [
+        {
+          "title": "Property IDs in multilingual AI search",
+          "path": "https://a-samadi.com/studies/ai-property-id-search/"
+        },
+        {
+          "title": "شمارهٔ ملک در جست‌وجوی چندزبانه با هوش مصنوعی",
+          "path": "https://a-samadi.com/fa/studies/ai-property-id-search/"
+        },
+        {
+          "title": "أرقام العقارات في البحث المتعدد اللغات بالذكاء الاصطناعي",
+          "path": "https://a-samadi.com/ar/studies/ai-property-id-search/"
+        }
+      ],
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv",
+      "bytes": 2915027,
+      "hash": "sha256:9e4d384255c00059a2ab1b9759e8ac4239258a965397fa70c0349070bd30e5aa",
+      "recordCount": 48600,
+      "rowMeaning": {
+        "en": "Rank interval for one source and search setting",
+        "fa": "بازهٔ رتبه برای یک منبع و تنظیم جست‌وجو",
+        "ar": "نطاق ترتيب مصدر ضمن إعداد بحث واحد"
+      },
+      "schema": {
+        "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+        "fields": [
+          {
+            "name": "language",
+            "type": "string"
+          },
+          {
+            "name": "subject",
+            "type": "string"
+          },
+          {
+            "name": "query",
+            "type": "string"
+          },
+          {
+            "name": "catalogue",
+            "type": "string"
+          },
+          {
+            "name": "source",
+            "type": "string"
+          },
+          {
+            "name": "best_rank",
+            "type": "string"
+          },
+          {
+            "name": "worst_rank",
+            "type": "string"
+          },
+          {
+            "name": "correct_score",
+            "type": "string"
+          },
+          {
+            "name": "top_id",
+            "type": "string"
+          },
+          {
+            "name": "top_score",
+            "type": "string"
+          },
+          {
+            "name": "top_ties",
+            "type": "string"
+          }
+        ],
+        "missingValues": []
+      }
+    },
+    {
+      "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+      "name": "ai-property-id-search-paired-ids",
+      "type": "table",
+      "title": "Before and after ranks for one listing and variant",
+      "path": "https://a-samadi.com/studies/ai-property-id-search/paired_ids.csv",
+      "sources": [
+        {
+          "title": "Property IDs in multilingual AI search",
+          "path": "https://a-samadi.com/studies/ai-property-id-search/"
+        },
+        {
+          "title": "شمارهٔ ملک در جست‌وجوی چندزبانه با هوش مصنوعی",
+          "path": "https://a-samadi.com/fa/studies/ai-property-id-search/"
+        },
+        {
+          "title": "أرقام العقارات في البحث المتعدد اللغات بالذكاء الاصطناعي",
+          "path": "https://a-samadi.com/ar/studies/ai-property-id-search/"
+        }
+      ],
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv",
+      "bytes": 46454,
+      "hash": "sha256:5acc6042ca3bd23318b30b2ac77e16d6fbb27946562de3124fc50c483f573b21",
+      "recordCount": 1800,
+      "rowMeaning": {
+        "en": "Before and after ranks for one listing and variant",
+        "fa": "رتبهٔ قبل و بعد برای یک ملک و حالت",
+        "ar": "ترتيب عقار قبل التغيير وبعده في حالة واحدة"
+      },
+      "schema": {
+        "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+        "fields": [
+          {
+            "name": "language",
+            "type": "string"
+          },
+          {
+            "name": "variant",
+            "type": "string"
+          },
+          {
+            "name": "source",
+            "type": "string"
+          },
+          {
+            "name": "before_best",
+            "type": "string"
+          },
+          {
+            "name": "before_worst",
+            "type": "string"
+          },
+          {
+            "name": "after_best",
+            "type": "string"
+          },
+          {
+            "name": "after_worst",
+            "type": "string"
+          }
+        ],
+        "missingValues": []
+      }
+    },
+    {
+      "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+      "name": "ai-vendor-scorecard-two-checks",
+      "type": "table",
+      "title": "Two selected checks in one fictional scenario",
+      "path": "https://a-samadi.com/studies/ai-vendor-scorecard/two-checks.csv",
+      "sources": [
+        {
+          "title": "AI vendor scorecard for tied results",
+          "path": "https://a-samadi.com/studies/ai-vendor-scorecard/"
+        },
+        {
+          "title": "مقایسه دو فروشنده هوش مصنوعی با امتیاز برابر",
+          "path": "https://a-samadi.com/fa/studies/ai-vendor-scorecard/"
+        },
+        {
+          "title": "مقارنة مورّدي الذكاء الاصطناعي عند التعادل",
+          "path": "https://a-samadi.com/ar/studies/ai-vendor-scorecard/"
+        }
+      ],
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv",
+      "bytes": 54764,
+      "hash": "sha256:1ef264551aee783efa5d0270348737562bbf8b244b38146af0b5ccbbe0bbe487",
+      "recordCount": 672,
+      "rowMeaning": {
+        "en": "Two selected checks in one fictional scenario",
+        "fa": "دو بررسی منتخب در یک سناریوی فرضی",
+        "ar": "فحصان مختاران في حالة افتراضية"
+      },
+      "schema": {
+        "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+        "fields": [
+          {
+            "name": "errors_A",
+            "type": "string"
+          },
+          {
+            "name": "errors_B",
+            "type": "string"
+          },
+          {
+            "name": "approvals",
+            "type": "string"
+          },
+          {
+            "name": "rejections",
+            "type": "string"
+          },
+          {
+            "name": "wrong_id",
+            "type": "string"
+          },
+          {
+            "name": "wrong_decision",
+            "type": "string"
+          },
+          {
+            "name": "first",
+            "type": "string"
+          },
+          {
+            "name": "second",
+            "type": "string"
+          },
+          {
+            "name": "approvals_picked",
+            "type": "string"
+          },
+          {
+            "name": "includes_error",
+            "type": "string"
+          }
+        ],
+        "missingValues": []
+      }
+    },
+    {
+      "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+      "name": "ai-vendor-scorecard-case-coverage",
+      "type": "table",
+      "title": "Pair of omitted bakery orders",
+      "path": "https://a-samadi.com/studies/ai-vendor-scorecard/case-coverage.csv",
+      "sources": [
+        {
+          "title": "AI vendor scorecard for tied results",
+          "path": "https://a-samadi.com/studies/ai-vendor-scorecard/"
+        },
+        {
+          "title": "مقایسه دو فروشنده هوش مصنوعی با امتیاز برابر",
+          "path": "https://a-samadi.com/fa/studies/ai-vendor-scorecard/"
+        },
+        {
+          "title": "مقارنة مورّدي الذكاء الاصطناعي عند التعادل",
+          "path": "https://a-samadi.com/ar/studies/ai-vendor-scorecard/"
+        }
+      ],
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv",
+      "bytes": 1112,
+      "hash": "sha256:5798ef84feb958a866af6a3482031891776b7dd3e4272d3a8b48b91bf5d44457",
+      "recordCount": 36,
+      "rowMeaning": {
+        "en": "Pair of omitted bakery orders",
+        "fa": "یک جفت سفارش حذف‌شدهٔ نانوایی",
+        "ar": "زوج من طلبات المخبز الغائبة"
+      },
+      "schema": {
+        "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+        "fields": [
+          {
+            "name": "missing_a",
+            "type": "string"
+          },
+          {
+            "name": "missing_b",
+            "type": "string"
+          },
+          {
+            "name": "planned",
+            "type": "string"
+          },
+          {
+            "name": "graded_a",
+            "type": "string"
+          },
+          {
+            "name": "graded_b",
+            "type": "string"
+          },
+          {
+            "name": "graded_both",
+            "type": "string"
+          },
+          {
+            "name": "open_ids",
+            "type": "string"
+          },
+          {
+            "name": "must_open_ids",
+            "type": "string"
+          },
+          {
+            "name": "graded_neither",
+            "type": "string"
+          }
+        ],
+        "missingValues": [],
+        "primaryKey": [
+          "missing_a",
+          "missing_b"
+        ]
+      }
+    },
+    {
+      "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+      "name": "ai-vendor-scorecard-pilot-outcomes",
+      "type": "table",
+      "title": "Omitted orders with both final grades",
+      "path": "https://a-samadi.com/studies/ai-vendor-scorecard/pilot-outcomes.csv",
+      "sources": [
+        {
+          "title": "AI vendor scorecard for tied results",
+          "path": "https://a-samadi.com/studies/ai-vendor-scorecard/"
+        },
+        {
+          "title": "مقایسه دو فروشنده هوش مصنوعی با امتیاز برابر",
+          "path": "https://a-samadi.com/fa/studies/ai-vendor-scorecard/"
+        },
+        {
+          "title": "مقارنة مورّدي الذكاء الاصطناعي عند التعادل",
+          "path": "https://a-samadi.com/ar/studies/ai-vendor-scorecard/"
+        }
+      ],
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv",
+      "bytes": 7080,
+      "hash": "sha256:ad4d3abf187523d8191e2912d5e198ce864d71acfeafc004e07bc09ac368dbd8",
+      "recordCount": 144,
+      "rowMeaning": {
+        "en": "Omitted orders with both final grades",
+        "fa": "سفارش‌های حذف‌شده با دو نتیجهٔ نهایی",
+        "ar": "طلبان غائبان ونتيجتاهما النهائيتان"
+      },
+      "schema": {
+        "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+        "fields": [
+          {
+            "name": "missing_a",
+            "type": "string"
+          },
+          {
+            "name": "missing_b",
+            "type": "string"
+          },
+          {
+            "name": "rule_a",
+            "type": "string"
+          },
+          {
+            "name": "rule_b",
+            "type": "string"
+          },
+          {
+            "name": "grade_a",
+            "type": "string"
+          },
+          {
+            "name": "grade_b",
+            "type": "string"
+          },
+          {
+            "name": "passes_a",
+            "type": "string"
+          },
+          {
+            "name": "passes_b",
+            "type": "string"
+          },
+          {
+            "name": "eligible_a",
+            "type": "string"
+          },
+          {
+            "name": "eligible_b",
+            "type": "string"
+          },
+          {
+            "name": "outcome",
+            "type": "string"
+          },
+          {
+            "name": "settled_by_a_alone",
+            "type": "string"
+          },
+          {
+            "name": "settled_by_b_alone",
+            "type": "string"
+          }
+        ],
+        "missingValues": [],
+        "primaryKey": [
+          "missing_a",
+          "missing_b",
+          "grade_a",
+          "grade_b"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "missing_a",
+              "missing_b"
+            ],
+            "reference": {
+              "resource": "ai-vendor-scorecard-case-coverage",
+              "fields": [
+                "missing_a",
+                "missing_b"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+      "name": "ai-multilingual-search-evaluation-same-total",
+      "type": "table",
+      "title": "One allocation of tied results",
+      "path": "https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv",
+      "sources": [
+        {
+          "title": "Multilingual search evaluation",
+          "path": "https://a-samadi.com/studies/ai-multilingual-search-evaluation/"
+        },
+        {
+          "title": "ارزیابی جست‌وجوی چندزبانه",
+          "path": "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/"
+        },
+        {
+          "title": "تقييم البحث متعدد اللغات",
+          "path": "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/"
+        }
+      ],
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv",
+      "bytes": 2692,
+      "hash": "sha256:75e8c4cd85f16984436e6fd9e075c1582b54eeb67e598b3163dc574c9b8e314b",
+      "recordCount": 64,
+      "rowMeaning": {
+        "en": "One allocation of tied results",
+        "fa": "یک حالت توزیع نتایج مساوی",
+        "ar": "توزيع واحد للنتائج المتعادلة"
+      },
+      "schema": {
+        "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+        "fields": [
+          {
+            "name": "case",
+            "type": "string"
+          },
+          {
+            "name": "q043_ar-1B",
+            "type": "string"
+          },
+          {
+            "name": "q095_fa-1B",
+            "type": "string"
+          },
+          {
+            "name": "q106_ar-1B",
+            "type": "string"
+          },
+          {
+            "name": "q108_fa-1B",
+            "type": "string"
+          },
+          {
+            "name": "q131_fa-1B",
+            "type": "string"
+          },
+          {
+            "name": "q143_ar-1B",
+            "type": "string"
+          },
+          {
+            "name": "before",
+            "type": "string"
+          },
+          {
+            "name": "after",
+            "type": "string"
+          },
+          {
+            "name": "gains",
+            "type": "string"
+          },
+          {
+            "name": "losses",
+            "type": "string"
+          },
+          {
+            "name": "change",
+            "type": "string"
+          },
+          {
+            "name": "lost_id",
+            "type": "string"
+          },
+          {
+            "name": "other_unknown_pairs",
+            "type": "string"
+          }
+        ],
+        "missingValues": []
+      }
+    },
+    {
+      "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+      "name": "ai-multilingual-search-evaluation-review-order",
+      "type": "table",
+      "title": "Loss weight and position of question 095",
+      "path": "https://a-samadi.com/studies/ai-multilingual-search-evaluation/review-order.csv",
+      "sources": [
+        {
+          "title": "Multilingual search evaluation",
+          "path": "https://a-samadi.com/studies/ai-multilingual-search-evaluation/"
+        },
+        {
+          "title": "ارزیابی جست‌وجوی چندزبانه",
+          "path": "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/"
+        },
+        {
+          "title": "تقييم البحث متعدد اللغات",
+          "path": "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/"
+        }
+      ],
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv",
+      "bytes": 3027,
+      "hash": "sha256:7428a092ca5e23de5039b5f7723f8d2550a6380ce9b9b088d700917289f868cc",
+      "recordCount": 60,
+      "rowMeaning": {
+        "en": "Loss weight and position of question 095",
+        "fa": "وزن زیان و جایگاه پرسش ۰۹۵",
+        "ar": "وزن الخسارة وموضع السؤال ٠٩٥"
+      },
+      "schema": {
+        "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+        "fields": [
+          {
+            "name": "loss_weight",
+            "type": "string"
+          },
+          {
+            "name": "q095_position",
+            "type": "string"
+          },
+          {
+            "name": "orders",
+            "type": "string"
+          },
+          {
+            "name": "keys",
+            "type": "string"
+          },
+          {
+            "name": "switch",
+            "type": "string"
+          },
+          {
+            "name": "keep",
+            "type": "string"
+          },
+          {
+            "name": "checks_total",
+            "type": "string"
+          },
+          {
+            "name": "max_checks",
+            "type": "string"
+          },
+          {
+            "name": "by_one",
+            "type": "string"
+          },
+          {
+            "name": "by_two",
+            "type": "string"
+          },
+          {
+            "name": "original_checks",
+            "type": "string"
+          },
+          {
+            "name": "best_adaptive_total",
+            "type": "string"
+          },
+          {
+            "name": "at_0",
+            "type": "string"
+          },
+          {
+            "name": "at_1",
+            "type": "string"
+          },
+          {
+            "name": "at_2",
+            "type": "string"
+          },
+          {
+            "name": "at_3",
+            "type": "string"
+          },
+          {
+            "name": "at_4",
+            "type": "string"
+          },
+          {
+            "name": "at_5",
+            "type": "string"
+          },
+          {
+            "name": "at_6",
+            "type": "string"
+          }
+        ],
+        "missingValues": []
+      }
+    },
+    {
+      "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+      "name": "ai-multilingual-search-evaluation-export-depth",
+      "type": "table",
+      "title": "Counts at one export length",
+      "path": "https://a-samadi.com/studies/ai-multilingual-search-evaluation/export-depth.csv",
+      "sources": [
+        {
+          "title": "Multilingual search evaluation",
+          "path": "https://a-samadi.com/studies/ai-multilingual-search-evaluation/"
+        },
+        {
+          "title": "ارزیابی جست‌وجوی چندزبانه",
+          "path": "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/"
+        },
+        {
+          "title": "تقييم البحث متعدد اللغات",
+          "path": "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/"
+        }
+      ],
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv",
+      "bytes": 150,
+      "hash": "sha256:b23ee442058424b7863987af4320bb7a1ab79cdcf696ede51d543e99c0574ae9",
+      "recordCount": 5,
+      "rowMeaning": {
+        "en": "Counts at one export length",
+        "fa": "شمارش در یک اندازهٔ خروجی",
+        "ar": "أعداد عند طول تصدير واحد"
+      },
+      "schema": {
+        "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+        "fields": [
+          {
+            "name": "export_rows",
+            "type": "string"
+          },
+          {
+            "name": "first_lower_here",
+            "type": "string"
+          },
+          {
+            "name": "still_open",
+            "type": "string"
+          },
+          {
+            "name": "first_lower_here_with_target_in_cutoff_tie",
+            "type": "string"
+          }
+        ],
+        "missingValues": []
+      }
+    },
+    {
+      "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+      "name": "ai-multilingual-search-evaluation-repair-checks",
+      "type": "table",
+      "title": "One candidate edit tested",
+      "path": "https://a-samadi.com/studies/ai-multilingual-search-evaluation/repair-checks.csv",
+      "sources": [
+        {
+          "title": "Multilingual search evaluation",
+          "path": "https://a-samadi.com/studies/ai-multilingual-search-evaluation/"
+        },
+        {
+          "title": "ارزیابی جست‌وجوی چندزبانه",
+          "path": "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/"
+        },
+        {
+          "title": "تقييم البحث متعدد اللغات",
+          "path": "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/"
+        }
+      ],
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv",
+      "bytes": 4694,
+      "hash": "sha256:5059f2b541b698e0ce05cf1e37669b31d04bc9f28b7572352572867ecf357f3f",
+      "recordCount": 133,
+      "rowMeaning": {
+        "en": "One candidate edit tested",
+        "fa": "یک ویرایش پیشنهادی آزمایش‌شده",
+        "ar": "تعديل مقترح جرى اختباره"
+      },
+      "schema": {
+        "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+        "fields": [
+          {
+            "name": "source_line",
+            "type": "string"
+          },
+          {
+            "name": "first",
+            "type": "string"
+          },
+          {
+            "name": "second",
+            "type": "string"
+          },
+          {
+            "name": "original",
+            "type": "string"
+          },
+          {
+            "name": "edit",
+            "type": "string"
+          },
+          {
+            "name": "candidate",
+            "type": "string"
+          },
+          {
+            "name": "prior_union",
+            "type": "string"
+          },
+          {
+            "name": "open_original_losses",
+            "type": "string"
+          },
+          {
+            "name": "lost_gains",
+            "type": "string"
+          },
+          {
+            "name": "lost_shared",
+            "type": "string"
+          },
+          {
+            "name": "missed_in_all_three",
+            "type": "string"
+          },
+          {
+            "name": "last_kept",
+            "type": "string"
+          },
+          {
+            "name": "both_kept",
+            "type": "string"
+          }
+        ],
+        "missingValues": []
+      }
+    },
+    {
+      "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+      "name": "ai-repeat-purchase-summary",
+      "type": "table",
+      "title": "Model results for one customer list size",
+      "path": "https://a-samadi.com/studies/ai-repeat-purchase/summary.csv",
+      "sources": [
+        {
+          "title": "RFM and repeat purchase prediction",
+          "path": "https://a-samadi.com/studies/ai-repeat-purchase/"
+        },
+        {
+          "title": "پیش‌بینی خرید مجدد با RFM",
+          "path": "https://a-samadi.com/fa/studies/ai-repeat-purchase/"
+        },
+        {
+          "title": "توقّع تكرار الشراء باستخدام RFM",
+          "path": "https://a-samadi.com/ar/studies/ai-repeat-purchase/"
+        }
+      ],
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv",
+      "bytes": 293,
+      "hash": "sha256:873a9655520686bc35c2e2bfcad14bfac3c7cafe7c1c4062053b06f6db712510",
+      "recordCount": 3,
+      "rowMeaning": {
+        "en": "Model results for one customer list size",
+        "fa": "نتایج مدل‌ها برای یک اندازهٔ فهرست مشتریان",
+        "ar": "نتائج النماذج عند حجم محدد لقائمة العملاء"
+      },
+      "schema": {
+        "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+        "fields": [
+          {
+            "name": "slots_per_period",
+            "type": "string"
+          },
+          {
+            "name": "slots_total",
+            "type": "string"
+          },
+          {
+            "name": "recent",
+            "type": "string"
+          },
+          {
+            "name": "frequent",
+            "type": "string"
+          },
+          {
+            "name": "RF",
+            "type": "string"
+          },
+          {
+            "name": "RFM",
+            "type": "string"
+          },
+          {
+            "name": "RFM_minus_RF",
+            "type": "string"
+          },
+          {
+            "name": "shifted_weight",
+            "type": "string"
+          }
+        ],
+        "missingValues": []
+      }
+    },
+    {
+      "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+      "name": "ai-time-savings-schedules",
+      "type": "table",
+      "title": "Schedule and billing method",
+      "path": "https://a-samadi.com/studies/ai-time-savings/schedules.csv",
+      "sources": [
+        {
+          "title": "Will AI time savings cut your bill?",
+          "path": "https://a-samadi.com/studies/ai-time-savings/"
+        },
+        {
+          "title": "آیا هوش مصنوعی هزینه را کم می‌کند؟",
+          "path": "https://a-samadi.com/fa/studies/ai-time-savings/"
+        },
+        {
+          "title": "هل يقلل الذكاء الاصطناعي فاتورتك؟",
+          "path": "https://a-samadi.com/ar/studies/ai-time-savings/"
+        }
+      ],
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv",
+      "bytes": 1857,
+      "hash": "sha256:a9654a4afdef19f207d342069eafa765507957f2d435879209ce6f5eea79c19b",
+      "recordCount": 20,
+      "rowMeaning": {
+        "en": "Schedule and billing method",
+        "fa": "برنامهٔ زمانی و روش محاسبهٔ دستمزد",
+        "ar": "جدول العمل وطريقة احتساب الأجر"
+      },
+      "schema": {
+        "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+        "fields": [
+          {
+            "name": "first_day",
+            "type": "string"
+          },
+          {
+            "name": "other_days_at_86",
+            "type": "string"
+          },
+          {
+            "name": "other_days_at_87",
+            "type": "string"
+          },
+          {
+            "name": "mode",
+            "type": "string"
+          },
+          {
+            "name": "days",
+            "type": "string"
+          },
+          {
+            "name": "minutes_before",
+            "type": "string"
+          },
+          {
+            "name": "minutes_after",
+            "type": "string"
+          },
+          {
+            "name": "blocks_before",
+            "type": "string"
+          },
+          {
+            "name": "blocks_after",
+            "type": "string"
+          },
+          {
+            "name": "blocks_removed",
+            "type": "string"
+          },
+          {
+            "name": "bill_before_cents",
+            "type": "string"
+          },
+          {
+            "name": "bill_after_cents",
+            "type": "string"
+          },
+          {
+            "name": "monthly_cents",
+            "type": "string"
+          },
+          {
+            "name": "net_cents",
+            "type": "string"
+          },
+          {
+            "name": "setup_cents",
+            "type": "string"
+          },
+          {
+            "name": "first_month_cents",
+            "type": "string"
+          },
+          {
+            "name": "recovery_months",
+            "type": "string"
+          },
+          {
+            "name": "pooled_net_cents",
+            "type": "string"
+          },
+          {
+            "name": "pooled_months",
+            "type": "string"
+          }
+        ],
+        "missingValues": []
+      }
+    },
+    {
+      "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+      "name": "ai-retry-cost-handoffs",
+      "type": "table",
+      "title": "Mix of expensive and inexpensive fixes",
+      "path": "https://a-samadi.com/studies/ai-retry-cost/handoffs.csv",
+      "sources": [
+        {
+          "title": "AI retry cost vs human handoff",
+          "path": "https://a-samadi.com/studies/ai-retry-cost/"
+        },
+        {
+          "title": "هزینهٔ تلاش دوباره یا واگذاری به کارشناس",
+          "path": "https://a-samadi.com/fa/studies/ai-retry-cost/"
+        },
+        {
+          "title": "تكلفة إعادة المحاولة أم الإحالة إلى موظف",
+          "path": "https://a-samadi.com/ar/studies/ai-retry-cost/"
+        }
+      ],
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv",
+      "bytes": 323,
+      "hash": "sha256:06bcc92ca84b0ae11858496e271dc9e842709734af1c0263143c5624bb1b1c87",
+      "recordCount": 11,
+      "rowMeaning": {
+        "en": "Mix of expensive and inexpensive fixes",
+        "fa": "ترکیبی از اصلاحات گران و ارزان",
+        "ar": "مزيج من الإصلاحات المرتفعة والمنخفضة التكلفة"
+      },
+      "schema": {
+        "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+        "fields": [
+          {
+            "name": "high_fixes",
+            "type": "string"
+          },
+          {
+            "name": "low_fixes",
+            "type": "string"
+          },
+          {
+            "name": "direct_usd",
+            "type": "string"
+          },
+          {
+            "name": "retry_fees_usd",
+            "type": "string"
+          },
+          {
+            "name": "avoided_usd",
+            "type": "string"
+          },
+          {
+            "name": "new_bill_usd",
+            "type": "string"
+          },
+          {
+            "name": "saved_usd",
+            "type": "string"
+          }
+        ],
+        "missingValues": []
+      }
+    },
+    {
+      "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+      "name": "ai-document-accuracy-pass-rates",
+      "type": "table",
+      "title": "Pass counts at one configuration and threshold",
+      "path": "https://a-samadi.com/studies/ai-document-accuracy/pass-rates.csv",
+      "sources": [
+        {
+          "title": "Document AI accuracy vs pass rate",
+          "path": "https://a-samadi.com/studies/ai-document-accuracy/"
+        },
+        {
+          "title": "دقت استخراج اسناد و نرخ قبولی",
+          "path": "https://a-samadi.com/fa/studies/ai-document-accuracy/"
+        },
+        {
+          "title": "دقة استخراج البيانات ونسبة نجاح المستندات",
+          "path": "https://a-samadi.com/ar/studies/ai-document-accuracy/"
+        }
+      ],
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv",
+      "bytes": 2431,
+      "hash": "sha256:73ce96a3859373c614a26324852154c7f9efffadadf768276536ab37e8ba4f20",
+      "recordCount": 40,
+      "rowMeaning": {
+        "en": "Pass counts at one configuration and threshold",
+        "fa": "تعداد قبولی برای یک تنظیم و آستانه",
+        "ar": "عدد النجاحات لإعداد وعتبة محددين"
+      },
+      "schema": {
+        "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+        "fields": [
+          {
+            "name": "configuration",
+            "type": "string"
+          },
+          {
+            "name": "documents",
+            "type": "string"
+          },
+          {
+            "name": "mean_pct",
+            "type": "string"
+          },
+          {
+            "name": "minimum_pct",
+            "type": "string"
+          },
+          {
+            "name": "required_share_pct",
+            "type": "string"
+          },
+          {
+            "name": "required",
+            "type": "string"
+          },
+          {
+            "name": "passed",
+            "type": "string"
+          },
+          {
+            "name": "below",
+            "type": "string"
+          },
+          {
+            "name": "pass_rate_pct",
+            "type": "string"
+          },
+          {
+            "name": "shortfall",
+            "type": "string"
+          },
+          {
+            "name": "qualifies",
+            "type": "string"
+          },
+          {
+            "name": "passed_if_rounded",
+            "type": "string"
+          }
+        ],
+        "missingValues": []
+      }
+    },
+    {
+      "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+      "name": "ai-document-accuracy-same-average",
+      "type": "table",
+      "title": "Two fictional scores for one document",
+      "path": "https://a-samadi.com/studies/ai-document-accuracy/same-average.csv",
+      "sources": [
+        {
+          "title": "Document AI accuracy vs pass rate",
+          "path": "https://a-samadi.com/studies/ai-document-accuracy/"
+        },
+        {
+          "title": "دقت استخراج اسناد و نرخ قبولی",
+          "path": "https://a-samadi.com/fa/studies/ai-document-accuracy/"
+        },
+        {
+          "title": "دقة استخراج البيانات ونسبة نجاح المستندات",
+          "path": "https://a-samadi.com/ar/studies/ai-document-accuracy/"
+        }
+      ],
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv",
+      "bytes": 1235,
+      "hash": "sha256:c8bb81c882bafad43040980787bc237db1a969c5b7e1e4508d6f6de5b4f00b9e",
+      "recordCount": 72,
+      "rowMeaning": {
+        "en": "Two fictional scores for one document",
+        "fa": "دو امتیاز فرضی برای یک سند",
+        "ar": "درجتان افتراضيتان لمستند واحد"
+      },
+      "schema": {
+        "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+        "fields": [
+          {
+            "name": "doc_id",
+            "type": "string"
+          },
+          {
+            "name": "A",
+            "type": "string"
+          },
+          {
+            "name": "B",
+            "type": "string"
+          }
+        ],
+        "missingValues": []
+      }
+    },
+    {
+      "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+      "name": "ai-document-accuracy-schema-results",
+      "type": "table",
+      "title": "Document and system under one schema dialect",
+      "path": "https://a-samadi.com/studies/ai-document-accuracy/schema-results.csv",
+      "sources": [
+        {
+          "title": "Document AI accuracy vs pass rate",
+          "path": "https://a-samadi.com/studies/ai-document-accuracy/"
+        },
+        {
+          "title": "دقت استخراج اسناد و نرخ قبولی",
+          "path": "https://a-samadi.com/fa/studies/ai-document-accuracy/"
+        },
+        {
+          "title": "دقة استخراج البيانات ونسبة نجاح المستندات",
+          "path": "https://a-samadi.com/ar/studies/ai-document-accuracy/"
+        }
+      ],
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv",
+      "bytes": 20252,
+      "hash": "sha256:c623f37328285d02a3e58e860271033a33cb02fa0cb850b1d131b2272adc30f9",
+      "recordCount": 216,
+      "rowMeaning": {
+        "en": "Document and system under one schema dialect",
+        "fa": "سند و سامانه در یک نسخه از طرح‌واره",
+        "ar": "مستند ونظام وفق صيغة مخطط واحدة"
+      },
+      "schema": {
+        "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+        "fields": [
+          {
+            "name": "doc_id",
+            "type": "string"
+          },
+          {
+            "name": "system",
+            "type": "string"
+          },
+          {
+            "name": "dialect",
+            "type": "string"
+          },
+          {
+            "name": "declared",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string"
+          },
+          {
+            "name": "validation",
+            "type": "string"
+          },
+          {
+            "name": "issues",
+            "type": "string"
+          },
+          {
+            "name": "score",
+            "type": "string"
+          },
+          {
+            "name": "backup_score",
+            "type": "string"
+          }
+        ],
+        "missingValues": []
+      }
+    },
+    {
+      "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+      "name": "ai-document-accuracy-field-agreement",
+      "type": "table",
+      "title": "Field comparisons by document, pair and rule",
+      "path": "https://a-samadi.com/studies/ai-document-accuracy/field-agreement.csv",
+      "sources": [
+        {
+          "title": "Document AI accuracy vs pass rate",
+          "path": "https://a-samadi.com/studies/ai-document-accuracy/"
+        },
+        {
+          "title": "دقت استخراج اسناد و نرخ قبولی",
+          "path": "https://a-samadi.com/fa/studies/ai-document-accuracy/"
+        },
+        {
+          "title": "دقة استخراج البيانات ونسبة نجاح المستندات",
+          "path": "https://a-samadi.com/ar/studies/ai-document-accuracy/"
+        }
+      ],
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv",
+      "bytes": 26427,
+      "hash": "sha256:43e7d7a894ddc25d12217a5cb78f4fa548ba809e5266669e915c5deacd84d5f5",
+      "recordCount": 432,
+      "rowMeaning": {
+        "en": "Field comparisons by document, pair and rule",
+        "fa": "مقایسهٔ فیلدها برای سند، جفت و قاعده",
+        "ar": "مقارنة الحقول حسب المستند والزوج والقاعدة"
+      },
+      "schema": {
+        "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+        "fields": [
+          {
+            "name": "doc_id",
+            "type": "string"
+          },
+          {
+            "name": "failed",
+            "type": "string"
+          },
+          {
+            "name": "rule",
+            "type": "string"
+          },
+          {
+            "name": "first",
+            "type": "string"
+          },
+          {
+            "name": "second",
+            "type": "string"
+          },
+          {
+            "name": "third",
+            "type": "string"
+          },
+          {
+            "name": "fields",
+            "type": "string"
+          },
+          {
+            "name": "pair_review",
+            "type": "string"
+          },
+          {
+            "name": "pair_match",
+            "type": "string"
+          },
+          {
+            "name": "pair_difference",
+            "type": "string"
+          },
+          {
+            "name": "third_changed_match",
+            "type": "string"
+          },
+          {
+            "name": "third_changed_difference",
+            "type": "string"
+          },
+          {
+            "name": "third_missing_match",
+            "type": "string"
+          },
+          {
+            "name": "third_missing_difference",
+            "type": "string"
+          },
+          {
+            "name": "three_match",
+            "type": "string"
+          },
+          {
+            "name": "three_difference",
+            "type": "string"
+          }
+        ],
+        "missingValues": []
+      }
+    },
+    {
+      "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+      "name": "ai-cost-per-resolution-tickets",
+      "type": "table",
+      "title": "One support issue under one plan",
+      "path": "https://a-samadi.com/studies/ai-cost-per-resolution/tickets.csv",
+      "sources": [
+        {
+          "title": "AI support cost per resolved ticket",
+          "path": "https://a-samadi.com/studies/ai-cost-per-resolution/"
+        },
+        {
+          "title": "هزینه هر تیکت حل‌شده با هوش مصنوعی",
+          "path": "https://a-samadi.com/fa/studies/ai-cost-per-resolution/"
+        },
+        {
+          "title": "تكلفة حل تذكرة دعم بالذكاء الاصطناعي",
+          "path": "https://a-samadi.com/ar/studies/ai-cost-per-resolution/"
+        }
+      ],
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv",
+      "bytes": 360,
+      "hash": "sha256:35d53d3ed4f5f7164499021040fc19301c42d66bb6d1c05816a05146a89b6460",
+      "recordCount": 24,
+      "rowMeaning": {
+        "en": "One support issue under one plan",
+        "fa": "یک مسئلهٔ پشتیبانی در یک طرح",
+        "ar": "مشكلة دعم واحدة في خطة محددة"
+      },
+      "schema": {
+        "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+        "fields": [
+          {
+            "name": "issue_id",
+            "type": "string"
+          },
+          {
+            "name": "plan",
+            "type": "string"
+          },
+          {
+            "name": "fixed_hour",
+            "type": "string"
+          },
+          {
+            "name": "first_repeat_hour",
+            "type": "string"
+          },
+          {
+            "name": "repeat_type",
+            "type": "string"
+          }
+        ],
+        "missingValues": []
+      }
+    },
+    {
+      "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+      "name": "ai-cost-per-resolution-seven-quotes",
+      "type": "table",
+      "title": "One assignment of prices to issues",
+      "path": "https://a-samadi.com/studies/ai-cost-per-resolution/seven-quotes.csv",
+      "sources": [
+        {
+          "title": "AI support cost per resolved ticket",
+          "path": "https://a-samadi.com/studies/ai-cost-per-resolution/"
+        },
+        {
+          "title": "هزینه هر تیکت حل‌شده با هوش مصنوعی",
+          "path": "https://a-samadi.com/fa/studies/ai-cost-per-resolution/"
+        },
+        {
+          "title": "تكلفة حل تذكرة دعم بالذكاء الاصطناعي",
+          "path": "https://a-samadi.com/ar/studies/ai-cost-per-resolution/"
+        }
+      ],
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv",
+      "bytes": 702,
+      "hash": "sha256:7b6f9d0d9ea12763b2cb89dbff70027bbf24758038991a1624e9f3aede4365a6",
+      "recordCount": 7,
+      "rowMeaning": {
+        "en": "One assignment of prices to issues",
+        "fa": "یک حالت تخصیص قیمت به مسائل",
+        "ar": "توزيع واحد للأسعار على المشكلات"
+      },
+      "schema": {
+        "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+        "fields": [
+          {
+            "name": "high_quote_id",
+            "type": "string"
+          },
+          {
+            "name": "T04_cents",
+            "type": "string"
+          },
+          {
+            "name": "T06_cents",
+            "type": "string"
+          },
+          {
+            "name": "T07_cents",
+            "type": "string"
+          },
+          {
+            "name": "T08_cents",
+            "type": "string"
+          },
+          {
+            "name": "T10_cents",
+            "type": "string"
+          },
+          {
+            "name": "T11_cents",
+            "type": "string"
+          },
+          {
+            "name": "T12_cents",
+            "type": "string"
+          },
+          {
+            "name": "only_A_cents",
+            "type": "string"
+          },
+          {
+            "name": "only_B_cents",
+            "type": "string"
+          },
+          {
+            "name": "shared_cents",
+            "type": "string"
+          },
+          {
+            "name": "A_total_cents",
+            "type": "string"
+          },
+          {
+            "name": "B_total_cents",
+            "type": "string"
+          },
+          {
+            "name": "B_minus_A_cents",
+            "type": "string"
+          },
+          {
+            "name": "min_B_minus_A_cents",
+            "type": "string"
+          },
+          {
+            "name": "max_B_minus_A_cents",
+            "type": "string"
+          }
+        ],
+        "missingValues": []
+      }
+    },
+    {
+      "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+      "name": "ai-real-estate-eu-figures",
+      "type": "table",
+      "title": "Real estate comparison, one survey value",
+      "path": "https://a-samadi.com/studies/ai-real-estate-eu/figures.csv",
+      "sources": [
+        {
+          "title": "AI in EU real estate marketing in 2026",
+          "path": "https://a-samadi.com/studies/ai-real-estate-eu/"
+        },
+        {
+          "title": "هوش مصنوعی در بازاریابی املاک اروپا",
+          "path": "https://a-samadi.com/fa/studies/ai-real-estate-eu/"
+        },
+        {
+          "title": "الذكاء الاصطناعي وتسويق العقارات في أوروبا",
+          "path": "https://a-samadi.com/ar/studies/ai-real-estate-eu/"
+        }
+      ],
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv",
+      "bytes": 919,
+      "hash": "sha256:796e683a62949ed86d7d3d658316bf6477d3c2bef8b084c2035ad07e65901b10",
+      "recordCount": 6,
+      "rowMeaning": {
+        "en": "Real estate comparison, one survey value",
+        "fa": "یک مقدار پیمایش در مقایسهٔ بخش املاک",
+        "ar": "قيمة مسح واحدة في مقارنة العقارات"
+      },
+      "schema": {
+        "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+        "fields": [
+          {
+            "name": "year",
+            "type": "string"
+          },
+          {
+            "name": "geo",
+            "type": "string"
+          },
+          {
+            "name": "sizeclas",
+            "type": "string"
+          },
+          {
+            "name": "nace_r2_1",
+            "type": "string"
+          },
+          {
+            "name": "table",
+            "type": "string"
+          },
+          {
+            "name": "indicator",
+            "type": "string"
+          },
+          {
+            "name": "unit",
+            "type": "string"
+          },
+          {
+            "name": "percent",
+            "type": "string"
+          },
+          {
+            "name": "source",
+            "type": "string"
+          }
+        ],
+        "missingValues": []
+      }
+    },
+    {
+      "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+      "name": "ai-construction-eu-figures",
+      "type": "table",
+      "title": "Construction comparison, one survey value",
+      "path": "https://a-samadi.com/studies/ai-construction-eu/figures.csv",
+      "sources": [
+        {
+          "title": "AI in EU construction offices in 2026",
+          "path": "https://a-samadi.com/studies/ai-construction-eu/"
+        },
+        {
+          "title": "هوش مصنوعی در ادارهٔ پروژه‌های ساختمانی",
+          "path": "https://a-samadi.com/fa/studies/ai-construction-eu/"
+        },
+        {
+          "title": "الذكاء الاصطناعي وإدارة أعمال البناء",
+          "path": "https://a-samadi.com/ar/studies/ai-construction-eu/"
+        }
+      ],
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv",
+      "bytes": 914,
+      "hash": "sha256:ee3e4b65dac718f7f0bcf327a5728013ddd9d5044e32197fc22df69c2b5bb486",
+      "recordCount": 6,
+      "rowMeaning": {
+        "en": "Construction comparison, one survey value",
+        "fa": "یک مقدار پیمایش در مقایسهٔ بخش ساخت‌وساز",
+        "ar": "قيمة مسح واحدة في مقارنة البناء"
+      },
+      "schema": {
+        "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+        "fields": [
+          {
+            "name": "year",
+            "type": "string"
+          },
+          {
+            "name": "geo",
+            "type": "string"
+          },
+          {
+            "name": "sizeclas",
+            "type": "string"
+          },
+          {
+            "name": "nace_r2_1",
+            "type": "string"
+          },
+          {
+            "name": "table",
+            "type": "string"
+          },
+          {
+            "name": "indicator",
+            "type": "string"
+          },
+          {
+            "name": "unit",
+            "type": "string"
+          },
+          {
+            "name": "percent",
+            "type": "string"
+          },
+          {
+            "name": "source",
+            "type": "string"
+          }
+        ],
+        "missingValues": []
+      }
+    },
+    {
+      "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+      "name": "ai-transport-storage-eu-figures",
+      "type": "table",
+      "title": "Transport and storage comparison, one survey value",
+      "path": "https://a-samadi.com/studies/ai-transport-storage-eu/figures.csv",
+      "sources": [
+        {
+          "title": "AI in EU transport and logistics in 2026",
+          "path": "https://a-samadi.com/studies/ai-transport-storage-eu/"
+        },
+        {
+          "title": "هوش مصنوعی در لجستیک و حمل‌ونقل اروپا",
+          "path": "https://a-samadi.com/fa/studies/ai-transport-storage-eu/"
+        },
+        {
+          "title": "الذكاء الاصطناعي في النقل واللوجستيات",
+          "path": "https://a-samadi.com/ar/studies/ai-transport-storage-eu/"
+        }
+      ],
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv",
+      "bytes": 896,
+      "hash": "sha256:dbdd660965026647523c6b3adf9fa514b1bbc26848a224d502cd6d5e12949894",
+      "recordCount": 6,
+      "rowMeaning": {
+        "en": "Transport and storage comparison, one survey value",
+        "fa": "یک مقدار پیمایش در مقایسهٔ حمل‌ونقل و انبارداری",
+        "ar": "قيمة مسح واحدة في مقارنة النقل والتخزين"
+      },
+      "schema": {
+        "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+        "fields": [
+          {
+            "name": "year",
+            "type": "string"
+          },
+          {
+            "name": "geo",
+            "type": "string"
+          },
+          {
+            "name": "sizeclas",
+            "type": "string"
+          },
+          {
+            "name": "nace_r2_1",
+            "type": "string"
+          },
+          {
+            "name": "table",
+            "type": "string"
+          },
+          {
+            "name": "indicator",
+            "type": "string"
+          },
+          {
+            "name": "unit",
+            "type": "string"
+          },
+          {
+            "name": "percent",
+            "type": "string"
+          },
+          {
+            "name": "source",
+            "type": "string"
+          }
+        ],
+        "missingValues": []
+      }
+    },
+    {
+      "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+      "name": "ai-property-id-search-listing-covers",
+      "type": "table",
+      "title": "One arrangement of listing photos",
+      "path": "https://a-samadi.com/studies/ai-property-id-search/listing-covers.csv",
+      "sources": [
+        {
+          "title": "Property IDs in multilingual AI search",
+          "path": "https://a-samadi.com/studies/ai-property-id-search/"
+        },
+        {
+          "title": "شمارهٔ ملک در جست‌وجوی چندزبانه با هوش مصنوعی",
+          "path": "https://a-samadi.com/fa/studies/ai-property-id-search/"
+        },
+        {
+          "title": "أرقام العقارات في البحث المتعدد اللغات بالذكاء الاصطناعي",
+          "path": "https://a-samadi.com/ar/studies/ai-property-id-search/"
+        }
+      ],
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv",
+      "bytes": 506,
+      "hash": "sha256:8a6832dc881ba1a5238ac09dace748cf4b07e52e2242b9ba614e0da29dff77fe",
+      "recordCount": 12,
+      "rowMeaning": {
+        "en": "One arrangement of listing photos",
+        "fa": "یک چیدمان عکس‌های ملک",
+        "ar": "ترتيب واحد لصور العقارات"
+      },
+      "schema": {
+        "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+        "fields": [
+          {
+            "name": "cover_304",
+            "type": "string"
+          },
+          {
+            "name": "second_304",
+            "type": "string"
+          },
+          {
+            "name": "cover_403",
+            "type": "string"
+          },
+          {
+            "name": "second_403",
+            "type": "string"
+          },
+          {
+            "name": "photos_match_by_listing",
+            "type": "string"
+          },
+          {
+            "name": "covers_match",
+            "type": "string"
+          },
+          {
+            "name": "full_order_matches",
+            "type": "string"
+          }
+        ],
+        "missingValues": []
+      }
+    },
+    {
+      "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+      "name": "ai-property-id-search-review-work",
+      "type": "table",
+      "title": "Review workload for a language, digit style and display limit",
+      "path": "https://a-samadi.com/studies/ai-property-id-search/review-work.csv",
+      "sources": [
+        {
+          "title": "Property IDs in multilingual AI search",
+          "path": "https://a-samadi.com/studies/ai-property-id-search/"
+        },
+        {
+          "title": "شمارهٔ ملک در جست‌وجوی چندزبانه با هوش مصنوعی",
+          "path": "https://a-samadi.com/fa/studies/ai-property-id-search/"
+        },
+        {
+          "title": "أرقام العقارات في البحث المتعدد اللغات بالذكاء الاصطناعي",
+          "path": "https://a-samadi.com/ar/studies/ai-property-id-search/"
+        }
+      ],
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv",
+      "bytes": 1066,
+      "hash": "sha256:e0dcc3cebad1e3d110f508bc2b6b4c70bbf99cb9aab531468377d053cb99156a",
+      "recordCount": 22,
+      "rowMeaning": {
+        "en": "Review workload for a language, digit style and display limit",
+        "fa": "حجم بررسی در یک زبان، شکل رقم و سقف نمایش",
+        "ar": "عبء المراجعة حسب اللغة وشكل الأرقام وحد العرض"
+      },
+      "schema": {
+        "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+        "fields": [
+          {
+            "name": "language",
+            "type": "string"
+          },
+          {
+            "name": "query_digits",
+            "type": "string"
+          },
+          {
+            "name": "display_limit",
+            "type": "string"
+          },
+          {
+            "name": "requests",
+            "type": "string"
+          },
+          {
+            "name": "matches",
+            "type": "string"
+          },
+          {
+            "name": "first_match_checks_min",
+            "type": "string"
+          },
+          {
+            "name": "first_match_checks_max",
+            "type": "string"
+          },
+          {
+            "name": "checks_on_misses",
+            "type": "string"
+          },
+          {
+            "name": "all_rows_checks",
+            "type": "string"
+          }
+        ],
+        "missingValues": []
+      }
+    },
+    {
+      "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+      "name": "eu-ai-share-checks",
+      "type": "table",
+      "title": "One industry or comparison group and purpose",
+      "path": "https://a-samadi.com/studies/eu-ai-share-checks.csv",
+      "sources": [
+        {
+          "title": "AI in EU real estate marketing in 2026",
+          "path": "https://a-samadi.com/studies/ai-real-estate-eu/"
+        },
+        {
+          "title": "هوش مصنوعی در بازاریابی املاک اروپا",
+          "path": "https://a-samadi.com/fa/studies/ai-real-estate-eu/"
+        },
+        {
+          "title": "الذكاء الاصطناعي وتسويق العقارات في أوروبا",
+          "path": "https://a-samadi.com/ar/studies/ai-real-estate-eu/"
+        },
+        {
+          "title": "AI in EU construction offices in 2026",
+          "path": "https://a-samadi.com/studies/ai-construction-eu/"
+        },
+        {
+          "title": "هوش مصنوعی در ادارهٔ پروژه‌های ساختمانی",
+          "path": "https://a-samadi.com/fa/studies/ai-construction-eu/"
+        },
+        {
+          "title": "الذكاء الاصطناعي وإدارة أعمال البناء",
+          "path": "https://a-samadi.com/ar/studies/ai-construction-eu/"
+        },
+        {
+          "title": "AI in EU transport and logistics in 2026",
+          "path": "https://a-samadi.com/studies/ai-transport-storage-eu/"
+        },
+        {
+          "title": "هوش مصنوعی در لجستیک و حمل‌ونقل اروپا",
+          "path": "https://a-samadi.com/fa/studies/ai-transport-storage-eu/"
+        },
+        {
+          "title": "الذكاء الاصطناعي في النقل واللوجستيات",
+          "path": "https://a-samadi.com/ar/studies/ai-transport-storage-eu/"
+        }
+      ],
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv",
+      "bytes": 2675,
+      "hash": "sha256:f0830d3bf78d6982a6df8baf9f65663a9d390347b9e4fb9c68bc631957132348",
+      "recordCount": 6,
+      "rowMeaning": {
+        "en": "One industry or comparison group and purpose",
+        "fa": "یک صنعت یا گروه مقایسه و کاربرد",
+        "ar": "قطاع أو مجموعة مقارنة وغرض واحد"
+      },
+      "schema": {
+        "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+        "fields": [
+          {
+            "name": "year",
+            "type": "string"
+          },
+          {
+            "name": "geo",
+            "type": "string"
+          },
+          {
+            "name": "sizeclas",
+            "type": "string"
+          },
+          {
+            "name": "nace_r2_1",
+            "type": "string"
+          },
+          {
+            "name": "purpose",
+            "type": "string"
+          },
+          {
+            "name": "any_ai_pct",
+            "type": "string"
+          },
+          {
+            "name": "task_among_users_pct",
+            "type": "string"
+          },
+          {
+            "name": "product_pct",
+            "type": "string"
+          },
+          {
+            "name": "direct_pct",
+            "type": "string"
+          },
+          {
+            "name": "product_min_pct",
+            "type": "string"
+          },
+          {
+            "name": "product_max_pct",
+            "type": "string"
+          },
+          {
+            "name": "direct_min_pct",
+            "type": "string"
+          },
+          {
+            "name": "direct_max_pct",
+            "type": "string"
+          },
+          {
+            "name": "rounding_ranges_overlap",
+            "type": "string"
+          },
+          {
+            "name": "any_numeric_countries",
+            "type": "string"
+          },
+          {
+            "name": "users_numeric_countries",
+            "type": "string"
+          },
+          {
+            "name": "direct_numeric_countries",
+            "type": "string"
+          },
+          {
+            "name": "analyst",
+            "type": "string"
+          },
+          {
+            "name": "study",
+            "type": "string"
+          },
+          {
+            "name": "technologies",
+            "type": "string"
+          },
+          {
+            "name": "purposes",
+            "type": "string"
+          },
+          {
+            "name": "methods",
+            "type": "string"
+          }
+        ],
+        "missingValues": []
+      }
+    }
+  ]
+}
