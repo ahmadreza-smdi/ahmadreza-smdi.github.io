@@ -1,6 +1,6 @@
 {
   "published": "2026-12-29T01:04:09+03:30",
-  "modified": "2026-12-29T20:22:19+03:30",
+  "modified": "2026-12-29T21:07:37+03:30",
   "hashes": {
     "schedules.csv": "a9654a4afdef19f207d342069eafa765507957f2d435879209ce6f5eea79c19b",
     "Samadi-AI-Invoices-1.0.zip": "a19c9ef5cde0d33148f999ecf47ad3d24ce93d0bbcaddcb7b905c4cfcad4a5e5"
@@ -82,7 +82,25 @@
         "guide": "Check the calculation and try a different review time",
         "source": "June 2025 retail simulations on GitHub"
       },
-      "reviewCapacity": "Can one busy batch miss its deadline even when total hours look sufficient? Try the human review capacity calculator"
+      "reviewCapacity": "Can one busy batch miss its deadline even when total hours look sufficient? Try the human review capacity calculator",
+      "errors": {
+        "question": "How long would it take to review failures and tool errors?",
+        "lead": "Ahmadreza Samadi found that {missed} of {flags} simulated retail runs with an error on an order change still passed. Reviewing only failed runs would skip those {missed}. At one minute per run, checking every failure and every run with a flagged reply would take {union} minutes.",
+        "title": "Review time for {total} simulated runs at one minute each",
+        "headings": [
+          "Runs selected",
+          "Minutes",
+          "Runs with a flag included"
+        ],
+        "labels": [
+          "Failed the task",
+          "Had an order tool error",
+          "Either or both"
+        ],
+        "explanation": "Why not add {fail} and {flags}? The two lists share {both} runs. Join them by model, round and case, then count each run once. A tool can flag a request it correctly refused. The minute is an assumption. No reviewer was timed.",
+        "guide": "Compare two passing runs",
+        "source": "Download data and the offline reader"
+      }
     },
     "fa": {
       "title": "آیا هوش مصنوعی هزینه را کم می‌کند؟",
@@ -155,7 +173,25 @@
         "guide": "بررسی محاسبات و امتحان زمان‌های دیگر",
         "source": "داده‌های شبیه‌سازی فروشگاهی ژوئن ۲۰۲۵ در گیت‌هاب"
       },
-      "reviewCapacity": "آیا با وجود کافی بودن کل ساعت‌ها، یک نوبت شلوغ وقت کم می‌آورد؟ ظرفیت بازبینی را حساب کنید"
+      "reviewCapacity": "آیا با وجود کافی بودن کل ساعت‌ها، یک نوبت شلوغ وقت کم می‌آورد؟ ظرفیت بازبینی را حساب کنید",
+      "errors": {
+        "question": "بررسی موارد مردود و خطاهای ابزار چقدر وقت می‌گیرد؟",
+        "lead": "احمدرضا صمدی در شبیه‌سازی فروشگاه دید که از {flags} اجرای دارای خطای تغییر سفارش، {missed} اجرا قبول شده‌اند. بررسی موارد مردود به‌تنهایی این {missed} اجرا را از قلم می‌اندازد. اگر بررسی هر اجرا یک دقیقه طول بکشد، برای بررسی همهٔ موارد مردود و همهٔ اجراهای دارای خطا در مجموع {union} دقیقه وقت لازم است.",
+        "title": "زمان بازبینی در میان {total} اجرای شبیه‌سازی‌شده با فرض یک دقیقه برای هر بررسی",
+        "headings": [
+          "گروه انتخابی",
+          "دقیقه",
+          "اجراهای دارای خطا در گروه"
+        ],
+        "labels": [
+          "موارد مردود",
+          "موارد دارای خطای تغییر سفارش",
+          "دست‌کم یکی از دو شرط"
+        ],
+        "explanation": "چرا {fail} و {flags} را با هم جمع نکنیم؟ چون {both} اجرا در هر دو فهرست آمده‌اند. فهرست‌ها را با نام مدل، شمارهٔ دور و شناسهٔ پرونده به هم وصل کنید و هر اجرا را فقط یک بار بشمارید. گاهی ابزار درخواستی را به‌درستی رد می‌کند و خطا ثبت می‌شود. زمان یک دقیقه فرضی است و عملکرد هیچ بازبینی زمان‌سنجی نشده است.",
+        "guide": "مقایسهٔ دو اجرای قبول‌شده",
+        "source": "دریافت داده‌ها و نمایشگر آفلاین"
+      }
     },
     "ar": {
       "title": "هل يقلل الذكاء الاصطناعي فاتورتك؟",
@@ -228,8 +264,27 @@
         "guide": "تحقق من الحساب وجرّب مدة مراجعة مختلفة",
         "source": "محاكاة التجزئة لشهر يونيو ٢٠٢٥ على غيت هب"
       },
-      "reviewCapacity": "هل تتأخر دفعة رغم أن مجموع الساعات يكفي؟ احسب وقت المراجعة لكل دفعة"
+      "reviewCapacity": "هل تتأخر دفعة رغم أن مجموع الساعات يكفي؟ احسب وقت المراجعة لكل دفعة",
+      "errors": {
+        "question": "كم تستغرق مراجعة المحاولات الراسبة وأخطاء الأدوات؟",
+        "lead": "وجد أحمدرضا صمدي أن {missed} من أصل {flags} محاولة شهدت خطأ عند تعديل طلب شراء في محاكاة متجر حصلت على نتيجة ناجحة. مراجعة المحاولات الراسبة وحدها تستبعد هذه المحاولات الناجحة وعددها {missed}. بمعدل دقيقة لكل محاولة، تستغرق مراجعة جميع المحاولات الراسبة وجميع المحاولات التي شهدت خطأ {union} دقيقة.",
+        "title": "وقت المراجعة ضمن {total} محاولة محاكاة بافتراض دقيقة لكل مراجعة",
+        "headings": [
+          "المحاولات المختارة",
+          "الدقائق",
+          "محاولات فيها خطأ ضمن المجموعة"
+        ],
+        "labels": [
+          "المحاولات الراسبة",
+          "المحاولات التي شهدت خطأ عند تغيير طلب شراء",
+          "تحقق أحد الشرطين أو كلاهما"
+        ],
+        "explanation": "لماذا لا نجمع {fail} و{flags}؟ لأن {both} محاولات تظهر في القائمتين. اربط السجلات باسم النموذج ورقم الجولة ومعرّف المهمة واحسب كل محاولة مرة واحدة. قد ترفض الأداة طلبًا على نحو صحيح وتسجّل خطأ. الدقيقة افتراض ولم نقس وقت أي مراجع.",
+        "guide": "قارن محاولتين ناجحتين",
+        "source": "تنزيل البيانات والعارض للعمل دون اتصال"
+      }
     }
   },
-  "review_sha256": "e59520cfd602bdc6e814aaa4240ebaf2365671ef77e4be25abf8963d4ddc65bb"
+  "review_sha256": "e59520cfd602bdc6e814aaa4240ebaf2365671ef77e4be25abf8963d4ddc65bb",
+  "error_sha256": "f17353304c08012b843752bc0322076565b38510fb5c0a2dd52b4e5b9e7b48eb"
 }

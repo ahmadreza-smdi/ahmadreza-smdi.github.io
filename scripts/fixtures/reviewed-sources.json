@@ -7798,13 +7798,15 @@
     ]
   },
   "ar/studies/ai-time-savings/index.html": {
-    "prose_sha256": "a03afd1eea283e0220ae807586e2b21124ee5d1e40fc2c5b1592e5292e243449",
+    "prose_sha256": "d2a7612e78217edc74c591c22a201dd1dc5751f6fd7fa895b7cb22991e1d7565",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/studies/ai-time-savings/Samadi-AI-Invoices-1.0.zip",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/approval-workload-v1.0.0/approvals/README.ar.md",
       "https://github.com/sierra-research/tau2-bench/tree/9daa383b5fe51615248e320759c86a9e100ba5fa/data/tau2/results/final",
       "https://a-samadi.com/ar/tools/ai-review-capacity/#example",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/tool-errors-v1.0.0/tool-errors/README.ar.md",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/tool-errors-v1.0.0",
       "https://a-samadi.com/studies/ai-time-savings/schedules.csv",
       "https://www.gov.uk/government/publications/microsoft-365-copilot-experiment-cross-government-findings-report/microsoft-365-copilot-experiment-cross-government-findings-report-html#time-savings",
       "https://www.gov.uk/government/publications/the-government-efficiency-framework/the-government-efficiency-framework--2#efficiency-categories",
@@ -7838,6 +7840,13 @@
         "sha256": "384270de610cd9bfbdf4d6bbdda897c87b6de5efdbb26b183d9db2966370496e",
         "sources": [
           "https://a-samadi.com/ar/tools/ai-review-capacity/#example"
+        ]
+      },
+      {
+        "sha256": "591a859e8967308e1b763a803b5edec5d5376b31137af740bb396adb6479c220",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/tool-errors-v1.0.0/tool-errors/README.ar.md",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/tool-errors-v1.0.0"
         ]
       },
       {
@@ -7881,13 +7890,15 @@
     ]
   },
   "fa/studies/ai-time-savings/index.html": {
-    "prose_sha256": "8175e50d99ab2215475f2d613d3790ce04e2a9aee5172b545feb2d3f509d5d6c",
+    "prose_sha256": "76b2aa80b92fb96895d61b1d280049b2095a3f21431f71330f36944298a14019",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/studies/ai-time-savings/Samadi-AI-Invoices-1.0.zip",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/approval-workload-v1.0.0/approvals/README.fa.md",
       "https://github.com/sierra-research/tau2-bench/tree/9daa383b5fe51615248e320759c86a9e100ba5fa/data/tau2/results/final",
       "https://a-samadi.com/fa/tools/ai-review-capacity/#example",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/tool-errors-v1.0.0/tool-errors/README.fa.md",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/tool-errors-v1.0.0",
       "https://a-samadi.com/studies/ai-time-savings/schedules.csv",
       "https://www.gov.uk/government/publications/microsoft-365-copilot-experiment-cross-government-findings-report/microsoft-365-copilot-experiment-cross-government-findings-report-html#time-savings",
       "https://www.gov.uk/government/publications/the-government-efficiency-framework/the-government-efficiency-framework--2#efficiency-categories",
@@ -7921,6 +7932,13 @@
         "sha256": "7caac1656b47a1d1258113e992d6de838b692a39ed934d53f708ece717f792d5",
         "sources": [
           "https://a-samadi.com/fa/tools/ai-review-capacity/#example"
+        ]
+      },
+      {
+        "sha256": "333f8806dede9949a28bd44cbc234b94177bd8e137e58c50efc912c1b3a74fdf",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/tool-errors-v1.0.0/tool-errors/README.fa.md",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/tool-errors-v1.0.0"
         ]
       },
       {
@@ -7964,13 +7982,15 @@
     ]
   },
   "studies/ai-time-savings/index.html": {
-    "prose_sha256": "377bac9b690783efe1c8dea6d3bbb9a708d87a86fd9c03570c0a20f356be9af9",
+    "prose_sha256": "c24f1afc5768dff6c71281a80463c0e6913d824580901ba5363ff1ff5c4d3965",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/studies/ai-time-savings/Samadi-AI-Invoices-1.0.zip",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/approval-workload-v1.0.0/approvals/README.md",
       "https://github.com/sierra-research/tau2-bench/tree/9daa383b5fe51615248e320759c86a9e100ba5fa/data/tau2/results/final",
       "https://a-samadi.com/tools/ai-review-capacity/#example",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/tool-errors-v1.0.0/tool-errors/README.md",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/tool-errors-v1.0.0",
       "https://a-samadi.com/studies/ai-time-savings/schedules.csv",
       "https://www.gov.uk/government/publications/microsoft-365-copilot-experiment-cross-government-findings-report/microsoft-365-copilot-experiment-cross-government-findings-report-html#time-savings",
       "https://www.gov.uk/government/publications/the-government-efficiency-framework/the-government-efficiency-framework--2#efficiency-categories",
@@ -8004,6 +8024,13 @@
         "sha256": "0f64d712558901ef9e163a8879247f8fa35869a454ae846ca5a345544c91566a",
         "sources": [
           "https://a-samadi.com/tools/ai-review-capacity/#example"
+        ]
+      },
+      {
+        "sha256": "3098ef07f279b5ece18cbe5fafb8e1e63f5a19929c0a856253d312401bdd46bc",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/tool-errors-v1.0.0/tool-errors/README.md",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/tool-errors-v1.0.0"
         ]
       },
       {

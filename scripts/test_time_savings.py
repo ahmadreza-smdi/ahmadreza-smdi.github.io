@@ -49,5 +49,40 @@ class WorkloadTests(unittest.TestCase):
                     study.review_batches(Path(td), self.meta)
 
 
+    def test_order_tool_errors(self):
+        self.assertEqual(study.error_budget(study.ROOT, self.meta),
+                         dict(total=1824, fail=500, both=105, flags=236, missed=131, union=631))
+        for lang in study.LOCALES:
+            page = study.error_example(study.ROOT, self.meta, lang)
+            number = '631'.translate(str.maketrans('0123456789', self.meta['digits'][lang]))
+            self.assertEqual(page.count(number), 2)
+            self.assertEqual(page.count('tool-errors-v1.0.0'), 2)
+            self.assertIn('id="tool-errors"', page)
+
+    def test_queue_overlap(self):
+        self.assertEqual(study.order_audit(10, 4, 3, 0)['union'], 7)
+        self.assertEqual(study.order_audit(10, 4, 3, 3)['missed'], 0)
+        self.assertEqual(study.order_audit(0, 0, 0, 0)['union'], 0)
+        for args in [(10, 7, 5, 1), (10, 2, 1, 2), (3, 0, -1, 0), (4, True, 2, 0)]:
+            with self.assertRaises(ValueError):
+                study.order_audit(*args)
+
+    def test_error_source_changed(self):
+        path = Path('scripts/fixtures/order-tool-errors.csv')
+        raw = (study.ROOT / path).read_bytes()
+        with tempfile.TemporaryDirectory() as td:
+            out = Path(td) / path
+            out.parent.mkdir(parents=True)
+            out.write_bytes(raw + b'\n')
+            with self.assertRaisesRegex(ValueError, 'source changed'):
+                study.error_budget(Path(td), self.meta)
+            changed = raw.replace(b'all,all,all,1824,1607,236', b'all,all,all,1824,1607,237')
+            self.assertNotEqual(changed, raw)
+            out.write_bytes(changed)
+            self.meta['error_sha256'] = hashlib.sha256(changed).hexdigest()
+            with self.assertRaisesRegex(ValueError, 'pass and failure'):
+                study.error_budget(Path(td), self.meta)
+
+
 if __name__ == '__main__':
     unittest.main()

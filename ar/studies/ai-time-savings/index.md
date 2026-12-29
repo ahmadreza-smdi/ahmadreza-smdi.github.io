@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/ai-time-savings/"
 language: "ar"
 title: "هل يقلل الذكاء الاصطناعي فاتورتك؟ | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/ai-time-savings/#page", "datePublished": "2026-12-29T01:04:09+03:30", "dateModified": "2026-12-29T20:22:19+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/ai-time-savings/#page", "datePublished": "2026-12-29T01:04:09+03:30", "dateModified": "2026-12-29T21:07:37+03:30"}]
 ---
 
 تكلفة الذكاء الاصطناعي · مثال حسابي
@@ -90,6 +90,22 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-time-savings/#page", "dat
 [تحقق من الحساب وجرّب مدة مراجعة مختلفة](https://github.com/ahmadreza-smdi/ai-decision-check/blob/approval-workload-v1.0.0/approvals/README.ar.md) · [محاكاة التجزئة لشهر يونيو ٢٠٢٥ على غيت هب](https://github.com/sierra-research/tau2-bench/tree/9daa383b5fe51615248e320759c86a9e100ba5fa/data/tau2/results/final)
 
 [هل تتأخر دفعة رغم أن مجموع الساعات يكفي؟ احسب وقت المراجعة لكل دفعة](https://a-samadi.com/ar/tools/ai-review-capacity/#example)
+
+## كم تستغرق مراجعة المحاولات الراسبة وأخطاء الأدوات؟
+
+وجد أحمدرضا صمدي أن ١٣١ من أصل ٢٣٦ محاولة شهدت خطأ عند تعديل طلب شراء في محاكاة متجر حصلت على نتيجة ناجحة. مراجعة المحاولات الراسبة وحدها تستبعد هذه المحاولات الناجحة وعددها ١٣١. بمعدل دقيقة لكل محاولة، تستغرق مراجعة جميع المحاولات الراسبة وجميع المحاولات التي شهدت خطأ ٦٣١ دقيقة.
+
+وقت المراجعة ضمن ١٨٢٤ محاولة محاكاة بافتراض دقيقة لكل مراجعة
+
+| المحاولات المختارة | الدقائق | محاولات فيها خطأ ضمن المجموعة |
+| --- | --- | --- |
+| المحاولات الراسبة | ٥٠٠ | ١٠٥ |
+| المحاولات التي شهدت خطأ عند تغيير طلب شراء | ٢٣٦ | ٢٣٦ |
+| تحقق أحد الشرطين أو كلاهما | ٦٣١ | ٢٣٦ |
+
+لماذا لا نجمع ٥٠٠ و٢٣٦؟ لأن ١٠٥ محاولات تظهر في القائمتين. اربط السجلات باسم النموذج ورقم الجولة ومعرّف المهمة واحسب كل محاولة مرة واحدة. قد ترفض الأداة طلبًا على نحو صحيح وتسجّل خطأ. الدقيقة افتراض ولم نقس وقت أي مراجع.
+
+[قارن محاولتين ناجحتين](https://github.com/ahmadreza-smdi/ai-decision-check/blob/tool-errors-v1.0.0/tool-errors/README.ar.md) · [تنزيل البيانات والعارض للعمل دون اتصال](https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/tool-errors-v1.0.0)
 
 ## ماذا يخبرنا المتوسط؟
 

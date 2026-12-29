@@ -128,6 +128,54 @@ def review_example(root, meta, lang):
             f'<p><a href="{check}">{link}</a></p></section>')
 
 
+def order_audit(count, failed, flagged, overlap):
+    """Count each run once when the failure and error queues overlap."""
+    require(all(type(v) is int and v >= 0 for v in (count, failed, flagged, overlap)),
+            'Review counts must be nonnegative integers')
+    require(overlap <= min(failed, flagged) and failed + flagged - overlap <= count,
+            'Inconsistent review overlap')
+    return dict(total=count, fail=failed, flags=flagged, both=overlap,
+                union=failed + flagged - overlap, missed=flagged - overlap)
+
+
+def error_budget(root, meta):
+    """Use only the three pooled rows. Model and round subtotals overlap."""
+    from io import StringIO
+    raw = (root / 'scripts/fixtures/order-tool-errors.csv').read_bytes()
+    require(hashlib.sha256(raw).hexdigest() == meta['error_sha256'], 'Order error source changed')
+    rows = [r for r in csv.DictReader(StringIO(raw.decode('utf-8')))
+            if r['agent'] == r['trial'] == 'all']
+    require(sorted(r['result'] for r in rows) == ['all', 'fail', 'pass'],
+            'Expected one pooled row per result')
+    pairs = {r['result']: (int(r['runs']), int(r['with_errors'])) for r in rows}
+    require(all(a + b == t for a, b, t in zip(pairs['pass'], pairs['fail'], pairs['all'])),
+            'Recheck the pass and failure counts')
+    n, flags = pairs['all']
+    failed, overlap = pairs['fail']
+    return order_audit(n, failed, flags, overlap)
+
+
+def error_example(root, meta, lang):
+    data = error_budget(root, meta)
+    d = meta['languages'][lang]['errors']
+    digits = str.maketrans('0123456789', meta['digits'][lang])
+    fmt = lambda n: str(n).translate(digits)
+    values = {k: fmt(v) for k, v in data.items()}
+    text = lambda k: escape(d[k].format(**values), quote=False)
+    grid = table(d['title'].format(**values), d['headings'],
+                 [(label, values[a], values[b]) for label, (a, b) in zip(
+                     d['labels'], [('fail', 'both'), ('flags', 'flags'), ('union', 'flags')],
+                     strict=True)])
+    suffix = 'README.md' if lang == 'en' else 'README.' + lang + '.md'
+    repo = 'https://github.com/ahmadreza-smdi/ai-decision-check/'
+    guide = repo + 'blob/tool-errors-v1.0.0/tool-errors/' + suffix
+    source = repo + 'releases/tag/tool-errors-v1.0.0'
+    return (f'<section class="narrow" id="tool-errors"><h2>{text("question")}</h2>\n'
+            f'<p>{text("lead")}</p>\n{grid}\n<p>{text("explanation")}</p>\n'
+            f'<p><a href="{guide}">{text("guide")}</a> · '
+            f'<a href="{source}">{text("source")}</a></p></section>')
+
+
 def render(root, meta, lang, rows):
     here = HOST + LOCALES[lang]
     url = here + ROUTE
@@ -224,6 +272,7 @@ def render(root, meta, lang, rows):
 <p>{link(HOST+ROUTE+'Samadi-AI-Invoices-1.0.zip','rebuild')}</p>
 <p>{e('unzip')}</p></section>
 {review_example(root, meta, lang)}
+{error_example(root, meta, lang)}
 <section class="narrow" id="method"><h2>{e('method')}</h2>
 <p>{e('scope')} {link(HOST+ROUTE+'schedules.csv', 'data')}</p>
 <details><summary>{e('why')}</summary>

@@ -24,7 +24,7 @@
       "author": {
         "@id": "https://a-samadi.com/#person"
       },
-      "dateModified": "2026-12-29T20:22:19+03:30",
+      "dateModified": "2026-12-29T21:07:37+03:30",
       "isAccessibleForFree": true,
       "breadcrumb": {
         "@id": "https://a-samadi.com/ar/studies/ai-time-savings/#breadcrumbs"
@@ -204,6 +204,13 @@
 <p>شملت محادثة واحدة ثلاثة طلبات شراء وأربعة طلبات تغيير. عند الاقتصار على التشغيلات الناجحة تبدو الساعتان كافيتين في ٨ دفعات. اطلب السجل الكامل قبل تقدير الفاتورة. الوقت افتراضي. استخدم المحادثات نفسها لكل طريقة وحافظ على الموافقات المطلوبة في تجربتك.</p>
 <p><a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/approval-workload-v1.0.0/approvals/README.ar.md">تحقق من الحساب وجرّب مدة مراجعة مختلفة</a> · <a href="https://github.com/sierra-research/tau2-bench/tree/9daa383b5fe51615248e320759c86a9e100ba5fa/data/tau2/results/final">محاكاة التجزئة لشهر يونيو ٢٠٢٥ على غيت هب</a></p>
 <p><a href="https://a-samadi.com/ar/tools/ai-review-capacity/#example">هل تتأخر دفعة رغم أن مجموع الساعات يكفي؟ احسب وقت المراجعة لكل دفعة</a></p></section>
+<section class="narrow" id="tool-errors"><h2>كم تستغرق مراجعة المحاولات الراسبة وأخطاء الأدوات؟</h2>
+<p>وجد أحمدرضا صمدي أن ١٣١ من أصل ٢٣٦ محاولة شهدت خطأ عند تعديل طلب شراء في محاكاة متجر حصلت على نتيجة ناجحة. مراجعة المحاولات الراسبة وحدها تستبعد هذه المحاولات الناجحة وعددها ١٣١. بمعدل دقيقة لكل محاولة، تستغرق مراجعة جميع المحاولات الراسبة وجميع المحاولات التي شهدت خطأ ٦٣١ دقيقة.</p>
+<table data-markdown-table><caption>وقت المراجعة ضمن ١٨٢٤ محاولة محاكاة بافتراض دقيقة لكل مراجعة</caption><thead><tr><th scope="col">المحاولات المختارة</th><th scope="col">الدقائق</th><th scope="col">محاولات فيها خطأ ضمن المجموعة</th></tr></thead><tbody><tr><th scope="row">المحاولات الراسبة</th><td>٥٠٠</td><td>١٠٥</td></tr>
+<tr><th scope="row">المحاولات التي شهدت خطأ عند تغيير طلب شراء</th><td>٢٣٦</td><td>٢٣٦</td></tr>
+<tr><th scope="row">تحقق أحد الشرطين أو كلاهما</th><td>٦٣١</td><td>٢٣٦</td></tr></tbody></table>
+<p>لماذا لا نجمع ٥٠٠ و٢٣٦؟ لأن ١٠٥ محاولات تظهر في القائمتين. اربط السجلات باسم النموذج ورقم الجولة ومعرّف المهمة واحسب كل محاولة مرة واحدة. قد ترفض الأداة طلبًا على نحو صحيح وتسجّل خطأ. الدقيقة افتراض ولم نقس وقت أي مراجع.</p>
+<p><a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/tool-errors-v1.0.0/tool-errors/README.ar.md">قارن محاولتين ناجحتين</a> · <a href="https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/tool-errors-v1.0.0">تنزيل البيانات والعارض للعمل دون اتصال</a></p></section>
 <section class="narrow" id="method"><h2>ماذا يخبرنا المتوسط؟</h2>
 <p>تقل مدة العمل في كل واحد من الجداول الافتراضية العشرين من ١٧٢٠ إلى ١٢٠٠ دقيقة. مع التقريب اليومي يمكن أن ينخفض عدد أنصاف الساعات المفوترة بأي عدد من ١ إلى ٢٠. <a href="https://a-samadi.com/studies/ai-time-savings/schedules.csv">الجداول العشرون بالمبالغ بالسنت · CSV</a></p>
 <details><summary>كيف تبني الجداول العشرين؟</summary>
