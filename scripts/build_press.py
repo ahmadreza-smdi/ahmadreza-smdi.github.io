@@ -318,7 +318,9 @@ def build(data, lang):
         parts.append('</p></li>')
     parts += ['</ul></section>', f'<section class="profile-resources" id="press-contact" aria-labelledby="press-contact-title"><h2 id="press-contact-title">{escape(copy["contact_heading"])}</h2><p>{escape(copy["contact_copy"])} <a href="mailto:{data["email"]}" dir="ltr">{data["email"]}</a>.</p></section>',
               f'<section class="profile-resources" aria-labelledby="press-context-title"><h2 id="press-context-title">{escape(copy["context_heading"])}</h2><ul>']
-    parts.extend(f'<li><a href="{link["path"]}">{mixed(link["label"], lang)}</a></li>' for link in copy['context_links'])
+    for link in copy['context_links']:
+        context = mixed(link['context'], lang) + ' ' if link.get('context') else ''
+        parts.append(f'<li>{context}<a href="{link["path"]}">{mixed(link["label"], lang)}</a></li>')
     parts += ['</ul></section>',
               f'<footer class="editorial-footer"><nav aria-label="{escape(copy["context_heading"])}"><a href="{copy["context_links"][0]["path"]}">{escape(copy["footer_about"])}</a> · <a href="/ideas.html">{escape(data["brand"]["labels"][lang]["idea_link"])}</a> · <a href="/studies/">{escape(data["brand"]["labels"][lang]["data_link"])}</a> · <a href="{copy["home_path"]}#contact">{escape(copy["footer_contact"])}</a></nav><p>{escape(copy["portrait_caption"])}</p></footer>',
               '</main>', '</body>', '</html>']

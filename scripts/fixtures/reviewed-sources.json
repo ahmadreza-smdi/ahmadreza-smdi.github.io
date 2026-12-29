@@ -5590,7 +5590,7 @@
     ]
   },
   "press.html": {
-    "prose_sha256": "7e789c1c589e66ee860e59e17ce6d3bda6845e0db6591c37c533e6359a1d83a5",
+    "prose_sha256": "0de87ebfccc2a8601fca5d506a266c5b52c9de6f3b1be954688ed4039f723570",
     "references": [
       "https://a-samadi.com/press.html#founder-roles",
       "/studies/business-ai/#photo-test",
@@ -10888,8 +10888,9 @@
     ]
   },
   "tools/ai-use-by-firm-size/index.html": {
-    "prose_sha256": "25bdb194d2c937cb7ddd45a1cfa97c4e1fe5f04b39eda3027621fe21edaf6613",
+    "prose_sha256": "797cfb500670cdb4e41cef334c15e0aaf3b3732d9e93b919cfeb63c5728934d6",
     "references": [
+      "https://a-samadi.com/tools/ai-use-by-firm-size/#growth",
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/tools/ai-use-by-firm-size/#countries",
       "https://a-samadi.com/tools/ai-use-by-firm-size/#spain",
@@ -10897,6 +10898,9 @@
       "https://a-samadi.com/tools/ai-use-by-firm-size/#method",
       "https://a-samadi.com/tools/ai-use-by-firm-size/#country-es",
       "https://a-samadi.com/tools/ai-pilot-checklist/",
+      "https://github.com/ahmadreza-smdi/evidence-note/blob/citation-audit-v1.0.0/examples/ai-citation-audit/README.md",
+      "https://github.com/ahmadreza-smdi/evidence-note/releases/download/citation-audit-v1.0.0/Samadi-AI-Citation-Audit.html",
+      "https://github.com/ahmadreza-smdi/evidence-note/releases/download/citation-audit-v1.0.0/audit.csv",
       "https://github.com/ahmadreza-smdi/ai-adoption-gap/blob/firm-size-v1.0.0/size/README.md",
       "https://github.com/ahmadreza-smdi/ai-adoption-gap/releases/download/firm-size-v1.0.0/Samadi-AI-Peers.html",
       "https://github.com/ahmadreza-smdi/ai-adoption-gap/releases/download/firm-size-v1.0.0/comparisons.csv",
@@ -10998,6 +11002,12 @@
     ],
     "passages": [
       {
+        "sha256": "dfaabf6d3a8b034ea3bcdc9df49a3b602cfe8d0e1d8ab1d2df2bd86d9a89db27",
+        "sources": [
+          "https://a-samadi.com/tools/ai-use-by-firm-size/#growth"
+        ]
+      },
+      {
         "sha256": "9dff54655559fe778cf1df23fc4bf44f35a191ed38745cf854d9684da8ffa772",
         "sources": [
           "https://a-samadi.com/about.html"
@@ -11017,6 +11027,14 @@
         "sources": [
           "https://a-samadi.com/tools/ai-use-by-firm-size/#country-es",
           "https://a-samadi.com/tools/ai-pilot-checklist/"
+        ]
+      },
+      {
+        "sha256": "97b13c97fd3867b85cfa224c21d0076fda476a92b0b5e108b9862196b17f90c8",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/evidence-note/blob/citation-audit-v1.0.0/examples/ai-citation-audit/README.md",
+          "https://github.com/ahmadreza-smdi/evidence-note/releases/download/citation-audit-v1.0.0/Samadi-AI-Citation-Audit.html",
+          "https://github.com/ahmadreza-smdi/evidence-note/releases/download/citation-audit-v1.0.0/audit.csv"
         ]
       },
       {
@@ -11310,8 +11328,9 @@
     ]
   },
   "fa/tools/ai-use-by-firm-size/index.html": {
-    "prose_sha256": "cb65b116d75c8d7fad81adff2e99e937c5d90efffe306385a734d68d964e0f5c",
+    "prose_sha256": "e4e3f50bfa622882290ec23a57ba1db82c64ce5527762fb82b0076bb0ebba4ed",
     "references": [
+      "https://a-samadi.com/fa/tools/ai-use-by-firm-size/#growth",
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/fa/tools/ai-use-by-firm-size/#countries",
       "https://a-samadi.com/fa/tools/ai-use-by-firm-size/#spain",
@@ -11319,6 +11338,9 @@
       "https://a-samadi.com/fa/tools/ai-use-by-firm-size/#method",
       "https://a-samadi.com/fa/tools/ai-use-by-firm-size/#country-es",
       "https://a-samadi.com/fa/tools/ai-pilot-checklist/",
+      "https://github.com/ahmadreza-smdi/evidence-note/blob/citation-audit-v1.0.0/examples/ai-citation-audit/README.fa.md",
+      "https://github.com/ahmadreza-smdi/evidence-note/releases/download/citation-audit-v1.0.0/Samadi-AI-Citation-Audit.html",
+      "https://github.com/ahmadreza-smdi/evidence-note/releases/download/citation-audit-v1.0.0/audit.csv",
       "https://github.com/ahmadreza-smdi/ai-adoption-gap/blob/firm-size-v1.0.0/size/README.fa.md",
       "https://github.com/ahmadreza-smdi/ai-adoption-gap/releases/download/firm-size-v1.0.0/Samadi-AI-Peers.html",
       "https://github.com/ahmadreza-smdi/ai-adoption-gap/releases/download/firm-size-v1.0.0/comparisons.csv",
@@ -11420,6 +11442,12 @@
     ],
     "passages": [
       {
+        "sha256": "024cf9777b93cc90a983beffd7b38afec699a301e52fbb1a0b9578c686683c71",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-use-by-firm-size/#growth"
+        ]
+      },
+      {
         "sha256": "81551901c5ccaf49919135767aa6be8b552afae032e8ca0200062a91eab4e0dc",
         "sources": [
           "https://a-samadi.com/fa/about.html"
@@ -11439,6 +11467,14 @@
         "sources": [
           "https://a-samadi.com/fa/tools/ai-use-by-firm-size/#country-es",
           "https://a-samadi.com/fa/tools/ai-pilot-checklist/"
+        ]
+      },
+      {
+        "sha256": "067a878736f1b8afc9fe8ffd61fb576daa0c10d3f62b0406ab2738418836b944",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/evidence-note/blob/citation-audit-v1.0.0/examples/ai-citation-audit/README.fa.md",
+          "https://github.com/ahmadreza-smdi/evidence-note/releases/download/citation-audit-v1.0.0/Samadi-AI-Citation-Audit.html",
+          "https://github.com/ahmadreza-smdi/evidence-note/releases/download/citation-audit-v1.0.0/audit.csv"
         ]
       },
       {
@@ -11732,8 +11768,9 @@
     ]
   },
   "ar/tools/ai-use-by-firm-size/index.html": {
-    "prose_sha256": "0a2330bb4a9034e45edbdfdd9147611dea0a28b0fd8e08c87eedc1e221b9fd6d",
+    "prose_sha256": "e7e9bade50ca5affc18202189ded8c819d96ca852b68f55a7cd067b8e9efe7e9",
     "references": [
+      "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#growth",
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#countries",
       "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#spain",
@@ -11741,6 +11778,9 @@
       "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#method",
       "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#country-es",
       "https://a-samadi.com/ar/tools/ai-pilot-checklist/",
+      "https://github.com/ahmadreza-smdi/evidence-note/blob/citation-audit-v1.0.0/examples/ai-citation-audit/README.ar.md",
+      "https://github.com/ahmadreza-smdi/evidence-note/releases/download/citation-audit-v1.0.0/Samadi-AI-Citation-Audit.html",
+      "https://github.com/ahmadreza-smdi/evidence-note/releases/download/citation-audit-v1.0.0/audit.csv",
       "https://github.com/ahmadreza-smdi/ai-adoption-gap/blob/firm-size-v1.0.0/size/README.ar.md",
       "https://github.com/ahmadreza-smdi/ai-adoption-gap/releases/download/firm-size-v1.0.0/Samadi-AI-Peers.html",
       "https://github.com/ahmadreza-smdi/ai-adoption-gap/releases/download/firm-size-v1.0.0/comparisons.csv",
@@ -11842,6 +11882,12 @@
     ],
     "passages": [
       {
+        "sha256": "11b11c014fbbeaefc3f5257221b681abe07983b72891410da1d82d62ee24f062",
+        "sources": [
+          "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#growth"
+        ]
+      },
+      {
         "sha256": "31a7ad1a5160ef983f0cfed396f31eafb5e49d5be102cace4b42e52adc6825dc",
         "sources": [
           "https://a-samadi.com/ar/about.html"
@@ -11861,6 +11907,14 @@
         "sources": [
           "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#country-es",
           "https://a-samadi.com/ar/tools/ai-pilot-checklist/"
+        ]
+      },
+      {
+        "sha256": "253483ceeb8a4d9f085f2e3fe31a35a9e8a83f4f7415800a074e46efb4222feb",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/evidence-note/blob/citation-audit-v1.0.0/examples/ai-citation-audit/README.ar.md",
+          "https://github.com/ahmadreza-smdi/evidence-note/releases/download/citation-audit-v1.0.0/Samadi-AI-Citation-Audit.html",
+          "https://github.com/ahmadreza-smdi/evidence-note/releases/download/citation-audit-v1.0.0/audit.csv"
         ]
       },
       {

@@ -268,7 +268,7 @@
       }
     }
   },
-  "modified": "2026-12-29T12:28:46+03:30",
+  "modified": "2026-12-29T17:42:53+03:30",
   "peers": {
     "en": {
       "title": "Do most firms your size use AI?",
@@ -302,6 +302,47 @@
       "guide": "طريقة الحساب",
       "reader": "تنزيل أداة المقارنة حسب عدد العاملين للاستخدام دون اتصال",
       "csv": "مقارنة البلدان (CSV)"
+    }
+  },
+  "growth": {
+    "en": {
+      "jump": "Compare growth measures",
+      "title": "Which firms led AI adoption in Spain?",
+      "example": "In 2026, large firms had Spain’s highest reported AI use at {large}. Medium-sized firms gained the most since 2025, up {gain} percentage points. Small firms grew fastest relative to their starting share, up {growth}.",
+      "maths": "Among small firms, the share using AI rose from {start} to {end}. Subtracting gives {delta} percentage points. Dividing that gain by the starting share gives {growth} relative growth.",
+      "result": "In {split} of {total} comparable EU countries, three different firm sizes led on these measures in 2026. Switching from percentage points to relative growth changed the leader in {different} countries.",
+      "limit": "Before quoting a growth figure, name the measure and the starting year. The comparison uses Eurostat’s published estimates and does not test statistical significance.",
+      "row": "Relative to the 2025 share, AI use grew fastest among {group}, up {growth}.",
+      "guide": "Check the calculation",
+      "reader": "Try the citation exercise offline",
+      "csv": "All 50 comparisons (CSV)",
+      "gainLine": "From 2025 to 2026, the share using AI rose by {gain} percentage points among {group}, {lead} points more than in the next group."
+    },
+    "fa": {
+      "jump": "مقایسهٔ معیارهای رشد",
+      "title": "کدام شرکت‌ها در اسپانیا در استفاده از هوش مصنوعی پیشتاز بودند؟",
+      "example": "در سال ۲۰۲۶ در اسپانیا شرکت‌های بزرگ با {large} بیشترین سهم استفاده از هوش مصنوعی را داشتند. از سال ۲۰۲۵ سهم شرکت‌های متوسط با افزایش {gain} واحد درصدی بیش از همه بالا رفت. شرکت‌های کوچک با {growth} بیشترین رشد نسبی را داشتند.",
+      "maths": "در میان شرکت‌های کوچک، سهم استفاده از هوش مصنوعی از {start} به {end} رسید. اختلاف دو سهم {delta} واحد درصد است. اگر این اختلاف را بر سهم سال اول تقسیم کنیم، رشد نسبی {growth} به دست می‌آید.",
+      "result": "در سال ۲۰۲۶، در {split} کشور از {total} کشور قابل مقایسهٔ اتحادیهٔ اروپا، هر معیار گروه پیشتاز متفاوتی داشت. با تغییر معیار از افزایش بر حسب واحد درصد به رشد نسبی، گروه پیشتاز در {different} کشور تغییر کرد.",
+      "limit": "پیش از نقل رقم رشد، معیار و سال پایه را ذکر کنید. این مقایسه برآوردهای منتشرشدهٔ یورواستات را به کار می‌گیرد و معنی‌داری آماری را نمی‌سنجد.",
+      "row": "نسبت به سهم سال ۲۰۲۵، شرکت‌های {group} با {growth} بیشترین رشد نسبی را در استفاده از هوش مصنوعی داشتند.",
+      "guide": "روش محاسبه",
+      "reader": "تمرین آفلاین بررسی استناد",
+      "csv": "هر ۵۰ مقایسه (CSV)",
+      "gainLine": "از ۲۰۲۵ تا ۲۰۲۶ سهم استفاده از هوش مصنوعی در شرکت‌های {group} به میزان {gain} واحد درصد بالا رفت. این افزایش {lead} واحد درصد بیشتر از گروه دوم بود."
+    },
+    "ar": {
+      "jump": "مقارنة مقاييس النمو",
+      "title": "أي الشركات تصدرت استخدام الذكاء الاصطناعي في إسبانيا؟",
+      "example": "في إسبانيا عام ٢٠٢٦ سجّلت الشركات الكبيرة أعلى نسبة لاستخدام الذكاء الاصطناعي وبلغت {large}. وسجّلت الشركات المتوسطة أكبر زيادة منذ ٢٠٢٥ بمقدار {gain} نقطة مئوية. أما الشركات الصغيرة فسجّلت أسرع نمو نسبي وبلغ {growth}.",
+      "maths": "ارتفعت نسبة الشركات الصغيرة التي تستخدم الذكاء الاصطناعي من {start} إلى {end}. الفرق بين النسبتين {delta} نقطة مئوية. وبقسمة الفرق على نسبة السنة الأولى نحصل على نمو نسبي قدره {growth}.",
+      "result": "في عام ٢٠٢٦ تصدّرت كل مقياس فئة مختلفة في {split} بلدًا من أصل {total} بلدًا في الاتحاد الأوروبي تتوفر لها بيانات قابلة للمقارنة. وتغيّرت الفئة المتصدرة في {different} بلدًا عند الانتقال من الزيادة بالنقاط المئوية إلى النمو النسبي.",
+      "limit": "عند اقتباس رقم للنمو اذكر المقياس وسنة الأساس. تقارن هذه الحسابات تقديرات يوروستات المنشورة ولا تختبر الدلالة الإحصائية.",
+      "row": "مقارنة بنسبة عام ٢٠٢٥، سجّلت الشركات {group} أسرع نمو نسبي في استخدام الذكاء الاصطناعي وبلغ {growth}.",
+      "guide": "راجع طريقة الحساب",
+      "reader": "جرّب فحص الاستشهاد دون اتصال",
+      "csv": "المقارنات الخمسون (CSV)",
+      "gainLine": "من ٢٠٢٥ إلى ٢٠٢٦ ارتفعت نسبة استخدام الذكاء الاصطناعي لدى الشركات {group} بمقدار {gain} نقطة مئوية. تجاوزت هذه الزيادة ما سجلته الفئة التالية بمقدار {lead} نقطة."
     }
   }
 }

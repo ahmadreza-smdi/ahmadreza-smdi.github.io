@@ -3,12 +3,12 @@ canonical: "https://a-samadi.com/tools/ai-use-by-firm-size/"
 language: "en"
 title: "AI use by firm size in 27 EU countries | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/tools/ai-use-by-firm-size/#tool", "dateModified": "2026-12-29T12:28:46+03:30"}]
+dates: [{"entity": "https://a-samadi.com/tools/ai-use-by-firm-size/#tool", "dateModified": "2026-12-29T17:42:53+03:30"}]
 ---
 
 # AI use by firm size in 27 EU countries
 
-In Ahmadreza Samadi’s comparison of Eurostat data, large firms reported the highest AI use in all 25 EU countries with comparable figures in 2026. Medium-sized firms recorded the largest increase in percentage points in 13 of those countries in 2025–26, up from four in 2024–25.
+In Ahmadreza Samadi’s comparison of Eurostat data, large firms reported the highest AI use in all 25 EU countries with comparable figures in 2026. Medium-sized firms recorded the largest increase in percentage points in 13 of those countries in 2025–26, up from four in 2024–25. [Compare growth measures](https://a-samadi.com/tools/ai-use-by-firm-size/#growth)
 
 Eurostat counts firms in selected industries that report using at least one listed AI technology. Size includes employees and self-employed people. These surveys measure use. They cannot establish productivity gains or profit.
 
@@ -49,6 +49,16 @@ Suppose a vendor says three quarters of your peers already use AI. In Spain, 74.
 Ask which firms the vendor counted and what they used AI for. A survey covering any AI use cannot tell you whether peers bought a particular product. Test that product against a task your team already does.
 
 [Spain](https://a-samadi.com/tools/ai-use-by-firm-size/#country-es) · [Plan a supplier test](https://a-samadi.com/tools/ai-pilot-checklist/)
+
+## Which firms led AI adoption in Spain?
+
+In 2026, large firms had Spain’s highest reported AI use at 74.4%. Medium-sized firms gained the most since 2025, up 18.8 percentage points. Small firms grew fastest relative to their starting share, up 66.3%.
+
+Among small firms, the share using AI rose from 17.2% to 28.6%. Subtracting gives 11.4 percentage points. Dividing that gain by the starting share gives 66.3% relative growth.
+
+In 11 of 25 comparable EU countries, three different firm sizes led on these measures in 2026. Switching from percentage points to relative growth changed the leader in 21 countries.
+
+Before quoting a growth figure, name the measure and the starting year. The comparison uses Eurostat’s published estimates and does not test statistical significance. [Check the calculation](https://github.com/ahmadreza-smdi/evidence-note/blob/citation-audit-v1.0.0/examples/ai-citation-audit/README.md) · [Try the citation exercise offline](https://github.com/ahmadreza-smdi/evidence-note/releases/download/citation-audit-v1.0.0/Samadi-AI-Citation-Audit.html) · [All 50 comparisons (CSV)](https://github.com/ahmadreza-smdi/evidence-note/releases/download/citation-audit-v1.0.0/audit.csv)
 
 ## Do most firms your size use AI?
 
@@ -92,7 +102,9 @@ Eurostat’s EU figure weights firms. In 2025–26 the medium rate gained 16.0 p
 
 ## Austria
 
-From 2025 to 2026, AI use rose most among medium-sized firms. Their share grew by 20.8 percentage points, 3.0 points more than the next group.
+From 2025 to 2026, the share using AI rose by 20.8 percentage points among medium-sized firms, 3.0 points more than in the next group.
+
+Relative to the 2025 share, AI use grew fastest among small firms, up 67.9%.
 
 - Small (10–49) 2024 (17.8%) · 2025 (26.2%) · 2026 (44.0%)
 
@@ -106,7 +118,9 @@ From 2025 to 2026, AI use rose most among medium-sized firms. Their share grew b
 
 ## Belgium
 
-From 2025 to 2026, AI use rose most among small firms. Their share grew by 16.4 percentage points, 3.2 points more than the next group.
+From 2025 to 2026, the share using AI rose by 16.4 percentage points among small firms, 3.2 points more than in the next group.
+
+Relative to the 2025 share, AI use grew fastest among small firms, up 56.9%.
 
 - Small (10–49) 2024 (20.7%) · 2025 (28.8%) · 2026 (45.2%)
 
@@ -120,7 +134,9 @@ From 2025 to 2026, AI use rose most among small firms. Their share grew by 16.4 
 
 ## Bulgaria
 
-From 2025 to 2026, AI use rose most among large firms. Their share grew by 16.5 percentage points, 5.5 points more than the next group.
+From 2025 to 2026, the share using AI rose by 16.5 percentage points among large firms, 5.5 points more than in the next group.
+
+Relative to the 2025 share, AI use grew fastest among small firms, up 111.1%.
 
 - Small (10–49) 2024 (5.5%) · 2025 (7.2%) · 2026 (15.2%)
 
@@ -134,7 +150,9 @@ From 2025 to 2026, AI use rose most among large firms. Their share grew by 16.5 
 
 ## Cyprus
 
-From 2025 to 2026, AI use rose most among medium-sized firms. Their share grew by 13.6 percentage points, 3.0 points more than the next group.
+From 2025 to 2026, the share using AI rose by 13.6 percentage points among medium-sized firms, 3.0 points more than in the next group.
+
+Relative to the 2025 share, AI use grew fastest among small firms, up 137.7%.
 
 - Small (10–49) 2024 (6.3%) · 2025 (7.7%) · 2026 (18.3%)
 
@@ -148,7 +166,9 @@ From 2025 to 2026, AI use rose most among medium-sized firms. Their share grew b
 
 ## Czechia
 
-From 2025 to 2026, AI use rose most among medium-sized firms. Their share grew by 21.2 percentage points, 1.5 points more than the next group.
+From 2025 to 2026, the share using AI rose by 21.2 percentage points among medium-sized firms, 1.5 points more than in the next group.
+
+Relative to the 2025 share, AI use grew fastest among small firms, up 126.9%.
 
 - Small (10–49) 2024 (8.7%) · 2025 (13.4%) · 2026 (30.4%)
 
@@ -162,7 +182,9 @@ From 2025 to 2026, AI use rose most among medium-sized firms. Their share grew b
 
 ## Germany
 
-From 2025 to 2026, AI use rose most among large firms. Their share grew by 15.6 percentage points, 1.7 points more than the next group.
+From 2025 to 2026, the share using AI rose by 15.6 percentage points among large firms, 1.7 points more than in the next group.
+
+Relative to the 2025 share, AI use grew fastest among small firms, up 45.0%.
 
 - Small (10–49) 2024 (16.9%) · 2025 (23.1%) · 2026 (33.5%)
 
@@ -176,7 +198,9 @@ From 2025 to 2026, AI use rose most among large firms. Their share grew by 15.6 
 
 ## Denmark
 
-From 2025 to 2026, AI use rose most among small firms. Their share grew by 17.3 percentage points, 3.0 points more than the next group.
+From 2025 to 2026, the share using AI rose by 17.3 percentage points among small firms, 3.0 points more than in the next group.
+
+Relative to the 2025 share, AI use grew fastest among small firms, up 46.1%.
 
 - Small (10–49) 2024 (23.5%) · 2025 (37.5%) · 2026 (54.8%)
 
@@ -190,7 +214,9 @@ From 2025 to 2026, AI use rose most among small firms. Their share grew by 17.3 
 
 ## Estonia
 
-From 2025 to 2026, AI use rose most among medium-sized firms. Their share grew by 14.8 percentage points, 1.9 points more than the next group.
+From 2025 to 2026, the share using AI rose by 14.8 percentage points among medium-sized firms, 1.9 points more than in the next group.
+
+Relative to the 2025 share, AI use grew fastest among small firms, up 46.9%.
 
 - Small (10–49) 2024 (12.1%) · 2025 (20.7%) · 2026 (30.4%)
 
@@ -204,7 +230,9 @@ From 2025 to 2026, AI use rose most among medium-sized firms. Their share grew b
 
 ## Greece
 
-From 2025 to 2026, AI use rose most among medium-sized firms. Their share grew by 16.9 percentage points, 0.9 points more than the next group. · The lead is at most one percentage point.
+From 2025 to 2026, the share using AI rose by 16.9 percentage points among medium-sized firms, 0.9 points more than in the next group. · The lead is at most one percentage point.
+
+Relative to the 2025 share, AI use grew fastest among small firms, up 120.5%.
 
 - Small (10–49) 2024 (8.2%) · 2025 (7.3%) · 2026 (16.1%)
 
@@ -218,7 +246,9 @@ From 2025 to 2026, AI use rose most among medium-sized firms. Their share grew b
 
 ## Spain
 
-From 2025 to 2026, AI use rose most among medium-sized firms. Their share grew by 18.8 percentage points, 1.9 points more than the next group.
+From 2025 to 2026, the share using AI rose by 18.8 percentage points among medium-sized firms, 1.9 points more than in the next group.
+
+Relative to the 2025 share, AI use grew fastest among small firms, up 66.3%.
 
 - Small (10–49) 2024 (8.6%) · 2025 (17.2%) · 2026 (28.6%)
 
@@ -232,7 +262,9 @@ From 2025 to 2026, AI use rose most among medium-sized firms. Their share grew b
 
 ## Finland
 
-From 2025 to 2026, AI use rose most among medium-sized firms. Their share grew by 22.1 percentage points, 5.5 points more than the next group.
+From 2025 to 2026, the share using AI rose by 22.1 percentage points among medium-sized firms, 5.5 points more than in the next group.
+
+Relative to the 2025 share, AI use grew fastest among small firms, up 49.6%.
 
 - Small (10–49) 2024 (20.0%) · 2025 (33.5%) · 2026 (50.1%)
 
@@ -246,7 +278,9 @@ From 2025 to 2026, AI use rose most among medium-sized firms. Their share grew b
 
 ## France
 
-From 2025 to 2026, AI use rose most among large firms. Their share grew by 15.0 percentage points, 0.3 points more than the next group. · The lead is at most one percentage point.
+From 2025 to 2026, the share using AI rose by 15.0 percentage points among large firms, 0.3 points more than in the next group. · The lead is at most one percentage point.
+
+Relative to the 2025 share, AI use grew fastest among small firms, up 83.3%.
 
 - Small (10–49) 2024 (8.5%) · 2025 (15.0%) · 2026 (27.5%)
 
@@ -260,7 +294,9 @@ From 2025 to 2026, AI use rose most among large firms. Their share grew by 15.0 
 
 ## Croatia
 
-From 2025 to 2026, AI use rose most among large firms. Their share grew by 15.9 percentage points, 5.8 points more than the next group.
+From 2025 to 2026, the share using AI rose by 15.9 percentage points among large firms, 5.8 points more than in the next group.
+
+Relative to the 2025 share, AI use grew fastest among small firms, up 61.7%.
 
 - Small (10–49) 2024 (10.5%) · 2025 (12.8%) · 2026 (20.7%)
 
@@ -274,7 +310,9 @@ From 2025 to 2026, AI use rose most among large firms. Their share grew by 15.9 
 
 ## Hungary
 
-From 2025 to 2026, AI use rose most among large firms. Their share grew by 16.8 percentage points, 7.0 points more than the next group.
+From 2025 to 2026, the share using AI rose by 16.8 percentage points among large firms, 7.0 points more than in the next group.
+
+Relative to the 2025 share, AI use grew fastest among small firms, up 73.6%.
 
 - Small (10–49) 2024 (6.5%) · 2025 (8.7%) · 2026 (15.1%)
 
@@ -288,7 +326,9 @@ From 2025 to 2026, AI use rose most among large firms. Their share grew by 16.8 
 
 ## Ireland
 
-From 2025 to 2026, AI use rose most among medium-sized firms. Their share grew by 15.2 percentage points, 1.5 points more than the next group.
+From 2025 to 2026, the share using AI rose by 15.2 percentage points among medium-sized firms, 1.5 points more than in the next group.
+
+Relative to the 2025 share, AI use grew fastest among medium-sized firms, up 54.3%.
 
 - Small (10–49) 2024 (11.8%) · 2025 (16.7%) · 2026 (24.9%)
 
@@ -302,7 +342,9 @@ From 2025 to 2026, AI use rose most among medium-sized firms. Their share grew b
 
 ## Italy
 
-From 2025 to 2026, AI use rose most among medium-sized firms. Their share grew by 16.8 percentage points, 1.9 points more than the next group.
+From 2025 to 2026, the share using AI rose by 16.8 percentage points among medium-sized firms, 1.9 points more than in the next group.
+
+Relative to the 2025 share, AI use grew fastest among small firms, up 88.7%.
 
 - Small (10–49) 2024 (6.9%) · 2025 (14.2%) · 2026 (26.8%)
 
@@ -316,7 +358,9 @@ From 2025 to 2026, AI use rose most among medium-sized firms. Their share grew b
 
 ## Lithuania
 
-From 2025 to 2026, AI use rose most among large firms. Their share grew by 19.8 percentage points, 3.5 points more than the next group.
+From 2025 to 2026, the share using AI rose by 19.8 percentage points among large firms, 3.5 points more than in the next group.
+
+Relative to the 2025 share, AI use grew fastest among small firms, up 70.2%.
 
 - Small (10–49) 2024 (6.5%) · 2025 (18.1%) · 2026 (30.8%)
 
@@ -330,7 +374,9 @@ From 2025 to 2026, AI use rose most among large firms. Their share grew by 19.8 
 
 ## Luxembourg
 
-From 2025 to 2026, AI use rose most among medium-sized firms. Their share grew by 18.5 percentage points, 2.4 points more than the next group.
+From 2025 to 2026, the share using AI rose by 18.5 percentage points among medium-sized firms, 2.4 points more than in the next group.
+
+Relative to the 2025 share, AI use grew fastest among small firms, up 51.5%.
 
 - Small (10–49) 2024 (21.1%) · 2025 (30.5%) · 2026 (46.2%)
 
@@ -344,7 +390,9 @@ From 2025 to 2026, AI use rose most among medium-sized firms. Their share grew b
 
 ## Latvia
 
-From 2025 to 2026, AI use rose most among large firms. Their share grew by 15.8 percentage points, 6.8 points more than the next group.
+From 2025 to 2026, the share using AI rose by 15.8 percentage points among large firms, 6.8 points more than in the next group.
+
+Relative to the 2025 share, AI use grew fastest among small firms, up 56.1%.
 
 - Small (10–49) 2024 (7.2%) · 2025 (9.8%) · 2026 (15.3%)
 
@@ -358,7 +406,9 @@ From 2025 to 2026, AI use rose most among large firms. Their share grew by 15.8 
 
 ## Malta
 
-From 2025 to 2026, AI use rose most among large firms. Their share grew by 14.5 percentage points, 2.0 points more than the next group.
+From 2025 to 2026, the share using AI rose by 14.5 percentage points among large firms, 2.0 points more than in the next group.
+
+Relative to the 2025 share, AI use grew fastest among small firms, up 53.9%.
 
 - Small (10–49) 2024 (14.3%) · 2025 (18.0%) · 2026 (27.7%)
 
@@ -386,7 +436,9 @@ The 2025 small-firm rate has a series break. Both comparisons exclude the Nether
 
 ## Poland
 
-From 2025 to 2026, AI use rose most among large firms. Their share grew by 16.8 percentage points, 0.8 points more than the next group. · The lead is at most one percentage point.
+From 2025 to 2026, the share using AI rose by 16.8 percentage points among large firms, 0.8 points more than in the next group. · The lead is at most one percentage point.
+
+Relative to the 2025 share, AI use grew fastest among small firms, up 129.3%.
 
 - Small (10–49) 2024 (3.9%) · 2025 (5.8%) · 2026 (13.3%)
 
@@ -414,7 +466,9 @@ The 2026 medium-firm rate is missing. Both comparisons exclude Portugal.
 
 ## Romania
 
-From 2025 to 2026, AI use rose most among large firms. Their share grew by 13.5 percentage points, 4.3 points more than the next group.
+From 2025 to 2026, the share using AI rose by 13.5 percentage points among large firms, 4.3 points more than in the next group.
+
+Relative to the 2025 share, AI use grew fastest among small firms, up 146.3%.
 
 - Small (10–49) 2024 (2.6%) · 2025 (4.1%) · 2026 (10.1%)
 
@@ -428,7 +482,9 @@ From 2025 to 2026, AI use rose most among large firms. Their share grew by 13.5 
 
 ## Sweden
 
-From 2025 to 2026, AI use rose most among medium-sized firms. Their share grew by 14.9 percentage points, 1.2 points more than the next group.
+From 2025 to 2026, the share using AI rose by 14.9 percentage points among medium-sized firms, 1.2 points more than in the next group.
+
+Relative to the 2025 share, AI use grew fastest among small firms, up 44.6%.
 
 - Small (10–49) 2024 (22.0%) · 2025 (30.7%) · 2026 (44.4%)
 
@@ -442,7 +498,9 @@ From 2025 to 2026, AI use rose most among medium-sized firms. Their share grew b
 
 ## Slovenia
 
-From 2025 to 2026, AI use rose most among medium-sized firms. Their share grew by 21.4 percentage points, 6.1 points more than the next group.
+From 2025 to 2026, the share using AI rose by 21.4 percentage points among medium-sized firms, 6.1 points more than in the next group.
+
+Relative to the 2025 share, AI use grew fastest among small firms, up 83.6%.
 
 - Small (10–49) 2024 (19.3%) · 2025 (18.3%) · 2026 (33.6%)
 
@@ -456,7 +514,9 @@ From 2025 to 2026, AI use rose most among medium-sized firms. Their share grew b
 
 ## Slovakia
 
-From 2025 to 2026, AI use rose most among medium-sized firms. Their share grew by 17.2 percentage points, 1.3 points more than the next group.
+From 2025 to 2026, the share using AI rose by 17.2 percentage points among medium-sized firms, 1.3 points more than in the next group.
+
+Relative to the 2025 share, AI use grew fastest among medium-sized firms, up 74.5%.
 
 - Small (10–49) 2024 (8.8%) · 2025 (15.6%) · 2026 (23.9%)
 

@@ -136,5 +136,44 @@ class FirmSizeTest(unittest.TestCase):
             self.assertIn('comparisons.csv', text)
 
 
+    def test_growth_measures(self):
+        results = site.growth_measures(self.rows.values())
+        self.assertEqual(len(results), 25)
+        self.assertFalse(set(results) & {'PT', 'NL', 'EU27_2020'})
+        self.assertEqual(results['ES'], dict(share='large', points='medium', relative='small', percent=663))
+        self.assertEqual(results['IE']['relative'], 'medium')
+        self.assertEqual(results['BE']['points'], results['BE']['relative'])
+        self.assertEqual(sum(r['points'] != r['relative'] for r in results.values()), 21)
+        groups = [g for g, r in results.items() if len({r[k] for k in ('share', 'points', 'relative')}) == 3]
+        self.assertEqual(sorted(groups), 'AT CY CZ EE EL ES FI IT LU SE SI'.split())
+        for geo, result in results.items():
+            row = self.rows[geo]
+            rates = {k: Decimal(row[k + '_2026_pct']) / row[k + '_2025_pct'] - 1 for k in study.LABELS}
+            winner = max(rates, key=rates.get)
+            self.assertEqual(result['relative'], winner)
+            self.assertEqual(result['percent'], int((rates[winner] * 1000).to_integral_value(rounding='ROUND_HALF_UP')))
+
+    def test_growth_input_requires_review(self):
+        for changed in [{'small_2025_pct': 0}, {'large_2026_pct': None}, {'large_2026_pct': 489},
+                        {'largest_gain_2026': 'small'}, {'medium_2026_pct': 471},
+                        {'small_2026_pct': 279}]:
+            rows = {**self.rows, 'ES': {**self.rows['ES'], **changed}}
+            with self.assertRaises(ValueError):
+                site.growth_measures(rows.values())
+        with self.assertRaises(ValueError):
+            site.growth_measures(self.included[:-1])
+        with self.assertRaises(ValueError):
+            site.growth_measures(self.included + self.included[:1])
+
+    def test_measure_links(self):
+        for lang, prefix in site.LANG.items():
+            page = (site.ROOT / prefix / site.ROUTE / 'index.html').read_text(encoding='utf-8')
+            self.assertEqual(page.count('id="growth"'), 1)
+            self.assertIn('href="https://a-samadi.com/' + prefix + site.ROUTE + '#growth"', page)
+            self.assertEqual(page.count('citation-audit-v1.0.0/'), 4)
+            self.assertEqual(page.count('Samadi-AI-Citation-Audit.html'), 1)
+            self.assertIn('citation-audit-v1.0.0/audit.csv', page)
+
+
 if __name__ == '__main__':
     unittest.main()

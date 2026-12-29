@@ -1,6 +1,7 @@
 """Build the three EU AI use comparisons, table and offline reader from Eurostat data."""
 import argparse
 from base64 import b64encode
+from fractions import Fraction
 import gzip
 from hashlib import sha256
 from html import escape
@@ -53,7 +54,44 @@ def combined_rates(raw, results):
     return rates, peers, crossed
 
 
-def render(root, config, results, lang, peer_data):
+def growth_measures(results):
+    """Compare the final rate, point increase and relative increase in the same 25 countries."""
+    selected = {}
+    for row in results:
+        if row['panel'] != 'included':
+            continue
+        geo = row['geo']
+        require(geo not in selected, 'Repeated country')
+        base = {k: row[k + '_2025_pct'] for k in LABELS}
+        end = {k: row[k + '_2026_pct'] for k in LABELS}
+        require(all(type(v) is int and 0 < v <= 1000 for v in [*base.values(), *end.values()]),
+                'Check rates before comparing growth')
+        points = {k: end[k] - base[k] for k in LABELS}
+        relative = {k: Fraction(points[k], base[k]) for k in LABELS}
+        winners = []
+        for series in (end, points, relative):
+            top = max(series.values())
+            require(list(series.values()).count(top) == 1, 'Review tied estimates')
+            winners.append(max(series, key=series.get))
+        share, gain, growth = winners
+        require(gain == row['largest_gain_2026'] and points[growth] > 0, 'Check leaders')
+        # Test all three leads at the displayed precision. Double tenths to allow ±0.05 points.
+        for k in LABELS:
+            if k != share:
+                require(2 * end[share] - 1 > 2 * end[k] + 1, 'Review share precision')
+            if k != gain:
+                require(points[gain] - 1 > points[k] + 1, 'Review point precision')
+            if k != growth:
+                require((2 * end[growth] - 1) * (2 * base[k] - 1) >
+                        (2 * end[k] + 1) * (2 * base[growth] + 1), 'Review relative precision')
+        # Rank first. Round only the displayed relative change to tenths of a percent.
+        percent = (2000 * points[growth] + base[growth]) // (2 * base[growth])
+        selected[geo] = dict(share=share, points=gain, relative=growth, percent=percent)
+    require(len(selected) == 25 and 'ES' in selected, 'Review country coverage')
+    return selected
+
+
+def render(root, config, results, lang, peer_data, growth):
     d = config['languages'][lang]
     prefix = LANG[lang]
     here = SITE + prefix
@@ -80,17 +118,38 @@ def render(root, config, results, lang, peer_data):
     extra = re.sub(r'(<a class="skip" href="#main">)[^<]+', lambda m: m[1]+e('skip'), extra)
     tail = re.sub(r'(<a href="#main">)[^<]+', lambda m: m[1]+e('back'), tail)
     base = SITE + ('' if lang == 'ar' else prefix)
-    tool.update(name=d['title'], description=d['desc'], dateCreated=config['created'],
-                dateModified=config['modified'], citation=[SOURCE, base + PRIOR],
-                downloadUrl=SITE + ROUTE + KIT, softwareVersion='1.0')
-    graph = json.dumps(meta, indent=2, ensure_ascii=False)
-    byline = f'<a href="{here}about.html">{escape(author)}</a> · {e("credit")}'
 
     def point(v):
         return num(f'{v / 10:.1f}').replace('.', '.' if lang == 'en' else '٫')
 
     def fraction(v):
         return e('missing') if v is None else point(v) + ('%' if lang == 'en' else '٪')
+
+    audit = lambda key: escape(config['growth'][lang][key], quote=False)
+    span = growth['ES']
+    line_es = next(r for r in results if r['geo'] == 'ES')
+    require([span[k] for k in ('share', 'points', 'relative')] == ['large', 'medium', 'small'],
+            'Review Spain example')
+    focus = audit('example').format(large=fraction(line_es['large_2026_pct']),
+                                    gain=point(line_es['medium_gain_2026_pp']),
+                                    growth=fraction(span['percent']))
+    maths = audit('maths').format(start=fraction(line_es['small_2025_pct']),
+                                  end=fraction(line_es['small_2026_pct']),
+                                  delta=point(line_es['small_gain_2026_pp']),
+                                  growth=fraction(span['percent']))
+    split = sum(len({v['share'], v['points'], v['relative']}) == 3 for v in growth.values())
+    different = sum(v['points'] != v['relative'] for v in growth.values())
+    finding = audit('result').format(split=num(split), total=num(len(growth)), different=num(different))
+    companion = 'https://github.com/ahmadreza-smdi/evidence-note/'
+    audit_tag = 'citation-audit-v1.0.0'
+    audit_files = companion + 'releases/download/' + audit_tag + '/'
+    audit_guide = (companion + 'blob/' + audit_tag + '/examples/ai-citation-audit/README'
+                   + ('' if lang == 'en' else '.' + lang) + '.md')
+    tool.update(name=d['title'], description=d['desc'], dateCreated=config['created'],
+                dateModified=config['modified'], citation=[SOURCE, base + PRIOR, audit_guide],
+                downloadUrl=SITE + ROUTE + KIT, softwareVersion='1.0')
+    graph = json.dumps(meta, indent=2, ensure_ascii=False)
+    byline = f'<a href="{here}about.html">{escape(author)}</a> · {e("credit")}'
 
     rates, peers, crossed = peer_data
     peer = lambda key: escape(config['peers'][lang][key], quote=False)
@@ -117,17 +176,22 @@ def render(root, config, results, lang, peer_data):
         for k in LABELS:
             shares = ' · '.join(f'{num(y)} ({fraction(r[f"{k}_{y}_pct"])})' for y in YEARS)
             body.append(f'<li><strong>{e(k)}</strong><br>{shares}</li>')
+        extra_growth = ''
         leader = r['largest_gain_2026']
         if r['panel'] == 'included':
+            rank = growth[r['geo']]
+            relative_line = audit('row').format(group=e(rank['relative'] + 'Firms'),
+                                                 growth=fraction(rank['percent']))
+            extra_growth = f'<p>{relative_line}</p>\n'
             gain = point(r[leader + '_gain_2026_pp'])
-            line = e('fast').format(group=e(leader + 'Firms'), gain=gain, lead=point(r['lead_2026_pp']))
+            line = audit('gainLine').format(group=e(leader + 'Firms'), gain=gain, lead=point(r['lead_2026_pp']))
             if r['lead_2026_pp'] <= 10:
                 line += ' · ' + e('closeNote')
         else:
             line = e(r['panel'])
         return f"""<section id="{anchor(r)}"><h2>{name}</h2>
 <p>{line}</p>
-<ul>{''.join(body)}</ul>
+{extra_growth}<ul>{''.join(body)}</ul>
 <p>{peer('row').format(share=fraction(rates[r['geo']]))}</p>
 <p class="note"><a href="{escape(SOURCE + BY_COUNTRY + r['geo'])}">{name} · {e('source')}</a> · <a href="{here + ROUTE}#countries">{e('countriesLink')}</a></p></section>"""
 
@@ -145,7 +209,7 @@ def render(root, config, results, lang, peer_data):
                       ('outer', 'countries', PRIOR)])
     return pre + script + graph + end + extra + f"""<div class="intro">
 <h1>{e('title')}</h1>
-<p>{e('answer')}</p><p>{e('scope')}</p>
+<p>{e('answer')} <a href="{here + ROUTE}#growth">{audit('jump')}</a></p><p>{e('scope')}</p>
 <p class="note">{byline}</p>
 <p><a href="{here + ROUTE}#countries">{e('countries')}</a> · <a href="{here + ROUTE}#spain">{e('why')}</a> · <a href="{here + ROUTE}#peers">{peer('jump')}</a> · <a href="{here + ROUTE}#method">{e('method')}</a></p>
 </div>
@@ -160,6 +224,8 @@ def render(root, config, results, lang, peer_data):
 <section id="spain"><h2>{e('why')}</h2>
 <p>{e('spain')}</p><p>{e('action')}</p>
 <p><a href="{here + ROUTE}#country-es">{escape(d["places"]["ES"])}</a> · <a href="{here}tools/ai-pilot-checklist/">{e('pilot')}</a></p></section>
+<section id="growth"><h2>{audit('title')}</h2>
+<p>{focus}</p><p>{maths}</p><p>{finding}</p><p>{audit('limit')} <a href="{audit_guide}">{audit('guide')}</a> · <a href="{audit_files}Samadi-AI-Citation-Audit.html">{audit('reader')}</a> · <a href="{audit_files}audit.csv">{audit('csv')}</a></p></section>
 <section id="peers"><h2>{peer('title')}</h2>
 <p>{sample}</p><p>{change}</p><p>{peer('limit')}</p>
 <p><a href="{guide}">{peer('guide')}</a> · <a href="{downloads}Samadi-AI-Peers.html">{peer('reader')}</a> · <a href="{downloads}comparisons.csv">{peer('csv')}</a></p></section>
@@ -225,10 +291,11 @@ def outputs(root):
     raw = sources(root)
     results = compare(extract(raw))
     table = csv_bytes(results)
+    growth = growth_measures(results)
     peer_data = combined_rates(raw, results)
     out = {ROUTE + TABLE: table}
     for lang, prefix in LANG.items():
-        out[prefix + ROUTE + 'index.html'] = render(root, config, results, lang, peer_data).encode()
+        out[prefix + ROUTE + 'index.html'] = render(root, config, results, lang, peer_data, growth).encode()
     package = {'Compare.html': reader(root, results, config).encode(), TABLE: table,
                'compare.py': (root / 'scripts/firm_size.py').read_bytes(),
                'isoc_e_aits.json': raw, 'README.md': (root / 'scripts/firm-size/guide.md').read_bytes()}
