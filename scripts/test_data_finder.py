@@ -72,12 +72,21 @@ class FinderTest(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'catalogue revision'):
                 finder.catalogue(Path(td))
 
+    def test_missing_table_or_study_edition(self):
+        tables = finder.catalogue(finder.ROOT)
+        editions = {s['path'] for t in tables for s in t['sources']}
+        with self.assertRaisesRegex(ValueError, 'study CSV coverage'):
+            finder.verify_coverage(finder.ROOT, tables[:-1], editions)
+        changed = dict(tables[-1], sources=tables[-1]['sources'][1:])
+        with self.assertRaisesRegex(ValueError, 'study CSV coverage'):
+            finder.verify_coverage(finder.ROOT, tables[:-1] + [changed], editions)
+
     def test_web_and_local_edition(self):
         files = finder.outputs(finder.ROOT)
         tables = json.loads((finder.ROOT / finder.ROUTE / finder.SOURCE).read_bytes())['resources']
         addresses = [r['path'] for r in tables]
-        self.assertEqual(len(set(addresses)), 40)
-        self.assertEqual(sum(len(r['schema']['fields']) for r in tables), 440)
+        self.assertEqual(len(set(addresses)), 42)
+        self.assertEqual(sum(len(r['schema']['fields']) for r in tables), 462)
         with ZipFile(BytesIO(files[finder.ROUTE + finder.KIT])) as z:
             self.assertEqual(len(z.namelist()), 3)
             for lang, prefix in finder.LANG.items():
@@ -86,6 +95,7 @@ class FinderTest(unittest.TestCase):
                 self.assertEqual([a.get('href') for a in page.tags('a') if 'download' in a.attrs],
                                  [SITE + finder.ROUTE + finder.KIT])
                 self.assertEqual(len(desk.tags('input')), 2)
+                self.assertEqual(len([s for s in desk.tags('details') if s.get('class') == 'source']), len(tables))
                 self.assertFalse(desk.tags('link'))
                 self.assertTrue(all(not s.get('src') for s in desk.tags('script')))
                 self.assertCountEqual([el.get('data-hash') for el in desk.tags('article')],

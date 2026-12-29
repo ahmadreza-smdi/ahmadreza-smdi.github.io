@@ -3,14 +3,14 @@ canonical: "https://a-samadi.com/fa/tools/business-ai-data/"
 language: "fa"
 title: "جست‌وجوی داده‌های هوش مصنوعی در کسب‌وکار | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/tools/business-ai-data/#tool", "dateModified": "2026-12-29T22:11:46+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/tools/business-ai-data/#tool", "dateModified": "2026-12-30T01:11:54+03:30"}]
 ---
 
 # جست‌وجوی داده‌های هوش مصنوعی در کسب‌وکار
 
 از کجا بفهمیم برای چه کسی پیام تأیید رفته ولی رزرو ثبت نشده است؟ از فایل outcomes.csv شروع کنید. ستون unsupported_yes اجراهایی را نشان می‌دهد که دست‌کم یک نفر بدون ثبت رزرو، پاسخ مثبت گرفته است.
 
-این راهنمای احمدرضا صمدی ۴۰ فایل CSV از ۱۸ پژوهش دربارهٔ هوش مصنوعی در کسب‌وکار را پوشش می‌دهد. موضوع را انتخاب کنید یا در نسخهٔ آفلاین میان ۴۴۰ نام ستون جست‌وجو کنید.
+این راهنمای احمدرضا صمدی ۴۲ فایل CSV از ۱۸ پژوهش دربارهٔ هوش مصنوعی در کسب‌وکار را پوشش می‌دهد. موضوع را انتخاب کنید یا در نسخهٔ آفلاین میان ۴۶۲ نام ستون جست‌وجو کنید.
 
 [احمدرضا صمدی](https://a-samadi.com/fa/about.html) · با کمک هوش مصنوعی و بدون بازبینی مستقل تهیه شده است.
 
@@ -34,9 +34,11 @@ dates: [{"entity": "https://a-samadi.com/fa/tools/business-ai-data/#tool", "date
 
 فایل ZIP را باز کنید و Finder-fa.html را اجرا کنید. نام فایل یا unsupported_yes را جست‌وجو کنید. با انتخاب فایل ذخیره‌شده می‌توانید حتی پس از تغییر نام، محتوای آن را تطبیق دهید.
 
-[دانلود ابزار جست‌وجو به سه زبان (ZIP)](https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.0.zip)
+[دانلود ابزار جست‌وجو به سه زبان (ZIP)](https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.1.zip)
 
 جست‌وجو و تطبیق فایل روی همین دستگاه انجام می‌شود. بسته شامل فهرست است. برای باز کردن پیوند فایل‌ها و پژوهش‌ها به اینترنت نیاز دارید.
+
+[نسخهٔ پیشین برای بازتولید نتایج قبلی (نسخهٔ ۱٫۰، ۲۹ دسامبر ۲۰۲۶، ZIP)](https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.0.zip)
 
 ## چند درصد از تأییدهای رزرو اشتباه بود؟
 
@@ -56,7 +58,13 @@ dates: [{"entity": "https://a-samadi.com/fa/tools/business-ai-data/#tool", "date
 
 چهار قاعده شبیه‌سازی شده‌اند. هیچ فروشنده یا مدلی آزمایش نشده است. در عمل احتمال ترتیب‌های مختلف رویدادها ممکن است متفاوت باشد.
 
-[درصدها برای هر چهار قاعده (CSV)](https://a-samadi.com/tools/business-ai-data/confirmation-rates.csv) · [پژوهش رزرو](https://a-samadi.com/fa/studies/ai-booking-confirmations/) · [بررسی نام قواعد در گیت‌هاب](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/64860af2a2970077e029f0452db7abe2b8ed312b/docs/reading/business-ai/data/README.fa.md)
+[درصدها برای هر چهار قاعده (CSV)](https://a-samadi.com/tools/business-ai-data/confirmation-rates.csv) · [پژوهش رزرو](https://a-samadi.com/fa/studies/ai-booking-confirmations/) · [بررسی نام قواعد در گیت‌هاب](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/92818bc648714029ba2f477e48a63fadef9b1105/docs/reading/business-ai/data/README.fa.md)
+
+## زمان بازبینی انسانی را در کدام جدول پیدا کنم؟
+
+دو جدول هر کدام ۴۴ ردیف دارند. برای جست‌وجوی ملک، ستون‌های checks و file_lookups در review-lookup.csv نشان می‌دهند با تغییر سقف نتایج چند شناسه بررسی می‌شود و چند بار باید پرونده را باز کرد. برای محاسبهٔ هزینهٔ تلاش دوباره، ستون‌های minutes و saved_usd در review-minutes.csv را ببینید تا مشخص شود با چند دقیقه بازبینی صرفه‌جویی از بین می‌رود. در هر دو مثال زمان‌ها فرضی‌اند.
+
+[زمان جست‌وجوی ملک](https://a-samadi.com/fa/tools/business-ai-data/#ai-property-id-search-review-lookup) · [هزینهٔ تلاش دوباره پس از بازبینی](https://a-samadi.com/fa/tools/business-ai-data/#ai-retry-cost-review-minutes)
 
 ## روش خواندن جدول‌ها
 
@@ -120,6 +128,8 @@ dates: [{"entity": "https://a-samadi.com/fa/tools/business-ai-data/#tool", "date
 
 حجم بررسی در یک زبان، شکل رقم و سقف نمایش · ۲۲ ردیف داده · [review-work.csv](https://a-samadi.com/studies/ai-property-id-search/review-work.csv) · [پژوهش](https://a-samadi.com/fa/studies/ai-property-id-search/)
 
+زمان فرضی جست‌وجو به تفکیک زبان پرسش، نوع رقم و سقف تعداد نتایج · ۴۴ ردیف داده · [review-lookup.csv](https://a-samadi.com/studies/ai-property-id-search/review-lookup.csv) · [پژوهش](https://a-samadi.com/fa/studies/ai-property-id-search/)
+
 یک حالت توزیع نتایج مساوی · ۶۴ ردیف داده · [same-total.csv](https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv) · [پژوهش](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/)
 
 وزن زیان و جایگاه پرسش ۰۹۵ · ۶۰ ردیف داده · [review-order.csv](https://a-samadi.com/studies/ai-multilingual-search-evaluation/review-order.csv) · [پژوهش](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/)
@@ -135,6 +145,8 @@ dates: [{"entity": "https://a-samadi.com/fa/tools/business-ai-data/#tool", "date
 برنامهٔ زمانی و روش محاسبهٔ دستمزد · ۲۰ ردیف داده · [schedules.csv](https://a-samadi.com/studies/ai-time-savings/schedules.csv) · [پژوهش](https://a-samadi.com/fa/studies/ai-time-savings/)
 
 ترکیبی از اصلاحات گران و ارزان · ۱۱ ردیف داده · [handoffs.csv](https://a-samadi.com/studies/ai-retry-cost/handoffs.csv) · [پژوهش](https://a-samadi.com/fa/studies/ai-retry-cost/)
+
+هزینهٔ فرضی تلاش دوباره بر اساس ترکیب نقشه‌ها و عکس‌ها و مجموع دقایق بازبینی · ۴۴ ردیف داده · [review-minutes.csv](https://a-samadi.com/studies/ai-retry-cost/review-minutes.csv) · [پژوهش](https://a-samadi.com/fa/studies/ai-retry-cost/)
 
 یک مسئلهٔ پشتیبانی در یک طرح · ۲۴ ردیف داده · [tickets.csv](https://a-samadi.com/studies/ai-cost-per-resolution/tickets.csv) · [پژوهش](https://a-samadi.com/fa/studies/ai-cost-per-resolution/)
 

@@ -5542,7 +5542,7 @@
     ]
   },
   "now.html": {
-    "prose_sha256": "5f6f3601bedfbd22b5f8744117a67db69193849150792117fc4a0654da7499fb",
+    "prose_sha256": "7414780b585123bd8150e7691329d5c7d090d2ed2b1c36c8d303732023a752eb",
     "references": [
       "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/retrieval-regression-v1.0.0/regression/README.md",
       "https://a-samadi.com/tools/ai-pilot-checklist/",
@@ -5639,7 +5639,7 @@
         ]
       },
       {
-        "sha256": "d5010f82e67f83001e217b07d7348981c87cde8034310e71ba003ae02fd7cb1f",
+        "sha256": "6cd618803a7cfe7d32d2e47fa3f5a582d57039f7357e9c3d55bbea45da17c89d",
         "sources": [
           "https://a-samadi.com/tools/business-ai-data/"
         ]
@@ -9680,15 +9680,18 @@
     ]
   },
   "tools/business-ai-data/index.html": {
-    "prose_sha256": "7fbb982588316ee7b2ab3c7ae38f25a428e67cfda86856a6590da24917d2c0f5",
+    "prose_sha256": "b2afbeacbc96e42dfb8de4bcadbf9fbaa7828dd9f1a9aab32a22db173205725a",
     "references": [
       "https://a-samadi.com/about.html",
       "#rates",
       "https://a-samadi.com/tools/",
+      "https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.1.zip",
       "https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.0.zip",
       "https://a-samadi.com/tools/business-ai-data/confirmation-rates.csv",
       "https://a-samadi.com/studies/ai-booking-confirmations/",
-      "https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/64860af2a2970077e029f0452db7abe2b8ed312b/docs/reading/business-ai/data/README.md",
+      "https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/92818bc648714029ba2f477e48a63fadef9b1105/docs/reading/business-ai/data/README.md",
+      "#ai-property-id-search-review-lookup",
+      "#ai-retry-cost-review-minutes",
       "https://a-samadi.com/tools/business-ai-data/datapackage.json",
       "https://a-samadi.com/tools/ai-pilot-checklist/",
       "https://a-samadi.com/studies/ai-booking-confirmations/outcomes.csv",
@@ -9737,6 +9740,8 @@
       "https://a-samadi.com/studies/ai-property-id-search/",
       "https://a-samadi.com/studies/ai-property-id-search/review-work.csv",
       "https://a-samadi.com/studies/ai-property-id-search/",
+      "https://a-samadi.com/studies/ai-property-id-search/review-lookup.csv",
+      "https://a-samadi.com/studies/ai-property-id-search/",
       "https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv",
       "https://a-samadi.com/studies/ai-multilingual-search-evaluation/",
       "https://a-samadi.com/studies/ai-multilingual-search-evaluation/review-order.csv",
@@ -9750,6 +9755,8 @@
       "https://a-samadi.com/studies/ai-time-savings/schedules.csv",
       "https://a-samadi.com/studies/ai-time-savings/",
       "https://a-samadi.com/studies/ai-retry-cost/handoffs.csv",
+      "https://a-samadi.com/studies/ai-retry-cost/",
+      "https://a-samadi.com/studies/ai-retry-cost/review-minutes.csv",
       "https://a-samadi.com/studies/ai-retry-cost/",
       "https://a-samadi.com/studies/ai-cost-per-resolution/tickets.csv",
       "https://a-samadi.com/studies/ai-cost-per-resolution/",
@@ -9799,6 +9806,12 @@
       {
         "sha256": "25087934d9ac127fe940b02ced4ef4b14c0f7d6cf92b6f4bc13bef0107ea41eb",
         "sources": [
+          "https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.1.zip"
+        ]
+      },
+      {
+        "sha256": "343680f21ee0fba4546b4d51c1d6a7ba11d722c0ddb927adee396e5f4f3460c6",
+        "sources": [
           "https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.0.zip"
         ]
       },
@@ -9807,7 +9820,14 @@
         "sources": [
           "https://a-samadi.com/tools/business-ai-data/confirmation-rates.csv",
           "https://a-samadi.com/studies/ai-booking-confirmations/",
-          "https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/64860af2a2970077e029f0452db7abe2b8ed312b/docs/reading/business-ai/data/README.md"
+          "https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/92818bc648714029ba2f477e48a63fadef9b1105/docs/reading/business-ai/data/README.md"
+        ]
+      },
+      {
+        "sha256": "aa29269ca8fd67c093f9d6f73df9335af45101c49f1bbe28edfd0b3cd9c4f408",
+        "sources": [
+          "#ai-property-id-search-review-lookup",
+          "#ai-retry-cost-review-minutes"
         ]
       },
       {
@@ -9984,6 +10004,13 @@
         ]
       },
       {
+        "sha256": "62a54035e12bc0257d3fd996c4360fa0f4ce014815369a53db92a5949952555d",
+        "sources": [
+          "https://a-samadi.com/studies/ai-property-id-search/review-lookup.csv",
+          "https://a-samadi.com/studies/ai-property-id-search/"
+        ]
+      },
+      {
         "sha256": "6238b2c39ed5d18f5ad359603abbce7edfac628f8537fe0e156daeed3c8cdf27",
         "sources": [
           "https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv",
@@ -10029,6 +10056,13 @@
         "sha256": "1fbcd73986b7107489c29ecb7a65af29c01944308a7e25f1b0e52e5a1825aacf",
         "sources": [
           "https://a-samadi.com/studies/ai-retry-cost/handoffs.csv",
+          "https://a-samadi.com/studies/ai-retry-cost/"
+        ]
+      },
+      {
+        "sha256": "5d973b50a36049062b40b3a003e75322d811b1f2487830a890009cfad05b842d",
+        "sources": [
+          "https://a-samadi.com/studies/ai-retry-cost/review-minutes.csv",
           "https://a-samadi.com/studies/ai-retry-cost/"
         ]
       },
@@ -10120,15 +10154,18 @@
     ]
   },
   "fa/tools/business-ai-data/index.html": {
-    "prose_sha256": "b6aa53176c6eaafda77fa220c6b79944fd261ecb0143b74ef42d6047a8b08a21",
+    "prose_sha256": "b52042e81347960c085ec40cab907a13394957c11321b18ece1d7119480b5a88",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "#rates",
       "https://a-samadi.com/fa/tools/",
+      "https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.1.zip",
       "https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.0.zip",
       "https://a-samadi.com/tools/business-ai-data/confirmation-rates.csv",
       "https://a-samadi.com/fa/studies/ai-booking-confirmations/",
-      "https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/64860af2a2970077e029f0452db7abe2b8ed312b/docs/reading/business-ai/data/README.fa.md",
+      "https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/92818bc648714029ba2f477e48a63fadef9b1105/docs/reading/business-ai/data/README.fa.md",
+      "#ai-property-id-search-review-lookup",
+      "#ai-retry-cost-review-minutes",
       "https://a-samadi.com/tools/business-ai-data/datapackage.json",
       "https://a-samadi.com/fa/tools/ai-pilot-checklist/",
       "https://a-samadi.com/studies/ai-booking-confirmations/outcomes.csv",
@@ -10177,6 +10214,8 @@
       "https://a-samadi.com/fa/studies/ai-property-id-search/",
       "https://a-samadi.com/studies/ai-property-id-search/review-work.csv",
       "https://a-samadi.com/fa/studies/ai-property-id-search/",
+      "https://a-samadi.com/studies/ai-property-id-search/review-lookup.csv",
+      "https://a-samadi.com/fa/studies/ai-property-id-search/",
       "https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv",
       "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/",
       "https://a-samadi.com/studies/ai-multilingual-search-evaluation/review-order.csv",
@@ -10190,6 +10229,8 @@
       "https://a-samadi.com/studies/ai-time-savings/schedules.csv",
       "https://a-samadi.com/fa/studies/ai-time-savings/",
       "https://a-samadi.com/studies/ai-retry-cost/handoffs.csv",
+      "https://a-samadi.com/fa/studies/ai-retry-cost/",
+      "https://a-samadi.com/studies/ai-retry-cost/review-minutes.csv",
       "https://a-samadi.com/fa/studies/ai-retry-cost/",
       "https://a-samadi.com/studies/ai-cost-per-resolution/tickets.csv",
       "https://a-samadi.com/fa/studies/ai-cost-per-resolution/",
@@ -10239,6 +10280,12 @@
       {
         "sha256": "d9d75afb0401ea8bfc94157d27176bc03542682f6199f6c6fedb97cfdd7b426c",
         "sources": [
+          "https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.1.zip"
+        ]
+      },
+      {
+        "sha256": "0aaedb56425831a9fd01834b8a61694e7bcffcbf69fb55301a09310ca1b12a5f",
+        "sources": [
           "https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.0.zip"
         ]
       },
@@ -10247,7 +10294,14 @@
         "sources": [
           "https://a-samadi.com/tools/business-ai-data/confirmation-rates.csv",
           "https://a-samadi.com/fa/studies/ai-booking-confirmations/",
-          "https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/64860af2a2970077e029f0452db7abe2b8ed312b/docs/reading/business-ai/data/README.fa.md"
+          "https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/92818bc648714029ba2f477e48a63fadef9b1105/docs/reading/business-ai/data/README.fa.md"
+        ]
+      },
+      {
+        "sha256": "17e49d970f39bc21dfc33cb50f4bcde4bd5f396a8963c5d036beeaa3a10dd46a",
+        "sources": [
+          "#ai-property-id-search-review-lookup",
+          "#ai-retry-cost-review-minutes"
         ]
       },
       {
@@ -10424,6 +10478,13 @@
         ]
       },
       {
+        "sha256": "d3537e6eb0ecaaa525f6b2714cd7b0de50a508cf4f5df436863f6540f23d6ff3",
+        "sources": [
+          "https://a-samadi.com/studies/ai-property-id-search/review-lookup.csv",
+          "https://a-samadi.com/fa/studies/ai-property-id-search/"
+        ]
+      },
+      {
         "sha256": "43c1bf28be742f4a778b6e4d100af97018611f0a81c4427f745d40e9c91b8e19",
         "sources": [
           "https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv",
@@ -10469,6 +10530,13 @@
         "sha256": "9ff2ef39092a238220bb04f06b4a8c4119caf34d3016aa46155a2287be7fd3f0",
         "sources": [
           "https://a-samadi.com/studies/ai-retry-cost/handoffs.csv",
+          "https://a-samadi.com/fa/studies/ai-retry-cost/"
+        ]
+      },
+      {
+        "sha256": "5847682e5e46294691b9030cbc516c7e26003b39136ce5084812fd78986acb6a",
+        "sources": [
+          "https://a-samadi.com/studies/ai-retry-cost/review-minutes.csv",
           "https://a-samadi.com/fa/studies/ai-retry-cost/"
         ]
       },
@@ -10560,15 +10628,18 @@
     ]
   },
   "ar/tools/business-ai-data/index.html": {
-    "prose_sha256": "f973e9d4fc90de9e4fb2194ad4b9e339c71d9a082b904d89ad7ab2e50a4f3349",
+    "prose_sha256": "bc688bd79772c499be124ea4da45b355c5603f52493306c6b7958cbf89343bad",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "#rates",
       "https://a-samadi.com/ar/tools/",
+      "https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.1.zip",
       "https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.0.zip",
       "https://a-samadi.com/tools/business-ai-data/confirmation-rates.csv",
       "https://a-samadi.com/ar/studies/ai-booking-confirmations/",
-      "https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/64860af2a2970077e029f0452db7abe2b8ed312b/docs/reading/business-ai/data/README.ar.md",
+      "https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/92818bc648714029ba2f477e48a63fadef9b1105/docs/reading/business-ai/data/README.ar.md",
+      "#ai-property-id-search-review-lookup",
+      "#ai-retry-cost-review-minutes",
       "https://a-samadi.com/tools/business-ai-data/datapackage.json",
       "https://a-samadi.com/ar/tools/ai-pilot-checklist/",
       "https://a-samadi.com/studies/ai-booking-confirmations/outcomes.csv",
@@ -10617,6 +10688,8 @@
       "https://a-samadi.com/ar/studies/ai-property-id-search/",
       "https://a-samadi.com/studies/ai-property-id-search/review-work.csv",
       "https://a-samadi.com/ar/studies/ai-property-id-search/",
+      "https://a-samadi.com/studies/ai-property-id-search/review-lookup.csv",
+      "https://a-samadi.com/ar/studies/ai-property-id-search/",
       "https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv",
       "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/",
       "https://a-samadi.com/studies/ai-multilingual-search-evaluation/review-order.csv",
@@ -10630,6 +10703,8 @@
       "https://a-samadi.com/studies/ai-time-savings/schedules.csv",
       "https://a-samadi.com/ar/studies/ai-time-savings/",
       "https://a-samadi.com/studies/ai-retry-cost/handoffs.csv",
+      "https://a-samadi.com/ar/studies/ai-retry-cost/",
+      "https://a-samadi.com/studies/ai-retry-cost/review-minutes.csv",
       "https://a-samadi.com/ar/studies/ai-retry-cost/",
       "https://a-samadi.com/studies/ai-cost-per-resolution/tickets.csv",
       "https://a-samadi.com/ar/studies/ai-cost-per-resolution/",
@@ -10679,6 +10754,12 @@
       {
         "sha256": "33d3924c84143d1cf9c32a3eefa053bd79099804ebed7fc2404af93f5582e5c8",
         "sources": [
+          "https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.1.zip"
+        ]
+      },
+      {
+        "sha256": "957bbc6172b0b72e4ae821c718261a4afc833ae0d7bf249a77d3546e98b37849",
+        "sources": [
           "https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.0.zip"
         ]
       },
@@ -10687,7 +10768,14 @@
         "sources": [
           "https://a-samadi.com/tools/business-ai-data/confirmation-rates.csv",
           "https://a-samadi.com/ar/studies/ai-booking-confirmations/",
-          "https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/64860af2a2970077e029f0452db7abe2b8ed312b/docs/reading/business-ai/data/README.ar.md"
+          "https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/92818bc648714029ba2f477e48a63fadef9b1105/docs/reading/business-ai/data/README.ar.md"
+        ]
+      },
+      {
+        "sha256": "182dc06570598cfaa9c91bfd8ca3c72984e73c4e6078ad6988c716e342245935",
+        "sources": [
+          "#ai-property-id-search-review-lookup",
+          "#ai-retry-cost-review-minutes"
         ]
       },
       {
@@ -10864,6 +10952,13 @@
         ]
       },
       {
+        "sha256": "ca02bea1be3f53d1f2e58fdae34d1fb4055d71b5b1ed10e165d9291065246c83",
+        "sources": [
+          "https://a-samadi.com/studies/ai-property-id-search/review-lookup.csv",
+          "https://a-samadi.com/ar/studies/ai-property-id-search/"
+        ]
+      },
+      {
         "sha256": "c258bf8d7e27bd50043d126e219bd0286b80e9b0a5acd82804ae39e9d559d080",
         "sources": [
           "https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv",
@@ -10909,6 +11004,13 @@
         "sha256": "c7e0fb5caa5999f474d7b7eb2baa3bcbb3547376882694e328d0da724802321b",
         "sources": [
           "https://a-samadi.com/studies/ai-retry-cost/handoffs.csv",
+          "https://a-samadi.com/ar/studies/ai-retry-cost/"
+        ]
+      },
+      {
+        "sha256": "74707f846bd0e7d77d4c27a76ab8c277598993a8dceafc1ddd01829f05dcc593",
+        "sources": [
+          "https://a-samadi.com/studies/ai-retry-cost/review-minutes.csv",
           "https://a-samadi.com/ar/studies/ai-retry-cost/"
         ]
       },

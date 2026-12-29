@@ -18,17 +18,17 @@ ROOT = Path(__file__).resolve().parents[1]
 LANG = {'en': '', 'fa': 'fa/', 'ar': 'ar/'}
 ROUTE = 'tools/business-ai-data/'
 START = 'tools/ai-pilot-checklist/'
-KIT = 'Samadi-Data-Finder-1.0.zip'
+KIT = 'Samadi-Data-Finder-1.1.zip'
 RATES = 'confirmation-rates.csv'
 SOURCE = 'datapackage.json'
-GUIDE = 'https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/64860af2a2970077e029f0452db7abe2b8ed312b/docs/reading/business-ai/data/'
+GUIDE = 'https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/92818bc648714029ba2f477e48a63fadef9b1105/docs/reading/business-ai/data/'
 PLAN = 'studies/ai-booking-confirmations/'
 RULES = ('first', 'again', 'unique', 'receipt')
 SECTIONS = (
     ('decisions', (11, 12, 18, 19, 20, 8, 9, 10)),
     ('documents', (4, 5, 7, 28, 29, 30, 31)),
-    ('search', (13, 14, 15, 16, 17, 37, 38, 21, 22, 23, 24)),
-    ('costs', (25, 26, 27, 32, 33)),
+    ('search', (13, 14, 15, 16, 17, 37, 38, 40, 21, 22, 23, 24)),
+    ('costs', (25, 26, 27, 41, 32, 33)),
     ('adoption', (0, 1, 2, 3, 6, 34, 35, 36, 39)),
 )
 
@@ -49,7 +49,7 @@ def local(root, url):
 
 def catalogue(root):
     blob = (root / ROUTE / SOURCE).read_bytes()
-    require(sha256(blob).hexdigest() == 'ff73ee8ac2a96b5c649176c1eb250e326b61194e38f43c14bc834aac70330d40',
+    require(sha256(blob).hexdigest() == '05e26017b466a6b3d70f6b1ac3512babec8812f42c28754e28f0abfcbad84f63',
             'Check the catalogue revision, language labels, group order and GitHub source')
     items = json.loads(blob)['resources']
     require(sorted(i for _, group in SECTIONS for i in group) == list(range(len(items))), 'Review grouping')
@@ -72,7 +72,32 @@ def catalogue(root):
             editions.add(url)
     require(len(editions) == 50 and len({s.rstrip('/').split('/')[-1] for s in editions}) == 18,
             'Review study editions')
+    verify_coverage(root, items, editions)
     return items
+
+
+def verify_coverage(root, items, editions):
+    """Report when a covered study links to a new on-site CSV or changes its CSV links."""
+    listed = {(s['path'], r['path']) for r in items for s in r['sources']}
+    linked = set()
+    for url in sorted(editions):
+        doc = Document((root / url[len(SITE):] / 'index.html').read_text(encoding='utf-8'))
+        for a in doc.tags('a'):
+            href = urljoin(url, a.get('href') or '').split('#')[0].split('?')[0]
+            if href.startswith(SITE) and href.endswith('.csv'):
+                linked.add((url, href))
+    require(linked == listed, 'Review study CSV coverage ' + str(sorted(linked ^ listed)))
+
+
+def reference(item, refs, label):
+    """Plain text readers can select offline without opening the study."""
+    lines = []
+    for src in refs:
+        lines.extend(['Ahmadreza Samadi · ' + src['title'], src['path']])
+    lines.extend([item['path'], item['hash']])
+    text = '<br>'.join('<bdi>' + escape(line) + '</bdi>' for line in lines)
+    return f'<details class="source"><summary>{label}</summary><p>{text}</p></details>'
+
 
 
 def rates(root):
@@ -237,11 +262,12 @@ def render(root, config, items, results, lang):
 <p>{filename} · {links}</p>
 <details><summary>{e('columns')} ({num(len(fields))})</summary>
 <p dir="ltr">{content}</p></details>
+{reference(item, refs, e("cite"))}
 </article>""")
         directory.append('</section>')
     tool.update(name=d['title'], description=d['desc'], dateCreated=config['created'],
                 dateModified=config['modified'], citation=list(citations), downloadUrl=SITE + ROUTE + KIT,
-                softwareVersion='1.0')
+                softwareVersion='1.1')
     graph = json.dumps(meta, indent=2, ensure_ascii=False)
     byline = f'<a href="{here}about.html">{escape(author)}</a> · {e("credit")}'
     entries = []
@@ -262,13 +288,17 @@ def render(root, config, items, results, lang):
 <section class="summary"><h2>{e('desktop')}</h2>
 <p>{e('open')}</p>
 <p><a href="{SITE+ROUTE+KIT}" download>{e('download')}</a></p>
-<p>{e('local')}</p></section></div>
+<p>{e('local')}</p>
+<p><a href="{SITE+ROUTE}Samadi-Data-Finder-1.0.zip">{e('archive')}</a></p></section></div>
 <div class="explain">
 <section id="rates"><h2>{e('question')}</h2>
 <p>{e('answer')}</p><p>{e('reason')}</p>
 <ul>{''.join(entries)}</ul>
 <p>{e('decision')}</p><p>{e('compare')}</p><p>{e('limit')}</p>
 <p><a href="{SITE+ROUTE+RATES}">{e('rates')}</a> · <a href="{here+PLAN}">{e('source')}</a> · <a href="{guide}">{e('guide')}</a></p></section>
+<section id="review-time"><h2>{e('chooseTable')}</h2>
+<p>{e('contrast')}</p>
+<p><a href="#ai-property-id-search-review-lookup">{e('toLookup')}</a> · <a href="#ai-retry-cost-review-minutes">{e('toMinutes')}</a></p></section>
 <section id="read"><h2>{e('scope')}</h2>
 <p>{e('fine')}</p><p>{e('caution')}</p>
 <p><a href="{SITE+ROUTE+SOURCE}">{e('package')}</a> · <a href="{here+START}">{e('pilot')}</a></p></section>
@@ -337,4 +367,4 @@ if __name__ == '__main__':
             target.write_bytes(blob)
         elif not target.is_file() or target.read_bytes() != blob:
             raise SystemExit('Rebuild after reviewing ' + name)
-    print('Checked three data finders, 40 CSVs and four booking rules.')
+    print('Checked three data finders, 42 CSVs and four booking rules.')

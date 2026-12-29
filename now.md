@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/now.html"
 language: "en"
 title: "How I test AI for business decisions | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/now.html#page", "dateModified": "2026-12-29T22:11:46+03:30"}]
+dates: [{"entity": "https://a-samadi.com/now.html#page", "dateModified": "2026-12-30T01:11:54+03:30"}]
 ---
 
 Ahmadreza Samadi
@@ -12,7 +12,7 @@ Ahmadreza Samadi
 
 I build AI products around real business problems. When a supplier shows me a better score, I ask which documents the old system found that the new one missed.
 
-Updated 29 December 2026
+Updated 30 December 2026
 
 I tried two search methods on 60 fictional questions. With two results per question, the number of complete files rose from 22 to 25. Four files became complete. One lost the signed quote for six window decals. The order confirmation still showed the correct $180 total. The quote had slipped to third place. In the main test with three results, all 32 previously complete files stayed complete. [Compare the two rankings](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/retrieval-regression-v1.0.0/regression/README.md) · [Try my AI pilot checklist](https://a-samadi.com/tools/ai-pilot-checklist/) · [Choose a business AI evaluation tool](https://a-samadi.com/tools/)
 
@@ -66,7 +66,7 @@ My recent public work includes an AI workflow cost ledger with fictional worked 
 
 These releases were prepared with AI assistance. The examples are teaching material and the study is descriptive; they do not report company results, establish investment returns or independently verify the quality of an AI answer.
 
-How often did a booking assistant say yes without saving a booking? In my fictional test, 36 of 106 confirmations were wrong. [Use my business AI data finder](https://a-samadi.com/tools/business-ai-data/) to check the count or find a column in 40 CSV files from 18 studies.
+How often did a booking assistant say yes without saving a booking? In my fictional test, 36 of 106 confirmations were wrong. [Use my business AI data finder](https://a-samadi.com/tools/business-ai-data/) to check the count or find a column in 42 CSV files from 18 studies.
 
 Would a form catch a delivery estimate of 99 days when a supplier promised 12? I checked the outputs of three AI systems on the same 72 DocuBench documents. Of 132 outputs that passed JSON Schema validation, 48 scored below 95% against the reference answers. [See what the schema missed](https://a-samadi.com/studies/ai-document-accuracy/#schema).
 
