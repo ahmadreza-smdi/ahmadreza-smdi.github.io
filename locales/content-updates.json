@@ -597,5 +597,20 @@
     "dateModified": "2026-12-29T12:28:46+03:30",
     "sourceCommit": "e06f368f3dde05b65592ffb876eee757c9864071",
     "reason": "Added the published combined rate for small and medium firms and the headcount comparison."
+  },
+  "studies/ai-retry-cost/index.html": {
+    "dateModified": "2026-12-29T13:21:16+03:30",
+    "sourceCommit": "7dae74169decd6764f49157e1bd8cd8a32b77611",
+    "reason": "Added retry cost per accepted result, review time sensitivity and supporting calculations."
+  },
+  "fa/studies/ai-retry-cost/index.html": {
+    "dateModified": "2026-12-29T13:21:16+03:30",
+    "sourceCommit": "7dae74169decd6764f49157e1bd8cd8a32b77611",
+    "reason": "Added retry cost per accepted result, review time sensitivity and supporting calculations."
+  },
+  "ar/studies/ai-retry-cost/index.html": {
+    "dateModified": "2026-12-29T13:21:16+03:30",
+    "sourceCommit": "7dae74169decd6764f49157e1bd8cd8a32b77611",
+    "reason": "Added retry cost per accepted result, review time sensitivity and supporting calculations."
   }
 }
