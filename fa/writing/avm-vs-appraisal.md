@@ -3,14 +3,14 @@ canonical: "https://a-samadi.com/fa/writing/avm-vs-appraisal.html"
 language: "fa"
 title: "تفاوت مدل ارزش‌گذاری خودکار ملک و ارزیابی کارشناس چیست؟"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/writing/avm-vs-appraisal.html#article", "datePublished": "2026-10-20T18:56:08+03:30", "dateModified": "2026-12-15T02:44:12+03:30"}, {"entity": "https://a-samadi.com/fa/writing/avm-vs-appraisal.html", "dateModified": "2026-12-15T02:44:12+03:30"}, {"entity": "https://a-samadi.com/fa/writing/avm-vs-appraisal.html", "dateModified": "2026-12-15T02:44:12+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/writing/avm-vs-appraisal.html#article", "datePublished": "2026-10-20T18:56:08+03:30", "dateModified": "2026-12-30T00:41:20+03:30"}, {"entity": "https://a-samadi.com/fa/writing/avm-vs-appraisal.html", "dateModified": "2026-12-30T00:41:20+03:30"}, {"entity": "https://a-samadi.com/fa/writing/avm-vs-appraisal.html", "dateModified": "2026-12-30T00:41:20+03:30"}]
 ---
 
 داده برای تصمیم‌های ملکی
 
 # مدل خودکار یا ارزیابی حرفه‌ای؛ کدام مناسب است؟
 
-نوشتهٔ [احمدرضا صمدی](https://a-samadi.com/fa/about.html) · ۲۰ اکتبر ۲۰۲۶ · به‌روزرسانی ۱۵ دسامبر ۲۰۲۶
+نوشتهٔ [احمدرضا صمدی](https://a-samadi.com/fa/about.html) · ۲۰ اکتبر ۲۰۲۶ · به‌روزرسانی ۳۰ دسامبر ۲۰۲۶
 
 برآورد خودکار قیمت ملک می‌تواند نقطهٔ شروع بررسی باشد. اگر وام یا قرارداد به نتیجه وابسته است، ابتدا ببینید برای آن تصمیم چه نوع ارزیابی لازم است. پیش از مقایسهٔ رقم‌ها، مشخصات ملک، تاریخ، هدف و شواهد هر ارزیابی را با هم تطبیق دهید. [[منبع ۱]](https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/) [[منبع ۲]](https://www.zillow.com/zestimate/) [[منبع ۳]](https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/valuation-standards/automated-valuation-models)
 
@@ -73,6 +73,10 @@ RICS طیفی از دخالت خودکار و انسانی را در ارزیا�
 ابزار بررسی دامنه ارزش‌گذاری، کمترین، بیشترین و میانه (عدد وسط) را برای دو تا پنج برآوردِ واردشده محاسبه می‌کند. این ابزار، «گستره» (Spread) را به‌صورت اختلاف بین بیشترین و کمترین مقدار، تقسیم بر عدد میانه، تعریف می‌کند. همچنین، هر برآوردی را که بیش از ده درصد با عدد میانه فاصله داشته باشد، مشخص (علامت‌گذاری) می‌کند. این آستانه، صرفاً یک قراردادِ غربالگری در این ابزار آموزشی است و نه یک استاندارد حرفه‌ای ارزش‌گذاری یا معیاری برای سطح اطمینان.
 
 مثال کاملاً فرضی: یک مقایسه فرضی را در نظر بگیرید که شامل مبالغ ۹۵۰,۰۰۰، ۱,۰۰۰,۰۰۰ و ۱,۰۵۰,۰۰۰ درهم امارات (AED) است. در اینجا، عدد میانه ۱,۰۰۰,۰۰۰ درهم و گستره کلی برابر با ده درصد است. هر یک از مقادیرِ حدی (کمترین و بیشترین)، پنج درصد با عدد میانه فاصله دارند. این محاسبات به این معنا نیست که ارزش ملک دقیقاً یک میلیون درهم است. هر سه مقدار ممکن است مربوط به اطلاعاتی قدیمی، واحدی متفاوت، یا حتی ناشی از یک برآورد اولیه واحد باشند.
+
+### پیش از مقایسهٔ قیمت‌ها، چطور پروندهٔ درست را پیدا کنیم؟
+
+برای دو واحد در یک ساختمان، نشانی یکسان کافی نیست. شناسهٔ واحد و تاریخ سند را تطبیق دهید. اگر جست‌وجو چند واحد مشابه نشان داد، از قبل مشخص کنید چه زمانی به پروندهٔ اصلی رجوع می‌کنید. در یک مثال فرضی با ۹۰۰ جست‌وجوی فارسی، بررسی حداکثر شش نتیجه در مجموع ۲۷ دقیقه و ۱۰ ثانیه سریع‌تر از بررسی حداکثر ده نتیجه بود. این مقایسه فقط زمان یافتن سابقه را می‌سنجد و دربارهٔ دقت قیمت‌گذاری چیزی نمی‌گوید. [محاسبهٔ زمان بررسی با فرض پنج ثانیه برای هر شناسه و یک دقیقه برای هر پرونده](https://a-samadi.com/fa/studies/ai-property-id-search/#lookup)
 
 ## چه شواهدی باید باعث تغییر در گام بعدی شود؟
 

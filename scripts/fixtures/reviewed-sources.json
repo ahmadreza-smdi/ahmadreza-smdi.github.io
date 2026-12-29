@@ -29,7 +29,7 @@
     }
   },
   "ar/writing/ai-human-review-real-estate.html": {
-    "prose_sha256": "c9f68b0a9fc7597563b26db460e05e23d3821f0155c98dfd3934ac31e9f9edb9",
+    "prose_sha256": "3261750cc042ad3eb62d986889dd80bd0935525bb3a9bac4059c1775b6ab1d45",
     "references": [
       "https://www.nist.gov/itl/ai-risk-management-framework",
       "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
@@ -49,7 +49,8 @@
       "https://www.linkedin.com/feed/update/urn:li:activity:7510606240360878081/",
       "/ar/tools/before-you-build-ai.html",
       "/ar/writing/start-with-the-decision.html",
-      "/ar/writing/human-review-property-ai-checklist.html"
+      "/ar/writing/human-review-property-ai-checklist.html",
+      "https://a-samadi.com/ar/studies/ai-property-id-search/#lookup"
     ],
     "passages": [
       {
@@ -60,7 +61,7 @@
         ]
       },
       {
-        "sha256": "a1a7d91afce0e4987997a55a1c60cbc1a1b6d8c3c33c636b015d4a8394106226",
+        "sha256": "5b346fb9a3f2e0b2b680da5d2594142cc17341b322f4f0f28799bc9b833d3dc0",
         "sources": [
           "/ar/about.html",
           "/writing/ai-human-review-real-estate.html"
@@ -134,6 +135,12 @@
         "sha256": "26fb191ea733ed339d25a59de95dd7e69eb46be028cfcd850d79eb50f3725a79",
         "sources": [
           "/ar/writing/human-review-property-ai-checklist.html"
+        ]
+      },
+      {
+        "sha256": "abd0372fc8044514f742feb5ebbe33da14ced597c27c12be40a420e645f4d5fd",
+        "sources": [
+          "https://a-samadi.com/ar/studies/ai-property-id-search/#lookup"
         ]
       }
     ]
@@ -1117,11 +1124,12 @@
     }
   },
   "fa/writing/avm-vs-appraisal.html": {
-    "prose_sha256": "0c38a0f9e2b33b2463bad34b5a672aeb225b86e740fed976acd4020faa855530",
+    "prose_sha256": "24ffaefc33457a4deb97649eee035ea8bf07ff0300e38c63b49aa4044dca5a9c",
     "references": [
       "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
       "https://www.zillow.com/zestimate/",
-      "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/valuation-standards/automated-valuation-models"
+      "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/valuation-standards/automated-valuation-models",
+      "https://a-samadi.com/fa/studies/ai-property-id-search/#lookup"
     ],
     "passages": [
       {
@@ -1131,6 +1139,12 @@
           "https://www.zillow.com/zestimate/",
           "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/valuation-standards/automated-valuation-models"
         ]
+      },
+      {
+        "sha256": "479c495934a6405b8bc302edf20005342df844c160fa1779fa3ad9d195140fef",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-property-id-search/#lookup"
+        ]
       }
     ],
     "opening": {
@@ -1139,7 +1153,7 @@
         "https://www.zillow.com/zestimate/",
         "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/valuation-standards/automated-valuation-models"
       ],
-      "modified": "2026-12-15T02:44:12+03:30",
+      "modified": "2026-12-30T00:41:20+03:30",
       "article_citations": [
         "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
         "https://www.zillow.com/zestimate/",
@@ -4994,7 +5008,7 @@
     "prose_sha256": "14ed09710846076741b68cee2824ea6eabce4c6ad7942a9de769afb658c3db65"
   },
   "ar/studies/ai-property-id-search/index.html": {
-    "prose_sha256": "308f335ddb62652bb743907b8ac79aeb75ee1095234822b575a072871e4a126d",
+    "prose_sha256": "6d870e479ac1082e24184773deae725227e57e817f84fa0dc6133ec39d9f2934",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/studies/ai-property-id-search/from_ascii_10.csv",
@@ -5020,7 +5034,10 @@
       "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/photo-retest-v1.0.0",
       "https://a-samadi.com/ar/studies/ai-property-id-search/",
       "https://a-samadi.com/ar/studies/ai-property-id-search/samadi-ai-property-id-search-ar.ris",
-      "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/property-search-v1.0.0"
+      "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/property-search-v1.0.0",
+      "https://a-samadi.com/studies/ai-property-id-search/Samadi-Property-Review-1.0.zip",
+      "https://a-samadi.com/studies/ai-property-id-search/review-lookup.csv",
+      "https://a-samadi.com/studies/ai-property-id-search/paired_ids.csv"
     ],
     "passages": [
       {
@@ -5157,11 +5174,19 @@
           "https://a-samadi.com/ar/studies/ai-property-id-search/samadi-ai-property-id-search-ar.ris",
           "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/property-search-v1.0.0"
         ]
+      },
+      {
+        "sha256": "4ed81e7b47a0079169edc122ef7dfb9dcb69aeaf81d52291539f50e5899e9574",
+        "sources": [
+          "https://a-samadi.com/studies/ai-property-id-search/Samadi-Property-Review-1.0.zip",
+          "https://a-samadi.com/studies/ai-property-id-search/review-lookup.csv",
+          "https://a-samadi.com/studies/ai-property-id-search/paired_ids.csv"
+        ]
       }
     ]
   },
   "fa/studies/ai-property-id-search/index.html": {
-    "prose_sha256": "b80ac55e8e14abff9816c884652f8d0eb2e5b887916ca484a1414903e5be02c7",
+    "prose_sha256": "3ac438566bed46d1d0a5b3f8abb945c842e6187e9cb542900e3ffb8cbb6deab8",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/studies/ai-property-id-search/from_ascii_10.csv",
@@ -5187,7 +5212,10 @@
       "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/photo-retest-v1.0.0",
       "https://a-samadi.com/fa/studies/ai-property-id-search/",
       "https://a-samadi.com/fa/studies/ai-property-id-search/samadi-ai-property-id-search-fa.ris",
-      "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/property-search-v1.0.0"
+      "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/property-search-v1.0.0",
+      "https://a-samadi.com/studies/ai-property-id-search/Samadi-Property-Review-1.0.zip",
+      "https://a-samadi.com/studies/ai-property-id-search/review-lookup.csv",
+      "https://a-samadi.com/studies/ai-property-id-search/paired_ids.csv"
     ],
     "passages": [
       {
@@ -5324,11 +5352,19 @@
           "https://a-samadi.com/fa/studies/ai-property-id-search/samadi-ai-property-id-search-fa.ris",
           "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/property-search-v1.0.0"
         ]
+      },
+      {
+        "sha256": "e86838afa9234e0abfed347db4d9764966e6fc974c2f411f509e4df0e4a1dce6",
+        "sources": [
+          "https://a-samadi.com/studies/ai-property-id-search/Samadi-Property-Review-1.0.zip",
+          "https://a-samadi.com/studies/ai-property-id-search/review-lookup.csv",
+          "https://a-samadi.com/studies/ai-property-id-search/paired_ids.csv"
+        ]
       }
     ]
   },
   "studies/ai-property-id-search/index.html": {
-    "prose_sha256": "6873321bea7724b475def0c79e86366aadae5bc6c521aae589c90a80b03644ac",
+    "prose_sha256": "1afb9c4e755dcdd3df15488e243b3d1d174c68523e36203843c1ab51a8341c4d",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/studies/ai-property-id-search/from_ascii_10.csv",
@@ -5354,7 +5390,10 @@
       "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/photo-retest-v1.0.0",
       "https://a-samadi.com/studies/ai-property-id-search/",
       "https://a-samadi.com/studies/ai-property-id-search/samadi-ai-property-id-search-en.ris",
-      "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/property-search-v1.0.0"
+      "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/property-search-v1.0.0",
+      "https://a-samadi.com/studies/ai-property-id-search/Samadi-Property-Review-1.0.zip",
+      "https://a-samadi.com/studies/ai-property-id-search/review-lookup.csv",
+      "https://a-samadi.com/studies/ai-property-id-search/paired_ids.csv"
     ],
     "passages": [
       {
@@ -5490,6 +5529,14 @@
           "https://a-samadi.com/studies/ai-property-id-search/",
           "https://a-samadi.com/studies/ai-property-id-search/samadi-ai-property-id-search-en.ris",
           "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/property-search-v1.0.0"
+        ]
+      },
+      {
+        "sha256": "cefc688ed5e31b73603d4cf73477a9722bf038d1c0c7977f5b2ebb0b882d70ae",
+        "sources": [
+          "https://a-samadi.com/studies/ai-property-id-search/Samadi-Property-Review-1.0.zip",
+          "https://a-samadi.com/studies/ai-property-id-search/review-lookup.csv",
+          "https://a-samadi.com/studies/ai-property-id-search/paired_ids.csv"
         ]
       }
     ]

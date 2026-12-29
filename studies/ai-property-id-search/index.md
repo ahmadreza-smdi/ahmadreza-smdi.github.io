@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-property-id-search/"
 language: "en"
 title: "Can AI search miss the same property ID? | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-property-id-search/#page", "dateModified": "2026-12-29T07:57:13+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-property-id-search/#page", "dateModified": "2026-12-30T00:41:20+03:30"}]
 ---
 
 Business AI tests · Property search
@@ -12,7 +12,7 @@ Business AI tests · Property search
 
 In a text search of 900 fictional listings, changing 357 to ٣٥٧ in an Arabic request for a roof photo moved the right listing from first to 762nd. Few listings fell that far.
 
-[What changed?](https://a-samadi.com/studies/ai-property-id-search/#example) [Review workload](https://a-samadi.com/studies/ai-property-id-search/#workload) [Try the test](https://a-samadi.com/studies/ai-property-id-search/#review) [Check the cover photo](https://a-samadi.com/studies/ai-property-id-search/#covers) [Method](https://a-samadi.com/studies/ai-property-id-search/#method) [Data and code](https://a-samadi.com/studies/ai-property-id-search/#data)
+[What changed?](https://a-samadi.com/studies/ai-property-id-search/#example) [Review workload](https://a-samadi.com/studies/ai-property-id-search/#workload) [When to stop](https://a-samadi.com/studies/ai-property-id-search/#lookup) [Try the test](https://a-samadi.com/studies/ai-property-id-search/#review) [Check the cover photo](https://a-samadi.com/studies/ai-property-id-search/#covers) [Method](https://a-samadi.com/studies/ai-property-id-search/#method) [Data and code](https://a-samadi.com/studies/ai-property-id-search/#data)
 
 [Ahmadreza Samadi](https://a-samadi.com/about.html) · AI-assisted analysis and writing
 
@@ -81,6 +81,31 @@ How far down the list can your team look? [See why the better model changes when
 Would fewer checks reduce your bill? [Compare two teams that each save 26 minutes a day.](https://a-samadi.com/studies/ai-time-savings/)
 
 For a separate support example, compare the cost of restoring a photo with correcting a floor plan. [Which ten successful retries save money?](https://a-samadi.com/studies/ai-retry-cost/)
+
+## How many AI search results are worth checking before opening the property file?
+
+In Ahmadreza Samadi’s simulation of 900 Arabic property searches, checking up to three results took 73 minutes and 20 seconds less than checking up to ten. The longer list saved 173 file lookups but added 2,956 checks. The answer depends on how long each task takes.
+
+Take five seconds to compare a candidate ID and one minute to find the record in the original files. Stop at the first correct ID. If it never appears, open the file. A limit of zero means going straight to the files. Use an exact lookup first whenever a trusted ID resolves the record.
+
+Arabic queries with digits such as 357. Each row covers the same 900 fictional requests.
+
+| Limit | IDs checked | Files opened |
+| --- | --- | --- |
+| 0 | 0 | 900 |
+| 3 | 2166 | 519 |
+| 6 | 3598 | 412 |
+| 10 | 5122 | 346 |
+
+At three results, 2,166 checks and 519 file lookups cost 41,970 seconds. At ten, the same work takes 46,370 seconds. Going straight to the files takes 54,000 seconds.
+
+Now type ٣٥٧ instead of 357 and keep the catalogue unchanged. Ten results require 8,146 checks and 745 file lookups. At 85,430 seconds this is slower than opening every file. For Persian queries the lowest time among limits zero through ten moved from six results to zero when 357 became ۳۵۷.
+
+Time the difficult cases separately. If files left after three checks take 90 seconds to retrieve, stopping at three now takes 57,540 seconds in total. The direct route still takes 54,000 if it averages one minute per case. These times are assumptions chosen after inspecting the ranks. They exclude system latency and errors in human review.
+
+[Compare your own times and hourly rate offline (ZIP)](https://a-samadi.com/studies/ai-property-id-search/Samadi-Property-Review-1.0.zip) · [All 44 options (CSV)](https://a-samadi.com/studies/ai-property-id-search/review-lookup.csv) · [Check the original ranks](https://a-samadi.com/studies/ai-property-id-search/paired_ids.csv)
+
+[When should a person check a property claim?](https://a-samadi.com/writing/ai-human-review-real-estate.html)
 
 ## Can your reviewer find the right record?
 

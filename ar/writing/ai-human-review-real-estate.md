@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/writing/ai-human-review-real-estate.html"
 language: "ar"
 title: "الذكاء الاصطناعي في قرارات العقار: متى يتوقف؟"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/writing/ai-human-review-real-estate.html#article", "datePublished": "2026-10-03", "dateModified": "2026-12-29T18:56:06+03:30"}, {"entity": "https://a-samadi.com/ar/writing/ai-human-review-real-estate.html", "dateModified": "2026-12-29T18:56:06+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/writing/ai-human-review-real-estate.html#article", "datePublished": "2026-10-03", "dateModified": "2026-12-30T00:41:20+03:30"}, {"entity": "https://a-samadi.com/ar/writing/ai-human-review-real-estate.html", "dateModified": "2026-12-30T00:41:20+03:30"}]
 ---
 
 تقنيات العقارات · مراجعة بشرية
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/ar/writing/ai-human-review-real-estate.
 
 يرى أحمدرضا صمدي أن الذكاء الاصطناعي يستطيع تنظيم معلومات العقار وإعداد مسودة. قبل النشر أو اتخاذ إجراء، يتحقق المختص من الادعاء بالرجوع إلى المصدر ويوضح للعميل ما بقي غير مؤكد. يحتاج المراجع إلى المصدر وصلاحية إيقاف العملية وطريقة لتسجيل التصحيح. [[المصدر 1]](https://www.nist.gov/itl/ai-risk-management-framework) [[المصدر 2]](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf)
 
-بقلم [أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · ٣ أكتوبر ٢٠٢٦ · حُدّث في ٢٩ ديسمبر ٢٠٢٦ · [النسخة الإنجليزية](https://a-samadi.com/writing/ai-human-review-real-estate.html)
+بقلم [أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · ٣ أكتوبر ٢٠٢٦ · حُدّث في ٣٠ ديسمبر ٢٠٢٦ · [النسخة الإنجليزية](https://a-samadi.com/writing/ai-human-review-real-estate.html)
 
 ## النقاط الأساسية
 
@@ -61,6 +61,10 @@ dates: [{"entity": "https://a-samadi.com/ar/writing/ai-human-review-real-estate.
 ماذا لو ذكرت ثلاثة أنظمة أنّ للشقّة ثلاث غرف نوم؟ اطلب من المراجع أن يشير إلى السطر الذي يثبت العدد. في هذا المثال، يذكر السجلّ غرفتين فقط. [ماذا كشف اشتراط موافقة نظام ثالث في اختبار منفصل شمل ٦٠٠ حقل؟](https://a-samadi.com/ar/studies/ai-document-accuracy/#agreement)
 
 لنفترض أنّك تختبر نظامين على ثلاثة إعلانات. أحال كلّ منهما إعلانين إلى المراجع. أحال الأول الإعلانين ١ و٣، وأحال الثاني الإعلانين ٢ و٣. إذا كان عدد غرف النوم موضع خلاف في الإعلان ١، فلن يراه المراجع في قائمة النظام الثاني. اطلب من كل مورّد معرّفات الإعلانات التي أحالها إلى المراجعة. [قارن قائمتي الإحالة في مثال من قائمة التحقق قبل الشراء](https://a-samadi.com/ar/tools/ai-pilot-checklist/#human-review)
+
+### كم يستغرق العثور على ملف الإعلان الصحيح؟
+
+قبل حسم عدد غرف النوم، طابق معرّف الوحدة مع الملف الأصلي. في مثال افتراضي يشمل ٩٠٠ عملية بحث بالعربية، خفّض رفع الحد من ثلاث نتائج إلى عشر عدد الملفات التي احتاجت إلى فتح يدوي بمقدار ١٧٣ ملفًا. لكن فحص المعرّفات الإضافية جعل المراجعة أطول بمقدار ٧٣ دقيقة و٢٠ ثانية. يقيس المثال وقت العثور على السجل فقط. يبقى التحقق من الغرف خطوة مستقلة. [راجع الحساب على أساس خمس ثوانٍ لكل معرّف ودقيقة لكل ملف](https://a-samadi.com/ar/studies/ai-property-id-search/#lookup)
 
 ### هل الصورة لهذا العقار فعلاً؟
 

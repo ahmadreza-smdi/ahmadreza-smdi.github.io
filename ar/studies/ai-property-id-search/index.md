@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/ai-property-id-search/"
 language: "ar"
 title: "هل يختفي الإعلان بتغيير شكل الأرقام؟ | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/ai-property-id-search/#page", "dateModified": "2026-12-29T07:57:13+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/ai-property-id-search/#page", "dateModified": "2026-12-30T00:41:20+03:30"}]
 ---
 
 اختبارات الذكاء الاصطناعي في الأعمال · البحث العقاري
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-property-id-search/#page"
 
 في اختبار بحث نصي شمل ٩٠٠ إعلان افتراضي، غيّرتُ 357 إلى ٣٥٧ في طلب بالعربية للعثور على صورة السطح. تراجع الإعلان الصحيح من المرتبة الأولى إلى ٧٦٢. قلّما تراجع إعلان إلى هذا الحد.
 
-[ماذا تغيّر؟](https://a-samadi.com/ar/studies/ai-property-id-search/#example) [عدد الفحوص](https://a-samadi.com/ar/studies/ai-property-id-search/#workload) [جرّب الاختبار](https://a-samadi.com/ar/studies/ai-property-id-search/#review) [افحص صورة الغلاف](https://a-samadi.com/ar/studies/ai-property-id-search/#covers) [الطريقة](https://a-samadi.com/ar/studies/ai-property-id-search/#method) [البيانات والكود](https://a-samadi.com/ar/studies/ai-property-id-search/#data)
+[ماذا تغيّر؟](https://a-samadi.com/ar/studies/ai-property-id-search/#example) [عدد الفحوص](https://a-samadi.com/ar/studies/ai-property-id-search/#workload) [متى نتوقف؟](https://a-samadi.com/ar/studies/ai-property-id-search/#lookup) [جرّب الاختبار](https://a-samadi.com/ar/studies/ai-property-id-search/#review) [افحص صورة الغلاف](https://a-samadi.com/ar/studies/ai-property-id-search/#covers) [الطريقة](https://a-samadi.com/ar/studies/ai-property-id-search/#method) [البيانات والكود](https://a-samadi.com/ar/studies/ai-property-id-search/#data)
 
 [أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · تحليل وكتابة بمساعدة الذكاء الاصطناعي
 
@@ -81,6 +81,31 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-property-id-search/#page"
 هل تقل الفاتورة إذا قلّ عدد المراجعات؟ [قارن بين فريقين يوفّر كل منهما ٢٦ دقيقة يوميًا.](https://a-samadi.com/ar/studies/ai-time-savings/)
 
 في مثال منفصل عن الدعم، قارن تكلفة استعادة صورة بتصحيح مخطط. [أي عشر نجاحات عند إعادة المحاولة توفّر المال؟](https://a-samadi.com/ar/studies/ai-retry-cost/)
+
+## كم نتيجة بحث نفحص قبل الرجوع إلى ملف العقار؟
+
+في محاكاة أحمدرضا صمدي لتسعمئة عملية بحث بالعربية عن عقارات، وفّر فحص ثلاث نتائج على الأكثر ٧٣ دقيقة و٢٠ ثانية مقارنة بفحص عشر نتائج على الأكثر. وفّرت القائمة الأطول ١٧٣ مراجعة للملفات لكنها أضافت ٢٬٩٥٦ عملية فحص.
+
+نفترض أن مطابقة كل معرّف تستغرق خمس ثوانٍ، وأن العثور على السجل في الملف يستغرق دقيقة. نتوقف عند أول تطابق صحيح. إذا لم نجده، نرجع إلى الملف. يعني الحد صفر الرجوع مباشرة إلى الملفات. إذا كان المعرّف الموثوق يتيح فتح السجل مباشرة، فابدأ به.
+
+طلبات بالعربية بأرقام مثل 357. يشمل كل صف الطلبات الافتراضية التسعمئة نفسها.
+
+| حد النتائج | فحص المعرّفات | فتح الملفات |
+| --- | --- | --- |
+| ٠ | ٠ | ٩٠٠ |
+| ٣ | ٢١٦٦ | ٥١٩ |
+| ٦ | ٣٥٩٨ | ٤١٢ |
+| ١٠ | ٥١٢٢ | ٣٤٦ |
+
+عند حد ثلاث نتائج، يستغرق فحص ٢٬١٦٦ معرّفًا وفتح ٥١٩ ملفًا ما مجموعه ٤١٬٩٧٠ ثانية. يرتفع الوقت عند حد عشر نتائج إلى ٤٦٬٣٧٠ ثانية. يستغرق فتح الملفات كلها مباشرة ٥٤٬٠٠٠ ثانية.
+
+اكتب الآن ٣٥٧ بدلًا من 357 وأبقِ الفهرس كما هو. يتطلب حد عشر نتائج فحص ٨٬١٤٦ معرّفًا وفتح ٧٤٥ ملفًا. يستغرق ذلك ٨٥٬٤٣٠ ثانية، أي أطول من فتح كل الملفات مباشرة. بين الحدود من صفر إلى عشر نتائج، ينتقل أقل وقت من حد ثلاث نتائج إلى صفر.
+
+قِس وقت الحالات الصعبة على حدة. إذا استغرق فتح كل ملف متبقٍ بعد ثلاث نتائج ٩٠ ثانية، يصبح المجموع ٥٧٬٥٤٠ ثانية. عندها يكون فتح الملفات مباشرة أسرع إذا بقي متوسطه دقيقة واحدة. افترضنا الأزمنة بعد الاطلاع على الترتيب. لم نحسب زمن استجابة النظام أو أخطاء المراجع.
+
+[جرّب وقتك وأجر الساعة دون اتصال (ZIP)](https://a-samadi.com/studies/ai-property-id-search/Samadi-Property-Review-1.0.zip) · [الخيارات الـ٤٤ (CSV)](https://a-samadi.com/studies/ai-property-id-search/review-lookup.csv) · [تحقق من ترتيب النتائج الأصلي](https://a-samadi.com/studies/ai-property-id-search/paired_ids.csv)
+
+[متى يتحقق المختص من معلومات العقار؟](https://a-samadi.com/ar/writing/ai-human-review-real-estate.html)
 
 ## هل يصل السجل الصحيح إلى المراجع؟
 
