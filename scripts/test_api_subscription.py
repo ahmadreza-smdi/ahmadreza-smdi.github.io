@@ -28,6 +28,26 @@ class QuoteLimit(unittest.TestCase):
         with self.assertRaises(ValueError):
             build.fee_table(self.raw.replace(b'12000', b'12001'))
 
+    def test_rollover(self):
+        raw = (build.ROOT / 'scripts/fixtures/api-rollover-orders.csv').read_bytes()
+        rows, csv = build.order_limits(raw)
+        self.assertEqual(len(csv.splitlines()), 925)
+        self.assertEqual(self.pages[build.ROUTE + build.LIMITS], csv)
+        self.assertEqual(rows, [
+            ('busy', '50.00', '50.00'), ('low', '0.00', ''),
+            ('high', '', ''), ('pairs', '50.00', '12.50')])
+        with self.assertRaises(ValueError):
+            build.order_limits(raw.replace(b'1800.00', b'1800.01'))
+        for lang, prefix in build.LANG.items():
+            raw = self.pages[prefix + build.ROUTE + 'index.html'].decode()
+            page = Document(raw)
+            self.assertIn(build.CARRY_SOURCE + build.GUIDES[lang], raw)
+            self.assertIn(build.CARRY_ZIP, raw)
+            self.assertIn(build.SITE + build.ROUTE + build.LIMITS, raw)
+            self.assertEqual(len(page.tags('table')), 2)
+            self.assertEqual(len(page.tags('option')), 7)
+            self.assertIn('id="addon"', raw)
+
     def test_editions(self):
         script = (build.ROOT / build.ROUTE / 'bill.js').read_bytes()
         for lang, prefix in build.LANG.items():
@@ -35,8 +55,8 @@ class QuoteLimit(unittest.TestCase):
             page = Document(raw)
             url = build.SITE + prefix + build.ROUTE
             self.assertEqual([x.get('href') for x in page.tags('link') if x.get('rel') == 'canonical'], [url])
-            self.assertEqual(len(page.tags('input')), 16)
-            self.assertEqual(len(page.tags('tr')), 8)
+            self.assertEqual(len(page.tags('input')), 17)
+            self.assertEqual(len(page.tags('tr')), 13)
             self.assertIn('bill.js?v=' + sha256(script).hexdigest()[:12], raw)
             self.assertIn(build.SOURCE + build.GUIDES[lang], raw)
             self.assertIn(build.DOWNLOAD, raw)

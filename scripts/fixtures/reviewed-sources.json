@@ -13955,25 +13955,30 @@
     ]
   },
   "tools/ai-api-cost-calculator/index.html": {
-    "prose_sha256": "dc9b3a454be51437d75452ca556248f1c9fa3f026c56ea3010041f2bc8581781",
+    "prose_sha256": "1177f41a11eed9e731eca4677861515e425908b6dd63ae7ec53aa93590a2df83",
     "references": [
       "#example",
+      "#rollover",
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/tools/ai-api-cost-calculator/fee-limits.csv",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/monthly-usage-v1.0.0/examples/monthly-usage/README.md",
+      "https://a-samadi.com/tools/ai-api-cost-calculator/rollover-fees.csv",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/rollover-v1.0.0/examples/rollover/README.md",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/rollover-v1.0.0/Samadi-API-Rollover-1.0.zip",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/monthly-usage-v1.0.0/Samadi-AI-Monthly-Usage-1.0.zip",
       "https://a-samadi.com/tools/ai-duplicate-charges/",
       "https://a-samadi.com/tools/"
     ],
     "passages": [
       {
-        "sha256": "6ed4eb4226d257430bdf43f04a3fa13687e2cdeef94b09d10bb858bbec7e6995",
+        "sha256": "61bca5c2751db7ae89d7b6a00ee1174163e3b25449d8950fdbc21d31ac171333",
         "sources": [
-          "#example"
+          "#example",
+          "#rollover"
         ]
       },
       {
-        "sha256": "9b51e8313cb445d9226a5427b69d723f7220ae9abe52f4cf9b8d3814e31102e9",
+        "sha256": "57017fcce9f5c181d2a498a1274fc5658f63ca88624e00148784b6878f7fdd4d",
         "sources": [
           "https://a-samadi.com/about.html"
         ]
@@ -13983,6 +13988,19 @@
         "sources": [
           "https://a-samadi.com/tools/ai-api-cost-calculator/fee-limits.csv",
           "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/monthly-usage-v1.0.0/examples/monthly-usage/README.md"
+        ]
+      },
+      {
+        "sha256": "151da1ea662d25631c19d25109454000c60a0abac65317cef038db22d80c318a",
+        "sources": [
+          "https://a-samadi.com/tools/ai-api-cost-calculator/rollover-fees.csv",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/rollover-v1.0.0/examples/rollover/README.md"
+        ]
+      },
+      {
+        "sha256": "cac1264ef4a00d06e6bc47009a0416b64b0b758ffcebbf6f14f314afce96f466",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/rollover-v1.0.0/Samadi-API-Rollover-1.0.zip"
         ]
       },
       {
@@ -14001,25 +14019,30 @@
     ]
   },
   "fa/tools/ai-api-cost-calculator/index.html": {
-    "prose_sha256": "76a02e6dba05c98361aaf8c8c37b5266491a00b4cebd64ecc8511732d9ea1040",
+    "prose_sha256": "aa191271b1f22d1f571e8badfa391c3182cda273bb9b3d0662b51837e8a12e7c",
     "references": [
       "#example",
+      "#rollover",
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/tools/ai-api-cost-calculator/fee-limits.csv",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/monthly-usage-v1.0.0/examples/monthly-usage/README.fa.md",
+      "https://a-samadi.com/tools/ai-api-cost-calculator/rollover-fees.csv",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/rollover-v1.0.0/examples/rollover/README.fa.md",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/rollover-v1.0.0/Samadi-API-Rollover-1.0.zip",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/monthly-usage-v1.0.0/Samadi-AI-Monthly-Usage-1.0.zip",
       "https://a-samadi.com/fa/tools/ai-duplicate-charges/",
       "https://a-samadi.com/fa/tools/"
     ],
     "passages": [
       {
-        "sha256": "5215941689e2a9be6d3f37b66f887c9be298bc0d484cf9e70f34492557d894e3",
+        "sha256": "8e16b55f18bd3dee87a8487092f9c1cf2b609780b6ee9de7807cf7b781942569",
         "sources": [
-          "#example"
+          "#example",
+          "#rollover"
         ]
       },
       {
-        "sha256": "176047ad5d329815031fd5cf73b6e11aedcdcdf08e9dfdcb0b68a2f448f95f2a",
+        "sha256": "1b3efe4833b800d3b5f3275d693d31d856bac8d83f259476e79b9de69eeafe08",
         "sources": [
           "https://a-samadi.com/fa/about.html"
         ]
@@ -14029,6 +14052,19 @@
         "sources": [
           "https://a-samadi.com/tools/ai-api-cost-calculator/fee-limits.csv",
           "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/monthly-usage-v1.0.0/examples/monthly-usage/README.fa.md"
+        ]
+      },
+      {
+        "sha256": "51e8e9baa6f4b25bb794bd7fe6d310ac9e1164fb2fb8046c6e8b39ff126b0dcf",
+        "sources": [
+          "https://a-samadi.com/tools/ai-api-cost-calculator/rollover-fees.csv",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/rollover-v1.0.0/examples/rollover/README.fa.md"
+        ]
+      },
+      {
+        "sha256": "20c947b599267fb7e3b3d5ccf9fe13996293ba3b93000d86ed2af8091dff6f1d",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/rollover-v1.0.0/Samadi-API-Rollover-1.0.zip"
         ]
       },
       {
@@ -14047,25 +14083,30 @@
     ]
   },
   "ar/tools/ai-api-cost-calculator/index.html": {
-    "prose_sha256": "49ef1eaea1a25f3d658ef61a05af639cbb9dd16295ff7ec5b4bd04df3fb4cb81",
+    "prose_sha256": "a755077cc0d9bca55e98515553a83a03f041b626469bdba2e3079b1491dba0d9",
     "references": [
       "#example",
+      "#rollover",
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/tools/ai-api-cost-calculator/fee-limits.csv",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/monthly-usage-v1.0.0/examples/monthly-usage/README.ar.md",
+      "https://a-samadi.com/tools/ai-api-cost-calculator/rollover-fees.csv",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/rollover-v1.0.0/examples/rollover/README.ar.md",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/rollover-v1.0.0/Samadi-API-Rollover-1.0.zip",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/monthly-usage-v1.0.0/Samadi-AI-Monthly-Usage-1.0.zip",
       "https://a-samadi.com/ar/tools/ai-duplicate-charges/",
       "https://a-samadi.com/ar/tools/"
     ],
     "passages": [
       {
-        "sha256": "161d33a666b1194d421f08d56bed90b25f7899a67ecbf82d0e6744ccba6aca5b",
+        "sha256": "68de76d4cd591da813ec009a6a536615ef757913b5bf5bf83a383bd3c404a782",
         "sources": [
-          "#example"
+          "#example",
+          "#rollover"
         ]
       },
       {
-        "sha256": "9b353819d825402688000e6ab9fe9fe36742a3e52c77a9beee31c9626535c307",
+        "sha256": "abda670966e7c5b5dc77e5a3ec8a0048f3a69c710ecf64a149fa036249ac8e7a",
         "sources": [
           "https://a-samadi.com/ar/about.html"
         ]
@@ -14075,6 +14116,19 @@
         "sources": [
           "https://a-samadi.com/tools/ai-api-cost-calculator/fee-limits.csv",
           "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/monthly-usage-v1.0.0/examples/monthly-usage/README.ar.md"
+        ]
+      },
+      {
+        "sha256": "3c53364fc8cba04ce594102f8b781ab1c3a0a3fd74653d4a6d82971d72b4e9e6",
+        "sources": [
+          "https://a-samadi.com/tools/ai-api-cost-calculator/rollover-fees.csv",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/rollover-v1.0.0/examples/rollover/README.ar.md"
+        ]
+      },
+      {
+        "sha256": "23b8d6555dc9c04deaf8445830418bcca74ddeaaa8da3654b8660dc6d925c661",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/rollover-v1.0.0/Samadi-API-Rollover-1.0.zip"
         ]
       },
       {

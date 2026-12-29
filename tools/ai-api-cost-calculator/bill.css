@@ -29,3 +29,21 @@ tbody tr:last-child{background:#e2eef9}
 @media(max-width:800px){#api .jump{display:inline-block;margin-top:.8rem}#api .months{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:550px){table{table-layout:fixed;font-size:.84rem}th,td{padding:.5rem .18rem;overflow-wrap:anywhere}th:first-child{width:19%}tr>:last-child{width:29%}#api .months{gap:.42rem}}
 @media print{#api .choice{border:1px solid}#api .jump{display:none}tr{break-inside:avoid}}
+#api .extra{grid-column:1/-1;border-top:1px solid #bbd6d3;margin:0 clamp(1rem,3vw,1.9rem);padding:1.55rem 0}
+#api .quote{display:grid;grid-template-columns:1fr minmax(7rem,32%);gap:.5rem;align-items:center;margin-top:.85rem}
+#api .choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-block:1rem}
+#api .rule{background:#d7f0e9;border-radius:1rem;padding:1.1rem;overflow-wrap:anywhere}
+#api .rule+.rule{background:#e2eef9}
+#api .rule h3{margin:0}
+#api .extra p{margin-block:.65rem}
+#api .extra .note{font-size:.9rem}
+#api .baseline{font-weight:650}
+#api .rule strong{display:block;color:#103c3c;font:700 1.65rem/1.35 var(--head);margin-top:.2rem}
+#api .rule strong span{font-size:1.05rem}
+#api .rule .effect{border-top:1px solid #577b7f;font-weight:650;padding-top:.7rem;margin-bottom:0}
+#api .rule bdi,.baseline bdi{font-weight:700;font-variant-numeric:tabular-nums}
+#carry-problem{font-weight:700;color:#0c3038}
+.rolltable tbody tr:last-child{background:#d7f0e9}
+@media(max-width:670px){#api .choices{grid-template-columns:1fr}#api .quote{grid-template-columns:1fr}#api .rule{padding:.92rem}}
+@media(max-width:550px){.rolltable th:first-child{width:38%}.rolltable tr>:last-child{width:31%}}
+@media print{#api .rule{border:1px solid;break-inside:avoid}}

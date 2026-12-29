@@ -25,6 +25,23 @@ function priceYear(values){
  const ceiling=metered<charge?null:((metered-charge)/120000n)*10000n;
  return {requests,over,lost,charge,subscription,metered,ceiling,premium:(lost<over?lost:over)*extra};
 }
+function priceCarry(values,result,surcharge,freshFirst){
+ const [fee,cap,extra,,...months]=values;
+ let carry=0n,over=0n;
+ for(const n of months){
+  const balance=carry+cap;
+  if(n>balance)over+=n-balance;
+  // Old units expire here. Only unused units from this month's grant survive.
+  const due=freshFirst?n:n>carry?n-carry:0n;
+  carry=due<cap?cap-due:0n;
+ }
+ const baseline=result.metered<result.subscription?result.metered:result.subscription;
+ const annual=12n*fee+over*extra;
+ const bill=annual+12n*surcharge;
+ const headroom=baseline-annual;
+ const limit=headroom<0n?null:(headroom/120000n)*10000n;
+ return {baseline,annual,over,limit,bill,difference:baseline-bill};
+}
 function activate(){
  const widget=$("api");
  const digits=widget.dataset.digits;
@@ -42,10 +59,26 @@ function activate(){
    return n;
   });
   const invalid=numbers.includes(null);
+  const surcharge=parse($("addon").value,true);
+  $("addon").setAttribute("aria-invalid",String(surcharge===null));
+  $("carry-problem").hidden=!invalid&&surcharge!==null;
+  $("carry-result").hidden=invalid||surcharge===null;
   $("problem").hidden=!invalid;
   $("result").hidden=invalid;
   if(invalid)return;
   const r=priceYear(numbers);
+  if(surcharge!==null){
+   for(const key of ["old","new"]){
+    const c=priceCarry(numbers,r,surcharge,key==="new");
+    $("baseline").textContent=money(c.baseline);
+    $(key+"-limit").textContent=c.limit===null?"":money(c.limit);
+    $(key+"-never").textContent=c.limit===null?widget.dataset.empty:"";
+    $(key+"-bill").textContent=money(c.bill);
+    const diff=c.difference;
+    $(key+"-effect").textContent=widget.dataset[diff>0n?"gain":diff<0n?"loss":"draw"];
+    $(key+"-amount").textContent=diff===0n?"":money(diff<0n?-diff:diff);
+   }
+  }
   for(const key of ["requests","over","lost"])$(key).textContent=integer(r[key]);
   for(const key of ["charge","premium","subscription","metered"])$(key).textContent=money(r[key]);
   const peak=r.subscription>r.metered?r.subscription:r.metered;
@@ -61,14 +94,17 @@ function activate(){
  function preset(){
   const mode=$("preset").value;
   if(mode==="custom")return;
+  $("addon").value=local("0");
   ["150","1000","0.30","0.20"].forEach((value,i)=>$(fields[i]).value=local(value));
   for(let i=0;i<12;i++){
-   const n=mode==="0"?1000:mode==="4"?[500,1000,1500][i%3]:[500,1500][i%2];
+   const n=mode==="0"?1000:mode==="4"?[500,1000,1500][i%3]:
+           mode==="pairs"?(i%4<2?500:1500):mode==="low"?(i<6?500:1500):
+           mode==="high"?(i<6?1500:500):[500,1500][i%2];
    $("m"+i).value=local(n);
   }
   update();
  }
- for(const id of fields)$(id).addEventListener("input",()=>{
+ for(const id of [...fields,"addon"])$(id).addEventListener("input",()=>{
   $("preset").value="custom";
   update();
  });

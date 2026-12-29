@@ -14,7 +14,7 @@ for (const digits of ["0123456789", "۰۱۲۳۴۵۶۷۸۹", "٠١٢٣٤٥٦٧٨�
       setAttribute(k,v) { this[k] = v; }
     };
   }
-  id("api").dataset = {digits, planwin:"subscription", paywin:"metered", draw:"tie", none:"no fee"};
+  id("api").dataset = {digits, planwin:"subscription", paywin:"metered", draw:"tie", none:"no fee", empty:"too high",gain:"gain",loss:"loss"};
   vm.runInNewContext(code, {document:{getElementById:id}}, {timeout: 2000});
   function edit(name, text) {
     id(name).value = text;
@@ -49,6 +49,42 @@ for (const digits of ["0123456789", "۰۱۲۳۴۵۶۷۸۹", "٠١٢٣٤٥٦٧٨�
     edit(f, saved);
     assert(!id("result").hidden && id("problem").hidden);
   }
+  for (const [k, old, fresh] of [
+    ["6","50.00","50.00"], ["pairs","50.00","12.50"],
+    ["low","0.00",""], ["high","",""], ["0","0.00","0.00"]
+  ]) {
+    preset(k);
+    assert.equal(normalized("old-limit"),old);
+    assert.equal(normalized("new-limit"),fresh);
+    assert.equal(id("old-never").textContent,old?"":"too high");
+    assert.equal(id("new-never").textContent,fresh?"":"too high");
+  }
+  preset("pairs");
+  edit("addon","۱۲٫۵۰");
+  assert.equal(id("new-effect").textContent,"tie");
+  assert.equal(normalized("baseline"),"2400.00");
+  edit("addon","١٢٫٥١");
+  assert.equal(normalized("old-bill"),"1950.12");
+  assert.equal(normalized("new-bill"),"2400.12");
+  assert.equal(normalized("old-amount"),"449.88");
+  assert.equal(normalized("new-amount"),"0.12");
+  assert.equal(id("old-effect").textContent,"gain");
+  assert.equal(id("new-effect").textContent,"loss");
+  for (const bad of ["","-2","1000000001","2e3","0.0000001","3,2"]) {
+    edit("addon",bad);
+    assert(id("carry-result").hidden && !id("carry-problem").hidden);
+    assert(!id("result").hidden);
+  }
+  edit("addon","0");
+  assert(!id("carry-result").hidden && id("carry-problem").hidden);
+  edit("m11","");
+  assert(id("carry-result").hidden && id("result").hidden);
+  preset("6");
+  edit("extra","0.111111");
+  edit("rate","0.160001");
+  assert.equal(normalized("old-limit"),"10.00");
+  edit("addon","10.001");
+  assert.equal(id("old-effect").textContent,"tie");
   for (const f of fields) edit(f,"0");
   assert.equal(normalized("ceiling"),"0.00");
   assert.equal(id("outcome").textContent,"tie");

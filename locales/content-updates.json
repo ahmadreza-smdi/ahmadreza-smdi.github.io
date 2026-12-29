@@ -662,5 +662,20 @@
     "dateModified": "2026-12-29T23:32:21+03:30",
     "sourceCommit": "643e2e9ccf87757ad5423bf8f55d15d7e739f6a8",
     "reason": "Included the calculator for monthly subscription limits with expiring API usage allowances."
+  },
+  "tools/ai-api-cost-calculator/index.html": {
+    "dateModified": "2026-12-30T00:13:27+03:30",
+    "sourceCommit": "41dfa2078ceae1cf294b24731fe39612dd1ad6ac",
+    "reason": "Compare both spending rules for one month of API credit rollover with the lower annual cost without rollover."
+  },
+  "fa/tools/ai-api-cost-calculator/index.html": {
+    "dateModified": "2026-12-30T00:13:27+03:30",
+    "sourceCommit": "41dfa2078ceae1cf294b24731fe39612dd1ad6ac",
+    "reason": "Compare both spending rules for one month of API credit rollover with the lower annual cost without rollover."
+  },
+  "ar/tools/ai-api-cost-calculator/index.html": {
+    "dateModified": "2026-12-30T00:13:27+03:30",
+    "sourceCommit": "41dfa2078ceae1cf294b24731fe39612dd1ad6ac",
+    "reason": "Compare both spending rules for one month of API credit rollover with the lower annual cost without rollover."
   }
 }
