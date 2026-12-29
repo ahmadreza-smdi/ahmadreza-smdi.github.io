@@ -34,15 +34,13 @@ Across all firms in scope, Germany recorded 16.0% and Romania 7.4%. Among firms 
 
 In Ahmadreza Samadi’s comparison of 27 EU countries, the order reversed in 134 of 351 country pairs when the base changed. It stayed the same in 213 pairs. There was a tie on at least one measure in 4 pairs.
 
-Of those reversals, 109 had gaps larger than one percentage point on both measures. This cutoff is illustrative. The comparisons share countries and do not test statistical significance.
-
-[351 country pairs (CSV)](https://a-samadi.com/tools/ai-use-by-technology/country-pairs.csv) · [Check the calculation](https://a-samadi.com/tools/ai-use-by-technology/#method)
+Of those reversals, 109 had gaps larger than one percentage point on both measures. This cutoff is illustrative. The comparisons share countries and do not test statistical significance. · [351 country pairs (CSV)](https://a-samadi.com/tools/ai-use-by-technology/country-pairs.csv) · [Check the calculation](https://a-samadi.com/tools/ai-use-by-technology/#method)
 
 ## Which AI technologies did EU firms use?
 
 The survey covers selected industries and firms with at least 10 employees or self-employed people. These percentages measure reported use. They say nothing about how many products a company bought, the quality of its work or the return on its spending.
 
-Read each row across. A firm can use several technologies. Adding their percentages double counts some firms. The last two rows count firms using at least two or three of the listed types.
+Read each row across. A firm can use several technologies. Adding their percentages double counts some firms. The last two rows count firms using at least two or three of the listed types. · [280 comparisons (CSV)](https://a-samadi.com/tools/ai-use-by-technology/technology-use.csv) · [Eurostat table](https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en)
 
 EU firms · 2026
 
@@ -111,8 +109,6 @@ At least three types
 15.2%
 
 46.8%
-
-[280 comparisons (CSV)](https://a-samadi.com/tools/ai-use-by-technology/technology-use.csv) · [Eurostat table](https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en)
 
 ## Where do most AI users report three or more technologies?
 
@@ -314,6 +310,4 @@ Eurostat table isoc_e_aits, 15 December 2026 edition, retrieved 29 December 2026
 
 ## What to cite
 
-Cite Eurostat for the percentages. For the country comparison cite Ahmadreza Samadi, this page and the date. The comparison is my calculation and does not imply Eurostat endorsement.
-
-[RIS](https://a-samadi.com/tools/ai-use-by-technology/samadi-ai-use-en.ris) · [Eurostat table](https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en)
+Cite Eurostat for the percentages. For the country comparison cite Ahmadreza Samadi, this page and the date. The comparison is my calculation and does not imply Eurostat endorsement. · [RIS](https://a-samadi.com/tools/ai-use-by-technology/samadi-ai-use-en.ris) · [Eurostat table](https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en)

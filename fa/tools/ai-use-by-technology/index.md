@@ -34,15 +34,13 @@ dates: [{"entity": "https://a-samadi.com/fa/tools/ai-use-by-technology/#page", "
 
 در مقایسهٔ احمدرضا صمدی از ۲۷ کشور اتحادیهٔ اروپا، با تغییر گروه مبنا ترتیب دو کشور در ۱۳۴ مورد از ۳۵۱ مقایسه برعکس شد. در ۲۱۳ مورد ترتیب ثابت ماند و در ۴ مورد دست‌کم یکی از دو شاخص برابر بود.
 
-در ۱۰۹ مورد از جابه‌جایی‌ها، اختلاف دو کشور در هر دو شاخص بیشتر از یک واحد درصد بود. این آستانه صرفاً برای بررسی حساسیت انتخاب شده است. هر کشور در چند مقایسه حضور دارد و معنی‌داری آماری بررسی نشده است.
-
-[۳۵۱ جفت کشور (CSV)](https://a-samadi.com/tools/ai-use-by-technology/country-pairs.csv) · [روش بررسی محاسبه](https://a-samadi.com/fa/tools/ai-use-by-technology/#method)
+در ۱۰۹ مورد از جابه‌جایی‌ها، اختلاف دو کشور در هر دو شاخص بیشتر از یک واحد درصد بود. این آستانه صرفاً برای بررسی حساسیت انتخاب شده است. هر کشور در چند مقایسه حضور دارد و معنی‌داری آماری بررسی نشده است. · [۳۵۱ جفت کشور (CSV)](https://a-samadi.com/tools/ai-use-by-technology/country-pairs.csv) · [روش بررسی محاسبه](https://a-samadi.com/fa/tools/ai-use-by-technology/#method)
 
 ## شرکت‌های اتحادیهٔ اروپا از چه فناوری‌هایی استفاده کردند؟
 
 این بررسی به صنایع منتخب و شرکت‌هایی با دست‌کم ۱۰ شاغل، شامل کارکنان و افراد خوداشتغال، محدود است. از این درصدها نمی‌توان تعداد محصولات خریداری‌شده، کیفیت کار یا بازده سرمایه‌گذاری را تعیین کرد.
 
-دو درصد هر ردیف را با هم مقایسه کنید. ممکن است یک شرکت از چند فناوری استفاده کند و با جمع‌زدن درصدها چندبار شمرده شود. دو ردیف آخر سهم شرکت‌هایی را نشان می‌دهند که دست‌کم دو یا سه فناوری از فهرست را به کار می‌برند.
+دو درصد هر ردیف را با هم مقایسه کنید. ممکن است یک شرکت از چند فناوری استفاده کند و با جمع‌زدن درصدها چندبار شمرده شود. دو ردیف آخر سهم شرکت‌هایی را نشان می‌دهند که دست‌کم دو یا سه فناوری از فهرست را به کار می‌برند. · [۲۸۰ مقایسه (CSV)](https://a-samadi.com/tools/ai-use-by-technology/technology-use.csv) · [جدول یورواستات](https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en)
 
 شرکت‌های اتحادیهٔ اروپا در ۲۰۲۶
 
@@ -111,8 +109,6 @@ dates: [{"entity": "https://a-samadi.com/fa/tools/ai-use-by-technology/#page", "
 ۱۵٫۲٪
 
 ۴۶٫۸٪
-
-[۲۸۰ مقایسه (CSV)](https://a-samadi.com/tools/ai-use-by-technology/technology-use.csv) · [جدول یورواستات](https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en)
 
 ## در کدام کشورها بیشتر شرکت‌های کاربر هوش مصنوعی از دست‌کم سه فناوری استفاده می‌کنند؟
 
@@ -314,6 +310,4 @@ dates: [{"entity": "https://a-samadi.com/fa/tools/ai-use-by-technology/#page", "
 
 ## روش ارجاع
 
-برای درصدها به یورواستات ارجاع دهید. برای مقایسهٔ کشورها نام احمدرضا صمدی، نشانی این صفحه و تاریخ را بیاورید. محاسبهٔ مقایسه کار من است و به معنای تأیید آن از سوی یورواستات نیست.
-
-[RIS](https://a-samadi.com/tools/ai-use-by-technology/samadi-ai-use-fa.ris) · [جدول یورواستات](https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en)
+برای درصدها به یورواستات ارجاع دهید. برای مقایسهٔ کشورها نام احمدرضا صمدی، نشانی این صفحه و تاریخ را بیاورید. محاسبهٔ مقایسه کار من است و به معنای تأیید آن از سوی یورواستات نیست. · [RIS](https://a-samadi.com/tools/ai-use-by-technology/samadi-ai-use-fa.ris) · [جدول یورواستات](https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en)
