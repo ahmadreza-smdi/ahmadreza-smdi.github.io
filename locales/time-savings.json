@@ -1,6 +1,6 @@
 {
   "published": "2026-12-29T01:04:09+03:30",
-  "modified": "2026-12-29T07:23:53+03:30",
+  "modified": "2026-12-29T19:50:18+03:30",
   "hashes": {
     "schedules.csv": "a9654a4afdef19f207d342069eafa765507957f2d435879209ce6f5eea79c19b",
     "Samadi-AI-Invoices-1.0.zip": "a19c9ef5cde0d33148f999ecf47ad3d24ce93d0bbcaddcb7b905c4cfcad4a5e5"
@@ -62,7 +62,26 @@
       "cost": "Cost per accepted result",
       "hub": "Business AI studies",
       "finishPrompt": "Averages can also hide which supplier costs less. Given six $5 repair quotes and one $12 quote, ask which ticket needs the $12 repair.",
-      "finishLink": "Compare the cost of resolving all 12 support issues"
+      "finishLink": "Compare the cost of resolving all 12 support issues",
+      "reviews": {
+        "question": "Would two hours cover the reviews?",
+        "lead": "In a separate analysis, Ahmadreza Samadi counted change requests in {batches} batches of {runs} simulated retail conversations. At one minute per check, every batch fits a two-hour budget if a reviewer checks each conversation with changes once. None fits if the reviewer checks every request.",
+        "title": "Review time per batch at one minute per check",
+        "headings": [
+          "What gets a check",
+          "Minutes",
+          "Batches within two hours"
+        ],
+        "labels": [
+          "Conversation with changes",
+          "Order within a conversation",
+          "Each change request",
+          "Requests on successful runs only"
+        ],
+        "explanation": "One conversation covered three orders and four requests. A report limited to successful runs makes {passed} batches look manageable. Ask for the full log before estimating the bill. The time is hypothetical. Use the same conversations for each rule and keep all required approvals in your trial.",
+        "guide": "Check the calculation and try a different review time",
+        "source": "June 2025 retail simulations on GitHub"
+      }
     },
     "fa": {
       "title": "آیا هوش مصنوعی هزینه را کم می‌کند؟",
@@ -115,7 +134,26 @@
       "cost": "هزینهٔ هر نتیجهٔ پذیرفته‌شده",
       "hub": "مطالعات هوش مصنوعی در کسب‌وکار",
       "finishPrompt": "میانگین قیمت به‌تنهایی نشان نمی‌دهد کدام تأمین‌کننده ارزان‌تر است. اگر شش قیمت ۵ دلاری و یک قیمت ۱۲ دلاری دارید، بپرسید قیمت ۱۲ دلاری مربوط به کدام تیکت است.",
-      "finishLink": "هزینه حل هر ۱۲ مشکل پشتیبانی را مقایسه کنید"
+      "finishLink": "هزینه حل هر ۱۲ مشکل پشتیبانی را مقایسه کنید",
+      "reviews": {
+        "question": "آیا دو ساعت برای بررسی کافی است؟",
+        "lead": "در تحلیلی جداگانه، احمدرضا صمدی درخواست‌های تغییر سفارش را در {batches} گروه، هر کدام شامل {runs} گفت‌وگوی شبیه‌سازی‌شدهٔ فروشگاهی، شمرد. اگر هر بررسی یک دقیقه طول بکشد و هر گفت‌وگوی دارای درخواست تغییر را یک بار بررسی کنیم، دو ساعت برای هر گروه کافی است. با بررسی جداگانهٔ هر درخواست، این زمان برای هیچ گروهی کافی نیست.",
+        "title": "زمان لازم برای هر گروه با فرض یک دقیقه برای هر بررسی",
+        "headings": [
+          "واحد بررسی",
+          "دقیقه",
+          "گروه‌های قابل بررسی در دو ساعت"
+        ],
+        "labels": [
+          "گفت‌وگو با درخواست تغییر",
+          "هر سفارش در گفت‌وگو",
+          "هر درخواست تغییر",
+          "درخواست‌های اجراهای موفق به‌تنهایی"
+        ],
+        "explanation": "در یک گفت‌وگو برای سه سفارش چهار درخواست ثبت شد. اگر فقط اجراهای موفق را ببینیم، به نظر می‌رسد دو ساعت برای {passed} گروه کافی است. پیش از برآورد هزینه، گزارش کامل را بخواهید. زمان فرضی است. در آزمون خود از گفت‌وگوهای یکسان استفاده کنید و همهٔ تأییدهای لازم را حفظ کنید.",
+        "guide": "بررسی محاسبات و امتحان زمان‌های دیگر",
+        "source": "داده‌های شبیه‌سازی فروشگاهی ژوئن ۲۰۲۵ در گیت‌هاب"
+      }
     },
     "ar": {
       "title": "هل يقلل الذكاء الاصطناعي فاتورتك؟",
@@ -168,7 +206,27 @@
       "cost": "مقارنة عرضين للذكاء الاصطناعي",
       "hub": "دراسات الذكاء الاصطناعي للأعمال",
       "finishPrompt": "قد يخفي المتوسط أيضًا أيّ المورّدين أقل تكلفة. إذا كان لديك ستة أسعار بقيمة ٥ دولارات وسعر واحد بقيمة ١٢ دولارًا، فاسأل عن التذكرة التي يتطلّب إصلاحها ١٢ دولارًا.",
-      "finishLink": "قارن تكلفة حلّ مشكلات الدعم الاثنتي عشرة كلها"
+      "finishLink": "قارن تكلفة حلّ مشكلات الدعم الاثنتي عشرة كلها",
+      "reviews": {
+        "question": "هل تكفي ساعتان للمراجعة؟",
+        "lead": "في تحليل مستقل عن مثال الفاتورة، أحصى أحمدرضا صمدي طلبات التغيير في {batches} دفعة، تضم كل منها {runs} محادثة بيع بالتجزئة جرت محاكاتها. إذا استغرقت كل مراجعة دقيقة واحدة، تكفي ساعتان لكل دفعة عند مراجعة كل محادثة تتضمن طلب تغيير مرة واحدة. وعند مراجعة كل طلب تغيير على حدة لا تكفي ساعتان لأي دفعة.",
+        "title": "وقت المراجعة لكل دفعة بافتراض دقيقة لكل مراجعة",
+        "headings": [
+          "وحدة المراجعة",
+          "الدقائق",
+          "دفعات تكفيها ساعتان"
+        ],
+        "labels": [
+          "محادثة تتضمن طلب تغيير",
+          "كل طلب شراء في المحادثة",
+          "كل طلب تغيير",
+          "طلبات التغيير في التشغيلات الناجحة فقط"
+        ],
+        "explanation": "شملت محادثة واحدة ثلاثة طلبات شراء وأربعة طلبات تغيير. عند الاقتصار على التشغيلات الناجحة تبدو الساعتان كافيتين في {passed} دفعات. اطلب السجل الكامل قبل تقدير الفاتورة. الوقت افتراضي. استخدم المحادثات نفسها لكل طريقة وحافظ على الموافقات المطلوبة في تجربتك.",
+        "guide": "تحقق من الحساب وجرّب مدة مراجعة مختلفة",
+        "source": "محاكاة التجزئة لشهر يونيو ٢٠٢٥ على غيت هب"
+      }
     }
-  }
+  },
+  "review_sha256": "e59520cfd602bdc6e814aaa4240ebaf2365671ef77e4be25abf8963d4ddc65bb"
 }

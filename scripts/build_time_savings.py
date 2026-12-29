@@ -61,6 +61,70 @@ def counts(root, meta):
 
 
 
+def review_batches(root, meta):
+    """Check all paired totals and all four trials of each archived configuration."""
+    from io import StringIO
+
+    raw = (root / 'scripts/fixtures/order-review-summary.csv').read_bytes()
+    require(hashlib.sha256(raw).hexdigest() == meta['review_sha256'], 'Review workload source')
+    items = list(csv.DictReader(StringIO(raw.decode('utf-8'))))
+    agents = sorted({r['agent'] for r in items})
+    require(len(agents) == 4 and len(items) == 60, 'Review workload sample')
+    data = {(r['agent'], r['trial'], r['result']): r for r in items}
+    trials = ('1', '2', '3', '4')
+    scores = ('all', 'pass', 'fail')
+    expected = {(a, t, s) for a in agents for t in ('all', *trials) for s in scores}
+    require(set(data) == expected, 'Review workload groups')
+    columns = ('runs', 'active', 'orders', 'order_actions', 'requests')
+    values = []
+    for agent in agents:
+        for score in scores:
+            for column in columns:
+                total = int(data[agent, 'all', score][column])
+                require(total == sum(int(data[agent, t, score][column]) for t in trials),
+                        'Review trial sums')
+        for trial in trials:
+            all_runs, passed, failed = (data[agent, trial, k] for k in scores)
+            for column in columns:
+                require(int(all_runs[column]) == int(passed[column]) + int(failed[column]),
+                        'Review outcome sums')
+            for row in (all_runs, passed, failed):
+                size, active, orders, kinds, requests = (int(row[k]) for k in columns)
+                require(0 <= active <= size and active <= orders <= kinds <= requests,
+                        'Review workload units')
+            require(int(all_runs['runs']) == 114, 'Review retail batch size')
+            values.append([int(r[key]) for r, key in (
+                (all_runs, 'active'), (all_runs, 'orders'), (all_runs, 'requests'),
+                (passed, 'requests'))])
+    result = [(min(group), max(group), sum(n <= 120 for n in group))
+              for group in zip(*values, strict=True)]
+    require(result == [(95, 106, 16), (136, 159, 0), (152, 190, 0), (104, 139, 8)],
+            'Recheck the two-hour example before publication')
+    return result
+
+
+def review_example(root, meta, lang):
+    data = review_batches(root, meta)
+    d = meta['languages'][lang]['reviews']
+    digits = str.maketrans('0123456789', meta['digits'][lang])
+    fmt = lambda n: str(n).translate(digits)
+    values = dict(batches=fmt(data[0][2]), runs=fmt(114), passed=fmt(data[3][2]))
+    separator = {'en': '–', 'fa': ' تا ', 'ar': ' إلى '}[lang]
+    rows = [(label, fmt(lo) + separator + fmt(hi), fmt(n))
+            for label, (lo, hi, n) in zip(d['labels'], data, strict=True)]
+    grid = table(d['title'], d['headings'], rows)
+    suffix = 'README.md' if lang == 'en' else 'README.' + lang + '.md'
+    guide = ('https://github.com/ahmadreza-smdi/ai-decision-check/'
+             'blob/approval-workload-v1.0.0/approvals/' + suffix)
+    study = ('https://github.com/sierra-research/tau2-bench/tree/'
+             '9daa383b5fe51615248e320759c86a9e100ba5fa/data/tau2/results/final')
+    return (f'<section class="narrow" id="review-time"><h2>{escape(d["question"])}</h2>\n'
+            f'<p>{escape(d["lead"].format(**values), quote=False)}</p>\n{grid}\n'
+            f'<p>{escape(d["explanation"].format(**values), quote=False)}</p>\n'
+            f'<p><a href="{guide}">{escape(d["guide"])}</a> · '
+            f'<a href="{study}">{escape(d["source"])}</a></p></section>')
+
+
 def render(root, meta, lang, rows):
     here = HOST + LOCALES[lang]
     url = here + ROUTE
@@ -156,6 +220,7 @@ def render(root, meta, lang, rows):
 <p>{e('limit')}</p>
 <p>{link(HOST+ROUTE+'Samadi-AI-Invoices-1.0.zip','rebuild')}</p>
 <p>{e('unzip')}</p></section>
+{review_example(root, meta, lang)}
 <section class="narrow" id="method"><h2>{e('method')}</h2>
 <p>{e('scope')} {link(HOST+ROUTE+'schedules.csv', 'data')}</p>
 <details><summary>{e('why')}</summary>

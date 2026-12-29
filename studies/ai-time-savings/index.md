@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-time-savings/"
 language: "en"
 title: "Will AI time savings cut your bill? | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-time-savings/#page", "datePublished": "2026-12-29T01:04:09+03:30", "dateModified": "2026-12-29T07:23:53+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-time-savings/#page", "datePublished": "2026-12-29T01:04:09+03:30", "dateModified": "2026-12-29T19:50:18+03:30"}]
 ---
 
 AI costs · Worked example
@@ -71,6 +71,23 @@ A fixed salary can stay the same even if you free up hours. This calculation ass
 [Download the offline calculator, code and tests · ZIP](https://a-samadi.com/studies/ai-time-savings/Samadi-AI-Invoices-1.0.zip)
 
 Extract the ZIP and open English.html. Enter the number of days, then minutes before and after per day. Use a new line for each pattern. The calculator works offline.
+
+## Would two hours cover the reviews?
+
+In a separate analysis, Ahmadreza Samadi counted change requests in 16 batches of 114 simulated retail conversations. At one minute per check, every batch fits a two-hour budget if a reviewer checks each conversation with changes once. None fits if the reviewer checks every request.
+
+Review time per batch at one minute per check
+
+| What gets a check | Minutes | Batches within two hours |
+| --- | --- | --- |
+| Conversation with changes | 95–106 | 16 |
+| Order within a conversation | 136–159 | 0 |
+| Each change request | 152–190 | 0 |
+| Requests on successful runs only | 104–139 | 8 |
+
+One conversation covered three orders and four requests. A report limited to successful runs makes 8 batches look manageable. Ask for the full log before estimating the bill. The time is hypothetical. Use the same conversations for each rule and keep all required approvals in your trial.
+
+[Check the calculation and try a different review time](https://github.com/ahmadreza-smdi/ai-decision-check/blob/approval-workload-v1.0.0/approvals/README.md) · [June 2025 retail simulations on GitHub](https://github.com/sierra-research/tau2-bench/tree/9daa383b5fe51615248e320759c86a9e100ba5fa/data/tau2/results/final)
 
 ## What can the average tell you?
 
