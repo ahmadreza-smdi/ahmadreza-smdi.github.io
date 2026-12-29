@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-retry-cost/"
 language: "en"
 title: "AI retry cost vs human handoff | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-retry-cost/#page", "datePublished": "2026-12-29T04:00:30+03:30", "dateModified": "2026-12-29T13:21:16+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-retry-cost/#page", "datePublished": "2026-12-29T04:00:30+03:30", "dateModified": "2026-12-29T16:57:26+03:30"}]
 ---
 
 AI support · Fictional example
@@ -66,6 +66,8 @@ This measures the extra cost of recovering a failed request. The first attempt i
 [Download the offline review cost calculator in three languages](https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Review-1.0.zip) · [Check all 44 bills (CSV)](https://a-samadi.com/studies/ai-retry-cost/review-minutes.csv)
 
 Extract the ZIP and open English.html. Enter total review minutes across all retries. Keep any review already billed by the supplier out of that total.
+
+A retry is a new attempt. A summary can repeat a call already billed. [Check which charges to keep.](https://a-samadi.com/tools/ai-duplicate-charges/#record)
 
 ## How much could your own team save?
 

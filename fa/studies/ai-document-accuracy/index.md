@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/ai-document-accuracy/"
 language: "fa"
 title: "دقت استخراج اسناد و نرخ قبولی | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/ai-document-accuracy/#page", "datePublished": "2026-12-29T05:12:12+03:30", "dateModified": "2026-12-29T12:51:45+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/ai-document-accuracy/#page", "datePublished": "2026-12-29T05:12:12+03:30", "dateModified": "2026-12-29T16:57:26+03:30"}]
 ---
 
 استخراج اطلاعات از سند با هوش مصنوعی · آزمون خریدار
@@ -79,6 +79,8 @@ DocuPipe high · در هر ردیف همان ۷۲ سند
 با افزودن شرط دوم، ۲۱ سند دیگر به پشتیبان ارجاع شد. هفت نتیجهٔ مردود به قبولی تبدیل شد. یک نتیجه برعکس بود و از ۱۰۰٪ به ۸۹٫۷۴٪ افت کرد. در ده سند دیگر پشتیبان نمرهٔ قبولی داشت ولی هیچ‌یک از دو شرط برقرار نشد.
 
 نتایج منتشرشده را بازسازی کردم و قبولی خروجی منتخب را فقط بر اساس نمره سنجیدم. سازگاری پشتیبان با طرح‌واره و هزینه را بررسی نکردم. روی اسناد خودتان قبولی‌های از دست رفته را هم بشمارید و هزینهٔ فراخوانی‌های اضافه را حساب کنید.
+
+هزینهٔ فراخوانی مدل پشتیبان را یک بار حساب کنید. [آیا خلاصهٔ کار عامل همین هزینه را تکرار کرده است؟](https://a-samadi.com/fa/tools/ai-duplicate-charges/#checks)
 
 [مرور آفلاین نمونه‌ها همراه با داده و کد (ZIP)](https://a-samadi.com/studies/ai-document-accuracy/Samadi-JSON-Schema-1.0.zip)
 

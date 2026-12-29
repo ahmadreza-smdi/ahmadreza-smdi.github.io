@@ -84,6 +84,9 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 - [What does a two-document AI test miss?](https://a-samadi.com/tools/ai-document-sample/): In Ahmadreza Samadi’s test, keeping only two-document cases would hide 9 of 13 replies that silently chose one side. Inspect all 540 first replies offline.
   In Ahmadreza Samadi’s analysis of fictional English records, testing only two-document cases would miss 9 of the 13 replies that silently picked one side of a conflict. The original question went to three models with every record present. All 13 silent choices came from GPT-6-Luna. The other models were GPT-6.2-Sol and GPT-6.3-Astra. The published key marks 11 cases in the second group as hard and just one in the first. The comparison cannot isolate an effect of document count. In Ahmadreza Samadi’s comparison of 171 saved AI replies to 19 fictional English cases, 15 replies quoted both amounts without a clear warning. Another 19 warned the buyer without quoting both amounts exactly. Three models from one provider answered short English questions. AI systems graded the replies. This is a later analysis of existing results with no new model run or independent human review. The counts cannot estimate a supplier’s error rate.
   [Download the reader, public data and Python code (ZIP)](https://a-samadi.com/tools/ai-document-sample/Samadi-Document-Sample-1.0.zip) · [Counts by model, request and case size (CSV)](https://a-samadi.com/tools/ai-document-sample/comparison.csv)
+- [Did you count the same AI cost twice?](https://a-samadi.com/tools/ai-duplicate-charges/): Compare AI cost per successful task with Ahmadreza Samadi’s calculator. See when checking two duplicate charges changes the cheaper plan in a fictional example.
+  In this fictional example, 6 of 10 pairs of confirmed duplicates prove A costs less. Any three confirmed duplicates settle the choice. A starts at 204 cents and B at 186. Because both have three accepted quotes, confirmed duplicates in A must exceed 18 cents to prove A is cheaper. Only A includes summary costs in this report. These are invented prices and traces. The mistake is in our report. We have no evidence of a provider billing twice.
+  [Download the offline calculator and data (ZIP)](https://a-samadi.com/tools/ai-duplicate-charges/Samadi-Duplicate-Charges-1.0.zip) · [Check all 32 rows (CSV)](https://a-samadi.com/tools/ai-duplicate-charges/checks.csv)
 - [What does RAG hit rate miss?](https://a-samadi.com/tools/rag-hit-rate/): Compare the top three and top five results in Ahmadreza Samadi’s RAG retrieval test. The same 58 questions had a hit, but nine more files became complete.
   In Ahmadreza Samadi’s test of 60 fictional English questions, search found at least one source for the same 58 questions at both cutoffs. Showing five results instead of three raised the number of complete files from 35 to 44. The two extra slots per question showed 120 more records. Only 11 belonged to the requested files. The other 109 came from different cases. For 51 questions, neither extra result supplied a missing source. We chose these cutoffs after inspecting one SQLite BM25 ranking of 144 fictional business records. The test covers retrieval only. It cannot tell us whether an answer was accurate, whether each record was necessary or how often a supplier would make a mistake.
   [Download the comparison tool, data and Python code (ZIP)](https://a-samadi.com/tools/rag-hit-rate/Samadi-Retrieval-Depth-1.0.zip) · [Download all 15 comparisons (CSV)](https://a-samadi.com/tools/rag-hit-rate/depth.csv)
@@ -301,6 +304,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Business AI research and tools (Arabic)](https://a-samadi.com/ar/studies/business-ai/) · [Markdown](https://a-samadi.com/ar/studies/business-ai/index.md)
 * [Rent vs owning: what do the cash-budget scenarios show? (Arabic)](https://a-samadi.com/ar/studies/rent-own-2026/) · [Markdown](https://a-samadi.com/ar/studies/rent-own-2026/index.md)
 * [What does a two-document AI test miss? (Arabic)](https://a-samadi.com/ar/tools/ai-document-sample/) · [Markdown](https://a-samadi.com/ar/tools/ai-document-sample/index.md)
+* [Did you count the same AI cost twice? (Arabic)](https://a-samadi.com/ar/tools/ai-duplicate-charges/) · [Markdown](https://a-samadi.com/ar/tools/ai-duplicate-charges/index.md)
 * [Can an AI assistant oversell stock? (Arabic)](https://a-samadi.com/ar/tools/ai-inventory-check/) · [Markdown](https://a-samadi.com/ar/tools/ai-inventory-check/index.md)
 * [AI pilot checklist for buyers (Arabic)](https://a-samadi.com/ar/tools/ai-pilot-checklist/) · [Markdown](https://a-samadi.com/ar/tools/ai-pilot-checklist/index.md)
 * [AI support agent retest calculator (Arabic)](https://a-samadi.com/ar/tools/ai-support-retest/) · [Markdown](https://a-samadi.com/ar/tools/ai-support-retest/index.md)
@@ -429,6 +433,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [AI agent cost calculator for accepted results (Persian)](https://a-samadi.com/fa/tools/ai-agent-cost-calculator/) · [Markdown](https://a-samadi.com/fa/tools/ai-agent-cost-calculator/index.md)
 * [What does a two-document AI test miss? (Persian)](https://a-samadi.com/fa/tools/ai-document-sample/) · [Markdown](https://a-samadi.com/fa/tools/ai-document-sample/index.md)
 * [Does your AI speak up? (Persian)](https://a-samadi.com/fa/tools/ai-document-test/) · [Markdown](https://a-samadi.com/fa/tools/ai-document-test/index.md)
+* [Did you count the same AI cost twice? (Persian)](https://a-samadi.com/fa/tools/ai-duplicate-charges/) · [Markdown](https://a-samadi.com/fa/tools/ai-duplicate-charges/index.md)
 * [Can an AI assistant oversell stock? (Persian)](https://a-samadi.com/fa/tools/ai-inventory-check/) · [Markdown](https://a-samadi.com/fa/tools/ai-inventory-check/index.md)
 * [AI pilot checklist for buyers (Persian)](https://a-samadi.com/fa/tools/ai-pilot-checklist/) · [Markdown](https://a-samadi.com/fa/tools/ai-pilot-checklist/index.md)
 * [AI support agent retest calculator (Persian)](https://a-samadi.com/fa/tools/ai-support-retest/) · [Markdown](https://a-samadi.com/fa/tools/ai-support-retest/index.md)
@@ -553,6 +558,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [AI agent cost calculator for accepted results · Markdown](https://a-samadi.com/tools/ai-agent-cost-calculator/index.md)
 * [What does a two-document AI test miss? · Markdown](https://a-samadi.com/tools/ai-document-sample/index.md)
 * [Does your AI speak up? · Markdown](https://a-samadi.com/tools/ai-document-test/index.md)
+* [Did you count the same AI cost twice? · Markdown](https://a-samadi.com/tools/ai-duplicate-charges/index.md)
 * [Can an AI assistant oversell stock? · Markdown](https://a-samadi.com/tools/ai-inventory-check/index.md)
 * [AI pilot checklist for buyers · Markdown](https://a-samadi.com/tools/ai-pilot-checklist/index.md)
 * [AI support agent retest calculator · Markdown](https://a-samadi.com/tools/ai-support-retest/index.md)
@@ -3450,6 +3456,68 @@ We chose these cutoffs after inspecting one SQLite BM25 ranking of 144 fictional
 
 Read the retrieval study on GitHub · Inspect the ranked records · See the original document study
 
+# Did you count the same AI cost twice?
+
+Both AI plans produced three accepted quotes. The report says 68 cents per quote for A and 62 for B. But five lines in A might repeat costs already in the total.
+
+In this fictional example, 6 of 10 pairs of confirmed duplicates prove A costs less. Any three confirmed duplicates settle the choice.
+
+Ahmadreza Samadi · Prepared with AI assistance. No independent review.
+
+Calculate your cost per successful task · Check all 32 rows (CSV)
+
+## Before checking the report
+
+Plan A · 68 cents per accepted quote
+
+Plan B · 62 cents per accepted quote
+
+## After checking all five lines
+
+Plan A · 50 cents per accepted quote
+
+Plan B · 62 cents per accepted quote
+
+## What did the agent summary repeat?
+
+An agent drafted four quotes. A reviewer rejected the second and accepted its retry. The fourth never passed. Keep the failed work and review time in the bill.
+
+For the first quote, two model calls cost 7.2 and 10.8 cents. An OpenTelemetry agent summary repeats the same usage. Adding all three lines charges 36 cents for 18 cents of work.
+
+Only A includes summary costs in this report. These are invented prices and traces. The mistake is in our report. We have no evidence of a provider billing twice.
+
+Inspect the original traces and prices · OpenTelemetry guidance on counting tokens
+
+## Which two charges should you check first?
+
+A starts at 204 cents and B at 186. Because both have three accepted quotes, confirmed duplicates in A must exceed 18 cents to prove A is cheaper.
+
+Check the 18-cent summary first. Removing it puts A level with B at worst. Confirm any other duplicate and A wins on cost. Two 9-cent lines alone still allow a tie.
+
+See the five possible duplicates
+
+The five summaries cover separate attempts. Their values in cents are 18, 7.7, 10.3, 9 and 9. The 7.7 and 10.3 belong to the first attempt and retry of the second quote.
+
+Of the 10 possible pairs, 6 settle the choice, 2 leave a tie possible and 2 leave both plans in contention. These counts describe the example. They are not probabilities. Check all 32 rows (CSV)
+
+## Calculate your cost per successful task
+
+Compare your own reports in one currency. For each plan enter the reported total, accepted tasks, confirmed duplicates and the amount still in question. Keep the last two amounts separate.
+
+Download the offline calculator and data (ZIP)
+
+Extract the ZIP and open Compare.html. You can enter totals without sharing task records. The calculator also works in Persian and Arabic.
+
+## When can you decide?
+
+Subtract confirmed duplicates from each total. For a lower bound, subtract every remaining suspect charge too. Divide both limits by the accepted task count for that plan.
+
+Only name a cheaper plan when its highest possible cost per accepted task is below the other plan’s lowest. Use the same task set and acceptance rule. A zero count leaves the unit cost undefined.
+
+The calculation assumes fixed acceptance counts, separate charges and no missing fees. Verify the whole report before payment, even if you can already rank the plans.
+
+Download the two original reports and code · Which retry costs belong in the total?
+
 # What does a two-document AI test miss?
 
 An AI assistant approves $270 for 18 chairs at $15 each. The arithmetic works. The final bill says $300. Would this case make it into your supplier’s test?
@@ -5028,6 +5096,8 @@ Download the offline review cost calculator in three languages · Check all 44 b
 
 Extract the ZIP and open English.html. Enter total review minutes across all retries. Keep any review already billed by the supplier out of that total.
 
+A retry is a new attempt. A summary can repeat a call already billed. Check which charges to keep.
+
 ## How much could your own team save?
 
 Enter the number of failures in each price group, what a person would charge, the full retry cost per request and how many retries succeeded. Leave the last count blank to see the range. Enter the number of higher-cost fixes when you know it.
@@ -5139,6 +5209,8 @@ Gemini 3.5 Flash reached 95% on 40 of 72 documents. Switching to DocuPipe high a
 The extra rule sent 21 more documents to the backup. Seven went from fail to pass. One went the other way, from 100% to 89.74%. On ten more documents the backup would have passed, but neither check triggered a switch.
 
 I replayed published results and graded the chosen output by score alone. I did not check the backup against the schema or measure cost. On your own files, count lost passes as well as gains and price the extra calls.
+
+Count the backup call once. Did the agent summary repeat its cost?
 
 Inspect the cases offline with the reader, data and code (ZIP)
 
@@ -5313,6 +5385,8 @@ Extract the ZIP and open English.html. Change the price or the number of cases. 
 ### What if both plans still have fixes awaiting confirmation?
 
 Compare the highest possible cost per fix in one plan with the lowest in the other. In a separate fictional test, A has five confirmed fixes for a $56 batch and B has eight confirmed fixes. Each has one left to check. At $74.66 B wins in all four cases. At $74.67 A can win, even though both unit costs can round to $9.33. Check the four outcomes on GitHub
+
+If the cost report itself is in doubt, compare the possible cost per accepted result for each plan.
 
 These two plans have fixed fees. If a supplier charges separately for each retry, check which handoffs the extra attempts actually avoid. When is an AI retry cheaper than a human handoff?
 

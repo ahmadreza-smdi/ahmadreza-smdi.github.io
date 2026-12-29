@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/ai-cost-per-resolution/"
 language: "fa"
 title: "هزینه هر تیکت حل‌شده با هوش مصنوعی | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/ai-cost-per-resolution/#page", "datePublished": "2026-12-29T02:04:44+03:30", "dateModified": "2026-12-29T07:23:53+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/ai-cost-per-resolution/#page", "datePublished": "2026-12-29T02:04:44+03:30", "dateModified": "2026-12-29T16:57:26+03:30"}]
 ---
 
 پشتیبانی با هوش مصنوعی · آزمون فرضی
@@ -97,6 +97,8 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-cost-per-resolution/#page
 ### اگر در هر دو طرح هنوز مواردی در انتظار تأیید باشند، چه کنیم؟
 
 بیشترین هزینهٔ ممکن برای هر مورد در یک طرح را با کمترین هزینه در طرح دیگر مقایسه کنید. در مثالی فرضی و جداگانه، در هر طرح یک مورد در انتظار تأیید است. در طرح A با مبلغ کل ۵۶ دلار، پنج مورد و در طرح B هشت مورد تأیید شده است. با قیمت ۷۴٫۶۶ دلار، طرح B در هر چهار حالت ارزان‌تر است. با قیمت ۷۴٫۶۷ دلار، ممکن است طرح A ارزان‌تر باشد، هرچند هزینهٔ هر مورد پس از گرد کردن در هر دو طرح می‌تواند ۹٫۳۳ دلار باشد. [بررسی چهار حالت در گیت‌هاب](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/resolution-cost-v1.0.0/examples/resolution/README.fa.md)
+
+[اگر مبلغ گزارش قطعی نیست، دامنهٔ هزینهٔ هر نتیجهٔ تأییدشده را برای دو طرح مقایسه کنید.](https://a-samadi.com/fa/tools/ai-duplicate-charges/#calculator)
 
 این دو پیشنهاد قیمت ثابت دارند. اگر تأمین‌کننده برای هر تلاش دوباره هزینهٔ جداگانه می‌گیرد، بررسی کنید کدام کارها دیگر به کارشناس واگذار نمی‌شوند. [چه وقت تلاش دوبارهٔ هوش مصنوعی ارزان‌تر از واگذاری به کارشناس است؟](https://a-samadi.com/fa/studies/ai-retry-cost/)
 

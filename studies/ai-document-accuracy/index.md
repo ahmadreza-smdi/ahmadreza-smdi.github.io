@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-document-accuracy/"
 language: "en"
 title: "Document AI accuracy vs pass rate | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-document-accuracy/#page", "datePublished": "2026-12-29T05:12:12+03:30", "dateModified": "2026-12-29T12:51:45+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-document-accuracy/#page", "datePublished": "2026-12-29T05:12:12+03:30", "dateModified": "2026-12-29T16:57:26+03:30"}]
 ---
 
 Document AI · A test for buyers
@@ -79,6 +79,8 @@ Gemini 3.5 Flash reached 95% on 40 of 72 documents. Switching to DocuPipe high a
 The extra rule sent 21 more documents to the backup. Seven went from fail to pass. One went the other way, from 100% to 89.74%. On ten more documents the backup would have passed, but neither check triggered a switch.
 
 I replayed published results and graded the chosen output by score alone. I did not check the backup against the schema or measure cost. On your own files, count lost passes as well as gains and price the extra calls.
+
+Count the backup call once. [Did the agent summary repeat its cost?](https://a-samadi.com/tools/ai-duplicate-charges/#checks)
 
 [Inspect the cases offline with the reader, data and code (ZIP)](https://a-samadi.com/studies/ai-document-accuracy/Samadi-JSON-Schema-1.0.zip)
 
