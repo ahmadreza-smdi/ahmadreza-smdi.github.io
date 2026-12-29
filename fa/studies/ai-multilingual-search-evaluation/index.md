@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/"
 language: "fa"
 title: "ارزیابی جست‌وجوی چندزبانه | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#page", "datePublished": "2026-12-28T23:23:05+03:30", "dateModified": "2026-12-29T07:38:14+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#page", "datePublished": "2026-12-28T23:23:05+03:30", "dateModified": "2026-12-29T08:27:15+03:30"}]
 ---
 
 ارزیابی جست‌وجوی چندزبانه در یک مرکز راهنمای فرضی
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-multilingual-search-evalu
 
 یک مثال را در مرکز راهنما تغییر دادم. تعداد پرسش‌هایی که در سه نتیجهٔ اول پاسخ مفید داشتند از ۱۲۳ به ۱۲۶ رسید. چهار پرسش صاحب پاسخ شدند و یک پرسش پاسخ قبلی‌اش را از دست داد.
 
-[پیدا کردن پاسخ گمشده](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#question) [بررسی ۶۴ حالت](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#results) [ترتیب بررسی](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#review-order) [دریافت ابزار](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#checker) [بررسی امتیازهای برابر](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#export) [ارجاع به این نتیجه](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#cite)
+[پیدا کردن پاسخ گمشده](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#question) [بررسی ۶۴ حالت](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#results) [ترتیب بررسی](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#review-order) [دریافت ابزار](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#checker) [بررسی امتیازهای برابر](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#export) [بررسی اصلاح](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#repair) [ارجاع به این نتیجه](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#cite)
 
 [احمدرضا صمدی](https://a-samadi.com/fa/about.html) · تحلیل و نگارش با کمک هوش مصنوعی
 
@@ -147,6 +147,29 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-multilingual-search-evalu
 در اجرای آزمون با کلید اصلی، وضعیت پنج پرسش تغییر کرد. افزایش خالص سه‌تایی را از پنج کم کنید و حاصل را بر دو تقسیم کنید. فقط یک پرسش پاسخ خود را از دست داد (q095). تنها تغییر بین قبولی و رد را بشمارید. جابه‌جایی مقاله‌ها به‌تنهایی کافی نیست.
 
 [بررسی ردیف اول (CSV)](https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv) · [مقایسهٔ آفلاین با امتیازهای خودتان (ZIP)](https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip)
+
+## آیا ممکن است آزمون اصلاح جست‌وجو موفق باشد اما خطای قبلی بماند؟
+
+بله. نتیجهٔ اصلاح را با هر دو نسخهٔ قبلی مقایسه کنید. اگر فقط پاسخ‌های درست آخرین نسخه را بررسی کنید، پرسشی را که همان نسخه اشتباه جواب داده کنار می‌گذارید.
+
+خودپرداز کارت مشتری را نگه داشت. جست‌وجوی اولیه صفحهٔ مربوط به کارت را پیدا کرد. وقتی عبارتی دربارهٔ پول نقد اضافه کردم، جست‌وجو صفحهٔ پول نقد را نشان داد. در فارسی هم همین اتفاق افتاد.
+
+با افزودن کدام مثال هر ۸۵ پاسخ درست قبلی حفظ می‌شوند؟
+
+| موضوع مثال | درست از ۱۴۴ | خطای قبلی باقی‌مانده |
+| --- | --- | --- |
+| مقصد تاکسی | ۸۳ | ۲ |
+| کارت بانکی | ۸۶ | ۰ |
+
+نسخهٔ اولیه ۷۹ پاسخ درست داشت. تغییر اول شش پاسخ را درست کرد و دو پاسخ درست از دست رفت. هر دو مثال بعدی هر ۸۳ پاسخ درست را حفظ کردند. فقط مثال کارت هر دو پاسخ قبلی را برگرداند و یک پاسخ دیگر را هم درست کرد.
+
+در ۱۳۳ آزمون تکمیلی احمدرضا صمدی، ۴۴ تغییر همهٔ پاسخ‌های درست آخرین نسخه را حفظ کردند. از این ۴۴ مورد، فقط چهار تغییر همهٔ پاسخ‌هایی را که دست‌کم در یکی از دو نسخهٔ قبلی درست بودند حفظ کردند.
+
+این آزمون جداگانه فقط نتیجهٔ اول را می‌سنجد. پس از هر یک از ۱۹ تغییر، هفت مثال را با یک مدل امتحان کردم. همهٔ پاسخ‌های درست از دست رفته در تغییر اول مربوط به چهار پرسش متفاوت بودند. این مثال‌های فرضی نرخ خطای تأمین‌کننده را پیش‌بینی نمی‌کنند.
+
+[مقایسهٔ آفلاین سه نسخه (HTML)](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/search-repair-v1.0.0/Samadi-Search-Repair.html) · [هر ۱۳۳ آزمون (CSV)](https://a-samadi.com/studies/ai-multilingual-search-evaluation/repair-checks.csv)
+
+فایل را ذخیره و در مرورگر باز کنید. فارسی و سپس کارت بانکی را انتخاب کنید تا پرسش‌های بازیابی‌شده را ببینید. برای آزمون خود از شناسه‌های ناشناس و یک کلید پاسخ ثابت در هر سه اجرا استفاده کنید. [مثال‌های اصلی و ابزار پایتون](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/search-repair-v1.0.0/fa.md#repair)
 
 ## پاسخ‌ها را چطور شمردم؟
 

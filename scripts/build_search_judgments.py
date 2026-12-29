@@ -223,6 +223,44 @@ def counts(root, meta):
 
 
 
+def repair_rows(root, meta):
+    """Check all follow-up rows before showing the two examples."""
+    source = root / ROUTE / 'repair-checks.csv'
+    require(hashlib.sha256(source.read_bytes()).hexdigest() == meta['hashes'][source.name],
+            'Review the search repair data')
+    fields = ('source_line first second original edit candidate prior_union open_original_losses '
+              'lost_gains lost_shared missed_in_all_three last_kept both_kept').split()
+    with source.open(encoding='ascii', newline='') as stream:
+        parsed = csv.DictReader(stream)
+        require(parsed.fieldnames == fields, 'Check repair columns')
+        rows = list(parsed)
+    require(len(rows) == 133, 'Review all 19 edits and seven choices per edit')
+    totals = [0, 0]
+    for line, row in enumerate(rows, 2):
+        require(None not in row and all(v is not None for v in row.values()), 'Incomplete search row')
+        require(row['first'] in ('1B', '5A') and re.fullmatch('[1-8][AB]', row['second'])
+                and row['first'] != row['second'], 'Check repair topics')
+        a, b, c, union, pending, gains, shared, missed, last, both = [int(row[k]) for k in fields[3:]]
+        required = union - pending - gains - shared
+        require(int(row['source_line']) == line and 0 <= a < b <= union <= 144 and union - b == 2
+                and 0 <= pending <= 2 and 0 <= gains <= union - a and 0 <= shared <= a - 2
+                and 0 <= required <= c <= 144 and 0 <= missed == 144 - union - (c - required)
+                and last == int(not (gains or shared)) and both == int(required == union),
+                'Check retained answers on line ' + str(line))
+        totals[0] += last
+        totals[1] += both
+    require(totals == [44, 4], 'Recheck the comparison with two earlier versions')
+    result = []
+    for line, key, topic, correct, pending in [(69, 'taxiRepair', '5B', 83, 2),
+                                                (65, 'cardRepair', '1A', 86, 0)]:
+        row = rows[line - 2]
+        require([row[k] for k in ('first', 'second', 'original', 'edit', 'prior_union', 'last_kept')]
+                == ['1B', topic, '79', '83', '85', '1'] and int(row['candidate']) == correct
+                and int(row['open_original_losses']) == pending, 'Review the ATM examples')
+        result.append((key, int(row['candidate']), int(row['open_original_losses'])))
+    return result
+
+
 def render(root, meta, lang, first, fractions, depth):
     here = HOST + LOCALES[lang]
     url = here + ROUTE
@@ -247,6 +285,9 @@ def render(root, meta, lang, first, fractions, depth):
                 dateModified=meta['modified'])
     trail['itemListElement'][-1].update(name=d['name'])
     ranking = GITHUB + 'blob/ranking-ties-v1.0.0/ranking-ties/'
+    repair_root = GITHUB + 'blob/search-repair-v1.0.0/'
+    repair_guide = repair_root + ('REPAIR.md' if lang == 'en' else GUIDES[lang] + '#repair')
+    reader_file = GITHUB + 'releases/download/search-repair-v1.0.0/Samadi-Search-Repair.html'
     source = GITHUB + 'blob/display-depth-v1.0.0/depth/results/screen/cases.csv'
     downloads = [dict({'@type': 'DataDownload'}, name=d[label],
                       contentUrl=HOST + ROUTE + file, encodingFormat=mime)
@@ -255,10 +296,12 @@ def render(root, meta, lang, first, fractions, depth):
                                             ('csvOrder', 'review-order.csv', 'text/csv'),
                                             ('zipOrder', 'Samadi-Review-Order-1.0.zip', 'application/zip'),
                                             ('csvCases', 'export-depth.csv', 'text/csv'),
-                                            ('getCases', 'Samadi-Export-Depth-1.0.zip', 'application/zip')]]
+                                            ('getCases', 'Samadi-Export-Depth-1.0.zip', 'application/zip'),
+                                            ('csvRepair', 'repair-checks.csv', 'text/csv')]]
     dataset.update(name=d['title'], description=d['scope'], isBasedOn=[
         source, SOURCES + 'results/same-total.csv', SOURCES + 'results/review-first.csv',
-        ranking + 'scores.csv', ranking + 'edits.csv'],
+        ranking + 'scores.csv', ranking + 'edits.csv', repair_root + 'results/repairs.csv',
+        repair_root + 'results/retention.csv'],
                    distribution=downloads)
     pre = pre.replace(graphs[0], json.dumps(graph, indent=2, ensure_ascii=False)).replace(ORIGINAL, ROUTE)
     require(pre.count(old) == pre.count(description) == 3, 'Review the share previews')
@@ -277,12 +320,16 @@ def render(root, meta, lang, first, fractions, depth):
     link = lambda address, label: '<a href="' + escape(address) + '">' + escape(d[label]) + '</a>'
     anchors = ' '.join(link('#' + target, label) for target, label in
                        [('question', 'try'), ('results', 'proof'), ('review-order', 'jump'),
-                        ('checker', 'cta'), ('export', 'jumpCases'), ('cite', 'cite')])
+                        ('checker', 'cta'), ('export', 'jumpCases'),
+                        ('repair', 'jumpRepair'), ('cite', 'cite')])
     matrix = table(d['captionOrder'], d['headsOrder'].split('~'),
                    [(number(r['q095_position']), number(r['checks_total']), number(r['by_two']))
                     for r in order_rows(root, meta)])
     exported = table(d['captionCases'], d['headsCases'].split('~'),
                      [(number(n), number(open_lists)) for n, open_lists in depth])
+    repairs = table(d['captionRepair'], d['headersRepair'].split('~'),
+                    [(d[key], number(correct), number(pending))
+                     for key, correct, pending in repair_rows(root, meta)])
     cases, ranks = first
     preview = table(d['caption'], d['states'].split('|'), [
         (d[label], number(cases[case][0]), number(cases[case][1]))
@@ -336,6 +383,14 @@ def render(root, meta, lang, first, fractions, depth):
 <p>{link(HOST+ROUTE+'Samadi-Export-Depth-1.0.zip','getCases')} · {link(HOST+ROUTE+'export-depth.csv','csvCases')}</p>
 <p>{e('useCases')} {link(ranking+GUIDES[lang],'sourceCases')}</p></div>
 {section(root, ROUTE, lang)}
+<section class="block" id="repair"><div><h2>{e('headingRepair')}</h2>
+<p>{e('answerRepair')}</p><p>{e('taskRepair')}</p></div>
+<figure>{repairs}<p>{e('scopeRepair')}</p></figure></section>
+<div class="narrow">
+<p>{e('findingRepair')}</p>
+<p>{e('limitRepair')}</p>
+<p>{link(reader_file, 'getRepair')} · {link(HOST+ROUTE+'repair-checks.csv', 'csvRepair')}</p>
+<p>{e('useRepair')} {link(repair_guide, 'linkRepair')}</p></div>
 <section class="narrow" id="method"><h2>{e('method')}</h2>
 <p>{e('formula')}</p>
 <p>{e('basis')} {link(source,'src')} · {link(SOURCES+'same_total.py','code')}</p>

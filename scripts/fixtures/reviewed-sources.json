@@ -29,15 +29,25 @@
     }
   },
   "ar/writing/ai-human-review-real-estate.html": {
-    "prose_sha256": "e71a7b4aec646fea1b1d81bd4466b19aec2fbfb351fb565236c9dd42ec4432eb",
+    "prose_sha256": "56703282cdd89936c5f3e8963b3b2bca64da2bd81a91cb96b79fa761f5c48c2a",
     "references": [
       "https://www.nist.gov/itl/ai-risk-management-framework",
       "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
-      "https://www.microsoft.com/en-us/research/project/guidelines-for-human-ai-interaction/",
-      "https://www.nar.realtor/newsroom/realtors-adopt-technology-to-save-time-and-improve-the-client-experience-nar-report-finds",
+      "/ar/about.html",
+      "/writing/ai-human-review-real-estate.html",
+      "/ar/tools/before-you-build-ai.html",
+      "/ideas.html",
       "https://a-samadi.com/ar/writing/photo-evidence.txt",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/README.ar.md",
-      "https://a-samadi.com/ar/studies/ai-property-id-search/"
+      "https://a-samadi.com/ar/studies/ai-property-id-search/",
+      "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#repair",
+      "/ar/work/appraiva.html",
+      "/ar/writing/ai-home-value-estimates.html",
+      "https://www.instagram.com/p/Dd3QPd7ig7W/",
+      "https://www.linkedin.com/feed/update/urn:li:activity:7510606240360878081/",
+      "/ar/tools/before-you-build-ai.html",
+      "/ar/writing/start-with-the-decision.html",
+      "/ar/writing/human-review-property-ai-checklist.html"
     ],
     "passages": [
       {
@@ -45,6 +55,20 @@
         "sources": [
           "https://www.nist.gov/itl/ai-risk-management-framework",
           "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+        ]
+      },
+      {
+        "sha256": "a1a7d91afce0e4987997a55a1c60cbc1a1b6d8c3c33c636b015d4a8394106226",
+        "sources": [
+          "/ar/about.html",
+          "/writing/ai-human-review-real-estate.html"
+        ]
+      },
+      {
+        "sha256": "56de0d312975e38420b2a8a296e2d844d0c317d399fcdaeb9b38576f73b26ab4",
+        "sources": [
+          "/ar/tools/before-you-build-ai.html",
+          "/ideas.html"
         ]
       },
       {
@@ -59,21 +83,46 @@
         "sources": [
           "https://a-samadi.com/ar/studies/ai-property-id-search/"
         ]
+      },
+      {
+        "sha256": "a27f36fbc82cc2da2181f56357717c4de43761918e82e8f459f3616bd2665d3f",
+        "sources": [
+          "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#repair"
+        ]
+      },
+      {
+        "sha256": "63b32c8c420e1cf6d2ad62e172589ff7b81614fad2c906644276baa986503458",
+        "sources": [
+          "/ar/work/appraiva.html"
+        ]
+      },
+      {
+        "sha256": "6885b846b44699c706ae36a7b6b0188430d0250132ac4281f80163312ac00bea",
+        "sources": [
+          "/ar/writing/ai-home-value-estimates.html"
+        ]
+      },
+      {
+        "sha256": "c7e812e8083b4d6fc9d280727bdcfc0fb241b22f1d14b314613e98bbf455e0e4",
+        "sources": [
+          "https://www.instagram.com/p/Dd3QPd7ig7W/",
+          "https://www.linkedin.com/feed/update/urn:li:activity:7510606240360878081/"
+        ]
+      },
+      {
+        "sha256": "01c063e572ccc06d1bef87f14df47d36158f851d8e01a92ee3788ac6f0dccbee",
+        "sources": [
+          "/ar/tools/before-you-build-ai.html",
+          "/ar/writing/start-with-the-decision.html"
+        ]
+      },
+      {
+        "sha256": "26fb191ea733ed339d25a59de95dd7e69eb46be028cfcd850d79eb50f3725a79",
+        "sources": [
+          "/ar/writing/human-review-property-ai-checklist.html"
+        ]
       }
-    ],
-    "opening": {
-      "sources": [
-        "https://www.nist.gov/itl/ai-risk-management-framework",
-        "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
-      ],
-      "modified": "2026-12-25T17:12:29+03:30",
-      "article_citations": [
-        "https://www.nist.gov/itl/ai-risk-management-framework",
-        "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
-        "https://www.microsoft.com/en-us/research/project/guidelines-for-human-ai-interaction/",
-        "https://www.nar.realtor/newsroom/realtors-adopt-technology-to-save-time-and-improve-the-client-experience-nar-report-finds"
-      ]
-    }
+    ]
   },
   "ar/writing/ai-rental-yield-cash-flow.html": {
     "prose_sha256": "0ef51c6e15ba42d165697bdb08cf5d1d5754c4aa00e85985db0338966ba2b045",
@@ -820,16 +869,29 @@
     }
   },
   "fa/writing/ai-home-value-estimates.html": {
-    "prose_sha256": "1fb88d533f3e942c5da077d00f9e60cb76370d8c2f10a948aad503d11ece6125",
+    "prose_sha256": "dfbb9b10b0f212571c0d53827977f1daabfd167301093945ea8451410ef64230",
     "references": [
       "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
       "https://www.zillow.com/zestimate/",
-      "https://www.urban.org/sites/default/files/2025-10/Final_AVMs_Perpetuate_Long-Standing_Racial_Disparities_in_Home_Values_0.pdf",
-      "https://a-samadi.com/fa/studies/business-ai/",
+      "https://a-samadi.com/fa/studies/business-ai/#photo-test",
+      "/fa/about.html",
+      "/writing/ai-home-value-estimates.html",
+      "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
+      "https://www.zillow.com/zestimate/",
       "https://a-samadi.com/fa/writing/photo-evidence.txt",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/README.fa.md",
-      "https://a-samadi.com/fa/studies/business-ai/#photo-test",
-      "https://a-samadi.com/fa/studies/ai-property-id-search/"
+      "https://www.urban.org/sites/default/files/2025-10/Final_AVMs_Perpetuate_Long-Standing_Racial_Disparities_in_Home_Values_0.pdf",
+      "/fa/work/appraiva.html",
+      "https://a-samadi.com/fa/studies/business-ai/",
+      "/fa/writing/ai-human-review-real-estate.html",
+      "https://www.instagram.com/p/DeAjnLzCmCR/",
+      "https://www.linkedin.com/feed/update/urn:li:activity:7511915073578291200/",
+      "/fa/studies/rent-own-2026/",
+      "/tools/rental-cash-flow.html",
+      "https://a-samadi.com/fa/studies/ai-property-id-search/",
+      "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#repair",
+      "/fa/writing/property-comparables-evidence.html",
+      "/fa/writing/avm-vs-appraisal.html"
     ],
     "passages": [
       {
@@ -840,9 +902,28 @@
         ]
       },
       {
-        "sha256": "bf23b06dbf85cdcf72fbb6060c7247e0a69f7c780fef7739e7dfbf13f7d3f0c8",
+        "sha256": "b97add7a5a9e0c467cde71295d0e7bf0780131f3e586cd4fb7df465cbfb1c558",
         "sources": [
-          "https://a-samadi.com/fa/studies/business-ai/"
+          "https://a-samadi.com/fa/studies/business-ai/#photo-test"
+        ]
+      },
+      {
+        "sha256": "786513733511e143da64c7db686717818c42660bc309d8659a8b20c98efd7d59",
+        "sources": [
+          "/fa/about.html",
+          "/writing/ai-home-value-estimates.html"
+        ]
+      },
+      {
+        "sha256": "d3a196627efc501fbbe0328a0d979999648ce6a0cf495bfc9cf6ac500de74ccb",
+        "sources": [
+          "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/"
+        ]
+      },
+      {
+        "sha256": "1f47c8aa542d6bedbba983904a4c0ad632ce2e085d730977bced8a82c9e3197d",
+        "sources": [
+          "https://www.zillow.com/zestimate/"
         ]
       },
       {
@@ -853,9 +934,41 @@
         ]
       },
       {
-        "sha256": "b97add7a5a9e0c467cde71295d0e7bf0780131f3e586cd4fb7df465cbfb1c558",
+        "sha256": "10e1a6acccd87c41beb9ed81451603fad89151390ee32349382959e402b85043",
         "sources": [
-          "https://a-samadi.com/fa/studies/business-ai/#photo-test"
+          "https://www.urban.org/sites/default/files/2025-10/Final_AVMs_Perpetuate_Long-Standing_Racial_Disparities_in_Home_Values_0.pdf"
+        ]
+      },
+      {
+        "sha256": "33a569bde8b6767efadbe8557767631705cdaa2870c3be9970b5a8d6014faeb6",
+        "sources": [
+          "/fa/work/appraiva.html"
+        ]
+      },
+      {
+        "sha256": "bf23b06dbf85cdcf72fbb6060c7247e0a69f7c780fef7739e7dfbf13f7d3f0c8",
+        "sources": [
+          "https://a-samadi.com/fa/studies/business-ai/"
+        ]
+      },
+      {
+        "sha256": "e497cf60c8afe6f057b0d35600e693d8ad1ecb3ca10713c33d0a105f622d9ae5",
+        "sources": [
+          "/fa/writing/ai-human-review-real-estate.html"
+        ]
+      },
+      {
+        "sha256": "b82566bf834afb68c63f6f02d725eda113ec963913c54412242c7906ff0403ee",
+        "sources": [
+          "https://www.instagram.com/p/DeAjnLzCmCR/",
+          "https://www.linkedin.com/feed/update/urn:li:activity:7511915073578291200/"
+        ]
+      },
+      {
+        "sha256": "0070789173c003a17fb5c727aaa04e1842262c92bbf6bbe9089d7db980e5c5a4",
+        "sources": [
+          "/fa/studies/rent-own-2026/",
+          "/tools/rental-cash-flow.html"
         ]
       },
       {
@@ -863,20 +976,26 @@
         "sources": [
           "https://a-samadi.com/fa/studies/ai-property-id-search/"
         ]
+      },
+      {
+        "sha256": "ad492c310618b06aaa967359d571917e1a74c389351d0c0a6c9c342f7c4a86b6",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#repair"
+        ]
+      },
+      {
+        "sha256": "b98804339e8123237b1eb80e359323c30351c12c62c49bc71368d07598125b33",
+        "sources": [
+          "/fa/writing/property-comparables-evidence.html"
+        ]
+      },
+      {
+        "sha256": "cbd7445efffefdbe12442229a56b9d6acd1df6e9c3f57308a8f945fed2b773a9",
+        "sources": [
+          "/fa/writing/avm-vs-appraisal.html"
+        ]
       }
-    ],
-    "opening": {
-      "sources": [
-        "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
-        "https://www.zillow.com/zestimate/"
-      ],
-      "modified": "2026-12-25T17:12:29+03:30",
-      "article_citations": [
-        "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
-        "https://www.zillow.com/zestimate/",
-        "https://www.urban.org/sites/default/files/2025-10/Final_AVMs_Perpetuate_Long-Standing_Racial_Disparities_in_Home_Values_0.pdf"
-      ]
-    }
+    ]
   },
   "fa/writing/ai-human-review-real-estate.html": {
     "prose_sha256": "76d1ce256aa6d50c1d96bbee158fff083a26d4ab4f626397ebec8731b3842d9d",
@@ -4850,28 +4969,46 @@
     ]
   },
   "now.html": {
-    "prose_sha256": "43dc116fe986e9bf4aa6d46599faa2ad97cfe4aa945e1bb836325303db960749",
+    "prose_sha256": "42c9a869e3fabadc895d4a4ff2830cb0885cb6c919feba9512be1fb4152c36ff",
     "references": [
+      "/work/appraiva.html",
+      "/work/royal-abraj.html",
+      "/studies/ai-instruction-test/",
       "https://a-samadi.com/watch/business-ai-evaluation-cases.html",
       "https://a-samadi.com/tools/ai-support-retest/",
-      "https://a-samadi.com/writing/property-data-enrichment.html#photo-retest",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/support-target-v1.0.0",
       "/studies/ai-vendor-scorecard/#try",
       "/studies/ai-repeat-purchase/#next",
-      "/studies/ai-document-accuracy/#schema"
+      "/studies/ai-multilingual-search-evaluation/#repair",
+      "/studies/ai-document-accuracy/#schema",
+      "/press.html",
+      "/studies/ai-property-id-search/",
+      "https://a-samadi.com/writing/property-data-enrichment.html#photo-retest"
     ],
     "passages": [
+      {
+        "sha256": "8156d49469f42b54937a1af56f605e15f6870afc337b37430becea62d5cec974",
+        "sources": [
+          "/work/appraiva.html"
+        ]
+      },
+      {
+        "sha256": "ae7bb9ac69158b23f2934a27c3f8df11c24a1ca1bf16e78d764d79645c63087f",
+        "sources": [
+          "/work/royal-abraj.html"
+        ]
+      },
+      {
+        "sha256": "b6e58fe8813bf4fae81f993c8a96be9520a12aef5ed1ff2b033834bd8cc986a0",
+        "sources": [
+          "/studies/ai-instruction-test/"
+        ]
+      },
       {
         "sha256": "48f38643fbe0a33254c1c2851719a52cbdf14dec798ef084db6b4bf97fe98d7b",
         "sources": [
           "https://a-samadi.com/watch/business-ai-evaluation-cases.html",
           "https://a-samadi.com/tools/ai-support-retest/"
-        ]
-      },
-      {
-        "sha256": "011c4b6c2b9d539ff18b10c5a1b12907ea122000b5cbd44b14ecb5f556c3c8ec",
-        "sources": [
-          "https://a-samadi.com/writing/property-data-enrichment.html#photo-retest"
         ]
       },
       {
@@ -4893,9 +5030,33 @@
         ]
       },
       {
+        "sha256": "b1e1b609563a8b33ea3f8e42ab0ad00ec0774609a44dc422a5caa71dd8333678",
+        "sources": [
+          "/studies/ai-multilingual-search-evaluation/#repair"
+        ]
+      },
+      {
         "sha256": "d74c419a08a56c9697add246a75bd1a648d39140f734941b5aea06e11754fd4e",
         "sources": [
           "/studies/ai-document-accuracy/#schema"
+        ]
+      },
+      {
+        "sha256": "f48057955ca4642e7d6d604bf08983f72ce15d5fbded75b97b6eab50cb6b4e56",
+        "sources": [
+          "/press.html"
+        ]
+      },
+      {
+        "sha256": "05c14d2910d9c2fd7e745bb4ca543c9d9914e79e11101396d80560eb09d63a17",
+        "sources": [
+          "/studies/ai-property-id-search/"
+        ]
+      },
+      {
+        "sha256": "011c4b6c2b9d539ff18b10c5a1b12907ea122000b5cbd44b14ecb5f556c3c8ec",
+        "sources": [
+          "https://a-samadi.com/writing/property-data-enrichment.html#photo-retest"
         ]
       }
     ]
@@ -6375,7 +6536,7 @@
     ]
   },
   "ar/studies/ai-multilingual-search-evaluation/index.html": {
-    "prose_sha256": "6d7af64992207c75d919eb53e49eeef6a0e0921f9f884baa23c4f6fbff6bb716",
+    "prose_sha256": "7b07a7254d0264f7a506cab33b0c534d9406b3c8d97663dbef7d1c633794b3b1",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv",
@@ -6389,6 +6550,9 @@
       "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/ranking-ties-v1.0.0/ranking-ties/ar.md",
       "https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv",
       "https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip",
+      "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/search-repair-v1.0.0/Samadi-Search-Repair.html",
+      "https://a-samadi.com/studies/ai-multilingual-search-evaluation/repair-checks.csv",
+      "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/search-repair-v1.0.0/ar.md#repair",
       "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/display-depth-v1.0.0/depth/results/screen/cases.csv",
       "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/same_total.py",
       "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#results",
@@ -6451,6 +6615,19 @@
         ]
       },
       {
+        "sha256": "60c7a932ca9dee683ce78220e3778771fa2fc6447712c32212890e705e6d0f46",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/search-repair-v1.0.0/Samadi-Search-Repair.html",
+          "https://a-samadi.com/studies/ai-multilingual-search-evaluation/repair-checks.csv"
+        ]
+      },
+      {
+        "sha256": "7653a91d35aa01f522dc166a163c382d0a772a2a8cae6e068beb439d2fa20bb5",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/search-repair-v1.0.0/ar.md#repair"
+        ]
+      },
+      {
         "sha256": "f2178c06deb80bfff5407a97d46ac7db1ad07970261ebff52cea2dc5aeea0ac0",
         "sources": [
           "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/display-depth-v1.0.0/depth/results/screen/cases.csv",
@@ -6475,7 +6652,7 @@
     ]
   },
   "fa/studies/ai-multilingual-search-evaluation/index.html": {
-    "prose_sha256": "d0636d600abd4c6f5e52ac624597517f91894cbe28699b0282caf73d177ea2ce",
+    "prose_sha256": "bd9b41b15f652de2a19f7310483143f36f96721de6fdc996e146d894da28c523",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv",
@@ -6489,6 +6666,9 @@
       "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/ranking-ties-v1.0.0/ranking-ties/fa.md",
       "https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv",
       "https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip",
+      "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/search-repair-v1.0.0/Samadi-Search-Repair.html",
+      "https://a-samadi.com/studies/ai-multilingual-search-evaluation/repair-checks.csv",
+      "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/search-repair-v1.0.0/fa.md#repair",
       "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/display-depth-v1.0.0/depth/results/screen/cases.csv",
       "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/same_total.py",
       "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#results",
@@ -6551,6 +6731,19 @@
         ]
       },
       {
+        "sha256": "7beee7eeb17ef9449ba1ba47ad1833c073f87caf97ab841a3f370a1d587847ee",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/search-repair-v1.0.0/Samadi-Search-Repair.html",
+          "https://a-samadi.com/studies/ai-multilingual-search-evaluation/repair-checks.csv"
+        ]
+      },
+      {
+        "sha256": "dac9cbbed4b4d59cdd5b63bdf81163975c28340078a5a7fdaa8b679cf763e52a",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/search-repair-v1.0.0/fa.md#repair"
+        ]
+      },
+      {
         "sha256": "3cea1a2a33474d0ce0ecf0cb534ecbc42c2006cfa682c0fd95888fc43284c0ce",
         "sources": [
           "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/display-depth-v1.0.0/depth/results/screen/cases.csv",
@@ -6575,7 +6768,7 @@
     ]
   },
   "studies/ai-multilingual-search-evaluation/index.html": {
-    "prose_sha256": "7283db20d8215ff4dcf066cfe4a539bc2287ae3fd16234aa83b936450fc3ef2b",
+    "prose_sha256": "dfe0a8e555c469c2a18b0c53f38613e186a09951bb6e81568cbe1e95a982fb66",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv",
@@ -6589,6 +6782,9 @@
       "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/ranking-ties-v1.0.0/ranking-ties/README.md",
       "https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv",
       "https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip",
+      "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/search-repair-v1.0.0/Samadi-Search-Repair.html",
+      "https://a-samadi.com/studies/ai-multilingual-search-evaluation/repair-checks.csv",
+      "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/search-repair-v1.0.0/REPAIR.md",
       "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/display-depth-v1.0.0/depth/results/screen/cases.csv",
       "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/same_total.py",
       "https://a-samadi.com/studies/ai-multilingual-search-evaluation/#results",
@@ -6648,6 +6844,19 @@
         "sources": [
           "https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv",
           "https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "29180494aa553a86684effc6846e360c74ef2ad983d8c4edc42190c073380fbd",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/search-repair-v1.0.0/Samadi-Search-Repair.html",
+          "https://a-samadi.com/studies/ai-multilingual-search-evaluation/repair-checks.csv"
+        ]
+      },
+      {
+        "sha256": "2bd43bf6210fee1342b517a56e513d3c182247eef0cef4fa55514f85da3ae661",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/search-repair-v1.0.0/REPAIR.md"
         ]
       },
       {

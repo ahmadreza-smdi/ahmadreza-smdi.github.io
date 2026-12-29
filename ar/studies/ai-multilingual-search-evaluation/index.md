@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/"
 language: "ar"
 title: "تقييم البحث متعدد اللغات | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#page", "datePublished": "2026-12-28T23:23:05+03:30", "dateModified": "2026-12-29T07:38:14+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#page", "datePublished": "2026-12-28T23:23:05+03:30", "dateModified": "2026-12-29T08:27:15+03:30"}]
 ---
 
 تقييم البحث متعدد اللغات في مركز مساعدة افتراضي
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-multilingual-search-evalu
 
 غيّرت مثالًا في مركز المساعدة فارتفع عدد الأسئلة التي وجدت إجابة مفيدة ضمن النتائج الثلاث الأولى من ١٢٣ إلى ١٢٦. حصلت أربعة أسئلة على إجابة وفقد سؤال واحد إجابته السابقة.
 
-[اكتشف الإجابة المفقودة](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#question) [استعرض ٦٤ حالة](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#results) [رتّب الفحوص](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#review-order) [تنزيل الأداة](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#checker) [افحص التعادل](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#export) [الاستشهاد بهذه النتيجة](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#cite)
+[اكتشف الإجابة المفقودة](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#question) [استعرض ٦٤ حالة](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#results) [رتّب الفحوص](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#review-order) [تنزيل الأداة](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#checker) [افحص التعادل](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#export) [فحص الإصلاح](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#repair) [الاستشهاد بهذه النتيجة](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#cite)
 
 [أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · تحليل وكتابة بمساعدة الذكاء الاصطناعي
 
@@ -147,6 +147,29 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-multilingual-search-evalu
 في الاختبار بمفتاح الإجابة الأصلي تغيّرت حالة خمسة أسئلة. اطرح الزيادة الصافية، وهي ثلاثة، من خمسة واقسم الناتج على اثنين. فقد سؤال واحد إجابته (q095). احسب فقط الانتقال بين النجاح والإخفاق، فانتقال المقالة من مرتبة إلى أخرى لا يكفي.
 
 [تحقّق من الصف الأول (CSV)](https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv) · [جرّب درجاتك دون اتصال (ZIP)](https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip)
+
+## هل يمكن أن ينجح التعديل في الاختبار ويبقى الخطأ القديم؟
+
+نعم. قارن التعديل المقترح بالنسختين السابقتين. إذا اختبرت فقط ما نجح في آخر نسخة، فقد تستبعد سؤالًا أخطأت تلك النسخة في إجابته.
+
+احتجز جهاز الصراف بطاقة عميل. وجد البحث أولًا صفحة البطاقة. حين أضفت عبارة عن النقود ظهرت صفحة النقود بدلًا منها. وحدث ذلك بالفارسية أيضًا.
+
+أيّ إضافة تُبقي الإجابات السابقة الصحيحة وعددها ٨٥؟
+
+| موضوع العبارة | الصحيح من ١٤٤ | أخطاء سابقة باقية |
+| --- | --- | --- |
+| وجهة الرحلة | ٨٣ | ٢ |
+| البطاقة المصرفية | ٨٦ | ٠ |
+
+أصابت النسخة الأصلية في ٧٩ إجابة. صحح تعديل النقود ست إجابات وخسر اثنتين. حافظت الإضافتان على الإجابات الصحيحة الـ٨٣. وحده مثال البطاقة استعاد الإجابتين وأضاف إجابة صحيحة أخرى.
+
+في ١٣٣ تجربة متابعة أجراها أحمدرضا صمدي، حافظ ٤٤ تعديلًا على كل الإجابات الصحيحة في آخر نسخة. ومن هذه التعديلات حافظت أربعة فقط على كل إجابة كانت صحيحة في إحدى النسختين السابقتين على الأقل.
+
+يفحص هذا الاختبار المنفصل أول نتيجة فقط. جرّبت سبع إضافات بعد كل تعديل من ١٩ تعديلًا بنموذج واحد. تعود الخسائر الأصلية كلها إلى أربعة أسئلة مختلفة فقط. لا تتنبأ هذه الأمثلة الافتراضية بمعدل خطأ المورّد.
+
+[قارن ثلاث نسخ دون اتصال (HTML)](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/search-repair-v1.0.0/Samadi-Search-Repair.html) · [التجارب الـ١٣٣ (CSV)](https://a-samadi.com/studies/ai-multilingual-search-evaluation/repair-checks.csv)
+
+احفظ الملف وافتحه في المتصفح. اختر العربية ثم البطاقة المصرفية لرؤية السؤالين اللذين عادت إجابتهما الصحيحة. استخدم معرّفات مجهولة ومفتاح إجابات ثابتًا في الاختبارات الثلاثة. [الأمثلة الأصلية وأداة بايثون](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/search-repair-v1.0.0/ar.md#repair)
 
 ## كيف أحصيت الإجابات؟
 

@@ -359,9 +359,9 @@
     "reason": "Linked the fictional practice case to a test for missing mandatory judgments."
   },
   "fa/writing/ai-home-value-estimates.html": {
-    "dateModified": "2026-12-25T17:12:29+03:30",
-    "sourceBase": "cfcd4186879f782c7cd5eb0eee85697117fbd328",
-    "reason": "Connect the Persian home valuation check to a search test with the same property number in two digit formats."
+    "dateModified": "2026-12-29T08:27:15+03:30",
+    "sourceCommit": "ec75cfefb3e9eedb9565279924194ce87fad96c5",
+    "reason": "Linked a missed result to a three-version search test."
   },
   "writing/ai-agent-permissions-ability-authority.html": {
     "dateModified": "2026-12-29T07:05:18+03:30",
@@ -439,9 +439,9 @@
     "reason": "Added EU cost and expertise overlap by firm size with links to Eurostat and the calculation."
   },
   "ar/studies/ai-multilingual-search-evaluation/index.html": {
-    "dateModified": "2026-12-29T07:38:14+03:30",
-    "sourceCommit": "c62f0003e5f9ee4380687ee978f340a062598440",
-    "reason": "Measured export size for a tie at the third result across 275,040 fictional rankings and added a score checker."
+    "dateModified": "2026-12-29T08:27:15+03:30",
+    "sourceCommit": "ec75cfefb3e9eedb9565279924194ce87fad96c5",
+    "reason": "Compared two baselines for a search repair on 133 follow-up trials."
   },
   "ar/studies/ai-vendor-scorecard/index.html": {
     "dateModified": "2026-12-29T07:05:18+03:30",
@@ -449,9 +449,9 @@
     "reason": "Added a six-case vendor template and enumerated the 36 pairs of omitted judgments."
   },
   "fa/studies/ai-multilingual-search-evaluation/index.html": {
-    "dateModified": "2026-12-29T07:38:14+03:30",
-    "sourceCommit": "c62f0003e5f9ee4380687ee978f340a062598440",
-    "reason": "Measured export size for a tie at the third result across 275,040 fictional rankings and added a score checker."
+    "dateModified": "2026-12-29T08:27:15+03:30",
+    "sourceCommit": "ec75cfefb3e9eedb9565279924194ce87fad96c5",
+    "reason": "Compared two baselines for a search repair on 133 follow-up trials."
   },
   "fa/studies/ai-vendor-scorecard/index.html": {
     "dateModified": "2026-12-29T07:05:18+03:30",
@@ -459,9 +459,9 @@
     "reason": "Added a six-case vendor template and enumerated the 36 pairs of omitted judgments."
   },
   "studies/ai-multilingual-search-evaluation/index.html": {
-    "dateModified": "2026-12-29T07:38:14+03:30",
-    "sourceCommit": "c62f0003e5f9ee4380687ee978f340a062598440",
-    "reason": "Measured export size for a tie at the third result across 275,040 fictional rankings and added a score checker."
+    "dateModified": "2026-12-29T08:27:15+03:30",
+    "sourceCommit": "ec75cfefb3e9eedb9565279924194ce87fad96c5",
+    "reason": "Compared two baselines for a search repair on 133 follow-up trials."
   },
   "studies/ai-vendor-scorecard/index.html": {
     "dateModified": "2026-12-29T07:05:18+03:30",
@@ -527,5 +527,15 @@
     "dateModified": "2026-12-29T07:57:13+03:30",
     "sourceCommit": "f0b83feaabf47a7cac47582f52aa91427883a840",
     "reason": "Linked the photo assignment test to a separate comparison of listing covers."
+  },
+  "ar/writing/ai-human-review-real-estate.html": {
+    "dateModified": "2026-12-29T08:27:15+03:30",
+    "sourceCommit": "ec75cfefb3e9eedb9565279924194ce87fad96c5",
+    "reason": "Linked a missed result to a three-version search test."
+  },
+  "now.html": {
+    "dateModified": "2026-12-29T08:27:15+03:30",
+    "sourceCommit": "ec75cfefb3e9eedb9565279924194ce87fad96c5",
+    "reason": "Linked a missed result to a three-version search test."
   }
 }

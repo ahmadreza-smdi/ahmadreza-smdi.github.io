@@ -154,6 +154,10 @@
           "document_check": {
             "lead": "Would a form catch a delivery estimate of 99 days when a supplier promised 12? I checked the outputs of three AI systems on the same 72 DocuBench documents. Of 132 outputs that passed JSON Schema validation, 48 scored below 95% against the reference answers. ",
             "link": "See what the schema missed"
+          },
+          "repair_example": {
+            "lead": "A customer asks about a card stuck in a cash machine. Search points to the cash page. If the last version already made that mistake, comparing only with that version can miss it. In a separate fictional test, I kept every question that had worked in either of two earlier versions. ",
+            "link": "Compare two proposed search fixes"
           }
         },
         "fa": {

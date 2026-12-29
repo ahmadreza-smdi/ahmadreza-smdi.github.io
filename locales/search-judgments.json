@@ -6,7 +6,8 @@
     "review-order.csv": "7428a092ca5e23de5039b5f7723f8d2550a6380ce9b9b088d700917289f868cc",
     "Samadi-Review-Order-1.0.zip": "07d1a68608a53e41e29b918b43b7b24fa2db06c4f2fd1e7b4e30fd68cb37a20f",
     "export-depth.csv": "b23ee442058424b7863987af4320bb7a1ab79cdcf696ede51d543e99c0574ae9",
-    "Samadi-Export-Depth-1.0.zip": "c26c3d5c9f0bc7b03db2586073a3d0e9c0c903103e44fdc040cd2ac6a57d1de4"
+    "Samadi-Export-Depth-1.0.zip": "c26c3d5c9f0bc7b03db2586073a3d0e9c0c903103e44fdc040cd2ac6a57d1de4",
+    "repair-checks.csv": "5059f2b541b698e0ce05cf1e37669b31d04bc9f28b7572352572867ecf357f3f"
   },
   "digits": {
     "en": "0123456789",
@@ -92,7 +93,22 @@
       "getCases": "Check your score export offline (ZIP)",
       "csvCases": "Counts by export size (CSV)",
       "useCases": "Extract the ZIP and open Check.html. Paste one score per line for one query. Ask for the original scores and the rule for breaking ties before you re-sort.",
-      "sourceCases": "Inspect the ATM example and original rankings on GitHub"
+      "sourceCases": "Inspect the ATM example and original rankings on GitHub",
+      "jumpRepair": "Check a fix",
+      "headingRepair": "Can a search fix pass while the old error remains?",
+      "answerRepair": "Yes. Compare a proposed fix with both earlier versions. A question the last edit already got wrong can disappear from a test that checks only recent successes.",
+      "taskRepair": "A cash machine kept a customer’s card. The original search found the card page. After I added a phrase about cash, it showed the cash page instead. The same thing happened in Persian.",
+      "captionRepair": "Which addition keeps all 85 earlier successes?",
+      "headersRepair": "Added phrase~Correct out of 144~Old losses still open",
+      "taxiRepair": "Taxi destination",
+      "cardRepair": "Bank card",
+      "scopeRepair": "The original got 79 right. The cash edit fixed six and lost two. Both additions kept all 83 recent successes. Only the card example restored both lost answers and got one more right.",
+      "findingRepair": "In Ahmadreza Samadi’s 133 follow-up trials, 44 changes kept every correct answer from the last version. Only four of those 44 kept every answer that had worked in either earlier version.",
+      "limitRepair": "This separate test checks only the first result. I tried seven additions after each of 19 edits with one model. Just four distinct questions account for all the original losses. The fictional cases cannot predict a supplier’s error rate.",
+      "getRepair": "Compare three versions offline (HTML)",
+      "csvRepair": "All 133 trials (CSV)",
+      "useRepair": "Save the file and open it in your browser. Select Bank card to see which questions returned. For your own test, use anonymous IDs and the same answer key in all three runs.",
+      "linkRepair": "Original cases and Python checker"
     },
     "fa": {
       "title": "ارزیابی جست‌وجوی چندزبانه",
@@ -172,7 +188,22 @@
       "getCases": "بررسی آفلاین خروجی امتیازها (ZIP)",
       "csvCases": "تعداد فهرست‌ها بر اساس اندازه خروجی (CSV)",
       "useCases": "فایل فشرده را استخراج و Check.html را باز کنید. امتیازهای یک جست‌وجو را هر کدام در یک خط وارد کنید. پیش از مرتب‌سازی دوباره، امتیازهای اصلی و روش تعیین ترتیب هنگام تساوی را بخواهید.",
-      "sourceCases": "مثال خودپرداز و رتبه‌بندی اصلی در گیت‌هاب"
+      "sourceCases": "مثال خودپرداز و رتبه‌بندی اصلی در گیت‌هاب",
+      "jumpRepair": "بررسی اصلاح",
+      "headingRepair": "آیا ممکن است آزمون اصلاح جست‌وجو موفق باشد اما خطای قبلی بماند؟",
+      "answerRepair": "بله. نتیجهٔ اصلاح را با هر دو نسخهٔ قبلی مقایسه کنید. اگر فقط پاسخ‌های درست آخرین نسخه را بررسی کنید، پرسشی را که همان نسخه اشتباه جواب داده کنار می‌گذارید.",
+      "taskRepair": "خودپرداز کارت مشتری را نگه داشت. جست‌وجوی اولیه صفحهٔ مربوط به کارت را پیدا کرد. وقتی عبارتی دربارهٔ پول نقد اضافه کردم، جست‌وجو صفحهٔ پول نقد را نشان داد. در فارسی هم همین اتفاق افتاد.",
+      "captionRepair": "با افزودن کدام مثال هر ۸۵ پاسخ درست قبلی حفظ می‌شوند؟",
+      "headersRepair": "موضوع مثال~درست از ۱۴۴~خطای قبلی باقی‌مانده",
+      "taxiRepair": "مقصد تاکسی",
+      "cardRepair": "کارت بانکی",
+      "scopeRepair": "نسخهٔ اولیه ۷۹ پاسخ درست داشت. تغییر اول شش پاسخ را درست کرد و دو پاسخ درست از دست رفت. هر دو مثال بعدی هر ۸۳ پاسخ درست را حفظ کردند. فقط مثال کارت هر دو پاسخ قبلی را برگرداند و یک پاسخ دیگر را هم درست کرد.",
+      "findingRepair": "در ۱۳۳ آزمون تکمیلی احمدرضا صمدی، ۴۴ تغییر همهٔ پاسخ‌های درست آخرین نسخه را حفظ کردند. از این ۴۴ مورد، فقط چهار تغییر همهٔ پاسخ‌هایی را که دست‌کم در یکی از دو نسخهٔ قبلی درست بودند حفظ کردند.",
+      "limitRepair": "این آزمون جداگانه فقط نتیجهٔ اول را می‌سنجد. پس از هر یک از ۱۹ تغییر، هفت مثال را با یک مدل امتحان کردم. همهٔ پاسخ‌های درست از دست رفته در تغییر اول مربوط به چهار پرسش متفاوت بودند. این مثال‌های فرضی نرخ خطای تأمین‌کننده را پیش‌بینی نمی‌کنند.",
+      "getRepair": "مقایسهٔ آفلاین سه نسخه (HTML)",
+      "csvRepair": "هر ۱۳۳ آزمون (CSV)",
+      "useRepair": "فایل را ذخیره و در مرورگر باز کنید. فارسی و سپس کارت بانکی را انتخاب کنید تا پرسش‌های بازیابی‌شده را ببینید. برای آزمون خود از شناسه‌های ناشناس و یک کلید پاسخ ثابت در هر سه اجرا استفاده کنید.",
+      "linkRepair": "مثال‌های اصلی و ابزار پایتون"
     },
     "ar": {
       "title": "تقييم البحث متعدد اللغات",
@@ -252,8 +283,23 @@
       "getCases": "افحص الدرجات دون اتصال (ZIP)",
       "csvCases": "الأعداد حسب حجم الملف (CSV)",
       "useCases": "استخرج الملفات وافتح Check.html. الصق درجات بحث واحد، درجة في كل سطر. اطلب الدرجات الأصلية وقاعدة كسر التعادل قبل إعادة الترتيب.",
-      "sourceCases": "راجع مثال الصرّاف والترتيب الأصلي على GitHub"
+      "sourceCases": "راجع مثال الصرّاف والترتيب الأصلي على GitHub",
+      "jumpRepair": "فحص الإصلاح",
+      "headingRepair": "هل يمكن أن ينجح التعديل في الاختبار ويبقى الخطأ القديم؟",
+      "answerRepair": "نعم. قارن التعديل المقترح بالنسختين السابقتين. إذا اختبرت فقط ما نجح في آخر نسخة، فقد تستبعد سؤالًا أخطأت تلك النسخة في إجابته.",
+      "taskRepair": "احتجز جهاز الصراف بطاقة عميل. وجد البحث أولًا صفحة البطاقة. حين أضفت عبارة عن النقود ظهرت صفحة النقود بدلًا منها. وحدث ذلك بالفارسية أيضًا.",
+      "captionRepair": "أيّ إضافة تُبقي الإجابات السابقة الصحيحة وعددها ٨٥؟",
+      "headersRepair": "موضوع العبارة~الصحيح من ١٤٤~أخطاء سابقة باقية",
+      "taxiRepair": "وجهة الرحلة",
+      "cardRepair": "البطاقة المصرفية",
+      "scopeRepair": "أصابت النسخة الأصلية في ٧٩ إجابة. صحح تعديل النقود ست إجابات وخسر اثنتين. حافظت الإضافتان على الإجابات الصحيحة الـ٨٣. وحده مثال البطاقة استعاد الإجابتين وأضاف إجابة صحيحة أخرى.",
+      "findingRepair": "في ١٣٣ تجربة متابعة أجراها أحمدرضا صمدي، حافظ ٤٤ تعديلًا على كل الإجابات الصحيحة في آخر نسخة. ومن هذه التعديلات حافظت أربعة فقط على كل إجابة كانت صحيحة في إحدى النسختين السابقتين على الأقل.",
+      "limitRepair": "يفحص هذا الاختبار المنفصل أول نتيجة فقط. جرّبت سبع إضافات بعد كل تعديل من ١٩ تعديلًا بنموذج واحد. تعود الخسائر الأصلية كلها إلى أربعة أسئلة مختلفة فقط. لا تتنبأ هذه الأمثلة الافتراضية بمعدل خطأ المورّد.",
+      "getRepair": "قارن ثلاث نسخ دون اتصال (HTML)",
+      "csvRepair": "التجارب الـ١٣٣ (CSV)",
+      "useRepair": "احفظ الملف وافتحه في المتصفح. اختر العربية ثم البطاقة المصرفية لرؤية السؤالين اللذين عادت إجابتهما الصحيحة. استخدم معرّفات مجهولة ومفتاح إجابات ثابتًا في الاختبارات الثلاثة.",
+      "linkRepair": "الأمثلة الأصلية وأداة بايثون"
     }
   },
-  "modified": "2026-12-29T07:38:14+03:30"
+  "modified": "2026-12-29T08:27:15+03:30"
 }
