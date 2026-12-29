@@ -1,0 +1,216 @@
+<!doctype html><html lang="en" dir="ltr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'"><title>AI retry cost vs human handoff | Ahmadreza Samadi</title>
+<meta name="author" content="Ahmadreza Samadi"><link rel="author" href="https://a-samadi.com/about.html" hreflang="en" title="Ahmadreza Samadi"><meta name="description" content="Ahmadreza Samadi compares AI retry costs with human handoffs. In a fictional batch, the same ten successes can cost $35 extra or save $85."><meta name="robots" content="index,follow,max-image-preview:large"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="canonical" href="https://a-samadi.com/studies/ai-retry-cost/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI retry cost vs human handoff | Ahmadreza Samadi">
+<meta name="twitter:description" content="Ahmadreza Samadi compares AI retry costs with human handoffs. In a fictional batch, the same ten successes can cost $35 extra or save $85.">
+<meta name="twitter:image" content="https://a-samadi.com/assets/img/ahmadreza-samadi-og.jpg">
+<meta name="twitter:image:alt" content="Ahmadreza Samadi, Dubai-based technology entrepreneur"><meta property="og:title" content="AI retry cost vs human handoff | Ahmadreza Samadi"><meta property="og:type" content="website"><meta property="og:site_name" content="Ahmadreza Samadi"><meta property="og:locale" content="en_US"><meta property="og:url" content="https://a-samadi.com/studies/ai-retry-cost/"><meta property="og:image" content="https://a-samadi.com/assets/img/ahmadreza-samadi-og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Ahmadreza Samadi, Dubai-based technology entrepreneur"><meta property="og:description" content="Ahmadreza Samadi compares AI retry costs with human handoffs. In a fictional batch, the same ten successes can cost $35 extra or save $85.">
+<link rel="stylesheet" href="/studies/business-ai-adoption/study.css">
+<link rel="alternate" hreflang="en" href="https://a-samadi.com/studies/ai-retry-cost/"><link rel="alternate" hreflang="fa" href="https://a-samadi.com/fa/studies/ai-retry-cost/"><link rel="alternate" hreflang="ar" href="https://a-samadi.com/ar/studies/ai-retry-cost/"><link rel="alternate" hreflang="x-default" href="https://a-samadi.com/studies/ai-retry-cost/">
+<meta property="og:locale:alternate" content="fa_IR"><meta property="og:locale:alternate" content="ar_AE">
+<link rel="stylesheet" href="/studies/ai-citation-stability/study.css">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://a-samadi.com/studies/ai-retry-cost/#page",
+      "url": "https://a-samadi.com/studies/ai-retry-cost/",
+      "name": "AI retry cost vs human handoff | Ahmadreza Samadi",
+      "description": "Ahmadreza Samadi compares AI retry costs with human handoffs. In a fictional batch, the same ten successes can cost $35 extra or save $85.",
+      "inLanguage": "en",
+      "author": {
+        "@id": "https://a-samadi.com/#person"
+      },
+      "dateModified": "2026-12-29T04:00:30+03:30",
+      "isAccessibleForFree": true,
+      "breadcrumb": {
+        "@id": "https://a-samadi.com/studies/ai-retry-cost/#breadcrumbs"
+      },
+      "isPartOf": {
+        "@id": "https://a-samadi.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://a-samadi.com/studies/ai-retry-cost/#data"
+      },
+      "workTranslation": [
+        {
+          "@id": "https://a-samadi.com/fa/studies/ai-retry-cost/#page"
+        },
+        {
+          "@id": "https://a-samadi.com/ar/studies/ai-retry-cost/#page"
+        }
+      ],
+      "datePublished": "2026-12-29T04:00:30+03:30"
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://a-samadi.com/studies/ai-retry-cost/#data",
+      "name": "AI retry cost vs human handoff",
+      "description": "This fictional example holds ten successes constant across 75 retries. Depending on which handoffs they replace, the same ten successes can cost $35 extra or save $85.",
+      "creator": {
+        "@id": "https://a-samadi.com/#person"
+      },
+      "isBasedOn": [
+        "https://arxiv.org/abs/2611.29133",
+        "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/retry-cost-v1.0.0"
+      ],
+      "url": "https://a-samadi.com/studies/ai-retry-cost/",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "name": "Check all eleven combinations (CSV)",
+          "contentUrl": "https://a-samadi.com/studies/ai-retry-cost/handoffs.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "Download the offline calculator, data and tests (ZIP)",
+          "contentUrl": "https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Handoffs-1.0.zip",
+          "encodingFormat": "application/zip"
+        }
+      ],
+      "version": "1.0",
+      "isPartOf": {
+        "@id": "https://a-samadi.com/#website"
+      },
+      "inLanguage": [
+        "en",
+        "fa",
+        "ar"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://a-samadi.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Studies",
+          "item": "https://a-samadi.com/studies/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "AI retry costs",
+          "item": "https://a-samadi.com/studies/ai-retry-cost/"
+        }
+      ],
+      "@id": "https://a-samadi.com/studies/ai-retry-cost/#breadcrumbs"
+    }
+  ]
+}</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://a-samadi.com/#person",
+  "name": "Ahmadreza Samadi",
+  "url": "https://a-samadi.com/about.html",
+  "alternateName": [
+    "Ahmad Samadi"
+  ],
+  "sameAs": [
+    "https://dev.to/ahmadreza_smdi",
+    "https://github.com/ahmadreza-smdi",
+    "https://peerlist.io/ahmadrezasmdi",
+    "https://wellfound.com/u/ahmadreza-samadi",
+    "https://www.crunchbase.com/person/ahmadreza-samadi",
+    "https://www.instagram.com/ahmadreza.samadi/",
+    "https://www.linkedin.com/in/ahmadreza-samadi/",
+    "https://www.producthunt.com/@ahmadreza_samadi",
+    "https://www.threads.com/@ahmadreza.samadi",
+    "https://www.youtube.com/@ahmadreza-samadi"
+  ],
+  "jobTitle": [
+    "Co-Founder & CTO, Appraiva",
+    "Co-Founder & CEO, Royal Abraj Group"
+  ],
+  "worksFor": [
+    {
+      "@type": "OrganizationRole",
+      "roleName": "Co-Founder & CTO",
+      "worksFor": {
+        "@id": "https://a-samadi.com/#appraiva"
+      }
+    },
+    {
+      "@type": "OrganizationRole",
+      "roleName": "Co-Founder & CEO",
+      "startDate": "2022",
+      "worksFor": {
+        "@id": "https://a-samadi.com/#royal-abraj"
+      }
+    }
+  ],
+  "image": {
+    "@type": "ImageObject",
+    "@id": "https://a-samadi.com/#portrait",
+    "url": "https://a-samadi.com/assets/img/ahmadreza-samadi-hero.jpg",
+    "contentUrl": "https://a-samadi.com/assets/img/ahmadreza-samadi-hero.jpg",
+    "name": "Ahmadreza Samadi",
+    "caption": "Ahmadreza Samadi in a dark suit",
+    "width": 900,
+    "height": 1200
+  },
+  "disambiguatingDescription": "Dubai-based technology entrepreneur who builds AI products around real business problems as Co-Founder & CTO at Appraiva and leads Royal Abraj Group as Co-Founder & CEO."
+}</script>
+<link rel="alternate" type="application/atom+xml" title="Business AI research feed (Atom)" href="https://a-samadi.com/studies/business-ai/feed.xml">
+<link rel="alternate" type="text/markdown" href="/studies/ai-retry-cost/index.md">
+</head><body><a class="skip" href="#main">Skip to study</a><header><b><a href="https://a-samadi.com/about.html">Ahmadreza Samadi</a></b><nav aria-label="Breadcrumb"><a href="https://a-samadi.com/">Home</a> <a href="https://a-samadi.com/studies/">Studies</a> <span aria-current="page">AI retry costs</span></nav></header>
+<main id="main"><article>
+<div class="hero"><div class="wrap">
+<div><div class="eyebrow">AI support · Fictional example</div>
+<h1>When do AI retries cost less than a human handoff?</h1>
+<p class="intro">An AI agent fixes 10 of 75 failed requests on its second try. Did that save money? In this example, only if at least three of the ten would have cost $16 each to finish by hand.</p>
+<div class="actions"><a href="#results">Follow the bill</a> <a href="#next">Try your costs</a> <a href="#cite">Cite this example</a></div>
+<p class="by"><a href="https://a-samadi.com/about.html">Ahmadreza Samadi</a> · AI-assisted analysis and writing</p></div>
+<figure><table data-markdown-table><caption>Ten fixes in every row, amounts in US dollars</caption><thead><tr><th scope="col">$16 fixes</th><th scope="col">Total bill</th><th scope="col">Change</th></tr></thead><tbody><tr><th scope="row">0</th><td>635</td><td>35 more</td></tr>
+<tr><th scope="row">2</th><td>611</td><td>11 more</td></tr>
+<tr><th scope="row">3</th><td>599</td><td>1 less</td></tr>
+<tr><th scope="row">10</th><td>515</td><td>85 less</td></tr></tbody></table>
+<p>Sending all 75 straight to people costs $600. One more expensive fix changes an $11 loss into a $1 saving.</p></figure></div></div>
+<div class="wrap">
+<section class="block" id="results"><div><h2>Which work did the second attempt replace?</h2>
+<p>Imagine a property support desk. A missing photo costs $4 for a clerk to restore. Fixing a floor plan attached to the wrong listing costs $16 because a specialist has to match two records. Classify requests before the retry.</p>
+<p>Retry every failed request once at $1 each, including verification. People finish whatever remains at the original rate. The extra attempts cost $75 even if only ten work.</p>
+</div><figure><table data-markdown-table><caption>Immediate handoff in US dollars</caption><thead><tr><th scope="col">Work</th><th scope="col">Requests</th><th scope="col">Each</th><th scope="col">Bill</th></tr></thead><tbody><tr><th scope="row">Photos</th><td>50</td><td>4</td><td>200</td></tr>
+<tr><th scope="row">Floor plans</th><td>25</td><td>16</td><td>400</td></tr></tbody></table><p>The average handoff costs $8. Multiplying ten fixes by $8 suggests a $5 saving after the $75 fee. No possible mix of these ten fixes saves exactly $5.</p></figure></section>
+<section class="narrow" id="decision"><h2>Why is the third floor plan decisive?</h2>
+<p>Ten photo fixes avoid $40 of work. Each floor plan fixed instead of a photo avoids another $12. To spend less, the work avoided must exceed the $75 retry bill.</p>
+<table data-markdown-table><caption>The two cases either side of the threshold</caption><thead><tr><th scope="col">Plans fixed</th><th scope="col">Photos fixed</th><th scope="col">Work avoided ($)</th></tr></thead><tbody><tr><th scope="row">2</th><td>8</td><td>64</td></tr>
+<tr><th scope="row">3</th><td>7</td><td>76</td></tr></tbody></table>
+<p>With two plans and eight photos, the team avoids $64 and pays $75. With three plans and seven photos, it avoids $76. Ask the supplier to split the ten fixes by the human work each one removed.</p></section>
+<section class="narrow" id="next"><h2>How much could your own team save?</h2>
+<p>Enter the number of failures in each price group, what a person would charge, the full retry cost per request and how many retries succeeded. Leave the last count blank to see the range. Enter the number of higher-cost fixes when you know it.</p>
+<p>Count only work you can safely skip. Include mandatory checks in the retry fee. If staff costs stay fixed, you may free time without reducing the bill.</p>
+<p><a href="https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Handoffs-1.0.zip">Download the offline calculator, data and tests (ZIP)</a></p>
+<p>Extract the files and open English.html. Choose two or three expensive fixes, then try your own figures. The calculation runs on your device.</p></section>
+<section class="narrow" id="method"><h2>How to check the result</h2>
+<p>This fictional example holds ten successes constant across 75 retries. Depending on which handoffs they replace, the same ten successes can cost $35 extra or save $85. <a href="https://a-samadi.com/studies/ai-retry-cost/handoffs.csv">Check all eleven combinations (CSV)</a></p>
+<details><summary>How do I find the lowest and highest bills?</summary>
+<p>Start with the immediate handoff bill. Add one checked retry for every failed task. Subtract the human charge for each recovered task. Both options have already paid for the first attempt, so leave it out of the comparison.</p>
+<p>For the lowest bill, assign as many successes as possible to the expensive group. For the highest, fill the cheaper group first. Neither group can supply more fixes than it had failures. The range gives no probabilities.</p></details>
+<p>Wei-Jung Huang’s preprint distinguishes average cost from the cost of each extra completion. Here I compare what it costs to retry with the specific handoffs avoided. <a href="https://arxiv.org/abs/2611.29133">Read the preprint</a></p>
+<p>If every handoff has the same price, try the earlier calculator. <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-cost-v1.0.0/examples/retry-cost/README.md">Single-price study and calculator</a></p>
+<p>These amounts are invented. The calculation assumes one safe retry, a reliable acceptance check and unchanged human prices for unresolved tasks.</p>
+<h3 id="cite">Cite this example</h3>
+<p>Ahmadreza Samadi (2026). <a href="https://a-samadi.com/studies/ai-retry-cost/">AI retry cost vs human handoff</a> · <a href="https://a-samadi.com/studies/ai-retry-cost/samadi-ai-retry-cost-en.ris" download="samadi-ai-retry-cost-en.ris">RIS</a></p>
+<p class="by">Prepared with AI assistance. No independent review.</p></section>
+<section class="narrow" id="related"><h2>Related comparisons</h2>
+<p><a href="https://a-samadi.com/studies/ai-cost-per-resolution/">Cost per resolved ticket</a> · <a href="https://a-samadi.com/studies/business-ai/">Compare AI suppliers</a></p></section>
+</div>
+<!-- follow-subscribe:start -->
+<aside class="details follow-subscribe" aria-labelledby="follow-subscribe-title">
+<h2 id="follow-subscribe-title">Follow</h2>
+<nav aria-label="Follow Ahmadreza Samadi"><a href="https://www.linkedin.com/in/ahmadreza-samadi/" rel="me"><bdi>LinkedIn</bdi></a> · <a href="https://www.youtube.com/@ahmadreza-samadi" rel="me"><bdi>YouTube</bdi></a> · <a href="https://www.instagram.com/ahmadreza.samadi/" rel="me"><bdi>Instagram</bdi></a> · <a href="https://a-samadi.com/studies/business-ai/feed.xml" type="application/atom+xml"><bdi>Research feed (Atom)</bdi></a></nav>
+</aside>
+<!-- follow-subscribe:end -->
+</article></main>
+<footer><span>Ahmadreza Samadi</span><a href="#main">Back to top</a></footer></body></html>

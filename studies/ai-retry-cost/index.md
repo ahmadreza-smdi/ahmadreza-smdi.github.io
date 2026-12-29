@@ -1,0 +1,92 @@
+---
+canonical: "https://a-samadi.com/studies/ai-retry-cost/"
+language: "en"
+title: "AI retry cost vs human handoff | Ahmadreza Samadi"
+person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+dates: [{"entity": "https://a-samadi.com/studies/ai-retry-cost/#page", "datePublished": "2026-12-29T04:00:30+03:30", "dateModified": "2026-12-29T04:00:30+03:30"}]
+---
+
+AI support · Fictional example
+
+# When do AI retries cost less than a human handoff?
+
+An AI agent fixes 10 of 75 failed requests on its second try. Did that save money? In this example, only if at least three of the ten would have cost $16 each to finish by hand.
+
+[Follow the bill](https://a-samadi.com/studies/ai-retry-cost/#results) [Try your costs](https://a-samadi.com/studies/ai-retry-cost/#next) [Cite this example](https://a-samadi.com/studies/ai-retry-cost/#cite)
+
+[Ahmadreza Samadi](https://a-samadi.com/about.html) · AI-assisted analysis and writing
+
+Ten fixes in every row, amounts in US dollars
+
+| $16 fixes | Total bill | Change |
+| --- | --- | --- |
+| 0 | 635 | 35 more |
+| 2 | 611 | 11 more |
+| 3 | 599 | 1 less |
+| 10 | 515 | 85 less |
+
+Sending all 75 straight to people costs $600. One more expensive fix changes an $11 loss into a $1 saving.
+
+## Which work did the second attempt replace?
+
+Imagine a property support desk. A missing photo costs $4 for a clerk to restore. Fixing a floor plan attached to the wrong listing costs $16 because a specialist has to match two records. Classify requests before the retry.
+
+Retry every failed request once at $1 each, including verification. People finish whatever remains at the original rate. The extra attempts cost $75 even if only ten work.
+
+Immediate handoff in US dollars
+
+| Work | Requests | Each | Bill |
+| --- | --- | --- | --- |
+| Photos | 50 | 4 | 200 |
+| Floor plans | 25 | 16 | 400 |
+
+The average handoff costs $8. Multiplying ten fixes by $8 suggests a $5 saving after the $75 fee. No possible mix of these ten fixes saves exactly $5.
+
+## Why is the third floor plan decisive?
+
+Ten photo fixes avoid $40 of work. Each floor plan fixed instead of a photo avoids another $12. To spend less, the work avoided must exceed the $75 retry bill.
+
+The two cases either side of the threshold
+
+| Plans fixed | Photos fixed | Work avoided ($) |
+| --- | --- | --- |
+| 2 | 8 | 64 |
+| 3 | 7 | 76 |
+
+With two plans and eight photos, the team avoids $64 and pays $75. With three plans and seven photos, it avoids $76. Ask the supplier to split the ten fixes by the human work each one removed.
+
+## How much could your own team save?
+
+Enter the number of failures in each price group, what a person would charge, the full retry cost per request and how many retries succeeded. Leave the last count blank to see the range. Enter the number of higher-cost fixes when you know it.
+
+Count only work you can safely skip. Include mandatory checks in the retry fee. If staff costs stay fixed, you may free time without reducing the bill.
+
+[Download the offline calculator, data and tests (ZIP)](https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Handoffs-1.0.zip)
+
+Extract the files and open English.html. Choose two or three expensive fixes, then try your own figures. The calculation runs on your device.
+
+## How to check the result
+
+This fictional example holds ten successes constant across 75 retries. Depending on which handoffs they replace, the same ten successes can cost $35 extra or save $85. [Check all eleven combinations (CSV)](https://a-samadi.com/studies/ai-retry-cost/handoffs.csv)
+
+How do I find the lowest and highest bills?
+
+Start with the immediate handoff bill. Add one checked retry for every failed task. Subtract the human charge for each recovered task. Both options have already paid for the first attempt, so leave it out of the comparison.
+
+For the lowest bill, assign as many successes as possible to the expensive group. For the highest, fill the cheaper group first. Neither group can supply more fixes than it had failures. The range gives no probabilities.
+
+Wei-Jung Huang’s preprint distinguishes average cost from the cost of each extra completion. Here I compare what it costs to retry with the specific handoffs avoided. [Read the preprint](https://arxiv.org/abs/2611.29133)
+
+If every handoff has the same price, try the earlier calculator. [Single-price study and calculator](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-cost-v1.0.0/examples/retry-cost/README.md)
+
+These amounts are invented. The calculation assumes one safe retry, a reliable acceptance check and unchanged human prices for unresolved tasks.
+
+### Cite this example
+
+Ahmadreza Samadi (2026). [AI retry cost vs human handoff](https://a-samadi.com/studies/ai-retry-cost/) · [RIS](https://a-samadi.com/studies/ai-retry-cost/samadi-ai-retry-cost-en.ris)
+
+Prepared with AI assistance. No independent review.
+
+## Related comparisons
+
+[Cost per resolved ticket](https://a-samadi.com/studies/ai-cost-per-resolution/) · [Compare AI suppliers](https://a-samadi.com/studies/business-ai/)

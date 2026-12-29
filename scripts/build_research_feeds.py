@@ -24,6 +24,7 @@ LABELS = {
 # These studies use the localized property-search shell or the adoption article.
 # Other designs retain their existing reader and measurement baselines.
 FOLLOW_STUDIES = {
+    "ai-retry-cost",
     "ai-cost-per-resolution", "ai-property-id-search", "ai-time-savings",
     "ai-repeat-purchase", "ai-vendor-scorecard", "ai-multilingual-search-evaluation",
     "ai-adoption-gap", "ai-construction-eu", "ai-real-estate-eu", "ai-transport-storage-eu",

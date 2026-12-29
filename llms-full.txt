@@ -21,6 +21,9 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 - [AI support cost per resolved ticket](https://a-samadi.com/studies/ai-cost-per-resolution/): Ahmadreza Samadi compares AI support cost per resolved ticket in a fictional trial. See why two repeat requests change the cheaper offer.
   Ahmadreza Samadi compares two fictional AI support offers on the same 12 issues. Two repeat requests reverse the initial cost advantage. Use the calculator only when both batch prices are fixed and plan B has no pending checks. With no qualifying fixes the unit cost is undefined. Seven days is an example rule. These invented cases measure neither customer satisfaction nor actual supplier performance.
   [All 24 records (CSV)](https://a-samadi.com/studies/ai-cost-per-resolution/tickets.csv) · [Download calculator, data and tests (ZIP)](https://a-samadi.com/studies/ai-cost-per-resolution/Samadi-Ticket-Cost-1.0.zip) · [RIS](https://a-samadi.com/studies/ai-cost-per-resolution/samadi-ai-cost-per-resolution-en.ris)
+- [AI retry cost vs human handoff](https://a-samadi.com/studies/ai-retry-cost/): Ahmadreza Samadi compares AI retry costs with human handoffs. In a fictional batch, the same ten successes can cost $35 extra or save $85.
+  This fictional example holds ten successes constant across 75 retries. Depending on which handoffs they replace, the same ten successes can cost $35 extra or save $85. Count only work you can safely skip. Include mandatory checks in the retry fee. If staff costs stay fixed, you may free time without reducing the bill. These amounts are invented. The calculation assumes one safe retry, a reliable acceptance check and unchanged human prices for unresolved tasks.
+  [Check all eleven combinations (CSV)](https://a-samadi.com/studies/ai-retry-cost/handoffs.csv) · [Download the offline calculator, data and tests (ZIP)](https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Handoffs-1.0.zip) · [RIS](https://a-samadi.com/studies/ai-retry-cost/samadi-ai-retry-cost-en.ris)
 - [Will AI time savings cut your bill?](https://a-samadi.com/studies/ai-time-savings/): Ahmadreza Samadi compares two fictional teams that each save 26 minutes a day with AI. One spends $150 less a month, the other $135 more. Try your own hours.
   Ahmadreza Samadi compares 20 fictional schedules that each cut work from 1,720 to 1,200 minutes. Under daily rounding, every reduction from 1 to 20 billed half hours is possible. A fixed salary can stay the same even if you free up hours. This calculation assumes a single rate with no minimum bill or included hours. Only the 26-minute figure comes from the experiment. The prices and schedules are fictional. No company savings were measured.
   [All 20 schedules in cents · CSV](https://a-samadi.com/studies/ai-time-savings/schedules.csv) · [Download the offline calculator, code and tests · ZIP](https://a-samadi.com/studies/ai-time-savings/Samadi-AI-Invoices-1.0.zip) · [RIS](https://a-samadi.com/studies/ai-time-savings/samadi-ai-time-savings-en.ris)
@@ -269,6 +272,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Can AI search miss the same property ID? (Arabic)](https://a-samadi.com/ar/studies/ai-property-id-search/) · [Markdown](https://a-samadi.com/ar/studies/ai-property-id-search/index.md)
 * [How many real estate firms use AI for marketing or sales? (Arabic)](https://a-samadi.com/ar/studies/ai-real-estate-eu/) · [Markdown](https://a-samadi.com/ar/studies/ai-real-estate-eu/index.md)
 * [Does spending history help predict a repeat purchase? (Arabic)](https://a-samadi.com/ar/studies/ai-repeat-purchase/) · [Markdown](https://a-samadi.com/ar/studies/ai-repeat-purchase/index.md)
+* [When do AI retries cost less than a human handoff? (Arabic)](https://a-samadi.com/ar/studies/ai-retry-cost/) · [Markdown](https://a-samadi.com/ar/studies/ai-retry-cost/index.md)
 * [If AI saves 26 minutes a day, will you spend less? (Arabic)](https://a-samadi.com/ar/studies/ai-time-savings/) · [Markdown](https://a-samadi.com/ar/studies/ai-time-savings/index.md)
 * [What share of transport and storage firms use AI for logistics? (Arabic)](https://a-samadi.com/ar/studies/ai-transport-storage-eu/) · [Markdown](https://a-samadi.com/ar/studies/ai-transport-storage-eu/index.md)
 * [Two AI suppliers tie. Which files would you check? (Arabic)](https://a-samadi.com/ar/studies/ai-vendor-scorecard/) · [Markdown](https://a-samadi.com/ar/studies/ai-vendor-scorecard/index.md)
@@ -385,6 +389,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Can AI search miss the same property ID? (Persian)](https://a-samadi.com/fa/studies/ai-property-id-search/) · [Markdown](https://a-samadi.com/fa/studies/ai-property-id-search/index.md)
 * [How many real estate firms use AI for marketing or sales? (Persian)](https://a-samadi.com/fa/studies/ai-real-estate-eu/) · [Markdown](https://a-samadi.com/fa/studies/ai-real-estate-eu/index.md)
 * [Does spending history help predict a repeat purchase? (Persian)](https://a-samadi.com/fa/studies/ai-repeat-purchase/) · [Markdown](https://a-samadi.com/fa/studies/ai-repeat-purchase/index.md)
+* [When do AI retries cost less than a human handoff? (Persian)](https://a-samadi.com/fa/studies/ai-retry-cost/) · [Markdown](https://a-samadi.com/fa/studies/ai-retry-cost/index.md)
 * [Why did the AI summary miss a key clause? (Persian)](https://a-samadi.com/fa/studies/ai-summary-missing-clauses/) · [Markdown](https://a-samadi.com/fa/studies/ai-summary-missing-clauses/index.md)
 * [If AI saves 26 minutes a day, will you spend less? (Persian)](https://a-samadi.com/fa/studies/ai-time-savings/) · [Markdown](https://a-samadi.com/fa/studies/ai-time-savings/index.md)
 * [What share of transport and storage firms use AI for logistics? (Persian)](https://a-samadi.com/fa/studies/ai-transport-storage-eu/) · [Markdown](https://a-samadi.com/fa/studies/ai-transport-storage-eu/index.md)
@@ -498,6 +503,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Can AI search miss the same property ID? · Markdown](https://a-samadi.com/studies/ai-property-id-search/index.md)
 * [How many real estate firms use AI for marketing or sales? · Markdown](https://a-samadi.com/studies/ai-real-estate-eu/index.md)
 * [Does spending history help predict a repeat purchase? · Markdown](https://a-samadi.com/studies/ai-repeat-purchase/index.md)
+* [When do AI retries cost less than a human handoff? · Markdown](https://a-samadi.com/studies/ai-retry-cost/index.md)
 * [Why did the AI summary miss a key clause? · Markdown](https://a-samadi.com/studies/ai-summary-missing-clauses/index.md)
 * [If AI saves 26 minutes a day, will you spend less? · Markdown](https://a-samadi.com/studies/ai-time-savings/index.md)
 * [What share of transport and storage firms use AI for logistics? · Markdown](https://a-samadi.com/studies/ai-transport-storage-eu/index.md)
@@ -3753,6 +3759,91 @@ AI assisted with the analysis, code, writing and translations. There has been no
 
 Cost per accepted result · Business AI studies
 
+AI support · Fictional example
+
+# When do AI retries cost less than a human handoff?
+
+An AI agent fixes 10 of 75 failed requests on its second try. Did that save money? In this example, only if at least three of the ten would have cost $16 each to finish by hand.
+
+Follow the bill Try your costs Cite this example
+
+Ahmadreza Samadi · AI-assisted analysis and writing
+
+Ten fixes in every row, amounts in US dollars
+
+| $16 fixes | Total bill | Change |
+| --- | --- | --- |
+| 0 | 635 | 35 more |
+| 2 | 611 | 11 more |
+| 3 | 599 | 1 less |
+| 10 | 515 | 85 less |
+
+Sending all 75 straight to people costs $600. One more expensive fix changes an $11 loss into a $1 saving.
+
+## Which work did the second attempt replace?
+
+Imagine a property support desk. A missing photo costs $4 for a clerk to restore. Fixing a floor plan attached to the wrong listing costs $16 because a specialist has to match two records. Classify requests before the retry.
+
+Retry every failed request once at $1 each, including verification. People finish whatever remains at the original rate. The extra attempts cost $75 even if only ten work.
+
+Immediate handoff in US dollars
+
+| Work | Requests | Each | Bill |
+| --- | --- | --- | --- |
+| Photos | 50 | 4 | 200 |
+| Floor plans | 25 | 16 | 400 |
+
+The average handoff costs $8. Multiplying ten fixes by $8 suggests a $5 saving after the $75 fee. No possible mix of these ten fixes saves exactly $5.
+
+## Why is the third floor plan decisive?
+
+Ten photo fixes avoid $40 of work. Each floor plan fixed instead of a photo avoids another $12. To spend less, the work avoided must exceed the $75 retry bill.
+
+The two cases either side of the threshold
+
+| Plans fixed | Photos fixed | Work avoided ($) |
+| --- | --- | --- |
+| 2 | 8 | 64 |
+| 3 | 7 | 76 |
+
+With two plans and eight photos, the team avoids $64 and pays $75. With three plans and seven photos, it avoids $76. Ask the supplier to split the ten fixes by the human work each one removed.
+
+## How much could your own team save?
+
+Enter the number of failures in each price group, what a person would charge, the full retry cost per request and how many retries succeeded. Leave the last count blank to see the range. Enter the number of higher-cost fixes when you know it.
+
+Count only work you can safely skip. Include mandatory checks in the retry fee. If staff costs stay fixed, you may free time without reducing the bill.
+
+Download the offline calculator, data and tests (ZIP)
+
+Extract the files and open English.html. Choose two or three expensive fixes, then try your own figures. The calculation runs on your device.
+
+## How to check the result
+
+This fictional example holds ten successes constant across 75 retries. Depending on which handoffs they replace, the same ten successes can cost $35 extra or save $85. Check all eleven combinations (CSV)
+
+How do I find the lowest and highest bills?
+
+Start with the immediate handoff bill. Add one checked retry for every failed task. Subtract the human charge for each recovered task. Both options have already paid for the first attempt, so leave it out of the comparison.
+
+For the lowest bill, assign as many successes as possible to the expensive group. For the highest, fill the cheaper group first. Neither group can supply more fixes than it had failures. The range gives no probabilities.
+
+Wei-Jung Huang’s preprint distinguishes average cost from the cost of each extra completion. Here I compare what it costs to retry with the specific handoffs avoided. Read the preprint
+
+If every handoff has the same price, try the earlier calculator. Single-price study and calculator
+
+These amounts are invented. The calculation assumes one safe retry, a reliable acceptance check and unchanged human prices for unresolved tasks.
+
+### Cite this example
+
+Ahmadreza Samadi (2026). AI retry cost vs human handoff · RIS
+
+Prepared with AI assistance. No independent review.
+
+## Related comparisons
+
+Cost per resolved ticket · Compare AI suppliers
+
 AI support · Fictional trial
 
 # How many repeat requests would change your choice?
@@ -3822,6 +3913,8 @@ Extract the ZIP and open English.html. Change the price or the number of cases. 
 ### What if both plans still have fixes awaiting confirmation?
 
 Compare the highest possible cost per fix in one plan with the lowest in the other. In a separate fictional test, A has five confirmed fixes for a $56 batch and B has eight confirmed fixes. Each has one left to check. At $74.66 B wins in all four cases. At $74.67 A can win, even though both unit costs can round to $9.33. Check the four outcomes on GitHub
+
+These two plans have fixed fees. If a supplier charges separately for each retry, check which handoffs the extra attempts actually avoid. When is an AI retry cheaper than a human handoff?
 
 ## How to check the arithmetic
 
@@ -3922,6 +4015,8 @@ Extract the ZIP and open Samadi-Search-Work.html. Choose Arabic requests. The ca
 How far down the list can your team look? See why the better model changes when the team reviews 50 cases instead of 100 in a retail test.
 
 Would fewer checks reduce your bill? Compare two teams that each save 26 minutes a day.
+
+For a separate support example, compare the cost of restoring a photo with correcting a floor plan. Which ten successful retries save money?
 
 ## Can your reviewer find the right record?
 

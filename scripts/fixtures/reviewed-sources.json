@@ -4266,7 +4266,8 @@
       "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/",
       "https://a-samadi.com/ar/studies/ai-repeat-purchase/#next",
       "https://a-samadi.com/ar/studies/ai-time-savings/",
-      "https://a-samadi.com/ar/studies/ai-cost-per-resolution/"
+      "https://a-samadi.com/ar/studies/ai-cost-per-resolution/",
+      "https://a-samadi.com/ar/studies/ai-retry-cost/"
     ],
     "passages": [
       {
@@ -4378,9 +4379,15 @@
         "sources": [
           "https://a-samadi.com/ar/studies/ai-cost-per-resolution/"
         ]
+      },
+      {
+        "sha256": "6fad0ebf0fd0af062b5393e33cc184eedde0fe3687538fc21ec7c1ab7bfc95f0",
+        "sources": [
+          "https://a-samadi.com/ar/studies/ai-retry-cost/"
+        ]
       }
     ],
-    "prose_sha256": "b7bd21396f3882070dec7d60363ef53c18729603afba4cbeda6d65d34b3c2628"
+    "prose_sha256": "964967bf30c9808fcc6c52409a02f926d1e91ed5c4e574096c2c78e2c64141d5"
   },
   "fa/studies/ai-property-id-search/index.html": {
     "references": [
@@ -4403,7 +4410,8 @@
       "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/",
       "https://a-samadi.com/fa/studies/ai-repeat-purchase/#next",
       "https://a-samadi.com/fa/studies/ai-time-savings/",
-      "https://a-samadi.com/fa/studies/ai-cost-per-resolution/"
+      "https://a-samadi.com/fa/studies/ai-cost-per-resolution/",
+      "https://a-samadi.com/fa/studies/ai-retry-cost/"
     ],
     "passages": [
       {
@@ -4515,9 +4523,15 @@
         "sources": [
           "https://a-samadi.com/fa/studies/ai-cost-per-resolution/"
         ]
+      },
+      {
+        "sha256": "699d2950c71239b6f696a33b10b7cbfc219a40b95a84cee70ecdc9b8199b4e76",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-retry-cost/"
+        ]
       }
     ],
-    "prose_sha256": "d0eccefa0ac0a974d71af1e11ce1dcc60922d12308f1255da03f3ec6d429beae"
+    "prose_sha256": "2d0903afcebe3f988d4fc5ed18d86c43f8da8b5e94c8fa56f1f402bf7aa5064c"
   },
   "studies/ai-property-id-search/index.html": {
     "references": [
@@ -4540,7 +4554,8 @@
       "https://a-samadi.com/studies/ai-multilingual-search-evaluation/",
       "https://a-samadi.com/studies/ai-repeat-purchase/#next",
       "https://a-samadi.com/studies/ai-time-savings/",
-      "https://a-samadi.com/studies/ai-cost-per-resolution/"
+      "https://a-samadi.com/studies/ai-cost-per-resolution/",
+      "https://a-samadi.com/studies/ai-retry-cost/"
     ],
     "passages": [
       {
@@ -4652,9 +4667,15 @@
         "sources": [
           "https://a-samadi.com/studies/ai-cost-per-resolution/"
         ]
+      },
+      {
+        "sha256": "8fa9e3a4614e4e550f4004fae67994eb1b03109446d2b1e04506fc8b65927233",
+        "sources": [
+          "https://a-samadi.com/studies/ai-retry-cost/"
+        ]
       }
     ],
-    "prose_sha256": "d1073689a6ad3de00ce35b3e144692b76c30368b27aa69d8a56a576ac8afe704"
+    "prose_sha256": "36054477404c31bcbb263f6c837f7735e6e971058826a7a0e426c1d47e86417b"
   },
   "now.html": {
     "prose_sha256": "20e4897ece18cf086bc963a78cf7edc00d0934da9ad2cf8b5cd699c40ce80e7d",
@@ -6370,7 +6391,7 @@
     ]
   },
   "ar/studies/ai-cost-per-resolution/index.html": {
-    "prose_sha256": "6773b8bbebb8b5b8dce63e7a54cb243f849a5b38ee3a86eda20a69651e798bdc",
+    "prose_sha256": "ff454b40fa3acffb11fbc78410fa0896129e83f251652d44793c94a20d423169",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/studies/ai-cost-per-resolution/Samadi-Ticket-Cost-1.0.zip",
@@ -6381,7 +6402,8 @@
       "https://a-samadi.com/ar/studies/ai-cost-per-resolution/samadi-ai-cost-per-resolution-ar.ris",
       "https://a-samadi.com/ar/tools/compare-ai-offers/",
       "https://a-samadi.com/ar/studies/business-ai/",
-      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/resolution-cost-v1.0.0/examples/resolution/README.ar.md"
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/resolution-cost-v1.0.0/examples/resolution/README.ar.md",
+      "https://a-samadi.com/ar/studies/ai-retry-cost/"
     ],
     "passages": [
       {
@@ -6433,11 +6455,17 @@
         "sources": [
           "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/resolution-cost-v1.0.0/examples/resolution/README.ar.md"
         ]
+      },
+      {
+        "sha256": "8489145094c1bd990166a5b96bac6aa2ecfaed49c84f4a87c5aacbc1064157c1",
+        "sources": [
+          "https://a-samadi.com/ar/studies/ai-retry-cost/"
+        ]
       }
     ]
   },
   "fa/studies/ai-cost-per-resolution/index.html": {
-    "prose_sha256": "6d6d6b2113fc63981e5d34b89fe71d1311a28a0bd31286f73c4f7b2835157dcc",
+    "prose_sha256": "4c6fe5bed3cfdb32ecdce4583f50a7f004aecd26fec01e9ee3326cc5d3a17033",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/studies/ai-cost-per-resolution/Samadi-Ticket-Cost-1.0.zip",
@@ -6448,7 +6476,8 @@
       "https://a-samadi.com/fa/studies/ai-cost-per-resolution/samadi-ai-cost-per-resolution-fa.ris",
       "https://a-samadi.com/fa/tools/ai-agent-cost-calculator/",
       "https://a-samadi.com/fa/studies/business-ai/",
-      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/resolution-cost-v1.0.0/examples/resolution/README.fa.md"
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/resolution-cost-v1.0.0/examples/resolution/README.fa.md",
+      "https://a-samadi.com/fa/studies/ai-retry-cost/"
     ],
     "passages": [
       {
@@ -6500,11 +6529,17 @@
         "sources": [
           "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/resolution-cost-v1.0.0/examples/resolution/README.fa.md"
         ]
+      },
+      {
+        "sha256": "c1f9ea9d194b1c490b375638aaa07a212f38e97a77b8e6675fb17954a4dcf7bd",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-retry-cost/"
+        ]
       }
     ]
   },
   "studies/ai-cost-per-resolution/index.html": {
-    "prose_sha256": "9164bf653deb9b170f48075b1b26d34fee4eee0211478b4fb0699bc0ca7b5538",
+    "prose_sha256": "8c491a3ae15f9292e5be5d65117f427596e578d626b3bd97743adb95fdbcae9a",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/studies/ai-cost-per-resolution/Samadi-Ticket-Cost-1.0.zip",
@@ -6515,7 +6550,8 @@
       "https://a-samadi.com/studies/ai-cost-per-resolution/samadi-ai-cost-per-resolution-en.ris",
       "https://a-samadi.com/tools/ai-agent-cost-calculator/",
       "https://a-samadi.com/studies/business-ai/",
-      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/resolution-cost-v1.0.0/examples/resolution/README.md"
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/resolution-cost-v1.0.0/examples/resolution/README.md",
+      "https://a-samadi.com/studies/ai-retry-cost/"
     ],
     "passages": [
       {
@@ -6566,6 +6602,192 @@
         "sha256": "37d43ae0f05fd86addced333afb0a9503c0b3a16cdf7056b6af443b0a1404cfb",
         "sources": [
           "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/resolution-cost-v1.0.0/examples/resolution/README.md"
+        ]
+      },
+      {
+        "sha256": "b75488ff7fe4cbc02ede56ecfc36f3f5f038b5237ef2035d86d2159fe397a404",
+        "sources": [
+          "https://a-samadi.com/studies/ai-retry-cost/"
+        ]
+      }
+    ]
+  },
+  "ar/studies/ai-retry-cost/index.html": {
+    "prose_sha256": "21b00bfe9a893af7d31f76c1d6013ab651efca46d29eb7318bd68d274a39ecc4",
+    "references": [
+      "https://a-samadi.com/ar/about.html",
+      "https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Handoffs-1.0.zip",
+      "https://a-samadi.com/studies/ai-retry-cost/handoffs.csv",
+      "https://arxiv.org/abs/2611.29133",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-cost-v1.0.0/examples/retry-cost/README.ar.md",
+      "https://a-samadi.com/ar/studies/ai-retry-cost/",
+      "https://a-samadi.com/ar/studies/ai-retry-cost/samadi-ai-retry-cost-ar.ris",
+      "https://a-samadi.com/ar/studies/ai-cost-per-resolution/",
+      "https://a-samadi.com/ar/studies/business-ai/"
+    ],
+    "passages": [
+      {
+        "sha256": "a48442d75cc73011e9d61c4d6b5099b9ca77f7e44f69f22babfef4a89de1ca4e",
+        "sources": [
+          "https://a-samadi.com/ar/about.html"
+        ]
+      },
+      {
+        "sha256": "7d840f602a809dd8a1036d35bb2ffe4d705d1d3e8b863754aed90e4c9d29db02",
+        "sources": [
+          "https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Handoffs-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "085d48dd7a19e6e8ea7b9ca45d1de647a46e7ea3a986a47dbdc0720bc45279be",
+        "sources": [
+          "https://a-samadi.com/studies/ai-retry-cost/handoffs.csv"
+        ]
+      },
+      {
+        "sha256": "a1c427df8eeec44192623966971ebc97b06815188359f04bd5dda0ae5917a35b",
+        "sources": [
+          "https://arxiv.org/abs/2611.29133"
+        ]
+      },
+      {
+        "sha256": "0397a06cdd01c4f5141a7740a5bace4800e33345e5fc37cfcc290737a80605d8",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-cost-v1.0.0/examples/retry-cost/README.ar.md"
+        ]
+      },
+      {
+        "sha256": "c286d885fc266c1597f4ea6035108002c2f2bab014ab2fd14d5eb3eb8176a6fb",
+        "sources": [
+          "https://a-samadi.com/ar/studies/ai-retry-cost/",
+          "https://a-samadi.com/ar/studies/ai-retry-cost/samadi-ai-retry-cost-ar.ris"
+        ]
+      },
+      {
+        "sha256": "bdb363820839d92bf03eca8a6fd0bb96f84cb7fd791eb12bb325989e50a6f6a5",
+        "sources": [
+          "https://a-samadi.com/ar/studies/ai-cost-per-resolution/",
+          "https://a-samadi.com/ar/studies/business-ai/"
+        ]
+      }
+    ]
+  },
+  "fa/studies/ai-retry-cost/index.html": {
+    "prose_sha256": "dcc0ab085a453bf12e7147a84b53a28f0b5222b653961bb9f5b514773cd42629",
+    "references": [
+      "https://a-samadi.com/fa/about.html",
+      "https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Handoffs-1.0.zip",
+      "https://a-samadi.com/studies/ai-retry-cost/handoffs.csv",
+      "https://arxiv.org/abs/2611.29133",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-cost-v1.0.0/examples/retry-cost/README.fa.md",
+      "https://a-samadi.com/fa/studies/ai-retry-cost/",
+      "https://a-samadi.com/fa/studies/ai-retry-cost/samadi-ai-retry-cost-fa.ris",
+      "https://a-samadi.com/fa/studies/ai-cost-per-resolution/",
+      "https://a-samadi.com/fa/studies/business-ai/"
+    ],
+    "passages": [
+      {
+        "sha256": "5ece94c8c5ca08eee580f726995766d7b86973add718b3b597dca1a3e9c61ccb",
+        "sources": [
+          "https://a-samadi.com/fa/about.html"
+        ]
+      },
+      {
+        "sha256": "28ad3eb2a9fdf2bda92509a5efd8e3343cc5c6cee82c3c05104c6075b78a9133",
+        "sources": [
+          "https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Handoffs-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "8176487ad9d0ecf2fd2186ac3f0bd59c7995da461dbf79460758dd6a0797a3cb",
+        "sources": [
+          "https://a-samadi.com/studies/ai-retry-cost/handoffs.csv"
+        ]
+      },
+      {
+        "sha256": "c58fb8c594617943e40fff3f56f781271ec0e715d530d8fc7ba907c2f97a2eb9",
+        "sources": [
+          "https://arxiv.org/abs/2611.29133"
+        ]
+      },
+      {
+        "sha256": "8a487644aed287109105d861c4e3d077cb85f0485496d5e4025ea6d1f740a285",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-cost-v1.0.0/examples/retry-cost/README.fa.md"
+        ]
+      },
+      {
+        "sha256": "72e04bb312bdb2590a67cbc07971367530639e1c85ed0cbfc90f8aac3ac17da3",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-retry-cost/",
+          "https://a-samadi.com/fa/studies/ai-retry-cost/samadi-ai-retry-cost-fa.ris"
+        ]
+      },
+      {
+        "sha256": "75441b09424939634c2e38f5a5d7637d345fad7952892757461efabfefdffdb1",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-cost-per-resolution/",
+          "https://a-samadi.com/fa/studies/business-ai/"
+        ]
+      }
+    ]
+  },
+  "studies/ai-retry-cost/index.html": {
+    "prose_sha256": "4068385b0ff8714a16ce6087083a08ca78b7463c7125b0138af10b30c5d81974",
+    "references": [
+      "https://a-samadi.com/about.html",
+      "https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Handoffs-1.0.zip",
+      "https://a-samadi.com/studies/ai-retry-cost/handoffs.csv",
+      "https://arxiv.org/abs/2611.29133",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-cost-v1.0.0/examples/retry-cost/README.md",
+      "https://a-samadi.com/studies/ai-retry-cost/",
+      "https://a-samadi.com/studies/ai-retry-cost/samadi-ai-retry-cost-en.ris",
+      "https://a-samadi.com/studies/ai-cost-per-resolution/",
+      "https://a-samadi.com/studies/business-ai/"
+    ],
+    "passages": [
+      {
+        "sha256": "ee2f151724376d5a87aa1466fcc33f10f368d36e1bec5634299b2123eec891b1",
+        "sources": [
+          "https://a-samadi.com/about.html"
+        ]
+      },
+      {
+        "sha256": "d7dbc229461ad56a9100036c86d53b2229abd840e877295ba076077de6f48217",
+        "sources": [
+          "https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Handoffs-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "7ad83b4d6e61fec4e5cb15ef4201463d4bea3f053adddf888f8b01780ac2d0a1",
+        "sources": [
+          "https://a-samadi.com/studies/ai-retry-cost/handoffs.csv"
+        ]
+      },
+      {
+        "sha256": "1071976cbf4ff21915876f4873c9ed3036ae1c2f1848ca46ee42b9c217b9d071",
+        "sources": [
+          "https://arxiv.org/abs/2611.29133"
+        ]
+      },
+      {
+        "sha256": "579436d70e8639c072bb12929d2b14a5c9443c096f854e50167faa7f9b274daa",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-cost-v1.0.0/examples/retry-cost/README.md"
+        ]
+      },
+      {
+        "sha256": "b8ddf109117302cb22b589e203e23c398f2d70927ba1e7883893328cc93c31fe",
+        "sources": [
+          "https://a-samadi.com/studies/ai-retry-cost/",
+          "https://a-samadi.com/studies/ai-retry-cost/samadi-ai-retry-cost-en.ris"
+        ]
+      },
+      {
+        "sha256": "25297ef66537a94f623f5c5f6b3cd5801f3e36d6be6cf5ff5df9e20814dd8bc0",
+        "sources": [
+          "https://a-samadi.com/studies/ai-cost-per-resolution/",
+          "https://a-samadi.com/studies/business-ai/"
         ]
       }
     ]
