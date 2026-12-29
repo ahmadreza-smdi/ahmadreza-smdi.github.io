@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/ai-vendor-scorecard/"
 language: "fa"
 title: "مقایسه دو فروشنده هوش مصنوعی با امتیاز برابر | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-29T00:41:23+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-29T05:12:12+03:30"}]
 ---
 
 برگهٔ ارزیابی فروشندگان هوش مصنوعی · آزمون فرضی
@@ -107,6 +107,8 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-vendor-scorecard/#page", 
 در تحلیل، کدنویسی، نگارش و ترجمه از هوش مصنوعی کمک گرفته شده است. این تمرین هنوز بازبینی مستقل نشده است.
 
 ## تصمیم‌های مرتبط
+
+بپرسید چند سند به حداقل امتیاز مدنظر شما رسیده‌اند. [آیا میانگین ۹۷٪ یعنی ۹۵٪ سندها قبول شده‌اند؟](https://a-samadi.com/fa/studies/ai-document-accuracy/)
 
 مدل را با روشی مقایسه کنید که تیم شما همین امروز می‌تواند به کار بگیرد. [آیا مبلغ خرید به پیش‌بینی خرید مجدد کمک می‌کند؟](https://a-samadi.com/fa/studies/ai-repeat-purchase/)
 

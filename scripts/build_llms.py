@@ -50,6 +50,7 @@ CORE_PATHS = (
 BUSINESS_PATHS = (
     'studies/business-ai/',
     'studies/ai-cost-per-resolution/',
+    'studies/ai-document-accuracy/',
     'studies/ai-retry-cost/',
     'studies/ai-time-savings/',
     'studies/ai-repeat-purchase/',
@@ -78,6 +79,11 @@ BUSINESS_PATHS = (
 # Keep findings, scope and caveats together. Check every sentence against visible
 # source copy. A missing qualification needs review, never silent removal.
 SOURCE_NOTES = {
+    'studies/ai-document-accuracy/': (
+        'I counted scores for the same 72 documents under ten configurations in DocuBench v0.2.0. DocuPipe high averaged 97.02%. At a 95% cutoff, 62 of 72 passed. The example requires 69.',
+        'I chose these thresholds after seeing the results. I used published scores and ran no models. DocuPipe publishes the benchmark and is one of the participants.',
+        'These 72 deliberately difficult documents cannot predict a production pass rate. A passing score alone cannot justify automatic approval.',
+    ),
     'studies/ai-retry-cost/': (
         'This fictional example holds ten successes constant across 75 retries. Depending on which handoffs they replace, the same ten successes can cost $35 extra or save $85.',
         'Count only work you can safely skip. Include mandatory checks in the retry fee. If staff costs stay fixed, you may free time without reducing the bill.',
@@ -199,6 +205,7 @@ SOURCE_NOTES = {
     ),
 }
 STUDY_FILES = {
+    'studies/ai-document-accuracy/': ('pass-rates.csv', 'same-average.csv', 'Samadi-Document-Pass-Rates-1.0.zip', 'samadi-ai-document-accuracy-en.ris'),
     'studies/ai-retry-cost/': ('handoffs.csv', 'Samadi-Retry-Handoffs-1.0.zip', 'samadi-ai-retry-cost-en.ris'),
     'studies/ai-cost-per-resolution/': ('tickets.csv', 'Samadi-Ticket-Cost-1.0.zip', 'samadi-ai-cost-per-resolution-en.ris'),
     'studies/ai-time-savings/': ('schedules.csv', 'Samadi-AI-Invoices-1.0.zip', 'samadi-ai-time-savings-en.ris'),
