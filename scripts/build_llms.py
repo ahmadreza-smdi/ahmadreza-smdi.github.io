@@ -175,6 +175,7 @@ SOURCE_NOTES = {
     ),
     'studies/ai-vendor-scorecard/': (
         'In Ahmadreza Samadi’s fictional comparison, 7 of the 28 ways to choose two of eight agreements include the one shared mistake. Every file has seven possible partners.',
+        'In a separate fictional test, a support assistant tries each of three tasks four times. Nine passes in twelve runs can mean that zero, one or two tasks passed every time.',
         'Can two perfect reports cover different cases? In Ahmadreza Samadi’s fictional bakery test, both suppliers passed five out of five. Only four of the six planned orders had a grade in both reports.',
         'There are six choices for the first omission and six for the second. These are counts of possible combinations. No supplier took part.',
         'These are counts of possible pairs. If you draw uniformly within a row, the fraction gives the chance of including the wrong file. A reviewer can still miss the error after opening it.',

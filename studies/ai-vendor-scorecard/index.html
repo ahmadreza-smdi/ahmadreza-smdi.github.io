@@ -23,7 +23,7 @@
       "author": {
         "@id": "https://a-samadi.com/#person"
       },
-      "dateModified": "2026-12-29T14:44:13+03:30",
+      "dateModified": "2026-12-29T17:55:44+03:30",
       "isAccessibleForFree": true,
       "breadcrumb": {
         "@id": "https://a-samadi.com/studies/ai-vendor-scorecard/#breadcrumbs"
@@ -249,6 +249,13 @@
 <p>Supplier B fails three cases. Any number from zero to three of those could be cases A passed. Each loss requires a gain to keep the scores tied. The outer rows show what the totals alone allow.</p>
 <p>In the first example, four cases change status. With equal scores, two must be losses and two must be gains. Before switching suppliers, ask for the two lost case IDs and check what each error would cost.</p>
 <p><a href="https://a-samadi.com/studies/ai-vendor-scorecard/two-checks.csv">Check the first row (CSV)</a> · <a href="https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip" download>Try your own scores offline (ZIP)</a></p></section>
+<section class="narrow" id="repeated-runs"><h2>Can an AI pass 75% of tests and still fail every task at least once?</h2>
+<p>In a separate fictional test, a support assistant tries each of three tasks four times. Nine passes in twelve runs can mean that zero, one or two tasks passed every time.</p>
+<table data-markdown-table><caption>Passes in four runs of each task</caption><thead><tr><th scope="col">Address</th><th scope="col">Delivery date</th><th scope="col">Fee</th><th scope="col">Tasks passing all four</th></tr></thead><tbody><tr><th scope="row">3</th><td>3</td><td>3</td><td>0</td></tr>
+<tr><th scope="row">4</th><td>3</td><td>2</td><td>1</td></tr>
+<tr><th scope="row">4</th><td>4</td><td>1</td><td>2</td></tr></tbody></table>
+<p>Read a row as one possible report. In the first row, every task fails once. In the last, the fee is wrong three times. If the assistant can charge a customer, ask to see the fee checks even when the overall scores match.</p>
+<p>Ask for the task ID, run number and result. To try the last row, enter two tasks with four passes, one with a single pass and zero in the other fields. <a href="https://a-samadi.com/tools/ai-support-retest/">Try the support retest calculator</a></p></section>
 <div class="narrow"><p>If one lost answer matters more than four fixes, which file do you open first? In a fictional help centre, one question about a cracked cup can settle the choice. <a href="https://a-samadi.com/studies/ai-multilingual-search-evaluation/#review-order">Try two review orders on the same six questions</a></p></div>
 <section class="narrow" id="method"><h2>Reproduce the comparison</h2>
 <p>Each system makes three errors. Four disagreements account for four of the six errors because each binary decision has one correct answer. The other two errors fall on a single file where both systems are wrong.</p>

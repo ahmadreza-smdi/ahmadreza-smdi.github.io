@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-vendor-scorecard/"
 language: "en"
 title: "AI vendor scorecard for tied results | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-29T14:44:13+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-29T17:55:44+03:30"}]
 ---
 
 AI vendor scorecard · Fictional trial
@@ -143,6 +143,22 @@ Supplier B fails three cases. Any number from zero to three of those could be ca
 In the first example, four cases change status. With equal scores, two must be losses and two must be gains. Before switching suppliers, ask for the two lost case IDs and check what each error would cost.
 
 [Check the first row (CSV)](https://a-samadi.com/studies/ai-vendor-scorecard/two-checks.csv) · [Try your own scores offline (ZIP)](https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip)
+
+## Can an AI pass 75% of tests and still fail every task at least once?
+
+In a separate fictional test, a support assistant tries each of three tasks four times. Nine passes in twelve runs can mean that zero, one or two tasks passed every time.
+
+Passes in four runs of each task
+
+| Address | Delivery date | Fee | Tasks passing all four |
+| --- | --- | --- | --- |
+| 3 | 3 | 3 | 0 |
+| 4 | 3 | 2 | 1 |
+| 4 | 4 | 1 | 2 |
+
+Read a row as one possible report. In the first row, every task fails once. In the last, the fee is wrong three times. If the assistant can charge a customer, ask to see the fee checks even when the overall scores match.
+
+Ask for the task ID, run number and result. To try the last row, enter two tasks with four passes, one with a single pass and zero in the other fields. [Try the support retest calculator](https://a-samadi.com/tools/ai-support-retest/)
 
 If one lost answer matters more than four fixes, which file do you open first? In a fictional help centre, one question about a cracked cup can settle the choice. [Try two review orders on the same six questions](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#review-order)
 
