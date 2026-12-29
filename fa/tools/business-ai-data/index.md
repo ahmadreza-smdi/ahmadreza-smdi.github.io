@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/tools/business-ai-data/"
 language: "fa"
 title: "جست‌وجوی داده‌های هوش مصنوعی در کسب‌وکار | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/tools/business-ai-data/#tool", "dateModified": "2026-12-29T19:23:11+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/tools/business-ai-data/#tool", "dateModified": "2026-12-29T22:11:46+03:30"}]
 ---
 
 # جست‌وجوی داده‌های هوش مصنوعی در کسب‌وکار
@@ -27,6 +27,8 @@ dates: [{"entity": "https://a-samadi.com/fa/tools/business-ai-data/#tool", "date
 - [استفاده از هوش مصنوعی در بنگاه‌ها](https://a-samadi.com/fa/tools/business-ai-data/#adoption)
 
 [چند درصد از تأییدهای رزرو اشتباه بود؟](https://a-samadi.com/fa/tools/business-ai-data/#rates)
+
+[ماشین‌حساب یا آزمون مناسب را پیدا کنید](https://a-samadi.com/fa/tools/)
 
 ## جست‌وجو روی دستگاه خودتان
 

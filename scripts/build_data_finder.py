@@ -257,7 +257,8 @@ def render(root, config, items, results, lang):
 </div>
 <div class="pair">
 <div class="sheet"><h2>{e('index')}</h2><ol>{''.join(menu)}</ol>
-<p><a href="#rates">{e('question')}</a></p></div>
+<p><a href="#rates">{e('question')}</a></p>
+<p><a href="{here}tools/">{e('toolsLink')}</a></p></div>
 <section class="summary"><h2>{e('desktop')}</h2>
 <p>{e('open')}</p>
 <p><a href="{SITE+ROUTE+KIT}" download>{e('download')}</a></p>

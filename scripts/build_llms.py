@@ -73,6 +73,7 @@ BUSINESS_PATHS = (
     'tools/ai-inventory-check/',
     'tools/ai-document-sample/',
     'tools/ai-review-capacity/',
+    'tools/',
     'tools/ai-tool-error-rate/',
     'tools/ai-duplicate-charges/',
     'tools/rag-hit-rate/',
@@ -88,6 +89,10 @@ BUSINESS_PATHS = (
 # Keep findings, scope and caveats together. Check every sentence against visible
 # source copy. A missing qualification needs review, never silent removal.
 SOURCE_NOTES = {
+    'tools/': (
+        'Which AI agent costs less per completed task? Start with the bill, the minutes spent checking answers and the count of distinct results you accepted.',
+        'Add the cost of all attempts and human review. Divide by the number of distinct accepted results. Use the same task and acceptance rule for both offers. If none pass, the unit cost is undefined.',
+    ),
     'tools/ai-tool-error-rate/': (
         'In 1,824 simulated retail runs, 280 of 2,757 order change calls returned an error (10.2%). Of the 1,607 runs that requested a change, 236 had at least one such reply (14.7%).',
         'Seven runs had errors on two different kinds of change. Count each of those runs once across all six kinds and the total falls from 243 to 236.',

@@ -87,6 +87,8 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 - [Human review calculator for AI agents](https://a-samadi.com/tools/ai-review-capacity/): Calculate review time and labour cost for AI agent requests. Compare four shifts with a shared pool of hours using Ahmadreza Samadi’s retail example.
   At one minute per check, 720 minutes cover 717 requests to change an order. But if each batch has its own deadline, 2 of the four simulated batches need a combined 6 extra minutes. The first and fourth periods leave 9 minutes unused. The second needs 5 extra minutes and the third needs 1. Pooling all four periods would show 3 minutes left. The counts come from 1824 simulated τ²-bench retail runs across four model configurations. Each batch covers 114 runs, including unsuccessful ones. Timing, prices and deadlines are assumptions chosen after inspecting the data.
   [Get the offline calculator (ZIP)](https://a-samadi.com/tools/ai-review-capacity/Samadi-Review-Capacity-1.0.zip) · [Download all 16 batches (CSV)](https://a-samadi.com/tools/ai-review-capacity/capacity.csv)
+- [AI evaluation tools for business](https://a-samadi.com/tools/): Choose a business AI calculator by the records you have. Compare cost per accepted task, plan human review or check agent errors with Ahmadreza Samadi.
+  Which AI agent costs less per completed task? Start with the bill, the minutes spent checking answers and the count of distinct results you accepted. Add the cost of all attempts and human review. Divide by the number of distinct accepted results. Use the same task and acceptance rule for both offers. If none pass, the unit cost is undefined.
 - [AI agent tool error rate calculator](https://a-samadi.com/tools/ai-tool-error-rate/): Compare errors per tool call with the share of AI agent runs affected. Explore six order changes in a retail simulation or enter your own counts.
   In 1,824 simulated retail runs, 280 of 2,757 order change calls returned an error (10.2%). Of the 1,607 runs that requested a change, 236 had at least one such reply (14.7%). Seven runs had errors on two different kinds of change. Count each of those runs once across all six kinds and the total falls from 243 to 236. The June 2025 τ²-bench retail archive repeats 114 simulated tasks four times for each of four configurations. The calculation covers six order changes. Of the 236 flagged runs, 131 passed the task. This test does not measure customer harm or production reliability.
   [Download the offline calculator, code and data (ZIP)](https://a-samadi.com/tools/ai-tool-error-rate/Samadi-Tool-Rates-1.0.zip) · [Get all counts and rates (CSV)](https://a-samadi.com/tools/ai-tool-error-rate/rates.csv)
@@ -320,6 +322,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Before youbuild the AI. (Arabic)](https://a-samadi.com/ar/tools/before-you-build-ai.html) · [Markdown](https://a-samadi.com/ar/tools/before-you-build-ai.md)
 * [Business AI data finder (Arabic)](https://a-samadi.com/ar/tools/business-ai-data/) · [Markdown](https://a-samadi.com/ar/tools/business-ai-data/index.md)
 * [حاسبة تكلفة وكيل الذكاء الاصطناعي (Arabic)](https://a-samadi.com/ar/tools/compare-ai-offers/) · [Markdown](https://a-samadi.com/ar/tools/compare-ai-offers/index.md)
+* [AI evaluation tools for business (Arabic)](https://a-samadi.com/ar/tools/) · [Markdown](https://a-samadi.com/ar/tools/index.md)
 * [What does RAG hit rate miss? (Arabic)](https://a-samadi.com/ar/tools/rag-hit-rate/) · [Markdown](https://a-samadi.com/ar/tools/rag-hit-rate/index.md)
 * [AI in real estate (Arabic)](https://a-samadi.com/ar/topics/ai-real-estate.html) · [Markdown](https://a-samadi.com/ar/topics/ai-real-estate.md)
 * [AI and business systems (Arabic)](https://a-samadi.com/ar/topics/business-systems-dubai.html) · [Markdown](https://a-samadi.com/ar/topics/business-systems-dubai.md)
@@ -450,6 +453,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [AI use by firm size in 27 EU countries (Persian)](https://a-samadi.com/fa/tools/ai-use-by-firm-size/) · [Markdown](https://a-samadi.com/fa/tools/ai-use-by-firm-size/index.md)
 * [Before youbuild the AI. (Persian)](https://a-samadi.com/fa/tools/before-you-build-ai.html) · [Markdown](https://a-samadi.com/fa/tools/before-you-build-ai.md)
 * [Business AI data finder (Persian)](https://a-samadi.com/fa/tools/business-ai-data/) · [Markdown](https://a-samadi.com/fa/tools/business-ai-data/index.md)
+* [AI evaluation tools for business (Persian)](https://a-samadi.com/fa/tools/) · [Markdown](https://a-samadi.com/fa/tools/index.md)
 * [What does RAG hit rate miss? (Persian)](https://a-samadi.com/fa/tools/rag-hit-rate/) · [Markdown](https://a-samadi.com/fa/tools/rag-hit-rate/index.md)
 * [AI in real estate (Persian)](https://a-samadi.com/fa/topics/ai-real-estate.html) · [Markdown](https://a-samadi.com/fa/topics/ai-real-estate.md)
 * [AI and business systems (Persian)](https://a-samadi.com/fa/topics/business-systems-dubai.html) · [Markdown](https://a-samadi.com/fa/topics/business-systems-dubai.md)
@@ -579,6 +583,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Business AI data finder · Markdown](https://a-samadi.com/tools/business-ai-data/index.md)
 * [Dubai purchase-cost calculator:what cash does the purchase require? · Markdown](https://a-samadi.com/tools/dubai-purchase-cost.md)
 * [Dubai rental yield:what remains after costs? · Markdown](https://a-samadi.com/tools/dubai-rental-yield.md)
+* [AI evaluation tools for business · Markdown](https://a-samadi.com/tools/index.md)
 * [What does RAG hit rate miss? · Markdown](https://a-samadi.com/tools/rag-hit-rate/index.md)
 * [Rent is income.Cash flow is what remains. · Markdown](https://a-samadi.com/tools/rental-cash-flow.md)
 * [Can you spot a bad AI answer? · Markdown](https://a-samadi.com/tools/review-ai-answers/index.md)
@@ -3542,6 +3547,68 @@ The calculation assumes fixed acceptance counts, separate charges and no missing
 
 Download the two original reports and code · Which retry costs belong in the total?
 
+# AI evaluation tools for business
+
+Which AI agent costs less per completed task? Start with the bill, the minutes spent checking answers and the count of distinct results you accepted.
+
+Ahmadreza Samadi · Prepared with AI assistance. No independent review.
+
+## What do you need to check?
+
+• Cost and review time
+
+• Agent errors and repeat tests
+
+• Documents and search
+
+• Supplier claims and data
+
+Compare your own costs
+
+## The cheaper attempt costs more
+
+In this fictional pilot, two agents handle the same 100 requests. I count retries in the bill and each accepted result once. Review costs 50 cents a minute.
+
+A · 120 attempts at 4 cents each, 36 minutes of review and 76 accepted results. Total cost in cents is 2280.
+
+B · 100 attempts at 6 cents each, 24 minutes of review and 75 accepted results. Total cost in cents is 1800.
+
+A costs 30 cents per accepted result. B costs 24 cents and delivers one fewer accepted result. Would you make that trade?
+
+## Cost and review time
+
+AI agent cost calculator · You have a bill and a list of accepted tasks. Include retries and review time to find the cost of one usable result.
+
+Check for duplicate charges · A summary and its line items both appear on the bill. Find which repeated entries could change the cheaper offer.
+
+Human review capacity · You know when each batch is due. See which deadlines you would miss even if the total hours look sufficient.
+
+Add the cost of all attempts and human review. Divide by the number of distinct accepted results. Use the same task and acceptance rule for both offers. If none pass, the unit cost is undefined.
+
+## Agent errors and repeat tests
+
+Tool error rate · You have tool replies and conversation IDs. Compare the share of calls with an error to the share of conversations affected.
+
+Retest a support agent · You ran each task four times. Check how often an agent that passed twice failed on a later run.
+
+Check a stock promise · Two orders fit separately. Subtract existing reservations and test whether you can promise both orders at once.
+
+## Documents and search
+
+Test conflicting documents · Your sample contains only pairs of files. See which silent choices you might miss when a third record disagrees.
+
+Check retrieval coverage · You know where the first relevant source ranked. Check whether the results also include the document that could change the answer.
+
+Document pass rate study · You have a score for every file. Count how many clear your threshold before relying on an average.
+
+## Supplier claims and data
+
+AI pilot checklist · You have a supplier report. Match its results to your original case IDs and record the evidence you still need.
+
+Find a research data file · You want to reproduce a result. Choose the business question and see what one row in the source file represents.
+
+Compare AI use by firm size · You have a national adoption rate. Compare similar firms across EU countries before using it as a benchmark.
+
 # AI agent tool error rate calculator
 
 How many conversations need a second look if a tool reports an error 280 times?
@@ -4414,6 +4481,8 @@ Ahmadreza Samadi · Prepared with AI assistance. No independent review.
 
 What share of booking confirmations were wrong?
 
+Find a calculator or test for your next decision
+
 ## Search on your device
 
 Extract the ZIP and open Finder-en.html. Try unsupported_yes or a file name. Choose a saved file to match it by content even if you renamed it.
@@ -4577,6 +4646,8 @@ To print only the questions that still need evidence, extract the ZIP and open C
 Download the three editions (ZIP)
 
 Find the source tables for a pilot report
+
+Choose an evaluation tool for the evidence you have
 
 Can an AI sales assistant promise the same stock twice? Try two orders against 12 free units.
 

@@ -84,7 +84,8 @@
       "sample": "Would a test with only two documents have caught the $300 chair invoice?",
       "firmSize": "Compare small, medium and large firms in all 27 EU countries from 2024 to 2026",
       "citation_rule": "Would both AI answers meet a three-source rule? In Ahmadreza Samadi’s test with one assistant, both replies passed for {appearances} of {questions} questions when repeated citations counted, {urls} when each URL counted once and {hosts} when each host counted once. Different hosts can publish the same report.",
-      "citation_guide": "Check all 48 answers and count your own links"
+      "citation_guide": "Check all 48 answers and count your own links",
+      "toolsLink": "Find a calculator or test for your next decision"
     },
     "fa": {
       "title": "جست‌وجوی داده‌های هوش مصنوعی در کسب‌وکار",
@@ -144,7 +145,8 @@
       "sample": "آیا آزمون محدود به دو سند، صورتحساب ۳۰۰ دلاری صندلی‌ها را در بر می‌گرفت؟",
       "firmSize": "مقایسهٔ شرکت‌های کوچک، متوسط و بزرگ در ۲۷ کشور اتحادیهٔ اروپا از ۲۰۲۴ تا ۲۰۲۶",
       "citation_rule": "اگر برای هر پاسخ دست‌کم سه منبع بخواهیم، چند بار هر دو پاسخ این شرط را دارند؟ در آزمایش احمدرضا صمدی با یک دستیار هوش مصنوعی، با احتساب ارجاع‌های تکراری، هر دو پاسخ در {appearances} پرسش از {questions} پرسش به این حد رسیدند. با شمارش نشانی‌های متمایز، این عدد به {urls} و با شمارش میزبان‌های متمایز به {hosts} رسید. چند میزبان ممکن است یک گزارش واحد را منتشر کنند.",
-      "citation_guide": "بررسی هر ۴۸ پاسخ و شمارش پیوندهای خودتان"
+      "citation_guide": "بررسی هر ۴۸ پاسخ و شمارش پیوندهای خودتان",
+      "toolsLink": "ماشین‌حساب یا آزمون مناسب را پیدا کنید"
     },
     "ar": {
       "title": "دليل بيانات الذكاء الاصطناعي في الأعمال",
@@ -204,9 +206,10 @@
       "sample": "هل كان اختبار بمستندين سيشمل فاتورة الكراسي البالغة ٣٠٠ دولار؟",
       "firmSize": "قارن الشركات الصغيرة والمتوسطة والكبيرة في دول الاتحاد الأوروبي الـ٢٧ من ٢٠٢٤ إلى ٢٠٢٦",
       "citation_rule": "إذا اشترطنا ثلاثة مصادر على الأقل لكل إجابة، فكم مرة استوفت الإجابتان الشرط؟ في تجربة أحمدرضا صمدي مع مساعد ذكاء اصطناعي واحد، استوفت الإجابتان الشرط في {appearances} سؤالًا من أصل {questions} عند احتساب الاستشهادات المكررة. انخفض العدد إلى {urls} عند عدّ كل عنوان مرة واحدة، وإلى {hosts} عند عدّ كل مضيف مرة واحدة. وقد ينشر أكثر من مضيف التقرير نفسه.",
-      "citation_guide": "راجع الإجابات الـ٤٨ واحسب روابطك"
+      "citation_guide": "راجع الإجابات الـ٤٨ واحسب روابطك",
+      "toolsLink": "ابحث عن حاسبة أو اختبار يناسب قرارك"
     }
   },
-  "modified": "2026-12-29T19:23:11+03:30",
+  "modified": "2026-12-29T22:11:46+03:30",
   "citation_sha256": "eb53062a0276269d178e1e846ce14ba1b8a0a5758e0763cef34272991baf5460"
 }

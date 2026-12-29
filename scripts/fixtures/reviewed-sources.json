@@ -5495,10 +5495,11 @@
     ]
   },
   "now.html": {
-    "prose_sha256": "566f5f7d39d1cf719e07408131b71d5d6dfd6cb8a1225e3a539a682cc5ae1ae0",
+    "prose_sha256": "5f6f3601bedfbd22b5f8744117a67db69193849150792117fc4a0654da7499fb",
     "references": [
       "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/retrieval-regression-v1.0.0/regression/README.md",
       "https://a-samadi.com/tools/ai-pilot-checklist/",
+      "https://a-samadi.com/tools/",
       "/work/appraiva.html",
       "/work/royal-abraj.html",
       "/studies/ai-instruction-test/",
@@ -5520,10 +5521,11 @@
     ],
     "passages": [
       {
-        "sha256": "1df03fbfb4f8b60d7b48deed081d7ee93f69737d284975b8c4dc9bca749687b1",
+        "sha256": "89514b6c5f9431bb57bcf33a9889ace1319c66c0d351ac691aa71a07cf7ce9ec",
         "sources": [
           "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/retrieval-regression-v1.0.0/regression/README.md",
-          "https://a-samadi.com/tools/ai-pilot-checklist/"
+          "https://a-samadi.com/tools/ai-pilot-checklist/",
+          "https://a-samadi.com/tools/"
         ]
       },
       {
@@ -9177,11 +9179,12 @@
     "prose_sha256": "19c2e0a05fdba85c86a98aac703a0d173f1407d9216ac0ebe44525a98ed5a95f"
   },
   "tools/ai-pilot-checklist/index.html": {
-    "prose_sha256": "47546aae074355400505f48f0d7cd6f51373c8db67ce0637d7cf5ba51212e079",
+    "prose_sha256": "6c83117656973fb724e2d6ab893f7a2a8094cd1dfd015f495531c4a51c5f38ad",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip",
       "https://a-samadi.com/tools/business-ai-data/",
+      "https://a-samadi.com/tools/",
       "https://a-samadi.com/tools/ai-inventory-check/",
       "https://a-samadi.com/studies/ai-vendor-scorecard/#template",
       "https://a-samadi.com/studies/ai-vendor-scorecard/#missing-results",
@@ -9215,6 +9218,12 @@
         "sha256": "fe640228c9344fbec012aac8628d4d951e34fd1b7c88eb22967546da1ba20480",
         "sources": [
           "https://a-samadi.com/tools/business-ai-data/"
+        ]
+      },
+      {
+        "sha256": "673f6f488890482df6bd01937ebf16de3c34d42983f32bfba8fe3af27f86a92f",
+        "sources": [
+          "https://a-samadi.com/tools/"
         ]
       },
       {
@@ -9305,11 +9314,12 @@
     ]
   },
   "fa/tools/ai-pilot-checklist/index.html": {
-    "prose_sha256": "72b70cfd13c30844f3a0b7e2fea02779d448e8ae10dcf687e6794d2571180b1a",
+    "prose_sha256": "7a8f52e45da57d167b2cc7ee64c5c599b072f5bd4690194869c61d4611094d8b",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip",
       "https://a-samadi.com/fa/tools/business-ai-data/",
+      "https://a-samadi.com/fa/tools/",
       "https://a-samadi.com/fa/tools/ai-inventory-check/",
       "https://a-samadi.com/fa/studies/ai-vendor-scorecard/#template",
       "https://a-samadi.com/fa/studies/ai-vendor-scorecard/#missing-results",
@@ -9343,6 +9353,12 @@
         "sha256": "1bbd784088c20aa3313f89a5273553d39c7495e4689c55ffed6e2bf95b27ae0d",
         "sources": [
           "https://a-samadi.com/fa/tools/business-ai-data/"
+        ]
+      },
+      {
+        "sha256": "1da615450d4cfad0205c597d960e5643822d87886237858118b6ea82963989f2",
+        "sources": [
+          "https://a-samadi.com/fa/tools/"
         ]
       },
       {
@@ -9433,11 +9449,12 @@
     ]
   },
   "ar/tools/ai-pilot-checklist/index.html": {
-    "prose_sha256": "b077b4df46b240da690811e6e697d935417e5b2ec79d9fdba40423a007f52d64",
+    "prose_sha256": "904dec746c200631452f0c6a9ecd41c4d4e12f3e708338b701a48c665ffa1902",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip",
       "https://a-samadi.com/ar/tools/business-ai-data/",
+      "https://a-samadi.com/ar/tools/",
       "https://a-samadi.com/ar/tools/ai-inventory-check/",
       "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#template",
       "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#missing-results",
@@ -9471,6 +9488,12 @@
         "sha256": "62db36b5677c59faa68e60ed3b265e61e8072a079100bade68c907ca6702981c",
         "sources": [
           "https://a-samadi.com/ar/tools/business-ai-data/"
+        ]
+      },
+      {
+        "sha256": "672d8ae26be475bab55fa47a451a4484017ec003db8d910a384a3b9d0eb3f368",
+        "sources": [
+          "https://a-samadi.com/ar/tools/"
         ]
       },
       {
@@ -9561,10 +9584,11 @@
     ]
   },
   "tools/business-ai-data/index.html": {
-    "prose_sha256": "819b731335b1b17be9c972e8825ad0ac1bed3421a3a2cc4aae820778c95aa002",
+    "prose_sha256": "7fbb982588316ee7b2ab3c7ae38f25a428e67cfda86856a6590da24917d2c0f5",
     "references": [
       "https://a-samadi.com/about.html",
       "#rates",
+      "https://a-samadi.com/tools/",
       "https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.0.zip",
       "https://a-samadi.com/tools/business-ai-data/confirmation-rates.csv",
       "https://a-samadi.com/studies/ai-booking-confirmations/",
@@ -9668,6 +9692,12 @@
         "sha256": "ac783f330ce0868635321cd473a464e9c3a16317b80909517af6ee48c26866b3",
         "sources": [
           "#rates"
+        ]
+      },
+      {
+        "sha256": "29635f99f86bc8c2f9bb0d5218cee63c52ef54295cbfdceed594242261a74552",
+        "sources": [
+          "https://a-samadi.com/tools/"
         ]
       },
       {
@@ -9994,10 +10024,11 @@
     ]
   },
   "fa/tools/business-ai-data/index.html": {
-    "prose_sha256": "25f908afb170d1d6ddfb84832e2766644cca7e62d5b6cb0909d6c96e64d39827",
+    "prose_sha256": "b6aa53176c6eaafda77fa220c6b79944fd261ecb0143b74ef42d6047a8b08a21",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "#rates",
+      "https://a-samadi.com/fa/tools/",
       "https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.0.zip",
       "https://a-samadi.com/tools/business-ai-data/confirmation-rates.csv",
       "https://a-samadi.com/fa/studies/ai-booking-confirmations/",
@@ -10101,6 +10132,12 @@
         "sha256": "083f8ec5ec4d9a170326e92e48d50b852d529a18d30e5d6c23531f64c751f201",
         "sources": [
           "#rates"
+        ]
+      },
+      {
+        "sha256": "917081b5f5841b3d50144732ef8f71801c716a10760345c614e7210399c11f10",
+        "sources": [
+          "https://a-samadi.com/fa/tools/"
         ]
       },
       {
@@ -10427,10 +10464,11 @@
     ]
   },
   "ar/tools/business-ai-data/index.html": {
-    "prose_sha256": "34f28e3d7d2ecb50123eeae32a21d4a70e49a5d26eab1abd271b801613910f29",
+    "prose_sha256": "f973e9d4fc90de9e4fb2194ad4b9e339c71d9a082b904d89ad7ab2e50a4f3349",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "#rates",
+      "https://a-samadi.com/ar/tools/",
       "https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.0.zip",
       "https://a-samadi.com/tools/business-ai-data/confirmation-rates.csv",
       "https://a-samadi.com/ar/studies/ai-booking-confirmations/",
@@ -10534,6 +10572,12 @@
         "sha256": "1a558d88a44d1261cc3822926d26421402d59b98009bfc10d5ce3160e0bbddd4",
         "sources": [
           "#rates"
+        ]
+      },
+      {
+        "sha256": "19ffa66e72cb38d745051092344b0b0fa585868375c2188d49ca53cb3ce2be32",
+        "sources": [
+          "https://a-samadi.com/ar/tools/"
         ]
       },
       {
@@ -13248,6 +13292,321 @@
         "sources": [
           "https://a-samadi.com/tools/ai-tool-error-rate/Samadi-Tool-Rates-1.0.zip",
           "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/tool-errors-v1.0.0/Samadi-Tool-Errors.ris"
+        ]
+      }
+    ]
+  },
+  "tools/index.html": {
+    "prose_sha256": "998b09fdfb9b11a4cd850512b99274195ec73ac475412ca4e3dca315189b2edb",
+    "references": [
+      "https://a-samadi.com/about.html",
+      "https://a-samadi.com/tools/ai-agent-cost-calculator/",
+      "https://a-samadi.com/tools/ai-agent-cost-calculator/",
+      "https://a-samadi.com/tools/ai-duplicate-charges/",
+      "https://a-samadi.com/tools/ai-review-capacity/",
+      "https://a-samadi.com/tools/ai-tool-error-rate/",
+      "https://a-samadi.com/tools/ai-support-retest/",
+      "https://a-samadi.com/tools/ai-inventory-check/",
+      "https://a-samadi.com/tools/ai-document-sample/",
+      "https://a-samadi.com/tools/rag-hit-rate/",
+      "https://a-samadi.com/studies/ai-document-accuracy/",
+      "https://a-samadi.com/tools/ai-pilot-checklist/",
+      "https://a-samadi.com/tools/business-ai-data/",
+      "https://a-samadi.com/tools/ai-use-by-firm-size/"
+    ],
+    "passages": [
+      {
+        "sha256": "14c7bcc0ec039f9b14e3a182774482e295e34128a84a64e58adecede17769ad2",
+        "sources": [
+          "https://a-samadi.com/about.html"
+        ]
+      },
+      {
+        "sha256": "4c1de35249eff384a85984bc86b09edf60381c51bae5ffeec1a18d7d9b47e244",
+        "sources": [
+          "https://a-samadi.com/tools/ai-agent-cost-calculator/"
+        ]
+      },
+      {
+        "sha256": "e710c303dd15983eb78acc33571c6b4d0099efe04f37b5ad443666edc8bf0b32",
+        "sources": [
+          "https://a-samadi.com/tools/ai-agent-cost-calculator/"
+        ]
+      },
+      {
+        "sha256": "336bda859f929a5ce8b6754535fe3825c98104047366b79d53ffbb5190925f79",
+        "sources": [
+          "https://a-samadi.com/tools/ai-duplicate-charges/"
+        ]
+      },
+      {
+        "sha256": "fd5b7828945f75382457bb11105529390617708ec427b5e8d642e4f246c829bd",
+        "sources": [
+          "https://a-samadi.com/tools/ai-review-capacity/"
+        ]
+      },
+      {
+        "sha256": "499eb6e394ec2aeb00b842fd66049ba9ac8c009bc4acc13eb3a1b7dd2800807c",
+        "sources": [
+          "https://a-samadi.com/tools/ai-tool-error-rate/"
+        ]
+      },
+      {
+        "sha256": "815015030f6999e2877443af1287e7c29036e65c4788ed68e7f40225fc0b60c5",
+        "sources": [
+          "https://a-samadi.com/tools/ai-support-retest/"
+        ]
+      },
+      {
+        "sha256": "87f8f7a93937baf92e2659847f36d0b968d5afa09d19469aca88331faf1e5dd3",
+        "sources": [
+          "https://a-samadi.com/tools/ai-inventory-check/"
+        ]
+      },
+      {
+        "sha256": "7e42eba02827eed076498c77d05f03975aa9257b9fa3d95b0e3ef89371704e94",
+        "sources": [
+          "https://a-samadi.com/tools/ai-document-sample/"
+        ]
+      },
+      {
+        "sha256": "00b54b7de378cad6d7402e3122840e266b728f62c8cd04ce71b06e17355e7c8b",
+        "sources": [
+          "https://a-samadi.com/tools/rag-hit-rate/"
+        ]
+      },
+      {
+        "sha256": "015e82222018a7db925707794b78c79366d73bccc91a56f72774cbc666bd0f1d",
+        "sources": [
+          "https://a-samadi.com/studies/ai-document-accuracy/"
+        ]
+      },
+      {
+        "sha256": "9a3c6649e3aefbfbfac07c473f17b17ed6e257c7b5efa904372f08b8337e01be",
+        "sources": [
+          "https://a-samadi.com/tools/ai-pilot-checklist/"
+        ]
+      },
+      {
+        "sha256": "75bd95d0d59fa4116ccce7cc486714a6b7f1f6ab130cb09fde895c54b1d0e572",
+        "sources": [
+          "https://a-samadi.com/tools/business-ai-data/"
+        ]
+      },
+      {
+        "sha256": "12da956bf63b5d3a4087473ed0fdaad12384c9c33b513ee5e7009df257868323",
+        "sources": [
+          "https://a-samadi.com/tools/ai-use-by-firm-size/"
+        ]
+      }
+    ]
+  },
+  "fa/tools/index.html": {
+    "prose_sha256": "5da64da3f35b2d34541ae55eae7232930ea1c7a4a8438a12ccf70a21cc1908c6",
+    "references": [
+      "https://a-samadi.com/fa/about.html",
+      "https://a-samadi.com/fa/tools/ai-agent-cost-calculator/",
+      "https://a-samadi.com/fa/tools/ai-agent-cost-calculator/",
+      "https://a-samadi.com/fa/tools/ai-duplicate-charges/",
+      "https://a-samadi.com/fa/tools/ai-review-capacity/",
+      "https://a-samadi.com/fa/tools/ai-tool-error-rate/",
+      "https://a-samadi.com/fa/tools/ai-support-retest/",
+      "https://a-samadi.com/fa/tools/ai-inventory-check/",
+      "https://a-samadi.com/fa/tools/ai-document-sample/",
+      "https://a-samadi.com/fa/tools/rag-hit-rate/",
+      "https://a-samadi.com/fa/studies/ai-document-accuracy/",
+      "https://a-samadi.com/fa/tools/ai-pilot-checklist/",
+      "https://a-samadi.com/fa/tools/business-ai-data/",
+      "https://a-samadi.com/fa/tools/ai-use-by-firm-size/"
+    ],
+    "passages": [
+      {
+        "sha256": "172d2d372b30441943707a2b8b6f64b72e2f60b6f18a762549146143c3ec6cf3",
+        "sources": [
+          "https://a-samadi.com/fa/about.html"
+        ]
+      },
+      {
+        "sha256": "6f4a86d1c0f6b43d3c017f21cc51986dde0721aa85f76cbae7dbd59ed6a62ba9",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-agent-cost-calculator/"
+        ]
+      },
+      {
+        "sha256": "eb489b522d03d1a48ec06b673213334e1c9638fc9e388c8f18b1f0413b68babc",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-agent-cost-calculator/"
+        ]
+      },
+      {
+        "sha256": "2bb3c3939a5b770a9def1c7d80e252c1693994bdf574dbde97c7c9422107a861",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-duplicate-charges/"
+        ]
+      },
+      {
+        "sha256": "fdf4d926fd0e5b2a030da4cba341b05cd35d4c051f6677755d6f720ef87f8941",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-review-capacity/"
+        ]
+      },
+      {
+        "sha256": "72faceda846b039d0706c6edc1c9f866504d2b02f42b9828334377e64eca0665",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-tool-error-rate/"
+        ]
+      },
+      {
+        "sha256": "30908d5a496620b5b61dfb3eb05ca8bf4028a96abaaae07cb6bfa34900ac32eb",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-support-retest/"
+        ]
+      },
+      {
+        "sha256": "55f87bc4a1b53bd7fd1279bf2e9b85d46a02ed7fdaa7be53588cda3ae2a87689",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-inventory-check/"
+        ]
+      },
+      {
+        "sha256": "d6865b9cfd4fab6a3cebba9a6d8462edafecca8f380ff864b125a841b37a32e7",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-document-sample/"
+        ]
+      },
+      {
+        "sha256": "c143692623c500daaa3a54b1f14136388d77e8109559d96aa3515066f034c893",
+        "sources": [
+          "https://a-samadi.com/fa/tools/rag-hit-rate/"
+        ]
+      },
+      {
+        "sha256": "96543d7255ff96d7a4de7f07a247153ee95c0aeb6e3b53cd3c4f741f611fa04f",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-document-accuracy/"
+        ]
+      },
+      {
+        "sha256": "7c4b74f785602fef93fe346674645a06b0e8eef221b5667bbf6ad41c70503915",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-pilot-checklist/"
+        ]
+      },
+      {
+        "sha256": "570c1cb646a292d65f5dbf0a77ebf71ebfe3fb14ad3142489797ef5ca926e47c",
+        "sources": [
+          "https://a-samadi.com/fa/tools/business-ai-data/"
+        ]
+      },
+      {
+        "sha256": "290f372a6af81bba9cdcac2c5e1749d497f10f43258453589ecf2e8af0495bfc",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-use-by-firm-size/"
+        ]
+      }
+    ]
+  },
+  "ar/tools/index.html": {
+    "prose_sha256": "84f5d6dfb801fd374c8f5c51f0c74e0892ab773338d6ad1b6d9eee98f6ec2a75",
+    "references": [
+      "https://a-samadi.com/ar/about.html",
+      "https://a-samadi.com/ar/tools/compare-ai-offers/",
+      "https://a-samadi.com/ar/tools/compare-ai-offers/",
+      "https://a-samadi.com/ar/tools/ai-duplicate-charges/",
+      "https://a-samadi.com/ar/tools/ai-review-capacity/",
+      "https://a-samadi.com/ar/tools/ai-tool-error-rate/",
+      "https://a-samadi.com/ar/tools/ai-support-retest/",
+      "https://a-samadi.com/ar/tools/ai-inventory-check/",
+      "https://a-samadi.com/ar/tools/ai-document-sample/",
+      "https://a-samadi.com/ar/tools/rag-hit-rate/",
+      "https://a-samadi.com/ar/studies/ai-document-accuracy/",
+      "https://a-samadi.com/ar/tools/ai-pilot-checklist/",
+      "https://a-samadi.com/ar/tools/business-ai-data/",
+      "https://a-samadi.com/ar/tools/ai-use-by-firm-size/"
+    ],
+    "passages": [
+      {
+        "sha256": "70624b9c1a9cb74f0fb0ad4abdec98a97c7b3f54fe14f36a4cfcd430a1d2210e",
+        "sources": [
+          "https://a-samadi.com/ar/about.html"
+        ]
+      },
+      {
+        "sha256": "1581957f741e274ad833edb3103c05d07c1a45cbead4300bce2812d63a321282",
+        "sources": [
+          "https://a-samadi.com/ar/tools/compare-ai-offers/"
+        ]
+      },
+      {
+        "sha256": "87e06dd2036280b3a27ac79c6a2418b8856945dd3f3ef4774423dcaf1b350411",
+        "sources": [
+          "https://a-samadi.com/ar/tools/compare-ai-offers/"
+        ]
+      },
+      {
+        "sha256": "7a909d34a5051d227c6c7666ded4c2dd36dccb6cb0625c8e0ecd088916ee7c9c",
+        "sources": [
+          "https://a-samadi.com/ar/tools/ai-duplicate-charges/"
+        ]
+      },
+      {
+        "sha256": "d2d708aae89e6ec99431ac8249aba5c124786daf3b5570d78b41d8d73712f00b",
+        "sources": [
+          "https://a-samadi.com/ar/tools/ai-review-capacity/"
+        ]
+      },
+      {
+        "sha256": "63a0b2fc33014bdfbec3ad36de6383bb0563015613301c387f247961c9c47a41",
+        "sources": [
+          "https://a-samadi.com/ar/tools/ai-tool-error-rate/"
+        ]
+      },
+      {
+        "sha256": "6d98b7675c792e2b0832bb529541a2dda2016d4ea11fb9401ffab6bac62aa826",
+        "sources": [
+          "https://a-samadi.com/ar/tools/ai-support-retest/"
+        ]
+      },
+      {
+        "sha256": "75248321c46b39aef999acef03ac362cf45832b123f8720b89ceb06e7d7d8c05",
+        "sources": [
+          "https://a-samadi.com/ar/tools/ai-inventory-check/"
+        ]
+      },
+      {
+        "sha256": "40fbb150556d0d5f3a08e7e7dfdf35061c7b4dc24c6d8eebc0f0a4fd5904e60a",
+        "sources": [
+          "https://a-samadi.com/ar/tools/ai-document-sample/"
+        ]
+      },
+      {
+        "sha256": "c84082aa0777f9ae0acef0d2e49b305d4bff2a4788884b213edb747314dcf397",
+        "sources": [
+          "https://a-samadi.com/ar/tools/rag-hit-rate/"
+        ]
+      },
+      {
+        "sha256": "c6a88d690f85e80091c5fa877de369966f1e5ccaa1d745257860ce98590718f6",
+        "sources": [
+          "https://a-samadi.com/ar/studies/ai-document-accuracy/"
+        ]
+      },
+      {
+        "sha256": "f8322f28aa37f0197b2e14876cffa2347c3a3474059e753257c4844e471a8762",
+        "sources": [
+          "https://a-samadi.com/ar/tools/ai-pilot-checklist/"
+        ]
+      },
+      {
+        "sha256": "fafe18e3c0b67d31bb7aa925295291a1a23f0e6e311ff88780025632cc07b1e9",
+        "sources": [
+          "https://a-samadi.com/ar/tools/business-ai-data/"
+        ]
+      },
+      {
+        "sha256": "296b4f9c631b5a4992abc353fc204539bdfedd0767e57e33dcf648d0dc26281a",
+        "sources": [
+          "https://a-samadi.com/ar/tools/ai-use-by-firm-size/"
         ]
       }
     ]

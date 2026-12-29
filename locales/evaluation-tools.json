@@ -1,0 +1,274 @@
+{
+  "created": "2026-12-29T22:11:46+03:30",
+  "groups": {
+    "cost": [
+      "ai-agent-cost-calculator",
+      "ai-duplicate-charges",
+      "ai-review-capacity"
+    ],
+    "agents": [
+      "ai-tool-error-rate",
+      "ai-support-retest",
+      "ai-inventory-check"
+    ],
+    "files": [
+      "ai-document-sample",
+      "rag-hit-rate",
+      "ai-document-accuracy"
+    ],
+    "trial": [
+      "ai-pilot-checklist",
+      "business-ai-data",
+      "ai-use-by-firm-size"
+    ]
+  },
+  "exceptions": {
+    "ar": {
+      "ai-agent-cost-calculator": "compare-ai-offers"
+    }
+  },
+  "case": {
+    "minuteCents": 50,
+    "requests": 100,
+    "offers": [
+      [
+        120,
+        4,
+        36,
+        76
+      ],
+      [
+        100,
+        6,
+        24,
+        75
+      ]
+    ]
+  },
+  "digits": {
+    "en": "0123456789",
+    "fa": "۰۱۲۳۴۵۶۷۸۹",
+    "ar": "٠١٢٣٤٥٦٧٨٩"
+  },
+  "languages": {
+    "en": {
+      "title": "AI evaluation tools for business",
+      "short": "AI evaluation tools",
+      "desc": "Choose a business AI calculator by the records you have. Compare cost per accepted task, plan human review or check agent errors with Ahmadreza Samadi.",
+      "intro": "Which AI agent costs less per completed task? Start with the bill, the minutes spent checking answers and the count of distinct results you accepted.",
+      "menu": "What do you need to check?",
+      "case": "The cheaper attempt costs more",
+      "lead": "In this fictional pilot, two agents handle the same {count} requests. I count retries in the bill and each accepted result once. Review costs {minute} cents a minute.",
+      "offer": "{plan} · {tries} attempts at {price} cents each, {minutes} minutes of review and {ok} accepted results. Total cost in cents is {total}.",
+      "answer": "A costs {a} cents per accepted result. B costs {b} cents and delivers one fewer accepted result. Would you make that trade?",
+      "tryit": "Compare your own costs",
+      "method": "Add the cost of all attempts and human review. Divide by the number of distinct accepted results. Use the same task and acceptance rule for both offers. If none pass, the unit cost is undefined.",
+      "headings": [
+        "Cost and review time",
+        "Agent errors and repeat tests",
+        "Documents and search",
+        "Supplier claims and data"
+      ],
+      "items": [
+        [
+          "AI agent cost calculator",
+          "You have a bill and a list of accepted tasks. Include retries and review time to find the cost of one usable result."
+        ],
+        [
+          "Check for duplicate charges",
+          "A summary and its line items both appear on the bill. Find which repeated entries could change the cheaper offer."
+        ],
+        [
+          "Human review capacity",
+          "You know when each batch is due. See which deadlines you would miss even if the total hours look sufficient."
+        ],
+        [
+          "Tool error rate",
+          "You have tool replies and conversation IDs. Compare the share of calls with an error to the share of conversations affected."
+        ],
+        [
+          "Retest a support agent",
+          "You ran each task four times. Check how often an agent that passed twice failed on a later run."
+        ],
+        [
+          "Check a stock promise",
+          "Two orders fit separately. Subtract existing reservations and test whether you can promise both orders at once."
+        ],
+        [
+          "Test conflicting documents",
+          "Your sample contains only pairs of files. See which silent choices you might miss when a third record disagrees."
+        ],
+        [
+          "Check retrieval coverage",
+          "You know where the first relevant source ranked. Check whether the results also include the document that could change the answer."
+        ],
+        [
+          "Document pass rate study",
+          "You have a score for every file. Count how many clear your threshold before relying on an average."
+        ],
+        [
+          "AI pilot checklist",
+          "You have a supplier report. Match its results to your original case IDs and record the evidence you still need."
+        ],
+        [
+          "Find a research data file",
+          "You want to reproduce a result. Choose the business question and see what one row in the source file represents."
+        ],
+        [
+          "Compare AI use by firm size",
+          "You have a national adoption rate. Compare similar firms across EU countries before using it as a benchmark."
+        ]
+      ],
+      "pilot": "Choose an evaluation tool for the evidence you have",
+      "finder": "Find a calculator or test for your next decision",
+      "name": "Ahmadreza Samadi",
+      "credit": "Prepared with AI assistance. No independent review."
+    },
+    "fa": {
+      "title": "ابزارهای ارزیابی هوش مصنوعی در کسب‌وکار",
+      "short": "ابزارهای ارزیابی",
+      "desc": "با ابزارهای احمدرضا صمدی هزینهٔ هر نتیجهٔ پذیرفته‌شده را حساب کنید، زمان بازبینی را بسنجید و خطای دستیار هوش مصنوعی را در گفت‌وگوها بررسی کنید.",
+      "intro": "کدام دستیار هوش مصنوعی هر کار را ارزان‌تر تمام می‌کند؟ برای مقایسه، مبلغ صورتحساب، زمان بررسی پاسخ‌ها و تعداد نتایج پذیرفته‌شده را بدون تکرار لازم دارید.",
+      "menu": "چه چیزی را می‌خواهید بسنجید؟",
+      "case": "وقتی هر تلاش ارزان‌تر است اما نتیجه گران‌تر تمام می‌شود",
+      "lead": "در این مثال فرضی، هر دو دستیار همان {count} درخواست را دریافت می‌کنند. هزینهٔ تلاش‌های مجدد را هم حساب می‌کنم ولی هر نتیجهٔ پذیرفته‌شده را یک بار می‌شمارم. هزینهٔ هر دقیقه بازبینی {minute} سنت است.",
+      "offer": "گزینهٔ {plan} · {tries} تلاش، هر بار {price} سنت، با {minutes} دقیقه بازبینی و {ok} نتیجهٔ پذیرفته‌شده. هزینهٔ کل {total} سنت است.",
+      "answer": "هر نتیجهٔ پذیرفته‌شده در گزینهٔ الف {a} سنت و در گزینهٔ ب {b} سنت تمام می‌شود. در گزینهٔ ب یک نتیجهٔ کمتر می‌گیرید. این اختلاف برای شما چقدر مهم است؟",
+      "tryit": "هزینه‌های خودتان را مقایسه کنید",
+      "method": "هزینهٔ همهٔ تلاش‌ها و بازبینی انسانی را با هم جمع کنید و بر تعداد نتایج پذیرفته‌شدهٔ یکتا تقسیم کنید. برای هر دو گزینه نوع کار و معیار پذیرش را ثابت نگه دارید. اگر هیچ نتیجه‌ای پذیرفته نشد، هزینهٔ واحد قابل محاسبه نیست.",
+      "headings": [
+        "هزینه و زمان بازبینی",
+        "خطاها و تکرار آزمون دستیار",
+        "اسناد و جست‌وجو",
+        "ادعاهای فروشنده و داده‌ها"
+      ],
+      "items": [
+        [
+          "محاسبهٔ هزینهٔ دستیار هوش مصنوعی",
+          "صورتحساب و فهرست کارهای تأییدشده را دارید. با احتساب تکرارها و زمان بازبینی ببینید هر نتیجهٔ قابل استفاده چقدر هزینه دارد."
+        ],
+        [
+          "تشخیص هزینهٔ تکراری",
+          "هم جمع هزینه‌ها و هم ریز آن‌ها در صورتحساب آمده است. ببینید حذف کدام موارد تکراری می‌تواند انتخاب بین دو پیشنهاد را عوض کند."
+        ],
+        [
+          "ظرفیت بازبینی انسانی",
+          "موعد تحویل هر دسته را می‌دانید. حتی اگر مجموع ساعت‌ها کافی باشد، بررسی کنید کدام دسته ممکن است دیر آماده شود."
+        ],
+        [
+          "نرخ خطای ابزار",
+          "پاسخ‌های ابزار و شناسهٔ گفت‌وگوها را دارید. درصد فراخوانی‌های خطادار را با درصد گفت‌وگوهایی مقایسه کنید که دست‌کم یک خطا داشته‌اند."
+        ],
+        [
+          "تکرار آزمون دستیار پشتیبانی",
+          "هر کار را چهار بار آزموده‌اید. ببینید در چند مورد دستیار پس از دو موفقیت، در یکی از دو آزمون بعدی شکست خورده است."
+        ],
+        [
+          "بررسی موجودی برای دو سفارش",
+          "موجودی برای هر سفارش به‌تنهایی کافی است. مقدار رزروشده را کم کنید و ببینید می‌توانید تحویل هر دو سفارش را هم‌زمان تأیید کنید یا نه."
+        ],
+        [
+          "آزمون اسناد متناقض",
+          "در نمونهٔ شما هر پرونده فقط دو سند دارد. ببینید با اضافه شدن سند سوم، دستیار در چه مواردی بدون اشاره به اختلاف، یکی از روایت‌ها را انتخاب می‌کند."
+        ],
+        [
+          "کامل بودن نتایج جست‌وجو",
+          "رتبهٔ اولین منبع مرتبط را می‌دانید. بررسی کنید آیا سندی هم که می‌تواند پاسخ را تغییر دهد در نتایج آمده است."
+        ],
+        [
+          "بررسی نرخ قبولی اسناد",
+          "امتیاز هر فایل را دارید. پیش از اتکا به میانگین، تعداد فایل‌هایی را بشمارید که حداقل امتیاز لازم را گرفته‌اند."
+        ],
+        [
+          "چک‌لیست آزمون اولیهٔ هوش مصنوعی",
+          "گزارش فروشنده را دارید. نتیجه‌ها را با شناسهٔ موارد اولیه تطبیق دهید و مدارکی را که هنوز لازم دارید یادداشت کنید."
+        ],
+        [
+          "پیدا کردن فایل داده‌های پژوهش",
+          "می‌خواهید محاسبه را تکرار کنید. سؤال خود را انتخاب کنید و ببینید هر ردیف از فایل اصلی چه چیزی را نشان می‌دهد."
+        ],
+        [
+          "مقایسهٔ استفاده از هوش مصنوعی بر اساس اندازهٔ شرکت",
+          "نرخ استفاده در کل کشور را دارید. پیش از انتخاب مبنا، شرکت‌های هم‌اندازه را در کشورهای اتحادیهٔ اروپا مقایسه کنید."
+        ]
+      ],
+      "pilot": "بر اساس مدارکی که دارید ابزار ارزیابی را انتخاب کنید",
+      "finder": "ماشین‌حساب یا آزمون مناسب را پیدا کنید",
+      "name": "احمدرضا صمدی",
+      "credit": "تهیه‌شده با کمک هوش مصنوعی، بدون بازبینی مستقل"
+    },
+    "ar": {
+      "title": "أدوات تقييم الذكاء الاصطناعي للأعمال",
+      "short": "أدوات التقييم",
+      "desc": "اختر أداة تناسب البيانات المتاحة لديك. احسب تكلفة كل نتيجة مقبولة مع أحمدرضا صمدي، وقدّر وقت المراجعة البشرية وافحص أخطاء وكلاء الذكاء الاصطناعي.",
+      "intro": "أي وكيل ذكاء اصطناعي ينجز المهمة بتكلفة أقل؟ تحتاج إلى الفاتورة ووقت مراجعة الإجابات وعدد النتائج المقبولة بعد حذف التكرار.",
+      "menu": "ماذا تريد أن تقيس؟",
+      "case": "حين تكون المحاولة أرخص والنتيجة أغلى",
+      "lead": "في هذا المثال الافتراضي يتلقى كل وكيل الطلبات نفسها وعددها {count}. أحسب تكلفة جميع المحاولات بما فيها الإعادات، وأعدّ كل نتيجة مقبولة مرة واحدة. تبلغ تكلفة المراجعة {minute} سنتًا للدقيقة.",
+      "offer": "الخيار {plan} · {tries} محاولة بسعر {price} سنتات للمحاولة، ومدة المراجعة {minutes} دقيقة، وعدد النتائج المقبولة {ok}. تبلغ التكلفة الإجمالية {total} سنتًا.",
+      "answer": "تبلغ تكلفة النتيجة المقبولة {a} سنتًا في الخيار أ و{b} سنتًا في الخيار ب. يعطيك الخيار ب نتيجة مقبولة أقل بواحدة. هل يستحق التوفير هذا الفرق؟",
+      "tryit": "قارن تكلفة العرضين بأرقامك",
+      "method": "اجمع تكلفة المحاولات كلها وتكلفة المراجعة البشرية ثم اقسم المجموع على عدد النتائج المقبولة دون تكرار. ثبّت المهمة ومعيار القبول عند مقارنة العرضين. إذا لم تُقبل أي نتيجة فلا يمكن حساب تكلفة النتيجة الواحدة.",
+      "headings": [
+        "التكلفة ووقت المراجعة",
+        "أخطاء الوكيل وتكرار الاختبار",
+        "المستندات والبحث",
+        "ادعاءات المورّد والبيانات"
+      ],
+      "items": [
+        [
+          "حاسبة تكلفة وكيل الذكاء الاصطناعي",
+          "لديك فاتورة وقائمة بالمهام المقبولة. أضف تكلفة الإعادات ووقت المراجعة لمعرفة تكلفة النتيجة القابلة للاستخدام."
+        ],
+        [
+          "كشف التكاليف المكررة",
+          "تظهر الفاتورة الإجمالي وبنوده معًا. حدّد البنود المكررة التي قد تغيّر اختيار العرض الأقل تكلفة."
+        ],
+        [
+          "قدرة الفريق على المراجعة",
+          "تعرف موعد تسليم كل دفعة. تحقّق من الدفعات التي قد تتأخر حتى لو كان مجموع الساعات كافيًا."
+        ],
+        [
+          "معدل أخطاء الأدوات",
+          "لديك ردود الأدوات ومعرّفات المحادثات. قارن نسبة الاستدعاءات التي أعادت خطأ بنسبة المحادثات التي ظهر فيها خطأ واحد على الأقل."
+        ],
+        [
+          "إعادة اختبار وكيل الدعم",
+          "جرّبت كل مهمة أربع مرات. افحص عدد المهام التي نجح فيها الوكيل مرتين ثم أخفق في إحدى المحاولتين التاليتين."
+        ],
+        [
+          "التحقق من الكمية المتاحة لطلبين",
+          "تكفي الكمية لكل طلب على حدة. اطرح الكمية المحجوزة وتحقّق من إمكان تأكيد الطلبين معًا."
+        ],
+        [
+          "اختبار المستندات المتعارضة",
+          "تقتصر العينة على أزواج من المستندات. اكتشف متى يختار المساعد إحدى الروايات بصمت إذا خالفها مستند ثالث."
+        ],
+        [
+          "اكتمال نتائج البحث",
+          "تعرف ترتيب أول مصدر ذي صلة. تحقّق من ظهور المستند الذي قد يغيّر الإجابة ضمن النتائج أيضًا."
+        ],
+        [
+          "دراسة نسبة اجتياز المستندات",
+          "لديك درجة لكل ملف. احسب عدد الملفات التي بلغت الحد المطلوب قبل الاعتماد على المتوسط."
+        ],
+        [
+          "قائمة التحقق من التجربة الأولية",
+          "لديك تقرير من المورّد. طابق النتائج مع معرّفات الحالات الأصلية وسجّل الأدلة التي ما زلت بحاجة إليها."
+        ],
+        [
+          "العثور على ملف بيانات الدراسة",
+          "تريد إعادة حساب نتيجة. اختر السؤال الذي يهمك وتعرّف على ما يمثله كل صف في الملف الأصلي."
+        ],
+        [
+          "مقارنة استخدام الذكاء الاصطناعي حسب حجم الشركة",
+          "لديك نسبة وطنية للاستخدام. قارن شركات متقاربة الحجم في دول الاتحاد الأوروبي قبل اختيار معيار للمقارنة."
+        ]
+      ],
+      "pilot": "اختر أداة التقييم حسب الأدلة المتاحة لديك",
+      "finder": "ابحث عن حاسبة أو اختبار يناسب قرارك",
+      "name": "أحمدرضا صمدي",
+      "credit": "أُعدّ بمساعدة الذكاء الاصطناعي من دون مراجعة مستقلة."
+    }
+  }
+}
