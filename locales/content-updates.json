@@ -414,19 +414,19 @@
     "reason": "Compared the reported task rate with a multiplication shortcut and checked rounding and country coverage."
   },
   "ar/studies/ai-property-id-search/index.html": {
-    "dateModified": "2026-12-29T05:12:12+03:30",
-    "sourceCommit": "c6305a372363a4a5dd42aa5e8353a8e8c7aa8c28",
-    "reason": "Linked the ID check to a separate test of document extraction accuracy."
+    "dateModified": "2026-12-29T07:57:13+03:30",
+    "sourceCommit": "f0b83feaabf47a7cac47582f52aa91427883a840",
+    "reason": "Compared cover and listing checks for twelve fictional arrangements of four photo copies."
   },
   "fa/studies/ai-property-id-search/index.html": {
-    "dateModified": "2026-12-29T05:12:12+03:30",
-    "sourceCommit": "c6305a372363a4a5dd42aa5e8353a8e8c7aa8c28",
-    "reason": "Linked the ID check to a separate test of document extraction accuracy."
+    "dateModified": "2026-12-29T07:57:13+03:30",
+    "sourceCommit": "f0b83feaabf47a7cac47582f52aa91427883a840",
+    "reason": "Compared cover and listing checks for twelve fictional arrangements of four photo copies."
   },
   "studies/ai-property-id-search/index.html": {
-    "dateModified": "2026-12-29T05:12:12+03:30",
-    "sourceCommit": "c6305a372363a4a5dd42aa5e8353a8e8c7aa8c28",
-    "reason": "Linked the ID check to a separate test of document extraction accuracy."
+    "dateModified": "2026-12-29T07:57:13+03:30",
+    "sourceCommit": "f0b83feaabf47a7cac47582f52aa91427883a840",
+    "reason": "Compared cover and listing checks for twelve fictional arrangements of four photo copies."
   },
   "studies/ai-adoption-gap/index.html": {
     "dateModified": "2026-12-28T23:00:11+03:30",
@@ -517,5 +517,15 @@
     "dateModified": "2026-12-29T07:38:14+03:30",
     "sourceCommit": "c62f0003e5f9ee4380687ee978f340a062598440",
     "reason": "Linked the final tied place to a method for checking a truncated ranking."
+  },
+  "ar/writing/property-data-enrichment.html": {
+    "dateModified": "2026-12-29T07:57:13+03:30",
+    "sourceCommit": "f0b83feaabf47a7cac47582f52aa91427883a840",
+    "reason": "Linked the photo assignment test to a separate comparison of listing covers."
+  },
+  "writing/property-data-enrichment.html": {
+    "dateModified": "2026-12-29T07:57:13+03:30",
+    "sourceCommit": "f0b83feaabf47a7cac47582f52aa91427883a840",
+    "reason": "Linked the photo assignment test to a separate comparison of listing covers."
   }
 }

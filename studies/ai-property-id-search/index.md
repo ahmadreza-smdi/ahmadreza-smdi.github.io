@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-property-id-search/"
 language: "en"
 title: "Can AI search miss the same property ID? | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-property-id-search/#page", "dateModified": "2026-12-29T05:12:12+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-property-id-search/#page", "dateModified": "2026-12-29T07:57:13+03:30"}]
 ---
 
 Business AI tests · Property search
@@ -12,7 +12,7 @@ Business AI tests · Property search
 
 In a text search of 900 fictional listings, changing 357 to ٣٥٧ in an Arabic request for a roof photo moved the right listing from first to 762nd. Few listings fell that far.
 
-[What changed?](https://a-samadi.com/studies/ai-property-id-search/#example) [Review workload](https://a-samadi.com/studies/ai-property-id-search/#workload) [Try the test](https://a-samadi.com/studies/ai-property-id-search/#review) [Method](https://a-samadi.com/studies/ai-property-id-search/#method) [Data and code](https://a-samadi.com/studies/ai-property-id-search/#data)
+[What changed?](https://a-samadi.com/studies/ai-property-id-search/#example) [Review workload](https://a-samadi.com/studies/ai-property-id-search/#workload) [Try the test](https://a-samadi.com/studies/ai-property-id-search/#review) [Check the cover photo](https://a-samadi.com/studies/ai-property-id-search/#covers) [Method](https://a-samadi.com/studies/ai-property-id-search/#method) [Data and code](https://a-samadi.com/studies/ai-property-id-search/#data)
 
 [Ahmadreza Samadi](https://a-samadi.com/about.html) · AI-assisted analysis and writing
 
@@ -101,6 +101,29 @@ If AI reads the ID from a document, check the number separately. A high score ac
 Even when both suppliers find unit 304, they can both reject its verified photo. [Which two agreements would you check?](https://a-samadi.com/studies/ai-vendor-scorecard/)
 
 What if the owner reports the same photo error again? [Check when a second request changes the cheaper support offer.](https://a-samadi.com/studies/ai-cost-per-resolution/)
+
+## Can a listing have the right photos and the wrong cover?
+
+Yes. In Ahmadreza Samadi’s fictional test, four of 12 arrangements put the right photos on both listings. Only one of those four also put the approved photo first on both.
+
+Both listings should open with the same lobby photo. Unit 304 also needs its kitchen and 403 its balcony. Put the lobby first on both, then swap the kitchen and balcony. Both covers still pass.
+
+All 12 arrangements of four photo copies
+
+| Correct on both listings | Arrangements |
+| --- | --- |
+| Photos and covers | 1 |
+| Photos only | 3 |
+| Covers only | 1 |
+| Neither check passes | 7 |
+
+I counted the two lobby copies as identical and allowed both to land on one listing. These are possible arrangements. The test compares IDs. It measures no AI model or supplier error rate.
+
+Keep the approved list from before delivery. Ask for the listing ID, display position and photo ID on every row. In a longer gallery, two later photos can trade places while both checks pass. Compare every position and verify the live page.
+
+[Check the photo order offline (ZIP)](https://a-samadi.com/studies/ai-property-id-search/Samadi-Listing-Covers-1.0.zip) · [All 12 arrangements (CSV)](https://a-samadi.com/studies/ai-property-id-search/listing-covers.csv)
+
+Extract the ZIP and open Check.html. Compare anonymous IDs and positions. To check the files themselves, use the earlier example with four text files standing in for photos. [Compare files by listing on GitHub](https://github.com/ahmadreza-smdi/ai-decision-check/blob/photo-files-v1.0.0/property/files/README.md)
 
 ## How the search was tested
 
