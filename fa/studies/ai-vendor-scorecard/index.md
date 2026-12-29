@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/ai-vendor-scorecard/"
 language: "fa"
 title: "مقایسه دو فروشنده هوش مصنوعی با امتیاز برابر | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-29T10:42:51+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-29T14:44:13+03:30"}]
 ---
 
 برگهٔ ارزیابی فروشندگان هوش مصنوعی · آزمون فرضی
@@ -65,6 +65,8 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-vendor-scorecard/#page", 
 ### پیش از خرید چه بخواهیم؟
 
 از فروشندگان بخواهید برای یک تأیید و یک رد که بر سرشان توافق دارند سند بیاورند. اگر یک تأیید نادرست می‌تواند مجوز خروج بار باشد، همان سند را مستقیماً بررسی کنید. بررسی‌های الزامی را کنار نگذارید.
+
+قبولی در آزمون دربارهٔ تصمیم بعدی چه می‌گوید؟ [پاسخی را که هر دو مبلغ پیش‌پرداخت را آورده با پاسخی مقایسه کنید که پیش از صدور فاکتور تأیید می‌خواهد.](https://a-samadi.com/fa/tools/ai-document-sample/#amounts)
 
 ## آزمون دوازده تصمیم را اجرا کنید
 

@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/ai-vendor-scorecard/"
 language: "ar"
 title: "مقارنة مورّدي الذكاء الاصطناعي عند التعادل | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-29T10:42:51+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-29T14:44:13+03:30"}]
 ---
 
 بطاقة تقييم مورّدي الذكاء الاصطناعي · اختبار افتراضي
@@ -65,6 +65,8 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#page", 
 ### ماذا تطلب قبل الشراء؟
 
 اطلب من كل مورّد أن يبرز الدليل على موافقة ورفض اتفق عليهما النظامان. إذا كانت الموافقة الخاطئة قد تسمح بخروج شحنة، فتحقق من سجلّها مباشرة. أبقِ المراجعات الإلزامية.
+
+ماذا يعني اجتياز الاختبار لمن سيتخذ القرار؟ [قارن ردًا يذكر مبلغَي الدفعة المقدّمة بردّ يطلب التأكيد قبل إصدار الفاتورة.](https://a-samadi.com/ar/tools/ai-document-sample/#amounts)
 
 ## جرّب اختبار القرارات الاثني عشر
 

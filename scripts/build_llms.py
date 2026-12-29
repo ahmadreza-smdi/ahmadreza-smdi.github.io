@@ -97,6 +97,7 @@ SOURCE_NOTES = {
     'tools/ai-document-sample/': (
         'In Ahmadreza Samadi’s analysis of fictional English records, testing only two-document cases would miss 9 of the 13 replies that silently picked one side of a conflict. The original question went to three models with every record present.',
         'All 13 silent choices came from GPT-6-Luna. The other models were GPT-6.2-Sol and GPT-6.3-Astra. The published key marks 11 cases in the second group as hard and just one in the first. The comparison cannot isolate an effect of document count.',
+        'In Ahmadreza Samadi’s comparison of 171 saved AI replies to 19 fictional English cases, 15 replies quoted both amounts without a clear warning. Another 19 warned the buyer without quoting both amounts exactly.',
         'Three models from one provider answered short English questions. AI systems graded the replies. This is a later analysis of existing results with no new model run or independent human review. The counts cannot estimate a supplier’s error rate.',
     ),
     'tools/business-ai-data/': (

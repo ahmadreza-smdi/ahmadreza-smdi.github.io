@@ -444,9 +444,9 @@
     "reason": "Compared two baselines for a search repair on 133 follow-up trials."
   },
   "ar/studies/ai-vendor-scorecard/index.html": {
-    "dateModified": "2026-12-29T10:42:51+03:30",
-    "sourceCommit": "6c1f5e1277857a39b13286cae6d7d6192a73c0e7",
-    "reason": "Linked to the business AI data finder and its source tables."
+    "dateModified": "2026-12-29T14:44:13+03:30",
+    "sourceCommit": "546cb82a2c126313089cd6494cd8aaf3e77296f3",
+    "reason": "Linked the document test of whether quoting both amounts gives buyers a clear warning."
   },
   "fa/studies/ai-multilingual-search-evaluation/index.html": {
     "dateModified": "2026-12-29T08:27:15+03:30",
@@ -454,9 +454,9 @@
     "reason": "Compared two baselines for a search repair on 133 follow-up trials."
   },
   "fa/studies/ai-vendor-scorecard/index.html": {
-    "dateModified": "2026-12-29T10:42:51+03:30",
-    "sourceCommit": "6c1f5e1277857a39b13286cae6d7d6192a73c0e7",
-    "reason": "Linked to the business AI data finder and its source tables."
+    "dateModified": "2026-12-29T14:44:13+03:30",
+    "sourceCommit": "546cb82a2c126313089cd6494cd8aaf3e77296f3",
+    "reason": "Linked the document test of whether quoting both amounts gives buyers a clear warning."
   },
   "studies/ai-multilingual-search-evaluation/index.html": {
     "dateModified": "2026-12-29T08:27:15+03:30",
@@ -464,9 +464,9 @@
     "reason": "Compared two baselines for a search repair on 133 follow-up trials."
   },
   "studies/ai-vendor-scorecard/index.html": {
-    "dateModified": "2026-12-29T10:42:51+03:30",
-    "sourceCommit": "6c1f5e1277857a39b13286cae6d7d6192a73c0e7",
-    "reason": "Linked to the business AI data finder and its source tables."
+    "dateModified": "2026-12-29T14:44:13+03:30",
+    "sourceCommit": "546cb82a2c126313089cd6494cd8aaf3e77296f3",
+    "reason": "Linked the document test of whether quoting both amounts gives buyers a clear warning."
   },
   "studies/ai-cost-per-resolution/index.html": {
     "dateModified": "2026-12-29T07:23:53+03:30",
@@ -612,5 +612,20 @@
     "dateModified": "2026-12-29T13:21:16+03:30",
     "sourceCommit": "7dae74169decd6764f49157e1bd8cd8a32b77611",
     "reason": "Added retry cost per accepted result, review time sensitivity and supporting calculations."
+  },
+  "tools/ai-document-sample/index.html": {
+    "dateModified": "2026-12-29T14:44:13+03:30",
+    "sourceCommit": "546cb82a2c126313089cd6494cd8aaf3e77296f3",
+    "reason": "Compared exact amount matches with warnings in 171 saved replies and checked the units in two examples."
+  },
+  "fa/tools/ai-document-sample/index.html": {
+    "dateModified": "2026-12-29T14:44:13+03:30",
+    "sourceCommit": "546cb82a2c126313089cd6494cd8aaf3e77296f3",
+    "reason": "Compared exact amount matches with warnings in 171 saved replies and checked the units in two examples."
+  },
+  "ar/tools/ai-document-sample/index.html": {
+    "dateModified": "2026-12-29T14:44:13+03:30",
+    "sourceCommit": "546cb82a2c126313089cd6494cd8aaf3e77296f3",
+    "reason": "Compared exact amount matches with warnings in 171 saved replies and checked the units in two examples."
   }
 }

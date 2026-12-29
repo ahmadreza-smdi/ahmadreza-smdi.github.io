@@ -3,7 +3,7 @@
   <id>https://a-samadi.com/fa/studies/business-ai/feed.xml</id>
   <title>پژوهش‌های هوش مصنوعی در کسب‌وکار · احمدرضا صمدی</title>
   <subtitle>پژوهش‌ها، آزمون‌ها و راهنمای خرید برای تیم‌هایی که در کارشان از هوش مصنوعی استفاده می‌کنند.</subtitle>
-  <updated>2026-12-29T09:51:16Z</updated>
+  <updated>2026-12-29T11:14:13Z</updated>
   <link href="https://a-samadi.com/fa/studies/business-ai/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://a-samadi.com/fa/studies/business-ai/" rel="alternate" type="text/html" />
   <link href="https://a-samadi.com/studies/business-ai/references-fa.ris" rel="related" type="application/x-research-info-systems" hreflang="fa" title="منابع فارسی هوش مصنوعی در کسب‌وکار (RIS)" />
@@ -11,6 +11,18 @@
     <name>احمدرضا صمدی</name>
     <uri>https://a-samadi.com/fa/about.html</uri>
   </author>
+  <entry>
+    <id>https://a-samadi.com/fa/studies/ai-vendor-scorecard/</id>
+    <title>دو سامانه امتیاز یکسان دارند. کدام پرونده‌ها را بررسی می‌کنید؟</title>
+    <updated>2026-12-29T11:14:13Z</updated>
+    <link href="https://a-samadi.com/fa/studies/ai-vendor-scorecard/" rel="alternate" type="text/html" hreflang="fa" />
+    <author>
+      <name>احمدرضا صمدی</name>
+      <uri>https://a-samadi.com/fa/about.html</uri>
+    </author>
+    <link href="https://a-samadi.com/fa/studies/ai-vendor-scorecard/samadi-ai-vendor-scorecard-fa.ris" rel="related" hreflang="fa" title="استناد به این پژوهش (RIS)" />
+    <summary>با الگوی ارزیابی تأمین‌کنندگان هوش مصنوعی احمدرضا صمدی موارد غایب و قبولی‌های الزامی را بررسی کنید و نتیجه‌های آزمون خود را آفلاین بسنجید.</summary>
+  </entry>
   <entry>
     <id>https://a-samadi.com/fa/studies/ai-retry-cost/</id>
     <title>چه وقت تلاش دوبارهٔ هوش مصنوعی از واگذاری به کارشناس ارزان‌تر است؟</title>
@@ -46,18 +58,6 @@
     </author>
     <link href="https://a-samadi.com/fa/studies/ai-adoption-gap/samadi-ai-adoption-gap-fa.ris" rel="related" hreflang="fa" title="استناد به این پژوهش (RIS)" />
     <summary>سهم کاربران هوش مصنوعی در گروه شرکت‌های کوچک در ۲۶ کشور اتحادیهٔ اروپا رشد نسبی بیشتری داشت. با این حال، در ۱۹ کشور فاصلهٔ دو گروه بیشتر شد.</summary>
-  </entry>
-  <entry>
-    <id>https://a-samadi.com/fa/studies/ai-vendor-scorecard/</id>
-    <title>دو سامانه امتیاز یکسان دارند. کدام پرونده‌ها را بررسی می‌کنید؟</title>
-    <updated>2026-12-29T07:12:51Z</updated>
-    <link href="https://a-samadi.com/fa/studies/ai-vendor-scorecard/" rel="alternate" type="text/html" hreflang="fa" />
-    <author>
-      <name>احمدرضا صمدی</name>
-      <uri>https://a-samadi.com/fa/about.html</uri>
-    </author>
-    <link href="https://a-samadi.com/fa/studies/ai-vendor-scorecard/samadi-ai-vendor-scorecard-fa.ris" rel="related" hreflang="fa" title="استناد به این پژوهش (RIS)" />
-    <summary>با الگوی ارزیابی تأمین‌کنندگان هوش مصنوعی احمدرضا صمدی موارد غایب و قبولی‌های الزامی را بررسی کنید و نتیجه‌های آزمون خود را آفلاین بسنجید.</summary>
   </entry>
   <entry>
     <id>https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/</id>
