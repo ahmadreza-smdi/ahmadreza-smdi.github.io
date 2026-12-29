@@ -3,14 +3,14 @@ canonical: "https://a-samadi.com/tools/business-ai-data/"
 language: "en"
 title: "Business AI data finder | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/tools/business-ai-data/#tool", "dateModified": "2026-12-29T22:11:46+03:30"}]
+dates: [{"entity": "https://a-samadi.com/tools/business-ai-data/#tool", "dateModified": "2026-12-30T01:11:54+03:30"}]
 ---
 
 # Business AI data finder
 
 Which file tells you who got a confirmation without a booking? Start with outcomes.csv. The unsupported_yes column flags each run where someone was told to come without a saved booking.
 
-Ahmadreza Samadi’s data finder covers 40 CSV files from 18 business AI studies. Pick a question below or search all 440 column entries in the offline edition.
+Ahmadreza Samadi’s data finder covers 42 CSV files from 18 business AI studies. Pick a question below or search all 462 column entries in the offline edition.
 
 [Ahmadreza Samadi](https://a-samadi.com/about.html) · Prepared with AI assistance. No independent review.
 
@@ -34,9 +34,11 @@ Ahmadreza Samadi’s data finder covers 40 CSV files from 18 business AI studies
 
 Extract the ZIP and open Finder-en.html. Try unsupported_yes or a file name. Choose a saved file to match it by content even if you renamed it.
 
-[Download the data finder in three languages (ZIP)](https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.0.zip)
+[Download the data finder in three languages (ZIP)](https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.1.zip)
 
 Search and file checks stay on this device. The ZIP contains an index. Opening a CSV or study link requires an internet connection.
+
+[Previous edition for reproducing earlier results (v1.0 ZIP, 29 December 2026)](https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.0.zip)
 
 ## What share of booking confirmations were wrong?
 
@@ -56,7 +58,13 @@ Another rule had zero confirmations without a booking, yet it saved two visitors
 
 This is a simulation of four rules. No supplier or model took part. The event orders need not be equally common in practice.
 
-[Rates for all four rules (CSV)](https://a-samadi.com/tools/business-ai-data/confirmation-rates.csv) · [Read the booking study](https://a-samadi.com/studies/ai-booking-confirmations/) · [Check the rule labels on GitHub](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/64860af2a2970077e029f0452db7abe2b8ed312b/docs/reading/business-ai/data/README.md)
+[Rates for all four rules (CSV)](https://a-samadi.com/tools/business-ai-data/confirmation-rates.csv) · [Read the booking study](https://a-samadi.com/studies/ai-booking-confirmations/) · [Check the rule labels on GitHub](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/92818bc648714029ba2f477e48a63fadef9b1105/docs/reading/business-ai/data/README.md)
+
+## Which table measures human review time?
+
+Two tables have 44 rows each. For property searches, use checks and file_lookups in review-lookup.csv to compare how many records staff would open at each result limit. For failed AI tasks, use minutes and saved_usd in review-minutes.csv to see when review cancels the savings from retrying. Both examples use assumed times.
+
+[Property search time](https://a-samadi.com/tools/business-ai-data/#ai-property-id-search-review-lookup) · [Retry costs after review](https://a-samadi.com/tools/business-ai-data/#ai-retry-cost-review-minutes)
 
 ## How to read these tables
 
@@ -120,6 +128,8 @@ One arrangement of listing photos · 12 data rows · [listing-covers.csv](https:
 
 Review workload for a language, digit style and display limit · 22 data rows · [review-work.csv](https://a-samadi.com/studies/ai-property-id-search/review-work.csv) · [Study](https://a-samadi.com/studies/ai-property-id-search/)
 
+Simulated lookup time by query language, digit style and result limit · 44 data rows · [review-lookup.csv](https://a-samadi.com/studies/ai-property-id-search/review-lookup.csv) · [Study](https://a-samadi.com/studies/ai-property-id-search/)
+
 One allocation of tied results · 64 data rows · [same-total.csv](https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv) · [Study](https://a-samadi.com/studies/ai-multilingual-search-evaluation/)
 
 Loss weight and position of question 095 · 60 data rows · [review-order.csv](https://a-samadi.com/studies/ai-multilingual-search-evaluation/review-order.csv) · [Study](https://a-samadi.com/studies/ai-multilingual-search-evaluation/)
@@ -135,6 +145,8 @@ Model results for one customer list size · 3 data rows · [summary.csv](https:/
 Schedule and billing method · 20 data rows · [schedules.csv](https://a-samadi.com/studies/ai-time-savings/schedules.csv) · [Study](https://a-samadi.com/studies/ai-time-savings/)
 
 Mix of expensive and inexpensive fixes · 11 data rows · [handoffs.csv](https://a-samadi.com/studies/ai-retry-cost/handoffs.csv) · [Study](https://a-samadi.com/studies/ai-retry-cost/)
+
+Simulated retry bill by mix of floor plans and photos and total review minutes · 44 data rows · [review-minutes.csv](https://a-samadi.com/studies/ai-retry-cost/review-minutes.csv) · [Study](https://a-samadi.com/studies/ai-retry-cost/)
 
 One support issue under one plan · 24 data rows · [tickets.csv](https://a-samadi.com/studies/ai-cost-per-resolution/tickets.csv) · [Study](https://a-samadi.com/studies/ai-cost-per-resolution/)
 

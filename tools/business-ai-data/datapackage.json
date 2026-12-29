@@ -4,7 +4,7 @@
   "title": "Business AI evaluation data guide by Ahmadreza Samadi",
   "homepage": "https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/main/docs/reading/business-ai/data/README.md",
   "created": "2026-12-29T06:47:25Z",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "contributors": [
     {
       "title": "Ahmadreza Samadi",
@@ -3311,6 +3311,170 @@
           },
           {
             "name": "methods",
+            "type": "string"
+          }
+        ],
+        "missingValues": []
+      }
+    },
+    {
+      "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+      "name": "ai-property-id-search-review-lookup",
+      "type": "table",
+      "title": "Simulated lookup time by query language, digit style and result limit",
+      "path": "https://a-samadi.com/studies/ai-property-id-search/review-lookup.csv",
+      "sources": [
+        {
+          "title": "Property IDs in multilingual AI search",
+          "path": "https://a-samadi.com/studies/ai-property-id-search/"
+        },
+        {
+          "title": "شمارهٔ ملک در جست‌وجوی چندزبانه با هوش مصنوعی",
+          "path": "https://a-samadi.com/fa/studies/ai-property-id-search/"
+        },
+        {
+          "title": "أرقام العقارات في البحث المتعدد اللغات بالذكاء الاصطناعي",
+          "path": "https://a-samadi.com/ar/studies/ai-property-id-search/"
+        }
+      ],
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv",
+      "bytes": 1858,
+      "hash": "sha256:5ad85bac464025e20727b6ae73ff966c7a9b6271b8ce1418e98da41b99867cbc",
+      "recordCount": 44,
+      "rowMeaning": {
+        "en": "Simulated lookup time by query language, digit style and result limit",
+        "fa": "زمان فرضی جست‌وجو به تفکیک زبان پرسش، نوع رقم و سقف تعداد نتایج",
+        "ar": "وقت البحث المفترض حسب لغة السؤال وشكل الأرقام وحدّ النتائج"
+      },
+      "schema": {
+        "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+        "fields": [
+          {
+            "name": "language",
+            "type": "string"
+          },
+          {
+            "name": "query_digits",
+            "type": "string"
+          },
+          {
+            "name": "limit",
+            "type": "string"
+          },
+          {
+            "name": "requests",
+            "type": "string"
+          },
+          {
+            "name": "found",
+            "type": "string"
+          },
+          {
+            "name": "checks",
+            "type": "string"
+          },
+          {
+            "name": "file_lookups",
+            "type": "string"
+          },
+          {
+            "name": "example_seconds",
+            "type": "string"
+          },
+          {
+            "name": "seconds_saved_vs_direct",
+            "type": "string"
+          }
+        ],
+        "missingValues": []
+      }
+    },
+    {
+      "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+      "name": "ai-retry-cost-review-minutes",
+      "type": "table",
+      "title": "Simulated retry bill by mix of floor plans and photos and total review minutes",
+      "path": "https://a-samadi.com/studies/ai-retry-cost/review-minutes.csv",
+      "sources": [
+        {
+          "title": "AI retry cost vs human handoff",
+          "path": "https://a-samadi.com/studies/ai-retry-cost/"
+        },
+        {
+          "title": "هزینهٔ تلاش دوباره یا واگذاری به کارشناس",
+          "path": "https://a-samadi.com/fa/studies/ai-retry-cost/"
+        },
+        {
+          "title": "تكلفة إعادة المحاولة أم الإحالة إلى موظف",
+          "path": "https://a-samadi.com/ar/studies/ai-retry-cost/"
+        }
+      ],
+      "format": "csv",
+      "encoding": "utf-8",
+      "mediatype": "text/csv",
+      "bytes": 1935,
+      "hash": "sha256:a69576fcbc5fc1b77a984a38f41d62c0c25700af77504463ebb551d5abc47c51",
+      "recordCount": 44,
+      "rowMeaning": {
+        "en": "Simulated retry bill by mix of floor plans and photos and total review minutes",
+        "fa": "هزینهٔ فرضی تلاش دوباره بر اساس ترکیب نقشه‌ها و عکس‌ها و مجموع دقایق بازبینی",
+        "ar": "تكلفة إعادة المحاولة المفترضة حسب مزيج المخططات والصور وإجمالي دقائق المراجعة"
+      },
+      "schema": {
+        "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+        "fields": [
+          {
+            "name": "plans",
+            "type": "string"
+          },
+          {
+            "name": "photos",
+            "type": "string"
+          },
+          {
+            "name": "attempts",
+            "type": "string"
+          },
+          {
+            "name": "accepted",
+            "type": "string"
+          },
+          {
+            "name": "machine_usd",
+            "type": "string"
+          },
+          {
+            "name": "minutes",
+            "type": "string"
+          },
+          {
+            "name": "hourly_usd",
+            "type": "string"
+          },
+          {
+            "name": "review_usd",
+            "type": "string"
+          },
+          {
+            "name": "retry_usd",
+            "type": "string"
+          },
+          {
+            "name": "unit_usd",
+            "type": "string"
+          },
+          {
+            "name": "avoided_usd",
+            "type": "string"
+          },
+          {
+            "name": "final_usd",
+            "type": "string"
+          },
+          {
+            "name": "saved_usd",
             "type": "string"
           }
         ],

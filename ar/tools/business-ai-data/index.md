@@ -3,14 +3,14 @@ canonical: "https://a-samadi.com/ar/tools/business-ai-data/"
 language: "ar"
 title: "دليل بيانات الذكاء الاصطناعي في الأعمال | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/tools/business-ai-data/#tool", "dateModified": "2026-12-29T22:11:46+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/tools/business-ai-data/#tool", "dateModified": "2026-12-30T01:11:54+03:30"}]
 ---
 
 # دليل بيانات الذكاء الاصطناعي في الأعمال
 
 كيف أعرف من تلقى تأكيداً دون تسجيل حجزه؟ ابدأ بملف outcomes.csv. يحدد العمود unsupported_yes التجارب التي تلقى فيها شخص على الأقل رداً بالإيجاب دون تسجيل حجزه.
 
-يغطي دليل أحمدرضا صمدي ٤٠ ملف CSV من ١٨ دراسة للذكاء الاصطناعي في الأعمال. اختر موضوعاً أو ابحث في ٤٤٠ اسماً للأعمدة في النسخة التي تعمل دون اتصال.
+يغطي دليل أحمدرضا صمدي ٤٢ ملف CSV من ١٨ دراسة للذكاء الاصطناعي في الأعمال. اختر موضوعاً أو ابحث في ٤٦٢ اسماً للأعمدة في النسخة التي تعمل دون اتصال.
 
 [أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · أُعدّ بمساعدة الذكاء الاصطناعي ودون مراجعة مستقلة.
 
@@ -34,9 +34,11 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/business-ai-data/#tool", "date
 
 فك ضغط الملف وافتح Finder-ar.html. ابحث عن unsupported_yes أو اسم ملف. يمكنك أيضاً اختيار ملف محفوظ لمطابقة محتواه حتى لو تغيّر اسمه.
 
-[تنزيل أداة البحث بثلاث لغات (ZIP)](https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.0.zip)
+[تنزيل أداة البحث بثلاث لغات (ZIP)](https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.1.zip)
 
 يجري البحث وفحص الملفات على هذا الجهاز. يتضمن الملف المضغوط فهرساً. تحتاج إلى الإنترنت لفتح روابط الجداول والدراسات.
+
+[النسخة السابقة لإعادة فحص النتائج القديمة (الإصدار ١٫٠، ٢٩ ديسمبر ٢٠٢٦، ZIP)](https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.0.zip)
 
 ## ما نسبة تأكيدات الحجز الخاطئة؟
 
@@ -56,7 +58,13 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/business-ai-data/#tool", "date
 
 هذه محاكاة لأربع قواعد. لم يُختبر أي مورّد أو نموذج. قد تختلف احتمالات ترتيب الأحداث في الواقع.
 
-[نسب القواعد الأربع (CSV)](https://a-samadi.com/tools/business-ai-data/confirmation-rates.csv) · [اقرأ دراسة الحجوزات](https://a-samadi.com/ar/studies/ai-booking-confirmations/) · [تحقق من أسماء القواعد على غيت هب](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/64860af2a2970077e029f0452db7abe2b8ed312b/docs/reading/business-ai/data/README.ar.md)
+[نسب القواعد الأربع (CSV)](https://a-samadi.com/tools/business-ai-data/confirmation-rates.csv) · [اقرأ دراسة الحجوزات](https://a-samadi.com/ar/studies/ai-booking-confirmations/) · [تحقق من أسماء القواعد على غيت هب](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/92818bc648714029ba2f477e48a63fadef9b1105/docs/reading/business-ai/data/README.ar.md)
+
+## أين أجد وقت المراجعة البشرية؟
+
+في كل جدول ٤٤ صفاً. في بحث العقارات يبيّن العمودان checks وfile_lookups في review-lookup.csv عدد المعرّفات التي يفحصها الموظف وعدد مرات الرجوع إلى الملف عند تغيير حدّ النتائج. لمعرفة متى تستهلك المراجعة وفورات إعادة المحاولة قارن بين minutes وsaved_usd في review-minutes.csv. الأوقات مفترضة في المثالين.
+
+[وقت البحث عن عقار](https://a-samadi.com/ar/tools/business-ai-data/#ai-property-id-search-review-lookup) · [تكلفة إعادة المحاولة بعد المراجعة](https://a-samadi.com/ar/tools/business-ai-data/#ai-retry-cost-review-minutes)
 
 ## كيف تقرأ الجداول
 
@@ -120,6 +128,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/business-ai-data/#tool", "date
 
 عبء المراجعة حسب اللغة وشكل الأرقام وحد العرض · ٢٢ صف بيانات · [review-work.csv](https://a-samadi.com/studies/ai-property-id-search/review-work.csv) · [الدراسة](https://a-samadi.com/ar/studies/ai-property-id-search/)
 
+وقت البحث المفترض حسب لغة السؤال وشكل الأرقام وحدّ النتائج · ٤٤ صف بيانات · [review-lookup.csv](https://a-samadi.com/studies/ai-property-id-search/review-lookup.csv) · [الدراسة](https://a-samadi.com/ar/studies/ai-property-id-search/)
+
 توزيع واحد للنتائج المتعادلة · ٦٤ صف بيانات · [same-total.csv](https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv) · [الدراسة](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/)
 
 وزن الخسارة وموضع السؤال ٠٩٥ · ٦٠ صف بيانات · [review-order.csv](https://a-samadi.com/studies/ai-multilingual-search-evaluation/review-order.csv) · [الدراسة](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/)
@@ -135,6 +145,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/business-ai-data/#tool", "date
 جدول العمل وطريقة احتساب الأجر · ٢٠ صف بيانات · [schedules.csv](https://a-samadi.com/studies/ai-time-savings/schedules.csv) · [الدراسة](https://a-samadi.com/ar/studies/ai-time-savings/)
 
 مزيج من الإصلاحات المرتفعة والمنخفضة التكلفة · ١١ صف بيانات · [handoffs.csv](https://a-samadi.com/studies/ai-retry-cost/handoffs.csv) · [الدراسة](https://a-samadi.com/ar/studies/ai-retry-cost/)
+
+تكلفة إعادة المحاولة المفترضة حسب مزيج المخططات والصور وإجمالي دقائق المراجعة · ٤٤ صف بيانات · [review-minutes.csv](https://a-samadi.com/studies/ai-retry-cost/review-minutes.csv) · [الدراسة](https://a-samadi.com/ar/studies/ai-retry-cost/)
 
 مشكلة دعم واحدة في خطة محددة · ٢٤ صف بيانات · [tickets.csv](https://a-samadi.com/studies/ai-cost-per-resolution/tickets.csv) · [الدراسة](https://a-samadi.com/ar/studies/ai-cost-per-resolution/)
 

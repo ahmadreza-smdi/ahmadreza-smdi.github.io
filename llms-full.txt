@@ -72,9 +72,9 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 - [AI pilot checklist for buyers](https://a-samadi.com/tools/ai-pilot-checklist/): Use Ahmadreza Samadi’s AI pilot checklist to test seven supplier claims. Ask for the missing records, check the calculations and print a meeting agenda.
   Review seven claims before buying an AI system. For each one, choose whether you need evidence, have checked it or can leave it out of this pilot. Examples use fictional scenarios, DocuBench document scores and historical UCI Online Retail records. They come from separate tests. This checklist organizes questions. It cannot certify a supplier or predict savings. Which missing grade should you request first? In a fictional bakery trial, two suppliers finish on five passes each. Only one failed the mandatory pickup test. Ask for the IDs of the cases each system sent to a person. In a simulation with 3080 support requests, A referred 843 and B referred 857. Both referred 626 of the same requests. Suppose one reviewer makes 15 mistakes and gets the rest right. If all the mistakes fall on shared cases, A finishes with 14 more correct answers. Move the mistakes to cases only A referred and B wins by one. Ask which cases the supplier left out. Three models gave 108 replies about conflicting fictional records in English. One model picked a side without flagging the conflict in 13 replies. Testing only two-document cases would have missed 9 of those replies.
   [Download the three editions (ZIP)](https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip)
-- [Business AI data finder](https://a-samadi.com/tools/business-ai-data/): Find the CSV behind an AI claim in Ahmadreza Samadi’s 18 studies. Search 40 files by column offline and check three rates from one fictional booking log.
-  Ahmadreza Samadi’s data finder covers 40 CSV files from 18 business AI studies. Pick a question below or search all 440 column entries in the offline edition. In Ahmadreza Samadi’s fictional test of the one-slot rule, 36 of 106 positive replies promised a booking the calendar had not saved. That is 34.0% of confirmations. Each of the 70 runs had two visitors. This is a simulation of four rules. No supplier or model took part. The event orders need not be equally common in practice. Would both AI answers meet a three-source rule? In Ahmadreza Samadi’s test with one assistant, both replies passed for 18 of 24 questions when repeated citations counted, 10 when each URL counted once and 5 when each host counted once. Different hosts can publish the same report.
-  [Download the data finder in three languages (ZIP)](https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.0.zip) · [Rates for all four rules (CSV)](https://a-samadi.com/tools/business-ai-data/confirmation-rates.csv) · [Download the data package description (JSON)](https://a-samadi.com/tools/business-ai-data/datapackage.json)
+- [Business AI data finder](https://a-samadi.com/tools/business-ai-data/): Find the CSV behind an AI claim in Ahmadreza Samadi’s 18 studies. Search 42 files by column offline and check three rates from one fictional booking log.
+  Ahmadreza Samadi’s data finder covers 42 CSV files from 18 business AI studies. Pick a question below or search all 462 column entries in the offline edition. In Ahmadreza Samadi’s fictional test of the one-slot rule, 36 of 106 positive replies promised a booking the calendar had not saved. That is 34.0% of confirmations. Each of the 70 runs had two visitors. This is a simulation of four rules. No supplier or model took part. The event orders need not be equally common in practice. Would both AI answers meet a three-source rule? In Ahmadreza Samadi’s test with one assistant, both replies passed for 18 of 24 questions when repeated citations counted, 10 when each URL counted once and 5 when each host counted once. Different hosts can publish the same report.
+  [Download the data finder in three languages (ZIP)](https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.1.zip) · [Rates for all four rules (CSV)](https://a-samadi.com/tools/business-ai-data/confirmation-rates.csv) · [Download the data package description (JSON)](https://a-samadi.com/tools/business-ai-data/datapackage.json)
 - [AI use by technology in 27 EU countries](https://a-samadi.com/tools/ai-use-by-technology/): Compare AI use in 27 EU countries in 2026. Ahmadreza Samadi shows why Romania moves from 7.4% to 61.3% when a survey counts only firms already using AI.
   In 2026, 15.2% of EU firms in the Eurostat survey reported using at least three AI technologies. Among firms that used any AI, the share was 46.8%. The same activity appears in both figures. The group being counted changes. In Ahmadreza Samadi’s comparison of 27 EU countries, the order reversed in 134 of 351 country pairs when the base changed. It stayed the same in 213 pairs. There was a tie on at least one measure in 4 pairs. Of those reversals, 109 had gaps larger than one percentage point on both measures. This cutoff is illustrative. The comparisons share countries and do not test statistical significance. The survey covers selected industries and firms with at least 10 employees or self-employed people. These percentages measure reported use. They say nothing about how many products a company bought, the quality of its work or the return on its spending.
   [Download data, code and references (ZIP)](https://a-samadi.com/tools/ai-use-by-technology/Samadi-EU-AI-Technology-2026.zip) · [280 comparisons (CSV)](https://a-samadi.com/tools/ai-use-by-technology/technology-use.csv) · [351 country pairs (CSV)](https://a-samadi.com/tools/ai-use-by-technology/country-pairs.csv) · [RIS](https://a-samadi.com/tools/ai-use-by-technology/samadi-ai-use-en.ris)
@@ -4848,7 +4848,7 @@ Browse the adoption data
 
 Which file tells you who got a confirmation without a booking? Start with outcomes.csv. The unsupported_yes column flags each run where someone was told to come without a saved booking.
 
-Ahmadreza Samadi’s data finder covers 40 CSV files from 18 business AI studies. Pick a question below or search all 440 column entries in the offline edition.
+Ahmadreza Samadi’s data finder covers 42 CSV files from 18 business AI studies. Pick a question below or search all 462 column entries in the offline edition.
 
 Ahmadreza Samadi · Prepared with AI assistance. No independent review.
 
@@ -4876,6 +4876,8 @@ Download the data finder in three languages (ZIP)
 
 Search and file checks stay on this device. The ZIP contains an index. Opening a CSV or study link requires an internet connection.
 
+Previous edition for reproducing earlier results (v1.0 ZIP, 29 December 2026)
+
 ## What share of booking confirmations were wrong?
 
 In Ahmadreza Samadi’s fictional test of the one-slot rule, 36 of 106 positive replies promised a booking the calendar had not saved. That is 34.0% of confirmations. Each of the 70 runs had two visitors.
@@ -4895,6 +4897,12 @@ Another rule had zero confirmations without a booking, yet it saved two visitors
 This is a simulation of four rules. No supplier or model took part. The event orders need not be equally common in practice.
 
 Rates for all four rules (CSV) · Read the booking study · Check the rule labels on GitHub
+
+## Which table measures human review time?
+
+Two tables have 44 rows each. For property searches, use checks and file_lookups in review-lookup.csv to compare how many records staff would open at each result limit. For failed AI tasks, use minutes and saved_usd in review-minutes.csv to see when review cancels the savings from retrying. Both examples use assumed times.
+
+Property search time · Retry costs after review
 
 ## How to read these tables
 
@@ -4958,6 +4966,8 @@ One arrangement of listing photos · 12 data rows · listing-covers.csv · Study
 
 Review workload for a language, digit style and display limit · 22 data rows · review-work.csv · Study
 
+Simulated lookup time by query language, digit style and result limit · 44 data rows · review-lookup.csv · Study
+
 One allocation of tied results · 64 data rows · same-total.csv · Study
 
 Loss weight and position of question 095 · 60 data rows · review-order.csv · Study
@@ -4973,6 +4983,8 @@ Model results for one customer list size · 3 data rows · summary.csv · Study
 Schedule and billing method · 20 data rows · schedules.csv · Study
 
 Mix of expensive and inexpensive fixes · 11 data rows · handoffs.csv · Study
+
+Simulated retry bill by mix of floor plans and photos and total review minutes · 44 data rows · review-minutes.csv · Study
 
 One support issue under one plan · 24 data rows · tickets.csv · Study
 
