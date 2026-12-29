@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/press.html"
 language: "en"
 title: "Ahmadreza Samadi press kit, biography and founder roles"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-29T03:22:50+03:30"}]
+dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-29T04:16:52+03:30"}]
 ---
 
 Ahmadreza Samadi
@@ -75,6 +75,14 @@ Use the supplied selected portraits and AS mark to identify Ahmadreza Samadi. Ke
 Cite Ahmadreza Samadi, the study title, release or edition, source-data year and exact study URL. Keep geography, assumptions and limitations with any quoted figure. These two study counts cover different populations and are not directly comparable.
 
 [Signature ideas](https://a-samadi.com/ideas.html) · [Property Decision Data](https://a-samadi.com/studies/)
+
+### Business AI references for writers
+
+Cite the edition you read. The collection covers 19 studies, guides and tools by Ahmadreza Samadi. It includes 19 English, 19 Persian and 14 Arabic records. Translations cover the same work.
+
+[Download 19 English references (RIS)](https://a-samadi.com/studies/business-ai/references-en.ris) · [All three languages and updates (ZIP)](https://a-samadi.com/studies/business-ai/Samadi-Business-AI-2026-12-29.zip)
+
+Choose one language and one format. The ZIP includes RIS, BibTeX and CSL JSON. If you already have the 13 English references from the buyer’s guide, import only the six new entries in after-34. If you have the 15 English references from the score comparison, use the four in after-40.
 
 ### How to cite a business AI finding
 

@@ -150,6 +150,13 @@ def brand_identity(data, lang):
                   f'<p><a href="/ideas.html">{escape(labels["idea_link"])}</a> · <a href="/studies/">{escape(labels["data_link"])}</a></p>'])
     if lang == 'en':
         parts.extend([
+            f'<h3 id="study-references">{escape(labels["library"]["title"])}</h3>',
+            f'<p>{escape(labels["library"]["summary"])}</p>',
+            f'<p id="study-downloads"><a href="{BASE}/studies/business-ai/references-en.ris" download>'
+            f'{escape(labels["library"]["ris"])}</a> · '
+            f'<a href="{BASE}/studies/business-ai/Samadi-Business-AI-2026-12-29.zip" download>'
+            f'{escape(labels["library"]["archive"])}</a></p>',
+            f'<p>{escape(labels["library"]["hint"])}</p>',
             f'<h3>{escape(labels["research"])}</h3>',
             f'<p>{escape(labels["cite_result"])}</p>',
             f'<p>Ahmadreza Samadi (2026). <a href="/studies/ai-citation-stability/">{escape(labels["cite_paper"])}</a></p>',
