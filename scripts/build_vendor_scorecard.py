@@ -95,6 +95,15 @@ def counts(root, meta):
     return first, fractions
 
 
+def repeat_rows(number):
+    """Show one ordering for each distribution of nine passes over three tasks."""
+    from itertools import combinations_with_replacement
+    records = [tuple(reversed(t)) for t in combinations_with_replacement(range(5), 3) if sum(t) == 9]
+    records.sort(key=lambda t: t.count(4))
+    require(records == [(3, 3, 3), (4, 3, 2), (4, 4, 1)], 'Recheck the repeated tasks')
+    return [tuple(map(number, (*t, t.count(4)))) for t in records]
+
+
 def render(root, meta, lang, first, fractions):
     here = HOST + LOCALES[lang]
     url = here + ROUTE
@@ -156,6 +165,7 @@ def render(root, meta, lang, first, fractions):
                        [('scorecard', 'cta'), ('template', 'jumpCases'), ('try', 'try'),
                         ('results', 'proof'), ('cite', 'cite')])
     counts_by_overlap = check_template(root, meta)
+    repeats = table(d['repeatCaption'], d['repeatHeads'].split('|'), repeat_rows(number))
     coverage = table(d['captionCases'], d['headsCases'].split('~'), [
         (d[key], number(k), number(counts_by_overlap[k]))
         for key, k in [('differentCases', 4), ('sameCases', 5)]])
@@ -221,6 +231,11 @@ def render(root, meta, lang, first, fractions):
 <p><a href="{HOST+ROUTE+pilot.FILE}">{show('csv')}</a> · <a href="{pilot.CHECKER}">{show('checker')}</a></p>
 <p>{show('hint')} <a href="{pilot.GUIDE+pilot.NAMES[lang]}">{show('guide')}</a></p></section>
 {section(root, ROUTE, lang)}
+<section class="narrow" id="repeated-runs"><h2>{e('repeatTitle')}</h2>
+<p>{e('repeatAnswer')}</p>
+{repeats}
+<p>{e('repeatReading')}</p>
+<p>{e('repeatTry')} {link(here+'tools/ai-support-retest/','repeatLink')}</p></section>
 <div class="narrow"><p>{e('bridgeOrder')} {link(here+'studies/ai-multilingual-search-evaluation/#review-order','linkOrder')}</p></div>
 <section class="narrow" id="method"><h2>{e('method')}</h2>
 <p>{e('formula')}</p>

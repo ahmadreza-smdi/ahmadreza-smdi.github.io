@@ -133,7 +133,14 @@
       },
       "finder": "Find the case coverage and final grade columns in the data finder",
       "amount_ask": "What does a pass tell you about the next decision?",
-      "amount_score": "Compare two replies that pass different checks on conflicting amounts."
+      "amount_score": "Compare two replies that pass different checks on conflicting amounts.",
+      "repeatTitle": "Can an AI pass 75% of tests and still fail every task at least once?",
+      "repeatAnswer": "In a separate fictional test, a support assistant tries each of three tasks four times. Nine passes in twelve runs can mean that zero, one or two tasks passed every time.",
+      "repeatCaption": "Passes in four runs of each task",
+      "repeatHeads": "Address|Delivery date|Fee|Tasks passing all four",
+      "repeatReading": "Read a row as one possible report. In the first row, every task fails once. In the last, the fee is wrong three times. If the assistant can charge a customer, ask to see the fee checks even when the overall scores match.",
+      "repeatTry": "Ask for the task ID, run number and result. To try the last row, enter two tasks with four passes, one with a single pass and zero in the other fields.",
+      "repeatLink": "Try the support retest calculator"
     },
     "fa": {
       "title": "مقایسه دو فروشنده هوش مصنوعی با امتیاز برابر",
@@ -256,7 +263,14 @@
       },
       "finder": "ستون‌های پوشش آزمون و نتیجهٔ نهایی را در راهنمای داده‌ها پیدا کنید",
       "amount_ask": "قبولی در آزمون دربارهٔ تصمیم بعدی چه می‌گوید؟",
-      "amount_score": "پاسخی را که هر دو مبلغ پیش‌پرداخت را آورده با پاسخی مقایسه کنید که پیش از صدور فاکتور تأیید می‌خواهد."
+      "amount_score": "پاسخی را که هر دو مبلغ پیش‌پرداخت را آورده با پاسخی مقایسه کنید که پیش از صدور فاکتور تأیید می‌خواهد.",
+      "repeatTitle": "آیا هوش مصنوعی می‌تواند در ۷۵ درصد آزمون‌ها موفق شود و در هر کار دست‌کم یک بار خطا کند؟",
+      "repeatAnswer": "بله. در این مثال فرضی، هر یک از سه کار را چهار بار به دستیار پشتیبانی سپردیم. حتی با نُه موفقیت در دوازده اجرا، ممکن است تعداد کارهایی که هر چهار بار درست انجام شدند صفر، یک یا دو باشد.",
+      "repeatCaption": "تعداد موفقیت‌ها در چهار اجرای هر کار",
+      "repeatHeads": "نشانی|تاریخ تحویل|هزینه|تعداد کارهای موفق در هر چهار اجرا",
+      "repeatReading": "هر ردیف یک گزارش ممکن است. در ردیف اول، دستیار در هر کار یک بار اشتباه می‌کند. در ردیف آخر، سه بار هزینه را اشتباه اعلام می‌کند. اگر دستیار می‌تواند از مشتری پول بگیرد، حتی وقتی امتیازها برابرند، نتیجهٔ بررسی هزینه را بخواهید.",
+      "repeatTry": "شناسهٔ کار، شمارهٔ اجرا و نتیجه را بخواهید. برای امتحان ردیف آخر، دو کار با چهار موفقیت و یک کار با یک موفقیت وارد کنید و در بقیهٔ خانه‌ها صفر بگذارید.",
+      "repeatLink": "ماشین‌حساب آزمون دوبارهٔ دستیار پشتیبانی را امتحان کنید"
     },
     "ar": {
       "title": "مقارنة مورّدي الذكاء الاصطناعي عند التعادل",
@@ -379,8 +393,15 @@
       },
       "finder": "ابحث في دليل البيانات عن أعمدة التغطية والنتائج النهائية",
       "amount_ask": "ماذا يعني اجتياز الاختبار لمن سيتخذ القرار؟",
-      "amount_score": "قارن ردًا يذكر مبلغَي الدفعة المقدّمة بردّ يطلب التأكيد قبل إصدار الفاتورة."
+      "amount_score": "قارن ردًا يذكر مبلغَي الدفعة المقدّمة بردّ يطلب التأكيد قبل إصدار الفاتورة.",
+      "repeatTitle": "هل ينجح الذكاء الاصطناعي في ٧٥٪ من الاختبارات ويخطئ في كل مهمة مرة على الأقل؟",
+      "repeatAnswer": "نعم. في هذا المثال الافتراضي المنفصل، ينفّذ مساعد الدعم كل مهمة من ثلاث مهام أربع مرات. إذا نجح في تسع محاولات من أصل اثنتي عشرة، فقد ينجح في المحاولات الأربع لمهمتين أو لمهمة واحدة أو لا يحقق ذلك في أي مهمة.",
+      "repeatCaption": "عدد مرات النجاح في أربع محاولات لكل مهمة",
+      "repeatHeads": "العنوان|موعد التسليم|الرسوم|مهام نجحت في المحاولات الأربع",
+      "repeatReading": "يمثّل كل صف تقريرًا محتملًا. في الصف الأول يخطئ المساعد مرة في كل مهمة. وفي الصف الأخير يخطئ في الرسوم ثلاث مرات. إذا كان المساعد يستطيع تحصيل المال من العميل، فاطلب نتائج التحقق من الرسوم حتى لو تساوت الدرجات الإجمالية.",
+      "repeatTry": "اطلب معرّف المهمة ورقم المحاولة والنتيجة. لتجربة الصف الأخير، أدخل مهمتين نجحتا أربع مرات ومهمة نجحت مرة واحدة، وضع صفرًا في بقية الخانات.",
+      "repeatLink": "جرّب حاسبة إعادة اختبار مساعد الدعم"
     }
   },
-  "modified": "2026-12-29T14:44:13+03:30"
+  "modified": "2026-12-29T17:55:44+03:30"
 }
