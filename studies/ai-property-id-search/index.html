@@ -23,7 +23,7 @@
       "author": {
         "@id": "https://a-samadi.com/#person"
       },
-      "dateModified": "2026-12-30T00:41:20+03:30",
+      "dateModified": "2026-12-30T03:08:00+03:30",
       "isAccessibleForFree": true,
       "breadcrumb": {
         "@id": "https://a-samadi.com/studies/ai-property-id-search/#breadcrumbs"
@@ -224,7 +224,7 @@
 <div><div class="eyebrow">Business AI tests · Property search</div>
 <h1>Can AI search miss the same property ID?</h1>
 <p class="intro">In a text search of 900 fictional listings, changing 357 to ٣٥٧ in an Arabic request for a roof photo moved the right listing from first to 762nd. Few listings fell that far.</p>
-<div class="actions"><a href="#example">What changed?</a> <a href="#workload">Review workload</a> <a href="#lookup">When to stop</a> <a href="#review">Try the test</a> <a href="#covers">Check the cover photo</a> <a href="#method">Method</a> <a href="#data">Data and code</a></div>
+<div class="actions"><a href="#example">What changed?</a> <a href="#workload">Review workload</a> <a href="#lookup">When to stop</a> <a href="#false-matches">False matches</a> <a href="#review">Try the test</a> <a href="#covers">Check the cover photo</a> <a href="#method">Method</a> <a href="#data">Data and code</a></div>
 <p class="by"><a href="https://a-samadi.com/about.html">Ahmadreza Samadi</a> · AI-assisted analysis and writing</p></div>
 <figure><figcaption class="kicker">Same number, same catalogue</figcaption><table data-markdown-table><caption>Arabic roof search · 900 listings</caption><thead><tr><th scope="col">Digits typed</th><th scope="col">First ID</th><th scope="col">Rank of 357</th></tr></thead><tbody><tr><th scope="row">357</th><td>357</td><td>1</td></tr>
 <tr><th scope="row">٣٥٧</th><td>358</td><td>762</td></tr></tbody></table>
@@ -264,6 +264,18 @@
 <p>Time the difficult cases separately. If files left after three checks take 90 seconds to retrieve, stopping at three now takes 57,540 seconds in total. The direct route still takes 54,000 if it averages one minute per case. These times are assumptions chosen after inspecting the ranks. They exclude system latency and errors in human review.</p>
 <p><a href="https://a-samadi.com/studies/ai-property-id-search/Samadi-Property-Review-1.0.zip">Compare your own times and hourly rate offline (ZIP)</a> · <a href="https://a-samadi.com/studies/ai-property-id-search/review-lookup.csv">All 44 options (CSV)</a> · <a href="https://a-samadi.com/studies/ai-property-id-search/paired_ids.csv">Check the original ranks</a></p>
 <p><a href="https://a-samadi.com/writing/ai-human-review-real-estate.html">When should a person check a property claim?</a></p>
+</section>
+<section class="narrow" id="false-matches"><h2>Can the same review workload hide a false property match?</h2>
+<p>Yes. In Ahmadreza Samadi’s English test of 900 fictional property files, two arrangements both sent 890 files to review. One accepted ten correct matches. The other accepted nine correct matches and one wrong one.</p>
+<p>One text model searched four photo labels per file. I required all four searches to pick the same listing first, then held every file claiming a listing already claimed by another agreed file in its batch. I used nine batches of 100 files, ordered by ID from 100 to 999.</p>
+<table data-markdown-table><caption>English text · 900 files · one swap at a time</caption><thead><tr><th scope="col">Files exchanged</th><th scope="col">For review</th><th scope="col">Accepted</th><th scope="col">Wrong among accepted</th></tr></thead><tbody><tr><th scope="row">None</th><td>891</td><td>9</td><td>0</td></tr><tr><th scope="row">100 and 507</th><td>890</td><td>10</td><td>0</td></tr><tr><th scope="row">100 and 508</th><td>890</td><td>10</td><td>1</td></tr></tbody></table>
+<p>All four searches picked listing 507 for each of files 507, 508 and 509. File 100 had no agreement. Swap 100 with 507 and the correct file now stands alone in its new batch. Start over and swap 100 with 508 instead. This time the wrong file stands alone and passes.</p>
+<p>The rankings never changed. I checked all 360,000 ways to exchange two files across batches in this example. The comparison followed an earlier test and measures no live error rate. The model saw text alone.</p>
+<p>Ask for the IDs behind each automatic match. If each listing can belong to just one file, check for conflicts across the whole delivery. That check can still miss a unique wrong match. Use a trusted ID directly when you have one.</p>
+<table data-markdown-table><caption>All 360,000 swaps by outcome</caption><thead><tr><th scope="col">For review</th><th scope="col">Accepted</th><th scope="col">Wrong among accepted</th><th scope="col">Swaps</th></tr></thead><tbody><tr><td>890</td><td>10</td><td>0</td><td>800</td></tr><tr><td>890</td><td>10</td><td>1</td><td>1600</td></tr><tr><td>891</td><td>9</td><td>0</td><td>357600</td></tr></tbody></table>
+<p>Each row counts the swaps that produced that result. The ZIP includes swaps.csv with one example for each row.</p>
+<p><a href="https://a-samadi.com/studies/ai-property-id-search/Samadi-Property-Batches-1.0.zip">Try two different swaps offline (ZIP)</a> · <a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/listing-agreement-v1.0.0/property/agreement/README.md">Earlier four-label experiment and code</a></p>
+<p>Extract the ZIP and open English.html. The two swaps each start from the original order.</p>
 </section>
 <section class="narrow" id="review"><h2>Can your reviewer find the right record?</h2>
 <p>Ask to see the list before the final ID check. Keep the catalogue and the words fixed. Change only how the query number is written. Record the target’s rank both times, including a missing result.</p>

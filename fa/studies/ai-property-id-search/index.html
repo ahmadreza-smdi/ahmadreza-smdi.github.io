@@ -25,7 +25,7 @@
       "author": {
         "@id": "https://a-samadi.com/#person"
       },
-      "dateModified": "2026-12-30T00:41:20+03:30",
+      "dateModified": "2026-12-30T03:08:00+03:30",
       "isAccessibleForFree": true,
       "breadcrumb": {
         "@id": "https://a-samadi.com/fa/studies/ai-property-id-search/#breadcrumbs"
@@ -219,7 +219,7 @@
 <div><div class="eyebrow">آزمون هوش مصنوعی در کسب‌وکار · جست‌وجوی ملک</div>
 <h1>چرا تغییر ارقام رتبهٔ ملک را عوض می‌کند؟</h1>
 <p class="intro">در یک آزمایش جست‌وجوی متنی میان ۹۰۰ آگهی فرضی، در درخواست فارسی برای عکس پشت‌بام فقط شکل ارقام را از 357 به ۳۵۷ تغییر دادم. آگهی درست از رتبهٔ اول به ۵۰۶ رسید. کمتر آگهی‌ای این‌قدر افت کرد.</p>
-<div class="actions"><a href="#example">چه چیزی تغییر کرد؟</a> <a href="#workload">تعداد بررسی‌ها</a> <a href="#lookup">تا کجا جست‌وجو کنیم؟</a> <a href="#review">آزمون را تکرار کنید</a> <a href="#covers">بررسی عکس اول</a> <a href="#method">روش</a> <a href="#data">داده و کد</a></div>
+<div class="actions"><a href="#example">چه چیزی تغییر کرد؟</a> <a href="#workload">تعداد بررسی‌ها</a> <a href="#lookup">تا کجا جست‌وجو کنیم؟</a> <a href="#false-matches">تطبیق اشتباه</a> <a href="#review">آزمون را تکرار کنید</a> <a href="#covers">بررسی عکس اول</a> <a href="#method">روش</a> <a href="#data">داده و کد</a></div>
 <p class="by"><a href="https://a-samadi.com/fa/about.html">احمدرضا صمدی</a> · تحلیل و نگارش با کمک هوش مصنوعی</p></div>
 <figure><figcaption class="kicker">همان شماره و همان فهرست</figcaption><table data-markdown-table><caption>جست‌وجوی فارسی عکس پشت‌بام در ۹۰۰ آگهی</caption><thead><tr><th scope="col">ارقام ورودی</th><th scope="col">شمارهٔ اول</th><th scope="col">رتبهٔ ۳۵۷</th></tr></thead><tbody><tr><th scope="row">357</th><td>۳۵۷</td><td>۱</td></tr>
 <tr><th scope="row">۳۵۷</th><td>۴۵۱</td><td>۵۰۶</td></tr></tbody></table>
@@ -259,6 +259,18 @@
 <p>زمان پرونده‌های دشوار را جدا بگیرید. اگر یافتن هر پروندهٔ باقی‌مانده پس از شش نتیجه ۱۰۰ ثانیه طول بکشد، کل زمان به ۵۵٬۳۳۰ ثانیه می‌رسد. اگر میانگین مراجعهٔ مستقیم یک دقیقه بماند، این بار مراجعهٔ مستقیم سریع‌تر است. این زمان‌ها پس از دیدن رتبه‌ها فرض شده‌اند. تأخیر سامانه و خطای بازبین در محاسبه نیامده‌اند.</p>
 <p><a href="https://a-samadi.com/studies/ai-property-id-search/Samadi-Property-Review-1.0.zip">مقایسهٔ آفلاین با زمان و دستمزد ساعتی خودتان (ZIP)</a> · <a href="https://a-samadi.com/studies/ai-property-id-search/review-lookup.csv">هر ۴۴ حالت (CSV)</a> · <a href="https://a-samadi.com/studies/ai-property-id-search/paired_ids.csv">بررسی رتبه‌های اولیه</a></p>
 <p><a href="https://a-samadi.com/fa/writing/avm-vs-appraisal.html">برآورد خودکار قیمت ملک چه تفاوتی با ارزیابی کارشناس دارد؟</a></p>
+</section>
+<section class="narrow" id="false-matches"><h2>آیا با تعداد بازبینی یکسان، خطاهای تطبیق ملک هم یکسان‌اند؟</h2>
+<p>در آزمایش فارسی احمدرضا صمدی روی ۹۰۰ پروندهٔ فرضی ملک، دو چیدمان هر کدام ۸۶۲ پرونده را برای بازبینی کنار گذاشتند. از ۳۸ تطبیق پذیرفته‌شده، در یکی چهار مورد و در دیگری پنج مورد اشتباه بود.</p>
+<p>یک مدل متنی برای هر پرونده چهار جست‌وجو با عنوان عکس‌ها انجام داد. شرط اول این بود که هر چهار جست‌وجو یک آگهی را به‌تنهایی در رتبهٔ اول بگذارند. اگر در یک دسته چند پرونده با این شرط به یک آگهی می‌رسیدند، همه برای بازبینی می‌ماندند. شماره‌های ۱۰۰ تا ۹۹۹ را به ترتیب در ۹ دستهٔ ۱۰۰تایی قرار دادم.</p>
+<table data-markdown-table><caption>متن فارسی · ۹۰۰ پرونده · هر بار یک جابه‌جایی</caption><thead><tr><th scope="col">شمارهٔ دو پرونده</th><th scope="col">بازبینی</th><th scope="col">پذیرفته</th><th scope="col">اشتباه میان پذیرفته‌ها</th></tr></thead><tbody><tr><th scope="row">بدون تغییر</th><td>۸۶۵</td><td>۳۵</td><td>۳</td></tr><tr><th scope="row">۱۱۴ و ۵۹۷</th><td>۸۶۲</td><td>۳۸</td><td>۴</td></tr><tr><th scope="row">۱۰۱ و ۵۹۷</th><td>۸۶۲</td><td>۳۸</td><td>۵</td></tr></tbody></table>
+<p>برای ۲۳ پرونده، هر چهار جست‌وجو آگهی ۱۱۴ را پیشنهاد دادند. وقتی جای پرونده‌های ۱۱۴ و ۵۹۷ عوض شد، پروندهٔ ۱۱۴ در دستهٔ تازه تنها مدعی آن آگهی بود و درست پذیرفته شد. از چیدمان اولیه شروع کنید و این بار جای ۱۰۱ و ۵۹۷ را عوض کنید. اکنون پروندهٔ ۱۰۱ به اشتباه به آگهی ۱۱۴ وصل می‌شود.</p>
+<p>رتبه‌ها ثابت ماندند. در بررسی تکمیلی، هر ۳۶۰ هزار جابه‌جایی ممکنِ دو پرونده بین دسته‌ها را آزمودم. مدل فقط متن را دید. این مثال نرخ خطای یک سامانهٔ واقعی را نشان نمی‌دهد.</p>
+<p>شناسهٔ تطبیق‌های پذیرفته‌شده را از فروشنده بخواهید. اگر هر آگهی فقط به یک پرونده تعلق دارد، موارد تکراری را در کل مجموعه بررسی کنید. یک تطبیق اشتباه و بدون تکرار باز هم ممکن است پذیرفته شود. اگر شناسهٔ معتبر دارید، آن را مستقیم بررسی کنید.</p>
+<table data-markdown-table><caption>نتیجهٔ همهٔ ۳۶۰ هزار جابه‌جایی</caption><thead><tr><th scope="col">بازبینی</th><th scope="col">پذیرفته</th><th scope="col">اشتباه میان پذیرفته‌ها</th><th scope="col">تعداد جابه‌جایی‌ها</th></tr></thead><tbody><tr><td>۸۶۲</td><td>۳۸</td><td>۴</td><td>۲</td></tr><tr><td>۸۶۲</td><td>۳۸</td><td>۵</td><td>۴۴</td></tr><tr><td>۸۶۳</td><td>۳۷</td><td>۴</td><td>۱۵۵۲</td></tr><tr><td>۸۶۴</td><td>۳۶</td><td>۳</td><td>۷۹۸</td></tr><tr><td>۸۶۴</td><td>۳۶</td><td>۴</td><td>۱۷۵۵۶</td></tr><tr><td>۸۶۵</td><td>۳۵</td><td>۳</td><td>۳۳۹۸۵۲</td></tr><tr><td>۸۶۷</td><td>۳۳</td><td>۲</td><td>۱۹۶</td></tr></tbody></table>
+<p>ستون آخر نشان می‌دهد چند جابه‌جایی به نتیجهٔ آن ردیف رسیدند. در فایل swaps.csv داخل بسته، برای هر ردیف یک نمونه آمده است.</p>
+<p><a href="https://a-samadi.com/studies/ai-property-id-search/Samadi-Property-Batches-1.0.zip">آزمون آفلاین دو جابه‌جایی (ZIP)</a> · <a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/listing-agreement-v1.0.0/property/agreement/README.fa.md">آزمایش قبلی چهار عنوان و کد آن</a></p>
+<p>فایل فشرده را استخراج کنید و فارسی.html را باز کنید. هر جابه‌جایی از چیدمان اولیه شروع می‌شود.</p>
 </section>
 <section class="narrow" id="review"><h2>بازبین به آگهی درست دسترسی دارد؟</h2>
 <p>پیش از بررسی نهایی شماره، فهرست پیشنهادی را بخواهید. آگهی‌ها و واژه‌ها را ثابت نگه دارید و فقط شکل ارقام جست‌وجو را تغییر دهید. رتبه را در هر دو حالت ثبت کنید. اگر آگهی پیدا نشد، همان را بنویسید.</p>

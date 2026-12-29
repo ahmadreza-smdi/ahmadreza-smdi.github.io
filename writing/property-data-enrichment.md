@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/writing/property-data-enrichment.html"
 language: "en"
 title: "How does property data enrichment connect the right records?"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/writing/property-data-enrichment.html#article", "datePublished": "2026-10-10T20:30:06+03:30", "dateModified": "2026-12-29T07:57:13+03:30"}, {"entity": "https://a-samadi.com/writing/property-data-enrichment.html", "dateModified": "2026-12-29T07:57:13+03:30"}]
+dates: [{"entity": "https://a-samadi.com/writing/property-data-enrichment.html#article", "datePublished": "2026-10-10T20:30:06+03:30", "dateModified": "2026-12-30T03:08:00+03:30"}, {"entity": "https://a-samadi.com/writing/property-data-enrichment.html", "dateModified": "2026-12-30T03:08:00+03:30"}]
 ---
 
 Practical guide · Property data
@@ -20,7 +20,7 @@ A genuine photo can still be on the wrong listing. In this fictional AI test, bo
 
 - A joined record still needs evidence and human review.
 
-By [Ahmadreza Samadi](https://a-samadi.com/about.html) · 10 October 2026 · Updated 29 December 2026
+By [Ahmadreza Samadi](https://a-samadi.com/about.html) · 10 October 2026 · Updated 30 December 2026
 
 [How can sorting replies hide four mistakes when matching photos to listings?](https://a-samadi.com/writing/property-data-enrichment.html#photo-retest)
 
@@ -121,6 +121,10 @@ Before scoring, match each reply to its question ID. In the same fictional examp
 Which photo did the listing show first? In a separate fictional delivery, both listings need the same lobby photo as their cover. Swap the kitchen and balcony and both covers still look right. [Check all 12 photo arrangements and test your own list](https://a-samadi.com/studies/ai-property-id-search/#covers).
 
 What happens before the photo reaches a reviewer? In my Arabic text test, the right listing fell from first to 762nd when I changed 357 to ٣٥٧. [Try the same number in three formats](https://a-samadi.com/studies/ai-property-id-search/)
+
+### How can a false match survive a property data check?
+
+Suppose each property file belongs to a different listing. What if three files all point to listing 507? Check them together and you can hold all three. Check one file in a different batch and the single match can slip through. In my fictional text search, moving the wrong file left the same number of records for review as moving the right one. [Compare the two batches of property records and see which file was accepted](https://a-samadi.com/studies/ai-property-id-search/#false-matches).
 
 ### How does this connect to my work?
 

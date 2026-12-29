@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/ai-property-id-search/"
 language: "ar"
 title: "هل يختفي الإعلان بتغيير شكل الأرقام؟ | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/ai-property-id-search/#page", "dateModified": "2026-12-30T00:41:20+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/ai-property-id-search/#page", "dateModified": "2026-12-30T03:08:00+03:30"}]
 ---
 
 اختبارات الذكاء الاصطناعي في الأعمال · البحث العقاري
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-property-id-search/#page"
 
 في اختبار بحث نصي شمل ٩٠٠ إعلان افتراضي، غيّرتُ 357 إلى ٣٥٧ في طلب بالعربية للعثور على صورة السطح. تراجع الإعلان الصحيح من المرتبة الأولى إلى ٧٦٢. قلّما تراجع إعلان إلى هذا الحد.
 
-[ماذا تغيّر؟](https://a-samadi.com/ar/studies/ai-property-id-search/#example) [عدد الفحوص](https://a-samadi.com/ar/studies/ai-property-id-search/#workload) [متى نتوقف؟](https://a-samadi.com/ar/studies/ai-property-id-search/#lookup) [جرّب الاختبار](https://a-samadi.com/ar/studies/ai-property-id-search/#review) [افحص صورة الغلاف](https://a-samadi.com/ar/studies/ai-property-id-search/#covers) [الطريقة](https://a-samadi.com/ar/studies/ai-property-id-search/#method) [البيانات والكود](https://a-samadi.com/ar/studies/ai-property-id-search/#data)
+[ماذا تغيّر؟](https://a-samadi.com/ar/studies/ai-property-id-search/#example) [عدد الفحوص](https://a-samadi.com/ar/studies/ai-property-id-search/#workload) [متى نتوقف؟](https://a-samadi.com/ar/studies/ai-property-id-search/#lookup) [المطابقات الخاطئة](https://a-samadi.com/ar/studies/ai-property-id-search/#false-matches) [جرّب الاختبار](https://a-samadi.com/ar/studies/ai-property-id-search/#review) [افحص صورة الغلاف](https://a-samadi.com/ar/studies/ai-property-id-search/#covers) [الطريقة](https://a-samadi.com/ar/studies/ai-property-id-search/#method) [البيانات والكود](https://a-samadi.com/ar/studies/ai-property-id-search/#data)
 
 [أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · تحليل وكتابة بمساعدة الذكاء الاصطناعي
 
@@ -106,6 +106,46 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-property-id-search/#page"
 [جرّب وقتك وأجر الساعة دون اتصال (ZIP)](https://a-samadi.com/studies/ai-property-id-search/Samadi-Property-Review-1.0.zip) · [الخيارات الـ٤٤ (CSV)](https://a-samadi.com/studies/ai-property-id-search/review-lookup.csv) · [تحقق من ترتيب النتائج الأصلي](https://a-samadi.com/studies/ai-property-id-search/paired_ids.csv)
 
 [متى يتحقق المختص من معلومات العقار؟](https://a-samadi.com/ar/writing/ai-human-review-real-estate.html)
+
+## هل يكشف عدد ملفات المراجعة أخطاء مطابقة العقارات؟
+
+في تجربة أحمدرضا صمدي بالعربية على ٩٠٠ ملف عقاري افتراضي، أحال ترتيبان مختلفان ٨١٩ ملفًا لكل منهما إلى المراجعة. من أصل ٨١ مطابقة مقبولة، أخطأ الترتيب الأول في مطابقة واحدة والثاني في ثلاث.
+
+بحث نموذج نصي واحد بأربعة عناوين لصور كل ملف. اشترطت أن يتصدّر إعلان واحد بمفرده نتائج البحث الأربع. إذا استوفت عدة ملفات هذا الشرط وأشارت إلى الإعلان نفسه ضمن الدفعة، أحلتها كلها إلى المراجعة. رتّبت الملفات من ١٠٠ إلى ٩٩٩ في تسع دفعات من ١٠٠ ملف.
+
+نص عربي · ٩٠٠ ملف · تبديل واحد في كل مرة
+
+| الملفان | للمراجعة | مقبول | خاطئ ضمن المقبول |
+| --- | --- | --- | --- |
+| دون تغيير | ٨٢٢ | ٧٨ | ٠ |
+| ١٣٠ و٦٠٢ | ٨١٩ | ٨١ | ١ |
+| ١٣٥ و٥٦٤ | ٨١٩ | ٨١ | ٣ |
+
+أشارت عمليات البحث الأربع إلى الإعلان ١٣٠ لكل من الملفات ١٣٠ و١٣٥ و١٤٦. عند تبديل موقعي ١٣٠ و٦٠٢، انفرد الملف ١٣٠ بالإعلان الصحيح في دفعته الجديدة. عُد إلى الترتيب الأول وبدّل موقعي ١٣٥ و٥٦٤. هذه المرة ينفرد الملف ١٣٥ بالإعلان ١٣٠ وتُقبل المطابقة الخاطئة. يتغيّر أيضًا مصير ملفات أخرى في المثالين.
+
+بقي ترتيب نتائج البحث ثابتًا. اختبرت في هذه المتابعة كل التبديلات الممكنة بين ملفين من دفعتين مختلفتين، وعددها ٣٦٠ ألفًا. قرأ النموذج النص فقط. لا تقيس التجربة معدل الخطأ في نظام فعلي.
+
+اطلب من المورّد معرّفات المطابقات المقبولة آليًا. إذا كان لكل إعلان ملف واحد فقط، فتحقّق من التكرار عبر جميع الدفعات. وقد تمرّ مطابقة خاطئة لا تتكرر. استخدم المعرّف الموثوق مباشرة إن توفر.
+
+نتائج التبديلات كلها وعددها ٣٦٠ ألفًا
+
+| للمراجعة | مقبول | خاطئ ضمن المقبول | عدد التبديلات |
+| --- | --- | --- | --- |
+| ٨١٩ | ٨١ | ١ | ٨ |
+| ٨١٩ | ٨١ | ٢ | ٢٤ |
+| ٨١٩ | ٨١ | ٣ | ٨ |
+| ٨٢٠ | ٨٠ | ٠ | ١ |
+| ٨٢٠ | ٨٠ | ١ | ٢٧٨٢ |
+| ٨٢٠ | ٨٠ | ٢ | ١٢٠٤ |
+| ٨٢١ | ٧٩ | ٠ | ١٧٧١ |
+| ٨٢١ | ٧٩ | ١ | ٥٥١٥ |
+| ٨٢٢ | ٧٨ | ٠ | ٣٤٨٦٨٧ |
+
+يُظهر العمود الأخير عدد التبديلات التي أعطت نتيجة كل صف. يتضمن ملف swaps.csv في الحزمة مثالًا لكل صف.
+
+[جرّب تبديلين دون اتصال (ZIP)](https://a-samadi.com/studies/ai-property-id-search/Samadi-Property-Batches-1.0.zip) · [تجربة العناوين الأربعة السابقة وشفرتها](https://github.com/ahmadreza-smdi/ai-decision-check/blob/listing-agreement-v1.0.0/property/agreement/README.ar.md)
+
+فكّ الضغط وافتح ملف العربية.html. يبدأ كل تبديل من الترتيب الأصلي.
 
 ## هل يصل السجل الصحيح إلى المراجع؟
 
