@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-multilingual-search-evaluation/"
 language: "en"
 title: "Multilingual search evaluation | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-multilingual-search-evaluation/#page", "datePublished": "2026-12-28T23:23:05+03:30", "dateModified": "2026-12-29T08:27:15+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-multilingual-search-evaluation/#page", "datePublished": "2026-12-28T23:23:05+03:30", "dateModified": "2026-12-29T15:25:15+03:30"}]
 ---
 
 Multilingual search evaluation · Fictional help centre
@@ -68,6 +68,8 @@ All 64 combinations improve the total. In 32, a previous success disappears. Cou
 ### Which result needs a human decision first?
 
 Ask whether the cash article is useful for the cracked cup. It is the only open decision that can reveal a loss. If your rule requires an improvement without losing a single answer, this one check settles it here. Check the other five to report exact totals.
+
+One useful result can leave a file incomplete. [Compare three results with five on a separate set of business questions.](https://a-samadi.com/tools/rag-hit-rate/#compare)
 
 ## Which search result should you check first?
 

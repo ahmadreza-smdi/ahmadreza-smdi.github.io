@@ -2892,6 +2892,13 @@
       "markdown": "https://a-samadi.com/ar/tools/compare-ai-offers/index.md"
     },
     {
+      "url": "https://a-samadi.com/ar/tools/rag-hit-rate/",
+      "language": "ar",
+      "title": "ماذا يغفل معدل نجاح البحث في أنظمة RAG؟ | أحمدرضا صمدي",
+      "description": "قارن أحمدرضا صمدي أول ثلاث نتائج بأول خمس نتائج في اختبار RAG. ظهر مصدر للأسئلة الـ٥٨ نفسها في الحالتين، لكن تسعة ملفات إضافية اكتملت.",
+      "markdown": "https://a-samadi.com/ar/tools/rag-hit-rate/index.md"
+    },
+    {
       "url": "https://a-samadi.com/ar/topics/ai-real-estate.html",
       "language": "ar",
       "title": "قرارات الاستثمار العقاري بالذكاء الاصطناعي | أحمدرضا صمدي",
@@ -3774,6 +3781,13 @@
       "markdown": "https://a-samadi.com/fa/tools/business-ai-data/index.md"
     },
     {
+      "url": "https://a-samadi.com/fa/tools/rag-hit-rate/",
+      "language": "fa",
+      "title": "نرخ موفقیت در RAG چه چیزی را نشان نمی‌دهد؟ | احمدرضا صمدی",
+      "description": "احمدرضا صمدی سه و پنج نتیجهٔ اول جست‌وجو در RAG را مقایسه کرد. در هر دو حالت ۵۸ پرسش سند مرتبط داشتند، اما با پنج نتیجه، ۹ پروندهٔ دیگر کامل شد.",
+      "markdown": "https://a-samadi.com/fa/tools/rag-hit-rate/index.md"
+    },
+    {
       "url": "https://a-samadi.com/fa/topics/ai-real-estate.html",
       "language": "fa",
       "title": "هوش مصنوعی در املاک و بررسی قیمت ملک | احمدرضا صمدی",
@@ -4647,6 +4661,13 @@
       "title": "Dubai rental yield calculator for gross and net income",
       "description": "Enter purchase price, rent, vacancy, service charges and other costs for a Dubai property. Compare gross yield with net operating yield for the same year.",
       "markdown": "https://a-samadi.com/tools/dubai-rental-yield.md"
+    },
+    {
+      "url": "https://a-samadi.com/tools/rag-hit-rate/",
+      "language": "en",
+      "title": "What does RAG hit rate miss? | Ahmadreza Samadi",
+      "description": "Compare the top three and top five results in Ahmadreza Samadi’s RAG retrieval test. The same 58 questions had a hit, but nine more files became complete.",
+      "markdown": "https://a-samadi.com/tools/rag-hit-rate/index.md"
     },
     {
       "url": "https://a-samadi.com/tools/rental-cash-flow.html",

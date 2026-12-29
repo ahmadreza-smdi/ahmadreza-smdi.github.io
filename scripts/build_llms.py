@@ -72,6 +72,7 @@ BUSINESS_PATHS = (
     'tools/ai-use-by-firm-size/',
     'tools/ai-inventory-check/',
     'tools/ai-document-sample/',
+    'tools/rag-hit-rate/',
     'tools/review-ai-answers/',
     'writing/compare-two-documents/',
     'writing/connected-ai-apps.html',
@@ -84,6 +85,11 @@ BUSINESS_PATHS = (
 # Keep findings, scope and caveats together. Check every sentence against visible
 # source copy. A missing qualification needs review, never silent removal.
 SOURCE_NOTES = {
+    'tools/rag-hit-rate/': (
+        'In Ahmadreza Samadi’s test of 60 fictional English questions, search found at least one source for the same 58 questions at both cutoffs. Showing five results instead of three raised the number of complete files from 35 to 44.',
+        'The two extra slots per question showed 120 more records. Only 11 belonged to the requested files. The other 109 came from different cases. For 51 questions, neither extra result supplied a missing source.',
+        'We chose these cutoffs after inspecting one SQLite BM25 ranking of 144 fictional business records. The test covers retrieval only. It cannot tell us whether an answer was accurate, whether each record was necessary or how often a supplier would make a mistake.',
+    ),
     'tools/ai-inventory-check/': (
         'Two customers ask for 10 and 5 units. There are 18 on hand and 6 already reserved. Either order fits the 12 free units. Accepting both leaves the seller 3 units short.',
         'In Ahmadreza Samadi’s fictional inventory test, two rules each matched 209 of 279 order pairs. One promised too much stock in 70 pairs. The other gave the second order priority in those same 70.',
@@ -264,6 +270,7 @@ SOURCE_NOTES = {
     ),
 }
 STUDY_FILES = {
+    'tools/rag-hit-rate/': ('Samadi-Retrieval-Depth-1.0.zip', 'depth.csv'),
     'tools/ai-inventory-check/': ('Samadi-Two-Orders-1.0.zip', 'ledger.csv'),
     'tools/ai-use-by-firm-size/': ('Samadi-AI-by-Size-1.0.zip', 'ai-by-size.csv'),
     'tools/ai-document-sample/': ('Samadi-Document-Sample-1.0.zip', 'comparison.csv'),

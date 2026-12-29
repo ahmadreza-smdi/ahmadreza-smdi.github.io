@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/tools/ai-pilot-checklist/"
 language: "en"
 title: "AI pilot checklist for buyers | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/tools/ai-pilot-checklist/#tool", "dateModified": "2026-12-29T13:59:59+03:30"}]
+dates: [{"entity": "https://a-samadi.com/tools/ai-pilot-checklist/#tool", "dateModified": "2026-12-29T15:25:15+03:30"}]
 ---
 
 # AI pilot checklist for buyers
@@ -61,6 +61,8 @@ Ask which cases the supplier left out. Three models gave 108 replies about confl
 Repeat the same questions before and after the change. Compare the results people can actually see.
 
 In one fictional help centre test, 4 questions gained an answer in the first three results and 1 lost one. A customer looking for help with a broken cup would have to scroll further. [Find the missing cup answer](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#question)
+
+[Ask for the ranked record IDs. Which missing sources would two more results recover?](https://a-samadi.com/tools/rag-hit-rate/#calculator)
 
 ## Did the fix last?
 

@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/tools/ai-pilot-checklist/"
 language: "ar"
 title: "قائمة تحقق لتجربة الذكاء الاصطناعي قبل الشراء | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/tools/ai-pilot-checklist/#tool", "dateModified": "2026-12-29T13:59:59+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/tools/ai-pilot-checklist/#tool", "dateModified": "2026-12-29T15:25:15+03:30"}]
 ---
 
 # قائمة تحقق لتجربة الذكاء الاصطناعي قبل الشراء
@@ -61,6 +61,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/ai-pilot-checklist/#tool", "da
 كرّر الأسئلة نفسها قبل التغيير وبعده. قارن النتائج التي يراها المستخدم بالفعل.
 
 في تجربة مركز مساعدة افتراضي، ظهرت إجابات ٤ أسئلة ضمن النتائج الثلاث الأولى بعد التغيير، واختفت إجابة سؤال واحد منها. على صاحب الكوب المكسور البحث أسفل القائمة. [اعثر على إجابة سؤال الكوب](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#question)
+
+[اطلب معرّفات المستندات مرتبة. ما المصادر التي ستظهر عند إضافة نتيجتين؟](https://a-samadi.com/ar/tools/rag-hit-rate/#calculator)
 
 ## هل دام الإصلاح؟
 
