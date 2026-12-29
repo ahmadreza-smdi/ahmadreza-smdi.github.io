@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/writing/small-ai-models-task-routing-explained.
 language: "en"
 title: "Choosing a smaller AI model | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/writing/small-ai-models-task-routing-explained.html#article", "datePublished": "2026-10-13T13:31:09+03:30", "dateModified": "2026-12-29T06:09:04+03:30"}, {"entity": "https://a-samadi.com/writing/small-ai-models-task-routing-explained.html", "dateModified": "2026-12-29T06:09:04+03:30"}]
+dates: [{"entity": "https://a-samadi.com/writing/small-ai-models-task-routing-explained.html#article", "datePublished": "2026-10-13T13:31:09+03:30", "dateModified": "2026-12-30T02:32:43+03:30"}, {"entity": "https://a-samadi.com/writing/small-ai-models-task-routing-explained.html", "dateModified": "2026-12-30T02:32:43+03:30"}]
 ---
 
 Technology and proptech, explained
@@ -12,7 +12,7 @@ Technology and proptech, explained
 
 A smaller AI model can be useful when it meets a clearly defined task's needs. Start with the required answer, test difficult cases and keep a route for exceptions. A lower call price is useful only within a workflow that produces acceptable results.
 
-By [Ahmadreza Samadi](https://a-samadi.com/about.html) · 13 October 2026 · Updated 29 December 2026
+By [Ahmadreza Samadi](https://a-samadi.com/about.html) · 13 October 2026 · Updated 30 December 2026
 
 Original pastel lavender carousel. Simplified explanatory diagrams.
 
@@ -63,6 +63,8 @@ Assume 100 requests each get an initial call at an invented USD 0.02 fee: 100 x 
 The arithmetic omits routing overhead, retries, tool charges and the time a person spends checking outputs. It also does not show how many outputs pass review. Compare full cost per accepted result only after each candidate meets the relevant quality bar. A cheaper attempt that requires more correction can change the result. The cost example illustrates a question to measure, not a forecast of a company's savings.
 
 Source: [Claude Platform: Define success criteria and build evaluations](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests) · [Claude Platform: Pricing](https://platform.claude.com/docs/en/about-claude/pricing)
+
+Which requests still need a specialist? Even if two routes pass the same number of requests, one may leave the hardest ones unfinished. Match the request IDs and [compare the cost of finishing the same work](https://a-samadi.com/tools/#finish).
 
 ## What should you check before choosing?
 

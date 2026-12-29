@@ -111,6 +111,11 @@ SOURCE_NOTES = {
     'tools/': (
         'Which AI agent costs less per completed task? Start with the bill, the minutes spent checking answers and the count of distinct results you accepted.',
         'Add the cost of all attempts and human review. Divide by the number of distinct accepted results. Use the same task and acceptance rule for both offers. If none pass, the unit cost is undefined.',
+        'In this fictional pilot, A costs $22.80 for 76 accepted requests. B costs $18 for 75. If every unfinished job costs the same to complete, A needs to save more than $4.80 on that extra job to win.',
+        'Suppose each remaining job costs $5 to $6. If both agents passed the same 75 requests and A passed one more, A saves $0.20 to $1.20 across the batch.',
+        'With only 74 shared successes, A alone passed two jobs and B alone passed one. Set aside the 23 jobs both missed. If the two remaining jobs for B cost $5 each and the one A must finish costs $6, B saves $0.80. Reverse the prices and A saves $2.20.',
+        'Without matched IDs, the same totals allow anything from a $25.20 saving with A to a $23.80 saving with B. These are limits for the whole batch. They assume the same job has the same completion cost for both teams and no fixed fees.',
+        'Ask for the IDs accepted by just one agent. Price those jobs first. The cost of the jobs both agents missed cancels out.',
     ),
     'tools/ai-tool-error-rate/': (
         'In 1,824 simulated retail runs, 280 of 2,757 order change calls returned an error (10.2%). Of the 1,607 runs that requested a change, 236 had at least one such reply (14.7%).',
@@ -547,6 +552,7 @@ def recent_companions(pages, limit=12):
 
 # Reviewed local resources shown only in the full catalogue. The shorter map keeps its existing scope.
 FULL_RESOURCES = {
+    'tools/': ('Samadi-Completion-Range-1.0.zip',),
     'studies/business-ai/': (
         'feed.xml',
     ),

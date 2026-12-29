@@ -27,7 +27,7 @@
       "name": "AI evaluation tools for business",
       "description": "Choose a business AI calculator by the records you have. Compare cost per accepted task, plan human review or check agent errors with Ahmadreza Samadi.",
       "datePublished": "2026-12-29T22:11:46+03:30",
-      "dateModified": "2026-12-29T23:32:21+03:30",
+      "dateModified": "2026-12-30T02:32:43+03:30",
       "breadcrumb": {
         "@id": "https://a-samadi.com/tools/#breadcrumbs"
       },
@@ -222,7 +222,7 @@
 <p>A · 120 attempts at 4 cents each, 36 minutes of review and 76 accepted results. Total cost in cents is 2280.</p>
 <p>B · 100 attempts at 6 cents each, 24 minutes of review and 75 accepted results. Total cost in cents is 1800.</p>
 <p>A costs 30 cents per accepted result. B costs 24 cents and delivers one fewer accepted result. Would you make that trade?</p>
-</section></div>
+<p><a href="#finish">Compare the cost to finish all 100 requests</a></p></section></div>
 <div class="explain">
 <section id="cost"><h2>Cost and review time</h2>
 <p><strong><a href="https://a-samadi.com/tools/ai-agent-cost-calculator/">AI agent cost calculator</a></strong> · You have a bill and a list of accepted tasks. Include retries and review time to find the cost of one usable result.</p>
@@ -230,7 +230,15 @@
 <p><strong><a href="https://a-samadi.com/tools/ai-duplicate-charges/">Check for duplicate charges</a></strong> · A summary and its line items both appear on the bill. Find which repeated entries could change the cheaper offer.</p>
 <p><strong><a href="https://a-samadi.com/tools/ai-review-capacity/">Human review capacity</a></strong> · You know when each batch is due. See which deadlines you would miss even if the total hours look sufficient.</p>
 <p class="note">Add the cost of all attempts and human review. Divide by the number of distinct accepted results. Use the same task and acceptance rule for both offers. If none pass, the unit cost is undefined.</p></section>
-<section id="agents"><h2>Agent errors and repeat tests</h2>
+<section id="finish"><h2>Which AI agent costs less after people finish the remaining tasks?</h2>
+<p>In this fictional pilot, A costs $22.80 for 76 accepted requests. B costs $18 for 75. If every unfinished job costs the same to complete, A needs to save more than $4.80 on that extra job to win.</p>
+<p>Suppose each remaining job costs $5 to $6. If both agents passed the same 75 requests and A passed one more, A saves $0.20 to $1.20 across the batch.</p>
+<p>With only 74 shared successes, A alone passed two jobs and B alone passed one. Set aside the 23 jobs both missed. If the two remaining jobs for B cost $5 each and the one A must finish costs $6, B saves $0.80. Reverse the prices and A saves $2.20.</p>
+<p>Without matched IDs, the same totals allow anything from a $25.20 saving with A to a $23.80 saving with B. These are limits for the whole batch. They assume the same job has the same completion cost for both teams and no fixed fees.</p>
+<p>Ask for the IDs accepted by just one agent. Price those jobs first. The cost of the jobs both agents missed cancels out.</p>
+<p><a href="https://a-samadi.com/tools/Samadi-Completion-Range-1.0.zip">Download Ahmadreza Samadi’s AI completion cost calculator (ZIP)</a></p>
+<p class="note">Extract the files and open English.html. Compare 75 and 74 shared results, or leave the shared count blank. The 25 possible overlaps are in overlap.csv. Differences are in cents.</p>
+<p><a href="https://a-samadi.com/studies/ai-retry-cost/#routing">Which tasks justify another attempt?</a> · <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ea647825762ff72ab5d286582028193e78c92d0e/docs/unit-cost/README.md">When can a $7.50 result cost more than an $8 manual job?</a></p></section><section id="agents"><h2>Agent errors and repeat tests</h2>
 <p><strong><a href="https://a-samadi.com/tools/ai-tool-error-rate/">Tool error rate</a></strong> · You have tool replies and conversation IDs. Compare the share of calls with an error to the share of conversations affected.</p>
 <p><strong><a href="https://a-samadi.com/tools/ai-support-retest/">Retest a support agent</a></strong> · You ran each task four times. Check how often an agent that passed twice failed on a later run.</p>
 <p><strong><a href="https://a-samadi.com/tools/ai-inventory-check/">Check a stock promise</a></strong> · Two orders fit separately. Subtract existing reservations and test whether you can promise both orders at once.</p></section>

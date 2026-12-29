@@ -91,7 +91,8 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
   At one minute per check, 720 minutes cover 717 requests to change an order. But if each batch has its own deadline, 2 of the four simulated batches need a combined 6 extra minutes. The first and fourth periods leave 9 minutes unused. The second needs 5 extra minutes and the third needs 1. Pooling all four periods would show 3 minutes left. The counts come from 1824 simulated τ²-bench retail runs across four model configurations. Each batch covers 114 runs, including unsuccessful ones. Timing, prices and deadlines are assumptions chosen after inspecting the data.
   [Get the offline calculator (ZIP)](https://a-samadi.com/tools/ai-review-capacity/Samadi-Review-Capacity-1.0.zip) · [Download all 16 batches (CSV)](https://a-samadi.com/tools/ai-review-capacity/capacity.csv)
 - [AI evaluation tools for business](https://a-samadi.com/tools/): Choose a business AI calculator by the records you have. Compare cost per accepted task, plan human review or check agent errors with Ahmadreza Samadi.
-  Which AI agent costs less per completed task? Start with the bill, the minutes spent checking answers and the count of distinct results you accepted. Add the cost of all attempts and human review. Divide by the number of distinct accepted results. Use the same task and acceptance rule for both offers. If none pass, the unit cost is undefined.
+  Which AI agent costs less per completed task? Start with the bill, the minutes spent checking answers and the count of distinct results you accepted. Add the cost of all attempts and human review. Divide by the number of distinct accepted results. Use the same task and acceptance rule for both offers. If none pass, the unit cost is undefined. In this fictional pilot, A costs $22.80 for 76 accepted requests. B costs $18 for 75. If every unfinished job costs the same to complete, A needs to save more than $4.80 on that extra job to win. Suppose each remaining job costs $5 to $6. If both agents passed the same 75 requests and A passed one more, A saves $0.20 to $1.20 across the batch. With only 74 shared successes, A alone passed two jobs and B alone passed one. Set aside the 23 jobs both missed. If the two remaining jobs for B cost $5 each and the one A must finish costs $6, B saves $0.80. Reverse the prices and A saves $2.20. Without matched IDs, the same totals allow anything from a $25.20 saving with A to a $23.80 saving with B. These are limits for the whole batch. They assume the same job has the same completion cost for both teams and no fixed fees. Ask for the IDs accepted by just one agent. Price those jobs first. The cost of the jobs both agents missed cancels out.
+  [Download Ahmadreza Samadi’s AI completion cost calculator (ZIP)](https://a-samadi.com/tools/Samadi-Completion-Range-1.0.zip)
 - [AI agent tool error rate calculator](https://a-samadi.com/tools/ai-tool-error-rate/): Compare errors per tool call with the share of AI agent runs affected. Explore six order changes in a retail simulation or enter your own counts.
   In 1,824 simulated retail runs, 280 of 2,757 order change calls returned an error (10.2%). Of the 1,607 runs that requested a change, 236 had at least one such reply (14.7%). Seven runs had errors on two different kinds of change. Count each of those runs once across all six kinds and the total falls from 243 to 236. The June 2025 τ²-bench retail archive repeats 114 simulated tasks four times for each of four configurations. The calculation covers six order changes. Of the 236 flagged runs, 131 passed the task. This test does not measure customer harm or production reliability.
   [Download the offline calculator, code and data (ZIP)](https://a-samadi.com/tools/ai-tool-error-rate/Samadi-Tool-Rates-1.0.zip) · [Get all counts and rates (CSV)](https://a-samadi.com/tools/ai-tool-error-rate/rates.csv)
@@ -1959,6 +1960,8 @@ For written questions about published work or factual corrections, email ahmadre
 
 • In 11 of 25 comparable EU countries, three different firm sizes led on three measures of AI use in 2026. Compare AI adoption rates and two ways to measure growth
 
+• Which AI agent costs less once every request is finished? A fictional example and offline calculator
+
 • Business AI buyer’s guide with review costs, supplier tests and study references
 
 • Which questions did a search update get wrong? A fictional help centre test in English, Persian and Arabic
@@ -3650,6 +3653,8 @@ B · 100 attempts at 6 cents each, 24 minutes of review and 75 accepted results.
 
 A costs 30 cents per accepted result. B costs 24 cents and delivers one fewer accepted result. Would you make that trade?
 
+Compare the cost to finish all 100 requests
+
 ## Cost and review time
 
 AI agent cost calculator · You have a bill and a list of accepted tasks. Include retries and review time to find the cost of one usable result.
@@ -3661,6 +3666,24 @@ Check for duplicate charges · A summary and its line items both appear on the b
 Human review capacity · You know when each batch is due. See which deadlines you would miss even if the total hours look sufficient.
 
 Add the cost of all attempts and human review. Divide by the number of distinct accepted results. Use the same task and acceptance rule for both offers. If none pass, the unit cost is undefined.
+
+## Which AI agent costs less after people finish the remaining tasks?
+
+In this fictional pilot, A costs $22.80 for 76 accepted requests. B costs $18 for 75. If every unfinished job costs the same to complete, A needs to save more than $4.80 on that extra job to win.
+
+Suppose each remaining job costs $5 to $6. If both agents passed the same 75 requests and A passed one more, A saves $0.20 to $1.20 across the batch.
+
+With only 74 shared successes, A alone passed two jobs and B alone passed one. Set aside the 23 jobs both missed. If the two remaining jobs for B cost $5 each and the one A must finish costs $6, B saves $0.80. Reverse the prices and A saves $2.20.
+
+Without matched IDs, the same totals allow anything from a $25.20 saving with A to a $23.80 saving with B. These are limits for the whole batch. They assume the same job has the same completion cost for both teams and no fixed fees.
+
+Ask for the IDs accepted by just one agent. Price those jobs first. The cost of the jobs both agents missed cancels out.
+
+Download Ahmadreza Samadi’s AI completion cost calculator (ZIP)
+
+Extract the files and open English.html. Compare 75 and 74 shared results, or leave the shared count blank. The 25 possible overlaps are in overlap.csv. Differences are in cents.
+
+Which tasks justify another attempt? · When can a $7.50 result cost more than an $8 manual job?
 
 ## Agent errors and repeat tests
 

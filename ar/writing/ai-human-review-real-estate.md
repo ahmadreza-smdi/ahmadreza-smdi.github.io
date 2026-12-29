@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/writing/ai-human-review-real-estate.html"
 language: "ar"
 title: "الذكاء الاصطناعي في قرارات العقار: متى يتوقف؟"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/writing/ai-human-review-real-estate.html#article", "datePublished": "2026-10-03", "dateModified": "2026-12-30T00:41:20+03:30"}, {"entity": "https://a-samadi.com/ar/writing/ai-human-review-real-estate.html", "dateModified": "2026-12-30T00:41:20+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/writing/ai-human-review-real-estate.html#article", "datePublished": "2026-10-03", "dateModified": "2026-12-30T02:32:43+03:30"}, {"entity": "https://a-samadi.com/ar/writing/ai-human-review-real-estate.html", "dateModified": "2026-12-30T02:32:43+03:30"}]
 ---
 
 تقنيات العقارات · مراجعة بشرية
@@ -61,6 +61,8 @@ dates: [{"entity": "https://a-samadi.com/ar/writing/ai-human-review-real-estate.
 ماذا لو ذكرت ثلاثة أنظمة أنّ للشقّة ثلاث غرف نوم؟ اطلب من المراجع أن يشير إلى السطر الذي يثبت العدد. في هذا المثال، يذكر السجلّ غرفتين فقط. [ماذا كشف اشتراط موافقة نظام ثالث في اختبار منفصل شمل ٦٠٠ حقل؟](https://a-samadi.com/ar/studies/ai-document-accuracy/#agreement)
 
 لنفترض أنّك تختبر نظامين على ثلاثة إعلانات. أحال كلّ منهما إعلانين إلى المراجع. أحال الأول الإعلانين ١ و٣، وأحال الثاني الإعلانين ٢ و٣. إذا كان عدد غرف النوم موضع خلاف في الإعلان ١، فلن يراه المراجع في قائمة النظام الثاني. اطلب من كل مورّد معرّفات الإعلانات التي أحالها إلى المراجعة. [قارن قائمتي الإحالة في مثال من قائمة التحقق قبل الشراء](https://a-samadi.com/ar/tools/ai-pilot-checklist/#human-review)
+
+إذا كانت تكلفة مراجعة الإعلان ٣ واحدة في النظامين، فلن تؤثر في فرق تكلفة المراجعة. قارن تكلفة مراجعة الإعلان ١ بتكلفة مراجعة الإعلان ٢. [احسب فرق التكلفة بعد إتمام العمل المتبقي](https://a-samadi.com/ar/tools/#finish).
 
 ### كم يستغرق العثور على ملف الإعلان الصحيح؟
 
