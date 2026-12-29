@@ -123,6 +123,7 @@ SOURCE_NOTES = {
         'Examples use fictional scenarios, DocuBench document scores and historical UCI Online Retail records. They come from separate tests.',
         'This checklist organizes questions. It cannot certify a supplier or predict savings.',
         'Which missing grade should you request first? In a fictional bakery trial, two suppliers finish on five passes each. Only one failed the mandatory pickup test.',
+        'Ask for the IDs of the cases each system sent to a person. In a simulation with 3080 support requests, A referred 843 and B referred 857. Both referred 626 of the same requests. Suppose one reviewer makes 15 mistakes and gets the rest right. If all the mistakes fall on shared cases, A finishes with 14 more correct answers. Move the mistakes to cases only A referred and B wins by one.',
         'Ask which cases the supplier left out. Three models gave 108 replies about conflicting fictional records in English. One model picked a side without flagging the conflict in 13 replies. Testing only two-document cases would have missed 9 of those replies.',
     ),
     'studies/ai-document-accuracy/': (

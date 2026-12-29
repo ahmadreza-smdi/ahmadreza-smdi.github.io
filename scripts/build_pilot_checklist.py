@@ -195,7 +195,37 @@ def document_example(root, config, lang):
     return f'<p>{escape(text)} <a href="{url}">{escape(d["chairs"])}</a></p>\n'
 
 
-def online(page, lang, config, example):
+HANDOFF_DIR = 'https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/handoff-audit-v1.0.0/examples/handoffs/'
+HANDOFF_GUIDES = {'en': 'README.md', 'fa': 'README.fa.md', 'ar': 'README.ar.md'}
+HANDOFF_DATA = 'scripts/fixtures/pilot-handoffs.csv'
+
+
+def handoff_example(root, config, lang):
+    """Use split 4 of the tagged comparisons.csv with one blind review per referred case."""
+    raw = (root / HANDOFF_DATA).read_bytes()
+    require(sha256(raw).hexdigest() == config['handoff_sha256'], 'Recheck the handoff data')
+    rows = list(csv.DictReader(io.StringIO(raw.decode('ascii'))))
+    row, = [r for r in rows if (r['fold'], r['subset'], r['target']) == ('3', 'all', '90')]
+    n = {k: int(v) for k, v in row.items() if k != 'subset'}
+    shared, only_a, only_b = n['shared'], n['a_only'], n['b_only']
+    a, b = shared + only_a, shared + only_b
+    for system, reviews in [('a', a), ('b', b)]:
+        correct = n['auto_match_' + system]
+        require(correct * 100 >= n['target'] * (n['total'] - reviews)
+                and n['met_' + system] == 1 and correct + reviews == n['perfect_' + system],
+                'Recheck automatic accuracy and matched cases')
+    lead = n['perfect_a'] - n['perfect_b']
+    mistakes = lead + 1
+    require(0 < lead and mistakes == n['first_possible_reversal'] <= min(shared, only_a)
+            and shared + only_a + only_b == n['review_cases'], 'Recheck the possible reversal')
+    d = config['languages'][lang]
+    text = d['handoff'].format(a=a, b=b, shared=shared, mistakes=mistakes, lead=lead, total=n['total'])
+    text = text.translate(str.maketrans('0123456789', config['digits'][lang]))
+    url = HANDOFF_DIR + HANDOFF_GUIDES[lang]
+    return f'<p id="human-review">{escape(text)} <a href="{url}">{escape(d["handoffGuide"])}</a></p>\n'
+
+
+def online(page, lang, config, example, handoff):
     d = config['languages'][lang]
     path = SITE + ROUTE + PACKAGE
     download = f'<a href="{path}" download>{escape(d["download"])}</a>'
@@ -214,6 +244,9 @@ def online(page, lang, config, example):
     file_start = items.index('<section class="question" id="files"')
     file_end = items.index('</section>', file_start)
     items = items[:file_end] + example + items[file_end:]
+    capacity = items.index('<section class="question" id="capacity"')
+    pos = items.index('</section>', capacity)
+    items = items[:pos] + handoff + items[pos:]
     search = items.index('<section class="question" id="search"')
     pos = items.index('</section>', search)
     depth = SITE + LANG[lang] + 'tools/rag-hit-rate/#calculator'
@@ -245,7 +278,9 @@ def outputs(root):
             item.create_system = 3
             item.external_attr = 0o100644 << 16
             archive.writestr(item, offline(raw, css, js).encode('utf-8'))
-            result[prefix + ROUTE + 'index.html'] = online(raw, lang, config, document_example(root, config, lang)).encode('utf-8')
+            result[prefix + ROUTE + 'index.html'] = online(
+                raw, lang, config, document_example(root, config, lang), handoff_example(root, config, lang)
+            ).encode('utf-8')
     result[ROUTE + PACKAGE] = memory.getvalue()
     return result
 

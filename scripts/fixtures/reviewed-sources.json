@@ -9022,7 +9022,7 @@
     "prose_sha256": "19c2e0a05fdba85c86a98aac703a0d173f1407d9216ac0ebe44525a98ed5a95f"
   },
   "tools/ai-pilot-checklist/index.html": {
-    "prose_sha256": "06388706e22cdb7d7a463ae13e46bf76f5218c90a204e95d5f0fba471d3791c2",
+    "prose_sha256": "cfdd56164caa1bc8b33cf96fa973124dfcc8a9baf23c0ecb5f9404c135b750da",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip",
@@ -9038,7 +9038,8 @@
       "https://a-samadi.com/studies/ai-cost-per-resolution/#decision",
       "https://a-samadi.com/studies/ai-retry-cost/#results",
       "https://a-samadi.com/studies/ai-time-savings/#results",
-      "https://a-samadi.com/studies/ai-repeat-purchase/#capacity"
+      "https://a-samadi.com/studies/ai-repeat-purchase/#capacity",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/handoff-audit-v1.0.0/examples/handoffs/README.md"
     ],
     "passages": [
       {
@@ -9125,11 +9126,17 @@
         "sources": [
           "https://a-samadi.com/studies/ai-repeat-purchase/#capacity"
         ]
+      },
+      {
+        "sha256": "11e2511c266b21458738f1c575fbeba8ef78968b5e06bd152352f37ab93db479",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/handoff-audit-v1.0.0/examples/handoffs/README.md"
+        ]
       }
     ]
   },
   "fa/tools/ai-pilot-checklist/index.html": {
-    "prose_sha256": "4e3e7d1a364a1071ceb42b498e55e2fa49856506271c396969a9832898b0c753",
+    "prose_sha256": "3fe852f11db938853632a8deb2684589f68e804739fdf942a73ebb17ad45498b",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip",
@@ -9145,7 +9152,8 @@
       "https://a-samadi.com/fa/studies/ai-cost-per-resolution/#decision",
       "https://a-samadi.com/fa/studies/ai-retry-cost/#results",
       "https://a-samadi.com/fa/studies/ai-time-savings/#results",
-      "https://a-samadi.com/fa/studies/ai-repeat-purchase/#capacity"
+      "https://a-samadi.com/fa/studies/ai-repeat-purchase/#capacity",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/handoff-audit-v1.0.0/examples/handoffs/README.fa.md"
     ],
     "passages": [
       {
@@ -9232,11 +9240,17 @@
         "sources": [
           "https://a-samadi.com/fa/studies/ai-repeat-purchase/#capacity"
         ]
+      },
+      {
+        "sha256": "53efccc2bbd5020395a8fde0dad6a3de0bcc746a6f3f578adf36b0fc04d25100",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/handoff-audit-v1.0.0/examples/handoffs/README.fa.md"
+        ]
       }
     ]
   },
   "ar/tools/ai-pilot-checklist/index.html": {
-    "prose_sha256": "4459b6881ece9a6c8e6e0f7fb5cfeb2fe7b9ac3e4f603b46a76d8b976094c918",
+    "prose_sha256": "723610049f5b75045af7326386d9f4cb3e2355c70be8fdd654e1411d68b45ab8",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip",
@@ -9252,7 +9266,8 @@
       "https://a-samadi.com/ar/studies/ai-cost-per-resolution/#decision",
       "https://a-samadi.com/ar/studies/ai-retry-cost/#results",
       "https://a-samadi.com/ar/studies/ai-time-savings/#results",
-      "https://a-samadi.com/ar/studies/ai-repeat-purchase/#capacity"
+      "https://a-samadi.com/ar/studies/ai-repeat-purchase/#capacity",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/handoff-audit-v1.0.0/examples/handoffs/README.ar.md"
     ],
     "passages": [
       {
@@ -9338,6 +9353,12 @@
         "sha256": "fd4c6e06a72a76cd1010b7d7b1e831fcbeb13565bc09cbc0e14dbde244aa1d90",
         "sources": [
           "https://a-samadi.com/ar/studies/ai-repeat-purchase/#capacity"
+        ]
+      },
+      {
+        "sha256": "5c9977455d30d3bb35c77e5fe60dcb92a7b217918628a37a1a26d0794abdb87c",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/handoff-audit-v1.0.0/examples/handoffs/README.ar.md"
         ]
       }
     ]

@@ -65,6 +65,24 @@ class PilotChecklistTest(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'Recheck the document sample'):
                 pilot.document_example(Path(folder), config, 'en')
 
+    def test_handoff_example(self):
+        config = json.loads((pilot.ROOT / 'locales/pilot-checklist.json').read_text(encoding='utf-8'))
+        outputs = pilot.outputs(pilot.ROOT)
+        for lang, prefix in pilot.LANG.items():
+            raw = outputs[prefix + pilot.ROUTE + 'index.html'].decode()
+            section = raw.split('<section class="question" id="capacity"', 1)[1].split('</section>', 1)[0]
+            self.assertEqual(raw.count('id="human-review"'), 1)
+            self.assertIn(pilot.HANDOFF_DIR + pilot.HANDOFF_GUIDES[lang], section)
+            message = config['languages'][lang]['handoff'].format(
+                total=3080, a=843, b=857, shared=626, lead=14, mistakes=15)
+            self.assertIn(message.translate(str.maketrans('0123456789', config['digits'][lang])), section)
+        with TemporaryDirectory() as folder:
+            table = Path(folder) / pilot.HANDOFF_DATA
+            table.parent.mkdir(parents=True)
+            table.write_bytes((pilot.ROOT / pilot.HANDOFF_DATA).read_bytes() + b'changed')
+            with self.assertRaisesRegex(ValueError, 'Recheck the handoff data'):
+                pilot.handoff_example(Path(folder), config, 'en')
+
     def test_two_missing_grades(self):
         raw, breakdown, resolved = cases.outcome_table(pilot.ROOT)
         entries = list(csv.DictReader(io.StringIO(raw)))
