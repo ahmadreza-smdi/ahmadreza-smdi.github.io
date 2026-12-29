@@ -93,7 +93,8 @@
       "handoffGuide": "Check the handoff calculation for split 4 at 90%",
       "reviewCapacity": "Ask for counts by shift. Test the busiest shift in the AI review calculator",
       "toolRates": "How many runs need review if the tool returns 280 errors?",
-      "toolsLink": "Choose an evaluation tool for the evidence you have"
+      "toolsLink": "Choose an evaluation tool for the evidence you have",
+      "technology": "A supplier quotes a national AI adoption rate. Did the survey count all firms or just AI users?"
     },
     "fa": {
       "title": "چک‌لیست ارزیابی آزمایشی هوش مصنوعی",
@@ -173,7 +174,8 @@
       "handoffGuide": "محاسبهٔ ارجاع‌ها را در تقسیم‌بندی چهارم با حد نصاب ۹۰٪ بررسی کنید",
       "reviewCapacity": "تعداد درخواست‌های هر نوبت را از تأمین‌کننده بخواهید و زمان بازبینی شلوغ‌ترین نوبت را حساب کنید",
       "toolRates": "اگر ابزار ۲۸۰ بار خطا برگرداند، چند اجرا به بازبینی نیاز دارند؟",
-      "toolsLink": "بر اساس مدارکی که دارید ابزار ارزیابی را انتخاب کنید"
+      "toolsLink": "بر اساس مدارکی که دارید ابزار ارزیابی را انتخاب کنید",
+      "technology": "فروشنده نرخ استفاده از هوش مصنوعی در یک کشور را نقل می‌کند. مبنای این عدد همهٔ شرکت‌ها بوده‌اند یا فقط کاربران هوش مصنوعی؟"
     },
     "ar": {
       "title": "قائمة تحقق لتجربة الذكاء الاصطناعي قبل الشراء",
@@ -253,10 +255,11 @@
       "handoffGuide": "راجع حساب الإحالات في التقسيم الرابع عند حدّ دقة ٩٠٪",
       "reviewCapacity": "اطلب عدد الحالات في كل فترة واحسب وقت المراجعة في الفترة الأكثر ازدحامًا",
       "toolRates": "كم تجربة تحتاج إلى مراجعة إذا أعادت الأداة ٢٨٠ رسالة خطأ؟",
-      "toolsLink": "اختر أداة التقييم حسب الأدلة المتاحة لديك"
+      "toolsLink": "اختر أداة التقييم حسب الأدلة المتاحة لديك",
+      "technology": "يستشهد المورّد بنسبة استخدام الذكاء الاصطناعي في بلدك. هل تخص جميع الشركات أم تقتصر على مستخدمي الذكاء الاصطناعي؟"
     }
   },
-  "modified": "2026-12-29T22:11:46+03:30",
+  "modified": "2026-12-29T22:46:32+03:30",
   "sample_sha256": "7ed4844f2fcd8c9fe65481fb3c22e83bd68413a8a564a4b7f7993fc9ae443744",
   "handoff_sha256": "61c4b259ee0896a37ccdf47e07a051043fc140109bb36f6ef382c692665731a7"
 }

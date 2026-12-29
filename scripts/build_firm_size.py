@@ -228,7 +228,8 @@ def render(root, config, results, lang, peer_data, growth):
 <p>{focus}</p><p>{maths}</p><p>{finding}</p><p>{audit('limit')} <a href="{audit_guide}">{audit('guide')}</a> · <a href="{audit_files}Samadi-AI-Citation-Audit.html">{audit('reader')}</a> · <a href="{audit_files}audit.csv">{audit('csv')}</a></p></section>
 <section id="peers"><h2>{peer('title')}</h2>
 <p>{sample}</p><p>{change}</p><p>{peer('limit')}</p>
-<p><a href="{guide}">{peer('guide')}</a> · <a href="{downloads}Samadi-AI-Peers.html">{peer('reader')}</a> · <a href="{downloads}comparisons.csv">{peer('csv')}</a></p></section>
+<p><a href="{guide}">{peer('guide')}</a> · <a href="{downloads}Samadi-AI-Peers.html">{peer('reader')}</a> · <a href="{downloads}comparisons.csv">{peer('csv')}</a></p>
+<p><a href="{here}tools/ai-use-by-technology/#countries">{escape(config['technology'][lang])}</a></p></section>
 <section id="countries"><h2>{e('countries')}</h2>
 <p>{e('navigation')}</p>
 <p><a href="{SITE + ROUTE + KIT}" download>{e('download')}</a> · <a href="{SITE + ROUTE + TABLE}">{e('table')}</a></p>

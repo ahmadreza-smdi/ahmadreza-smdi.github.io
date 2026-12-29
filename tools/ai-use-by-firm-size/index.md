@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/tools/ai-use-by-firm-size/"
 language: "en"
 title: "AI use by firm size in 27 EU countries | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/tools/ai-use-by-firm-size/#tool", "dateModified": "2026-12-29T17:42:53+03:30"}]
+dates: [{"entity": "https://a-samadi.com/tools/ai-use-by-firm-size/#tool", "dateModified": "2026-12-29T22:46:32+03:30"}]
 ---
 
 # AI use by firm size in 27 EU countries
@@ -69,6 +69,8 @@ In 5 of 26 comparable EU countries, more than half of medium firms reported AI u
 This single-year comparison includes the Netherlands. Portugal lacks a reliable medium rate. Czechia’s published 50.0% counts as half. The EU figure is separate. A survey rate cannot tell you whether buying a tool will pay off.
 
 [See the calculation](https://github.com/ahmadreza-smdi/ai-adoption-gap/blob/firm-size-v1.0.0/size/README.md) · [Download the offline headcount comparison](https://github.com/ahmadreza-smdi/ai-adoption-gap/releases/download/firm-size-v1.0.0/Samadi-AI-Peers.html) · [Country comparisons (CSV)](https://github.com/ahmadreza-smdi/ai-adoption-gap/releases/download/firm-size-v1.0.0/comparisons.csv)
+
+[Do most AI users report three or more AI technologies?](https://a-samadi.com/tools/ai-use-by-technology/#countries)
 
 ## Compare AI use by country
 

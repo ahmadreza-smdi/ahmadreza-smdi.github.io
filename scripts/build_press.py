@@ -245,6 +245,9 @@ def brand_identity(data, lang):
             f'<a href="/studies/ai-time-savings/#tool-errors">{escape(rates["budget"])}</a></p>',
         ])
         parts.append(f'<h3>{escape(labels["example_heading"])}</h3>')
+        technology = labels['technology_use']
+        parts.append(f'<p id="technology-use">{escape(technology["claim"])} '
+                     f'<a href="{BASE}/tools/ai-use-by-technology/#comparison">{escape(technology["link"])}</a></p>')
         market = labels['market_rates']
         parts.append(f'<p id="market-rates">{escape(market["before"])}'
                      f'<a href="{BASE}/studies/ai-real-estate-eu/#rates">{escape(market["estate"])}</a>'

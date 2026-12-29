@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/tools/ai-use-by-firm-size/"
 language: "fa"
 title: "کاربرد هوش مصنوعی در شرکت‌های اروپایی | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/tools/ai-use-by-firm-size/#tool", "dateModified": "2026-12-29T17:42:53+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/tools/ai-use-by-firm-size/#tool", "dateModified": "2026-12-29T22:46:32+03:30"}]
 ---
 
 # کاربرد هوش مصنوعی در شرکت‌های اروپایی
@@ -69,6 +69,8 @@ dates: [{"entity": "https://a-samadi.com/fa/tools/ai-use-by-firm-size/#tool", "d
 هلند در این مقایسهٔ یک‌ساله حضور دارد. برای شرکت‌های متوسط پرتغال رقم قابل اتکایی در دست نیست. رقم منتشرشده برای چک، ۵۰٫۰٪، دقیقاً نصف است. رقم کل اتحادیه جداست. از این درصدها نمی‌توان سود خرید یک ابزار را نتیجه گرفت.
 
 [روش محاسبه](https://github.com/ahmadreza-smdi/ai-adoption-gap/blob/firm-size-v1.0.0/size/README.fa.md) · [دریافت ابزار آفلاین مقایسه بر اساس تعداد افراد](https://github.com/ahmadreza-smdi/ai-adoption-gap/releases/download/firm-size-v1.0.0/Samadi-AI-Peers.html) · [مقایسهٔ کشورها (CSV)](https://github.com/ahmadreza-smdi/ai-adoption-gap/releases/download/firm-size-v1.0.0/comparisons.csv)
+
+[آیا بیشتر شرکت‌های کاربر هوش مصنوعی دست‌کم سه فناوری به کار می‌برند؟](https://a-samadi.com/fa/tools/ai-use-by-technology/#countries)
 
 ## مقایسهٔ کشورها
 

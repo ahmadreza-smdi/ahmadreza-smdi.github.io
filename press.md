@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/press.html"
 language: "en"
 title: "Ahmadreza Samadi press kit, biography and founder roles"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-29T21:36:05+03:30"}]
+dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-29T22:46:32+03:30"}]
 ---
 
 Ahmadreza Samadi
@@ -135,6 +135,8 @@ Ahmadreza Samadi counted 696 order change requests across 403 of 456 simulated G
 In a retail simulation, Ahmadreza Samadi counted 280 error replies in 2,757 order change calls (10.2%). Those replies affected 236 of the 1,607 runs that requested a change (14.7%). A flagged reply can be a correct refusal. [Compare six order changes](https://a-samadi.com/tools/ai-tool-error-rate/#example) · [Check the review workload](https://a-samadi.com/studies/ai-time-savings/#tool-errors)
 
 ### Which example should I cite?
+
+In Romania, 7.4% of firms in the 2026 Eurostat survey reported using at least three AI technologies. Among firms already using AI the share was 61.3%. Changing the comparison group reversed the order in 134 of 351 EU country pairs in Ahmadreza Samadi’s analysis. [Check the two percentages and the country comparison](https://a-samadi.com/tools/ai-use-by-technology/#comparison)
 
 For a market comparison, see how Ahmadreza Samadi checked [AI in real estate marketing](https://a-samadi.com/studies/ai-real-estate-eu/#rates). In 2026, 13.6% of EU real estate firms with at least ten people reported using AI for marketing or sales, compared with 13.9% across the industries surveyed. Multiplying two published rates reverses that comparison. See the same check for [construction administration](https://a-samadi.com/studies/ai-construction-eu/#rates) and [transport logistics](https://a-samadi.com/studies/ai-transport-storage-eu/#rates).
 

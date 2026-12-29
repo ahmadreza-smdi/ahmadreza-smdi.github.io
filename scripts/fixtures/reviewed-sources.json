@@ -5624,7 +5624,7 @@
     ]
   },
   "press.html": {
-    "prose_sha256": "e3a6f2be413172dc21df5eca9b4107d4511be7455196bc0591687e2c8cb25f09",
+    "prose_sha256": "28d51da8f998c021aecbfe2df27aa4161516b784455f95f365c955078148fc9e",
     "references": [
       "https://a-samadi.com/press.html#founder-roles",
       "/studies/business-ai/#photo-test",
@@ -5657,6 +5657,7 @@
       "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/approval-workload-v1.0.0/citation.ris",
       "/tools/ai-tool-error-rate/#example",
       "/studies/ai-time-savings/#tool-errors",
+      "https://a-samadi.com/tools/ai-use-by-technology/#comparison",
       "https://a-samadi.com/studies/ai-real-estate-eu/#rates",
       "https://a-samadi.com/studies/ai-construction-eu/#rates",
       "https://a-samadi.com/studies/ai-transport-storage-eu/#rates",
@@ -5820,6 +5821,12 @@
         "sources": [
           "/tools/ai-tool-error-rate/#example",
           "/studies/ai-time-savings/#tool-errors"
+        ]
+      },
+      {
+        "sha256": "47d9e850f610590442e6bf6165a44fb8e555845121209485cf8b5831b6ad1272",
+        "sources": [
+          "https://a-samadi.com/tools/ai-use-by-technology/#comparison"
         ]
       },
       {
@@ -9179,7 +9186,7 @@
     "prose_sha256": "19c2e0a05fdba85c86a98aac703a0d173f1407d9216ac0ebe44525a98ed5a95f"
   },
   "tools/ai-pilot-checklist/index.html": {
-    "prose_sha256": "6c83117656973fb724e2d6ab893f7a2a8094cd1dfd015f495531c4a51c5f38ad",
+    "prose_sha256": "0267d0cbd44a6c2f4b11f0fe9cb70518eecc69956db2f6cc87e5946e3e7448ab",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip",
@@ -9189,6 +9196,7 @@
       "https://a-samadi.com/studies/ai-vendor-scorecard/#template",
       "https://a-samadi.com/studies/ai-vendor-scorecard/#missing-results",
       "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/pilot-evidence-v1.0.0/Samadi-Pilot-Evidence.html",
+      "https://a-samadi.com/tools/ai-use-by-technology/",
       "https://a-samadi.com/studies/ai-document-accuracy/#decision",
       "https://a-samadi.com/tools/ai-document-sample/#chairs",
       "https://a-samadi.com/studies/ai-multilingual-search-evaluation/#question",
@@ -9243,6 +9251,12 @@
         "sources": [
           "https://a-samadi.com/studies/ai-vendor-scorecard/#missing-results",
           "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/pilot-evidence-v1.0.0/Samadi-Pilot-Evidence.html"
+        ]
+      },
+      {
+        "sha256": "d17a8100c62aba64208e564bb6bfa347fb8cab8b5c5a21fe8d2cb55aba32bc8d",
+        "sources": [
+          "https://a-samadi.com/tools/ai-use-by-technology/"
         ]
       },
       {
@@ -9314,7 +9328,7 @@
     ]
   },
   "fa/tools/ai-pilot-checklist/index.html": {
-    "prose_sha256": "7a8f52e45da57d167b2cc7ee64c5c599b072f5bd4690194869c61d4611094d8b",
+    "prose_sha256": "d515bff523c639dd2e3e336eec13341917adb1ec49793e500d23d8a38b6c3fd6",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip",
@@ -9324,6 +9338,7 @@
       "https://a-samadi.com/fa/studies/ai-vendor-scorecard/#template",
       "https://a-samadi.com/fa/studies/ai-vendor-scorecard/#missing-results",
       "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/pilot-evidence-v1.0.0/Samadi-Pilot-Evidence.html",
+      "https://a-samadi.com/fa/tools/ai-use-by-technology/",
       "https://a-samadi.com/fa/studies/ai-document-accuracy/#decision",
       "https://a-samadi.com/fa/tools/ai-document-sample/#chairs",
       "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#question",
@@ -9378,6 +9393,12 @@
         "sources": [
           "https://a-samadi.com/fa/studies/ai-vendor-scorecard/#missing-results",
           "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/pilot-evidence-v1.0.0/Samadi-Pilot-Evidence.html"
+        ]
+      },
+      {
+        "sha256": "b5bffab52c08e7506d0fd5cbda8cdb155c0a90b1221c28cfc33b593817c8e4b5",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-use-by-technology/"
         ]
       },
       {
@@ -9449,7 +9470,7 @@
     ]
   },
   "ar/tools/ai-pilot-checklist/index.html": {
-    "prose_sha256": "904dec746c200631452f0c6a9ecd41c4d4e12f3e708338b701a48c665ffa1902",
+    "prose_sha256": "11e9c9d681b798240b0644c3a1519cca4248d191d8cb8f6dcdebde5baa2bd0f9",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip",
@@ -9459,6 +9480,7 @@
       "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#template",
       "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#missing-results",
       "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/pilot-evidence-v1.0.0/Samadi-Pilot-Evidence.html",
+      "https://a-samadi.com/ar/tools/ai-use-by-technology/",
       "https://a-samadi.com/ar/studies/ai-document-accuracy/#decision",
       "https://a-samadi.com/ar/tools/ai-document-sample/#chairs",
       "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#question",
@@ -9513,6 +9535,12 @@
         "sources": [
           "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#missing-results",
           "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/pilot-evidence-v1.0.0/Samadi-Pilot-Evidence.html"
+        ]
+      },
+      {
+        "sha256": "53a6b5d914a634500920c7ad094300e484aed19669bee37cfc019b1a3af7066e",
+        "sources": [
+          "https://a-samadi.com/ar/tools/ai-use-by-technology/"
         ]
       },
       {
@@ -11192,7 +11220,7 @@
     ]
   },
   "tools/ai-use-by-firm-size/index.html": {
-    "prose_sha256": "797cfb500670cdb4e41cef334c15e0aaf3b3732d9e93b919cfeb63c5728934d6",
+    "prose_sha256": "3003eb08d9f6557296ff9c6284cb57119f0b94663960961c0c438d43f9c416eb",
     "references": [
       "https://a-samadi.com/tools/ai-use-by-firm-size/#growth",
       "https://a-samadi.com/about.html",
@@ -11208,6 +11236,7 @@
       "https://github.com/ahmadreza-smdi/ai-adoption-gap/blob/firm-size-v1.0.0/size/README.md",
       "https://github.com/ahmadreza-smdi/ai-adoption-gap/releases/download/firm-size-v1.0.0/Samadi-AI-Peers.html",
       "https://github.com/ahmadreza-smdi/ai-adoption-gap/releases/download/firm-size-v1.0.0/comparisons.csv",
+      "https://a-samadi.com/tools/ai-use-by-technology/#countries",
       "https://a-samadi.com/tools/ai-use-by-firm-size/Samadi-AI-by-Size-1.0.zip",
       "https://a-samadi.com/tools/ai-use-by-firm-size/ai-by-size.csv",
       "https://a-samadi.com/tools/ai-use-by-firm-size/#country-eu",
@@ -11347,6 +11376,12 @@
           "https://github.com/ahmadreza-smdi/ai-adoption-gap/blob/firm-size-v1.0.0/size/README.md",
           "https://github.com/ahmadreza-smdi/ai-adoption-gap/releases/download/firm-size-v1.0.0/Samadi-AI-Peers.html",
           "https://github.com/ahmadreza-smdi/ai-adoption-gap/releases/download/firm-size-v1.0.0/comparisons.csv"
+        ]
+      },
+      {
+        "sha256": "a49e06a56604925b5fb887abe20accf9ac2ade852bb41cebcc3485cddcf1ec9f",
+        "sources": [
+          "https://a-samadi.com/tools/ai-use-by-technology/#countries"
         ]
       },
       {
@@ -11632,7 +11667,7 @@
     ]
   },
   "fa/tools/ai-use-by-firm-size/index.html": {
-    "prose_sha256": "e4e3f50bfa622882290ec23a57ba1db82c64ce5527762fb82b0076bb0ebba4ed",
+    "prose_sha256": "01468c20ab5c3ef5a9fb6f543f10ed59f11106d20ba24b56b10e7241f3618932",
     "references": [
       "https://a-samadi.com/fa/tools/ai-use-by-firm-size/#growth",
       "https://a-samadi.com/fa/about.html",
@@ -11648,6 +11683,7 @@
       "https://github.com/ahmadreza-smdi/ai-adoption-gap/blob/firm-size-v1.0.0/size/README.fa.md",
       "https://github.com/ahmadreza-smdi/ai-adoption-gap/releases/download/firm-size-v1.0.0/Samadi-AI-Peers.html",
       "https://github.com/ahmadreza-smdi/ai-adoption-gap/releases/download/firm-size-v1.0.0/comparisons.csv",
+      "https://a-samadi.com/fa/tools/ai-use-by-technology/#countries",
       "https://a-samadi.com/tools/ai-use-by-firm-size/Samadi-AI-by-Size-1.0.zip",
       "https://a-samadi.com/tools/ai-use-by-firm-size/ai-by-size.csv",
       "https://a-samadi.com/fa/tools/ai-use-by-firm-size/#country-eu",
@@ -11787,6 +11823,12 @@
           "https://github.com/ahmadreza-smdi/ai-adoption-gap/blob/firm-size-v1.0.0/size/README.fa.md",
           "https://github.com/ahmadreza-smdi/ai-adoption-gap/releases/download/firm-size-v1.0.0/Samadi-AI-Peers.html",
           "https://github.com/ahmadreza-smdi/ai-adoption-gap/releases/download/firm-size-v1.0.0/comparisons.csv"
+        ]
+      },
+      {
+        "sha256": "c7eb92a210d021809180211fe8e5900de2154175a68b686bf278514314d5b8ae",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-use-by-technology/#countries"
         ]
       },
       {
@@ -12072,7 +12114,7 @@
     ]
   },
   "ar/tools/ai-use-by-firm-size/index.html": {
-    "prose_sha256": "e7e9bade50ca5affc18202189ded8c819d96ca852b68f55a7cd067b8e9efe7e9",
+    "prose_sha256": "eadade9c7fab2738a8ca547a5014d99c236c19e8cbf5e9447636bd4738c2716f",
     "references": [
       "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#growth",
       "https://a-samadi.com/ar/about.html",
@@ -12088,6 +12130,7 @@
       "https://github.com/ahmadreza-smdi/ai-adoption-gap/blob/firm-size-v1.0.0/size/README.ar.md",
       "https://github.com/ahmadreza-smdi/ai-adoption-gap/releases/download/firm-size-v1.0.0/Samadi-AI-Peers.html",
       "https://github.com/ahmadreza-smdi/ai-adoption-gap/releases/download/firm-size-v1.0.0/comparisons.csv",
+      "https://a-samadi.com/ar/tools/ai-use-by-technology/#countries",
       "https://a-samadi.com/tools/ai-use-by-firm-size/Samadi-AI-by-Size-1.0.zip",
       "https://a-samadi.com/tools/ai-use-by-firm-size/ai-by-size.csv",
       "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#country-eu",
@@ -12227,6 +12270,12 @@
           "https://github.com/ahmadreza-smdi/ai-adoption-gap/blob/firm-size-v1.0.0/size/README.ar.md",
           "https://github.com/ahmadreza-smdi/ai-adoption-gap/releases/download/firm-size-v1.0.0/Samadi-AI-Peers.html",
           "https://github.com/ahmadreza-smdi/ai-adoption-gap/releases/download/firm-size-v1.0.0/comparisons.csv"
+        ]
+      },
+      {
+        "sha256": "d63af03ab5695b317501af20eb60f7a3806c929ad976f93c7eebfc9324c32795",
+        "sources": [
+          "https://a-samadi.com/ar/tools/ai-use-by-technology/#countries"
         ]
       },
       {
@@ -13607,6 +13656,237 @@
         "sha256": "296b4f9c631b5a4992abc353fc204539bdfedd0767e57e33dcf648d0dc26281a",
         "sources": [
           "https://a-samadi.com/ar/tools/ai-use-by-firm-size/"
+        ]
+      }
+    ]
+  },
+  "tools/ai-use-by-technology/index.html": {
+    "prose_sha256": "0ea9bd0a854068f68ec1d3af18f94fb323014e0dd46488600f65ffacd26c6926",
+    "references": [
+      "https://a-samadi.com/about.html",
+      "https://a-samadi.com/tools/ai-use-by-technology/#countries",
+      "https://a-samadi.com/tools/ai-use-by-technology/#technology",
+      "https://a-samadi.com/tools/ai-use-by-technology/#method",
+      "https://a-samadi.com/tools/ai-use-by-technology/country-pairs.csv",
+      "https://a-samadi.com/tools/ai-use-by-technology/#method",
+      "https://a-samadi.com/tools/ai-use-by-technology/technology-use.csv",
+      "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en",
+      "https://a-samadi.com/tools/ai-use-by-firm-size/",
+      "https://a-samadi.com/tools/ai-pilot-checklist/",
+      "https://a-samadi.com/tools/ai-use-by-technology/Samadi-EU-AI-Technology-2026.zip",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN",
+      "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261215-2",
+      "https://a-samadi.com/tools/ai-use-by-technology/samadi-ai-use-en.ris",
+      "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en"
+    ],
+    "passages": [
+      {
+        "sha256": "1178993b8934670108d80bf95125eceb67fecb631e6770691b6491f5d3d4663b",
+        "sources": [
+          "https://a-samadi.com/about.html"
+        ]
+      },
+      {
+        "sha256": "443ba90ee016b331d1746009c88ec75a9861fc74c283f2ee5da4d6b12ae9fd5b",
+        "sources": [
+          "https://a-samadi.com/tools/ai-use-by-technology/#countries",
+          "https://a-samadi.com/tools/ai-use-by-technology/#technology",
+          "https://a-samadi.com/tools/ai-use-by-technology/#method"
+        ]
+      },
+      {
+        "sha256": "c95b90eef8f9055e102b8f6b034cd2866eceacb711a35b2254175cf1d6e03aca",
+        "sources": [
+          "https://a-samadi.com/tools/ai-use-by-technology/country-pairs.csv",
+          "https://a-samadi.com/tools/ai-use-by-technology/#method"
+        ]
+      },
+      {
+        "sha256": "b8a273bc36cf20c3feae9a0fd10e89eee80e68e8479779c2d36de6f7cc7d2b5a",
+        "sources": [
+          "https://a-samadi.com/tools/ai-use-by-technology/technology-use.csv",
+          "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en"
+        ]
+      },
+      {
+        "sha256": "66922a6ce1d0bbcf8b12df776f79ab474effc7c7d0a8d6d9975680f3d262527d",
+        "sources": [
+          "https://a-samadi.com/tools/ai-use-by-firm-size/"
+        ]
+      },
+      {
+        "sha256": "555888bda30354540c3726e0929d0d1f25f7518165a5457876ac36e0891f51d9",
+        "sources": [
+          "https://a-samadi.com/tools/ai-pilot-checklist/"
+        ]
+      },
+      {
+        "sha256": "c682eb785c82a14f9b948347a8a579638b031766635aa0ab8598721a886d22e7",
+        "sources": [
+          "https://a-samadi.com/tools/ai-use-by-technology/Samadi-EU-AI-Technology-2026.zip",
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN",
+          "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261215-2"
+        ]
+      },
+      {
+        "sha256": "257aa8542f5d63750e0f43e104b761334081de0164e2235b7243a6a84efc82ca",
+        "sources": [
+          "https://a-samadi.com/tools/ai-use-by-technology/samadi-ai-use-en.ris",
+          "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en"
+        ]
+      }
+    ]
+  },
+  "fa/tools/ai-use-by-technology/index.html": {
+    "prose_sha256": "0d0e6efd2c5f089e2f819721c01c0f2ac1b1537ab40281e1d910a70f70b3f6fc",
+    "references": [
+      "https://a-samadi.com/fa/about.html",
+      "https://a-samadi.com/fa/tools/ai-use-by-technology/#countries",
+      "https://a-samadi.com/fa/tools/ai-use-by-technology/#technology",
+      "https://a-samadi.com/fa/tools/ai-use-by-technology/#method",
+      "https://a-samadi.com/tools/ai-use-by-technology/country-pairs.csv",
+      "https://a-samadi.com/fa/tools/ai-use-by-technology/#method",
+      "https://a-samadi.com/tools/ai-use-by-technology/technology-use.csv",
+      "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en",
+      "https://a-samadi.com/fa/tools/ai-use-by-firm-size/",
+      "https://a-samadi.com/fa/tools/ai-pilot-checklist/",
+      "https://a-samadi.com/tools/ai-use-by-technology/Samadi-EU-AI-Technology-2026.zip",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN",
+      "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261215-2",
+      "https://a-samadi.com/tools/ai-use-by-technology/samadi-ai-use-fa.ris",
+      "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en"
+    ],
+    "passages": [
+      {
+        "sha256": "9c52467fb7c918aca4313d1a77d8c633bb64e7da720295c164b87d4c5c77940d",
+        "sources": [
+          "https://a-samadi.com/fa/about.html"
+        ]
+      },
+      {
+        "sha256": "65855d160d5650fb757ef586bc99ea685901838605abde7349ebe6a4cc1fd9c5",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-use-by-technology/#countries",
+          "https://a-samadi.com/fa/tools/ai-use-by-technology/#technology",
+          "https://a-samadi.com/fa/tools/ai-use-by-technology/#method"
+        ]
+      },
+      {
+        "sha256": "82928da10bbb215a6dd8d1439547417274e4f60d0159c91e9492b63815c2c77e",
+        "sources": [
+          "https://a-samadi.com/tools/ai-use-by-technology/country-pairs.csv",
+          "https://a-samadi.com/fa/tools/ai-use-by-technology/#method"
+        ]
+      },
+      {
+        "sha256": "a7c6354159fb08dbab75e86d0a4820b248fbae6c3b0424965b530a1d1b08c4dd",
+        "sources": [
+          "https://a-samadi.com/tools/ai-use-by-technology/technology-use.csv",
+          "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en"
+        ]
+      },
+      {
+        "sha256": "2b25044ad705a331d125750debe5b5cc2305d71a8466bfd70e585f0785819f7e",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-use-by-firm-size/"
+        ]
+      },
+      {
+        "sha256": "b4454e78fe97fe68a880b7439beaee148792a13c389895d76742a9f28d30c0f5",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-pilot-checklist/"
+        ]
+      },
+      {
+        "sha256": "aea166c5bea2a28dfadca383f8fa9f8c723bed648f6353d71cda32b2f5c845be",
+        "sources": [
+          "https://a-samadi.com/tools/ai-use-by-technology/Samadi-EU-AI-Technology-2026.zip",
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN",
+          "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261215-2"
+        ]
+      },
+      {
+        "sha256": "9b2276b84b1603fba5c344ded4b487ad0ac3c674bce659c85077b557bbb922c0",
+        "sources": [
+          "https://a-samadi.com/tools/ai-use-by-technology/samadi-ai-use-fa.ris",
+          "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en"
+        ]
+      }
+    ]
+  },
+  "ar/tools/ai-use-by-technology/index.html": {
+    "prose_sha256": "6fd02ba43222696b0b2244c3425e57490b15eade3fa46be993423deb7c235099",
+    "references": [
+      "https://a-samadi.com/ar/about.html",
+      "https://a-samadi.com/ar/tools/ai-use-by-technology/#countries",
+      "https://a-samadi.com/ar/tools/ai-use-by-technology/#technology",
+      "https://a-samadi.com/ar/tools/ai-use-by-technology/#method",
+      "https://a-samadi.com/tools/ai-use-by-technology/country-pairs.csv",
+      "https://a-samadi.com/ar/tools/ai-use-by-technology/#method",
+      "https://a-samadi.com/tools/ai-use-by-technology/technology-use.csv",
+      "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en",
+      "https://a-samadi.com/ar/tools/ai-use-by-firm-size/",
+      "https://a-samadi.com/ar/tools/ai-pilot-checklist/",
+      "https://a-samadi.com/tools/ai-use-by-technology/Samadi-EU-AI-Technology-2026.zip",
+      "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN",
+      "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261215-2",
+      "https://a-samadi.com/tools/ai-use-by-technology/samadi-ai-use-ar.ris",
+      "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en"
+    ],
+    "passages": [
+      {
+        "sha256": "30a44c5aaec8eaf65becdd484a8224d430d872a897af9b1aa80d256750a27cc7",
+        "sources": [
+          "https://a-samadi.com/ar/about.html"
+        ]
+      },
+      {
+        "sha256": "cdd6aea459b1bdadafe600376257f5a125ef0c3fb53dbe300b7853aa9d0ecb71",
+        "sources": [
+          "https://a-samadi.com/ar/tools/ai-use-by-technology/#countries",
+          "https://a-samadi.com/ar/tools/ai-use-by-technology/#technology",
+          "https://a-samadi.com/ar/tools/ai-use-by-technology/#method"
+        ]
+      },
+      {
+        "sha256": "3dbb754e95083b68d7a79862618c30bf558fba38d34567289ae440204c38c6e9",
+        "sources": [
+          "https://a-samadi.com/tools/ai-use-by-technology/country-pairs.csv",
+          "https://a-samadi.com/ar/tools/ai-use-by-technology/#method"
+        ]
+      },
+      {
+        "sha256": "92798f4d783244a75b839c6dbd01b9cc6e541155f8bee4185230948131a0e501",
+        "sources": [
+          "https://a-samadi.com/tools/ai-use-by-technology/technology-use.csv",
+          "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en"
+        ]
+      },
+      {
+        "sha256": "aa69c3a670b4f257bb6de2e89df8873b0e85fd0aaffff23797f88ee061f62a82",
+        "sources": [
+          "https://a-samadi.com/ar/tools/ai-use-by-firm-size/"
+        ]
+      },
+      {
+        "sha256": "e84da39a86425aff7d3c1c2d0d8352698fa3fb57f9d01c9ce829236858ba42eb",
+        "sources": [
+          "https://a-samadi.com/ar/tools/ai-pilot-checklist/"
+        ]
+      },
+      {
+        "sha256": "a19004534511fd512fc6e7915b98926716fe356c73f71e81ca832fb795a76c0a",
+        "sources": [
+          "https://a-samadi.com/tools/ai-use-by-technology/Samadi-EU-AI-Technology-2026.zip",
+          "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN",
+          "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261215-2"
+        ]
+      },
+      {
+        "sha256": "3bf9d8d5c00af4e58d08a80c7419c41d8d50c385c029a443e725d129a6597b16",
+        "sources": [
+          "https://a-samadi.com/tools/ai-use-by-technology/samadi-ai-use-ar.ris",
+          "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en"
         ]
       }
     ]

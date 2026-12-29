@@ -69,6 +69,7 @@ BUSINESS_PATHS = (
     'tools/ai-support-retest/',
     'tools/ai-pilot-checklist/',
     'tools/business-ai-data/',
+    'tools/ai-use-by-technology/',
     'tools/ai-use-by-firm-size/',
     'tools/ai-inventory-check/',
     'tools/ai-document-sample/',
@@ -89,6 +90,12 @@ BUSINESS_PATHS = (
 # Keep findings, scope and caveats together. Check every sentence against visible
 # source copy. A missing qualification needs review, never silent removal.
 SOURCE_NOTES = {
+    'tools/ai-use-by-technology/': (
+        'In 2026, 15.2% of EU firms in the Eurostat survey reported using at least three AI technologies. Among firms that used any AI, the share was 46.8%. The same activity appears in both figures. The group being counted changes.',
+        'In Ahmadreza Samadi’s comparison of 27 EU countries, the order reversed in 134 of 351 country pairs when the base changed. It stayed the same in 213 pairs. There was a tie on at least one measure in 4 pairs.',
+        'Of those reversals, 109 had gaps larger than one percentage point on both measures. This cutoff is illustrative. The comparisons share countries and do not test statistical significance.',
+        'The survey covers selected industries and firms with at least 10 employees or self-employed people. These percentages measure reported use. They say nothing about how many products a company bought, the quality of its work or the return on its spending.',
+    ),
     'tools/': (
         'Which AI agent costs less per completed task? Start with the bill, the minutes spent checking answers and the count of distinct results you accepted.',
         'Add the cost of all attempts and human review. Divide by the number of distinct accepted results. Use the same task and acceptance rule for both offers. If none pass, the unit cost is undefined.',
@@ -299,6 +306,7 @@ SOURCE_NOTES = {
     ),
 }
 STUDY_FILES = {
+    'tools/ai-use-by-technology/': ('Samadi-EU-AI-Technology-2026.zip', 'technology-use.csv', 'country-pairs.csv', 'samadi-ai-use-en.ris'),
     'tools/ai-tool-error-rate/': ('Samadi-Tool-Rates-1.0.zip', 'rates.csv'),
     'tools/ai-review-capacity/': ('Samadi-Review-Capacity-1.0.zip', 'capacity.csv'),
     'tools/ai-duplicate-charges/': ('Samadi-Duplicate-Charges-1.0.zip', 'checks.csv'),

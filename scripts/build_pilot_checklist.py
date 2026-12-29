@@ -240,6 +240,8 @@ def online(page, lang, config, example, handoff):
     result = SITE + LANG[lang] + pilot.ROUTE + '#missing-results'
     more = (f'<p>{escape(d["bridge"])} <a href="{result}">{escape(d["link"])}</a> · '
             f'<a href="{pilot.CHECKER}">{escape(d["checker"])}</a></p>\n')
+    market = SITE + LANG[lang] + 'tools/ai-use-by-technology/'
+    more += f'<p><a href="{market}">{escape(d["technology"])}</a></p>\n'
     items = items.replace('</section>', more + '</section>', 1)
     file_start = items.index('<section class="question" id="files"')
     file_end = items.index('</section>', file_start)
