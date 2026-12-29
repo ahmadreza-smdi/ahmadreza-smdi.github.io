@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/tools/ai-pilot-checklist/"
 language: "ar"
 title: "قائمة تحقق لتجربة الذكاء الاصطناعي قبل الشراء | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/tools/ai-pilot-checklist/#tool", "dateModified": "2026-12-29T12:51:45+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/tools/ai-pilot-checklist/#tool", "dateModified": "2026-12-29T13:59:59+03:30"}]
 ---
 
 # قائمة تحقق لتجربة الذكاء الاصطناعي قبل الشراء
@@ -53,6 +53,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/ai-pilot-checklist/#tool", "da
 حدّد درجة دنيا لكل ملف. احسب عدد الملفات الناجحة من الدرجات الأصلية قبل التقريب.
 
 في دوكيوبنش، بلغ إعداد دوكيوبايب العالي حدّ ٩٥ بالمئة في ٦٢ ملفا من أصل ٧٢. لو قرّبنا الدرجات أولا لظهر ٦٣ ملفا ناجحا. [راجع الملف القريب من الحدّ](https://a-samadi.com/ar/studies/ai-document-accuracy/#decision)
+
+اسأل المورّد عن الحالات التي استبعدها. قدّمت ثلاثة نماذج ١٠٨ ردود بشأن مستندات افتراضية متعارضة بالإنجليزية. رجّح أحد النماذج رواية على أخرى في ١٣ ردًا من دون التنبيه إلى التعارض. لو اقتصر الاختبار على الحالات التي تضم مستندين فقط، لغاب عنه ٩ من هذه الردود. [قارن المبلغ المحسوب وهو ٢٧٠ دولارًا بالفاتورة البالغة ٣٠٠ دولار](https://a-samadi.com/ar/tools/ai-document-sample/#chairs)
 
 ## أي الإجابات اختفت؟
 
