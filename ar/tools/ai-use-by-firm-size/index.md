@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/tools/ai-use-by-firm-size/"
 language: "ar"
 title: "استخدام الذكاء الاصطناعي حسب حجم الشركة | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#tool", "dateModified": "2026-12-29T17:42:53+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#tool", "dateModified": "2026-12-29T22:46:32+03:30"}]
 ---
 
 # استخدام الذكاء الاصطناعي حسب حجم الشركة
@@ -69,6 +69,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#tool", "d
 تشمل المقارنة لسنة واحدة هولندا. لا يتوفر تقدير موثوق للشركات المتوسطة في البرتغال. تبلغ النسبة المنشورة في التشيك ٥٠٫٠٪، أي النصف بالضبط. ويُعرض تقدير الاتحاد الأوروبي على حدة. لا تكشف هذه النسب ما إذا كان شراء أداة سيحقق عائدًا.
 
 [طريقة الحساب](https://github.com/ahmadreza-smdi/ai-adoption-gap/blob/firm-size-v1.0.0/size/README.ar.md) · [تنزيل أداة المقارنة حسب عدد العاملين للاستخدام دون اتصال](https://github.com/ahmadreza-smdi/ai-adoption-gap/releases/download/firm-size-v1.0.0/Samadi-AI-Peers.html) · [مقارنة البلدان (CSV)](https://github.com/ahmadreza-smdi/ai-adoption-gap/releases/download/firm-size-v1.0.0/comparisons.csv)
+
+[هل تستخدم معظم الشركات التي تعتمد الذكاء الاصطناعي ثلاث تقنيات على الأقل؟](https://a-samadi.com/ar/tools/ai-use-by-technology/#countries)
 
 ## قارن استخدام الذكاء الاصطناعي حسب الدولة
 
