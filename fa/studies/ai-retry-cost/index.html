@@ -24,7 +24,7 @@
       "author": {
         "@id": "https://a-samadi.com/#person"
       },
-      "dateModified": "2026-12-29T04:00:30+03:30",
+      "dateModified": "2026-12-29T13:21:16+03:30",
       "isAccessibleForFree": true,
       "breadcrumb": {
         "@id": "https://a-samadi.com/fa/studies/ai-retry-cost/#breadcrumbs"
@@ -115,6 +115,18 @@
           "name": "دریافت ماشین‌حساب آفلاین، داده‌ها و آزمون‌ها (ZIP)",
           "contentUrl": "https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Handoffs-1.0.zip",
           "encodingFormat": "application/zip"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "بررسی هر ۴۴ صورت‌حساب (CSV)",
+          "contentUrl": "https://a-samadi.com/studies/ai-retry-cost/review-minutes.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "دانلود ماشین‌حساب آفلاین هزینهٔ بازبینی به سه زبان",
+          "contentUrl": "https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Review-1.0.zip",
+          "encodingFormat": "application/zip"
         }
       ],
       "version": "1.0",
@@ -168,7 +180,7 @@
 <div><div class="eyebrow">پشتیبانی با هوش مصنوعی · مثال فرضی</div>
 <h1>چه وقت تلاش دوبارهٔ هوش مصنوعی از واگذاری به کارشناس ارزان‌تر است؟</h1>
 <p class="intro">هوش مصنوعی در تلاش دوم ۱۰ مورد از ۷۵ درخواست ناموفق را حل کرد. آیا هزینه کم شد؟ در این مثال فقط وقتی که هزینهٔ رسیدگی کارشناس به دست‌کم سه مورد از آن ده درخواست، هر کدام ۱۶ دلار باشد.</p>
-<div class="actions"><a href="#results">بررسی هزینه‌ها</a> <a href="#next">محاسبه با هزینه‌های شما</a> <a href="#cite">ارجاع به این مثال</a></div>
+<div class="actions"><a href="#results">بررسی هزینه‌ها</a> <a href="#review">زمان بازبینی</a> <a href="#next">محاسبه با هزینه‌های شما</a> <a href="#cite">ارجاع به این مثال</a></div>
 <p class="by"><a href="https://a-samadi.com/fa/about.html">احمدرضا صمدی</a> · تحلیل و نگارش با کمک هوش مصنوعی</p></div>
 <figure><table data-markdown-table><caption>در هر ردیف ده مورد حل شده است. مبالغ به دلار آمریکا هستند.</caption><thead><tr><th scope="col">موارد ۱۶ دلاری</th><th scope="col">کل هزینه</th><th scope="col">تغییر</th></tr></thead><tbody><tr><th scope="row">۰</th><td>۶۳۵</td><td>۳۵ بیشتر</td></tr>
 <tr><th scope="row">۲</th><td>۶۱۱</td><td>۱۱ بیشتر</td></tr>
@@ -186,6 +198,12 @@
 <table data-markdown-table><caption>دو حالت نزدیک مرز صرفه‌جویی</caption><thead><tr><th scope="col">نقشهٔ اصلاح‌شده</th><th scope="col">عکس بازگردانده‌شده</th><th scope="col">هزینهٔ حذف‌شده (دلار)</th></tr></thead><tbody><tr><th scope="row">۲</th><td>۸</td><td>۶۴</td></tr>
 <tr><th scope="row">۳</th><td>۷</td><td>۷۶</td></tr></tbody></table>
 <p>با دو نقشه و هشت عکس، تیم ۶۴ دلار از هزینه کم می‌کند و ۷۵ دلار می‌پردازد. با سه نقشه و هفت عکس، هزینهٔ حذف‌شده به ۷۶ دلار می‌رسد. از تأمین‌کننده بخواهید ده مورد موفق را بر اساس کاری که دیگر لازم نیست کارشناس انجام دهد تفکیک کند.</p></section>
+<section class="narrow" id="review"><h2>با احتساب بازبینی انسانی، هزینهٔ هر نتیجهٔ پذیرفته‌شده در تلاش مجدد چقدر است؟</h2>
+<p>فرض کنید از ۷۵ دلار هزینهٔ تکرار، ۶۰ دلار برای مدل و ابزارها باشد. نیم ساعت بازبینی با نرخ ساعتی ۳۰ دلار، ۱۵ دلار هزینه دارد. هزینهٔ هر نتیجهٔ پذیرفته‌شده از این تلاش‌ها برابر است با ۷۵ دلار تقسیم بر ۱۰، یعنی ۷٫۵۰ دلار. هزینهٔ ۶۵ تلاش ناموفق هم حساب می‌شود.</p>
+<p>با اصلاح سه نقشه و هفت عکس، ۷۶ دلار کار دستی حذف می‌شود. با ۳۰ دقیقه بازبینی یک دلار صرفه‌جویی می‌کنیم. در ۳۲ دقیقه هزینه‌ها برابرند و در ۳۳ دقیقه تکرار ۰٫۵۰ دلار بیشتر خرج دارد. همان ده درخواست در هر سه حالت پذیرفته شده‌اند.</p>
+<p>این محاسبه هزینهٔ اضافه برای رفع یک درخواست ناموفق را نشان می‌دهد. تلاش اول بین دو روش مشترک است و در محاسبه نمی‌آید. هر درخواست موفق را یک بار بشمارید. اگر هیچ‌کدام پذیرفته نشود، هزینهٔ کل باقی می‌ماند اما هزینهٔ هر نتیجهٔ پذیرفته‌شده تعریف نمی‌شود.</p>
+<p><a href="https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Review-1.0.zip">دانلود ماشین‌حساب آفلاین هزینهٔ بازبینی به سه زبان</a> · <a href="https://a-samadi.com/studies/ai-retry-cost/review-minutes.csv">بررسی هر ۴۴ صورت‌حساب (CSV)</a></p>
+<p>فایل فشرده را باز کنید و Persian.html را اجرا کنید. مجموع دقایق بازبینی همهٔ تلاش‌های مجدد را وارد کنید. زمانی را که فروشنده در مبلغ خود حساب کرده دوباره وارد نکنید.</p></section>
 <section class="narrow" id="next"><h2>تیم شما چقدر می‌تواند صرفه‌جویی کند؟</h2>
 <p>تعداد کارهای ناموفق در هر گروه، نرخ کارشناس، هزینهٔ کامل هر تلاش دوم و تعداد موفقیت‌ها را وارد کنید. برای دیدن بازه، خانهٔ آخر را خالی بگذارید. اگر تعداد موفقیت‌ها در گروه گران‌تر را می‌دانید، آن را در خانهٔ آخر بنویسید.</p>
 <p>فقط کاری را حساب کنید که حذفش بی‌خطر است. هزینهٔ بررسی‌های الزامی را به هزینهٔ تلاش دوم بیفزایید. اگر حقوق کارکنان ثابت باشد، ممکن است زمان آزاد شود اما مبلغ پرداختی تغییر نکند.</p>
@@ -203,6 +221,7 @@
 <p>احمدرضا صمدی (۲۰۲۶). <a href="https://a-samadi.com/fa/studies/ai-retry-cost/">هزینهٔ تلاش دوباره یا واگذاری به کارشناس</a> · <a href="https://a-samadi.com/fa/studies/ai-retry-cost/samadi-ai-retry-cost-fa.ris" download="samadi-ai-retry-cost-fa.ris">RIS</a></p>
 <p class="by">با کمک هوش مصنوعی تهیه شده و بازبینی مستقل نشده است.</p></section>
 <section class="narrow" id="related"><h2>مقایسه‌های مرتبط</h2>
+<p>در آزمونی جداگانه، کارهای پذیرفته‌شده ثابت ماندند و فقط ترتیب اجراها تغییر کرد. <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-evidence-v1.0.0/references/README.fa.md">چرا در شبیه‌سازی مخابراتی صورت‌حساب ۷۱۱ دلاری صرفه‌جویی و صورت‌حساب ۷۰۶ دلاری زیان نشان داد؟</a></p>
 <p><a href="https://a-samadi.com/fa/studies/ai-cost-per-resolution/">هزینهٔ هر درخواست حل‌شده</a> · <a href="https://a-samadi.com/fa/studies/business-ai/">مقایسهٔ تأمین‌کنندگان هوش مصنوعی</a></p></section>
 </div>
 <!-- follow-subscribe:start -->

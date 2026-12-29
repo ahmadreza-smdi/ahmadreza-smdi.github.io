@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/ai-retry-cost/"
 language: "ar"
 title: "تكلفة إعادة المحاولة أم الإحالة إلى موظف | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/ai-retry-cost/#page", "datePublished": "2026-12-29T04:00:30+03:30", "dateModified": "2026-12-29T04:00:30+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/ai-retry-cost/#page", "datePublished": "2026-12-29T04:00:30+03:30", "dateModified": "2026-12-29T13:21:16+03:30"}]
 ---
 
 الدعم بالذكاء الاصطناعي · مثال افتراضي
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-retry-cost/#page", "dateP
 
 نجح وكيل الذكاء الاصطناعي في المحاولة الثانية في حلّ ١٠ طلبات من أصل ٧٥ أخفق فيها. هل انخفضت التكلفة؟ في هذا المثال يتحقق الوفر إذا كان الموظف سيتقاضى ١٦ دولارًا لكل طلب من ثلاثة طلبات على الأقل من العشرة.
 
-[تتبّع الفاتورة](https://a-samadi.com/ar/studies/ai-retry-cost/#results) [جرّب أسعارك](https://a-samadi.com/ar/studies/ai-retry-cost/#next) [الاستشهاد بالمثال](https://a-samadi.com/ar/studies/ai-retry-cost/#cite)
+[تتبّع الفاتورة](https://a-samadi.com/ar/studies/ai-retry-cost/#results) [احسب وقت المراجعة](https://a-samadi.com/ar/studies/ai-retry-cost/#review) [جرّب أسعارك](https://a-samadi.com/ar/studies/ai-retry-cost/#next) [الاستشهاد بالمثال](https://a-samadi.com/ar/studies/ai-retry-cost/#cite)
 
 [أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · تحليل وكتابة بمساعدة الذكاء الاصطناعي
 
@@ -55,6 +55,18 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-retry-cost/#page", "dateP
 
 مع مخططين وثماني صور يتجنّب الفريق دفع ٦٤ دولارًا ويدفع ٧٥. مع ثلاثة مخططات وسبع صور يتجنّب ٧٦ دولارًا. اطلب من المورّد توزيع النجاحات العشر حسب العمل الذي استغنى عنه الفريق.
 
+## كم تبلغ تكلفة كل نتيجة مقبولة بعد إعادة المحاولة والمراجعة البشرية؟
+
+لنفترض أن تكلفة النموذج والأدوات ٦٠ دولارًا وأن المراجعة تستغرق ٣٠ دقيقة بأجر ٣٠ دولارًا في الساعة. تكلفة المراجعة ١٥ دولارًا. لحساب تكلفة كل نتيجة مقبولة من المحاولات الثانية نقسم ٧٥ دولارًا على ١٠، فتكون ٧٫٥٠ دولارات. يشمل الحساب تكلفة المحاولات الـ٦٥ التي أخفقت.
+
+تصحيح ثلاثة مخططات وسبع صور يوفر عملًا يدويًا قيمته ٧٦ دولارًا. عند ٣٠ دقيقة من المراجعة نوفر دولارًا. عند ٣٢ دقيقة تتساوى الكلفتان. عند ٣٣ دقيقة تكلف إعادة المحاولة نصف دولار إضافي. نجحت الطلبات العشرة نفسها في الحالات الثلاث.
+
+يقيس الحساب التكلفة الإضافية لإنجاز طلب أخفق سابقًا. نستبعد المحاولة الأولى لأنها مشتركة بين الخطتين. احسب كل طلب ناجح مرة واحدة. إذا لم تُقبل أي نتيجة تبقى التكلفة الإجمالية ولا يمكن حساب تكلفة النتيجة المقبولة.
+
+[تنزيل حاسبة تكلفة المراجعة بثلاث لغات دون اتصال](https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Review-1.0.zip) · [مراجعة الفواتير الـ٤٤ (CSV)](https://a-samadi.com/studies/ai-retry-cost/review-minutes.csv)
+
+فك ضغط الملف وافتح Arabic.html. أدخل مجموع دقائق المراجعة لكل المحاولات الثانية. استبعد أي مراجعة احتسبها المورد في فاتورته.
+
 ## كم يمكن أن يوفّر فريقك؟
 
 أدخل عدد المهام التي أخفقت في كل فئة وسعر إنجاز الموظف وتكلفة كل محاولة ثانية وعدد النجاحات. اترك الحقل الأخير فارغًا لرؤية النطاق، أو أدخل عدد النجاحات في الفئة الأعلى تكلفة إذا عرفته.
@@ -88,5 +100,7 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-retry-cost/#page", "dateP
 أُعدّ بمساعدة الذكاء الاصطناعي ولم يخضع لمراجعة مستقلة.
 
 ## مقارنات ذات صلة
+
+في اختبار منفصل عكسنا ترتيب التشغيلين وبقيت المهام المقبولة نفسها. [لماذا أظهرت فاتورة بقيمة ٧١١ دولارًا وفرًا وأخرى بقيمة ٧٠٦ دولارات خسارة في محاكاة الاتصالات؟](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-evidence-v1.0.0/references/README.ar.md)
 
 [تكلفة كل طلب جرى حلّه](https://a-samadi.com/ar/studies/ai-cost-per-resolution/) · [مقارنة مورّدي الذكاء الاصطناعي](https://a-samadi.com/ar/studies/business-ai/)

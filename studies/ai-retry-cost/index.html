@@ -23,7 +23,7 @@
       "author": {
         "@id": "https://a-samadi.com/#person"
       },
-      "dateModified": "2026-12-29T04:00:30+03:30",
+      "dateModified": "2026-12-29T13:21:16+03:30",
       "isAccessibleForFree": true,
       "breadcrumb": {
         "@id": "https://a-samadi.com/studies/ai-retry-cost/#breadcrumbs"
@@ -68,6 +68,18 @@
           "@type": "DataDownload",
           "name": "Download the offline calculator, data and tests (ZIP)",
           "contentUrl": "https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Handoffs-1.0.zip",
+          "encodingFormat": "application/zip"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "Check all 44 bills (CSV)",
+          "contentUrl": "https://a-samadi.com/studies/ai-retry-cost/review-minutes.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "Download the offline review cost calculator in three languages",
+          "contentUrl": "https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Review-1.0.zip",
           "encodingFormat": "application/zip"
         }
       ],
@@ -175,7 +187,7 @@
 <div><div class="eyebrow">AI support · Fictional example</div>
 <h1>When do AI retries cost less than a human handoff?</h1>
 <p class="intro">An AI agent fixes 10 of 75 failed requests on its second try. Did that save money? In this example, only if at least three of the ten would have cost $16 each to finish by hand.</p>
-<div class="actions"><a href="#results">Follow the bill</a> <a href="#next">Try your costs</a> <a href="#cite">Cite this example</a></div>
+<div class="actions"><a href="#results">Follow the bill</a> <a href="#review">Include review time</a> <a href="#next">Try your costs</a> <a href="#cite">Cite this example</a></div>
 <p class="by"><a href="https://a-samadi.com/about.html">Ahmadreza Samadi</a> · AI-assisted analysis and writing</p></div>
 <figure><table data-markdown-table><caption>Ten fixes in every row, amounts in US dollars</caption><thead><tr><th scope="col">$16 fixes</th><th scope="col">Total bill</th><th scope="col">Change</th></tr></thead><tbody><tr><th scope="row">0</th><td>635</td><td>35 more</td></tr>
 <tr><th scope="row">2</th><td>611</td><td>11 more</td></tr>
@@ -193,6 +205,12 @@
 <table data-markdown-table><caption>The two cases either side of the threshold</caption><thead><tr><th scope="col">Plans fixed</th><th scope="col">Photos fixed</th><th scope="col">Work avoided ($)</th></tr></thead><tbody><tr><th scope="row">2</th><td>8</td><td>64</td></tr>
 <tr><th scope="row">3</th><td>7</td><td>76</td></tr></tbody></table>
 <p>With two plans and eight photos, the team avoids $64 and pays $75. With three plans and seven photos, it avoids $76. Ask the supplier to split the ten fixes by the human work each one removed.</p></section>
+<section class="narrow" id="review"><h2>What does each accepted retry cost after human review?</h2>
+<p>Break the $75 retry bill into $60 for model and tool calls and 30 minutes of review at $30 an hour. Review costs $15. The cost per accepted result from these retries is $75 divided by 10, or $7.50. Include the 65 unsuccessful retries in the bill.</p>
+<p>Three floor plans and seven photos avoid $76 of manual work. At 30 minutes the team saves $1. At 32 minutes the plans tie. At 33 minutes retrying costs $0.50 extra. The same ten requests passed each time.</p>
+<p>This measures the extra cost of recovering a failed request. The first attempt is common to both plans and excluded. Count each recovered request once. If none pass, the total still counts and there is no cost per accepted result to report.</p>
+<p><a href="https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Review-1.0.zip">Download the offline review cost calculator in three languages</a> · <a href="https://a-samadi.com/studies/ai-retry-cost/review-minutes.csv">Check all 44 bills (CSV)</a></p>
+<p>Extract the ZIP and open English.html. Enter total review minutes across all retries. Keep any review already billed by the supplier out of that total.</p></section>
 <section class="narrow" id="next"><h2>How much could your own team save?</h2>
 <p>Enter the number of failures in each price group, what a person would charge, the full retry cost per request and how many retries succeeded. Leave the last count blank to see the range. Enter the number of higher-cost fixes when you know it.</p>
 <p>Count only work you can safely skip. Include mandatory checks in the retry fee. If staff costs stay fixed, you may free time without reducing the bill.</p>
@@ -210,6 +228,7 @@
 <p>Ahmadreza Samadi (2026). <a href="https://a-samadi.com/studies/ai-retry-cost/">AI retry cost vs human handoff</a> · <a href="https://a-samadi.com/studies/ai-retry-cost/samadi-ai-retry-cost-en.ris" download="samadi-ai-retry-cost-en.ris">RIS</a></p>
 <p class="by">Prepared with AI assistance. No independent review.</p></section>
 <section class="narrow" id="related"><h2>Related comparisons</h2>
+<p>A different test kept the accepted tasks fixed and changed which run came first. <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-evidence-v1.0.0/references/README.md">Why a $711 bill showed a saving and a $706 bill showed a loss in a telecom simulation</a></p>
 <p><a href="https://a-samadi.com/studies/ai-cost-per-resolution/">Cost per resolved ticket</a> · <a href="https://a-samadi.com/studies/business-ai/">Compare AI suppliers</a></p></section>
 </div>
 <!-- follow-subscribe:start -->

@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-retry-cost/"
 language: "en"
 title: "AI retry cost vs human handoff | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-retry-cost/#page", "datePublished": "2026-12-29T04:00:30+03:30", "dateModified": "2026-12-29T04:00:30+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-retry-cost/#page", "datePublished": "2026-12-29T04:00:30+03:30", "dateModified": "2026-12-29T13:21:16+03:30"}]
 ---
 
 AI support · Fictional example
@@ -12,7 +12,7 @@ AI support · Fictional example
 
 An AI agent fixes 10 of 75 failed requests on its second try. Did that save money? In this example, only if at least three of the ten would have cost $16 each to finish by hand.
 
-[Follow the bill](https://a-samadi.com/studies/ai-retry-cost/#results) [Try your costs](https://a-samadi.com/studies/ai-retry-cost/#next) [Cite this example](https://a-samadi.com/studies/ai-retry-cost/#cite)
+[Follow the bill](https://a-samadi.com/studies/ai-retry-cost/#results) [Include review time](https://a-samadi.com/studies/ai-retry-cost/#review) [Try your costs](https://a-samadi.com/studies/ai-retry-cost/#next) [Cite this example](https://a-samadi.com/studies/ai-retry-cost/#cite)
 
 [Ahmadreza Samadi](https://a-samadi.com/about.html) · AI-assisted analysis and writing
 
@@ -55,6 +55,18 @@ The two cases either side of the threshold
 
 With two plans and eight photos, the team avoids $64 and pays $75. With three plans and seven photos, it avoids $76. Ask the supplier to split the ten fixes by the human work each one removed.
 
+## What does each accepted retry cost after human review?
+
+Break the $75 retry bill into $60 for model and tool calls and 30 minutes of review at $30 an hour. Review costs $15. The cost per accepted result from these retries is $75 divided by 10, or $7.50. Include the 65 unsuccessful retries in the bill.
+
+Three floor plans and seven photos avoid $76 of manual work. At 30 minutes the team saves $1. At 32 minutes the plans tie. At 33 minutes retrying costs $0.50 extra. The same ten requests passed each time.
+
+This measures the extra cost of recovering a failed request. The first attempt is common to both plans and excluded. Count each recovered request once. If none pass, the total still counts and there is no cost per accepted result to report.
+
+[Download the offline review cost calculator in three languages](https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Review-1.0.zip) · [Check all 44 bills (CSV)](https://a-samadi.com/studies/ai-retry-cost/review-minutes.csv)
+
+Extract the ZIP and open English.html. Enter total review minutes across all retries. Keep any review already billed by the supplier out of that total.
+
 ## How much could your own team save?
 
 Enter the number of failures in each price group, what a person would charge, the full retry cost per request and how many retries succeeded. Leave the last count blank to see the range. Enter the number of higher-cost fixes when you know it.
@@ -88,5 +100,7 @@ Ahmadreza Samadi (2026). [AI retry cost vs human handoff](https://a-samadi.com/s
 Prepared with AI assistance. No independent review.
 
 ## Related comparisons
+
+A different test kept the accepted tasks fixed and changed which run came first. [Why a $711 bill showed a saving and a $706 bill showed a loss in a telecom simulation](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-evidence-v1.0.0/references/README.md)
 
 [Cost per resolved ticket](https://a-samadi.com/studies/ai-cost-per-resolution/) · [Compare AI suppliers](https://a-samadi.com/studies/business-ai/)

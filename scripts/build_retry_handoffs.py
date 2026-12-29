@@ -49,6 +49,24 @@ def counts(root, meta):
         cases.append(expected)
     require(min(v['high_fixes'] for v in cases if v['saved_usd'] > 0) == 3 and
             [v['saved_usd'] for v in cases] == list(range(-35, 86, 12)), 'Revisit the threshold')
+    for name in ('review-minutes.csv', 'Samadi-Retry-Review-1.0.zip'):
+        item = root / ROUTE / name
+        require(hashlib.sha256(item.read_bytes()).hexdigest() == meta['hashes'][name],
+                'Recheck the review cost example before updating')
+    from decimal import Decimal
+    with (root / ROUTE / 'review-minutes.csv').open(newline='', encoding='utf-8') as stream:
+        costs = list(csv.DictReader(stream))
+    require(len(costs) == 44, 'Missing review durations')
+    for i, row in enumerate(costs):
+        v = cases[i // 4]
+        minutes = (0, 30, 32, 33)[i % 4]
+        total = Decimal(60) + Decimal(minutes) / 2
+        expected = [v['high_fixes'], v['low_fixes'], 75, 10, 60, minutes, 30, total-60, total,
+                    total/10, v['avoided_usd'], 600-v['avoided_usd']+total, v['avoided_usd']-total]
+        require([Decimal(x) for x in row.values()] == expected, 'Check review cost row ' + str(i))
+    with ZipFile(root / ROUTE / 'Samadi-Retry-Review-1.0.zip') as z:
+        require(z.read('review-minutes.csv') == (root / ROUTE / 'review-minutes.csv').read_bytes(),
+                'The review calculator must ship the published rows')
     return cases
 
 
@@ -79,7 +97,9 @@ def render(root, meta, lang, rows):
     downloads = [dict({'@type': 'DataDownload'}, name=d[label],
                       contentUrl=HOST + ROUTE + file, encodingFormat=mime)
                  for label, file, mime in [('data', 'handoffs.csv', 'text/csv'),
-                                            ('rebuild', 'Samadi-Retry-Handoffs-1.0.zip', 'application/zip')]]
+                                            ('rebuild', 'Samadi-Retry-Handoffs-1.0.zip', 'application/zip'),
+                                            ('reviewData', 'review-minutes.csv', 'text/csv'),
+                                            ('reviewKit', 'Samadi-Retry-Review-1.0.zip', 'application/zip')]]
     dataset.update(name=d['title'], description=d['scope'], isBasedOn=[REPORT, FRAMEWORK],
                    distribution=downloads)
     pre = pre.replace(graphs[0], json.dumps(graph, indent=2, ensure_ascii=False)).replace(ORIGINAL, ROUTE)
@@ -98,7 +118,7 @@ def render(root, meta, lang, rows):
     e = lambda key: escape(d[key], quote=False)
     link = lambda address, label: '<a href="' + escape(address) + '">' + escape(d[label]) + '</a>'
     anchors = ' '.join(link('#' + target, label) for target, label in
-                       [('results', 'cta'), ('next', 'try'), ('cite', 'cite')])
+                       [('results', 'cta'), ('review', 'cta2'), ('next', 'try'), ('cite', 'cite')])
 
     def change(n):
         return d['less' if n > 0 else 'extra'].format(n=number(abs(n)))
@@ -117,6 +137,7 @@ def render(root, meta, lang, rows):
              {'en': 'README.md', 'fa': 'README.fa.md', 'ar': 'README.ar.md'}[lang])
 
 
+    evidence = guide.replace('retry-cost-v1.0.0/examples/retry-cost/', 'retry-evidence-v1.0.0/references/')
     filename = 'samadi-' + SLUG + '-' + lang + '.ris'
     article = f"""<main id="main"><article>
 <div class="hero"><div class="wrap">
@@ -136,6 +157,12 @@ def render(root, meta, lang, rows):
 <p>{e('explain')}</p>
 {recovery}
 <p>{e('loss')}</p></section>
+<section class="narrow" id="review"><h2>{e('unitQuestion')}</h2>
+<p>{e('split')}</p>
+<p>{e('threshold')}</p>
+<p>{e('scope2')}</p>
+<p>{link(HOST+ROUTE+'Samadi-Retry-Review-1.0.zip','reviewKit')} · {link(HOST+ROUTE+'review-minutes.csv','reviewData')}</p>
+<p>{e('open')}</p></section>
 <section class="narrow" id="next"><h2>{e('decision')}</h2>
 <p>{e('advice')}</p>
 <p>{e('limit')}</p>
@@ -153,6 +180,7 @@ def render(root, meta, lang, rows):
 <p>{escape(author)} ({number(2026)}). {link(url,'title')} · <a href="{url+filename}" download="{filename}">RIS</a></p>
 <p class="by">{e('note')}</p></section>
 <section class="narrow" id="related"><h2>{e('more')}</h2>
+<p>{e('parallel')} {link(evidence,'study')}</p>
 <p>{link(here+'studies/ai-cost-per-resolution/','cost')} · {link(here+'studies/business-ai/','hub')}</p></section>
 </div>
 """

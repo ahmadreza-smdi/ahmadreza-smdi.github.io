@@ -1,9 +1,11 @@
 {
   "published": "2026-12-29T04:00:30+03:30",
-  "modified": "2026-12-29T04:00:30+03:30",
+  "modified": "2026-12-29T13:21:16+03:30",
   "hashes": {
     "handoffs.csv": "06bcc92ca84b0ae11858496e271dc9e842709734af1c0263143c5624bb1b1c87",
-    "Samadi-Retry-Handoffs-1.0.zip": "61dbbb50b9b0cc23ea818a8849f8aab3f77799b729b65b5b2b1fe49af99d4b68"
+    "Samadi-Retry-Handoffs-1.0.zip": "61dbbb50b9b0cc23ea818a8849f8aab3f77799b729b65b5b2b1fe49af99d4b68",
+    "Samadi-Retry-Review-1.0.zip": "6846e3713d2b46fec0fea3a38ad6a75d33d1b0c224b69d6d95417050da5f819c",
+    "review-minutes.csv": "a69576fcbc5fc1b77a984a38f41d62c0c25700af77504463ebb551d5abc47c51"
   },
   "digits": {
     "en": "0123456789",
@@ -57,7 +59,17 @@
       "note": "Prepared with AI assistance. No independent review.",
       "more": "Related comparisons",
       "cost": "Cost per resolved ticket",
-      "hub": "Compare AI suppliers"
+      "hub": "Compare AI suppliers",
+      "unitQuestion": "What does each accepted retry cost after human review?",
+      "split": "Break the $75 retry bill into $60 for model and tool calls and 30 minutes of review at $30 an hour. Review costs $15. The cost per accepted result from these retries is $75 divided by 10, or $7.50. Include the 65 unsuccessful retries in the bill.",
+      "threshold": "Three floor plans and seven photos avoid $76 of manual work. At 30 minutes the team saves $1. At 32 minutes the plans tie. At 33 minutes retrying costs $0.50 extra. The same ten requests passed each time.",
+      "scope2": "This measures the extra cost of recovering a failed request. The first attempt is common to both plans and excluded. Count each recovered request once. If none pass, the total still counts and there is no cost per accepted result to report.",
+      "reviewKit": "Download the offline review cost calculator in three languages",
+      "reviewData": "Check all 44 bills (CSV)",
+      "open": "Extract the ZIP and open English.html. Enter total review minutes across all retries. Keep any review already billed by the supplier out of that total.",
+      "parallel": "A different test kept the accepted tasks fixed and changed which run came first.",
+      "study": "Why a $711 bill showed a saving and a $706 bill showed a loss in a telecom simulation",
+      "cta2": "Include review time"
     },
     "fa": {
       "title": "هزینهٔ تلاش دوباره یا واگذاری به کارشناس",
@@ -105,7 +117,17 @@
       "note": "با کمک هوش مصنوعی تهیه شده و بازبینی مستقل نشده است.",
       "more": "مقایسه‌های مرتبط",
       "cost": "هزینهٔ هر درخواست حل‌شده",
-      "hub": "مقایسهٔ تأمین‌کنندگان هوش مصنوعی"
+      "hub": "مقایسهٔ تأمین‌کنندگان هوش مصنوعی",
+      "unitQuestion": "با احتساب بازبینی انسانی، هزینهٔ هر نتیجهٔ پذیرفته‌شده در تلاش مجدد چقدر است؟",
+      "split": "فرض کنید از ۷۵ دلار هزینهٔ تکرار، ۶۰ دلار برای مدل و ابزارها باشد. نیم ساعت بازبینی با نرخ ساعتی ۳۰ دلار، ۱۵ دلار هزینه دارد. هزینهٔ هر نتیجهٔ پذیرفته‌شده از این تلاش‌ها برابر است با ۷۵ دلار تقسیم بر ۱۰، یعنی ۷٫۵۰ دلار. هزینهٔ ۶۵ تلاش ناموفق هم حساب می‌شود.",
+      "threshold": "با اصلاح سه نقشه و هفت عکس، ۷۶ دلار کار دستی حذف می‌شود. با ۳۰ دقیقه بازبینی یک دلار صرفه‌جویی می‌کنیم. در ۳۲ دقیقه هزینه‌ها برابرند و در ۳۳ دقیقه تکرار ۰٫۵۰ دلار بیشتر خرج دارد. همان ده درخواست در هر سه حالت پذیرفته شده‌اند.",
+      "scope2": "این محاسبه هزینهٔ اضافه برای رفع یک درخواست ناموفق را نشان می‌دهد. تلاش اول بین دو روش مشترک است و در محاسبه نمی‌آید. هر درخواست موفق را یک بار بشمارید. اگر هیچ‌کدام پذیرفته نشود، هزینهٔ کل باقی می‌ماند اما هزینهٔ هر نتیجهٔ پذیرفته‌شده تعریف نمی‌شود.",
+      "reviewKit": "دانلود ماشین‌حساب آفلاین هزینهٔ بازبینی به سه زبان",
+      "reviewData": "بررسی هر ۴۴ صورت‌حساب (CSV)",
+      "open": "فایل فشرده را باز کنید و Persian.html را اجرا کنید. مجموع دقایق بازبینی همهٔ تلاش‌های مجدد را وارد کنید. زمانی را که فروشنده در مبلغ خود حساب کرده دوباره وارد نکنید.",
+      "parallel": "در آزمونی جداگانه، کارهای پذیرفته‌شده ثابت ماندند و فقط ترتیب اجراها تغییر کرد.",
+      "study": "چرا در شبیه‌سازی مخابراتی صورت‌حساب ۷۱۱ دلاری صرفه‌جویی و صورت‌حساب ۷۰۶ دلاری زیان نشان داد؟",
+      "cta2": "زمان بازبینی"
     },
     "ar": {
       "title": "تكلفة إعادة المحاولة أم الإحالة إلى موظف",
@@ -153,7 +175,17 @@
       "note": "أُعدّ بمساعدة الذكاء الاصطناعي ولم يخضع لمراجعة مستقلة.",
       "more": "مقارنات ذات صلة",
       "cost": "تكلفة كل طلب جرى حلّه",
-      "hub": "مقارنة مورّدي الذكاء الاصطناعي"
+      "hub": "مقارنة مورّدي الذكاء الاصطناعي",
+      "unitQuestion": "كم تبلغ تكلفة كل نتيجة مقبولة بعد إعادة المحاولة والمراجعة البشرية؟",
+      "split": "لنفترض أن تكلفة النموذج والأدوات ٦٠ دولارًا وأن المراجعة تستغرق ٣٠ دقيقة بأجر ٣٠ دولارًا في الساعة. تكلفة المراجعة ١٥ دولارًا. لحساب تكلفة كل نتيجة مقبولة من المحاولات الثانية نقسم ٧٥ دولارًا على ١٠، فتكون ٧٫٥٠ دولارات. يشمل الحساب تكلفة المحاولات الـ٦٥ التي أخفقت.",
+      "threshold": "تصحيح ثلاثة مخططات وسبع صور يوفر عملًا يدويًا قيمته ٧٦ دولارًا. عند ٣٠ دقيقة من المراجعة نوفر دولارًا. عند ٣٢ دقيقة تتساوى الكلفتان. عند ٣٣ دقيقة تكلف إعادة المحاولة نصف دولار إضافي. نجحت الطلبات العشرة نفسها في الحالات الثلاث.",
+      "scope2": "يقيس الحساب التكلفة الإضافية لإنجاز طلب أخفق سابقًا. نستبعد المحاولة الأولى لأنها مشتركة بين الخطتين. احسب كل طلب ناجح مرة واحدة. إذا لم تُقبل أي نتيجة تبقى التكلفة الإجمالية ولا يمكن حساب تكلفة النتيجة المقبولة.",
+      "reviewKit": "تنزيل حاسبة تكلفة المراجعة بثلاث لغات دون اتصال",
+      "reviewData": "مراجعة الفواتير الـ٤٤ (CSV)",
+      "open": "فك ضغط الملف وافتح Arabic.html. أدخل مجموع دقائق المراجعة لكل المحاولات الثانية. استبعد أي مراجعة احتسبها المورد في فاتورته.",
+      "parallel": "في اختبار منفصل عكسنا ترتيب التشغيلين وبقيت المهام المقبولة نفسها.",
+      "study": "لماذا أظهرت فاتورة بقيمة ٧١١ دولارًا وفرًا وأخرى بقيمة ٧٠٦ دولارات خسارة في محاكاة الاتصالات؟",
+      "cta2": "احسب وقت المراجعة"
     }
   }
 }

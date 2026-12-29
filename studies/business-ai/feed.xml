@@ -3,7 +3,7 @@
   <id>https://a-samadi.com/studies/business-ai/feed.xml</id>
   <title>Business AI research · Ahmadreza Samadi</title>
   <subtitle>Studies, tests and a buyer’s guide for teams using AI at work.</subtitle>
-  <updated>2026-12-29T09:21:45Z</updated>
+  <updated>2026-12-29T09:51:16Z</updated>
   <link href="https://a-samadi.com/studies/business-ai/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://a-samadi.com/studies/business-ai/" rel="alternate" type="text/html" />
   <link href="https://a-samadi.com/studies/business-ai/references-en.ris" rel="related" type="application/x-research-info-systems" hreflang="en" title="Business AI references in English (RIS)" />
@@ -11,6 +11,18 @@
     <name>Ahmadreza Samadi</name>
     <uri>https://a-samadi.com/about.html</uri>
   </author>
+  <entry>
+    <id>https://a-samadi.com/studies/ai-retry-cost/</id>
+    <title>When do AI retries cost less than a human handoff?</title>
+    <updated>2026-12-29T09:51:16Z</updated>
+    <link href="https://a-samadi.com/studies/ai-retry-cost/" rel="alternate" type="text/html" hreflang="en" />
+    <author>
+      <name>Ahmadreza Samadi</name>
+      <uri>https://a-samadi.com/about.html</uri>
+    </author>
+    <link href="https://a-samadi.com/studies/ai-retry-cost/samadi-ai-retry-cost-en.ris" rel="related" hreflang="en" title="Cite this study (RIS)" />
+    <summary>Ahmadreza Samadi compares AI retry costs with human handoffs. In a fictional batch, the same ten successes can cost $35 extra or save $85.</summary>
+  </entry>
   <entry>
     <id>https://a-samadi.com/studies/ai-document-accuracy/</id>
     <title>A 97% average. Did 95% of files score at least 95%?</title>
@@ -106,18 +118,6 @@
     </author>
     <link href="https://a-samadi.com/studies/ai-time-savings/samadi-ai-time-savings-en.ris" rel="related" hreflang="en" title="Cite this study (RIS)" />
     <summary>Ahmadreza Samadi compares two fictional teams that each save 26 minutes a day with AI. One spends $150 less a month, the other $135 more. Try your own hours.</summary>
-  </entry>
-  <entry>
-    <id>https://a-samadi.com/studies/ai-retry-cost/</id>
-    <title>When do AI retries cost less than a human handoff?</title>
-    <updated>2026-12-29T00:30:30Z</updated>
-    <link href="https://a-samadi.com/studies/ai-retry-cost/" rel="alternate" type="text/html" hreflang="en" />
-    <author>
-      <name>Ahmadreza Samadi</name>
-      <uri>https://a-samadi.com/about.html</uri>
-    </author>
-    <link href="https://a-samadi.com/studies/ai-retry-cost/samadi-ai-retry-cost-en.ris" rel="related" hreflang="en" title="Cite this study (RIS)" />
-    <summary>Ahmadreza Samadi compares AI retry costs with human handoffs. In a fictional batch, the same ten successes can cost $35 extra or save $85.</summary>
   </entry>
   <entry>
     <id>https://a-samadi.com/studies/ai-construction-eu/</id>
