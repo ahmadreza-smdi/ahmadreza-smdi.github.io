@@ -126,6 +126,7 @@ def main():
             "tools/rag-hit-rate/index.html", "fa/tools/rag-hit-rate/index.html", "ar/tools/rag-hit-rate/index.html",
             "tools/ai-duplicate-charges/index.html", "fa/tools/ai-duplicate-charges/index.html", "ar/tools/ai-duplicate-charges/index.html",
             "tools/ai-document-sample/index.html", "fa/tools/ai-document-sample/index.html", "ar/tools/ai-document-sample/index.html",
+            "tools/index.html", "fa/tools/index.html", "ar/tools/index.html",
             "tools/ai-inventory-check/index.html", "fa/tools/ai-inventory-check/index.html", "ar/tools/ai-inventory-check/index.html",
             "tools/ai-use-by-firm-size/index.html", "fa/tools/ai-use-by-firm-size/index.html", "ar/tools/ai-use-by-firm-size/index.html",
             "tools/business-ai-data/index.html", "fa/tools/business-ai-data/index.html", "ar/tools/business-ai-data/index.html",

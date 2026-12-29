@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/tools/business-ai-data/"
 language: "ar"
 title: "دليل بيانات الذكاء الاصطناعي في الأعمال | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/tools/business-ai-data/#tool", "dateModified": "2026-12-29T19:23:11+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/tools/business-ai-data/#tool", "dateModified": "2026-12-29T22:11:46+03:30"}]
 ---
 
 # دليل بيانات الذكاء الاصطناعي في الأعمال
@@ -27,6 +27,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/business-ai-data/#tool", "date
 - [استخدام الشركات للذكاء الاصطناعي](https://a-samadi.com/ar/tools/business-ai-data/#adoption)
 
 [ما نسبة تأكيدات الحجز الخاطئة؟](https://a-samadi.com/ar/tools/business-ai-data/#rates)
+
+[ابحث عن حاسبة أو اختبار يناسب قرارك](https://a-samadi.com/ar/tools/)
 
 ## ابحث على جهازك
 

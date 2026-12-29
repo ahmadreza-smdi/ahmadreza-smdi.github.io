@@ -181,7 +181,8 @@
             "result": "The order confirmation still showed the correct $180 total. The quote had slipped to third place. In the main test with three results, all 32 previously complete files stayed complete.",
             "source": "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/retrieval-regression-v1.0.0/regression/README.md",
             "label": "Compare the two rankings",
-            "plan": "Try my AI pilot checklist"
+            "plan": "Try my AI pilot checklist",
+            "tools": "Choose a business AI evaluation tool"
           }
         },
         "fa": {

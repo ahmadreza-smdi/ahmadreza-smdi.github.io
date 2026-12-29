@@ -196,7 +196,9 @@ def render(data, page, language):
             '<div id="search-comparison">',
             f'<p>{escape(check["example"])} {escape(check["result"])} '
             f'<a href="{escape(check["source"], quote=True)}">{escape(check["label"])}</a>'
-            f' · <a href="{BASE}{prefix(language)}tools/ai-pilot-checklist/">{escape(check["plan"])}</a></p>',
+            f' · <a href="{BASE}{prefix(language)}tools/ai-pilot-checklist/">{escape(check["plan"])}</a>'
+            + (f' · <a href="{BASE}tools/">{escape(check["tools"])}</a>' if "tools" in check else "")
+            + '</p>',
             '</div>',
         ]
     if copy.get("identity_line"):

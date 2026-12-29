@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/tools/business-ai-data/"
 language: "en"
 title: "Business AI data finder | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/tools/business-ai-data/#tool", "dateModified": "2026-12-29T19:23:11+03:30"}]
+dates: [{"entity": "https://a-samadi.com/tools/business-ai-data/#tool", "dateModified": "2026-12-29T22:11:46+03:30"}]
 ---
 
 # Business AI data finder
@@ -27,6 +27,8 @@ Ahmadreza Samadi’s data finder covers 40 CSV files from 18 business AI studies
 - [Business AI adoption](https://a-samadi.com/tools/business-ai-data/#adoption)
 
 [What share of booking confirmations were wrong?](https://a-samadi.com/tools/business-ai-data/#rates)
+
+[Find a calculator or test for your next decision](https://a-samadi.com/tools/)
 
 ## Search on your device
 

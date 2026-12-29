@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/tools/ai-pilot-checklist/"
 language: "fa"
 title: "چک‌لیست ارزیابی آزمایشی هوش مصنوعی | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/tools/ai-pilot-checklist/#tool", "dateModified": "2026-12-29T21:36:05+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/tools/ai-pilot-checklist/#tool", "dateModified": "2026-12-29T22:11:46+03:30"}]
 ---
 
 # چک‌لیست ارزیابی آزمایشی هوش مصنوعی
@@ -37,6 +37,8 @@ dates: [{"entity": "https://a-samadi.com/fa/tools/ai-pilot-checklist/#tool", "da
 [دریافت هر سه نسخه (ZIP)](https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip)
 
 [جدول‌های منبع گزارش آزمایشی را پیدا کنید](https://a-samadi.com/fa/tools/business-ai-data/)
+
+[بر اساس مدارکی که دارید ابزار ارزیابی را انتخاب کنید](https://a-samadi.com/fa/tools/)
 
 [آیا دستیار فروش برای یک موجودی دوبار تعهد می‌دهد؟ دو سفارش را با ۱۲ عدد موجودی آزاد بسنجید.](https://a-samadi.com/fa/tools/ai-inventory-check/)
 

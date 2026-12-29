@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/tools/ai-pilot-checklist/"
 language: "ar"
 title: "قائمة تحقق لتجربة الذكاء الاصطناعي قبل الشراء | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/tools/ai-pilot-checklist/#tool", "dateModified": "2026-12-29T21:36:05+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/tools/ai-pilot-checklist/#tool", "dateModified": "2026-12-29T22:11:46+03:30"}]
 ---
 
 # قائمة تحقق لتجربة الذكاء الاصطناعي قبل الشراء
@@ -37,6 +37,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/ai-pilot-checklist/#tool", "da
 [نزّل النسخ الثلاث (ZIP)](https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip)
 
 [اعثر على جداول بيانات تقرير التجربة](https://a-samadi.com/ar/tools/business-ai-data/)
+
+[اختر أداة التقييم حسب الأدلة المتاحة لديك](https://a-samadi.com/ar/tools/)
 
 [هل يعِد مساعد المبيعات عميلين بالمخزون نفسه؟ جرّب طلبين مع ١٢ قطعة متاحة.](https://a-samadi.com/ar/tools/ai-inventory-check/)
 
