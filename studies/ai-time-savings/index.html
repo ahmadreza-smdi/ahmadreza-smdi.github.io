@@ -23,7 +23,7 @@
       "author": {
         "@id": "https://a-samadi.com/#person"
       },
-      "dateModified": "2026-12-29T07:23:53+03:30",
+      "dateModified": "2026-12-29T19:50:18+03:30",
       "isAccessibleForFree": true,
       "breadcrumb": {
         "@id": "https://a-samadi.com/studies/ai-time-savings/#breadcrumbs"
@@ -202,6 +202,14 @@
 <p>A fixed salary can stay the same even if you free up hours. This calculation assumes a single rate with no minimum bill or included hours.</p>
 <p><a href="https://a-samadi.com/studies/ai-time-savings/Samadi-AI-Invoices-1.0.zip">Download the offline calculator, code and tests · ZIP</a></p>
 <p>Extract the ZIP and open English.html. Enter the number of days, then minutes before and after per day. Use a new line for each pattern. The calculator works offline.</p></section>
+<section class="narrow" id="review-time"><h2>Would two hours cover the reviews?</h2>
+<p>In a separate analysis, Ahmadreza Samadi counted change requests in 16 batches of 114 simulated retail conversations. At one minute per check, every batch fits a two-hour budget if a reviewer checks each conversation with changes once. None fits if the reviewer checks every request.</p>
+<table data-markdown-table><caption>Review time per batch at one minute per check</caption><thead><tr><th scope="col">What gets a check</th><th scope="col">Minutes</th><th scope="col">Batches within two hours</th></tr></thead><tbody><tr><th scope="row">Conversation with changes</th><td>95–106</td><td>16</td></tr>
+<tr><th scope="row">Order within a conversation</th><td>136–159</td><td>0</td></tr>
+<tr><th scope="row">Each change request</th><td>152–190</td><td>0</td></tr>
+<tr><th scope="row">Requests on successful runs only</th><td>104–139</td><td>8</td></tr></tbody></table>
+<p>One conversation covered three orders and four requests. A report limited to successful runs makes 8 batches look manageable. Ask for the full log before estimating the bill. The time is hypothetical. Use the same conversations for each rule and keep all required approvals in your trial.</p>
+<p><a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/approval-workload-v1.0.0/approvals/README.md">Check the calculation and try a different review time</a> · <a href="https://github.com/sierra-research/tau2-bench/tree/9daa383b5fe51615248e320759c86a9e100ba5fa/data/tau2/results/final">June 2025 retail simulations on GitHub</a></p></section>
 <section class="narrow" id="method"><h2>What can the average tell you?</h2>
 <p>Ahmadreza Samadi compares 20 fictional schedules that each cut work from 1,720 to 1,200 minutes. Under daily rounding, every reduction from 1 to 20 billed half hours is possible. <a href="https://a-samadi.com/studies/ai-time-savings/schedules.csv">All 20 schedules in cents · CSV</a></p>
 <details><summary>How to build all 20 schedules</summary>

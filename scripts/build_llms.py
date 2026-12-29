@@ -156,6 +156,7 @@ SOURCE_NOTES = {
         'Ahmadreza Samadi compares 20 fictional schedules that each cut work from 1,720 to 1,200 minutes. Under daily rounding, every reduction from 1 to 20 billed half hours is possible.',
         'A fixed salary can stay the same even if you free up hours. This calculation assumes a single rate with no minimum bill or included hours.',
         'Only the 26-minute figure comes from the experiment. The prices and schedules are fictional. No company savings were measured.',
+        'In a separate analysis, Ahmadreza Samadi counted change requests in 16 batches of 114 simulated retail conversations. At one minute per check, every batch fits a two-hour budget if a reviewer checks each conversation with changes once. None fits if the reviewer checks every request.',
     ),
     'studies/ai-repeat-purchase/': (
         'Ahmadreza Samadi compared two ranking rules and two logistic regression models on UCI Online Retail. At 50 places per period the model with spend found 184 hits in 200 places. The model without spend found 185.',

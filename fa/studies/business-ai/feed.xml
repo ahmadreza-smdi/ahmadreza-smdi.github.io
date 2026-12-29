@@ -3,7 +3,7 @@
   <id>https://a-samadi.com/fa/studies/business-ai/feed.xml</id>
   <title>پژوهش‌های هوش مصنوعی در کسب‌وکار · احمدرضا صمدی</title>
   <subtitle>پژوهش‌ها، آزمون‌ها و راهنمای خرید برای تیم‌هایی که در کارشان از هوش مصنوعی استفاده می‌کنند.</subtitle>
-  <updated>2026-12-29T14:25:44Z</updated>
+  <updated>2026-12-29T16:20:18Z</updated>
   <link href="https://a-samadi.com/fa/studies/business-ai/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://a-samadi.com/fa/studies/business-ai/" rel="alternate" type="text/html" />
   <link href="https://a-samadi.com/studies/business-ai/references-fa.ris" rel="related" type="application/x-research-info-systems" hreflang="fa" title="منابع فارسی هوش مصنوعی در کسب‌وکار (RIS)" />
@@ -11,6 +11,18 @@
     <name>احمدرضا صمدی</name>
     <uri>https://a-samadi.com/fa/about.html</uri>
   </author>
+  <entry>
+    <id>https://a-samadi.com/fa/studies/ai-time-savings/</id>
+    <title>اگر هوش مصنوعی روزی ۲۶ دقیقه وقت آزاد کند، هزینه کمتر می‌شود؟</title>
+    <updated>2026-12-29T16:20:18Z</updated>
+    <link href="https://a-samadi.com/fa/studies/ai-time-savings/" rel="alternate" type="text/html" hreflang="fa" />
+    <author>
+      <name>احمدرضا صمدی</name>
+      <uri>https://a-samadi.com/fa/about.html</uri>
+    </author>
+    <link href="https://a-samadi.com/fa/studies/ai-time-savings/samadi-ai-time-savings-fa.ris" rel="related" hreflang="fa" title="استناد به این پژوهش (RIS)" />
+    <summary>احمدرضا صمدی دو تیم فرضی را مقایسه می‌کند که روزانه ۲۶ دقیقه با هوش مصنوعی صرفه‌جویی می‌کنند. هزینهٔ یکی ۱۵۰ دلار کمتر و دیگری ۱۳۵ دلار بیشتر می‌شود.</summary>
+  </entry>
   <entry>
     <id>https://a-samadi.com/fa/studies/ai-vendor-scorecard/</id>
     <title>دو سامانه امتیاز یکسان دارند. کدام پرونده‌ها را بررسی می‌کنید؟</title>
@@ -106,18 +118,6 @@
     </author>
     <link href="https://a-samadi.com/fa/studies/ai-repeat-purchase/samadi-ai-repeat-purchase-fa.ris" rel="related" hreflang="fa" title="استناد به این پژوهش (RIS)" />
     <summary>احمدرضا صمدی مدل RFM را با یک قاعدهٔ ساده روی داده‌های منتشرشده در UCI مقایسه می‌کند. چرا مدلی که با ظرفیت ۱۰۰ مورد جلو می‌افتد، در ۵۰ مورد عقب می‌ماند؟</summary>
-  </entry>
-  <entry>
-    <id>https://a-samadi.com/fa/studies/ai-time-savings/</id>
-    <title>اگر هوش مصنوعی روزی ۲۶ دقیقه وقت آزاد کند، هزینه کمتر می‌شود؟</title>
-    <updated>2026-12-29T03:53:53Z</updated>
-    <link href="https://a-samadi.com/fa/studies/ai-time-savings/" rel="alternate" type="text/html" hreflang="fa" />
-    <author>
-      <name>احمدرضا صمدی</name>
-      <uri>https://a-samadi.com/fa/about.html</uri>
-    </author>
-    <link href="https://a-samadi.com/fa/studies/ai-time-savings/samadi-ai-time-savings-fa.ris" rel="related" hreflang="fa" title="استناد به این پژوهش (RIS)" />
-    <summary>احمدرضا صمدی دو تیم فرضی را مقایسه می‌کند که روزانه ۲۶ دقیقه با هوش مصنوعی صرفه‌جویی می‌کنند. هزینهٔ یکی ۱۵۰ دلار کمتر و دیگری ۱۳۵ دلار بیشتر می‌شود.</summary>
   </entry>
   <entry>
     <id>https://a-samadi.com/fa/studies/ai-construction-eu/</id>
