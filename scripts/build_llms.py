@@ -622,10 +622,16 @@ REVIEW_LIST_SOURCES = (
 )
 
 
+ORDER_REVIEW_SOURCES = (
+    BASE + 'studies/ai-time-savings/#review-time',
+    'https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/approval-workload-v1.0.0/citation.ris',
+)
+
+
 def passage_link(match, path):
-    # Preserve the specific checklist section and the tagged evidence beside the press example.
+    # Keep the evidence links beside each workload example in the press kit.
     if path == 'press.html' and any(match.group(0) == f'[{match.group(1)}]({url})'
-                                    for url in REVIEW_LIST_SOURCES):
+                                    for url in REVIEW_LIST_SOURCES + ORDER_REVIEW_SOURCES):
         return match.group(0)
     # Local pages already appear in the catalogue. Keep the specific external
     # files that allow a reader to check the fictional trial in this passage.

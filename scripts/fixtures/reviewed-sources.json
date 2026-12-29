@@ -5495,7 +5495,7 @@
     ]
   },
   "now.html": {
-    "prose_sha256": "44e5b94ef005bc15079af368382b3061bf52dd7522650571887a640acd07d027",
+    "prose_sha256": "ef87909949ba98db188611a7212751e854b8eeb662d5bfe02a072f4d5bc8db0d",
     "references": [
       "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/retrieval-regression-v1.0.0/regression/README.md",
       "https://a-samadi.com/tools/ai-pilot-checklist/",
@@ -5505,6 +5505,8 @@
       "https://a-samadi.com/watch/business-ai-evaluation-cases.html",
       "https://a-samadi.com/tools/ai-support-retest/",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/support-target-v1.0.0",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/approval-workload-v1.0.0/approvals/README.md#follow-one-conversation",
+      "/studies/ai-time-savings/#review-time",
       "/studies/ai-vendor-scorecard/#try",
       "/studies/ai-repeat-purchase/#next",
       "/studies/ai-multilingual-search-evaluation/#repair",
@@ -5551,6 +5553,13 @@
         "sha256": "e35764f16a76add12be45b84feed8d4b320bf91118f1e416b2556af13059a863",
         "sources": [
           "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/support-target-v1.0.0"
+        ]
+      },
+      {
+        "sha256": "533291e8c11cff346ac8e5695b8b0226e4eea1dac88bb1b1f6a233373696131f",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/approval-workload-v1.0.0/approvals/README.md#follow-one-conversation",
+          "/studies/ai-time-savings/#review-time"
         ]
       },
       {
@@ -5604,7 +5613,7 @@
     ]
   },
   "press.html": {
-    "prose_sha256": "53d0278c0da0119d4e85f46e0e21d479eb99df472b0d16f4d3438fd24e079ed4",
+    "prose_sha256": "e252459433319636da98dbf4454556a3d88bf05d202a25d8bbf51311978a6031",
     "references": [
       "https://a-samadi.com/press.html#founder-roles",
       "/studies/business-ai/#photo-test",
@@ -5633,6 +5642,8 @@
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/support-target-v1.0.0/Samadi-Support-Target.ris",
       "/tools/ai-pilot-checklist/#human-review",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/handoff-audit-v1.0.0/examples/handoffs/README.md",
+      "/studies/ai-time-savings/#review-time",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/approval-workload-v1.0.0/citation.ris",
       "https://a-samadi.com/studies/ai-real-estate-eu/#rates",
       "https://a-samadi.com/studies/ai-construction-eu/#rates",
       "https://a-samadi.com/studies/ai-transport-storage-eu/#rates",
@@ -5782,6 +5793,13 @@
         "sources": [
           "/tools/ai-pilot-checklist/#human-review",
           "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/handoff-audit-v1.0.0/examples/handoffs/README.md"
+        ]
+      },
+      {
+        "sha256": "1c468cd9e26d52a08706362e135bb38cdd4bfe2c6a9810c9fef5b0facb8602e8",
+        "sources": [
+          "/studies/ai-time-savings/#review-time",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/approval-workload-v1.0.0/citation.ris"
         ]
       },
       {

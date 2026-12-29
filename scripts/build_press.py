@@ -40,6 +40,19 @@ def review_lists():
                 overlap=both, gap=abs(b - a), switched=a + b)
 
 
+def order_reviews():
+    """Compare review units in the archived GPT-4.1 retail runs."""
+    path = ROOT / 'scripts/fixtures/order-review-summary.csv'
+    with path.open(encoding='ascii', newline='') as stream:
+        row, = [r for r in csv.DictReader(stream)
+                if (r['agent'], r['trial'], r['result']) == ('gpt-4.1-2025-04-14', 'all', 'all')]
+    runs, active, requests = (int(row[k]) for k in ('runs', 'active', 'requests'))
+    if (runs, active, requests) != (456, 403, 696):
+        raise ValueError('Check the archived retail sample before citing it')
+    hours, minutes = divmod(requests - active, 60)
+    return dict(runs=runs, active=active, requests=requests, hours=hours, minutes=minutes)
+
+
 def validate(data):
     public_bio = (ROOT / 'assets/profile/ahmadreza-samadi-bio.txt').read_text()
     short = public_bio.split('SHORT BIOGRAPHY\n\n', 1)[1].split('\n\nEXTENDED BIOGRAPHY', 1)[0].strip()
@@ -216,6 +229,13 @@ def brand_identity(data, lang):
             f'<p>{escape(handoff["finding"].format(**review_lists()))} '
             f'<a href="/tools/ai-pilot-checklist/#human-review">{escape(handoff["check"])}</a> · '
             f'<a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/handoff-audit-v1.0.0/examples/handoffs/README.md">{escape(handoff["source"])}</a></p>',
+        ])
+        orders = labels['orders']
+        parts.extend([
+            f'<h3 id="order-reviews">{escape(orders["heading"])}</h3>',
+            f'<p>{escape(orders["finding"].format(**order_reviews()))} '
+            f'<a href="/studies/ai-time-savings/#review-time">{escape(orders["check"])}</a> · '
+            f'<a href="https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/approval-workload-v1.0.0/citation.ris">{escape(orders["source"])}</a></p>',
         ])
         parts.append(f'<h3>{escape(labels["example_heading"])}</h3>')
         market = labels['market_rates']
