@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/ai-time-savings/"
 language: "fa"
 title: "آیا هوش مصنوعی هزینه را کم می‌کند؟ | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/ai-time-savings/#page", "datePublished": "2026-12-29T01:04:09+03:30", "dateModified": "2026-12-29T20:22:19+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/ai-time-savings/#page", "datePublished": "2026-12-29T01:04:09+03:30", "dateModified": "2026-12-29T21:07:37+03:30"}]
 ---
 
 هزینهٔ هوش مصنوعی · مثال عددی
@@ -90,6 +90,22 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-time-savings/#page", "dat
 [بررسی محاسبات و امتحان زمان‌های دیگر](https://github.com/ahmadreza-smdi/ai-decision-check/blob/approval-workload-v1.0.0/approvals/README.fa.md) · [داده‌های شبیه‌سازی فروشگاهی ژوئن ۲۰۲۵ در گیت‌هاب](https://github.com/sierra-research/tau2-bench/tree/9daa383b5fe51615248e320759c86a9e100ba5fa/data/tau2/results/final)
 
 [آیا با وجود کافی بودن کل ساعت‌ها، یک نوبت شلوغ وقت کم می‌آورد؟ ظرفیت بازبینی را حساب کنید](https://a-samadi.com/fa/tools/ai-review-capacity/#example)
+
+## بررسی موارد مردود و خطاهای ابزار چقدر وقت می‌گیرد؟
+
+احمدرضا صمدی در شبیه‌سازی فروشگاه دید که از ۲۳۶ اجرای دارای خطای تغییر سفارش، ۱۳۱ اجرا قبول شده‌اند. بررسی موارد مردود به‌تنهایی این ۱۳۱ اجرا را از قلم می‌اندازد. اگر بررسی هر اجرا یک دقیقه طول بکشد، برای بررسی همهٔ موارد مردود و همهٔ اجراهای دارای خطا در مجموع ۶۳۱ دقیقه وقت لازم است.
+
+زمان بازبینی در میان ۱۸۲۴ اجرای شبیه‌سازی‌شده با فرض یک دقیقه برای هر بررسی
+
+| گروه انتخابی | دقیقه | اجراهای دارای خطا در گروه |
+| --- | --- | --- |
+| موارد مردود | ۵۰۰ | ۱۰۵ |
+| موارد دارای خطای تغییر سفارش | ۲۳۶ | ۲۳۶ |
+| دست‌کم یکی از دو شرط | ۶۳۱ | ۲۳۶ |
+
+چرا ۵۰۰ و ۲۳۶ را با هم جمع نکنیم؟ چون ۱۰۵ اجرا در هر دو فهرست آمده‌اند. فهرست‌ها را با نام مدل، شمارهٔ دور و شناسهٔ پرونده به هم وصل کنید و هر اجرا را فقط یک بار بشمارید. گاهی ابزار درخواستی را به‌درستی رد می‌کند و خطا ثبت می‌شود. زمان یک دقیقه فرضی است و عملکرد هیچ بازبینی زمان‌سنجی نشده است.
+
+[مقایسهٔ دو اجرای قبول‌شده](https://github.com/ahmadreza-smdi/ai-decision-check/blob/tool-errors-v1.0.0/tool-errors/README.fa.md) · [دریافت داده‌ها و نمایشگر آفلاین](https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/tool-errors-v1.0.0)
 
 ## از میانگین چه می‌فهمیم؟
 

@@ -23,7 +23,7 @@
       "author": {
         "@id": "https://a-samadi.com/#person"
       },
-      "dateModified": "2026-12-29T20:22:19+03:30",
+      "dateModified": "2026-12-29T21:07:37+03:30",
       "isAccessibleForFree": true,
       "breadcrumb": {
         "@id": "https://a-samadi.com/studies/ai-time-savings/#breadcrumbs"
@@ -211,6 +211,13 @@
 <p>One conversation covered three orders and four requests. A report limited to successful runs makes 8 batches look manageable. Ask for the full log before estimating the bill. The time is hypothetical. Use the same conversations for each rule and keep all required approvals in your trial.</p>
 <p><a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/approval-workload-v1.0.0/approvals/README.md">Check the calculation and try a different review time</a> · <a href="https://github.com/sierra-research/tau2-bench/tree/9daa383b5fe51615248e320759c86a9e100ba5fa/data/tau2/results/final">June 2025 retail simulations on GitHub</a></p>
 <p><a href="https://a-samadi.com/tools/ai-review-capacity/#example">Can one busy batch miss its deadline even when total hours look sufficient? Try the human review capacity calculator</a></p></section>
+<section class="narrow" id="tool-errors"><h2>How long would it take to review failures and tool errors?</h2>
+<p>Ahmadreza Samadi found that 131 of 236 simulated retail runs with an error on an order change still passed. Reviewing only failed runs would skip those 131. At one minute per run, checking every failure and every run with a flagged reply would take 631 minutes.</p>
+<table data-markdown-table><caption>Review time for 1824 simulated runs at one minute each</caption><thead><tr><th scope="col">Runs selected</th><th scope="col">Minutes</th><th scope="col">Runs with a flag included</th></tr></thead><tbody><tr><th scope="row">Failed the task</th><td>500</td><td>105</td></tr>
+<tr><th scope="row">Had an order tool error</th><td>236</td><td>236</td></tr>
+<tr><th scope="row">Either or both</th><td>631</td><td>236</td></tr></tbody></table>
+<p>Why not add 500 and 236? The two lists share 105 runs. Join them by model, round and case, then count each run once. A tool can flag a request it correctly refused. The minute is an assumption. No reviewer was timed.</p>
+<p><a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/tool-errors-v1.0.0/tool-errors/README.md">Compare two passing runs</a> · <a href="https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/tool-errors-v1.0.0">Download data and the offline reader</a></p></section>
 <section class="narrow" id="method"><h2>What can the average tell you?</h2>
 <p>Ahmadreza Samadi compares 20 fictional schedules that each cut work from 1,720 to 1,200 minutes. Under daily rounding, every reduction from 1 to 20 billed half hours is possible. <a href="https://a-samadi.com/studies/ai-time-savings/schedules.csv">All 20 schedules in cents · CSV</a></p>
 <details><summary>How to build all 20 schedules</summary>

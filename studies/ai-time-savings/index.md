@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-time-savings/"
 language: "en"
 title: "Will AI time savings cut your bill? | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-time-savings/#page", "datePublished": "2026-12-29T01:04:09+03:30", "dateModified": "2026-12-29T20:22:19+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-time-savings/#page", "datePublished": "2026-12-29T01:04:09+03:30", "dateModified": "2026-12-29T21:07:37+03:30"}]
 ---
 
 AI costs · Worked example
@@ -90,6 +90,22 @@ One conversation covered three orders and four requests. A report limited to suc
 [Check the calculation and try a different review time](https://github.com/ahmadreza-smdi/ai-decision-check/blob/approval-workload-v1.0.0/approvals/README.md) · [June 2025 retail simulations on GitHub](https://github.com/sierra-research/tau2-bench/tree/9daa383b5fe51615248e320759c86a9e100ba5fa/data/tau2/results/final)
 
 [Can one busy batch miss its deadline even when total hours look sufficient? Try the human review capacity calculator](https://a-samadi.com/tools/ai-review-capacity/#example)
+
+## How long would it take to review failures and tool errors?
+
+Ahmadreza Samadi found that 131 of 236 simulated retail runs with an error on an order change still passed. Reviewing only failed runs would skip those 131. At one minute per run, checking every failure and every run with a flagged reply would take 631 minutes.
+
+Review time for 1824 simulated runs at one minute each
+
+| Runs selected | Minutes | Runs with a flag included |
+| --- | --- | --- |
+| Failed the task | 500 | 105 |
+| Had an order tool error | 236 | 236 |
+| Either or both | 631 | 236 |
+
+Why not add 500 and 236? The two lists share 105 runs. Join them by model, round and case, then count each run once. A tool can flag a request it correctly refused. The minute is an assumption. No reviewer was timed.
+
+[Compare two passing runs](https://github.com/ahmadreza-smdi/ai-decision-check/blob/tool-errors-v1.0.0/tool-errors/README.md) · [Download data and the offline reader](https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/tool-errors-v1.0.0)
 
 ## What can the average tell you?
 
