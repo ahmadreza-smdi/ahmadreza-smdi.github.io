@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-adoption-gap/"
 language: "en"
 title: "Are small firms catching up on AI in Europe?"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-adoption-gap/#page", "dateModified": "2026-12-28T23:00:11+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-adoption-gap/#page", "dateModified": "2026-12-29T11:43:50+03:30"}]
 ---
 
 Business AI in Europe · 2025–26
@@ -81,6 +81,8 @@ Reasons for considering AI without using it · EU, 2026 (%)
 ## Check your country’s figures
 
 Choose a country for the four rates and the arithmetic. The gap is the large-firm share minus the small-firm share. The Netherlands appears separately because of a flag in the source table.
+
+[Which size group had the largest increase in AI use? Compare three sizes over two years of change.](https://a-samadi.com/tools/ai-use-by-firm-size/)
 
 ### Wider gaps · 19 countries
 

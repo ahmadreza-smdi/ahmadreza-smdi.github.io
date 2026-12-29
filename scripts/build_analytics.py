@@ -121,6 +121,7 @@ def main():
             "studies/ai-citation-stability/index.html", "fa/studies/ai-citation-stability/index.html", "ar/studies/ai-citation-stability/index.html",
             "studies/ai-booking-confirmations/index.html", "fa/studies/ai-booking-confirmations/index.html", "ar/studies/ai-booking-confirmations/index.html",
             "tools/ai-document-sample/index.html", "fa/tools/ai-document-sample/index.html", "ar/tools/ai-document-sample/index.html",
+            "tools/ai-use-by-firm-size/index.html", "fa/tools/ai-use-by-firm-size/index.html", "ar/tools/ai-use-by-firm-size/index.html",
             "tools/business-ai-data/index.html", "fa/tools/business-ai-data/index.html", "ar/tools/business-ai-data/index.html",
             "tools/ai-pilot-checklist/index.html", "fa/tools/ai-pilot-checklist/index.html", "ar/tools/ai-pilot-checklist/index.html",
             "studies/ai-vendor-scorecard/index.html", "fa/studies/ai-vendor-scorecard/index.html", "ar/studies/ai-vendor-scorecard/index.html",

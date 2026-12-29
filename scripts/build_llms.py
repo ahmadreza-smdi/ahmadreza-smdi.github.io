@@ -69,6 +69,7 @@ BUSINESS_PATHS = (
     'tools/ai-support-retest/',
     'tools/ai-pilot-checklist/',
     'tools/business-ai-data/',
+    'tools/ai-use-by-firm-size/',
     'tools/ai-document-sample/',
     'tools/review-ai-answers/',
     'writing/compare-two-documents/',
@@ -82,6 +83,11 @@ BUSINESS_PATHS = (
 # Keep findings, scope and caveats together. Check every sentence against visible
 # source copy. A missing qualification needs review, never silent removal.
 SOURCE_NOTES = {
+    'tools/ai-use-by-firm-size/': (
+        'In Ahmadreza Samadi’s comparison of Eurostat data, large firms reported the highest AI use in all 25 EU countries with comparable figures in 2026. Medium-sized firms recorded the largest increase in percentage points in 13 of those countries in 2025–26, up from four in 2024–25.',
+        'Eurostat counts firms in selected industries that report using at least one listed AI technology. Size includes employees and self-employed people. These surveys measure use. They cannot establish productivity gains or profit.',
+        'The Netherlands has a series break for small firms in 2025. Portugal has no published 2026 rate for medium firms. Both countries are outside both counts so the same 25 countries enter each comparison.',
+    ),
     'tools/ai-document-sample/': (
         'In Ahmadreza Samadi’s analysis of fictional English records, testing only two-document cases would miss 9 of the 13 replies that silently picked one side of a conflict. The original question went to three models with every record present.',
         'All 13 silent choices came from GPT-6-Luna. The other models were GPT-6.2-Sol and GPT-6.3-Astra. The published key marks 11 cases in the second group as hard and just one in the first. The comparison cannot isolate an effect of document count.',
@@ -247,6 +253,7 @@ SOURCE_NOTES = {
     ),
 }
 STUDY_FILES = {
+    'tools/ai-use-by-firm-size/': ('Samadi-AI-by-Size-1.0.zip', 'ai-by-size.csv'),
     'tools/ai-document-sample/': ('Samadi-Document-Sample-1.0.zip', 'comparison.csv'),
     'tools/business-ai-data/': ('Samadi-Data-Finder-1.0.zip', 'confirmation-rates.csv', 'datapackage.json'),
     'tools/ai-pilot-checklist/': ('Samadi-AI-Pilot-Checklist-1.0.zip',),

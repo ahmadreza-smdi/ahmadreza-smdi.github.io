@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/tools/business-ai-data/"
 language: "ar"
 title: "دليل بيانات الذكاء الاصطناعي في الأعمال | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/tools/business-ai-data/#tool", "dateModified": "2026-12-29T11:07:32+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/tools/business-ai-data/#tool", "dateModified": "2026-12-29T11:43:50+03:30"}]
 ---
 
 # دليل بيانات الذكاء الاصطناعي في الأعمال
@@ -137,6 +137,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/business-ai-data/#tool", "date
 توزيع واحد للأسعار على المشكلات · ٧ صف بيانات · [seven-quotes.csv](https://a-samadi.com/studies/ai-cost-per-resolution/seven-quotes.csv) · [الدراسة](https://a-samadi.com/ar/studies/ai-cost-per-resolution/)
 
 ## استخدام الشركات للذكاء الاصطناعي
+
+[قارن الشركات الصغيرة والمتوسطة والكبيرة في دول الاتحاد الأوروبي الـ٢٧ من ٢٠٢٤ إلى ٢٠٢٦](https://a-samadi.com/ar/tools/ai-use-by-firm-size/#countries)
 
 مجموعة في المسح عبر السنوات والاستخدامات · ١١٩٢ صف بيانات · [groups.csv](https://a-samadi.com/studies/business-ai-adoption/groups.csv) · [الدراسة بالإنجليزية](https://a-samadi.com/studies/business-ai-adoption/)
 

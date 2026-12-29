@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/tools/business-ai-data/"
 language: "en"
 title: "Business AI data finder | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/tools/business-ai-data/#tool", "dateModified": "2026-12-29T11:07:32+03:30"}]
+dates: [{"entity": "https://a-samadi.com/tools/business-ai-data/#tool", "dateModified": "2026-12-29T11:43:50+03:30"}]
 ---
 
 # Business AI data finder
@@ -137,6 +137,8 @@ One support issue under one plan · 24 data rows · [tickets.csv](https://a-sama
 One assignment of prices to issues · 7 data rows · [seven-quotes.csv](https://a-samadi.com/studies/ai-cost-per-resolution/seven-quotes.csv) · [Study](https://a-samadi.com/studies/ai-cost-per-resolution/)
 
 ## Business AI adoption
+
+[Compare small, medium and large firms in all 27 EU countries from 2024 to 2026](https://a-samadi.com/tools/ai-use-by-firm-size/#countries)
 
 Survey group across years and uses · 1192 data rows · [groups.csv](https://a-samadi.com/studies/business-ai-adoption/groups.csv) · [Study](https://a-samadi.com/studies/business-ai-adoption/)
 
