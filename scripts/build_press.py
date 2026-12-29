@@ -237,6 +237,13 @@ def brand_identity(data, lang):
             f'<a href="/studies/ai-time-savings/#review-time">{escape(orders["check"])}</a> · '
             f'<a href="https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/approval-workload-v1.0.0/citation.ris">{escape(orders["source"])}</a></p>',
         ])
+        rates = labels['tool_rates']
+        parts.extend([
+            f'<h3 id="order-tool-errors">{escape(rates["heading"])}</h3>',
+            f'<p>{escape(rates["finding"])} '
+            f'<a href="/tools/ai-tool-error-rate/#example">{escape(rates["calculator"])}</a> · '
+            f'<a href="/studies/ai-time-savings/#tool-errors">{escape(rates["budget"])}</a></p>',
+        ])
         parts.append(f'<h3>{escape(labels["example_heading"])}</h3>')
         market = labels['market_rates']
         parts.append(f'<p id="market-rates">{escape(market["before"])}'

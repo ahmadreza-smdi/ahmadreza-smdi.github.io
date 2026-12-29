@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/ai-time-savings/"
 language: "fa"
 title: "آیا هوش مصنوعی هزینه را کم می‌کند؟ | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/ai-time-savings/#page", "datePublished": "2026-12-29T01:04:09+03:30", "dateModified": "2026-12-29T21:07:37+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/ai-time-savings/#page", "datePublished": "2026-12-29T01:04:09+03:30", "dateModified": "2026-12-29T21:36:05+03:30"}]
 ---
 
 هزینهٔ هوش مصنوعی · مثال عددی
@@ -106,6 +106,8 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-time-savings/#page", "dat
 چرا ۵۰۰ و ۲۳۶ را با هم جمع نکنیم؟ چون ۱۰۵ اجرا در هر دو فهرست آمده‌اند. فهرست‌ها را با نام مدل، شمارهٔ دور و شناسهٔ پرونده به هم وصل کنید و هر اجرا را فقط یک بار بشمارید. گاهی ابزار درخواستی را به‌درستی رد می‌کند و خطا ثبت می‌شود. زمان یک دقیقه فرضی است و عملکرد هیچ بازبینی زمان‌سنجی نشده است.
 
 [مقایسهٔ دو اجرای قبول‌شده](https://github.com/ahmadreza-smdi/ai-decision-check/blob/tool-errors-v1.0.0/tool-errors/README.fa.md) · [دریافت داده‌ها و نمایشگر آفلاین](https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/tool-errors-v1.0.0)
+
+[محاسبهٔ نرخ خطا به‌ازای هر فراخوانی ابزار و هر اجرا](https://a-samadi.com/fa/tools/ai-tool-error-rate/)
 
 ## از میانگین چه می‌فهمیم؟
 

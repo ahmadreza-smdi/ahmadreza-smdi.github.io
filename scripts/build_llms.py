@@ -73,6 +73,7 @@ BUSINESS_PATHS = (
     'tools/ai-inventory-check/',
     'tools/ai-document-sample/',
     'tools/ai-review-capacity/',
+    'tools/ai-tool-error-rate/',
     'tools/ai-duplicate-charges/',
     'tools/rag-hit-rate/',
     'tools/review-ai-answers/',
@@ -87,6 +88,11 @@ BUSINESS_PATHS = (
 # Keep findings, scope and caveats together. Check every sentence against visible
 # source copy. A missing qualification needs review, never silent removal.
 SOURCE_NOTES = {
+    'tools/ai-tool-error-rate/': (
+        'In 1,824 simulated retail runs, 280 of 2,757 order change calls returned an error (10.2%). Of the 1,607 runs that requested a change, 236 had at least one such reply (14.7%).',
+        'Seven runs had errors on two different kinds of change. Count each of those runs once across all six kinds and the total falls from 243 to 236.',
+        'The June 2025 τ²-bench retail archive repeats 114 simulated tasks four times for each of four configurations. The calculation covers six order changes. Of the 236 flagged runs, 131 passed the task. This test does not measure customer harm or production reliability.',
+    ),
     'tools/ai-review-capacity/': (
         'At one minute per check, 720 minutes cover 717 requests to change an order. But if each batch has its own deadline, 2 of the four simulated batches need a combined 6 extra minutes.',
         'The first and fourth periods leave 9 minutes unused. The second needs 5 extra minutes and the third needs 1. Pooling all four periods would show 3 minutes left.',
@@ -288,6 +294,7 @@ SOURCE_NOTES = {
     ),
 }
 STUDY_FILES = {
+    'tools/ai-tool-error-rate/': ('Samadi-Tool-Rates-1.0.zip', 'rates.csv'),
     'tools/ai-review-capacity/': ('Samadi-Review-Capacity-1.0.zip', 'capacity.csv'),
     'tools/ai-duplicate-charges/': ('Samadi-Duplicate-Charges-1.0.zip', 'checks.csv'),
     'tools/rag-hit-rate/': ('Samadi-Retrieval-Depth-1.0.zip', 'depth.csv'),
@@ -636,10 +643,13 @@ ORDER_REVIEW_SOURCES = (
 )
 
 
+TOOL_RATE_SOURCES = (BASE + 'tools/ai-tool-error-rate/#example', BASE + 'studies/ai-time-savings/#tool-errors')
+
+
 def passage_link(match, path):
     # Keep the evidence links beside each workload example in the press kit.
     if path == 'press.html' and any(match.group(0) == f'[{match.group(1)}]({url})'
-                                    for url in REVIEW_LIST_SOURCES + ORDER_REVIEW_SOURCES):
+                                    for url in REVIEW_LIST_SOURCES + ORDER_REVIEW_SOURCES + TOOL_RATE_SOURCES):
         return match.group(0)
     # Local pages already appear in the catalogue. Keep the specific external
     # files that allow a reader to check the fictional trial in this passage.

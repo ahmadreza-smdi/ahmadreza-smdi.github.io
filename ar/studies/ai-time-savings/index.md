@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/ai-time-savings/"
 language: "ar"
 title: "هل يقلل الذكاء الاصطناعي فاتورتك؟ | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/ai-time-savings/#page", "datePublished": "2026-12-29T01:04:09+03:30", "dateModified": "2026-12-29T21:07:37+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/ai-time-savings/#page", "datePublished": "2026-12-29T01:04:09+03:30", "dateModified": "2026-12-29T21:36:05+03:30"}]
 ---
 
 تكلفة الذكاء الاصطناعي · مثال حسابي
@@ -106,6 +106,8 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-time-savings/#page", "dat
 لماذا لا نجمع ٥٠٠ و٢٣٦؟ لأن ١٠٥ محاولات تظهر في القائمتين. اربط السجلات باسم النموذج ورقم الجولة ومعرّف المهمة واحسب كل محاولة مرة واحدة. قد ترفض الأداة طلبًا على نحو صحيح وتسجّل خطأ. الدقيقة افتراض ولم نقس وقت أي مراجع.
 
 [قارن محاولتين ناجحتين](https://github.com/ahmadreza-smdi/ai-decision-check/blob/tool-errors-v1.0.0/tool-errors/README.ar.md) · [تنزيل البيانات والعارض للعمل دون اتصال](https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/tool-errors-v1.0.0)
+
+[احسب معدل الخطأ لكل استدعاء أداة ولكل تجربة](https://a-samadi.com/ar/tools/ai-tool-error-rate/)
 
 ## ماذا يخبرنا المتوسط؟
 

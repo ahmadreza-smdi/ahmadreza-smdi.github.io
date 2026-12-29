@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/press.html"
 language: "en"
 title: "Ahmadreza Samadi press kit, biography and founder roles"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-29T20:07:56+03:30"}]
+dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-29T21:36:05+03:30"}]
 ---
 
 Ahmadreza Samadi
@@ -129,6 +129,10 @@ In Ahmadreza Samadi’s follow-up on 3,080 English BANKING77 requests, two model
 ### How much review time can a conversation count miss?
 
 Ahmadreza Samadi counted 696 order change requests across 403 of 456 simulated GPT-4.1 conversations in the τ²-bench retail study. At one minute per check, reviewing each request would take 4 hours and 53 minutes longer than checking each conversation with a request once. No reviewers were timed. [Compare the review budgets](https://a-samadi.com/studies/ai-time-savings/#review-time) · [Download the study citation (RIS)](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/approval-workload-v1.0.0/citation.ris)
+
+### How often did a tool report an error?
+
+In a retail simulation, Ahmadreza Samadi counted 280 error replies in 2,757 order change calls (10.2%). Those replies affected 236 of the 1,607 runs that requested a change (14.7%). A flagged reply can be a correct refusal. [Compare six order changes](https://a-samadi.com/tools/ai-tool-error-rate/#example) · [Check the review workload](https://a-samadi.com/studies/ai-time-savings/#tool-errors)
 
 ### Which example should I cite?
 

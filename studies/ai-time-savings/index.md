@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-time-savings/"
 language: "en"
 title: "Will AI time savings cut your bill? | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-time-savings/#page", "datePublished": "2026-12-29T01:04:09+03:30", "dateModified": "2026-12-29T21:07:37+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-time-savings/#page", "datePublished": "2026-12-29T01:04:09+03:30", "dateModified": "2026-12-29T21:36:05+03:30"}]
 ---
 
 AI costs · Worked example
@@ -106,6 +106,8 @@ Review time for 1824 simulated runs at one minute each
 Why not add 500 and 236? The two lists share 105 runs. Join them by model, round and case, then count each run once. A tool can flag a request it correctly refused. The minute is an assumption. No reviewer was timed.
 
 [Compare two passing runs](https://github.com/ahmadreza-smdi/ai-decision-check/blob/tool-errors-v1.0.0/tool-errors/README.md) · [Download data and the offline reader](https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/tool-errors-v1.0.0)
+
+[Calculate error rates by tool call and by run](https://a-samadi.com/tools/ai-tool-error-rate/)
 
 ## What can the average tell you?
 

@@ -149,6 +149,12 @@
             "summary": ", a shopping assistant requested an exchange and a return on one order, a cancellation on another and a return on a third. That gives the team one conversation, three orders or four requests to check. I tried all three ways of counting to see ",
             "link": "when two hours of review would be enough"
           },
+          "tool_rates": {
+            "question": "Would you open 280 conversations to investigate 280 tool errors? I found those replies in 236 runs of a retail simulation. You can ",
+            "calc": "compare errors per call and per run",
+            "then": ", then ",
+            "cost": "count how many reviews overlap with failed tasks"
+          },
           "trial_checks": {
             "heading": "Why check the cases where two AI suppliers agree?",
             "agreement": "In my fictional trial, both suppliers got 9 of 12 decisions right. Checking all four disagreements would still miss a mistake. Both confirmed a full load after 24 scans. Pallet 23 appeared twice and 24 never appeared. ",
