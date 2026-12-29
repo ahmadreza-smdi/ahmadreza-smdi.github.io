@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/tools/business-ai-data/"
 language: "ar"
 title: "دليل بيانات الذكاء الاصطناعي في الأعمال | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/tools/business-ai-data/#tool", "dateModified": "2026-12-29T11:43:50+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/tools/business-ai-data/#tool", "dateModified": "2026-12-29T19:23:11+03:30"}]
 ---
 
 # دليل بيانات الذكاء الاصطناعي في الأعمال
@@ -91,6 +91,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/business-ai-data/#tool", "date
 التغطية عند حد معين للسجلات · ٤ صف بيانات · [limits.csv](https://a-samadi.com/studies/ai-summary-missing-clauses/limits.csv) · [الدراسة بالإنجليزية](https://a-samadi.com/studies/ai-summary-missing-clauses/)
 
 إجابتان ومصادرهما · ٢٤ صف بيانات · [citations.csv](https://a-samadi.com/studies/ai-citation-stability/citations.csv) · [الدراسة](https://a-samadi.com/ar/studies/ai-citation-stability/)
+
+إذا اشترطنا ثلاثة مصادر على الأقل لكل إجابة، فكم مرة استوفت الإجابتان الشرط؟ في تجربة أحمدرضا صمدي مع مساعد ذكاء اصطناعي واحد، استوفت الإجابتان الشرط في ١٨ سؤالًا من أصل ٢٤ عند احتساب الاستشهادات المكررة. انخفض العدد إلى ١٠ عند عدّ كل عنوان مرة واحدة، وإلى ٥ عند عدّ كل مضيف مرة واحدة. وقد ينشر أكثر من مضيف التقرير نفسه. [راجع الإجابات الـ٤٨ واحسب روابطك](https://github.com/ahmadreza-smdi/ai-citation-stability/blob/citation-counts-v1.0.0/counts/README.ar.md)
 
 عدد النجاحات لإعداد وعتبة محددين · ٤٠ صف بيانات · [pass-rates.csv](https://a-samadi.com/studies/ai-document-accuracy/pass-rates.csv) · [الدراسة](https://a-samadi.com/ar/studies/ai-document-accuracy/)
 
