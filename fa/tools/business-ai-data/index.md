@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/tools/business-ai-data/"
 language: "fa"
 title: "جست‌وجوی داده‌های هوش مصنوعی در کسب‌وکار | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/tools/business-ai-data/#tool", "dateModified": "2026-12-29T11:43:50+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/tools/business-ai-data/#tool", "dateModified": "2026-12-29T19:23:11+03:30"}]
 ---
 
 # جست‌وجوی داده‌های هوش مصنوعی در کسب‌وکار
@@ -91,6 +91,8 @@ dates: [{"entity": "https://a-samadi.com/fa/tools/business-ai-data/#tool", "date
 پوشش در یک سقف تعداد رکورد · ۴ ردیف داده · [limits.csv](https://a-samadi.com/studies/ai-summary-missing-clauses/limits.csv) · [پژوهش](https://a-samadi.com/fa/studies/ai-summary-missing-clauses/)
 
 یک جفت پاسخ و منابع آن‌ها · ۲۴ ردیف داده · [citations.csv](https://a-samadi.com/studies/ai-citation-stability/citations.csv) · [پژوهش](https://a-samadi.com/fa/studies/ai-citation-stability/)
+
+اگر برای هر پاسخ دست‌کم سه منبع بخواهیم، چند بار هر دو پاسخ این شرط را دارند؟ در آزمایش احمدرضا صمدی با یک دستیار هوش مصنوعی، با احتساب ارجاع‌های تکراری، هر دو پاسخ در ۱۸ پرسش از ۲۴ پرسش به این حد رسیدند. با شمارش نشانی‌های متمایز، این عدد به ۱۰ و با شمارش میزبان‌های متمایز به ۵ رسید. چند میزبان ممکن است یک گزارش واحد را منتشر کنند. [بررسی هر ۴۸ پاسخ و شمارش پیوندهای خودتان](https://github.com/ahmadreza-smdi/ai-citation-stability/blob/citation-counts-v1.0.0/counts/README.fa.md)
 
 تعداد قبولی برای یک تنظیم و آستانه · ۴۰ ردیف داده · [pass-rates.csv](https://a-samadi.com/studies/ai-document-accuracy/pass-rates.csv) · [پژوهش](https://a-samadi.com/fa/studies/ai-document-accuracy/)
 

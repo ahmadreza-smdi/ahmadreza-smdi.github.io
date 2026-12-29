@@ -12,6 +12,40 @@ from seo_document import Document, SITE
 
 
 class FinderTest(unittest.TestCase):
+    def test_citation_pairs(self):
+        config = json.loads((finder.ROOT / 'locales/business-ai-data.json').read_bytes())
+        for lang in finder.LANG:
+            section = finder.citation_threshold(finder.ROOT, config, lang)
+            self.assertIn('id="three-sources"', section)
+            self.assertIn('citation-counts-v1.0.0/counts/', section)
+            self.assertIn(config['languages'][lang]['citation_guide'], section)
+            for value in (18, 24, 10, 5):
+                self.assertIn(str(value).translate(str.maketrans('0123456789', config['digits'][lang])), section)
+
+    def test_citation_checks(self):
+        config = json.loads((finder.ROOT / 'locales/business-ai-data.json').read_bytes())
+        with tempfile.TemporaryDirectory() as td:
+            fixture = Path(td) / 'scripts/fixtures/citation-answers.csv'
+            source = Path(td) / 'studies/ai-citation-stability/citations.csv'
+            for path in (fixture, source):
+                path.parent.mkdir(parents=True)
+                path.write_bytes((finder.ROOT / path.relative_to(td)).read_bytes())
+            raw = fixture.read_bytes()
+            fixture.write_bytes(raw + b'\n')
+            with self.assertRaisesRegex(ValueError, 'citation answers'):
+                finder.citation_threshold(Path(td), config, 'en')
+            for before, after, issue in (
+                    (b'Q01,A', b'Q01,B', 'citation pair'),
+                    (b'Q01,A,2,1,1', b'Q01,A,2,2,1', 'citation pair'),
+                    (b'Q01,A,2,1,1', b'Q01,A,0,1,1', 'citation pair'),
+                    (b'Q12,A,6,3,1', b'Q12,A,2,3,1', 'citation pair')):
+                modified = raw.replace(before, after)
+                self.assertNotEqual(modified, raw)
+                fixture.write_bytes(modified)
+                config['citation_sha256'] = finder.sha256(modified).hexdigest()
+                with self.assertRaisesRegex(ValueError, issue):
+                    finder.citation_threshold(Path(td), config, 'en')
+
     def test_booking_denominators(self):
         raw, _ = finder.rates(finder.ROOT)
         result = {r['rule']: r for r in csv.DictReader(StringIO(raw))}

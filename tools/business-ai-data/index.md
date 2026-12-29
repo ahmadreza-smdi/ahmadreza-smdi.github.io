@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/tools/business-ai-data/"
 language: "en"
 title: "Business AI data finder | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/tools/business-ai-data/#tool", "dateModified": "2026-12-29T11:43:50+03:30"}]
+dates: [{"entity": "https://a-samadi.com/tools/business-ai-data/#tool", "dateModified": "2026-12-29T19:23:11+03:30"}]
 ---
 
 # Business AI data finder
@@ -91,6 +91,8 @@ Count for a condition and response category · 161 data rows · [breakdown.csv](
 Coverage at one record limit · 4 data rows · [limits.csv](https://a-samadi.com/studies/ai-summary-missing-clauses/limits.csv) · [Study](https://a-samadi.com/studies/ai-summary-missing-clauses/)
 
 Pair of answers and their sources · 24 data rows · [citations.csv](https://a-samadi.com/studies/ai-citation-stability/citations.csv) · [Study](https://a-samadi.com/studies/ai-citation-stability/)
+
+Would both AI answers meet a three-source rule? In Ahmadreza Samadi’s test with one assistant, both replies passed for 18 of 24 questions when repeated citations counted, 10 when each URL counted once and 5 when each host counted once. Different hosts can publish the same report. [Check all 48 answers and count your own links](https://github.com/ahmadreza-smdi/ai-citation-stability/blob/citation-counts-v1.0.0/counts/README.md)
 
 Pass counts at one configuration and threshold · 40 data rows · [pass-rates.csv](https://a-samadi.com/studies/ai-document-accuracy/pass-rates.csv) · [Study](https://a-samadi.com/studies/ai-document-accuracy/)
 

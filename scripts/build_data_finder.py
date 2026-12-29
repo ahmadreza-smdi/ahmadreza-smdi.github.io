@@ -129,6 +129,40 @@ def sources(item, lang):
     raise ValueError('Missing source edition')
 
 
+def citation_threshold(root, config, lang):
+    """Count pairs where both replies meet the same minimum, under three rules."""
+    raw = (root / 'scripts/fixtures/citation-answers.csv').read_bytes()
+    require(sha256(raw).hexdigest() == config['citation_sha256'], 'Review citation answers')
+    answers = list(csv.DictReader(io.StringIO(raw.decode('utf-8'))))
+    source = root / 'studies/ai-citation-stability/citations.csv'
+    pairs = list(csv.DictReader(io.StringIO(source.read_text(encoding='utf-8'))))
+    require(len(pairs) == 24 and len(answers) == 48, 'Review citation sample size')
+    measures = ('appearances', 'urls', 'hosts')
+    totals = Counter()
+    for i, pair in enumerate(pairs):
+        q = f'Q{i+1:02d}'
+        require(pair['pair'] == q, 'Review citation order')
+        replies = answers[2*i:2*i+2]
+        for label, reply in zip(('A', 'B'), replies, strict=True):
+            suffix = label.lower()
+            require((reply['question'], reply['answer']) == (q, label)
+                    and all(reply[k] == pair[k + '_' + suffix] for k in ('urls', 'hosts'))
+                    and int(reply['appearances']) >= int(reply['urls']) >= int(reply['hosts']) >= 0,
+                    'Review citation pair ' + q)
+        for key in measures:
+            totals[key] += all(int(r[key]) >= 3 for r in replies)
+    require([totals[k] for k in measures] == [18, 10, 5], 'Review citation thresholds')
+    table = str.maketrans('0123456789', config['digits'][lang])
+    data = {k: str(v).translate(table) for k, v in dict(totals, questions=len(pairs)).items()}
+    d = config['languages'][lang]
+    text = escape(d['citation_rule'].format(**data), quote=False)
+    label = escape(d['citation_guide'], quote=False)
+    file = 'README.md' if lang == 'en' else 'README.' + lang + '.md'
+    url = ('https://github.com/ahmadreza-smdi/ai-citation-stability/'
+           'blob/citation-counts-v1.0.0/counts/' + file)
+    return f'<p id="three-sources">{text} <a href="{url}">{label}</a></p>'
+
+
 def render(root, config, items, results, lang):
     d = config['languages'][lang]
     prefix = LANG[lang]
@@ -191,6 +225,8 @@ def render(root, config, items, results, lang):
             links = ' · '.join(links)
             counts = num(item['recordCount']) + ' ' + e('rows')
             directory.append(f'<p id="{item["name"]}">{unit} · {counts} · {filename} · {links}</p>')
+            if item['name'] == 'ai-citation-stability-citations':
+                directory.append(citation_threshold(root, config, lang))
             topics = [src['path'].rstrip('/').split('/')[-1] for src in item['sources']]
             terms = [*(config['keywords'][slug] for slug in sorted(set(topics))), item['name'], *item['rowMeaning'].values(), *(src['title'] for src in item['sources'])]
             fields = [f['name'] for f in item['schema']['fields']]

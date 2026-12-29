@@ -9387,7 +9387,7 @@
     ]
   },
   "tools/business-ai-data/index.html": {
-    "prose_sha256": "d1900738936cd6782c1455cde0ccb9bf5da83a498b210cce4db641d381e1dcbc",
+    "prose_sha256": "819b731335b1b17be9c972e8825ad0ac1bed3421a3a2cc4aae820778c95aa002",
     "references": [
       "https://a-samadi.com/about.html",
       "#rates",
@@ -9420,6 +9420,7 @@
       "https://a-samadi.com/studies/ai-summary-missing-clauses/",
       "https://a-samadi.com/studies/ai-citation-stability/citations.csv",
       "https://a-samadi.com/studies/ai-citation-stability/",
+      "https://github.com/ahmadreza-smdi/ai-citation-stability/blob/citation-counts-v1.0.0/counts/README.md",
       "https://a-samadi.com/studies/ai-document-accuracy/pass-rates.csv",
       "https://a-samadi.com/studies/ai-document-accuracy/",
       "https://a-samadi.com/studies/ai-document-accuracy/same-average.csv",
@@ -9597,6 +9598,12 @@
         "sources": [
           "https://a-samadi.com/studies/ai-citation-stability/citations.csv",
           "https://a-samadi.com/studies/ai-citation-stability/"
+        ]
+      },
+      {
+        "sha256": "12d2b589429af0498d423fde341241b17527dfa73bd9962dd846b89263b0320f",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-citation-stability/blob/citation-counts-v1.0.0/counts/README.md"
         ]
       },
       {
@@ -9813,7 +9820,7 @@
     ]
   },
   "fa/tools/business-ai-data/index.html": {
-    "prose_sha256": "2c5d9181402a874a9b9caafa5b67ddb2ad75dfa58203276c07c59afba57e4ed3",
+    "prose_sha256": "25f908afb170d1d6ddfb84832e2766644cca7e62d5b6cb0909d6c96e64d39827",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "#rates",
@@ -9846,6 +9853,7 @@
       "https://a-samadi.com/fa/studies/ai-summary-missing-clauses/",
       "https://a-samadi.com/studies/ai-citation-stability/citations.csv",
       "https://a-samadi.com/fa/studies/ai-citation-stability/",
+      "https://github.com/ahmadreza-smdi/ai-citation-stability/blob/citation-counts-v1.0.0/counts/README.fa.md",
       "https://a-samadi.com/studies/ai-document-accuracy/pass-rates.csv",
       "https://a-samadi.com/fa/studies/ai-document-accuracy/",
       "https://a-samadi.com/studies/ai-document-accuracy/same-average.csv",
@@ -10023,6 +10031,12 @@
         "sources": [
           "https://a-samadi.com/studies/ai-citation-stability/citations.csv",
           "https://a-samadi.com/fa/studies/ai-citation-stability/"
+        ]
+      },
+      {
+        "sha256": "ac3620ca6bb2d60a41680a3ff3d93276d6fe75171fa187619ec86adf706cf84e",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-citation-stability/blob/citation-counts-v1.0.0/counts/README.fa.md"
         ]
       },
       {
@@ -10239,7 +10253,7 @@
     ]
   },
   "ar/tools/business-ai-data/index.html": {
-    "prose_sha256": "43a2d30f82319e09b3977d9776fb61132875a8968f372d33261c6ba02df51335",
+    "prose_sha256": "34f28e3d7d2ecb50123eeae32a21d4a70e49a5d26eab1abd271b801613910f29",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "#rates",
@@ -10272,6 +10286,7 @@
       "https://a-samadi.com/studies/ai-summary-missing-clauses/",
       "https://a-samadi.com/studies/ai-citation-stability/citations.csv",
       "https://a-samadi.com/ar/studies/ai-citation-stability/",
+      "https://github.com/ahmadreza-smdi/ai-citation-stability/blob/citation-counts-v1.0.0/counts/README.ar.md",
       "https://a-samadi.com/studies/ai-document-accuracy/pass-rates.csv",
       "https://a-samadi.com/ar/studies/ai-document-accuracy/",
       "https://a-samadi.com/studies/ai-document-accuracy/same-average.csv",
@@ -10449,6 +10464,12 @@
         "sources": [
           "https://a-samadi.com/studies/ai-citation-stability/citations.csv",
           "https://a-samadi.com/ar/studies/ai-citation-stability/"
+        ]
+      },
+      {
+        "sha256": "8d89650eb56b6954408728f6ab9b1a0fd26787e0d04dfa3f9dec80ac183a099c",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-citation-stability/blob/citation-counts-v1.0.0/counts/README.ar.md"
         ]
       },
       {
