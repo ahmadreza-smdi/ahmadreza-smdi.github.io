@@ -176,6 +176,11 @@ SOURCE_NOTES = {
     'studies/ai-retry-cost/': (
         'Break the $75 retry bill into $60 for model and tool calls and 30 minutes of review at $30 an hour. Review costs $15. The cost per accepted result from these retries is $75 divided by 10, or $7.50. Include the 65 unsuccessful retries in the bill.',
         'Three floor plans and seven photos avoid $76 of manual work. At 30 minutes the team saves $1. At 32 minutes the plans tie. At 33 minutes retrying costs $0.50 extra. The same ten requests passed each time.',
+        'In this fictional trial, a second attempt fixes 7 of 50 photos (14%) and 3 of 25 floor plans (12%). A corrected plan saves $16 of manual work. A photo saves $4. The lower success rate can still be the better buy.',
+        'Suppose choosing just one group costs $20 per batch. A retry costs $0.80 before review. Staff finish every skipped or unresolved request. Sending all 75 straight to staff costs $600.',
+        'Of 30 minutes spent reviewing all retries, suppose 6 went to floor plans. Retrying just the plans costs $595, saving $4 over retrying both groups. At 14 minutes the two options tie at $599. At 24 minutes plans alone cost $604.',
+        'Across 44 fictional bills, I tried all 1,089 ways to split review time in whole minutes. For 6 bills, no one option stayed cheapest across every split.',
+        'Record review time separately for each group, including failures. This comparison assumes you know the group before a retry and that its results and review time stay the same when tested alone.',
         'This measures the extra cost of recovering a failed request. The first attempt is common to both plans and excluded. Count each recovered request once. If none pass, the total still counts and there is no cost per accepted result to report.',
         'This fictional example holds ten successes constant across 75 retries. Depending on which handoffs they replace, the same ten successes can cost $35 extra or save $85.',
         'Count only work you can safely skip. Include mandatory checks in the retry fee. If staff costs stay fixed, you may free time without reducing the bill.',

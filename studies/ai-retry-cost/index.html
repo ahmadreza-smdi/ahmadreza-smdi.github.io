@@ -23,7 +23,7 @@
       "author": {
         "@id": "https://a-samadi.com/#person"
       },
-      "dateModified": "2026-12-29T16:57:26+03:30",
+      "dateModified": "2026-12-30T01:51:11+03:30",
       "isAccessibleForFree": true,
       "breadcrumb": {
         "@id": "https://a-samadi.com/studies/ai-retry-cost/#breadcrumbs"
@@ -187,7 +187,7 @@
 <div><div class="eyebrow">AI support · Fictional example</div>
 <h1>When do AI retries cost less than a human handoff?</h1>
 <p class="intro">An AI agent fixes 10 of 75 failed requests on its second try. Did that save money? In this example, only if at least three of the ten would have cost $16 each to finish by hand.</p>
-<div class="actions"><a href="#results">Follow the bill</a> <a href="#review">Include review time</a> <a href="#next">Try your costs</a> <a href="#cite">Cite this example</a></div>
+<div class="actions"><a href="#results">Follow the bill</a> <a href="#review">Include review time</a> <a href="#routing">Which tasks to retry</a> <a href="#next">Try your costs</a> <a href="#cite">Cite this example</a></div>
 <p class="by"><a href="https://a-samadi.com/about.html">Ahmadreza Samadi</a> · AI-assisted analysis and writing</p></div>
 <figure><table data-markdown-table><caption>Ten fixes in every row, amounts in US dollars</caption><thead><tr><th scope="col">$16 fixes</th><th scope="col">Total bill</th><th scope="col">Change</th></tr></thead><tbody><tr><th scope="row">0</th><td>635</td><td>35 more</td></tr>
 <tr><th scope="row">2</th><td>611</td><td>11 more</td></tr>
@@ -212,6 +212,17 @@
 <p><a href="https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Review-1.0.zip">Download the offline review cost calculator in three languages</a> · <a href="https://a-samadi.com/studies/ai-retry-cost/review-minutes.csv">Check all 44 bills (CSV)</a></p>
 <p>Extract the ZIP and open English.html. Enter total review minutes across all retries. Keep any review already billed by the supplier out of that total.</p>
 <p>A retry is a new attempt. A summary can repeat a call already billed. <a href="https://a-samadi.com/tools/ai-duplicate-charges/#record">Check which charges to keep.</a></p></section>
+<section class="narrow" id="routing"><h2>Which failed requests should an AI agent retry?</h2>
+<p>In this fictional trial, a second attempt fixes 7 of 50 photos (14%) and 3 of 25 floor plans (12%). A corrected plan saves $16 of manual work. A photo saves $4. The lower success rate can still be the better buy.</p>
+<p>Suppose choosing just one group costs $20 per batch. A retry costs $0.80 before review. Staff finish every skipped or unresolved request. Sending all 75 straight to staff costs $600.</p>
+<figure><table data-markdown-table><caption>Cost to finish all 75 requests in dollars, including the remaining manual work</caption><thead><tr><th scope="col">Minutes spent checking plans</th><th scope="col">Retry plans only</th><th scope="col">Retry photos only</th><th scope="col">Retry both</th></tr></thead><tbody><tr><th scope="row">6</th><td>595</td><td>644</td><td>599</td></tr>
+<tr><th scope="row">14</th><td>599</td><td>640</td><td>599</td></tr>
+<tr><th scope="row">24</th><td>604</td><td>635</td><td>599</td></tr></tbody></table></figure>
+<p>Of 30 minutes spent reviewing all retries, suppose 6 went to floor plans. Retrying just the plans costs $595, saving $4 over retrying both groups. At 14 minutes the two options tie at $599. At 24 minutes plans alone cost $604.</p>
+<p>Across 44 fictional bills, I tried all 1,089 ways to split review time in whole minutes. For 6 bills, no one option stayed cheapest across every split.</p>
+<p>Record review time separately for each group, including failures. This comparison assumes you know the group before a retry and that its results and review time stay the same when tested alone.</p>
+<p><a href="https://raw.githubusercontent.com/ahmadreza-smdi/ai-workflow-cost/ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/Samadi-Retry-Routing-1.0.zip">Download the offline calculator (ZIP)</a> · <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/routing.csv">All 1,089 cases (CSV)</a> · <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/README.md">Method and code</a></p>
+<p>To check the $7.50 per recovered request separately, enter 75 attempts at $0.80, 30 minutes at $30 an hour and 10 accepted results. <a href="https://a-samadi.com/tools/ai-agent-cost-calculator/">Check the cost per accepted result</a></p></section>
 <section class="narrow" id="next"><h2>How much could your own team save?</h2>
 <p>Enter the number of failures in each price group, what a person would charge, the full retry cost per request and how many retries succeeded. Leave the last count blank to see the range. Enter the number of higher-cost fixes when you know it.</p>
 <p>Count only work you can safely skip. Include mandatory checks in the retry fee. If staff costs stay fixed, you may free time without reducing the bill.</p>

@@ -3,7 +3,7 @@
   <id>https://a-samadi.com/fa/studies/business-ai/feed.xml</id>
   <title>پژوهش‌های هوش مصنوعی در کسب‌وکار · احمدرضا صمدی</title>
   <subtitle>پژوهش‌ها، آزمون‌ها و راهنمای خرید برای تیم‌هایی که در کارشان از هوش مصنوعی استفاده می‌کنند.</subtitle>
-  <updated>2026-12-29T21:11:20Z</updated>
+  <updated>2026-12-29T22:21:11Z</updated>
   <link href="https://a-samadi.com/fa/studies/business-ai/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://a-samadi.com/fa/studies/business-ai/" rel="alternate" type="text/html" />
   <link href="https://a-samadi.com/studies/business-ai/references-fa.ris" rel="related" type="application/x-research-info-systems" hreflang="fa" title="منابع فارسی هوش مصنوعی در کسب‌وکار (RIS)" />
@@ -11,6 +11,18 @@
     <name>احمدرضا صمدی</name>
     <uri>https://a-samadi.com/fa/about.html</uri>
   </author>
+  <entry>
+    <id>https://a-samadi.com/fa/studies/ai-retry-cost/</id>
+    <title>چه وقت تلاش دوبارهٔ هوش مصنوعی از واگذاری به کارشناس ارزان‌تر است؟</title>
+    <updated>2026-12-29T22:21:11Z</updated>
+    <link href="https://a-samadi.com/fa/studies/ai-retry-cost/" rel="alternate" type="text/html" hreflang="fa" />
+    <author>
+      <name>احمدرضا صمدی</name>
+      <uri>https://a-samadi.com/fa/about.html</uri>
+    </author>
+    <link href="https://a-samadi.com/fa/studies/ai-retry-cost/samadi-ai-retry-cost-fa.ris" rel="related" hreflang="fa" title="استناد به این پژوهش (RIS)" />
+    <summary>احمدرضا صمدی هزینهٔ تلاش دوم هوش مصنوعی را با واگذاری به کارشناس مقایسه می‌کند. در مثالی فرضی، ده موفقیت گاه ۳۵ دلار هزینهٔ بیشتر دارد و گاه ۸۵ دلار صرفه‌جویی.</summary>
+  </entry>
   <entry>
     <id>https://a-samadi.com/fa/studies/ai-property-id-search/</id>
     <title>چرا تغییر ارقام رتبهٔ ملک را عوض می‌کند؟</title>
@@ -70,18 +82,6 @@
     </author>
     <link href="https://a-samadi.com/fa/studies/ai-document-accuracy/samadi-ai-document-accuracy-fa.ris" rel="related" hreflang="fa" title="استناد به این پژوهش (RIS)" />
     <summary>احمدرضا صمدی امتیاز ۷۲ سند را بررسی می‌کند. بالاترین میانگین ۹۷٫۰۲٪ بود، اما فقط ۶۲ سند به ۹۵٪ رسیدند. تعدادهای خودتان را در محاسبه‌گر آفلاین وارد کنید.</summary>
-  </entry>
-  <entry>
-    <id>https://a-samadi.com/fa/studies/ai-retry-cost/</id>
-    <title>چه وقت تلاش دوبارهٔ هوش مصنوعی از واگذاری به کارشناس ارزان‌تر است؟</title>
-    <updated>2026-12-29T13:27:26Z</updated>
-    <link href="https://a-samadi.com/fa/studies/ai-retry-cost/" rel="alternate" type="text/html" hreflang="fa" />
-    <author>
-      <name>احمدرضا صمدی</name>
-      <uri>https://a-samadi.com/fa/about.html</uri>
-    </author>
-    <link href="https://a-samadi.com/fa/studies/ai-retry-cost/samadi-ai-retry-cost-fa.ris" rel="related" hreflang="fa" title="استناد به این پژوهش (RIS)" />
-    <summary>احمدرضا صمدی هزینهٔ تلاش دوم هوش مصنوعی را با واگذاری به کارشناس مقایسه می‌کند. در مثالی فرضی، ده موفقیت گاه ۳۵ دلار هزینهٔ بیشتر دارد و گاه ۸۵ دلار صرفه‌جویی.</summary>
   </entry>
   <entry>
     <id>https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/</id>

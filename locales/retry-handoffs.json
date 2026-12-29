@@ -1,6 +1,6 @@
 {
   "published": "2026-12-29T04:00:30+03:30",
-  "modified": "2026-12-29T16:57:26+03:30",
+  "modified": "2026-12-30T01:51:11+03:30",
   "hashes": {
     "handoffs.csv": "06bcc92ca84b0ae11858496e271dc9e842709734af1c0263143c5624bb1b1c87",
     "Samadi-Retry-Handoffs-1.0.zip": "61dbbb50b9b0cc23ea818a8849f8aab3f77799b729b65b5b2b1fe49af99d4b68",
@@ -71,7 +71,21 @@
       "study": "Why a $711 bill showed a saving and a $706 bill showed a loss in a telecom simulation",
       "cta2": "Include review time",
       "chargeContext": "A retry is a new attempt. A summary can repeat a call already billed.",
-      "chargeCheck": "Check which charges to keep."
+      "chargeCheck": "Check which charges to keep.",
+      "jumpRouting": "Which tasks to retry",
+      "selectQuestion": "Which failed requests should an AI agent retry?",
+      "whyPlan": "In this fictional trial, a second attempt fixes 7 of 50 photos (14%) and 3 of 25 floor plans (12%). A corrected plan saves $16 of manual work. A photo saves $4. The lower success rate can still be the better buy.",
+      "feeRule": "Suppose choosing just one group costs $20 per batch. A retry costs $0.80 before review. Staff finish every skipped or unresolved request. Sending all 75 straight to staff costs $600.",
+      "billTitle": "Cost to finish all 75 requests in dollars, including the remaining manual work",
+      "billColumns": "Minutes spent checking plans~Retry plans only~Retry photos only~Retry both",
+      "finding": "Of 30 minutes spent reviewing all retries, suppose 6 went to floor plans. Retrying just the plans costs $595, saving $4 over retrying both groups. At 14 minutes the two options tie at $599. At 24 minutes plans alone cost $604.",
+      "range": "Across 44 fictional bills, I tried all 1,089 ways to split review time in whole minutes. For 6 bills, no one option stayed cheapest across every split.",
+      "recordTime": "Record review time separately for each group, including failures. This comparison assumes you know the group before a retry and that its results and review time stay the same when tested alone.",
+      "toolRouting": "Download the offline calculator (ZIP)",
+      "dataRouting": "All 1,089 cases (CSV)",
+      "guideRouting": "Method and code",
+      "verifyUnit": "To check the $7.50 per recovered request separately, enter 75 attempts at $0.80, 30 minutes at $30 an hour and 10 accepted results.",
+      "unitLink": "Check the cost per accepted result"
     },
     "fa": {
       "title": "هزینهٔ تلاش دوباره یا واگذاری به کارشناس",
@@ -131,7 +145,21 @@
       "study": "چرا در شبیه‌سازی مخابراتی صورت‌حساب ۷۱۱ دلاری صرفه‌جویی و صورت‌حساب ۷۰۶ دلاری زیان نشان داد؟",
       "cta2": "زمان بازبینی",
       "chargeContext": "تلاش مجدد هزینهٔ تازه‌ای دارد، اما خلاصهٔ عامل ممکن است هزینهٔ یک فراخوانی را تکرار کند.",
-      "chargeCheck": "کدام هزینه‌ها را نگه داریم؟"
+      "chargeCheck": "کدام هزینه‌ها را نگه داریم؟",
+      "jumpRouting": "انتخاب نوع درخواست",
+      "selectQuestion": "برای کدام درخواست‌های ناموفق دوباره از هوش مصنوعی استفاده کنیم؟",
+      "whyPlan": "در این آزمایش فرضی، تلاش دوم ۷ عکس از ۵۰ عکس (۱۴٪) و ۳ نقشه از ۲۵ نقشه (۱۲٪) را اصلاح می‌کند. با اصلاح هر نقشه ۱۶ دلار و هر عکس ۴ دلار از هزینهٔ کار دستی کم می‌شود. برای همین ممکن است تکرار کار برای گروهی که نرخ موفقیت پایین‌تری دارد، ارزان‌تر تمام شود.",
+      "feeRule": "فرض کنید جدا کردن یک گروه از درخواست‌ها برای کل مجموعه ۲۰ دلار هزینه دارد. هزینهٔ هر تلاش دوباره پیش از بازبینی ۰٫۸۰ دلار است. کارشناس بقیهٔ درخواست‌ها و موارد حل‌نشده را تکمیل می‌کند. اگر هر ۷۵ درخواست را از اول به کارشناس بسپاریم، هزینه ۶۰۰ دلار می‌شود.",
+      "billTitle": "هزینهٔ تکمیل ۷۵ درخواست به دلار، با احتساب کار دستی باقی‌مانده",
+      "billColumns": "دقایق بازبینی نقشه‌ها~تکرار فقط برای نقشه‌ها~تکرار فقط برای عکس‌ها~تکرار برای هر دو",
+      "finding": "اگر از مجموع ۳۰ دقیقه بازبینی، ۶ دقیقه صرف نقشه‌ها شود، تلاش دوباره فقط برای نقشه‌ها ۵۹۵ دلار تمام می‌شود، یعنی ۴ دلار کمتر از تکرار برای هر دو گروه. در ۱۴ دقیقه، هزینهٔ هر دو روش ۵۹۹ دلار است. در ۲۴ دقیقه، هزینهٔ روش اول به ۶۰۴ دلار می‌رسد.",
+      "range": "برای ۴۴ صورت‌حساب فرضی، هر ۱٬۰۸۹ حالت تقسیم زمان بازبینی را با گام‌های یک‌دقیقه‌ای بررسی کردم. در ۶ صورت‌حساب، هیچ روشی در همهٔ حالت‌های تقسیم زمان کم‌هزینه‌ترین گزینه نبود.",
+      "recordTime": "زمان بازبینی هر گروه را جداگانه ثبت کنید و تلاش‌های ناموفق را هم بشمارید. فرض محاسبه این است که گروه هر درخواست را از قبل می‌دانید و اگر فقط همان گروه را دوباره آزمایش کنید، نتیجه و زمان بازبینی آن ثابت می‌ماند.",
+      "toolRouting": "دانلود ماشین‌حساب آفلاین (ZIP)",
+      "dataRouting": "جدول ۱٬۰۸۹ حالت (CSV)",
+      "guideRouting": "روش محاسبه و کد",
+      "verifyUnit": "برای بررسی جداگانهٔ هزینهٔ ۷٫۵۰ دلاری هر نتیجهٔ پذیرفته‌شده، ۷۵ تلاش با قیمت هر بار ۰٫۸۰ دلار، ۳۰ دقیقه بازبینی با نرخ ساعتی ۳۰ دلار و ۱۰ نتیجهٔ پذیرفته‌شده را وارد کنید.",
+      "unitLink": "محاسبهٔ هزینهٔ هر نتیجهٔ پذیرفته‌شده"
     },
     "ar": {
       "title": "تكلفة إعادة المحاولة أم الإحالة إلى موظف",
@@ -191,7 +219,21 @@
       "study": "لماذا أظهرت فاتورة بقيمة ٧١١ دولارًا وفرًا وأخرى بقيمة ٧٠٦ دولارات خسارة في محاكاة الاتصالات؟",
       "cta2": "احسب وقت المراجعة",
       "chargeContext": "إعادة المحاولة عمل جديد. أما ملخص الوكيل فقد يكرر تكلفة استدعاء مسجل.",
-      "chargeCheck": "تحقق من البنود التي تدخل في الحساب."
+      "chargeCheck": "تحقق من البنود التي تدخل في الحساب.",
+      "jumpRouting": "اختيار الطلبات",
+      "selectQuestion": "أي طلبات فاشلة تستحق أن يعيد وكيل الذكاء الاصطناعي المحاولة فيها؟",
+      "whyPlan": "في هذه التجربة الافتراضية، نجحت المحاولة الثانية في تصحيح ٧ صور من أصل ٥٠ (١٤٪) و٣ مخططات من أصل ٢٥ (١٢٪). يوفر تصحيح كل مخطط ١٦ دولارًا من العمل اليدوي مقابل ٤ دولارات للصورة. لذلك قد تكون الفئة الأقل نجاحًا أوفر.",
+      "feeRule": "لنفترض أن اختيار فئة واحدة يكلف ٢٠ دولارًا للدفعة كلها. تكلفة المحاولة الإضافية ٠٫٨٠ دولار قبل المراجعة. يكمل الموظفون كل طلب لم نعد محاولته أو لم ينجح بعد الإعادة. إنجاز الطلبات الـ٧٥ كلها يدويًا يكلف ٦٠٠ دولار.",
+      "billTitle": "تكلفة إتمام الطلبات الـ٧٥ بالدولار مع احتساب العمل اليدوي المتبقي",
+      "billColumns": "دقائق مراجعة المخططات~إعادة المخططات فقط~إعادة الصور فقط~إعادة الفئتين",
+      "finding": "إذا استغرقت مراجعة المخططات ٦ دقائق من أصل ٣٠ دقيقة لمراجعة الفئتين، تكلف إعادة المخططات وحدها ٥٩٥ دولارًا، أي أقل بأربعة دولارات من إعادة الفئتين. عند ١٤ دقيقة تتساوى الكلفتان عند ٥٩٩ دولارًا. وعند ٢٤ دقيقة ترتفع تكلفة إعادة المخططات وحدها إلى ٦٠٤ دولارات.",
+      "range": "درست ٤٤ فاتورة افتراضية وجرّبت كل التوزيعات الممكنة لوقت المراجعة بالدقائق الكاملة، وعددها ١٬٠٨٩. في ٦ فواتير لم يبقَ أي خيار هو الأقل تكلفة في جميع التوزيعات.",
+      "recordTime": "سجّل وقت المراجعة لكل فئة على حدة، بما في ذلك المحاولات الفاشلة. تفترض المقارنة أنك تعرف فئة الطلب قبل إعادته وأن نتائج الفئة ووقت مراجعتها لا يتغيران إذا أعدتها وحدها.",
+      "toolRouting": "تنزيل الحاسبة للعمل دون اتصال (ZIP)",
+      "dataRouting": "جدول الحالات الـ١٬٠٨٩ (CSV)",
+      "guideRouting": "طريقة الحساب والكود",
+      "verifyUnit": "للتحقق من تكلفة كل نتيجة مقبولة وهي ٧٫٥٠ دولارات، أدخل في خانة العرض الحالي ٧٥ محاولة بسعر ٠٫٨٠ دولار للمحاولة و٣٠ دقيقة مراجعة بأجر ٣٠ دولارًا في الساعة و١٠ نتائج مقبولة.",
+      "unitLink": "حساب التكلفة لكل نتيجة مقبولة"
     }
   }
 }

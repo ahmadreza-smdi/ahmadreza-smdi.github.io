@@ -71,6 +71,33 @@ def counts(root, meta):
 
 
 
+def routing(root):
+    """Compare complete bills in cents for every whole-minute split in the trial."""
+    from decimal import Decimal
+    sample = []
+    splits = uncertain = 0
+    with (root / ROUTE / 'review-minutes.csv').open(newline='', encoding='utf-8') as stream:
+        for row in csv.DictReader(stream):
+            k, m = int(row['plans']), int(row['minutes'])
+            best = set(range(4))
+            for t in range(m + 1):
+                # If only one group gets a retry, add a single $20 fee to that batch.
+                plans = 2000 + 25 * 80 + 50 * t + (25 - k) * 1600 + 50 * 400
+                photos = 2000 + 50 * 80 + 50 * (m - t) + 25 * 1600 + (40 + k) * 400
+                both = plans + photos - 60000 - 4000
+                require(both == Decimal(row['final_usd']) * 100, 'Check full retry cost')
+                bills = (60000, both, plans, photos)
+                best.intersection_update(i for i, cost in enumerate(bills) if cost == min(bills))
+                splits += 1
+                if k == 3 and m == 30 and t in (6, 14, 24):
+                    sample.append((t, plans // 100, photos // 100, both // 100))
+            uncertain += not best
+    require((splits, uncertain) == (1089, 6), 'Recheck the review time finding')
+    require(sample == [(6, 595, 644, 599), (14, 599, 640, 599), (24, 604, 635, 599)],
+            'Recheck the worked example and translations')
+    return sample
+
+
 def render(root, meta, lang, rows):
     here = HOST + LOCALES[lang]
     url = here + ROUTE
@@ -118,11 +145,20 @@ def render(root, meta, lang, rows):
     e = lambda key: escape(d[key], quote=False)
     link = lambda address, label: '<a href="' + escape(address) + '">' + escape(d[label]) + '</a>'
     anchors = ' '.join(link('#' + target, label) for target, label in
-                       [('results', 'cta'), ('review', 'cta2'), ('next', 'try'), ('cite', 'cite')])
+                       [('results', 'cta'), ('review', 'cta2'), ('routing', 'jumpRouting'),
+                        ('next', 'try'), ('cite', 'cite')])
 
     def change(n):
         return d['less' if n > 0 else 'extra'].format(n=number(abs(n)))
 
+    selective = table(d['billTitle'], d['billColumns'].split('~'),
+                      [tuple(map(number, row)) for row in routing(root)])
+    directory = ('ahmadreza-smdi/ai-workflow-cost/' +
+                 'ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/')
+    source = 'https://github.com/' + directory.replace('/ai-workflow-cost/', '/ai-workflow-cost/blob/')
+    routing_guide = source + {'en': 'README.md', 'fa': 'README.fa.md', 'ar': 'README.ar.md'}[lang]
+    archive = 'https://raw.githubusercontent.com/' + directory + 'Samadi-Retry-Routing-1.0.zip'
+    calc = here + ('tools/compare-ai-offers/' if lang == 'ar' else 'tools/ai-agent-cost-calculator/')
     preview = table(d['caption'], d['labels'].split('~'),
                     [(number(r['high_fixes']), number(r['new_bill_usd']), change(r['saved_usd']))
                      for r in rows if r['high_fixes'] in (0, 2, 3, 10)])
@@ -164,6 +200,15 @@ def render(root, meta, lang, rows):
 <p>{link(HOST+ROUTE+'Samadi-Retry-Review-1.0.zip','reviewKit')} · {link(HOST+ROUTE+'review-minutes.csv','reviewData')}</p>
 <p>{e('open')}</p>
 <p>{e('chargeContext')} {link(here+'tools/ai-duplicate-charges/#record','chargeCheck')}</p></section>
+<section class="narrow" id="routing"><h2>{e('selectQuestion')}</h2>
+<p>{e('whyPlan')}</p>
+<p>{e('feeRule')}</p>
+<figure>{selective}</figure>
+<p>{e('finding')}</p>
+<p>{e('range')}</p>
+<p>{e('recordTime')}</p>
+<p>{link(archive,'toolRouting')} · {link(source+'routing.csv','dataRouting')} · {link(routing_guide,'guideRouting')}</p>
+<p>{e('verifyUnit')} {link(calc,'unitLink')}</p></section>
 <section class="narrow" id="next"><h2>{e('decision')}</h2>
 <p>{e('advice')}</p>
 <p>{e('limit')}</p>

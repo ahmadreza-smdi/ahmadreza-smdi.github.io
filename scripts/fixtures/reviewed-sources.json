@@ -8460,12 +8460,16 @@
     ]
   },
   "ar/studies/ai-retry-cost/index.html": {
-    "prose_sha256": "7fcb14fccafd81e04e58c08a217044672c02d31e64fad09605437b0826df3f8f",
+    "prose_sha256": "6ae626e2b07cdbec5f5c602855ee56a15a9725dde5a72238095dc6a8a85505cc",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Review-1.0.zip",
       "https://a-samadi.com/studies/ai-retry-cost/review-minutes.csv",
       "https://a-samadi.com/ar/tools/ai-duplicate-charges/#record",
+      "https://raw.githubusercontent.com/ahmadreza-smdi/ai-workflow-cost/ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/Samadi-Retry-Routing-1.0.zip",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/routing.csv",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/README.ar.md",
+      "https://a-samadi.com/ar/tools/compare-ai-offers/",
       "https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Handoffs-1.0.zip",
       "https://a-samadi.com/studies/ai-retry-cost/handoffs.csv",
       "https://arxiv.org/abs/2611.29133",
@@ -8494,6 +8498,20 @@
         "sha256": "52772ac69d5a1cb5a7670ffa11cd783fda336914bb2a4eea52f1dff346d5662c",
         "sources": [
           "https://a-samadi.com/ar/tools/ai-duplicate-charges/#record"
+        ]
+      },
+      {
+        "sha256": "6c2fef687937ea5164fa900aac75c7053740aacd7dcb9386d5951f7beb1c2cf2",
+        "sources": [
+          "https://raw.githubusercontent.com/ahmadreza-smdi/ai-workflow-cost/ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/Samadi-Retry-Routing-1.0.zip",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/routing.csv",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/README.ar.md"
+        ]
+      },
+      {
+        "sha256": "68f2519b5a8bf558045a3a5814f1505c0e51f0238fad43ce8adb884cb8e20fc5",
+        "sources": [
+          "https://a-samadi.com/ar/tools/compare-ai-offers/"
         ]
       },
       {
@@ -8543,12 +8561,16 @@
     ]
   },
   "fa/studies/ai-retry-cost/index.html": {
-    "prose_sha256": "4b773e1354182fdb99c14ac6ee27787c8f045d01b27132bf91c5ce73086c6aef",
+    "prose_sha256": "5013da8271de2cac3724210a5df5c1ef0086cef7c00252b308b5a8be487e453a",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Review-1.0.zip",
       "https://a-samadi.com/studies/ai-retry-cost/review-minutes.csv",
       "https://a-samadi.com/fa/tools/ai-duplicate-charges/#record",
+      "https://raw.githubusercontent.com/ahmadreza-smdi/ai-workflow-cost/ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/Samadi-Retry-Routing-1.0.zip",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/routing.csv",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/README.fa.md",
+      "https://a-samadi.com/fa/tools/ai-agent-cost-calculator/",
       "https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Handoffs-1.0.zip",
       "https://a-samadi.com/studies/ai-retry-cost/handoffs.csv",
       "https://arxiv.org/abs/2611.29133",
@@ -8577,6 +8599,20 @@
         "sha256": "c21446396890777b072ec42d31083e120a4a979db6f2c203eb23c1921853ccd8",
         "sources": [
           "https://a-samadi.com/fa/tools/ai-duplicate-charges/#record"
+        ]
+      },
+      {
+        "sha256": "fcf426ccb19fd5983e006204bb8e12c304aa32d2fe1cdab5cbd8cfa0ba022c1f",
+        "sources": [
+          "https://raw.githubusercontent.com/ahmadreza-smdi/ai-workflow-cost/ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/Samadi-Retry-Routing-1.0.zip",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/routing.csv",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/README.fa.md"
+        ]
+      },
+      {
+        "sha256": "0b635a6fc4237bc97dedcab15162d795f12bc16f2b85d4c7fa6b68296c41abef",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-agent-cost-calculator/"
         ]
       },
       {
@@ -8626,12 +8662,16 @@
     ]
   },
   "studies/ai-retry-cost/index.html": {
-    "prose_sha256": "2aa329a3b6d8ab509e28ab5d63e98b7ba5bead59c630149f82678e9c9939d81c",
+    "prose_sha256": "aa2ae7785fbdeacfa4eb6bed0e96da56331b503f52ea4109bea606e15f9e7480",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Review-1.0.zip",
       "https://a-samadi.com/studies/ai-retry-cost/review-minutes.csv",
       "https://a-samadi.com/tools/ai-duplicate-charges/#record",
+      "https://raw.githubusercontent.com/ahmadreza-smdi/ai-workflow-cost/ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/Samadi-Retry-Routing-1.0.zip",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/routing.csv",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/README.md",
+      "https://a-samadi.com/tools/ai-agent-cost-calculator/",
       "https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Handoffs-1.0.zip",
       "https://a-samadi.com/studies/ai-retry-cost/handoffs.csv",
       "https://arxiv.org/abs/2611.29133",
@@ -8660,6 +8700,20 @@
         "sha256": "2f349b7181b23c17ae34d5dc323166fdbde1a448d5e7056421a747d184eec956",
         "sources": [
           "https://a-samadi.com/tools/ai-duplicate-charges/#record"
+        ]
+      },
+      {
+        "sha256": "a80fc362a5cba4d276ce310e04063e46ff02e0ebc7f7d847ccc01a7e50d0985f",
+        "sources": [
+          "https://raw.githubusercontent.com/ahmadreza-smdi/ai-workflow-cost/ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/Samadi-Retry-Routing-1.0.zip",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/routing.csv",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/README.md"
+        ]
+      },
+      {
+        "sha256": "4e8dd9abf5e3c8185e0953d5d1a7464693ef5053b75b94ad9f27b04f59efff8c",
+        "sources": [
+          "https://a-samadi.com/tools/ai-agent-cost-calculator/"
         ]
       },
       {
