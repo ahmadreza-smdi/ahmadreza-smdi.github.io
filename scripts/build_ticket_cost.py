@@ -24,6 +24,52 @@ def require(ok, message):
         raise ValueError(message)
 
 
+def check_completion(root, meta, pairs, group):
+    """Regenerate the completion table from the endpoint and all seven assignments."""
+    from io import StringIO
+    from zipfile import ZipFile
+
+    base = root / ROUTE
+    name = 'seven-quotes.csv'
+    archive = 'Samadi-Finish-Tickets-1.0.zip'
+    for asset in (name, archive):
+        require(hashlib.sha256((base / asset).read_bytes()).hexdigest() == meta['hashes'][asset],
+                'Recheck finish costs for ' + asset)
+    raw = (base / name).read_bytes()
+    with ZipFile(base / archive) as kit:
+        require(sorted(kit.namelist()) == sorted([
+            name, 'README.md', 'Compare.html', 'tickets.csv', 'completion.py', 'test_completion.py'
+        ]) and kit.read(name) == raw and kit.read('tickets.csv') == (base / 'tickets.csv').read_bytes(),
+                'Check study files against the offline calculator')
+
+    a, b = [{key for (plan, key), r in pairs.items()
+             if plan == p and group(r, 516) != 'clear'} for p in 'AB']
+    require((a - b, b - a, a & b) == ({'T06', 'T07', 'T08', 'T10'}, {'T04'}, {'T11', 'T12'}),
+            'Review which tickets still need work')
+    ids = sorted(a | b)
+    keys = ids + ['only_A', 'only_B', 'shared', 'A_total', 'B_total', 'B_minus_A',
+                  'min_B_minus_A', 'max_B_minus_A']
+    grid = [['high_quote_id'] + [key + '_cents' for key in keys]]
+    groups = {}
+    gaps = []
+    for key in ids:
+        def cost(subset):
+            return 500 * len(subset) + (700 if key in subset else 0)
+
+        left, right = 5600 + cost(a), 7200 + cost(b)
+        gaps.append(right - left)
+        groups.setdefault((left // 100, right // 100), []).append(key)
+        values = [cost({i}) for i in ids] + [
+            cost(a - b), cost(b - a), cost(a & b), left, right, right - left]
+        grid.append([key] + list(map(str, values)))
+    for row in grid[1:]:
+        row.extend([str(min(gaps)), str(max(gaps))])
+    require(grid == list(csv.reader(StringIO(raw.decode('ascii')))), 'Recompute the seven quotes')
+    require(list(groups) == [(86, 94), (93, 87), (93, 94)] and
+            [1600 - 3 * price for price in (533, 534)] == [1, -2], 'Check the completion examples')
+    return [(', '.join(ids), left, right) for (left, right), ids in groups.items()]
+
+
 def counts(root, meta):
     from collections import Counter
     from io import StringIO
@@ -77,7 +123,7 @@ def counts(root, meta):
                  'tie' if not gap else 'A' if gap < 0 else 'B']
         scenarios.append(price)
     require(scenarios == [list(v.values()) for v in expected], 'Review exported costs')
-    return a, b, follow, scenarios
+    return a, b, follow, scenarios, check_completion(root, meta, pairs, group)
 
 
 
@@ -107,7 +153,9 @@ def render(root, meta, lang, rows):
     downloads = [dict({'@type': 'DataDownload'}, name=d[label],
                       contentUrl=HOST + ROUTE + file, encodingFormat=mime)
                  for label, file, mime in [('data', 'tickets.csv', 'text/csv'),
-                                            ('rebuild', 'Samadi-Ticket-Cost-1.0.zip', 'application/zip')]]
+                                            ('rebuild', 'Samadi-Ticket-Cost-1.0.zip', 'application/zip'),
+                                            ('csvCases', 'seven-quotes.csv', 'text/csv'),
+                                            ('getCases', 'Samadi-Finish-Tickets-1.0.zip', 'application/zip')]]
     dataset.update(name=d['title'], description=d['scope'], isBasedOn=[REPORT, FRAMEWORK],
                    distribution=downloads)
     pre = pre.replace(graphs[0], json.dumps(graph, indent=2, ensure_ascii=False)).replace(ORIGINAL, ROUTE)
@@ -126,9 +174,14 @@ def render(root, meta, lang, rows):
     e = lambda key: escape(d[key], quote=False)
     link = lambda address, label: '<a href="' + escape(address) + '">' + escape(d[label]) + '</a>'
     anchors = ' '.join(link('#' + target, label) for target, label in
-                       [('results', 'cta'), ('next', 'try'), ('cite', 'cite')])
+                       [('results', 'cta'), ('finish', 'jumpCases'), ('next', 'try'), ('cite', 'cite')])
 
-    a, b, follow, scenarios = rows
+    a, b, follow, scenarios, completion = rows
+    totals = table(d['captionCases'], d['headsCases'].split('~'),
+                   [(ids, number(x), number(y)) for ids, x, y in completion])
+    finish_source = ('https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/'
+                     'completion-cost-v1.0.0/examples/completion/' +
+                     {'en': 'README.md', 'fa': 'README.fa.md', 'ar': 'README.ar.md'}[lang])
     preview = table(d['caption'], d['labels'].split('~'),
                     [(number(k), number(x), number(y)) for k, _, x, y, _ in scenarios])
     items = d['items'].split('~')
@@ -168,6 +221,14 @@ def render(root, meta, lang, rows):
 <p>{e('loss')}</p>
 <h3>{e('pooled')}</h3>
 <p>{e('pool')}</p></section>
+<section class="block" id="finish"><div><h2>{e('headingCases')}</h2>
+<p>{e('answerCases')}</p>
+<p>{e('taskCases')}</p></div>
+<figure>{totals}<p>{e('limitCases')}</p></figure></section>
+<div class="narrow">
+<p>{e('stepCases')}</p>
+<p>{link(HOST+ROUTE+'Samadi-Finish-Tickets-1.0.zip','getCases')} · {link(HOST+ROUTE+'seven-quotes.csv','csvCases')}</p>
+<p>{e('useCases')} {link(finish_source,'sourceCases')}</p></div>
 <section class="narrow" id="next"><h2>{e('decision')}</h2>
 <p>{e('advice')}</p>
 <p>{e('limit')}</p>

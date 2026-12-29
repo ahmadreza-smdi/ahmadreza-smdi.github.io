@@ -1,9 +1,11 @@
 {
   "published": "2026-12-29T02:04:44+03:30",
-  "modified": "2026-12-29T04:00:30+03:30",
+  "modified": "2026-12-29T07:23:53+03:30",
   "hashes": {
     "tickets.csv": "35d53d3ed4f5f7164499021040fc19301c42d66bb6d1c05816a05146a89b6460",
-    "Samadi-Ticket-Cost-1.0.zip": "c099ec767609b97fd5ced690ddd9839f9da16c3f2c04a88d3e0300c5490e77a8"
+    "Samadi-Ticket-Cost-1.0.zip": "c099ec767609b97fd5ced690ddd9839f9da16c3f2c04a88d3e0300c5490e77a8",
+    "seven-quotes.csv": "7b6f9d0d9ea12763b2cb89dbff70027bbf24758038991a1624e9f3aede4365a6",
+    "Samadi-Finish-Tickets-1.0.zip": "18f6bd93a02fdf801242d7b0f94c624a84cd8bfc8730f51750a0fc725eddc9b9"
   },
   "digits": {
     "en": "0123456789",
@@ -13,7 +15,7 @@
   "languages": {
     "en": {
       "title": "AI support cost per resolved ticket",
-      "desc": "Ahmadreza Samadi compares AI support cost per resolved ticket in a fictional trial. See why two repeat requests change the cheaper offer.",
+      "desc": "Ahmadreza Samadi compares AI support cost per resolved ticket with the cost to finish all 12 issues. In this fictional trial, one $12 quote flips the result.",
       "name": "Cost per resolved ticket",
       "kicker": "AI support · Fictional trial",
       "head": "How many repeat requests would change your choice?",
@@ -63,11 +65,23 @@
       "pending_example": "Compare the highest possible cost per fix in one plan with the lowest in the other. In a separate fictional test, A has five confirmed fixes for a $56 batch and B has eight confirmed fixes. Each has one left to check. At $74.66 B wins in all four cases. At $74.67 A can win, even though both unit costs can round to $9.33.",
       "pending_source": "Check the four outcomes on GitHub",
       "bridge": "These two plans have fixed fees. If a supplier charges separately for each retry, check which handoffs the extra attempts actually avoid.",
-      "bridge_link": "When is an AI retry cheaper than a human handoff?"
+      "bridge_link": "When is an AI retry cheaper than a human handoff?",
+      "jumpCases": "Finish all 12",
+      "headingCases": "Which AI support plan costs less to resolve every ticket?",
+      "answerCases": "B costs less per confirmed fix in this fictional trial. To finish all 12 issues, A costs $8 less if T04 needs the $12 fix. Move that price to T07 and B costs $6 less. The other six quotes stay at $5 each.",
+      "taskCases": "At hour 516, A still needs T06, T07, T08 and T10. B still needs T04. Both need T11 and T12. Ask for the issue ID beside each quote. The average is $6 in every row.",
+      "captionCases": "Total cost for 12 fixes in US dollars",
+      "headsCases": "$12 issue~A~B",
+      "limitCases": "Add each plan’s remaining work to its trial fee. Assume a separate team starts after the trial, charges the same price per issue under either plan and passes the seven-day check at no further cost.",
+      "stepCases": "If every fix has one flat price, A needs three more fixes but starts $16 cheaper. At $5.33 per fix, A saves one cent. At $5.34, B saves two cents.",
+      "getCases": "Compare completion costs offline (ZIP)",
+      "csvCases": "All seven quotes by issue (CSV, US cents)",
+      "useCases": "Extract the ZIP and open Compare.html to change prices. For your own list of issues, start with the separate four-case example.",
+      "sourceCases": "Match unfinished cases to quotes on GitHub"
     },
     "fa": {
       "title": "هزینه هر تیکت حل‌شده با هوش مصنوعی",
-      "desc": "احمدرضا صمدی در یک آزمون فرضی هزینه هر تیکت حل‌شده با هوش مصنوعی را مقایسه می‌کند. ببینید چطور دو درخواست مجدد انتخاب ارزان‌تر را عوض می‌کنند.",
+      "desc": "احمدرضا صمدی در یک آزمون فرضی هزینه هر تیکت حل‌شده با هوش مصنوعی را با هزینه حل هر ۱۲ مشکل مقایسه می‌کند. ببینید قیمت ۱۲ دلاری به کدام تیکت تعلق دارد.",
       "name": "هزینه هر تیکت حل‌شده",
       "kicker": "پشتیبانی با هوش مصنوعی · آزمون فرضی",
       "head": "با بازگشت چند تیکت انتخابتان عوض می‌شود؟",
@@ -117,11 +131,23 @@
       "pending_example": "بیشترین هزینهٔ ممکن برای هر مورد در یک طرح را با کمترین هزینه در طرح دیگر مقایسه کنید. در مثالی فرضی و جداگانه، در هر طرح یک مورد در انتظار تأیید است. در طرح A با مبلغ کل ۵۶ دلار، پنج مورد و در طرح B هشت مورد تأیید شده است. با قیمت ۷۴٫۶۶ دلار، طرح B در هر چهار حالت ارزان‌تر است. با قیمت ۷۴٫۶۷ دلار، ممکن است طرح A ارزان‌تر باشد، هرچند هزینهٔ هر مورد پس از گرد کردن در هر دو طرح می‌تواند ۹٫۳۳ دلار باشد.",
       "pending_source": "بررسی چهار حالت در گیت‌هاب",
       "bridge": "این دو پیشنهاد قیمت ثابت دارند. اگر تأمین‌کننده برای هر تلاش دوباره هزینهٔ جداگانه می‌گیرد، بررسی کنید کدام کارها دیگر به کارشناس واگذار نمی‌شوند.",
-      "bridge_link": "چه وقت تلاش دوبارهٔ هوش مصنوعی ارزان‌تر از واگذاری به کارشناس است؟"
+      "bridge_link": "چه وقت تلاش دوبارهٔ هوش مصنوعی ارزان‌تر از واگذاری به کارشناس است؟",
+      "jumpCases": "حل هر ۱۲ مشکل",
+      "headingCases": "حل همه تیکت‌ها با کدام طرح پشتیبانی هوش مصنوعی ارزان‌تر است؟",
+      "answerCases": "در این آزمون فرضی هزینه هر رفع مشکل تأییدشده در طرح B کمتر است. اگر هزینه حل T04 برابر ۱۲ دلار باشد، حل هر ۱۲ مشکل با طرح A هشت دلار ارزان‌تر است. اگر قیمت ۱۲ دلاری برای T07 باشد، طرح B شش دلار ارزان‌تر است. شش قیمت دیگر هر کدام ۵ دلارند.",
+      "taskCases": "در ساعت ۵۱۶، مشکلات T06، T07، T08 و T10 فقط در طرح A و مشکل T04 فقط در طرح B باقی مانده‌اند. هر دو طرح هنوز باید T11 و T12 را حل کنند. برای هر قیمت، شناسه مشکل را بخواهید. میانگین هفت قیمت در هر ردیف ۶ دلار است.",
+      "captionCases": "هزینه کل حل ۱۲ مشکل به دلار آمریکا",
+      "headsCases": "مشکل ۱۲ دلاری~A~B",
+      "limitCases": "هزینه کار باقی‌مانده هر طرح را به مبلغ آزمون همان طرح اضافه کنید. فرض کنید تیم دیگری پس از آزمون کار را شروع می‌کند، برای هر مشکل در هر دو طرح قیمت یکسانی می‌گیرد و بدون هزینه بیشتر از بررسی هفت‌روزه می‌گذرد.",
+      "stepCases": "اگر قیمت رفع همه مشکلات یکسان باشد، طرح A از ابتدا ۱۶ دلار ارزان‌تر است اما سه مشکل بیشتر برای حل دارد. با قیمت ۵٫۳۳ دلار برای هر مشکل، طرح A یک سنت و با قیمت ۵٫۳۴ دلار، طرح B دو سنت ارزان‌تر است.",
+      "getCases": "مقایسه آفلاین هزینه تکمیل کار (ZIP)",
+      "csvCases": "هفت حالت قیمت‌گذاری به تفکیک مشکل (CSV، سنت آمریکا)",
+      "useCases": "فایل فشرده را استخراج کنید و برای تغییر قیمت‌ها Compare.html را باز کنید. برای فهرست مشکلات خودتان از مثال جداگانه چهار موردی شروع کنید.",
+      "sourceCases": "تطبیق موارد حل‌نشده با قیمت‌ها در گیت‌هاب"
     },
     "ar": {
       "title": "تكلفة حل تذكرة دعم بالذكاء الاصطناعي",
-      "desc": "يقارن أحمدرضا صمدي تكلفة حل تذاكر الدعم بالذكاء الاصطناعي في تجربة افتراضية. اكتشف كيف يغيّر طلبان متكرران اختيار العرض الأقل تكلفة.",
+      "desc": "يقارن أحمدرضا صمدي تكلفة كل تذكرة حلّها الذكاء الاصطناعي بتكلفة حلّ المشكلات الـ١٢ كلها في تجربة افتراضية. جرّب نقل سعر ١٢ دولارًا من تذكرة إلى أخرى.",
       "name": "تكلفة التذكرة المحلولة",
       "kicker": "الدعم بالذكاء الاصطناعي · تجربة افتراضية",
       "head": "كم تذكرة يجب أن تعود ليتغيّر اختيارك؟",
@@ -171,7 +197,19 @@
       "pending_example": "قارن أعلى تكلفة ممكنة للحل في إحدى الخطتين بأدنى تكلفة في الأخرى. في مثال افتراضي منفصل يبقى حل واحد قيد المتابعة في كل خطة. في الخطة A خمسة حلول مؤكدة بسعر إجمالي ٥٦ دولارًا وفي B ثمانية حلول مؤكدة. عند سعر ٧٤٫٦٦ دولارًا تكون B أرخص في الحالات الأربع. وعند ٧٤٫٦٧ دولارًا قد تكون A أرخص حتى لو ظهرت تكلفة الحل في كلتا الخطتين بعد التقريب بمبلغ ٩٫٣٣ دولارات.",
       "pending_source": "راجع الحالات الأربع على غيت هب",
       "bridge": "للعرضين سعر ثابت. إذا كان المورّد يحاسبك على كل محاولة إضافية، فتحقّق من الإحالات التي تتجنّبها هذه المحاولات فعلًا.",
-      "bridge_link": "متى تكون إعادة المحاولة بالذكاء الاصطناعي أوفر من الإحالة إلى موظف؟"
+      "bridge_link": "متى تكون إعادة المحاولة بالذكاء الاصطناعي أوفر من الإحالة إلى موظف؟",
+      "jumpCases": "حلّ المشكلات الـ١٢",
+      "headingCases": "أي خطة دعم بالذكاء الاصطناعي تحلّ كل التذاكر بتكلفة أقل؟",
+      "answerCases": "تكلفة كل حلّ مؤكّد أقل في الخطة B في هذه التجربة الافتراضية. إذا كان إصلاح T04 يكلّف ١٢ دولارًا، تقلّ تكلفة حلّ المشكلات الـ١٢ كلها في A بمقدار ٨ دولارات. انقل هذا السعر إلى T07 فتصبح B أرخص بستة دولارات. تبقى الأسعار الستة الأخرى ٥ دولارات لكل منها.",
+      "taskCases": "عند الساعة ٥١٦، تبقى T06 وT07 وT08 وT10 في A وحدها، وتبقى T04 في B وحدها. وتحتاج الخطتان إلى حلّ T11 وT12. اطلب معرّف المشكلة بجانب كل سعر. متوسط الأسعار السبعة في كل صف هو ٦ دولارات.",
+      "captionCases": "التكلفة الإجمالية لحلّ ١٢ مشكلة بالدولار الأمريكي",
+      "headsCases": "المشكلة بسعر ١٢ دولارًا~A~B",
+      "limitCases": "أضف تكلفة العمل المتبقي في كل خطة إلى رسوم تجربتها. نفترض أن فريقًا آخر يبدأ بعد التجربة ويتقاضى السعر نفسه للمشكلة نفسها في الخطتين ويجتاز فحص الأيام السبعة دون رسوم أخرى.",
+      "stepCases": "إذا كان سعر الإصلاح موحّدًا، تبدأ A برسوم أقل بمقدار ١٦ دولارًا لكنها تحتاج إلى ثلاثة إصلاحات إضافية. عند ٥٫٣٣ دولارات للإصلاح توفّر A سنتًا واحدًا، وعند ٥٫٣٤ دولارات توفّر B سنتين.",
+      "getCases": "قارن تكلفة إتمام العمل دون اتصال (ZIP)",
+      "csvCases": "حالات التسعير السبع حسب المشكلة (CSV بالسنت الأمريكي)",
+      "useCases": "استخرج الملفات وافتح Compare.html لتغيير الأسعار. لاستخدام قائمة مشكلاتك، ابدأ بالمثال المنفصل الذي يتناول أربع حالات.",
+      "sourceCases": "طابق المشكلات المتبقية مع الأسعار على GitHub"
     }
   }
 }

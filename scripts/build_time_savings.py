@@ -169,6 +169,7 @@ def render(root, meta, lang, rows):
 <p>{escape(author)} ({number(2026)}). {link(url,'title')} · <a href="{url+filename}" download="{filename}">RIS</a></p>
 <p class="by">{e('note')}</p></section>
 <section class="narrow" id="related"><h2>{e('more')}</h2>
+<p>{e('finishPrompt')} {link(here+'studies/ai-cost-per-resolution/#finish','finishLink')}</p>
 <p>{link(here+'tools/'+calculator,'cost')} · {link(here+'studies/business-ai/','hub')}</p></section>
 </div>
 """

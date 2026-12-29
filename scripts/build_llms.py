@@ -92,6 +92,8 @@ SOURCE_NOTES = {
     ),
     'studies/ai-cost-per-resolution/': (
         'Ahmadreza Samadi compares two fictional AI support offers on the same 12 issues. Two repeat requests reverse the initial cost advantage.',
+        'B costs less per confirmed fix in this fictional trial. To finish all 12 issues, A costs $8 less if T04 needs the $12 fix. Move that price to T07 and B costs $6 less. The other six quotes stay at $5 each.',
+        'Add each plan’s remaining work to its trial fee. Assume a separate team starts after the trial, charges the same price per issue under either plan and passes the seven-day check at no further cost.',
         'Use the calculator only when both batch prices are fixed and plan B has no pending checks. With no qualifying fixes the unit cost is undefined.',
         'Seven days is an example rule. These invented cases measure neither customer satisfaction nor actual supplier performance.',
     ),
@@ -213,7 +215,8 @@ STUDY_FILES = {
     'studies/ai-document-accuracy/': ('pass-rates.csv', 'same-average.csv', 'Samadi-Document-Pass-Rates-1.0.zip', 'samadi-ai-document-accuracy-en.ris',
         'schema-results.csv', 'Samadi-JSON-Schema-1.0.zip'),
     'studies/ai-retry-cost/': ('handoffs.csv', 'Samadi-Retry-Handoffs-1.0.zip', 'samadi-ai-retry-cost-en.ris'),
-    'studies/ai-cost-per-resolution/': ('tickets.csv', 'Samadi-Ticket-Cost-1.0.zip', 'samadi-ai-cost-per-resolution-en.ris'),
+    'studies/ai-cost-per-resolution/': ('tickets.csv', 'Samadi-Ticket-Cost-1.0.zip', 'samadi-ai-cost-per-resolution-en.ris',
+        'seven-quotes.csv', 'Samadi-Finish-Tickets-1.0.zip'),
     'studies/ai-time-savings/': ('schedules.csv', 'Samadi-AI-Invoices-1.0.zip', 'samadi-ai-time-savings-en.ris'),
     'studies/ai-repeat-purchase/': ('summary.csv', 'Samadi-Repeat-Purchase-1.0.zip', 'samadi-ai-repeat-purchase-en.ris'),
     'studies/ai-multilingual-search-evaluation/': ('same-total.csv', 'Samadi-Search-Judgments-1.0.zip', 'samadi-ai-multilingual-search-evaluation-en.ris', '/assets/resources/Samadi-Score-Changes-1.0.zip',

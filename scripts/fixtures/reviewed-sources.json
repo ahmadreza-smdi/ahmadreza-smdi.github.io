@@ -4794,33 +4794,73 @@
     ]
   },
   "press.html": {
-    "prose_sha256": "bfb4337b5660c10df18a06ad0018b75f53aac635917a5304a4ad7d171452fb7f",
+    "prose_sha256": "61b38d73fb125f8f501f8f05d9f17549b2314df92c7f5d586fec84ad95a0b849",
     "references": [
+      "#founder-roles",
       "/studies/business-ai/#photo-test",
       "/studies/business-ai/#documents",
       "https://a-samadi.com/press.html#film-tests",
-      "https://a-samadi.com/writing/property-data-enrichment.html#photo-retest",
-      "https://a-samadi.com/tools/ai-support-retest/",
-      "https://a-samadi.com/watch/business-ai-evaluation-cases.html",
+      "/studies/rent-own-2026/",
+      "/studies/rent-burden/",
+      "/ideas.html",
+      "/studies/",
+      "https://a-samadi.com/studies/business-ai/references-en.ris",
+      "https://a-samadi.com/studies/business-ai/Samadi-Business-AI-55.zip",
+      "https://a-samadi.com/studies/business-ai/Samadi-Business-AI-2026-12-29.zip",
+      "https://a-samadi.com/studies/ai-document-accuracy/",
+      "/studies/ai-citation-stability/",
+      "/studies/ai-booking-confirmations/",
+      "/studies/ai-property-id-search/",
       "/studies/business-ai/#cite",
       "/studies/business-ai/sources-en.ris",
-      "https://github.com/ahmadreza-smdi/ai-workflow-cost/tree/support-target-v1.0.0/examples/target",
-      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/support-target-v1.0.0/Samadi-Support-Target.ris",
       "/studies/ai-vendor-scorecard/#score-changes",
       "/studies/ai-multilingual-search-evaluation/#score-changes",
       "/assets/resources/Samadi-Score-Changes-1.0.zip",
       "/studies/ai-repeat-purchase/",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/f55c8abc721161384157f23c497d1599062ba579/retail/results.csv",
       "/studies/ai-repeat-purchase/samadi-ai-repeat-purchase-en.ris",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/tree/support-target-v1.0.0/examples/target",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/support-target-v1.0.0/Samadi-Support-Target.ris",
       "https://a-samadi.com/studies/ai-real-estate-eu/#rates",
       "https://a-samadi.com/studies/ai-construction-eu/#rates",
       "https://a-samadi.com/studies/ai-transport-storage-eu/#rates",
-      "https://a-samadi.com/studies/business-ai/references-en.ris",
-      "https://a-samadi.com/studies/business-ai/Samadi-Business-AI-55.zip",
-      "https://a-samadi.com/studies/business-ai/Samadi-Business-AI-2026-12-29.zip",
-      "https://a-samadi.com/studies/ai-document-accuracy/"
+      "https://a-samadi.com/writing/property-data-enrichment.html#photo-retest",
+      "https://a-samadi.com/tools/ai-support-retest/",
+      "https://a-samadi.com/studies/ai-cost-per-resolution/#finish",
+      "https://a-samadi.com/watch/business-ai-evaluation-cases.html",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/v0.2.0",
+      "https://royalabrajgroup.com/en/team",
+      "https://www.linkedin.com/posts/armaniranpour_excited-to-finally-share-what-ive-been-building-activity-7151703163014651905-bJr-",
+      "/studies/rent-own-2026/",
+      "https://github.com/ahmadreza-smdi/rent-own-metro-study/releases/tag/v1.0.0",
+      "https://github.com/ahmadreza-smdi/rent-own-metro-study/blob/v1.0.0/CITATION.cff",
+      "https://github.com/ahmadreza-smdi/rent-own-metro-study/blob/v1.0.0/data-notes.md",
+      "https://github.com/ahmadreza-smdi/metro-rent-burden/releases/tag/v1.0.0",
+      "https://github.com/ahmadreza-smdi/metro-rent-burden/releases/download/v1.0.0/metro-rent-burden-2024.csv",
+      "https://github.com/ahmadreza-smdi/metro-rent-burden/releases/download/v1.0.0/CITATION.cff",
+      "/tools/rental-cash-flow.html",
+      "/tools/dubai-purchase-cost.html",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost",
+      "/assets/resources/Samadi-Retry-Check-1.0.zip",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/v0.1.1/AI-Workflow-Experiment.xlsx",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/v0.1.1/LICENSE",
+      "https://github.com/ahmadreza-smdi/video-date-lint",
+      "https://github.com/ahmadreza-smdi/video-date-lint/blob/f66759339e294dad130f0da9dd39dc883a7cd961/LICENSE",
+      "https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/767cdb9f7b53b16302151b90c41a7e3502673a04/docs/research/price-and-rent-study-methods.md",
+      "https://github.com/ahmadreza-smdi/ahmadreza-smdi/tree/fc550a76f8fa08c480c8047224973d34d449701f/docs/research/fhfa-coverage",
+      "/assets/resources/evidence-before-answers.zip",
+      "https://github.com/ahmadreza-smdi/evidence-note/blob/v0.1.1/README.md",
+      "https://github.com/ahmadreza-smdi/evidence-note/releases/download/v0.1.1/evidence-note-builder.zip",
+      "https://github.com/ahmadreza-smdi/evidence-note/blob/v0.1.1/CITATION.cff",
+      "mailto:ahmadreza.smdi@gmail.com"
     ],
     "passages": [
+      {
+        "sha256": "90d414b7f2c997372dd868c140f89d66b2834c2523b0208eaf1ff47d6fe7f844",
+        "sources": [
+          "#founder-roles"
+        ]
+      },
       {
         "sha256": "3bfa52f9d13e55cc83cc9874bbc24f5a3e2f122cb876f7c4f4846b65d1ee9717",
         "sources": [
@@ -4830,21 +4870,59 @@
         ]
       },
       {
-        "sha256": "8be1d4520ae9d1c7a806247c8d27d3cd890c4feb58d32e47938cb43a5927022f",
+        "sha256": "3037033b8b1fd3b947cd8e56039ea054ccc5b5a2975c19312a5e5be38309f935",
         "sources": [
-          "https://a-samadi.com/writing/property-data-enrichment.html#photo-retest"
+          "/studies/rent-own-2026/"
         ]
       },
       {
-        "sha256": "ed4814e34a417b027489f7b35430a66664316f3a3593ddded08c373ce4ddbde6",
+        "sha256": "f76d0f83d9478b69a1bdfb61c59691497150645e3281fb9c757f504c8280ade0",
         "sources": [
-          "https://a-samadi.com/tools/ai-support-retest/"
+          "/studies/rent-burden/"
         ]
       },
       {
-        "sha256": "8a406ddaa1755ce6487ec4f3ad9abfa425c5222a2d89a6db9c3070cc91c65eba",
+        "sha256": "01f64b3491fb503bcf37cb3ff97f426b31cface872e901706b881b20ccccd3e7",
         "sources": [
-          "https://a-samadi.com/watch/business-ai-evaluation-cases.html"
+          "/ideas.html",
+          "/studies/"
+        ]
+      },
+      {
+        "sha256": "d0b31b3d61db8142cb27c8cbaae8aafbbd678e3af0c49f21bb140e4e586ae838",
+        "sources": [
+          "https://a-samadi.com/studies/business-ai/references-en.ris",
+          "https://a-samadi.com/studies/business-ai/Samadi-Business-AI-55.zip"
+        ]
+      },
+      {
+        "sha256": "d52842856e8699703cda9a2d4e4fe7938bd98e2102373ab863369627de98e65f",
+        "sources": [
+          "https://a-samadi.com/studies/business-ai/Samadi-Business-AI-2026-12-29.zip"
+        ]
+      },
+      {
+        "sha256": "2f0a3e0df1473ba2ab139eb961c52fcf6612b4468cbfb42e00871a8afa513feb",
+        "sources": [
+          "https://a-samadi.com/studies/ai-document-accuracy/"
+        ]
+      },
+      {
+        "sha256": "3e2432dfb6f924ec9e0bcd9cb4131d086a8998d77a5373c2eca98f7c72302a28",
+        "sources": [
+          "/studies/ai-citation-stability/"
+        ]
+      },
+      {
+        "sha256": "7e278f954a531a8882a529a6dd7b8cdbcb302ccd9d0443ae0152ff9760d26d82",
+        "sources": [
+          "/studies/ai-booking-confirmations/"
+        ]
+      },
+      {
+        "sha256": "07e4c5867c6b8069e387e4ae171828410224772001b918eb4e441b6990b32d4d",
+        "sources": [
+          "/studies/ai-property-id-search/"
         ]
       },
       {
@@ -4852,13 +4930,6 @@
         "sources": [
           "/studies/business-ai/#cite",
           "/studies/business-ai/sources-en.ris"
-        ]
-      },
-      {
-        "sha256": "7a9dbdbc2308c6146c3246ba659c9667b209f4dd7cac207d93ecba976ebe4fa5",
-        "sources": [
-          "https://github.com/ahmadreza-smdi/ai-workflow-cost/tree/support-target-v1.0.0/examples/target",
-          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/support-target-v1.0.0/Samadi-Support-Target.ris"
         ]
       },
       {
@@ -4888,6 +4959,13 @@
         ]
       },
       {
+        "sha256": "7a9dbdbc2308c6146c3246ba659c9667b209f4dd7cac207d93ecba976ebe4fa5",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/tree/support-target-v1.0.0/examples/target",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/support-target-v1.0.0/Samadi-Support-Target.ris"
+        ]
+      },
+      {
         "sha256": "4b2760eb02dc8def1f402cd4d17ba5424df74bf18b7c9dfef7f5471fbd86753d",
         "sources": [
           "https://a-samadi.com/studies/ai-real-estate-eu/#rates",
@@ -4896,22 +4974,112 @@
         ]
       },
       {
-        "sha256": "d0b31b3d61db8142cb27c8cbaae8aafbbd678e3af0c49f21bb140e4e586ae838",
+        "sha256": "8be1d4520ae9d1c7a806247c8d27d3cd890c4feb58d32e47938cb43a5927022f",
         "sources": [
-          "https://a-samadi.com/studies/business-ai/references-en.ris",
-          "https://a-samadi.com/studies/business-ai/Samadi-Business-AI-55.zip"
+          "https://a-samadi.com/writing/property-data-enrichment.html#photo-retest"
         ]
       },
       {
-        "sha256": "d52842856e8699703cda9a2d4e4fe7938bd98e2102373ab863369627de98e65f",
+        "sha256": "ed4814e34a417b027489f7b35430a66664316f3a3593ddded08c373ce4ddbde6",
         "sources": [
-          "https://a-samadi.com/studies/business-ai/Samadi-Business-AI-2026-12-29.zip"
+          "https://a-samadi.com/tools/ai-support-retest/"
         ]
       },
       {
-        "sha256": "2f0a3e0df1473ba2ab139eb961c52fcf6612b4468cbfb42e00871a8afa513feb",
+        "sha256": "9ce660d0c1a7a786fdbba927c1d0917ff5295dbd2cd26996d44e86caad48e593",
         "sources": [
-          "https://a-samadi.com/studies/ai-document-accuracy/"
+          "https://a-samadi.com/studies/ai-cost-per-resolution/#finish"
+        ]
+      },
+      {
+        "sha256": "8a406ddaa1755ce6487ec4f3ad9abfa425c5222a2d89a6db9c3070cc91c65eba",
+        "sources": [
+          "https://a-samadi.com/watch/business-ai-evaluation-cases.html"
+        ]
+      },
+      {
+        "sha256": "cade068092046bc82d793e206632dae12b808f763c43e8c2d1d8603c02c293af",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/v0.2.0"
+        ]
+      },
+      {
+        "sha256": "941051c493cf6499ef7bd62b721eff0574268bfd6c40de61455a35c647186b30",
+        "sources": [
+          "https://royalabrajgroup.com/en/team"
+        ]
+      },
+      {
+        "sha256": "fb1cd5cc74ba88e48149a0b5fb62ac2e4c2651538795628b98cca7b4a6c08c92",
+        "sources": [
+          "https://www.linkedin.com/posts/armaniranpour_excited-to-finally-share-what-ive-been-building-activity-7151703163014651905-bJr-"
+        ]
+      },
+      {
+        "sha256": "9eddaf3721c8f8565e7404f6dd9ae46b66c43f1c9757a9b72d7ae5245a22eec1",
+        "sources": [
+          "/studies/rent-own-2026/",
+          "https://github.com/ahmadreza-smdi/rent-own-metro-study/releases/tag/v1.0.0",
+          "https://github.com/ahmadreza-smdi/rent-own-metro-study/blob/v1.0.0/CITATION.cff",
+          "https://github.com/ahmadreza-smdi/rent-own-metro-study/blob/v1.0.0/data-notes.md"
+        ]
+      },
+      {
+        "sha256": "e95fae56ec25b0fe3ba405405d45ac3e92cde10248d72990da64f015c174c339",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/metro-rent-burden/releases/tag/v1.0.0",
+          "https://github.com/ahmadreza-smdi/metro-rent-burden/releases/download/v1.0.0/metro-rent-burden-2024.csv",
+          "https://github.com/ahmadreza-smdi/metro-rent-burden/releases/download/v1.0.0/CITATION.cff"
+        ]
+      },
+      {
+        "sha256": "637bbd81bd7a13bb3264a582b67d92d0da919e860eeb43b03d20983bd4aaee85",
+        "sources": [
+          "/tools/rental-cash-flow.html",
+          "/tools/dubai-purchase-cost.html"
+        ]
+      },
+      {
+        "sha256": "cbfb797c33924a71f1eaf29e9ebaa8cfce3782b47777dcfa13d061898b8dcb10",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost",
+          "/assets/resources/Samadi-Retry-Check-1.0.zip",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/v0.1.1/AI-Workflow-Experiment.xlsx",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/v0.1.1/LICENSE"
+        ]
+      },
+      {
+        "sha256": "bc9f8a5ba5dd7b5bbdb74013fa0923a25ae81ad3e4d317d2c4131cb69d2dc8bd",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/video-date-lint",
+          "https://github.com/ahmadreza-smdi/video-date-lint/blob/f66759339e294dad130f0da9dd39dc883a7cd961/LICENSE"
+        ]
+      },
+      {
+        "sha256": "e489a66616a7b4e0774ff47b693295431fb28f33630c4a3f39d81c61babff3e5",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/767cdb9f7b53b16302151b90c41a7e3502673a04/docs/research/price-and-rent-study-methods.md",
+          "https://github.com/ahmadreza-smdi/ahmadreza-smdi/tree/fc550a76f8fa08c480c8047224973d34d449701f/docs/research/fhfa-coverage"
+        ]
+      },
+      {
+        "sha256": "c8d3c5accedce40fdfd6c686b8c6042d685efebb1c08bdf16d03b2854e9bd77f",
+        "sources": [
+          "/assets/resources/evidence-before-answers.zip"
+        ]
+      },
+      {
+        "sha256": "56affa2603e21760bc2a25d9d2a824c06f1d2e9e61f3ccee7840268ee204cfda",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/evidence-note/blob/v0.1.1/README.md",
+          "https://github.com/ahmadreza-smdi/evidence-note/releases/download/v0.1.1/evidence-note-builder.zip",
+          "https://github.com/ahmadreza-smdi/evidence-note/blob/v0.1.1/CITATION.cff"
+        ]
+      },
+      {
+        "sha256": "850f336e18cc6dc883fe6ace7d78f800bd21b53ad1a21570c6225130d52c8b63",
+        "sources": [
+          "mailto:ahmadreza.smdi@gmail.com"
         ]
       }
     ]
@@ -6529,7 +6697,7 @@
     ]
   },
   "ar/studies/ai-time-savings/index.html": {
-    "prose_sha256": "119e6e5d289c2091643bfa3d4cd221a7251186ed3b83acd2ae354f0e39ea7d73",
+    "prose_sha256": "1659445b4a8dbdeff2f55d5b8f36e6a3727af1dd74bcdd2f8acb1d254849cc9d",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/studies/ai-time-savings/Samadi-AI-Invoices-1.0.zip",
@@ -6538,6 +6706,7 @@
       "https://www.gov.uk/government/publications/the-government-efficiency-framework/the-government-efficiency-framework--2#efficiency-categories",
       "https://a-samadi.com/ar/studies/ai-time-savings/",
       "https://a-samadi.com/ar/studies/ai-time-savings/samadi-ai-time-savings-ar.ris",
+      "https://a-samadi.com/ar/studies/ai-cost-per-resolution/#finish",
       "https://a-samadi.com/ar/tools/compare-ai-offers/",
       "https://a-samadi.com/ar/studies/business-ai/"
     ],
@@ -6580,6 +6749,12 @@
         ]
       },
       {
+        "sha256": "c86499ecca9cfb1f028f2bdf5011767f603f9f69fe71ad017636a58390136809",
+        "sources": [
+          "https://a-samadi.com/ar/studies/ai-cost-per-resolution/#finish"
+        ]
+      },
+      {
         "sha256": "023ac5f828083a2dac9972110cd14f0fda3b3019933fe03a99f671a4eec7ce88",
         "sources": [
           "https://a-samadi.com/ar/tools/compare-ai-offers/",
@@ -6589,7 +6764,7 @@
     ]
   },
   "fa/studies/ai-time-savings/index.html": {
-    "prose_sha256": "04fca7df131f2a60144b3947a1b6ccbc1982315d99c117110393c7bc8449dc21",
+    "prose_sha256": "84716e6a16543aee983d8abee7b56c6580ff1d12693860bfe5d103ac30b78a86",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/studies/ai-time-savings/Samadi-AI-Invoices-1.0.zip",
@@ -6598,6 +6773,7 @@
       "https://www.gov.uk/government/publications/the-government-efficiency-framework/the-government-efficiency-framework--2#efficiency-categories",
       "https://a-samadi.com/fa/studies/ai-time-savings/",
       "https://a-samadi.com/fa/studies/ai-time-savings/samadi-ai-time-savings-fa.ris",
+      "https://a-samadi.com/fa/studies/ai-cost-per-resolution/#finish",
       "https://a-samadi.com/fa/tools/ai-agent-cost-calculator/",
       "https://a-samadi.com/fa/studies/business-ai/"
     ],
@@ -6640,6 +6816,12 @@
         ]
       },
       {
+        "sha256": "4140132afee503f6c8e1feadd21148d49be82bad5103de478d8c6ec91a30d693",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-cost-per-resolution/#finish"
+        ]
+      },
+      {
         "sha256": "e5ba4f595d17d19d0dc12ea28ec7fe57e09397dcd4500306081790b7a91588f1",
         "sources": [
           "https://a-samadi.com/fa/tools/ai-agent-cost-calculator/",
@@ -6649,7 +6831,7 @@
     ]
   },
   "studies/ai-time-savings/index.html": {
-    "prose_sha256": "448890e52d552e28a3bbf51b015b115a8d06897bba18fe1bc8011ad47a5a22b5",
+    "prose_sha256": "33ba0ce3ae7d61e074b9d1f9fef07b685911eadab97455d4ddfb03344c376477",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/studies/ai-time-savings/Samadi-AI-Invoices-1.0.zip",
@@ -6658,6 +6840,7 @@
       "https://www.gov.uk/government/publications/the-government-efficiency-framework/the-government-efficiency-framework--2#efficiency-categories",
       "https://a-samadi.com/studies/ai-time-savings/",
       "https://a-samadi.com/studies/ai-time-savings/samadi-ai-time-savings-en.ris",
+      "https://a-samadi.com/studies/ai-cost-per-resolution/#finish",
       "https://a-samadi.com/tools/ai-agent-cost-calculator/",
       "https://a-samadi.com/studies/business-ai/"
     ],
@@ -6700,6 +6883,12 @@
         ]
       },
       {
+        "sha256": "fbddffe8b169f86d3802935e44f4e79a6227fc14fb3acb014c10c1faf860a527",
+        "sources": [
+          "https://a-samadi.com/studies/ai-cost-per-resolution/#finish"
+        ]
+      },
+      {
         "sha256": "7b6c367f54fe22a911c8f4bc374782f7c2babc643108751dc7869f2f3c7f05b3",
         "sources": [
           "https://a-samadi.com/tools/ai-agent-cost-calculator/",
@@ -6709,19 +6898,22 @@
     ]
   },
   "ar/studies/ai-cost-per-resolution/index.html": {
-    "prose_sha256": "ff454b40fa3acffb11fbc78410fa0896129e83f251652d44793c94a20d423169",
+    "prose_sha256": "7b3975463dd391ec43fecae5c47b9fbd8b71db61c152487e6f9fe81f7e3a4f8e",
     "references": [
       "https://a-samadi.com/ar/about.html",
+      "https://a-samadi.com/studies/ai-cost-per-resolution/Samadi-Finish-Tickets-1.0.zip",
+      "https://a-samadi.com/studies/ai-cost-per-resolution/seven-quotes.csv",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/completion-cost-v1.0.0/examples/completion/README.ar.md",
       "https://a-samadi.com/studies/ai-cost-per-resolution/Samadi-Ticket-Cost-1.0.zip",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/resolution-cost-v1.0.0/examples/resolution/README.ar.md",
+      "https://a-samadi.com/ar/studies/ai-retry-cost/",
       "https://a-samadi.com/studies/ai-cost-per-resolution/tickets.csv",
       "https://support.zendesk.com/hc/en-us/articles/8263915942938-About-the-ticket-lifecycle-and-ticket-statuses",
       "https://blog.worksi.ai/ai-support-cost-per-resolved-ticket",
       "https://a-samadi.com/ar/studies/ai-cost-per-resolution/",
       "https://a-samadi.com/ar/studies/ai-cost-per-resolution/samadi-ai-cost-per-resolution-ar.ris",
       "https://a-samadi.com/ar/tools/compare-ai-offers/",
-      "https://a-samadi.com/ar/studies/business-ai/",
-      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/resolution-cost-v1.0.0/examples/resolution/README.ar.md",
-      "https://a-samadi.com/ar/studies/ai-retry-cost/"
+      "https://a-samadi.com/ar/studies/business-ai/"
     ],
     "passages": [
       {
@@ -6731,9 +6923,34 @@
         ]
       },
       {
+        "sha256": "f82447c665a48b940047d2aabb09a802e955c6725fe2d9d051b753bf3b4a9ecb",
+        "sources": [
+          "https://a-samadi.com/studies/ai-cost-per-resolution/Samadi-Finish-Tickets-1.0.zip",
+          "https://a-samadi.com/studies/ai-cost-per-resolution/seven-quotes.csv"
+        ]
+      },
+      {
+        "sha256": "8622206a4625966cc75ab554d8a50e2a12bfd68bfc5ba43e1348acca44c3b4f3",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/completion-cost-v1.0.0/examples/completion/README.ar.md"
+        ]
+      },
+      {
         "sha256": "8fe16bc45d0356ed5ff15ec5be40f3a8723c423c9343b7e8a23001c31f006614",
         "sources": [
           "https://a-samadi.com/studies/ai-cost-per-resolution/Samadi-Ticket-Cost-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "083c86969d2b14dfedfba32767eb755f504b8e2dc2c008189838342d0431eb66",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/resolution-cost-v1.0.0/examples/resolution/README.ar.md"
+        ]
+      },
+      {
+        "sha256": "8489145094c1bd990166a5b96bac6aa2ecfaed49c84f4a87c5aacbc1064157c1",
+        "sources": [
+          "https://a-samadi.com/ar/studies/ai-retry-cost/"
         ]
       },
       {
@@ -6767,35 +6984,26 @@
           "https://a-samadi.com/ar/tools/compare-ai-offers/",
           "https://a-samadi.com/ar/studies/business-ai/"
         ]
-      },
-      {
-        "sha256": "083c86969d2b14dfedfba32767eb755f504b8e2dc2c008189838342d0431eb66",
-        "sources": [
-          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/resolution-cost-v1.0.0/examples/resolution/README.ar.md"
-        ]
-      },
-      {
-        "sha256": "8489145094c1bd990166a5b96bac6aa2ecfaed49c84f4a87c5aacbc1064157c1",
-        "sources": [
-          "https://a-samadi.com/ar/studies/ai-retry-cost/"
-        ]
       }
     ]
   },
   "fa/studies/ai-cost-per-resolution/index.html": {
-    "prose_sha256": "4c6fe5bed3cfdb32ecdce4583f50a7f004aecd26fec01e9ee3326cc5d3a17033",
+    "prose_sha256": "b1f378ef1d91b8248ba8d9d5d672a045f0ab8d020df456ad8bf17716614884d6",
     "references": [
       "https://a-samadi.com/fa/about.html",
+      "https://a-samadi.com/studies/ai-cost-per-resolution/Samadi-Finish-Tickets-1.0.zip",
+      "https://a-samadi.com/studies/ai-cost-per-resolution/seven-quotes.csv",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/completion-cost-v1.0.0/examples/completion/README.fa.md",
       "https://a-samadi.com/studies/ai-cost-per-resolution/Samadi-Ticket-Cost-1.0.zip",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/resolution-cost-v1.0.0/examples/resolution/README.fa.md",
+      "https://a-samadi.com/fa/studies/ai-retry-cost/",
       "https://a-samadi.com/studies/ai-cost-per-resolution/tickets.csv",
       "https://support.zendesk.com/hc/en-us/articles/8263915942938-About-the-ticket-lifecycle-and-ticket-statuses",
       "https://blog.worksi.ai/ai-support-cost-per-resolved-ticket",
       "https://a-samadi.com/fa/studies/ai-cost-per-resolution/",
       "https://a-samadi.com/fa/studies/ai-cost-per-resolution/samadi-ai-cost-per-resolution-fa.ris",
       "https://a-samadi.com/fa/tools/ai-agent-cost-calculator/",
-      "https://a-samadi.com/fa/studies/business-ai/",
-      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/resolution-cost-v1.0.0/examples/resolution/README.fa.md",
-      "https://a-samadi.com/fa/studies/ai-retry-cost/"
+      "https://a-samadi.com/fa/studies/business-ai/"
     ],
     "passages": [
       {
@@ -6805,9 +7013,34 @@
         ]
       },
       {
+        "sha256": "d850457e385d3919b8eb818dc2110bbca8ecc75fcaf0dffd9ab6ab481181b148",
+        "sources": [
+          "https://a-samadi.com/studies/ai-cost-per-resolution/Samadi-Finish-Tickets-1.0.zip",
+          "https://a-samadi.com/studies/ai-cost-per-resolution/seven-quotes.csv"
+        ]
+      },
+      {
+        "sha256": "d125ed8468510c8e0661d254009dec69fc60574a5f7ee4badbc898817ea21765",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/completion-cost-v1.0.0/examples/completion/README.fa.md"
+        ]
+      },
+      {
         "sha256": "3054aec42c568ec3640925beb1b4901041bae2a72ecb255fd8603b01ffbda141",
         "sources": [
           "https://a-samadi.com/studies/ai-cost-per-resolution/Samadi-Ticket-Cost-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "b793633ad030b840140079c0de288a7d0d1e3bc6753de26adc9479f9aa2a5113",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/resolution-cost-v1.0.0/examples/resolution/README.fa.md"
+        ]
+      },
+      {
+        "sha256": "c1f9ea9d194b1c490b375638aaa07a212f38e97a77b8e6675fb17954a4dcf7bd",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-retry-cost/"
         ]
       },
       {
@@ -6841,35 +7074,26 @@
           "https://a-samadi.com/fa/tools/ai-agent-cost-calculator/",
           "https://a-samadi.com/fa/studies/business-ai/"
         ]
-      },
-      {
-        "sha256": "b793633ad030b840140079c0de288a7d0d1e3bc6753de26adc9479f9aa2a5113",
-        "sources": [
-          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/resolution-cost-v1.0.0/examples/resolution/README.fa.md"
-        ]
-      },
-      {
-        "sha256": "c1f9ea9d194b1c490b375638aaa07a212f38e97a77b8e6675fb17954a4dcf7bd",
-        "sources": [
-          "https://a-samadi.com/fa/studies/ai-retry-cost/"
-        ]
       }
     ]
   },
   "studies/ai-cost-per-resolution/index.html": {
-    "prose_sha256": "8c491a3ae15f9292e5be5d65117f427596e578d626b3bd97743adb95fdbcae9a",
+    "prose_sha256": "c43f6f8ff4645e1fd9a78d85d51c5b2f6de4d5f146eac997140fc934a78ec985",
     "references": [
       "https://a-samadi.com/about.html",
+      "https://a-samadi.com/studies/ai-cost-per-resolution/Samadi-Finish-Tickets-1.0.zip",
+      "https://a-samadi.com/studies/ai-cost-per-resolution/seven-quotes.csv",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/completion-cost-v1.0.0/examples/completion/README.md",
       "https://a-samadi.com/studies/ai-cost-per-resolution/Samadi-Ticket-Cost-1.0.zip",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/resolution-cost-v1.0.0/examples/resolution/README.md",
+      "https://a-samadi.com/studies/ai-retry-cost/",
       "https://a-samadi.com/studies/ai-cost-per-resolution/tickets.csv",
       "https://support.zendesk.com/hc/en-us/articles/8263915942938-About-the-ticket-lifecycle-and-ticket-statuses",
       "https://blog.worksi.ai/ai-support-cost-per-resolved-ticket",
       "https://a-samadi.com/studies/ai-cost-per-resolution/",
       "https://a-samadi.com/studies/ai-cost-per-resolution/samadi-ai-cost-per-resolution-en.ris",
       "https://a-samadi.com/tools/ai-agent-cost-calculator/",
-      "https://a-samadi.com/studies/business-ai/",
-      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/resolution-cost-v1.0.0/examples/resolution/README.md",
-      "https://a-samadi.com/studies/ai-retry-cost/"
+      "https://a-samadi.com/studies/business-ai/"
     ],
     "passages": [
       {
@@ -6879,9 +7103,34 @@
         ]
       },
       {
+        "sha256": "d0a15d99bb56e29161ec812fa763a08502c1b2a159a30d907f166ae816069f25",
+        "sources": [
+          "https://a-samadi.com/studies/ai-cost-per-resolution/Samadi-Finish-Tickets-1.0.zip",
+          "https://a-samadi.com/studies/ai-cost-per-resolution/seven-quotes.csv"
+        ]
+      },
+      {
+        "sha256": "ad8f9bd9f977c1f17fbef763c20133e869d84fb0bc7a61b1744617fdddb727bf",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/completion-cost-v1.0.0/examples/completion/README.md"
+        ]
+      },
+      {
         "sha256": "f43806e27d8a000ae205edebcedc8c53b32abbae4c5216e99c4c5945014e1ae2",
         "sources": [
           "https://a-samadi.com/studies/ai-cost-per-resolution/Samadi-Ticket-Cost-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "37d43ae0f05fd86addced333afb0a9503c0b3a16cdf7056b6af443b0a1404cfb",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/resolution-cost-v1.0.0/examples/resolution/README.md"
+        ]
+      },
+      {
+        "sha256": "b75488ff7fe4cbc02ede56ecfc36f3f5f038b5237ef2035d86d2159fe397a404",
+        "sources": [
+          "https://a-samadi.com/studies/ai-retry-cost/"
         ]
       },
       {
@@ -6914,18 +7163,6 @@
         "sources": [
           "https://a-samadi.com/tools/ai-agent-cost-calculator/",
           "https://a-samadi.com/studies/business-ai/"
-        ]
-      },
-      {
-        "sha256": "37d43ae0f05fd86addced333afb0a9503c0b3a16cdf7056b6af443b0a1404cfb",
-        "sources": [
-          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/resolution-cost-v1.0.0/examples/resolution/README.md"
-        ]
-      },
-      {
-        "sha256": "b75488ff7fe4cbc02ede56ecfc36f3f5f038b5237ef2035d86d2159fe397a404",
-        "sources": [
-          "https://a-samadi.com/studies/ai-retry-cost/"
         ]
       }
     ]

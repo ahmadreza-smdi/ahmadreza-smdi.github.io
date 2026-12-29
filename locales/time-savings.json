@@ -1,6 +1,6 @@
 {
   "published": "2026-12-29T01:04:09+03:30",
-  "modified": "2026-12-29T01:04:09+03:30",
+  "modified": "2026-12-29T07:23:53+03:30",
   "hashes": {
     "schedules.csv": "a9654a4afdef19f207d342069eafa765507957f2d435879209ce6f5eea79c19b",
     "Samadi-AI-Invoices-1.0.zip": "a19c9ef5cde0d33148f999ecf47ad3d24ce93d0bbcaddcb7b905c4cfcad4a5e5"
@@ -60,7 +60,9 @@
       "note": "AI assisted with the analysis, code, writing and translations. There has been no independent human review.",
       "more": "Related tools and studies",
       "cost": "Cost per accepted result",
-      "hub": "Business AI studies"
+      "hub": "Business AI studies",
+      "finishPrompt": "Averages can also hide which supplier costs less. Given six $5 repair quotes and one $12 quote, ask which ticket needs the $12 repair.",
+      "finishLink": "Compare the cost of resolving all 12 support issues"
     },
     "fa": {
       "title": "آیا هوش مصنوعی هزینه را کم می‌کند؟",
@@ -111,7 +113,9 @@
       "note": "از هوش مصنوعی در تحلیل، کدنویسی، نگارش و ترجمه کمک گرفته‌ام. این کار بازبینی مستقل انسانی نشده است.",
       "more": "ابزارها و مطالعات مرتبط",
       "cost": "هزینهٔ هر نتیجهٔ پذیرفته‌شده",
-      "hub": "مطالعات هوش مصنوعی در کسب‌وکار"
+      "hub": "مطالعات هوش مصنوعی در کسب‌وکار",
+      "finishPrompt": "میانگین قیمت به‌تنهایی نشان نمی‌دهد کدام تأمین‌کننده ارزان‌تر است. اگر شش قیمت ۵ دلاری و یک قیمت ۱۲ دلاری دارید، بپرسید قیمت ۱۲ دلاری مربوط به کدام تیکت است.",
+      "finishLink": "هزینه حل هر ۱۲ مشکل پشتیبانی را مقایسه کنید"
     },
     "ar": {
       "title": "هل يقلل الذكاء الاصطناعي فاتورتك؟",
@@ -162,7 +166,9 @@
       "note": "استعنت بالذكاء الاصطناعي في التحليل والبرمجة والكتابة والترجمة. لم يخضع العمل لمراجعة بشرية مستقلة.",
       "more": "أدوات ودراسات ذات صلة",
       "cost": "مقارنة عرضين للذكاء الاصطناعي",
-      "hub": "دراسات الذكاء الاصطناعي للأعمال"
+      "hub": "دراسات الذكاء الاصطناعي للأعمال",
+      "finishPrompt": "قد يخفي المتوسط أيضًا أيّ المورّدين أقل تكلفة. إذا كان لديك ستة أسعار بقيمة ٥ دولارات وسعر واحد بقيمة ١٢ دولارًا، فاسأل عن التذكرة التي يتطلّب إصلاحها ١٢ دولارًا.",
+      "finishLink": "قارن تكلفة حلّ مشكلات الدعم الاثنتي عشرة كلها"
     }
   }
 }

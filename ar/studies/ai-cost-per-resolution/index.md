@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/ai-cost-per-resolution/"
 language: "ar"
 title: "تكلفة حل تذكرة دعم بالذكاء الاصطناعي | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/ai-cost-per-resolution/#page", "datePublished": "2026-12-29T02:04:44+03:30", "dateModified": "2026-12-29T04:00:30+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/ai-cost-per-resolution/#page", "datePublished": "2026-12-29T02:04:44+03:30", "dateModified": "2026-12-29T07:23:53+03:30"}]
 ---
 
 الدعم بالذكاء الاصطناعي · تجربة افتراضية
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-cost-per-resolution/#page
 
 يتعامل فريقان للدعم بالذكاء الاصطناعي مع المشكلات العقارية الاثنتي عشرة نفسها. سعر الخطة أ ٥٦ دولارًا وسعر ب ٧٢. لم تنتهِ مهلة متابعة ثلاثة إصلاحات في أ. إذا تكرّرت مشكلتان من الثلاث، يصبح العرض الأعلى سعرًا أقل تكلفة لكل إصلاح استمر.
 
-[افحص التذاكر](https://a-samadi.com/ar/studies/ai-cost-per-resolution/#results) [جرّب أرقامك](https://a-samadi.com/ar/studies/ai-cost-per-resolution/#next) [استشهد بهذا المثال](https://a-samadi.com/ar/studies/ai-cost-per-resolution/#cite)
+[افحص التذاكر](https://a-samadi.com/ar/studies/ai-cost-per-resolution/#results) [حلّ المشكلات الـ١٢](https://a-samadi.com/ar/studies/ai-cost-per-resolution/#finish) [جرّب أرقامك](https://a-samadi.com/ar/studies/ai-cost-per-resolution/#next) [استشهد بهذا المثال](https://a-samadi.com/ar/studies/ai-cost-per-resolution/#cite)
 
 [أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · تحليل وكتابة بمساعدة الذكاء الاصطناعي
 
@@ -61,6 +61,28 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-cost-per-resolution/#page
 ### ماذا لو فاتتك تذكرة مرتبطة واحدة؟
 
 تُكمل T09 سبعة أيام عند الساعة ٥١٦. تصبح تكلفة أ ٥٦ دولارًا مقسومة على ٦، أي نحو ٩٫٣٣ دولارات. وتكلفة ب ٧٢ مقسومة على ٩، أي ٨ دولارات. تجاهل التذكرة الجديدة الخاصة بالحالة T07 وحدها يعطي تعادلًا خاطئًا.
+
+## أي خطة دعم بالذكاء الاصطناعي تحلّ كل التذاكر بتكلفة أقل؟
+
+تكلفة كل حلّ مؤكّد أقل في الخطة B في هذه التجربة الافتراضية. إذا كان إصلاح T04 يكلّف ١٢ دولارًا، تقلّ تكلفة حلّ المشكلات الـ١٢ كلها في A بمقدار ٨ دولارات. انقل هذا السعر إلى T07 فتصبح B أرخص بستة دولارات. تبقى الأسعار الستة الأخرى ٥ دولارات لكل منها.
+
+عند الساعة ٥١٦، تبقى T06 وT07 وT08 وT10 في A وحدها، وتبقى T04 في B وحدها. وتحتاج الخطتان إلى حلّ T11 وT12. اطلب معرّف المشكلة بجانب كل سعر. متوسط الأسعار السبعة في كل صف هو ٦ دولارات.
+
+التكلفة الإجمالية لحلّ ١٢ مشكلة بالدولار الأمريكي
+
+| المشكلة بسعر ١٢ دولارًا | A | B |
+| --- | --- | --- |
+| T04 | ٨٦ | ٩٤ |
+| T06, T07, T08, T10 | ٩٣ | ٨٧ |
+| T11, T12 | ٩٣ | ٩٤ |
+
+أضف تكلفة العمل المتبقي في كل خطة إلى رسوم تجربتها. نفترض أن فريقًا آخر يبدأ بعد التجربة ويتقاضى السعر نفسه للمشكلة نفسها في الخطتين ويجتاز فحص الأيام السبعة دون رسوم أخرى.
+
+إذا كان سعر الإصلاح موحّدًا، تبدأ A برسوم أقل بمقدار ١٦ دولارًا لكنها تحتاج إلى ثلاثة إصلاحات إضافية. عند ٥٫٣٣ دولارات للإصلاح توفّر A سنتًا واحدًا، وعند ٥٫٣٤ دولارات توفّر B سنتين.
+
+[قارن تكلفة إتمام العمل دون اتصال (ZIP)](https://a-samadi.com/studies/ai-cost-per-resolution/Samadi-Finish-Tickets-1.0.zip) · [حالات التسعير السبع حسب المشكلة (CSV بالسنت الأمريكي)](https://a-samadi.com/studies/ai-cost-per-resolution/seven-quotes.csv)
+
+استخرج الملفات وافتح Compare.html لتغيير الأسعار. لاستخدام قائمة مشكلاتك، ابدأ بالمثال المنفصل الذي يتناول أربع حالات. [طابق المشكلات المتبقية مع الأسعار على GitHub](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/completion-cost-v1.0.0/examples/completion/README.ar.md)
 
 ## اختبر عرضيك
 
