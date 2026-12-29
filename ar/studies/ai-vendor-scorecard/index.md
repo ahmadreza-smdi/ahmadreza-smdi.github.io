@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/ai-vendor-scorecard/"
 language: "ar"
 title: "مقارنة مورّدي الذكاء الاصطناعي عند التعادل | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-29T06:26:45+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-29T07:05:18+03:30"}]
 ---
 
 بطاقة تقييم مورّدي الذكاء الاصطناعي · اختبار افتراضي
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#page", 
 
 أصاب كل نظام في تسعة قرارات من أصل ١٢. راجع موظف الملفات الأربعة التي اختلف فيها النظامان. ظل خطأ واحد خفيًا لأن النظامين أعطيا الإجابة الخاطئة نفسها.
 
-[نزّل بطاقة التقييم](https://a-samadi.com/ar/studies/ai-vendor-scorecard/#scorecard) [اختر ملفين](https://a-samadi.com/ar/studies/ai-vendor-scorecard/#try) [تحقق من الحساب](https://a-samadi.com/ar/studies/ai-vendor-scorecard/#results) [استشهد بهذا التمرين](https://a-samadi.com/ar/studies/ai-vendor-scorecard/#cite)
+[نزّل بطاقة التقييم](https://a-samadi.com/ar/studies/ai-vendor-scorecard/#scorecard) [فحص المعرّفات](https://a-samadi.com/ar/studies/ai-vendor-scorecard/#template) [اختر ملفين](https://a-samadi.com/ar/studies/ai-vendor-scorecard/#try) [تحقق من الحساب](https://a-samadi.com/ar/studies/ai-vendor-scorecard/#results) [استشهد بهذا التمرين](https://a-samadi.com/ar/studies/ai-vendor-scorecard/#cite)
 
 [أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · تحليل وكتابة بمساعدة الذكاء الاصطناعي
 
@@ -73,6 +73,27 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#page", 
 [بطاقة التقييم دون اتصال · HTML](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/vendor-scorecard-v1.0.0/Samadi-Twelve-Decisions.html) [الملفات دون الإجابات · ZIP](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/vendor-scorecard-v1.0.0/Samadi-Twelve-Files-1.0.zip) [ملفات المراجع والإجابات · ZIP](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/vendor-scorecard-v1.0.0/Samadi-Twelve-Decisions-1.0.zip)
 
 [طريقة احتساب الدرجات والأمثلة](https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/ar.md)
+
+## نموذج تقييم مورّدي الذكاء الاصطناعي لتجربتك
+
+هل يمكن أن يغطّي تقريران بدرجة كاملة حالات مختلفة؟ في اختبار المخبز الافتراضي لأحمدرضا صمدي نجح كل مورّد في خمس حالات من خمس. من أصل ستة طلبات مقرّرة لم يُقيَّم سوى أربعة في التقريرين معًا.
+
+يريد عميل استلام طلبه في الرابعة عصرًا لكن الفرع يغلق في الثالثة. طلب وقت آخر إلزامي. أغفل المورّد الأول هذا الطلب، وأغفل الثاني طلبًا لتعديل نص بطاقة هدية مطبوعة.
+
+يغيب عن كل تقرير طلب واحد من ستة
+
+| الحالات الغائبة | مُقيّمة في التقريرين | عدد التركيبات |
+| --- | --- | --- |
+| حالتان مختلفتان | ٤ | ٣٠ |
+| الحالة نفسها | ٥ | ٦ |
+
+هناك ستة اختيارات لكل تقرير. يعرض الجدول عدد التركيبات الممكنة. لم يشارك أي مورّد في التمرين.
+
+سجّل معرّفات الحالات وشروط النجاح الإلزامية قبل التجربة. قيّم المورّدين بالمعايير نفسها والصق القوائم الثلاث في النموذج دون اتصال. إذا أغفل الاثنان الحالة نفسها، فلن يكشفها سوى السجلّ الأصلي.
+
+[تنزيل النموذج القابل للتعديل والأمثلة (ZIP)](https://a-samadi.com/studies/ai-vendor-scorecard/Samadi-Vendor-Template-1.0.zip) · [التركيبات الـ٣٦ (CSV)](https://a-samadi.com/studies/ai-vendor-scorecard/case-coverage.csv)
+
+فكّ الضغط وافتح Compare.html. اختر «إدخال معرّفاتي» واستخدم رموزًا مجهولة فقط. احفظ قائمة التقييمات الناقصة والإخفاقات الإلزامية قبل الإغلاق.
 
 ## كيف أقارن بين مورّدين للذكاء الاصطناعي باستخدام بياناتي؟
 

@@ -29,6 +29,45 @@ def require(ok, message):
         raise ValueError(message)
 
 
+def check_template(root, meta):
+    """Match the article to all ordered pairs of omissions in the six-case plan."""
+    import io
+    import zipfile
+    base = root / ROUTE
+    name = 'case-coverage.csv'
+    archive = 'Samadi-Vendor-Template-1.0.zip'
+    for asset in (name, archive):
+        require(hashlib.sha256((base / asset).read_bytes()).hexdigest() == meta['hashes'][asset],
+                'Recheck vendor template input ' + asset)
+    raw = (base / name).read_bytes()
+    with zipfile.ZipFile(base / archive) as kit:
+        require(sorted(kit.namelist()) == sorted([
+            name, 'README.md', 'Compare.html', 'plan.tsv', 'a.tsv', 'b.tsv', 'coverage.py',
+            'test_coverage.py']) and kit.read(name) == raw, 'Check the vendor template package')
+        plan = list(csv.reader(io.StringIO(kit.read('plan.tsv').decode('ascii')), delimiter='\t'))
+        keys = ['B01', 'B02', 'N01', 'N02', 'D01', 'D02']
+        mandatory = {'B02', 'D02'}
+        require(plan == [[k, 'must' if k in mandatory else 'standard'] for k in keys],
+                'Review the six fictional bakery cases')
+        for file, absent in [('a.tsv', 'B02'), ('b.tsv', 'N02')]:
+            expected = ''.join(k + '\tpass\n' for k in keys if k != absent)
+            require(kit.read(file) == expected.encode('ascii'), 'Check the example reports')
+    grid = list(csv.reader(io.StringIO(raw.decode('ascii'))))
+    require(grid[0] == ['missing_a', 'missing_b', 'planned', 'graded_a', 'graded_b', 'graded_both',
+                        'open_ids', 'must_open_ids', 'graded_neither'], 'Review the case columns')
+    totals = {4: 0, 5: 0}
+    expected = []
+    for a in keys:
+        for b in keys:
+            missing = [k for k in keys if k in (a, b)]
+            shared = len(keys) - len(missing)
+            totals[shared] += 1
+            expected.append([a, b, '6', '5', '5', str(shared), ' '.join(missing),
+                             ' '.join(k for k in missing if k in mandatory), str(int(a == b))])
+    require(grid[1:] == expected and totals == {4: 30, 5: 6}, 'Rebuild all pairs of missing IDs')
+    return totals
+
+
 def counts(root, meta):
     for name in ('two-checks.csv', 'review-method.zip'):
         source = root / ROUTE / name
@@ -81,7 +120,9 @@ def render(root, meta, lang, first, fractions):
     downloads = [dict({'@type': 'DataDownload'}, name=d[label],
                       contentUrl=HOST + ROUTE + file, encodingFormat=mime)
                  for label, file, mime in [('data', 'two-checks.csv', 'text/csv'),
-                                            ('rebuild', 'review-method.zip', 'application/zip')]]
+                                            ('rebuild', 'review-method.zip', 'application/zip'),
+                                            ('csvCases', 'case-coverage.csv', 'text/csv'),
+                                            ('getCases', 'Samadi-Vendor-Template-1.0.zip', 'application/zip')]]
     dataset.update(name=d['title'], description=d['scope'], isBasedOn=[source],
                    distribution=downloads)
     pre = pre.replace(graphs[0], json.dumps(graph, indent=2, ensure_ascii=False)).replace(ORIGINAL, ROUTE)
@@ -100,7 +141,12 @@ def render(root, meta, lang, first, fractions):
     e = lambda key: escape(d[key], quote=False)
     link = lambda address, label: '<a href="' + escape(address) + '">' + escape(d[label]) + '</a>'
     anchors = ' '.join(link('#' + target, label) for target, label in
-                       [('scorecard', 'cta'), ('try', 'try'), ('results', 'proof'), ('cite', 'cite')])
+                       [('scorecard', 'cta'), ('template', 'jumpCases'), ('try', 'try'),
+                        ('results', 'proof'), ('cite', 'cite')])
+    counts_by_overlap = check_template(root, meta)
+    coverage = table(d['captionCases'], d['headsCases'].split('~'), [
+        (d[key], number(k), number(counts_by_overlap[k]))
+        for key, k in [('differentCases', 4), ('sameCases', 5)]])
     preview = table(d['caption'], d['states'].split('|'), [
         (d['approval'], number(5), d['no']), (d['rejection'], number(3), d['no']),
         (d['split'], number(4), d['yes'])])
@@ -143,6 +189,14 @@ def render(root, meta, lang, first, fractions):
 <p>{e('step')}</p>
 <div class="actions">{link(FILES+'Samadi-Twelve-Decisions.html','reader')} {link(FILES+'Samadi-Twelve-Files-1.0.zip','test')} {link(FILES+'Samadi-Twelve-Decisions-1.0.zip','answers')}</div>
 <p>{link(SOURCES+GUIDES[lang],'link')}</p></section>
+<section class="block" id="template"><div><h2>{e('headingCases')}</h2>
+<p>{e('answerCases')}</p>
+<p>{e('taskCases')}</p></div>
+<figure>{coverage}<p>{e('limitCases')}</p></figure></section>
+<div class="narrow">
+<p>{e('stepCases')}</p>
+<p>{link(HOST+ROUTE+'Samadi-Vendor-Template-1.0.zip','getCases')} · {link(HOST+ROUTE+'case-coverage.csv','csvCases')}</p>
+<p>{e('useCases')}</p></div>
 {section(root, ROUTE, lang)}
 <div class="narrow"><p>{e('bridgeOrder')} {link(here+'studies/ai-multilingual-search-evaluation/#review-order','linkOrder')}</p></div>
 <section class="narrow" id="method"><h2>{e('method')}</h2>

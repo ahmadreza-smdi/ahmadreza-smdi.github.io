@@ -4211,15 +4211,59 @@
     ]
   },
   "watch/business-ai-evaluation-cases.html": {
-    "prose_sha256": "3d66c25f1006ee8671d0c089b3941baf40d1a172748dcff3d8225bc1943cd832",
+    "prose_sha256": "b7564f9fb33cb2c2b48522064e25cf5e9928973bac38d46dc93c3f94ced30cdf",
     "references": [
-      "https://github.com/ahmadreza-smdi/ai-workflow-cost/tree/review-audit-v1.0.0/examples/audit"
+      "/watch/business-ai-evaluation-cases.html?t=51.33",
+      "/studies/ai-vendor-scorecard/#template",
+      "/tools/ai-support-retest/",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/tree/review-audit-v1.0.0/examples/audit",
+      "/press.html#film-tests",
+      "/about.html",
+      "/writing/business-ai-evaluation-cases.html",
+      "/watch/ai-research-examination-understanding.html"
     ],
     "passages": [
+      {
+        "sha256": "a00da8bf179f130a83744fcb4142396bdf0e2fa11c07c3e4a4d1068e69efdd2f",
+        "sources": [
+          "/watch/business-ai-evaluation-cases.html?t=51.33"
+        ]
+      },
+      {
+        "sha256": "906b8e0fcb17b62313ac9621c248e300ff9f897a2ecbfe09b09b4f7253e073e0",
+        "sources": [
+          "/studies/ai-vendor-scorecard/#template"
+        ]
+      },
+      {
+        "sha256": "801625681868e54e4eec22ec6f7e7f1890e988e94aeaddb1e59835de1a700fd0",
+        "sources": [
+          "/tools/ai-support-retest/"
+        ]
+      },
       {
         "sha256": "57f64d25f1d5e95bfe071cd626123c69a84f3f913954018e2435a25acfdfc005",
         "sources": [
           "https://github.com/ahmadreza-smdi/ai-workflow-cost/tree/review-audit-v1.0.0/examples/audit"
+        ]
+      },
+      {
+        "sha256": "4bc3513415836141679916bc38b8f485e96640f96fd8a51df688d2a87b9615b1",
+        "sources": [
+          "/press.html#film-tests"
+        ]
+      },
+      {
+        "sha256": "dac14a9f991c4dfed688092979fc50fc8b24f92902a0ef0e1e04c02db1ab4170",
+        "sources": [
+          "/about.html",
+          "/writing/business-ai-evaluation-cases.html"
+        ]
+      },
+      {
+        "sha256": "f4b296ce9785f2935f44d6a7e55421c04dbd1285e1a8b9341b99bfad5f8e1744",
+        "sources": [
+          "/watch/ai-research-examination-understanding.html"
         ]
       }
     ]
@@ -5575,13 +5619,45 @@
     ]
   },
   "writing/ai-agent-permissions-ability-authority.html": {
-    "prose_sha256": "46474f6dc84bdf1e648717fba1da173fa31eb6456078869f04b0a756cd11021f",
+    "prose_sha256": "b5f9f3a9f2481009c3a69fcacff977a28f9e7c60bcba855b9bbc3b744b94856c",
     "references": [
+      "/about.html",
+      "https://www.anthropic.com/engineering/how-we-contain-claude",
+      "https://newsroom.workday.com/2026-10-13-Workday-and-Anthropic-Announce-New-Partnership-to-Connect-Reasoning-to-the-Rules-That-Run-the-Business,-Wherever-People-Choose-to-Work",
+      "https://a-samadi.com/studies/ai-citation-stability/",
       "https://github.com/ahmadreza-smdi/ai-document-conflicts/tree/invoice-hold-v1.0.0/invoice",
       "https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/download/invoice-hold-v1.0.0/Samadi-Invoice-Hold.html",
-      "https://a-samadi.com/writing/buying-ai-document-tools/"
+      "https://a-samadi.com/writing/buying-ai-document-tools/",
+      "/studies/ai-vendor-scorecard/#template",
+      "/watch/ai-agent-permissions-ability-authority.html",
+      "/watch/computer-agent-check-result.html",
+      "/watch/prompt-injection-layered-controls.html"
     ],
     "passages": [
+      {
+        "sha256": "b0f08fe0b745082d5f4cc5bf4f76696328e4ddd2e076b084bb2bb85a5530f58c",
+        "sources": [
+          "/about.html"
+        ]
+      },
+      {
+        "sha256": "a23a579f719770f380a3210982f0e6933e54db13f2710c73ec6ce16bfd9d3c99",
+        "sources": [
+          "https://www.anthropic.com/engineering/how-we-contain-claude"
+        ]
+      },
+      {
+        "sha256": "3996b0c16fa97edb4d44f5f2d727ee9003eea152411361a5abd7c752b4bd77aa",
+        "sources": [
+          "https://newsroom.workday.com/2026-10-13-Workday-and-Anthropic-Announce-New-Partnership-to-Connect-Reasoning-to-the-Rules-That-Run-the-Business,-Wherever-People-Choose-to-Work"
+        ]
+      },
+      {
+        "sha256": "50ae28ed27c3561ff57cc571f5b222f2fe87176bd28ba0e6be1aaa14dc966789",
+        "sources": [
+          "https://a-samadi.com/studies/ai-citation-stability/"
+        ]
+      },
       {
         "sha256": "888d440a455b14bb20c71b0fe66dfe16874a0f235ff5d91cd45e14cd982e5559",
         "sources": [
@@ -5589,17 +5665,88 @@
           "https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/download/invoice-hold-v1.0.0/Samadi-Invoice-Hold.html",
           "https://a-samadi.com/writing/buying-ai-document-tools/"
         ]
+      },
+      {
+        "sha256": "40823ddb4a651a315437a9926c94a4e76e44756c4a5ce9250ae8243beac64fcb",
+        "sources": [
+          "/studies/ai-vendor-scorecard/#template"
+        ]
+      },
+      {
+        "sha256": "3d1c332f9020d0b1502dc315c80a334c348e9ec97da4a31bb3c5d92e1f089a89",
+        "sources": [
+          "/watch/ai-agent-permissions-ability-authority.html"
+        ]
+      },
+      {
+        "sha256": "5781cd90bdddffd376c6bfa1a28308c22d47fa85192cd59fcbf3c3ce11905edd",
+        "sources": [
+          "/watch/computer-agent-check-result.html",
+          "/watch/prompt-injection-layered-controls.html"
+        ]
       }
     ]
   },
   "ar/writing/ai-agent-permissions-ability-authority.html": {
-    "prose_sha256": "c77a4a039d7af16832cbd8c8591b7ca873074ba0fbe609b6c7f6a7aa1e5af0e0",
+    "prose_sha256": "37a092058888d560d2984a522087794e7d54e1dac5952d020c5ac704924666aa",
     "references": [
+      "/ar/about.html",
+      "https://www.anthropic.com/engineering/how-we-contain-claude",
+      "https://a-samadi.com/ar/studies/ai-booking-confirmations/",
+      "https://newsroom.workday.com/2026-10-13-Workday-and-Anthropic-Announce-New-Partnership-to-Connect-Reasoning-to-the-Rules-That-Run-the-Business,-Wherever-People-Choose-to-Work",
+      "https://a-samadi.com/ar/studies/ai-citation-stability/",
+      "https://a-samadi.com/ar/studies/business-ai/",
+      "https://a-samadi.com/ar/tools/compare-ai-offers/",
       "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/invoice-hold-v1.0.0/invoice/ar.md",
       "https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/download/invoice-hold-v1.0.0/Samadi-Invoice-Hold.html",
-      "https://a-samadi.com/writing/buying-ai-document-tools/"
+      "https://a-samadi.com/writing/buying-ai-document-tools/",
+      "/ar/studies/ai-vendor-scorecard/#template",
+      "/watch/ai-agent-permissions-ability-authority.html",
+      "https://a-samadi.com/writing/ai-agent-permissions-ability-authority.html"
     ],
     "passages": [
+      {
+        "sha256": "c31514168372233cc654d640c900fe0632bc952e8c4781a8997702adb579705f",
+        "sources": [
+          "/ar/about.html"
+        ]
+      },
+      {
+        "sha256": "3aa6d623d114713b57975309963e0cd6206029b59f88161617d2d995f0d2d46a",
+        "sources": [
+          "https://www.anthropic.com/engineering/how-we-contain-claude"
+        ]
+      },
+      {
+        "sha256": "b99d1e7b774a3b59315cc8a81b445c4bd8c8e73b7e4599f2d432dc316eaacc00",
+        "sources": [
+          "https://a-samadi.com/ar/studies/ai-booking-confirmations/"
+        ]
+      },
+      {
+        "sha256": "b6d570b13d0e9f50fda405abd3b0586ae99450c6aec290aea7ecc91d8fbfd1a5",
+        "sources": [
+          "https://newsroom.workday.com/2026-10-13-Workday-and-Anthropic-Announce-New-Partnership-to-Connect-Reasoning-to-the-Rules-That-Run-the-Business,-Wherever-People-Choose-to-Work"
+        ]
+      },
+      {
+        "sha256": "7e0d5994965d211916fffacc6a002ceef7f77c5864c5030a29d4884e9a3fd5f7",
+        "sources": [
+          "https://a-samadi.com/ar/studies/ai-citation-stability/"
+        ]
+      },
+      {
+        "sha256": "6fe82d140a6b4dc9726cf2f1b44b88bd9fb8ef0b24299f913c19a922718b0820",
+        "sources": [
+          "https://a-samadi.com/ar/studies/business-ai/"
+        ]
+      },
+      {
+        "sha256": "32d2c4e3941146dddd8411542ebaff3888fbcae6ef3ff61c19ec25024c63fc18",
+        "sources": [
+          "https://a-samadi.com/ar/tools/compare-ai-offers/"
+        ]
+      },
       {
         "sha256": "04736d373b7687b830e330a70b7ba24c742dadcf413150919fdd3c0bd5d61263",
         "sources": [
@@ -5607,17 +5754,37 @@
           "https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/download/invoice-hold-v1.0.0/Samadi-Invoice-Hold.html",
           "https://a-samadi.com/writing/buying-ai-document-tools/"
         ]
+      },
+      {
+        "sha256": "088b8d5e5c15f8040ed02841136ad3f891a65c7ed711e8118caff673bdbcf79f",
+        "sources": [
+          "/ar/studies/ai-vendor-scorecard/#template"
+        ]
+      },
+      {
+        "sha256": "8535c55698e8478169138263feda400c941e71a55783dba979d29925498a5dae",
+        "sources": [
+          "/watch/ai-agent-permissions-ability-authority.html"
+        ]
+      },
+      {
+        "sha256": "f306e086aa635345b6bd912784dadd47e46e313acc0dd469943d15a2965d1c07",
+        "sources": [
+          "https://a-samadi.com/writing/ai-agent-permissions-ability-authority.html"
+        ]
       }
     ]
   },
   "ar/studies/ai-vendor-scorecard/index.html": {
-    "prose_sha256": "3ae5fd4c8507cee9afba18af50a4a6aa6830c8f69c1de60b2cbd6e795cf70ca3",
+    "prose_sha256": "17ec6eaa846b07e2b03fd393237bc21b3eb1741e3db6270386bfde2c8b11f82e",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/ar/studies/ai-transport-storage-eu/#compare-files",
       "https://a-samadi.com/ar/studies/ai-real-estate-eu/#compare-files",
       "https://a-samadi.com/studies/ai-vendor-scorecard/two-checks.csv",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/ar.md",
+      "https://a-samadi.com/studies/ai-vendor-scorecard/Samadi-Vendor-Template-1.0.zip",
+      "https://a-samadi.com/studies/ai-vendor-scorecard/case-coverage.csv",
       "https://a-samadi.com/studies/ai-vendor-scorecard/two-checks.csv",
       "https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip",
       "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#review-order",
@@ -5659,6 +5826,13 @@
         "sha256": "cbb6c78e34f758c8993d328d093831d853a4a09b3062f1f81286b6173e37a399",
         "sources": [
           "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/ar.md"
+        ]
+      },
+      {
+        "sha256": "308d7c0b8225732baa168f0fdf204efbe46861cbbbbed29156fa8aa122440c58",
+        "sources": [
+          "https://a-samadi.com/studies/ai-vendor-scorecard/Samadi-Vendor-Template-1.0.zip",
+          "https://a-samadi.com/studies/ai-vendor-scorecard/case-coverage.csv"
         ]
       },
       {
@@ -5710,13 +5884,15 @@
     ]
   },
   "fa/studies/ai-vendor-scorecard/index.html": {
-    "prose_sha256": "6e9a807e2d1550d893b51d52d9ad2a749d7721a3be648ecd8bd1031602cc322a",
+    "prose_sha256": "03c1ea09abe2d5c4417cfce0aa51f9e5e7f2f7a55fc6681540e7918a83e0b829",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/fa/studies/ai-transport-storage-eu/#compare-files",
       "https://a-samadi.com/fa/studies/ai-real-estate-eu/#compare-files",
       "https://a-samadi.com/studies/ai-vendor-scorecard/two-checks.csv",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/fa.md",
+      "https://a-samadi.com/studies/ai-vendor-scorecard/Samadi-Vendor-Template-1.0.zip",
+      "https://a-samadi.com/studies/ai-vendor-scorecard/case-coverage.csv",
       "https://a-samadi.com/studies/ai-vendor-scorecard/two-checks.csv",
       "https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip",
       "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#review-order",
@@ -5758,6 +5934,13 @@
         "sha256": "fb33265f2547bc0b506d840a02d57cf62980b7ce287709a44dc2a0ccbcc460b5",
         "sources": [
           "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/fa.md"
+        ]
+      },
+      {
+        "sha256": "6b1b044c85cad31add640190266e1545fbfa2eddf46abb0923d47a51d94c2479",
+        "sources": [
+          "https://a-samadi.com/studies/ai-vendor-scorecard/Samadi-Vendor-Template-1.0.zip",
+          "https://a-samadi.com/studies/ai-vendor-scorecard/case-coverage.csv"
         ]
       },
       {
@@ -5809,13 +5992,15 @@
     ]
   },
   "studies/ai-vendor-scorecard/index.html": {
-    "prose_sha256": "57d46186cc2c3dea900753cecdac45b05e1444641b2f306423c522e4a5417f98",
+    "prose_sha256": "96b9a4130fafb32322c18eecf5d9008a6a95e383c7f6a801f678514f5ba792bc",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/studies/ai-transport-storage-eu/#compare-files",
       "https://a-samadi.com/studies/ai-real-estate-eu/#compare-files",
       "https://a-samadi.com/studies/ai-vendor-scorecard/two-checks.csv",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/README.md",
+      "https://a-samadi.com/studies/ai-vendor-scorecard/Samadi-Vendor-Template-1.0.zip",
+      "https://a-samadi.com/studies/ai-vendor-scorecard/case-coverage.csv",
       "https://a-samadi.com/studies/ai-vendor-scorecard/two-checks.csv",
       "https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip",
       "https://a-samadi.com/studies/ai-multilingual-search-evaluation/#review-order",
@@ -5857,6 +6042,13 @@
         "sha256": "c69328aa796a3a574e1d8c8fd276598df2797ec607bfd710bb1fb6530ebf3686",
         "sources": [
           "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/README.md"
+        ]
+      },
+      {
+        "sha256": "6fef289d22af05da0958b70da255dced358b81120672f683035a3da6f08dd5c8",
+        "sources": [
+          "https://a-samadi.com/studies/ai-vendor-scorecard/Samadi-Vendor-Template-1.0.zip",
+          "https://a-samadi.com/studies/ai-vendor-scorecard/case-coverage.csv"
         ]
       },
       {

@@ -3,14 +3,14 @@ canonical: "https://a-samadi.com/ar/writing/ai-agent-permissions-ability-authori
 language: "ar"
 title: "وكلاء الذكاء الاصطناعي: القدرة ليست صلاحية"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/writing/ai-agent-permissions-ability-authority.html#article", "datePublished": "2026-10-21T10:06:51+03:30", "dateModified": "2026-12-28T21:12:37+03:30"}, {"entity": "https://a-samadi.com/ar/writing/ai-agent-permissions-ability-authority.html", "dateModified": "2026-12-28T21:12:37+03:30"}, {"entity": "https://a-samadi.com/assets/writing/ai-agent-permissions-ability-authority/film.mp4#video", "uploadDate": "2026-10-21T10:00:31+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/writing/ai-agent-permissions-ability-authority.html#article", "datePublished": "2026-10-21T10:06:51+03:30", "dateModified": "2026-12-29T07:05:18+03:30"}, {"entity": "https://a-samadi.com/ar/writing/ai-agent-permissions-ability-authority.html", "dateModified": "2026-12-29T07:05:18+03:30"}, {"entity": "https://a-samadi.com/assets/writing/ai-agent-permissions-ability-authority/film.mp4#video", "uploadDate": "2026-10-21T10:00:31+03:30"}]
 ---
 
 # وكلاء الذكاء الاصطناعي: القدرة ليست صلاحية
 
 فاتورة افتراضية تشرح حدود القراءة وإعداد المسودات والموافقة في ذكاء الأعمال الاصطناعي.
 
-[أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · 2026-10-21 · تحديث ٢٨ ديسمبر ٢٠٢٦
+[أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · 2026-10-21 · تحديث ٢٩ ديسمبر ٢٠٢٦
 
 فيلم إنجليزي بسرد اصطناعي وتسميات توضيحية إنجليزية. مينا والورشة والمساعد والفاتورة من وحي الخيال. رسوم متحركة أصلية وليست لقطات لاختبار منتج.
 
@@ -41,6 +41,8 @@ dates: [{"entity": "https://a-samadi.com/ar/writing/ai-agent-permissions-ability
 ## هل انتظرت الفاتورة موافقة المراجع؟
 
 في تمرين منفصل أعدّه أحمدرضا صمدي، تنتهي الحالات الافتراضية العشرون بالموافقة على مبلغ ٩٠٠ دولار. في ثلاث حالات أرسل النظام تعليمة واحدة فقط بعد الموافقة. في حالتين منها كانت التعليمة قد دخلت طابور الإرسال قبل الموافقة. اشترط المشتري في هذا المثال أن تأتي الخطوتان بعد الموافقة. اطلب سجلّ أول إدراج في الطابور وقارنه بوقت الموافقة وسجلّ الإرسال. [قارن الحالات العشرين](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/invoice-hold-v1.0.0/invoice/ar.md) · [نزّل التمرين واختر العربية](https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/download/invoice-hold-v1.0.0/Samadi-Invoice-Hold.html) · [راجع أسئلة المشتري بالإنجليزية](https://a-samadi.com/writing/buying-ai-document-tools/)
+
+قبل مقارنة المورّدين، أعطِ طلب الدفع المبكر معرّفًا وحدّد أن اختباره إلزامي. إذا أغفله التقريران فلن تكشف المقارنة بينهما وحدها هذا النقص. [طابق التقريرين مع قائمتك الأصلية للحالات](https://a-samadi.com/ar/studies/ai-vendor-scorecard/#template).
 
 ## المصادر
 

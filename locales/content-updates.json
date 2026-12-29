@@ -354,9 +354,9 @@
     "reason": "Direct answer, decision example and related guide for a workplace question."
   },
   "ar/writing/ai-agent-permissions-ability-authority.html": {
-    "dateModified": "2026-12-28T21:12:37+03:30",
-    "sourceCommit": "129eb9b0cfa552cdcbd58fd9bb654f5c0a84bf2d",
-    "reason": "Added a fictional invoice exercise comparing approval with queue and send order."
+    "dateModified": "2026-12-29T07:05:18+03:30",
+    "sourceCommit": "20c948fa1d4ce14c2972fd42d986fab277ed7bf0",
+    "reason": "Linked the fictional practice case to a test for missing mandatory judgments."
   },
   "fa/writing/ai-home-value-estimates.html": {
     "dateModified": "2026-12-25T17:12:29+03:30",
@@ -364,9 +364,9 @@
     "reason": "Connect the Persian home valuation check to a search test with the same property number in two digit formats."
   },
   "writing/ai-agent-permissions-ability-authority.html": {
-    "dateModified": "2026-12-28T21:12:37+03:30",
-    "sourceCommit": "129eb9b0cfa552cdcbd58fd9bb654f5c0a84bf2d",
-    "reason": "Added a fictional invoice exercise comparing approval with queue and send order."
+    "dateModified": "2026-12-29T07:05:18+03:30",
+    "sourceCommit": "20c948fa1d4ce14c2972fd42d986fab277ed7bf0",
+    "reason": "Linked the fictional practice case to a test for missing mandatory judgments."
   },
   "ar/studies/ai-construction-eu/index.html": {
     "dateModified": "2026-12-29T03:06:43+03:30",
@@ -444,9 +444,9 @@
     "reason": "Compared six review positions across 64 search answer keys and ten loss weights."
   },
   "ar/studies/ai-vendor-scorecard/index.html": {
-    "dateModified": "2026-12-29T06:26:45+03:30",
-    "sourceCommit": "73163f3a2fcacc77681c393222d3591e966c9402",
-    "reason": "Linked the matched vendor results to a search example of a lost answer."
+    "dateModified": "2026-12-29T07:05:18+03:30",
+    "sourceCommit": "20c948fa1d4ce14c2972fd42d986fab277ed7bf0",
+    "reason": "Added a six-case vendor template and enumerated the 36 pairs of omitted judgments."
   },
   "fa/studies/ai-multilingual-search-evaluation/index.html": {
     "dateModified": "2026-12-29T06:26:45+03:30",
@@ -454,9 +454,9 @@
     "reason": "Compared six review positions across 64 search answer keys and ten loss weights."
   },
   "fa/studies/ai-vendor-scorecard/index.html": {
-    "dateModified": "2026-12-29T06:26:45+03:30",
-    "sourceCommit": "73163f3a2fcacc77681c393222d3591e966c9402",
-    "reason": "Linked the matched vendor results to a search example of a lost answer."
+    "dateModified": "2026-12-29T07:05:18+03:30",
+    "sourceCommit": "20c948fa1d4ce14c2972fd42d986fab277ed7bf0",
+    "reason": "Added a six-case vendor template and enumerated the 36 pairs of omitted judgments."
   },
   "studies/ai-multilingual-search-evaluation/index.html": {
     "dateModified": "2026-12-29T06:26:45+03:30",
@@ -464,9 +464,9 @@
     "reason": "Compared six review positions across 64 search answer keys and ten loss weights."
   },
   "studies/ai-vendor-scorecard/index.html": {
-    "dateModified": "2026-12-29T06:26:45+03:30",
-    "sourceCommit": "73163f3a2fcacc77681c393222d3591e966c9402",
-    "reason": "Linked the matched vendor results to a search example of a lost answer."
+    "dateModified": "2026-12-29T07:05:18+03:30",
+    "sourceCommit": "20c948fa1d4ce14c2972fd42d986fab277ed7bf0",
+    "reason": "Added a six-case vendor template and enumerated the 36 pairs of omitted judgments."
   },
   "studies/ai-cost-per-resolution/index.html": {
     "dateModified": "2026-12-29T04:00:30+03:30",
@@ -482,5 +482,10 @@
     "dateModified": "2026-12-29T04:00:30+03:30",
     "sourceCommit": "b1afe1a74443cc041d87b6bd5d64005845ed965f",
     "reason": "Linked the work a retry avoids to a fictional comparison of photo and floor plan fixes."
+  },
+  "watch/business-ai-evaluation-cases.html": {
+    "dateModified": "2026-12-29T07:05:18+03:30",
+    "sourceCommit": "20c948fa1d4ce14c2972fd42d986fab277ed7bf0",
+    "reason": "Linked the fictional practice case to a test for missing mandatory judgments."
   }
 }

@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/ai-vendor-scorecard/"
 language: "fa"
 title: "مقایسه دو فروشنده هوش مصنوعی با امتیاز برابر | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-29T06:26:45+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-29T07:05:18+03:30"}]
 ---
 
 برگهٔ ارزیابی فروشندگان هوش مصنوعی · آزمون فرضی
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-vendor-scorecard/#page", 
 
 هر دو سامانه از ۱۲ مورد، ۹ تصمیم درست می‌گیرند. کارشناس چهار مورد اختلاف را بررسی می‌کند. یک خطا پنهان می‌ماند چون هر دو سامانه همان پاسخ اشتباه را داده‌اند.
 
-[دریافت برگهٔ ارزیابی](https://a-samadi.com/fa/studies/ai-vendor-scorecard/#scorecard) [دو پرونده را انتخاب کنید](https://a-samadi.com/fa/studies/ai-vendor-scorecard/#try) [بررسی محاسبات](https://a-samadi.com/fa/studies/ai-vendor-scorecard/#results) [ارجاع به این تمرین](https://a-samadi.com/fa/studies/ai-vendor-scorecard/#cite)
+[دریافت برگهٔ ارزیابی](https://a-samadi.com/fa/studies/ai-vendor-scorecard/#scorecard) [بررسی شناسه‌ها](https://a-samadi.com/fa/studies/ai-vendor-scorecard/#template) [دو پرونده را انتخاب کنید](https://a-samadi.com/fa/studies/ai-vendor-scorecard/#try) [بررسی محاسبات](https://a-samadi.com/fa/studies/ai-vendor-scorecard/#results) [ارجاع به این تمرین](https://a-samadi.com/fa/studies/ai-vendor-scorecard/#cite)
 
 [احمدرضا صمدی](https://a-samadi.com/fa/about.html) · تحلیل و نگارش با کمک هوش مصنوعی
 
@@ -73,6 +73,27 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-vendor-scorecard/#page", 
 [برگهٔ آفلاین · HTML](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/vendor-scorecard-v1.0.0/Samadi-Twelve-Decisions.html) [پرونده‌های بدون پاسخ · ZIP](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/vendor-scorecard-v1.0.0/Samadi-Twelve-Files-1.0.zip) [راهنمای ارزیاب و پاسخ‌نامه · ZIP](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/vendor-scorecard-v1.0.0/Samadi-Twelve-Decisions-1.0.zip)
 
 [روش امتیازدهی و مثال‌ها](https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/fa.md)
+
+## الگوی ارزیابی تأمین‌کنندگان هوش مصنوعی برای آزمون خودتان
+
+آیا دو گزارش بی‌نقص می‌توانند موارد متفاوتی را پوشش دهند؟ در آزمون فرضی قنادی احمدرضا صمدی، هر دو تأمین‌کننده در هر پنج مورد گزارش‌شده قبول شدند. از شش سفارش اولیه فقط چهار مورد در هر دو گزارش ارزیابی شد.
+
+مشتری می‌خواهد سفارش را ساعت ۴ عصر بگیرد، اما شعبه ساعت ۳ می‌بندد. درخواست زمان دیگر الزامی است. تأمین‌کنندهٔ اول همین سفارش را حذف کرده و تأمین‌کنندهٔ دوم درخواست تغییر متن کارت چاپ‌شده را کنار گذاشته است.
+
+هر گزارش یک مورد از شش مورد را حذف کرده است
+
+| موارد غایب در دو گزارش | ارزیابی مشترک | تعداد حالت‌ها |
+| --- | --- | --- |
+| دو مورد متفاوت | ۴ | ۳۰ |
+| یک مورد مشترک | ۵ | ۶ |
+
+برای هر گزارش شش انتخاب وجود دارد. اعداد جدول تعداد حالت‌های ممکن‌اند. هیچ تأمین‌کننده‌ای در این تمرین شرکت نکرده است.
+
+پیش از آزمون شناسه‌ها و مواردی را که قبولی در آن‌ها الزامی است ثبت کنید. هر دو تأمین‌کننده را با معیار یکسان بسنجید. سه فهرست را در ابزار آفلاین وارد کنید. اگر هر دو یک مورد را حذف کنند، فقط فهرست اولیه آن را نشان می‌دهد.
+
+[دریافت الگوی قابل ویرایش و مثال‌ها (ZIP)](https://a-samadi.com/studies/ai-vendor-scorecard/Samadi-Vendor-Template-1.0.zip) · [هر ۳۶ حالت (CSV)](https://a-samadi.com/studies/ai-vendor-scorecard/case-coverage.csv)
+
+فایل را از حالت فشرده خارج کنید و Compare.html را باز کنید. «ورود شناسه‌های خودم» را انتخاب کنید و فقط کدهای ناشناس بدهید. پیش از بستن، فهرست موارد ارزیابی‌نشده و موارد رد الزامی را ذخیره کنید.
 
 ## چطور دو عرضه‌کنندهٔ هوش مصنوعی را با داده‌های خودم مقایسه کنم؟
 

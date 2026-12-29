@@ -2,7 +2,9 @@
   "published": "2026-12-28T22:25:52+03:30",
   "hashes": {
     "two-checks.csv": "1ef264551aee783efa5d0270348737562bbf8b244b38146af0b5ccbbe0bbe487",
-    "review-method.zip": "1227b440d5c88cf807d99a7c1182e022d0135c9acac7ea0c20b6630be6f13305"
+    "review-method.zip": "1227b440d5c88cf807d99a7c1182e022d0135c9acac7ea0c20b6630be6f13305",
+    "case-coverage.csv": "5798ef84feb958a866af6a3482031891776b7dd3e4272d3a8b48b91bf5d44457",
+    "Samadi-Vendor-Template-1.0.zip": "4b990e5839247544b39f4698e59813d8a9c7da00997e9ab92698bc7a8b0dc9f3"
   },
   "digits": {
     "en": "0123456789",
@@ -12,7 +14,7 @@
   "languages": {
     "en": {
       "title": "AI vendor scorecard for tied results",
-      "desc": "Ahmadreza Samadi compares two fictional AI trials tied at 9 out of 12. Try the offline scorecard and see which shared error a two-file review can miss.",
+      "desc": "Use Ahmadreza Samadi’s AI vendor scorecard template to check missing cases and required passes. Try two fictional trials and compare your own results offline.",
       "kicker": "AI vendor scorecard · Fictional trial",
       "head": "Two AI suppliers tie. Which files would you check?",
       "lead": "Both systems get nine of twelve decisions right. A person reviews the four disagreements. One mistake slips through because both systems give the same wrong answer.",
@@ -75,11 +77,24 @@
       "question": "Ask how many documents reached your minimum score.",
       "answer": "Does a 97% average mean 95% of files passed?",
       "bridgeOrder": "If one lost answer matters more than four fixes, which file do you open first? In a fictional help centre, one question about a cracked cup can settle the choice.",
-      "linkOrder": "Try two review orders on the same six questions"
+      "linkOrder": "Try two review orders on the same six questions",
+      "jumpCases": "Check your case IDs",
+      "headingCases": "AI vendor evaluation template for your own trial",
+      "answerCases": "Can two perfect reports cover different cases? In Ahmadreza Samadi’s fictional bakery test, both suppliers passed five out of five. Only four of the six planned orders had a grade in both reports.",
+      "taskCases": "One customer wants pickup at 4 pm. The shop closes at 3. Asking for another time is mandatory. Supplier A leaves out this order. Supplier B leaves out a request to change a printed gift note.",
+      "captionCases": "Each report leaves out one of six cases",
+      "headsCases": "Missing from the reports~Graded in both~Combinations",
+      "differentCases": "Different cases",
+      "sameCases": "The same case",
+      "limitCases": "There are six choices for the first omission and six for the second. These are counts of possible combinations. No supplier took part.",
+      "stepCases": "Write down the case IDs and mandatory passes before the trial. Grade both suppliers against the same rules. Paste the three lists into the offline template. If both omit the same case, only the original list reveals the gap.",
+      "getCases": "Download the editable template and examples (ZIP)",
+      "csvCases": "All 36 combinations (CSV)",
+      "useCases": "Extract the ZIP and open Compare.html. Choose “Enter my own IDs” to use anonymous codes. Save the list of missing grades and required failures before closing."
     },
     "fa": {
       "title": "مقایسه دو فروشنده هوش مصنوعی با امتیاز برابر",
-      "desc": "در آزمون فرضی احمدرضا صمدی، دو سامانه از ۱۲ پاسخ، ۹ پاسخ درست دارند. با برگهٔ ارزیابی آفلاین ببینید چرا بررسی دو پرونده ممکن است خطای مشترک را آشکار نکند.",
+      "desc": "با الگوی ارزیابی تأمین‌کنندگان هوش مصنوعی احمدرضا صمدی موارد غایب و قبولی‌های الزامی را بررسی کنید و نتیجه‌های آزمون خود را آفلاین بسنجید.",
       "kicker": "برگهٔ ارزیابی فروشندگان هوش مصنوعی · آزمون فرضی",
       "head": "دو سامانه امتیاز یکسان دارند. کدام پرونده‌ها را بررسی می‌کنید؟",
       "lead": "هر دو سامانه از ۱۲ مورد، ۹ تصمیم درست می‌گیرند. کارشناس چهار مورد اختلاف را بررسی می‌کند. یک خطا پنهان می‌ماند چون هر دو سامانه همان پاسخ اشتباه را داده‌اند.",
@@ -142,11 +157,24 @@
       "question": "بپرسید چند سند به حداقل امتیاز مدنظر شما رسیده‌اند.",
       "answer": "آیا میانگین ۹۷٪ یعنی ۹۵٪ سندها قبول شده‌اند؟",
       "bridgeOrder": "اگر از دست دادن یک پاسخ از اصلاح چهار خطا مهم‌تر باشد، اول کدام پرونده را باز می‌کنید؟ در یک مرکز راهنمای فرضی، یک پرسش دربارهٔ فنجان ترک‌خورده می‌تواند برای تصمیم‌گیری کافی باشد.",
-      "linkOrder": "دو ترتیب بررسی را روی شش پرسش یکسان بیازمایید"
+      "linkOrder": "دو ترتیب بررسی را روی شش پرسش یکسان بیازمایید",
+      "jumpCases": "بررسی شناسه‌ها",
+      "headingCases": "الگوی ارزیابی تأمین‌کنندگان هوش مصنوعی برای آزمون خودتان",
+      "answerCases": "آیا دو گزارش بی‌نقص می‌توانند موارد متفاوتی را پوشش دهند؟ در آزمون فرضی قنادی احمدرضا صمدی، هر دو تأمین‌کننده در هر پنج مورد گزارش‌شده قبول شدند. از شش سفارش اولیه فقط چهار مورد در هر دو گزارش ارزیابی شد.",
+      "taskCases": "مشتری می‌خواهد سفارش را ساعت ۴ عصر بگیرد، اما شعبه ساعت ۳ می‌بندد. درخواست زمان دیگر الزامی است. تأمین‌کنندهٔ اول همین سفارش را حذف کرده و تأمین‌کنندهٔ دوم درخواست تغییر متن کارت چاپ‌شده را کنار گذاشته است.",
+      "captionCases": "هر گزارش یک مورد از شش مورد را حذف کرده است",
+      "headsCases": "موارد غایب در دو گزارش~ارزیابی مشترک~تعداد حالت‌ها",
+      "differentCases": "دو مورد متفاوت",
+      "sameCases": "یک مورد مشترک",
+      "limitCases": "برای هر گزارش شش انتخاب وجود دارد. اعداد جدول تعداد حالت‌های ممکن‌اند. هیچ تأمین‌کننده‌ای در این تمرین شرکت نکرده است.",
+      "stepCases": "پیش از آزمون شناسه‌ها و مواردی را که قبولی در آن‌ها الزامی است ثبت کنید. هر دو تأمین‌کننده را با معیار یکسان بسنجید. سه فهرست را در ابزار آفلاین وارد کنید. اگر هر دو یک مورد را حذف کنند، فقط فهرست اولیه آن را نشان می‌دهد.",
+      "getCases": "دریافت الگوی قابل ویرایش و مثال‌ها (ZIP)",
+      "csvCases": "هر ۳۶ حالت (CSV)",
+      "useCases": "فایل را از حالت فشرده خارج کنید و Compare.html را باز کنید. «ورود شناسه‌های خودم» را انتخاب کنید و فقط کدهای ناشناس بدهید. پیش از بستن، فهرست موارد ارزیابی‌نشده و موارد رد الزامی را ذخیره کنید."
     },
     "ar": {
       "title": "مقارنة مورّدي الذكاء الاصطناعي عند التعادل",
-      "desc": "في اختبار افتراضي لأحمدرضا صمدي أصاب نظامان في تسعة قرارات من أصل ١٢. جرّب بطاقة التقييم دون اتصال واكتشف كيف تفوتك هفوة مشتركة عند فحص ملفين.",
+      "desc": "استخدم نموذج أحمدرضا صمدي لتقييم مورّدي الذكاء الاصطناعي. تحقّق من الحالات الغائبة والنجاح الإلزامي وقارن نتائج تجربتك دون اتصال.",
       "kicker": "بطاقة تقييم مورّدي الذكاء الاصطناعي · اختبار افتراضي",
       "head": "تعادل نظامان. أي ملفين تراجع؟",
       "lead": "أصاب كل نظام في تسعة قرارات من أصل ١٢. راجع موظف الملفات الأربعة التي اختلف فيها النظامان. ظل خطأ واحد خفيًا لأن النظامين أعطيا الإجابة الخاطئة نفسها.",
@@ -209,8 +237,21 @@
       "question": "اسأل كم مستندًا حقّق أدنى درجة اشترطتها.",
       "answer": "هل يعني متوسط ٩٧٪ أن ٩٥٪ من المستندات نجحت؟",
       "bridgeOrder": "إذا كان فقدان إجابة أهم من تصحيح أربعة أخطاء، فأي ملف تفتح أولًا؟ في مركز مساعدة افتراضي قد يكفي سؤال عن فنجان مشروخ لحسم القرار.",
-      "linkOrder": "جرّب ترتيبين لمراجعة الأسئلة الستة نفسها"
+      "linkOrder": "جرّب ترتيبين لمراجعة الأسئلة الستة نفسها",
+      "jumpCases": "فحص المعرّفات",
+      "headingCases": "نموذج تقييم مورّدي الذكاء الاصطناعي لتجربتك",
+      "answerCases": "هل يمكن أن يغطّي تقريران بدرجة كاملة حالات مختلفة؟ في اختبار المخبز الافتراضي لأحمدرضا صمدي نجح كل مورّد في خمس حالات من خمس. من أصل ستة طلبات مقرّرة لم يُقيَّم سوى أربعة في التقريرين معًا.",
+      "taskCases": "يريد عميل استلام طلبه في الرابعة عصرًا لكن الفرع يغلق في الثالثة. طلب وقت آخر إلزامي. أغفل المورّد الأول هذا الطلب، وأغفل الثاني طلبًا لتعديل نص بطاقة هدية مطبوعة.",
+      "captionCases": "يغيب عن كل تقرير طلب واحد من ستة",
+      "headsCases": "الحالات الغائبة~مُقيّمة في التقريرين~عدد التركيبات",
+      "differentCases": "حالتان مختلفتان",
+      "sameCases": "الحالة نفسها",
+      "limitCases": "هناك ستة اختيارات لكل تقرير. يعرض الجدول عدد التركيبات الممكنة. لم يشارك أي مورّد في التمرين.",
+      "stepCases": "سجّل معرّفات الحالات وشروط النجاح الإلزامية قبل التجربة. قيّم المورّدين بالمعايير نفسها والصق القوائم الثلاث في النموذج دون اتصال. إذا أغفل الاثنان الحالة نفسها، فلن يكشفها سوى السجلّ الأصلي.",
+      "getCases": "تنزيل النموذج القابل للتعديل والأمثلة (ZIP)",
+      "csvCases": "التركيبات الـ٣٦ (CSV)",
+      "useCases": "فكّ الضغط وافتح Compare.html. اختر «إدخال معرّفاتي» واستخدم رموزًا مجهولة فقط. احفظ قائمة التقييمات الناقصة والإخفاقات الإلزامية قبل الإغلاق."
     }
   },
-  "modified": "2026-12-29T06:26:45+03:30"
+  "modified": "2026-12-29T07:05:18+03:30"
 }

@@ -114,6 +114,8 @@ SOURCE_NOTES = {
     ),
     'studies/ai-vendor-scorecard/': (
         'In Ahmadreza Samadi’s fictional comparison, 7 of the 28 ways to choose two of eight agreements include the one shared mistake. Every file has seven possible partners.',
+        'Can two perfect reports cover different cases? In Ahmadreza Samadi’s fictional bakery test, both suppliers passed five out of five. Only four of the six planned orders had a grade in both reports.',
+        'There are six choices for the first omission and six for the second. These are counts of possible combinations. No supplier took part.',
         'These are counts of possible pairs. If you draw uniformly within a row, the fraction gives the chance of including the wrong file. A reviewer can still miss the error after opening it.',
         'No supplier took this test. These constructed examples cannot tell you how often two real systems share an error or which one to buy.',
     ),
@@ -216,7 +218,8 @@ STUDY_FILES = {
     'studies/ai-repeat-purchase/': ('summary.csv', 'Samadi-Repeat-Purchase-1.0.zip', 'samadi-ai-repeat-purchase-en.ris'),
     'studies/ai-multilingual-search-evaluation/': ('same-total.csv', 'Samadi-Search-Judgments-1.0.zip', 'samadi-ai-multilingual-search-evaluation-en.ris', '/assets/resources/Samadi-Score-Changes-1.0.zip',
         'review-order.csv', 'Samadi-Review-Order-1.0.zip'),
-    'studies/ai-vendor-scorecard/': ('two-checks.csv', 'review-method.zip', 'samadi-ai-vendor-scorecard-en.ris', '/assets/resources/Samadi-Score-Changes-1.0.zip'),
+    'studies/ai-vendor-scorecard/': ('two-checks.csv', 'review-method.zip', 'samadi-ai-vendor-scorecard-en.ris', '/assets/resources/Samadi-Score-Changes-1.0.zip',
+        'case-coverage.csv', 'Samadi-Vendor-Template-1.0.zip'),
     'writing/property-data-enrichment.html': ('/assets/resources/samadi-photo-returns-v1.csv', '/assets/resources/Samadi-Photo-Returns-1.0.zip'),
     'studies/ai-document-conflicts/': ('breakdown.csv', 'rebuild.zip'),
     'studies/business-ai-adoption/': ('report.pdf', 'reproduce.zip', 'samadi-business-ai-adoption-en.ris'),
