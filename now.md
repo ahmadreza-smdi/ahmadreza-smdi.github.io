@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/now.html"
 language: "en"
 title: "How I test AI for business decisions | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/now.html#page", "dateModified": "2026-12-29T01:44:13+03:30"}]
+dates: [{"entity": "https://a-samadi.com/now.html#page", "dateModified": "2026-12-29T06:09:04+03:30"}]
 ---
 
 Ahmadreza Samadi
@@ -57,6 +57,8 @@ On 18 October I published Evidence Note, a browser-local editor for recording a 
 My recent public work includes an AI workflow cost ledger with fictional worked examples, an ACS 2024 rent-burden study covering 386 US metropolitan areas, and a video publication-date checker. Code, data and methods are linked from my media resources.
 
 These releases were prepared with AI assistance. The examples are teaching material and the study is descriptive; they do not report company results, establish investment returns or independently verify the quality of an AI answer.
+
+Would a form catch a delivery estimate of 99 days when a supplier promised 12? I checked the outputs of three AI systems on the same 72 DocuBench documents. Of 132 outputs that passed JSON Schema validation, 48 scored below 95% against the reference answers. [See what the schema missed](https://a-samadi.com/studies/ai-document-accuracy/#schema).
 
 [Explore the public resources](https://a-samadi.com/press.html)
 

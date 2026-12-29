@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/writing/small-ai-models-task-routing-explained.
 language: "en"
 title: "Choosing a smaller AI model | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/writing/small-ai-models-task-routing-explained.html#article", "datePublished": "2026-10-13T13:31:09+03:30", "dateModified": "2026-12-15T11:42:09+03:30"}, {"entity": "https://a-samadi.com/writing/small-ai-models-task-routing-explained.html", "dateModified": "2026-12-15T11:42:09+03:30"}]
+dates: [{"entity": "https://a-samadi.com/writing/small-ai-models-task-routing-explained.html#article", "datePublished": "2026-10-13T13:31:09+03:30", "dateModified": "2026-12-29T06:09:04+03:30"}, {"entity": "https://a-samadi.com/writing/small-ai-models-task-routing-explained.html", "dateModified": "2026-12-29T06:09:04+03:30"}]
 ---
 
 Technology and proptech, explained
@@ -12,7 +12,7 @@ Technology and proptech, explained
 
 A smaller AI model can be useful when it meets a clearly defined task's needs. Start with the required answer, test difficult cases and keep a route for exceptions. A lower call price is useful only within a workflow that produces acceptable results.
 
-By [Ahmadreza Samadi](https://a-samadi.com/about.html) · 13 October 2026 · Updated 15 December 2026
+By [Ahmadreza Samadi](https://a-samadi.com/about.html) · 13 October 2026 · Updated 29 December 2026
 
 Original pastel lavender carousel. Simplified explanatory diagrams.
 
@@ -51,6 +51,8 @@ Source: [Claude Platform: Define success criteria and build evaluations](https:/
 Routing chooses a path for the work. A narrow repeated task may go to a smaller model. An unclear result, a failed check or a complex request can go to a stronger model or a person. Define that fallback explicitly and check its result too. A stronger model is another candidate, not an automatic guarantee that the difficult case is solved. The diagram is a conceptual design, not a deployed system.
 
 Source: [Anthropic: Introducing Claude Haiku 5.5](https://www.anthropic.com/claude-haiku-5-5) · [Claude Platform: Define success criteria and build evaluations](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests) · [Anthropic: Claude Haiku model page](https://www.anthropic.com/claude/haiku)
+
+Which decisions did the backup make worse? In a separate replay of 72 DocuBench documents, I tried switching on a schema error as well as a reported failure. That sent 21 more files to the backup. At a 95% minimum, seven gained a pass and one lost it. [Inspect the case that fell from 100% to 89.74%](https://a-samadi.com/studies/ai-document-accuracy/#fallback).
 
 ## How does the fictional calculation work?
 

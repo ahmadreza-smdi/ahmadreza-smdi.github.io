@@ -4699,14 +4699,15 @@
     "prose_sha256": "23b17bf9d5c95a7c1fa04cf330cf19cfbc3557876e4c66db4d3a5988d02ca636"
   },
   "now.html": {
-    "prose_sha256": "20e4897ece18cf086bc963a78cf7edc00d0934da9ad2cf8b5cd699c40ce80e7d",
+    "prose_sha256": "43dc116fe986e9bf4aa6d46599faa2ad97cfe4aa945e1bb836325303db960749",
     "references": [
       "https://a-samadi.com/watch/business-ai-evaluation-cases.html",
       "https://a-samadi.com/tools/ai-support-retest/",
       "https://a-samadi.com/writing/property-data-enrichment.html#photo-retest",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/support-target-v1.0.0",
       "/studies/ai-vendor-scorecard/#try",
-      "/studies/ai-repeat-purchase/#next"
+      "/studies/ai-repeat-purchase/#next",
+      "/studies/ai-document-accuracy/#schema"
     ],
     "passages": [
       {
@@ -4738,6 +4739,12 @@
         "sha256": "e69cd59b29d33452f9f36f178db898d2e5388b7a96db0bee59cb215f4673a5a7",
         "sources": [
           "/studies/ai-repeat-purchase/#next"
+        ]
+      },
+      {
+        "sha256": "d74c419a08a56c9697add246a75bd1a648d39140f734941b5aea06e11754fd4e",
+        "sources": [
+          "/studies/ai-document-accuracy/#schema"
         ]
       }
     ]
@@ -7171,5 +7178,19 @@
         ]
       }
     ]
+  },
+  "writing/small-ai-models-task-routing-explained.html": {
+    "references": [
+      "/studies/ai-document-accuracy/#fallback"
+    ],
+    "passages": [
+      {
+        "sha256": "5f3fc9a41eca1a4afdabcfa4a715ed061a0097c52eebdd42cded7389e7f42647",
+        "sources": [
+          "/studies/ai-document-accuracy/#fallback"
+        ]
+      }
+    ],
+    "prose_sha256": "19c2e0a05fdba85c86a98aac703a0d173f1407d9216ac0ebe44525a98ed5a95f"
   }
 }
