@@ -3,7 +3,7 @@
   <id>https://a-samadi.com/ar/studies/business-ai/feed.xml</id>
   <title>أبحاث الذكاء الاصطناعي في الأعمال · أحمدرضا صمدي</title>
   <subtitle>دراسات واختبارات ودليل شراء للفرق التي تستخدم الذكاء الاصطناعي في العمل.</subtitle>
-  <updated>2026-12-29T03:53:53Z</updated>
+  <updated>2026-12-29T04:08:14Z</updated>
   <link href="https://a-samadi.com/ar/studies/business-ai/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://a-samadi.com/ar/studies/business-ai/" rel="alternate" type="text/html" />
   <link href="https://a-samadi.com/studies/business-ai/references-ar.ris" rel="related" type="application/x-research-info-systems" hreflang="ar" title="مراجع الذكاء الاصطناعي للأعمال بالعربية (RIS)" />
@@ -11,6 +11,30 @@
     <name>أحمدرضا صمدي</name>
     <uri>https://a-samadi.com/ar/about.html</uri>
   </author>
+  <entry>
+    <id>https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/</id>
+    <title>تحسّن البحث. أيّ سؤال فقد إجابته؟</title>
+    <updated>2026-12-29T04:08:14Z</updated>
+    <link href="https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/" rel="alternate" type="text/html" hreflang="ar" />
+    <author>
+      <name>أحمدرضا صمدي</name>
+      <uri>https://a-samadi.com/ar/about.html</uri>
+    </author>
+    <link href="https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/samadi-ai-multilingual-search-evaluation-ar.ris" rel="related" hreflang="ar" title="مرجع هذه الدراسة (RIS)" />
+    <summary>يختبر أحمدرضا صمدي ١٤٤ سؤالًا افتراضيًا بالعربية والفارسية والإنجليزية. اكتشف الإجابات المفقودة وعدد نتائج البحث اللازمة لفحص تعادل الدرجات.</summary>
+  </entry>
+  <entry>
+    <id>https://a-samadi.com/ar/studies/ai-repeat-purchase/</id>
+    <title>هل يساعد مبلغ الإنفاق في توقّع تكرار الشراء؟</title>
+    <updated>2026-12-29T04:08:14Z</updated>
+    <link href="https://a-samadi.com/ar/studies/ai-repeat-purchase/" rel="alternate" type="text/html" hreflang="ar" />
+    <author>
+      <name>أحمدرضا صمدي</name>
+      <uri>https://a-samadi.com/ar/about.html</uri>
+    </author>
+    <link href="https://a-samadi.com/ar/studies/ai-repeat-purchase/samadi-ai-repeat-purchase-ar.ris" rel="related" hreflang="ar" title="مرجع هذه الدراسة (RIS)" />
+    <summary>يقارن أحمدرضا صمدي نموذج RFM بقاعدة ترتيب بسيطة على بيانات متجر إلكتروني من UCI. لماذا يتفوّق النموذج عند اختيار ١٠٠ حالة ويتراجع عند اختيار ٥٠؟</summary>
+  </entry>
   <entry>
     <id>https://a-samadi.com/ar/studies/ai-cost-per-resolution/</id>
     <title>كم تذكرة يجب أن تعود ليتغيّر اختيارك؟</title>
@@ -46,18 +70,6 @@
     </author>
     <link href="https://a-samadi.com/ar/studies/ai-vendor-scorecard/samadi-ai-vendor-scorecard-ar.ris" rel="related" hreflang="ar" title="مرجع هذه الدراسة (RIS)" />
     <summary>استخدم نموذج أحمدرضا صمدي لتقييم مورّدي الذكاء الاصطناعي. تحقّق من الحالات الغائبة والنجاح الإلزامي وقارن نتائج تجربتك دون اتصال.</summary>
-  </entry>
-  <entry>
-    <id>https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/</id>
-    <title>تحسّن البحث. أيّ سؤال فقد إجابته؟</title>
-    <updated>2026-12-29T02:56:45Z</updated>
-    <link href="https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/" rel="alternate" type="text/html" hreflang="ar" />
-    <author>
-      <name>أحمدرضا صمدي</name>
-      <uri>https://a-samadi.com/ar/about.html</uri>
-    </author>
-    <link href="https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/samadi-ai-multilingual-search-evaluation-ar.ris" rel="related" hreflang="ar" title="مرجع هذه الدراسة (RIS)" />
-    <summary>اختبر أحمدرضا صمدي ١٤٤ سؤالًا افتراضيًا بالعربية والفارسية والإنجليزية. اكتشف كيف تحسّن مجموع النتائج واختفت إجابة مفيدة من المراتب الثلاث الأولى.</summary>
   </entry>
   <entry>
     <id>https://a-samadi.com/ar/studies/ai-document-accuracy/</id>
@@ -130,18 +142,6 @@
     </author>
     <link href="https://a-samadi.com/ar/studies/ai-transport-storage-eu/samadi-ai-transport-storage-eu-ar.ris" rel="related" hreflang="ar" title="مرجع هذه الدراسة (RIS)" />
     <summary>أحمدرضا صمدي · في ٢٠٢٦ استخدمت ٤٫٠٪ من شركات النقل والتخزين بالاتحاد الأوروبي ذات ١٠ عاملين فأكثر الذكاء الاصطناعي للوجستيات. وبلغت النسبة بين مستخدميه ١٨٫١٪.</summary>
-  </entry>
-  <entry>
-    <id>https://a-samadi.com/ar/studies/ai-repeat-purchase/</id>
-    <title>هل يساعد مبلغ الإنفاق في توقّع تكرار الشراء؟</title>
-    <updated>2026-12-28T21:11:23Z</updated>
-    <link href="https://a-samadi.com/ar/studies/ai-repeat-purchase/" rel="alternate" type="text/html" hreflang="ar" />
-    <author>
-      <name>أحمدرضا صمدي</name>
-      <uri>https://a-samadi.com/ar/about.html</uri>
-    </author>
-    <link href="https://a-samadi.com/ar/studies/ai-repeat-purchase/samadi-ai-repeat-purchase-ar.ris" rel="related" hreflang="ar" title="مرجع هذه الدراسة (RIS)" />
-    <summary>يقارن أحمدرضا صمدي نموذج RFM بقاعدة ترتيب بسيطة على بيانات متجر إلكتروني من UCI. لماذا يتفوّق النموذج عند اختيار ١٠٠ حالة ويتراجع عند اختيار ٥٠؟</summary>
   </entry>
   <entry>
     <id>https://a-samadi.com/ar/studies/business-ai/</id>

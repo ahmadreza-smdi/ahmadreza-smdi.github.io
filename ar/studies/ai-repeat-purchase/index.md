@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/ai-repeat-purchase/"
 language: "ar"
 title: "توقّع تكرار الشراء باستخدام RFM | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/ai-repeat-purchase/#page", "datePublished": "2026-12-29T00:41:23+03:30", "dateModified": "2026-12-29T00:41:23+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/ai-repeat-purchase/#page", "datePublished": "2026-12-29T00:41:23+03:30", "dateModified": "2026-12-29T07:38:14+03:30"}]
 ---
 
 الذكاء الاصطناعي في الأعمال · تجارة التجزئة
@@ -89,5 +89,7 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-repeat-purchase/#page", "
 استعنّا بالذكاء الاصطناعي في التحليل والبرمجة والترجمة. لم تخضع الدراسة لمراجعة مستقلة.
 
 ## قرارات ذات صلة
+
+قد تخفي القائمة القصيرة تعادلًا. إذا تعادل ستة عملاء على المكان الأخير وانتهى الملف عند أوّلهم، فلن ترى الخمسة الآخرين. وقد يحدث الأمر نفسه في نتائج البحث. [كم صفًّا تحتاج لفحص التعادل؟](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#export)
 
 [كيف تقارن بين مورّدين للذكاء الاصطناعي لهما النتيجة نفسها؟](https://a-samadi.com/ar/studies/ai-vendor-scorecard/) · [دراسات الذكاء الاصطناعي في الأعمال](https://a-samadi.com/ar/studies/business-ai/)

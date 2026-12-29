@@ -1,6 +1,6 @@
 {
   "published": "2026-12-29T00:41:23+03:30",
-  "modified": "2026-12-29T00:41:23+03:30",
+  "modified": "2026-12-29T07:38:14+03:30",
   "hashes": {
     "summary.csv": "873a9655520686bc35c2e2bfcad14bfac3c7cafe7c1c4062053b06f6db712510",
     "Samadi-Repeat-Purchase-1.0.zip": "6c25ff5fdbf9a64d1484c1b38312f49cdc007a5177fa14578738927b2b59e9c2"
@@ -59,7 +59,9 @@
       "note": "AI assisted with analysis, code and translation. No independent review.",
       "more": "Related decisions",
       "vendor": "How do you compare two AI suppliers with the same score?",
-      "hub": "Business AI studies"
+      "hub": "Business AI studies",
+      "finishPrompt": "A short list can hide a tie. If six customers share the last spot and the file ends at the first one, you cannot see the other five. The same issue arises in search results.",
+      "finishLink": "How many rows do you need to check a tie?"
     },
     "fa": {
       "title": "پیش‌بینی خرید مجدد با RFM",
@@ -109,7 +111,9 @@
       "note": "تحلیل، برنامه‌نویسی و ترجمه با کمک هوش مصنوعی انجام شده است. بازبینی مستقل انجام نشده است.",
       "more": "تصمیم‌های مرتبط",
       "vendor": "چطور دو عرضه‌کنندهٔ هوش مصنوعی با امتیاز یکسان را مقایسه کنیم؟",
-      "hub": "مطالعات هوش مصنوعی در کسب‌وکار"
+      "hub": "مطالعات هوش مصنوعی در کسب‌وکار",
+      "finishPrompt": "فهرست کوتاه ممکن است تساوی امتیازها را پنهان کند. اگر شش مشتری برای آخرین جای فهرست امتیاز یکسانی داشته باشند و فایل به نفر اول از این شش نفر ختم شود، پنج نفر دیگر را نمی‌بینید. همین اتفاق در نتایج جست‌وجو هم رخ می‌دهد.",
+      "finishLink": "برای بررسی تساوی امتیازها چند ردیف لازم است؟"
     },
     "ar": {
       "title": "توقّع تكرار الشراء باستخدام RFM",
@@ -159,7 +163,9 @@
       "note": "استعنّا بالذكاء الاصطناعي في التحليل والبرمجة والترجمة. لم تخضع الدراسة لمراجعة مستقلة.",
       "more": "قرارات ذات صلة",
       "vendor": "كيف تقارن بين مورّدين للذكاء الاصطناعي لهما النتيجة نفسها؟",
-      "hub": "دراسات الذكاء الاصطناعي في الأعمال"
+      "hub": "دراسات الذكاء الاصطناعي في الأعمال",
+      "finishPrompt": "قد تخفي القائمة القصيرة تعادلًا. إذا تعادل ستة عملاء على المكان الأخير وانتهى الملف عند أوّلهم، فلن ترى الخمسة الآخرين. وقد يحدث الأمر نفسه في نتائج البحث.",
+      "finishLink": "كم صفًّا تحتاج لفحص التعادل؟"
     }
   }
 }

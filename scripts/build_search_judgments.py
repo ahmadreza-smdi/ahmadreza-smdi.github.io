@@ -29,6 +29,70 @@ def require(ok, message):
         raise ValueError(message)
 
 
+def export_rows(root, meta):
+    """Independently count the first lower row from the pinned ranking inputs."""
+    from collections import Counter
+    from decimal import Decimal, ROUND_HALF_EVEN
+    from io import StringIO
+    from zipfile import ZipFile
+
+    folder = root / ROUTE
+    name = 'export-depth.csv'
+    archive = 'Samadi-Export-Depth-1.0.zip'
+    for asset in (name, archive):
+        require(hashlib.sha256((folder / asset).read_bytes()).hexdigest() == meta['hashes'][asset],
+                'Recheck the score export ' + asset)
+    raw = (folder / name).read_bytes()
+    with ZipFile(folder / archive) as kit:
+        require(sorted(kit.namelist()) == sorted([
+            name, 'README.md', 'Check.html', 'scores.csv', 'edits.csv', 'export_depth.py',
+            'test_export_depth.py']) and kit.read(name) == raw, 'Check export tool files')
+
+        def source(file, digest):
+            blob = kit.read(file)
+            require(hashlib.sha256(blob).hexdigest() == digest, 'Check the ranking inputs')
+            return csv.DictReader(StringIO(blob.decode('ascii')))
+
+        edits = list(source('edits.csv', 'be80eb204acda93c6b8b8a61366bb0174cc621cd26bc4ac27145b9f201550863'))
+        scores = defaultdict(dict)
+        answers = {}
+        for r in source('scores.csv', 'eb8f3aef6a75f5d8a61c82a9fbf9acdd5e6d46ed1e16c35fc2373a8e7eaa3446'):
+            q, doc = r['qid'], r['doc']
+            answers[q] = r['answer']
+            a, b = Decimal(r['title']), Decimal(r['example'])
+            scores[q][doc] = tuple(int(v.quantize(Decimal('.01'), rounding=ROUND_HALF_EVEN) * 100)
+                                   for v in (a, max(a, b)))
+
+    indexes = set()
+    for r in edits:
+        start = frozenset(r['start'].split())
+        indexes.update([start, start | {r['add']}])
+    require(len(scores) == 144 and len(edits) == 2608 and len(indexes) == 1910,
+            'Check distinct question and index pairs')
+
+    counts, targets, questions = Counter(), Counter(), Counter()
+    for q, pairs in scores.items():
+        for index in indexes:
+            ranked = sorted((v[doc in index] for doc, v in pairs.items()), reverse=True)
+            lower = 4
+            while lower <= len(ranked) and ranked[lower - 1] == ranked[2]:
+                lower += 1
+            require(lower <= len(ranked), 'Check for an exhausted ranking')
+            counts[lower] += 1
+            wanted = answers[q]
+            if lower > 4 and pairs[wanted][wanted in index] == ranked[2]:
+                targets[lower] += 1
+                questions[q] += 1
+    require(sorted(counts) == [4, 5, 6, 7, 8] and sum(targets.values()) == 669
+            and len(questions) == 5 and counts[4] == 247821, 'Recheck the export findings')
+    columns = ['export_rows', 'first_lower_here', 'still_open', 'first_lower_here_with_target_in_cutoff_tie']
+    expected = [[n, counts[n], sum(c for i, c in counts.items() if i > n), targets[n]]
+                for n in sorted(counts)]
+    require(list(csv.reader(StringIO(raw.decode('ascii')))) ==
+            [columns] + [list(map(str, row)) for row in expected], 'Recheck export depth rows')
+    return [(n, pending) for n, _, pending, _ in expected]
+
+
 def order_rows(root, meta):
     """Check all six positions against the original keys before rendering."""
     import io
@@ -159,7 +223,7 @@ def counts(root, meta):
 
 
 
-def render(root, meta, lang, first, fractions):
+def render(root, meta, lang, first, fractions, depth):
     here = HOST + LOCALES[lang]
     url = here + ROUTE
     d = meta['languages'][lang]
@@ -181,15 +245,19 @@ def render(root, meta, lang, first, fractions):
     page.update(name=title, description=d['desc'], datePublished=meta['published'],
                 dateModified=meta['modified'])
     trail['itemListElement'][-1].update(name=d['name'])
+    ranking = GITHUB + 'blob/ranking-ties-v1.0.0/ranking-ties/'
     source = GITHUB + 'blob/display-depth-v1.0.0/depth/results/screen/cases.csv'
     downloads = [dict({'@type': 'DataDownload'}, name=d[label],
                       contentUrl=HOST + ROUTE + file, encodingFormat=mime)
                  for label, file, mime in [('data', 'same-total.csv', 'text/csv'),
                                             ('rebuild', 'Samadi-Search-Judgments-1.0.zip', 'application/zip'),
                                             ('csvOrder', 'review-order.csv', 'text/csv'),
-                                            ('zipOrder', 'Samadi-Review-Order-1.0.zip', 'application/zip')]]
+                                            ('zipOrder', 'Samadi-Review-Order-1.0.zip', 'application/zip'),
+                                            ('csvCases', 'export-depth.csv', 'text/csv'),
+                                            ('getCases', 'Samadi-Export-Depth-1.0.zip', 'application/zip')]]
     dataset.update(name=d['title'], description=d['scope'], isBasedOn=[
-        source, SOURCES + 'results/same-total.csv', SOURCES + 'results/review-first.csv'],
+        source, SOURCES + 'results/same-total.csv', SOURCES + 'results/review-first.csv',
+        ranking + 'scores.csv', ranking + 'edits.csv'],
                    distribution=downloads)
     pre = pre.replace(graphs[0], json.dumps(graph, indent=2, ensure_ascii=False)).replace(ORIGINAL, ROUTE)
     require(pre.count(old) == pre.count(description) == 3, 'Review the share previews')
@@ -208,10 +276,12 @@ def render(root, meta, lang, first, fractions):
     link = lambda address, label: '<a href="' + escape(address) + '">' + escape(d[label]) + '</a>'
     anchors = ' '.join(link('#' + target, label) for target, label in
                        [('question', 'try'), ('results', 'proof'), ('review-order', 'jump'),
-                        ('checker', 'cta'), ('cite', 'cite')])
+                        ('checker', 'cta'), ('export', 'jumpCases'), ('cite', 'cite')])
     matrix = table(d['captionOrder'], d['headsOrder'].split('~'),
                    [(number(r['q095_position']), number(r['checks_total']), number(r['by_two']))
                     for r in order_rows(root, meta)])
+    exported = table(d['captionCases'], d['headsCases'].split('~'),
+                     [(number(n), number(open_lists)) for n, open_lists in depth])
     cases, ranks = first
     preview = table(d['caption'], d['states'].split('|'), [
         (d[label], number(cases[case][0]), number(cases[case][1]))
@@ -256,6 +326,14 @@ def render(root, meta, lang, first, fractions):
 <p>{e('step')}</p>
 <div class="actions">{link(FILES+'Samadi-Search-Judgments.html','reader')} {link(HOST+ROUTE+'Samadi-Search-Judgments-1.0.zip','rebuild')}</div>
 <p>{link(SOURCES+GUIDES[lang],'link')} · {link(FILES+'Samadi-Search-Judgments-1.0.zip','mirror')}</p></section>
+<section class="block" id="export"><div><h2>{e('headingCases')}</h2>
+<p>{e('answerCases')}</p>
+<p>{e('taskCases')}</p></div>
+<figure>{exported}<p>{e('limitCases')}</p></figure></section>
+<div class="narrow">
+<p>{e('stepCases')}</p>
+<p>{link(HOST+ROUTE+'Samadi-Export-Depth-1.0.zip','getCases')} · {link(HOST+ROUTE+'export-depth.csv','csvCases')}</p>
+<p>{e('useCases')} {link(ranking+GUIDES[lang],'sourceCases')}</p></div>
 {section(root, ROUTE, lang)}
 <section class="narrow" id="method"><h2>{e('method')}</h2>
 <p>{e('formula')}</p>
@@ -277,9 +355,10 @@ def render(root, meta, lang, first, fractions):
 def outputs(root):
     meta = json.loads((root / 'locales/search-judgments.json').read_text(encoding='utf-8'))
     first, fractions = counts(root, meta)
+    depth = export_rows(root, meta)
     out = {}
     for lang, prefix in LOCALES.items():
-        page, name, reference = render(root, meta, lang, first, fractions)
+        page, name, reference = render(root, meta, lang, first, fractions, depth)
         out[prefix + ROUTE + 'index.html'] = page
         out[prefix + ROUTE + name] = reference
     return out

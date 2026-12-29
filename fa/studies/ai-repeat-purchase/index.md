@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/ai-repeat-purchase/"
 language: "fa"
 title: "پیش‌بینی خرید مجدد با RFM | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/ai-repeat-purchase/#page", "datePublished": "2026-12-29T00:41:23+03:30", "dateModified": "2026-12-29T00:41:23+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/ai-repeat-purchase/#page", "datePublished": "2026-12-29T00:41:23+03:30", "dateModified": "2026-12-29T07:38:14+03:30"}]
 ---
 
 هوش مصنوعی در کسب‌وکار · خرده‌فروشی
@@ -89,5 +89,7 @@ R تعداد روزهای سپری‌شده از آخرین خرید، F تعد�
 تحلیل، برنامه‌نویسی و ترجمه با کمک هوش مصنوعی انجام شده است. بازبینی مستقل انجام نشده است.
 
 ## تصمیم‌های مرتبط
+
+فهرست کوتاه ممکن است تساوی امتیازها را پنهان کند. اگر شش مشتری برای آخرین جای فهرست امتیاز یکسانی داشته باشند و فایل به نفر اول از این شش نفر ختم شود، پنج نفر دیگر را نمی‌بینید. همین اتفاق در نتایج جست‌وجو هم رخ می‌دهد. [برای بررسی تساوی امتیازها چند ردیف لازم است؟](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#export)
 
 [چطور دو عرضه‌کنندهٔ هوش مصنوعی با امتیاز یکسان را مقایسه کنیم؟](https://a-samadi.com/fa/studies/ai-vendor-scorecard/) · [مطالعات هوش مصنوعی در کسب‌وکار](https://a-samadi.com/fa/studies/business-ai/)

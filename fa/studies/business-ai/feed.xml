@@ -3,7 +3,7 @@
   <id>https://a-samadi.com/fa/studies/business-ai/feed.xml</id>
   <title>پژوهش‌های هوش مصنوعی در کسب‌وکار · احمدرضا صمدی</title>
   <subtitle>پژوهش‌ها، آزمون‌ها و راهنمای خرید برای تیم‌هایی که در کارشان از هوش مصنوعی استفاده می‌کنند.</subtitle>
-  <updated>2026-12-29T03:53:53Z</updated>
+  <updated>2026-12-29T04:08:14Z</updated>
   <link href="https://a-samadi.com/fa/studies/business-ai/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://a-samadi.com/fa/studies/business-ai/" rel="alternate" type="text/html" />
   <link href="https://a-samadi.com/studies/business-ai/references-fa.ris" rel="related" type="application/x-research-info-systems" hreflang="fa" title="منابع فارسی هوش مصنوعی در کسب‌وکار (RIS)" />
@@ -11,6 +11,30 @@
     <name>احمدرضا صمدی</name>
     <uri>https://a-samadi.com/fa/about.html</uri>
   </author>
+  <entry>
+    <id>https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/</id>
+    <title>جست‌وجو بهتر شد. کدام پرسش بی‌پاسخ ماند؟</title>
+    <updated>2026-12-29T04:08:14Z</updated>
+    <link href="https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/" rel="alternate" type="text/html" hreflang="fa" />
+    <author>
+      <name>احمدرضا صمدی</name>
+      <uri>https://a-samadi.com/fa/about.html</uri>
+    </author>
+    <link href="https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/samadi-ai-multilingual-search-evaluation-fa.ris" rel="related" hreflang="fa" title="استناد به این پژوهش (RIS)" />
+    <summary>احمدرضا صمدی با ۱۴۴ پرسش فرضی به فارسی، انگلیسی و عربی پاسخ‌های گم‌شده را بررسی می‌کند. اگر امتیازها برابر باشند، چند نتیجه جست‌وجو را باید در خروجی گرفت؟</summary>
+  </entry>
+  <entry>
+    <id>https://a-samadi.com/fa/studies/ai-repeat-purchase/</id>
+    <title>آیا مبلغ خرید به پیش‌بینی خرید مجدد کمک می‌کند؟</title>
+    <updated>2026-12-29T04:08:14Z</updated>
+    <link href="https://a-samadi.com/fa/studies/ai-repeat-purchase/" rel="alternate" type="text/html" hreflang="fa" />
+    <author>
+      <name>احمدرضا صمدی</name>
+      <uri>https://a-samadi.com/fa/about.html</uri>
+    </author>
+    <link href="https://a-samadi.com/fa/studies/ai-repeat-purchase/samadi-ai-repeat-purchase-fa.ris" rel="related" hreflang="fa" title="استناد به این پژوهش (RIS)" />
+    <summary>احمدرضا صمدی مدل RFM را با یک قاعدهٔ ساده روی داده‌های منتشرشده در UCI مقایسه می‌کند. چرا مدلی که با ظرفیت ۱۰۰ مورد جلو می‌افتد، در ۵۰ مورد عقب می‌ماند؟</summary>
+  </entry>
   <entry>
     <id>https://a-samadi.com/fa/studies/ai-cost-per-resolution/</id>
     <title>با بازگشت چند تیکت انتخابتان عوض می‌شود؟</title>
@@ -46,18 +70,6 @@
     </author>
     <link href="https://a-samadi.com/fa/studies/ai-vendor-scorecard/samadi-ai-vendor-scorecard-fa.ris" rel="related" hreflang="fa" title="استناد به این پژوهش (RIS)" />
     <summary>با الگوی ارزیابی تأمین‌کنندگان هوش مصنوعی احمدرضا صمدی موارد غایب و قبولی‌های الزامی را بررسی کنید و نتیجه‌های آزمون خود را آفلاین بسنجید.</summary>
-  </entry>
-  <entry>
-    <id>https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/</id>
-    <title>جست‌وجو بهتر شد. کدام پرسش بی‌پاسخ ماند؟</title>
-    <updated>2026-12-29T02:56:45Z</updated>
-    <link href="https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/" rel="alternate" type="text/html" hreflang="fa" />
-    <author>
-      <name>احمدرضا صمدی</name>
-      <uri>https://a-samadi.com/fa/about.html</uri>
-    </author>
-    <link href="https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/samadi-ai-multilingual-search-evaluation-fa.ris" rel="related" hreflang="fa" title="استناد به این پژوهش (RIS)" />
-    <summary>احمدرضا صمدی با ۱۴۴ پرسش فرضی به فارسی، انگلیسی و عربی نشان می‌دهد چگونه با وجود بهتر شدن امتیاز جست‌وجو، یک پاسخ از میان سه نتیجهٔ اول خارج می‌شود.</summary>
   </entry>
   <entry>
     <id>https://a-samadi.com/fa/studies/ai-document-accuracy/</id>
@@ -130,18 +142,6 @@
     </author>
     <link href="https://a-samadi.com/fa/studies/ai-transport-storage-eu/samadi-ai-transport-storage-eu-fa.ris" rel="related" hreflang="fa" title="استناد به این پژوهش (RIS)" />
     <summary>احمدرضا صمدی · در ۲۰۲۶، ۴٫۰٪ شرکت‌های حمل‌ونقل و انبارداری اتحادیهٔ اروپا با حداقل ۱۰ شاغل از هوش مصنوعی در لجستیک استفاده کردند. سهم میان کاربرانش ۱۸٫۱٪ بود.</summary>
-  </entry>
-  <entry>
-    <id>https://a-samadi.com/fa/studies/ai-repeat-purchase/</id>
-    <title>آیا مبلغ خرید به پیش‌بینی خرید مجدد کمک می‌کند؟</title>
-    <updated>2026-12-28T21:11:23Z</updated>
-    <link href="https://a-samadi.com/fa/studies/ai-repeat-purchase/" rel="alternate" type="text/html" hreflang="fa" />
-    <author>
-      <name>احمدرضا صمدی</name>
-      <uri>https://a-samadi.com/fa/about.html</uri>
-    </author>
-    <link href="https://a-samadi.com/fa/studies/ai-repeat-purchase/samadi-ai-repeat-purchase-fa.ris" rel="related" hreflang="fa" title="استناد به این پژوهش (RIS)" />
-    <summary>احمدرضا صمدی مدل RFM را با یک قاعدهٔ ساده روی داده‌های منتشرشده در UCI مقایسه می‌کند. چرا مدلی که با ظرفیت ۱۰۰ مورد جلو می‌افتد، در ۵۰ مورد عقب می‌ماند؟</summary>
   </entry>
   <entry>
     <id>https://a-samadi.com/fa/studies/ai-adoption-gap/</id>

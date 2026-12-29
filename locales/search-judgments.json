@@ -4,7 +4,9 @@
     "same-total.csv": "75e8c4cd85f16984436e6fd9e075c1582b54eeb67e598b3163dc574c9b8e314b",
     "Samadi-Search-Judgments-1.0.zip": "ddec43f820883343867cfd8c53de71b2e3747c23bd62c6934286e2922208cce9",
     "review-order.csv": "7428a092ca5e23de5039b5f7723f8d2550a6380ce9b9b088d700917289f868cc",
-    "Samadi-Review-Order-1.0.zip": "07d1a68608a53e41e29b918b43b7b24fa2db06c4f2fd1e7b4e30fd68cb37a20f"
+    "Samadi-Review-Order-1.0.zip": "07d1a68608a53e41e29b918b43b7b24fa2db06c4f2fd1e7b4e30fd68cb37a20f",
+    "export-depth.csv": "b23ee442058424b7863987af4320bb7a1ab79cdcf696ede51d543e99c0574ae9",
+    "Samadi-Export-Depth-1.0.zip": "c26c3d5c9f0bc7b03db2586073a3d0e9c0c903103e44fdc040cd2ac6a57d1de4"
   },
   "digits": {
     "en": "0123456789",
@@ -14,7 +16,7 @@
   "languages": {
     "en": {
       "title": "Multilingual search evaluation",
-      "desc": "Ahmadreza Samadi tests 144 fictional support questions in English, Persian and Arabic. Find the answer a better search score hid and try the offline checker.",
+      "desc": "Ahmadreza Samadi tests 144 fictional questions in English, Persian and Arabic. Find lost answers and check how many search results to export when scores tie.",
       "kicker": "Multilingual search evaluation · Fictional help centre",
       "head": "Search improved. Which question lost its answer?",
       "lead": "When I changed one example in a help centre, the first three results answered 126 questions instead of 123. Four questions gained a useful article. One lost it.",
@@ -78,11 +80,23 @@
       "csvOrder": "Compare ten penalty weights (CSV)",
       "zipOrder": "Try the review offline with data and code (ZIP)",
       "useOrder": "Unzip and open Review.html. Try case-03 with five points. Moving q095 to the end saves one check in that case.",
-      "basisOrder": "Six judgment pairs"
+      "basisOrder": "Six judgment pairs",
+      "jumpCases": "Check a tie",
+      "headingCases": "How many search results should a supplier export?",
+      "answerCases": "Keep the order people saw. For a screen showing three results, ask for row four. If its score matches row three, keep going until the first lower score or the confirmed end of the list. This works when scores descend and no rows are missing.",
+      "taskCases": "Take the Persian question about a card stuck in an ATM. After edit 1600, the third and fourth scores both read 0.25. Row five reads 0.24. At full precision the card article came fourth. Sorting the rounded scores by lower article ID first would put it back on screen.",
+      "captionCases": "Lists still tied at the last exported row · two decimal places",
+      "headsCases": "Rows sent~Lists still tied",
+      "limitCases": "In Ahmadreza Samadi’s follow-up, 27,219 of 275,040 lists had a tie across the third and fourth results. The intended article was in that tie on 669 lists covering just five questions. A tie alone cannot establish that an answer was lost.",
+      "stepCases": "I paired 144 fictional questions with 1,910 distinct versions of the search index from one model. I rounded the scores to two decimal places. Eight rows were enough here. Other lists may need more.",
+      "getCases": "Check your score export offline (ZIP)",
+      "csvCases": "Counts by export size (CSV)",
+      "useCases": "Extract the ZIP and open Check.html. Paste one score per line for one query. Ask for the original scores and the rule for breaking ties before you re-sort.",
+      "sourceCases": "Inspect the ATM example and original rankings on GitHub"
     },
     "fa": {
       "title": "ارزیابی جست‌وجوی چندزبانه",
-      "desc": "احمدرضا صمدی با ۱۴۴ پرسش فرضی به فارسی، انگلیسی و عربی نشان می‌دهد چگونه با وجود بهتر شدن امتیاز جست‌وجو، یک پاسخ از میان سه نتیجهٔ اول خارج می‌شود.",
+      "desc": "احمدرضا صمدی با ۱۴۴ پرسش فرضی به فارسی، انگلیسی و عربی پاسخ‌های گم‌شده را بررسی می‌کند. اگر امتیازها برابر باشند، چند نتیجه جست‌وجو را باید در خروجی گرفت؟",
       "kicker": "ارزیابی جست‌وجوی چندزبانه در یک مرکز راهنمای فرضی",
       "head": "جست‌وجو بهتر شد. کدام پرسش بی‌پاسخ ماند؟",
       "lead": "یک مثال را در مرکز راهنما تغییر دادم. تعداد پرسش‌هایی که در سه نتیجهٔ اول پاسخ مفید داشتند از ۱۲۳ به ۱۲۶ رسید. چهار پرسش صاحب پاسخ شدند و یک پرسش پاسخ قبلی‌اش را از دست داد.",
@@ -146,11 +160,23 @@
       "csvOrder": "مقایسهٔ ده وزن جریمه (CSV)",
       "zipOrder": "آزمون آفلاین همراه با داده و کد (ZIP)",
       "useOrder": "فایل فشرده را باز کنید و در Review.html زبان فارسی را انتخاب کنید. حالت case-03 را با پنج امتیاز منفی بیازمایید. در این حالت با انتقال q095 به انتها یک بررسی کمتر لازم است.",
-      "basisOrder": "شش مورد برای داوری"
+      "basisOrder": "شش مورد برای داوری",
+      "jumpCases": "بررسی امتیازهای برابر",
+      "headingCases": "از تأمین‌کننده خروجی چند نتیجه جست‌وجو را بخواهیم؟",
+      "answerCases": "ترتیبی را که کاربران دیدند نگه دارید. اگر سه نتیجه نمایش داده می‌شود، ردیف چهارم را بخواهید. اگر امتیازش با ردیف سوم برابر است، تا اولین امتیاز کمتر یا تأیید پایان فهرست پیش بروید. این روش برای امتیازهای نزولی و بدون ردیف جاافتاده است.",
+      "taskCases": "پرسش فارسی درباره گیر کردن کارت در خودپرداز را ببینید. پس از تغییر ۱۶۰۰، امتیاز ردیف‌های سوم و چهارم هر دو ۰٫۲۵ و امتیاز ردیف پنجم ۰٫۲۴ بود. با امتیازهای اصلی، مقاله مربوط به کارت چهارم بود. اگر هنگام تساوی امتیازهای گرد‌شده شناسه کوچک‌تر را جلو بگذاریم، مقاله دوباره روی صفحه می‌آید.",
+      "captionCases": "فهرست‌هایی که تا آخرین ردیف خروجی هنوز امتیازی برابر با ردیف سوم دارند · دو رقم اعشار",
+      "headsCases": "ردیف‌های دریافتی~فهرست‌های دارای امتیاز برابر",
+      "limitCases": "در بررسی تکمیلی احمدرضا صمدی، از ۲۷۵٬۰۴۰ فهرست، در ۲۷٬۲۱۹ فهرست امتیاز نتیجه سوم و چهارم برابر بود. در ۶۶۹ فهرست مربوط به تنها پنج پرسش، مقاله مورد نظر هم در این گروه بود. تساوی امتیاز به‌تنهایی گم شدن پاسخ را ثابت نمی‌کند.",
+      "stepCases": "برای هر یک از ۱۴۴ پرسش فرضی، ۱٬۹۱۰ نسخه متفاوت از نمایه جست‌وجوی یک مدل را بررسی کردم و امتیازها را تا دو رقم اعشار گرد کردم. اینجا هشت ردیف کافی بود. برای فهرست‌های دیگر شاید ردیف‌های بیشتری لازم باشد.",
+      "getCases": "بررسی آفلاین خروجی امتیازها (ZIP)",
+      "csvCases": "تعداد فهرست‌ها بر اساس اندازه خروجی (CSV)",
+      "useCases": "فایل فشرده را استخراج و Check.html را باز کنید. امتیازهای یک جست‌وجو را هر کدام در یک خط وارد کنید. پیش از مرتب‌سازی دوباره، امتیازهای اصلی و روش تعیین ترتیب هنگام تساوی را بخواهید.",
+      "sourceCases": "مثال خودپرداز و رتبه‌بندی اصلی در گیت‌هاب"
     },
     "ar": {
       "title": "تقييم البحث متعدد اللغات",
-      "desc": "اختبر أحمدرضا صمدي ١٤٤ سؤالًا افتراضيًا بالعربية والفارسية والإنجليزية. اكتشف كيف تحسّن مجموع النتائج واختفت إجابة مفيدة من المراتب الثلاث الأولى.",
+      "desc": "يختبر أحمدرضا صمدي ١٤٤ سؤالًا افتراضيًا بالعربية والفارسية والإنجليزية. اكتشف الإجابات المفقودة وعدد نتائج البحث اللازمة لفحص تعادل الدرجات.",
       "kicker": "تقييم البحث متعدد اللغات في مركز مساعدة افتراضي",
       "head": "تحسّن البحث. أيّ سؤال فقد إجابته؟",
       "lead": "غيّرت مثالًا في مركز المساعدة فارتفع عدد الأسئلة التي وجدت إجابة مفيدة ضمن النتائج الثلاث الأولى من ١٢٣ إلى ١٢٦. حصلت أربعة أسئلة على إجابة وفقد سؤال واحد إجابته السابقة.",
@@ -214,8 +240,20 @@
       "csvOrder": "قارن عشرة أوزان للخصم (CSV)",
       "zipOrder": "جرّب المراجعة دون اتصال مع البيانات والشفرة (ZIP)",
       "useOrder": "فكّ الضغط وافتح Review.html واختر العربية. جرّب الحالة case-03 بخصم خمس نقاط. في هذه الحالة يقلّ عدد الفحوص بواحد إذا وضعت q095 أخيرًا.",
-      "basisOrder": "الحالات الستّ المطلوب تقييمها"
+      "basisOrder": "الحالات الستّ المطلوب تقييمها",
+      "jumpCases": "افحص التعادل",
+      "headingCases": "كم نتيجة بحث نطلب من المورّد تصديرها؟",
+      "answerCases": "احتفظ بالترتيب الذي رآه المستخدمون. إذا ظهرت ثلاث نتائج فاطلب الصف الرابع. إذا ساوت درجته درجة الصف الثالث، فتابع حتى أول درجة أقل أو تأكيد نهاية القائمة. تفترض الطريقة ترتيبًا تنازليًا بلا صفوف مفقودة.",
+      "taskCases": "في السؤال الفارسي عن بطاقة احتجزها الصرّاف، ظهرت الدرجة ٠٫٢٥ في الصفين الثالث والرابع بعد التعديل ١٦٠٠، ثم ٠٫٢٤ في الخامس. جاء مقال البطاقة رابعًا بالدرجات الأصلية. لو أعدنا ترتيب الدرجات المقرّبة وقدّمنا المعرّف الأصغر عند التعادل، لعاد المقال إلى الشاشة.",
+      "captionCases": "قوائم ظلّت فيها درجة آخر صف مساوِية لدرجة الصف الثالث · منزلتان عشريتان",
+      "headsCases": "الصفوف المرسلة~القوائم التي استمر فيها التعادل",
+      "limitCases": "في دراسة أحمدرضا صمدي التكميلية، تعادلت النتيجتان الثالثة والرابعة في ٢٧٬٢١٩ قائمة من أصل ٢٧٥٬٠٤٠. كان المقال المطلوب ضمن التعادل في ٦٦٩ قائمة تخصّ خمسة أسئلة فقط. لا يكفي التعادل وحده لإثبات ضياع الإجابة.",
+      "stepCases": "اختبرت ١٤٤ سؤالًا افتراضيًا مع ١٬٩١٠ نسخ مختلفة من فهرس البحث باستخدام نموذج واحد، وقرّبت الدرجات إلى منزلتين عشريتين. كفت ثمانية صفوف هنا. قد تتطلّب قوائم أخرى صفوفًا أكثر.",
+      "getCases": "افحص الدرجات دون اتصال (ZIP)",
+      "csvCases": "الأعداد حسب حجم الملف (CSV)",
+      "useCases": "استخرج الملفات وافتح Check.html. الصق درجات بحث واحد، درجة في كل سطر. اطلب الدرجات الأصلية وقاعدة كسر التعادل قبل إعادة الترتيب.",
+      "sourceCases": "راجع مثال الصرّاف والترتيب الأصلي على GitHub"
     }
   },
-  "modified": "2026-12-29T06:26:45+03:30"
+  "modified": "2026-12-29T07:38:14+03:30"
 }

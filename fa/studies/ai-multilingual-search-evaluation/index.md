@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/"
 language: "fa"
 title: "ارزیابی جست‌وجوی چندزبانه | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#page", "datePublished": "2026-12-28T23:23:05+03:30", "dateModified": "2026-12-29T06:26:45+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#page", "datePublished": "2026-12-28T23:23:05+03:30", "dateModified": "2026-12-29T07:38:14+03:30"}]
 ---
 
 ارزیابی جست‌وجوی چندزبانه در یک مرکز راهنمای فرضی
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-multilingual-search-evalu
 
 یک مثال را در مرکز راهنما تغییر دادم. تعداد پرسش‌هایی که در سه نتیجهٔ اول پاسخ مفید داشتند از ۱۲۳ به ۱۲۶ رسید. چهار پرسش صاحب پاسخ شدند و یک پرسش پاسخ قبلی‌اش را از دست داد.
 
-[پیدا کردن پاسخ گمشده](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#question) [بررسی ۶۴ حالت](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#results) [ترتیب بررسی](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#review-order) [دریافت ابزار](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#checker) [ارجاع به این نتیجه](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#cite)
+[پیدا کردن پاسخ گمشده](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#question) [بررسی ۶۴ حالت](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#results) [ترتیب بررسی](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#review-order) [دریافت ابزار](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#checker) [بررسی امتیازهای برابر](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#export) [ارجاع به این نتیجه](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#cite)
 
 [احمدرضا صمدی](https://a-samadi.com/fa/about.html) · تحلیل و نگارش با کمک هوش مصنوعی
 
@@ -105,6 +105,30 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-multilingual-search-evalu
 [ابزار آفلاین با قالب HTML](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/review-judgments-v1.0.0/Samadi-Search-Judgments.html) [داده‌ها، کد و آزمون‌ها در فایل ZIP](https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Search-Judgments-1.0.zip)
 
 [راهنما و مثال‌ها](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/fa.md) · [بستهٔ مطالعه در گیت‌هاب](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/review-judgments-v1.0.0/Samadi-Search-Judgments-1.0.zip)
+
+## از تأمین‌کننده خروجی چند نتیجه جست‌وجو را بخواهیم؟
+
+ترتیبی را که کاربران دیدند نگه دارید. اگر سه نتیجه نمایش داده می‌شود، ردیف چهارم را بخواهید. اگر امتیازش با ردیف سوم برابر است، تا اولین امتیاز کمتر یا تأیید پایان فهرست پیش بروید. این روش برای امتیازهای نزولی و بدون ردیف جاافتاده است.
+
+پرسش فارسی درباره گیر کردن کارت در خودپرداز را ببینید. پس از تغییر ۱۶۰۰، امتیاز ردیف‌های سوم و چهارم هر دو ۰٫۲۵ و امتیاز ردیف پنجم ۰٫۲۴ بود. با امتیازهای اصلی، مقاله مربوط به کارت چهارم بود. اگر هنگام تساوی امتیازهای گرد‌شده شناسه کوچک‌تر را جلو بگذاریم، مقاله دوباره روی صفحه می‌آید.
+
+فهرست‌هایی که تا آخرین ردیف خروجی هنوز امتیازی برابر با ردیف سوم دارند · دو رقم اعشار
+
+| ردیف‌های دریافتی | فهرست‌های دارای امتیاز برابر |
+| --- | --- |
+| ۴ | ۲۷۲۱۹ |
+| ۵ | ۴۲۳۱ |
+| ۶ | ۴۰۰ |
+| ۷ | ۱۴ |
+| ۸ | ۰ |
+
+در بررسی تکمیلی احمدرضا صمدی، از ۲۷۵٬۰۴۰ فهرست، در ۲۷٬۲۱۹ فهرست امتیاز نتیجه سوم و چهارم برابر بود. در ۶۶۹ فهرست مربوط به تنها پنج پرسش، مقاله مورد نظر هم در این گروه بود. تساوی امتیاز به‌تنهایی گم شدن پاسخ را ثابت نمی‌کند.
+
+برای هر یک از ۱۴۴ پرسش فرضی، ۱٬۹۱۰ نسخه متفاوت از نمایه جست‌وجوی یک مدل را بررسی کردم و امتیازها را تا دو رقم اعشار گرد کردم. اینجا هشت ردیف کافی بود. برای فهرست‌های دیگر شاید ردیف‌های بیشتری لازم باشد.
+
+[بررسی آفلاین خروجی امتیازها (ZIP)](https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Export-Depth-1.0.zip) · [تعداد فهرست‌ها بر اساس اندازه خروجی (CSV)](https://a-samadi.com/studies/ai-multilingual-search-evaluation/export-depth.csv)
+
+فایل فشرده را استخراج و Check.html را باز کنید. امتیازهای یک جست‌وجو را هر کدام در یک خط وارد کنید. پیش از مرتب‌سازی دوباره، امتیازهای اصلی و روش تعیین ترتیب هنگام تساوی را بخواهید. [مثال خودپرداز و رتبه‌بندی اصلی در گیت‌هاب](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/ranking-ties-v1.0.0/ranking-ties/fa.md)
 
 ## با افزایش امتیاز جست‌وجو، چند پرسش ممکن است پاسخ خود را از دست بدهند؟
 

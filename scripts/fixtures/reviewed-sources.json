@@ -6268,7 +6268,7 @@
     ]
   },
   "ar/studies/ai-multilingual-search-evaluation/index.html": {
-    "prose_sha256": "cda1a0053bcdcb3307595bedfdaeb48b4788fbfa107319b81446b40a515a86ca",
+    "prose_sha256": "6d7af64992207c75d919eb53e49eeef6a0e0921f9f884baa23c4f6fbff6bb716",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv",
@@ -6277,6 +6277,9 @@
       "https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Review-Order-1.0.zip",
       "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/ar.md",
       "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/review-judgments-v1.0.0/Samadi-Search-Judgments-1.0.zip",
+      "https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Export-Depth-1.0.zip",
+      "https://a-samadi.com/studies/ai-multilingual-search-evaluation/export-depth.csv",
+      "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/ranking-ties-v1.0.0/ranking-ties/ar.md",
       "https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv",
       "https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip",
       "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/display-depth-v1.0.0/depth/results/screen/cases.csv",
@@ -6321,6 +6324,19 @@
         ]
       },
       {
+        "sha256": "29888ae6dd90152c173585d8e6e139246b561f8a44137dbd7bd75503a1d80e70",
+        "sources": [
+          "https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Export-Depth-1.0.zip",
+          "https://a-samadi.com/studies/ai-multilingual-search-evaluation/export-depth.csv"
+        ]
+      },
+      {
+        "sha256": "09e7557a42e86eb21d65edf1f579fbd0a1fbdfd2fdd1a26afd9ddc5b7227f255",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/ranking-ties-v1.0.0/ranking-ties/ar.md"
+        ]
+      },
+      {
         "sha256": "f3214df7ec46e0c9593356404660583d6b9be911352f3b26328f7bce1b91f4f7",
         "sources": [
           "https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv",
@@ -6352,7 +6368,7 @@
     ]
   },
   "fa/studies/ai-multilingual-search-evaluation/index.html": {
-    "prose_sha256": "0b99f91d15b212f9bb9ab9089aa42949f080a35f51482e43c280a6fabed093e2",
+    "prose_sha256": "d0636d600abd4c6f5e52ac624597517f91894cbe28699b0282caf73d177ea2ce",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv",
@@ -6361,6 +6377,9 @@
       "https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Review-Order-1.0.zip",
       "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/fa.md",
       "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/review-judgments-v1.0.0/Samadi-Search-Judgments-1.0.zip",
+      "https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Export-Depth-1.0.zip",
+      "https://a-samadi.com/studies/ai-multilingual-search-evaluation/export-depth.csv",
+      "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/ranking-ties-v1.0.0/ranking-ties/fa.md",
       "https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv",
       "https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip",
       "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/display-depth-v1.0.0/depth/results/screen/cases.csv",
@@ -6405,6 +6424,19 @@
         ]
       },
       {
+        "sha256": "e6ef42f0d692a40aa531bc04f10fc5a2deb6f3e7d8467337ed39b8abdce78f92",
+        "sources": [
+          "https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Export-Depth-1.0.zip",
+          "https://a-samadi.com/studies/ai-multilingual-search-evaluation/export-depth.csv"
+        ]
+      },
+      {
+        "sha256": "3d5aa5356aea674b2fe69789d83a874b373687f4e6d8ad604b6b0327b5631280",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/ranking-ties-v1.0.0/ranking-ties/fa.md"
+        ]
+      },
+      {
         "sha256": "bf101c1361f628858b3dc915417ed19a3d71b72c4c1b763b39c91827f77146e9",
         "sources": [
           "https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv",
@@ -6436,7 +6468,7 @@
     ]
   },
   "studies/ai-multilingual-search-evaluation/index.html": {
-    "prose_sha256": "a8184f722ceda84fd58595b417f102a051e074cbd05f510bf188dfa60d0c14dc",
+    "prose_sha256": "7283db20d8215ff4dcf066cfe4a539bc2287ae3fd16234aa83b936450fc3ef2b",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv",
@@ -6445,6 +6477,9 @@
       "https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Review-Order-1.0.zip",
       "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/README.md",
       "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/review-judgments-v1.0.0/Samadi-Search-Judgments-1.0.zip",
+      "https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Export-Depth-1.0.zip",
+      "https://a-samadi.com/studies/ai-multilingual-search-evaluation/export-depth.csv",
+      "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/ranking-ties-v1.0.0/ranking-ties/README.md",
       "https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv",
       "https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip",
       "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/display-depth-v1.0.0/depth/results/screen/cases.csv",
@@ -6489,6 +6524,19 @@
         ]
       },
       {
+        "sha256": "6d0f5d4bb4148e885a58e091e57d6c9f33e7fe64779af97130eb73f265b7a98b",
+        "sources": [
+          "https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Export-Depth-1.0.zip",
+          "https://a-samadi.com/studies/ai-multilingual-search-evaluation/export-depth.csv"
+        ]
+      },
+      {
+        "sha256": "0f6b2e579be150b41bd39b19ddb02fa4ae67c15096d953496a75a4ff5b83dd14",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/ranking-ties-v1.0.0/ranking-ties/README.md"
+        ]
+      },
+      {
         "sha256": "62a5237440748c9b8566110828b8b74998c1f564e4708ef6d2520a3172584f4f",
         "sources": [
           "https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv",
@@ -6520,7 +6568,7 @@
     ]
   },
   "ar/studies/ai-repeat-purchase/index.html": {
-    "prose_sha256": "2f20ce60f4a11ae9de57c6fdcce7872e37c005e3b2d95ea64dc72b3d8d446ed0",
+    "prose_sha256": "b7954c584fbd0446a824adb366cf08b722b084ee58a61c765851b38fb9f491ab",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/studies/ai-repeat-purchase/summary.csv",
@@ -6530,10 +6578,9 @@
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/repeat-purchase-v1.0.0/retail/METHOD.md",
       "https://a-samadi.com/ar/studies/ai-repeat-purchase/",
       "https://a-samadi.com/ar/studies/ai-repeat-purchase/samadi-ai-repeat-purchase-ar.ris",
+      "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#export",
       "https://a-samadi.com/ar/studies/ai-vendor-scorecard/",
-      "https://a-samadi.com/ar/studies/business-ai/",
-      "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/repeat-purchase-v1.0.0/Samadi-Repeat-Purchase.html",
-      "https://a-samadi.com/studies/ai-repeat-purchase/Samadi-Repeat-Purchase-1.0.zip"
+      "https://a-samadi.com/ar/studies/business-ai/"
     ],
     "passages": [
       {
@@ -6570,6 +6617,12 @@
         ]
       },
       {
+        "sha256": "c7808fce27431df229c0fead4c5f4dc97641241485a3cd16347163fe95d1b5b5",
+        "sources": [
+          "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#export"
+        ]
+      },
+      {
         "sha256": "67c193e6fe740653f350dd3413bc3e76961002cea40f4b753824abb61c25ffc4",
         "sources": [
           "https://a-samadi.com/ar/studies/ai-vendor-scorecard/",
@@ -6579,7 +6632,7 @@
     ]
   },
   "fa/studies/ai-repeat-purchase/index.html": {
-    "prose_sha256": "65ef14cbfe1faf12bffdceb39cb84a0a0091b784cd303a973330a47c57899a47",
+    "prose_sha256": "3ba56233fb84abf75efc72fa5ca3f4e1e2f32236a20a169580076fb6d27d3c15",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/studies/ai-repeat-purchase/summary.csv",
@@ -6589,10 +6642,9 @@
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/repeat-purchase-v1.0.0/retail/METHOD.md",
       "https://a-samadi.com/fa/studies/ai-repeat-purchase/",
       "https://a-samadi.com/fa/studies/ai-repeat-purchase/samadi-ai-repeat-purchase-fa.ris",
+      "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#export",
       "https://a-samadi.com/fa/studies/ai-vendor-scorecard/",
-      "https://a-samadi.com/fa/studies/business-ai/",
-      "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/repeat-purchase-v1.0.0/Samadi-Repeat-Purchase.html",
-      "https://a-samadi.com/studies/ai-repeat-purchase/Samadi-Repeat-Purchase-1.0.zip"
+      "https://a-samadi.com/fa/studies/business-ai/"
     ],
     "passages": [
       {
@@ -6629,6 +6681,12 @@
         ]
       },
       {
+        "sha256": "3cf4274d106136c11f5d69d4952a0397ceac3e083617361b99369c9057cfc3df",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#export"
+        ]
+      },
+      {
         "sha256": "524486c1d5aff934c095c4788d62b541b6468afa95917b0d2b76eecd6c881e06",
         "sources": [
           "https://a-samadi.com/fa/studies/ai-vendor-scorecard/",
@@ -6638,7 +6696,7 @@
     ]
   },
   "studies/ai-repeat-purchase/index.html": {
-    "prose_sha256": "dbca6d2e71f3b30662651a3dd80552919c2c201f91af0ca660174d436f62f68e",
+    "prose_sha256": "cec529bbf51809dd5291d2f5f9aa66793cbfe58c66ab7e75ef10953c0627eb4c",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/studies/ai-repeat-purchase/summary.csv",
@@ -6648,10 +6706,9 @@
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/repeat-purchase-v1.0.0/retail/METHOD.md",
       "https://a-samadi.com/studies/ai-repeat-purchase/",
       "https://a-samadi.com/studies/ai-repeat-purchase/samadi-ai-repeat-purchase-en.ris",
+      "https://a-samadi.com/studies/ai-multilingual-search-evaluation/#export",
       "https://a-samadi.com/studies/ai-vendor-scorecard/",
-      "https://a-samadi.com/studies/business-ai/",
-      "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/repeat-purchase-v1.0.0/Samadi-Repeat-Purchase.html",
-      "https://a-samadi.com/studies/ai-repeat-purchase/Samadi-Repeat-Purchase-1.0.zip"
+      "https://a-samadi.com/studies/business-ai/"
     ],
     "passages": [
       {
@@ -6685,6 +6742,12 @@
         "sources": [
           "https://a-samadi.com/studies/ai-repeat-purchase/",
           "https://a-samadi.com/studies/ai-repeat-purchase/samadi-ai-repeat-purchase-en.ris"
+        ]
+      },
+      {
+        "sha256": "89afa32d7cfa387d96a2910f71826a49ac99699f9ba553c4847d3e9a8446376b",
+        "sources": [
+          "https://a-samadi.com/studies/ai-multilingual-search-evaluation/#export"
         ]
       },
       {

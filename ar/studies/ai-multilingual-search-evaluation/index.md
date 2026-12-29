@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/"
 language: "ar"
 title: "تقييم البحث متعدد اللغات | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#page", "datePublished": "2026-12-28T23:23:05+03:30", "dateModified": "2026-12-29T06:26:45+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#page", "datePublished": "2026-12-28T23:23:05+03:30", "dateModified": "2026-12-29T07:38:14+03:30"}]
 ---
 
 تقييم البحث متعدد اللغات في مركز مساعدة افتراضي
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-multilingual-search-evalu
 
 غيّرت مثالًا في مركز المساعدة فارتفع عدد الأسئلة التي وجدت إجابة مفيدة ضمن النتائج الثلاث الأولى من ١٢٣ إلى ١٢٦. حصلت أربعة أسئلة على إجابة وفقد سؤال واحد إجابته السابقة.
 
-[اكتشف الإجابة المفقودة](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#question) [استعرض ٦٤ حالة](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#results) [رتّب الفحوص](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#review-order) [تنزيل الأداة](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#checker) [الاستشهاد بهذه النتيجة](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#cite)
+[اكتشف الإجابة المفقودة](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#question) [استعرض ٦٤ حالة](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#results) [رتّب الفحوص](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#review-order) [تنزيل الأداة](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#checker) [افحص التعادل](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#export) [الاستشهاد بهذه النتيجة](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#cite)
 
 [أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · تحليل وكتابة بمساعدة الذكاء الاصطناعي
 
@@ -105,6 +105,30 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-multilingual-search-evalu
 [أداة دون اتصال بصيغة HTML](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/review-judgments-v1.0.0/Samadi-Search-Judgments.html) [البيانات والشفرة والاختبارات في ملف ZIP](https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Search-Judgments-1.0.zip)
 
 [التعليمات والأمثلة](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/ar.md) · [حزمة الدراسة على غيت هب](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/review-judgments-v1.0.0/Samadi-Search-Judgments-1.0.zip)
+
+## كم نتيجة بحث نطلب من المورّد تصديرها؟
+
+احتفظ بالترتيب الذي رآه المستخدمون. إذا ظهرت ثلاث نتائج فاطلب الصف الرابع. إذا ساوت درجته درجة الصف الثالث، فتابع حتى أول درجة أقل أو تأكيد نهاية القائمة. تفترض الطريقة ترتيبًا تنازليًا بلا صفوف مفقودة.
+
+في السؤال الفارسي عن بطاقة احتجزها الصرّاف، ظهرت الدرجة ٠٫٢٥ في الصفين الثالث والرابع بعد التعديل ١٦٠٠، ثم ٠٫٢٤ في الخامس. جاء مقال البطاقة رابعًا بالدرجات الأصلية. لو أعدنا ترتيب الدرجات المقرّبة وقدّمنا المعرّف الأصغر عند التعادل، لعاد المقال إلى الشاشة.
+
+قوائم ظلّت فيها درجة آخر صف مساوِية لدرجة الصف الثالث · منزلتان عشريتان
+
+| الصفوف المرسلة | القوائم التي استمر فيها التعادل |
+| --- | --- |
+| ٤ | ٢٧٢١٩ |
+| ٥ | ٤٢٣١ |
+| ٦ | ٤٠٠ |
+| ٧ | ١٤ |
+| ٨ | ٠ |
+
+في دراسة أحمدرضا صمدي التكميلية، تعادلت النتيجتان الثالثة والرابعة في ٢٧٬٢١٩ قائمة من أصل ٢٧٥٬٠٤٠. كان المقال المطلوب ضمن التعادل في ٦٦٩ قائمة تخصّ خمسة أسئلة فقط. لا يكفي التعادل وحده لإثبات ضياع الإجابة.
+
+اختبرت ١٤٤ سؤالًا افتراضيًا مع ١٬٩١٠ نسخ مختلفة من فهرس البحث باستخدام نموذج واحد، وقرّبت الدرجات إلى منزلتين عشريتين. كفت ثمانية صفوف هنا. قد تتطلّب قوائم أخرى صفوفًا أكثر.
+
+[افحص الدرجات دون اتصال (ZIP)](https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Export-Depth-1.0.zip) · [الأعداد حسب حجم الملف (CSV)](https://a-samadi.com/studies/ai-multilingual-search-evaluation/export-depth.csv)
+
+استخرج الملفات وافتح Check.html. الصق درجات بحث واحد، درجة في كل سطر. اطلب الدرجات الأصلية وقاعدة كسر التعادل قبل إعادة الترتيب. [راجع مثال الصرّاف والترتيب الأصلي على GitHub](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/ranking-ties-v1.0.0/ranking-ties/ar.md)
 
 ## كم سؤالًا قد يفقد إجابته رغم ارتفاع درجة البحث؟
 
