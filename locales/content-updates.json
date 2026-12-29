@@ -58,9 +58,9 @@
     "reason": "Revised the visible explanation or reading links using the existing page and its sources."
   },
   "press.html": {
-    "dateModified": "2026-12-29T17:42:53+03:30",
-    "sourceCommit": "7503f4d807321f704eac0e370052ceec28dc5926",
-    "reason": "Clarified the three measures of AI adoption in the study link."
+    "dateModified": "2026-12-29T18:56:06+03:30",
+    "sourceCommit": "96fada3655cbf9f5870092099e5f71faae6f1d5e",
+    "reason": "Added reproducible handoff counts with a source and the buyer checklist."
   },
   "fa/press.html": {
     "dateModified": "2026-10-28T21:13:31+03:30",
@@ -359,9 +359,9 @@
     "reason": "Linked the fictional practice case to a test for missing mandatory judgments."
   },
   "fa/writing/ai-home-value-estimates.html": {
-    "dateModified": "2026-12-29T09:07:39+03:30",
-    "sourceCommit": "5a6fe44b8930f381c6650bfb849893acab1df6b0",
-    "reason": "Added a decimal-place check for recorded floor area and a link to the field agreement study."
+    "dateModified": "2026-12-29T18:56:06+03:30",
+    "sourceCommit": "96fada3655cbf9f5870092099e5f71faae6f1d5e",
+    "reason": "Showed why a buyer should ask which floor area discrepancies reached a reviewer."
   },
   "writing/ai-agent-permissions-ability-authority.html": {
     "dateModified": "2026-12-29T07:05:18+03:30",
@@ -529,9 +529,9 @@
     "reason": "Linked the photo assignment test to a separate comparison of listing covers."
   },
   "ar/writing/ai-human-review-real-estate.html": {
-    "dateModified": "2026-12-29T09:07:39+03:30",
-    "sourceCommit": "5a6fe44b8930f381c6650bfb849893acab1df6b0",
-    "reason": "Added a bedroom-count check for reviewers when several AI answers agree."
+    "dateModified": "2026-12-29T18:56:06+03:30",
+    "sourceCommit": "96fada3655cbf9f5870092099e5f71faae6f1d5e",
+    "reason": "Showed why a buyer should ask which disputed bedroom counts reached a reviewer."
   },
   "now.html": {
     "dateModified": "2026-12-29T16:02:06+03:30",

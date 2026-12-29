@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/press.html"
 language: "en"
 title: "Ahmadreza Samadi press kit, biography and founder roles"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-29T17:42:53+03:30"}]
+dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-29T18:56:06+03:30"}]
 ---
 
 Ahmadreza Samadi
@@ -121,6 +121,10 @@ Ahmadreza Samadi tested two models on Daqing Chen’s UCI Online Retail data fro
 ### Does a reported 90.0% pass a strict 90% target?
 
 In Ahmadreza Samadi’s simulation with 3,080 English BANKING77 requests, 2,040 of a classifier’s 2,267 automatic decisions matched the reference labels. That rounds to 90.0%. The minimum was 2,041 matches. The model left 813 requests for people. No reviewers were tested. [When 90.0% falls short in an AI support trial](https://github.com/ahmadreza-smdi/ai-workflow-cost/tree/support-target-v1.0.0/examples/target) · [Download the citation (RIS)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/support-target-v1.0.0/Samadi-Support-Target.ris)
+
+### How can 14 extra reviews hide 448 changes in who decides?
+
+In Ahmadreza Samadi’s follow-up on 3,080 English BANKING77 requests, two models would have sent 843 and 857 requests to a person. The difference was just 14, but only 626 requests appeared on both lists. For 448 requests, one model decided automatically while the other asked for help. No staff were tested. [What to ask for in an AI pilot](https://a-samadi.com/tools/ai-pilot-checklist/#human-review) · [Check split 4 at 90%](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/handoff-audit-v1.0.0/examples/handoffs/README.md)
 
 ### Which example should I cite?
 

@@ -11,6 +11,15 @@ import build_llms as catalog
 
 
 class Catalogues(unittest.TestCase):
+    def test_press_handoffs_keep_the_calculation_and_context(self):
+        full = catalog.build()['llms-full.txt']
+        line, = [line for line in full.splitlines() if 'For 448 requests' in line]
+        for field in ('Ahmadreza Samadi', '3,080', '843', '857', '626', 'No staff were tested.'):
+            self.assertIn(field, line)
+        for link in catalog.REVIEW_LIST_SOURCES:
+            self.assertEqual(full.count('](' + link + ')'), 1)
+            self.assertIn('](' + link + ')', line)
+
     def test_supplier_files_stay_beside_the_case_in_the_full_text(self):
         outputs = catalog.build()
         full, brief = outputs['llms-full.txt'], outputs['llms.txt']

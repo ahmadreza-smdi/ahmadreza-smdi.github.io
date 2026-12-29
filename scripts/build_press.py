@@ -8,6 +8,7 @@ speaking history or new personal claims are generated. Run --check before public
 """
 from html import escape
 from pathlib import Path
+import csv
 import json
 import sys
 
@@ -23,6 +24,20 @@ def mixed(value, lang):
         for name in ('Ahmadreza Samadi', 'Ahmad Samadi', 'Appraiva', 'Royal Abraj Group', 'Oxfam Novib', 'MCI', 'Bayshire Realty', 'JPG', 'SVG'):
             text = text.replace(name, '<bdi lang="en">' + name + '</bdi>')
     return text
+
+
+def review_lists():
+    """Reconstruct the two sets of referrals in split 4 of the BANKING77 handoff study."""
+    path = ROOT / 'scripts/fixtures/pilot-handoffs.csv'
+    with path.open(encoding='ascii', newline='') as stream:
+        row, = [r for r in csv.DictReader(stream)
+                if (r['fold'], r['subset'], r['target']) == ('3', 'all', '90')]
+    a, b, both = (int(row[k]) for k in ('a_only', 'b_only', 'shared'))
+    if (row['met_a'] != '1' or row['met_b'] != '1' or a + b + both != int(row['review_cases'])
+            or (a, b, both, int(row['total'])) != (217, 231, 626, 3080)):
+        raise ValueError('Check the support handoff study before citing it')
+    return dict(total=int(row['total']), left=both + a, right=both + b,
+                overlap=both, gap=abs(b - a), switched=a + b)
 
 
 def validate(data):
@@ -194,6 +209,13 @@ def brand_identity(data, lang):
             f'<p>{escape(trial["before"])}'
             f'<a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/tree/support-target-v1.0.0/examples/target">{escape(trial["study"])}</a> · '
             f'<a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/support-target-v1.0.0/Samadi-Support-Target.ris">{escape(trial["citation"])}</a></p>',
+        ])
+        handoff = labels['handoff']
+        parts.extend([
+            f'<h3 id="review-lists">{escape(handoff["heading"])}</h3>',
+            f'<p>{escape(handoff["finding"].format(**review_lists()))} '
+            f'<a href="/tools/ai-pilot-checklist/#human-review">{escape(handoff["check"])}</a> · '
+            f'<a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/handoff-audit-v1.0.0/examples/handoffs/README.md">{escape(handoff["source"])}</a></p>',
         ])
         parts.append(f'<h3>{escape(labels["example_heading"])}</h3>')
         market = labels['market_rates']

@@ -614,7 +614,17 @@ VENDOR_FILES = {
 }
 
 
+REVIEW_LIST_SOURCES = (
+    BASE + 'tools/ai-pilot-checklist/#human-review',
+    'https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/handoff-audit-v1.0.0/examples/handoffs/README.md',
+)
+
+
 def passage_link(match, path):
+    # Preserve the specific checklist section and the tagged evidence beside the press example.
+    if path == 'press.html' and any(match.group(0) == f'[{match.group(1)}]({url})'
+                                    for url in REVIEW_LIST_SOURCES):
+        return match.group(0)
     # Local pages already appear in the catalogue. Keep the specific external
     # files that allow a reader to check the fictional trial in this passage.
     if path in VENDOR_FILES:
