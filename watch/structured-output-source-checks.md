@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/watch/structured-output-source-checks.html"
 language: "en"
 title: "When AI invents a delivery date | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/assets/writing/structured-output-source-checks/film.mp4#video", "uploadDate": "2026-10-30T21:00:23+03:30"}, {"entity": "https://a-samadi.com/watch/structured-output-source-checks.html#webpage", "dateModified": "2026-12-21T18:47:50+03:30"}]
+dates: [{"entity": "https://a-samadi.com/assets/writing/structured-output-source-checks/film.mp4#video", "uploadDate": "2026-10-30T21:00:23+03:30"}, {"entity": "https://a-samadi.com/watch/structured-output-source-checks.html#webpage", "dateModified": "2026-12-29T09:07:39+03:30"}]
 ---
 
 # Watch Noor check a delivery date against a quote
@@ -31,6 +31,8 @@ A fictional quote for 12 chairs says “Offer valid until 14 May”. The assista
 Which date belongs in the form?
 
 Keep 14 May as the offer expiry. Mark delivery as unknown and ask the supplier. A useful review records which words support each field.
+
+What if three assistants all say 14 May? They can all copy the same expiry date. Ask each one to point to a delivery promise. The quote still has none. [See what a third check caught in 600 fields with known answers](https://a-samadi.com/studies/ai-document-accuracy/#agreement).
 
 [Check a delivery against two signed counts](https://a-samadi.com/tools/review-ai-answers/#delivery-title)
 

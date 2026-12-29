@@ -29,7 +29,7 @@
     }
   },
   "ar/writing/ai-human-review-real-estate.html": {
-    "prose_sha256": "56703282cdd89936c5f3e8963b3b2bca64da2bd81a91cb96b79fa761f5c48c2a",
+    "prose_sha256": "76cbfff91af49991b227d4584372a91f492ac3b6d9bb92c84e10aa1806fc44ec",
     "references": [
       "https://www.nist.gov/itl/ai-risk-management-framework",
       "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
@@ -37,6 +37,7 @@
       "/writing/ai-human-review-real-estate.html",
       "/ar/tools/before-you-build-ai.html",
       "/ideas.html",
+      "https://a-samadi.com/ar/studies/ai-document-accuracy/#agreement",
       "https://a-samadi.com/ar/writing/photo-evidence.txt",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/README.ar.md",
       "https://a-samadi.com/ar/studies/ai-property-id-search/",
@@ -69,6 +70,12 @@
         "sources": [
           "/ar/tools/before-you-build-ai.html",
           "/ideas.html"
+        ]
+      },
+      {
+        "sha256": "c64129e119646bee50e6a80b97f5626629115effdea75afd6ecaabb188001bb4",
+        "sources": [
+          "https://a-samadi.com/ar/studies/ai-document-accuracy/#agreement"
         ]
       },
       {
@@ -869,7 +876,7 @@
     }
   },
   "fa/writing/ai-home-value-estimates.html": {
-    "prose_sha256": "dfbb9b10b0f212571c0d53827977f1daabfd167301093945ea8451410ef64230",
+    "prose_sha256": "a9681080447575870303b123fb2d1ed51c5f581081c139d4a888a5839ab07d11",
     "references": [
       "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
       "https://www.zillow.com/zestimate/",
@@ -882,6 +889,7 @@
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/main/README.fa.md",
       "https://www.urban.org/sites/default/files/2025-10/Final_AVMs_Perpetuate_Long-Standing_Racial_Disparities_in_Home_Values_0.pdf",
       "/fa/work/appraiva.html",
+      "https://a-samadi.com/fa/studies/ai-document-accuracy/#agreement",
       "https://a-samadi.com/fa/studies/business-ai/",
       "/fa/writing/ai-human-review-real-estate.html",
       "https://www.instagram.com/p/DeAjnLzCmCR/",
@@ -943,6 +951,12 @@
         "sha256": "33a569bde8b6767efadbe8557767631705cdaa2870c3be9970b5a8d6014faeb6",
         "sources": [
           "/fa/work/appraiva.html"
+        ]
+      },
+      {
+        "sha256": "5b3a55e3960f20fac860cf81d7545a7d5992e2166ac8c72bbeba1bed554a00f9",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-document-accuracy/#agreement"
         ]
       },
       {

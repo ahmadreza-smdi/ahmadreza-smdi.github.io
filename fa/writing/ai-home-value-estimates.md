@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/writing/ai-home-value-estimates.html"
 language: "fa"
 title: "چطور برآورد هوش مصنوعی از قیمت خانه را با معاملات بسنجیم؟"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/writing/ai-home-value-estimates.html#article", "datePublished": "2026-10-03", "dateModified": "2026-12-29T08:27:15+03:30"}, {"entity": "https://a-samadi.com/fa/writing/ai-home-value-estimates.html", "dateModified": "2026-12-29T08:27:15+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/writing/ai-home-value-estimates.html#article", "datePublished": "2026-10-03", "dateModified": "2026-12-29T09:07:39+03:30"}, {"entity": "https://a-samadi.com/fa/writing/ai-home-value-estimates.html", "dateModified": "2026-12-29T09:07:39+03:30"}]
 ---
 
 تحلیل · هوش مصنوعی در املاک
@@ -78,7 +78,7 @@ dates: [{"entity": "https://a-samadi.com/fa/writing/ai-home-value-estimates.html
 
 - اختلاف را حل کنید یا عدم‌قطعیت را حفظ کنید. پیش از انتخاب رقم بالاتر یا معتبر دانستن میانگین، شواهد را بررسی کنید. اگر اهمیت تصمیم ایجاب می‌کند، ارزیابی حرفه‌ای مرتبط بگیرید.
 
-میانگین دو عدد به‌تنهایی تناقض واقعیت‌های ملک را حل نمی‌کند. این شیوه‌ای پیشنهادی برای سامان‌دادن بررسی است؛ کاربردش به شواهد معتبر و هدف ارزش‌گذاری وابسته است.
+میانگین دو عدد به‌تنهایی تناقض واقعیت‌های ملک را حل نمی‌کند. فرض کنید مساحت خانه در سند «۹۲٫۵» مترمربع است. اگر نرم‌افزار هنگام مقایسهٔ متن، ممیز را حذف کند، «۹۲٫۵» و «۹۲۵» یکسان به نظر می‌رسند. پیش از مقایسهٔ قیمت‌ها، مساحت را با خود سند تطبیق دهید. [در آزمون جداگانهٔ ۶۰۰ فیلد، با تغییر روش مقایسه چند تفاوت باقی ماند؟](https://a-samadi.com/fa/studies/ai-document-accuracy/#agreement) این شیوه‌ای پیشنهادی برای سامان‌دادن بررسی است؛ کاربردش به شواهد معتبر و هدف ارزش‌گذاری وابسته است.
 
 [چطور دستیار هوش مصنوعی را با دو سند ناسازگار بیازماییم و هزینهٔ بازبینی را بسنجیم؟](https://a-samadi.com/fa/studies/business-ai/)
 
