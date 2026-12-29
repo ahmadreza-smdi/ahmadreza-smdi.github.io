@@ -144,6 +144,7 @@ def render(root, meta, lang, first, fractions):
 <div class="actions">{link(FILES+'Samadi-Twelve-Decisions.html','reader')} {link(FILES+'Samadi-Twelve-Files-1.0.zip','test')} {link(FILES+'Samadi-Twelve-Decisions-1.0.zip','answers')}</div>
 <p>{link(SOURCES+GUIDES[lang],'link')}</p></section>
 {section(root, ROUTE, lang)}
+<div class="narrow"><p>{e('bridgeOrder')} {link(here+'studies/ai-multilingual-search-evaluation/#review-order','linkOrder')}</p></div>
 <section class="narrow" id="method"><h2>{e('method')}</h2>
 <p>{e('formula')}</p>
 <p>{e('basis')} {link(source,'src')} · {link(HOST+ROUTE+'review-method.zip','rebuild')}</p>

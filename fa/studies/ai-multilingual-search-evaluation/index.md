@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/"
 language: "fa"
 title: "ارزیابی جست‌وجوی چندزبانه | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#page", "datePublished": "2026-12-28T23:23:05+03:30", "dateModified": "2026-12-28T23:43:37+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#page", "datePublished": "2026-12-28T23:23:05+03:30", "dateModified": "2026-12-29T06:26:45+03:30"}]
 ---
 
 ارزیابی جست‌وجوی چندزبانه در یک مرکز راهنمای فرضی
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-multilingual-search-evalu
 
 یک مثال را در مرکز راهنما تغییر دادم. تعداد پرسش‌هایی که در سه نتیجهٔ اول پاسخ مفید داشتند از ۱۲۳ به ۱۲۶ رسید. چهار پرسش صاحب پاسخ شدند و یک پرسش پاسخ قبلی‌اش را از دست داد.
 
-[پیدا کردن پاسخ گمشده](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#question) [بررسی ۶۴ حالت](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#results) [دریافت ابزار](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#checker) [ارجاع به این نتیجه](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#cite)
+[پیدا کردن پاسخ گمشده](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#question) [بررسی ۶۴ حالت](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#results) [ترتیب بررسی](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#review-order) [دریافت ابزار](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#checker) [ارجاع به این نتیجه](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#cite)
 
 [احمدرضا صمدی](https://a-samadi.com/fa/about.html) · تحلیل و نگارش با کمک هوش مصنوعی
 
@@ -68,6 +68,35 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-multilingual-search-evalu
 ### اول کدام نتیجه را بررسی کنیم؟
 
 بپرسید آیا راهنمای خودپرداز به مشتری‌ای که فنجانش ترک خورده کمک می‌کند. فقط همین مورد ممکن است افت را آشکار کند. اگر شرط انتشار، بهبود نتیجه و حفظ همهٔ موفقیت‌های قبلی باشد، در این مثال یک بررسی کافی است. برای گزارش تعداد دقیق، پنج مورد دیگر را هم بررسی کنید.
+
+## اول کدام نتیجهٔ جست‌وجو را بررسی کنیم؟
+
+با این قاعدهٔ پنج‌امتیازی از پاسخی شروع کنید که ممکن است از دست برود. در آزمون فرضی جست‌وجوی احمدرضا صمدی، با بررسی q095 در ابتدا برای ۶۴ کلید پاسخ ممکن در مجموع ۱۷۶ بررسی لازم بود. با بررسی آن در انتها این تعداد به ۲۴۰ رسید. هر پاسخ تازه یک امتیاز داشت و از دست دادن پاسخ قبلی پنج امتیاز کم می‌کرد.
+
+اگر با تغییر جست‌وجو چهار پرسش به پاسخ برسند و یک پرسش بی‌پاسخ بماند، نسخه را عوض می‌کنید؟ طبق این قاعده امتیاز تغییر منفی یک است. فقط با امتیاز مثبت نسخه را عوض کنید. وقتی هیچ‌کدام از داوری‌های باقی‌مانده نتواند تصمیم را تغییر دهد، توقف کنید.
+
+چهار پاسخ تازه قطعی است. اگر مقالهٔ جدید به خریدار فنجان ترک‌خورده کمک کند، دیگر هیچ پاسخی از دست نمی‌رود. همان یک بررسی کافی است. در غیر این صورت دو پاسخ تازهٔ دیگر برای تغییر نسخه کافی است. رد چهار گزینه از پنج گزینهٔ دیگر هم برای حفظ نسخهٔ قبلی کافی است.
+
+هر ردیف یک ترتیب ثابت روی هر ۶۴ کلید پاسخ
+
+| جایگاه q095 | کل بررسی‌ها | تصمیم با حداکثر دو بررسی |
+| --- | --- | --- |
+| ۱ | ۱۷۶ | ۳۲ |
+| ۲ | ۲۰۸ | ۳۲ |
+| ۳ | ۲۲۴ | ۱۶ |
+| ۴ | ۲۳۲ | ۱۶ |
+| ۵ | ۲۳۶ | ۱۶ |
+| ۶ | ۲۴۰ | ۱۶ |
+
+با قرار دادن q095 در ابتدا، در ۳۴ حالت بررسی کمتر، در چهار حالت به همان تعداد و در ۲۶ حالت بررسی بیشتری لازم بود. پنج پرسش دیگر به ترتیب شناسه ماندند. در هر دو ترتیب گاهی هر شش بررسی لازم بود. تعداد حالت‌ها را شمردیم. صرفه‌جویی در زمان یا احتمال وقوع را نسنجیدیم.
+
+هر ۷۲۰ ترتیب ممکن را برای شش بررسی آزمودم. هر جایگاه نشان‌دهندهٔ ۱۲۰ ترتیب با مجموع یکسان است. وزن‌های نمونه را بعد از دیدن نتایج جست‌وجو انتخاب کردم. با جریمهٔ چهار امتیازی، هر دو ترتیب به ۱۲۶ بررسی نیاز دارند. بررسی‌های الزامی را جدا نگه دارید.
+
+[مقایسهٔ ده وزن جریمه (CSV)](https://a-samadi.com/studies/ai-multilingual-search-evaluation/review-order.csv) · [شش مورد برای داوری](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/results/review-first.csv)
+
+[آزمون آفلاین همراه با داده و کد (ZIP)](https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Review-Order-1.0.zip)
+
+فایل فشرده را باز کنید و در Review.html زبان فارسی را انتخاب کنید. حالت case-03 را با پنج امتیاز منفی بیازمایید. در این حالت با انتقال q095 به انتها یک بررسی کمتر لازم است.
 
 ## نتایج جست‌وجوی خودتان را مقایسه کنید
 

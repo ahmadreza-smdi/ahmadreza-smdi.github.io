@@ -73,7 +73,9 @@
       "bridge": "Compare a model with a rule your team can use today.",
       "bridge_link": "Does spending history help predict a repeat purchase?",
       "question": "Ask how many documents reached your minimum score.",
-      "answer": "Does a 97% average mean 95% of files passed?"
+      "answer": "Does a 97% average mean 95% of files passed?",
+      "bridgeOrder": "If one lost answer matters more than four fixes, which file do you open first? In a fictional help centre, one question about a cracked cup can settle the choice.",
+      "linkOrder": "Try two review orders on the same six questions"
     },
     "fa": {
       "title": "مقایسه دو فروشنده هوش مصنوعی با امتیاز برابر",
@@ -138,7 +140,9 @@
       "bridge": "مدل را با روشی مقایسه کنید که تیم شما همین امروز می‌تواند به کار بگیرد.",
       "bridge_link": "آیا مبلغ خرید به پیش‌بینی خرید مجدد کمک می‌کند؟",
       "question": "بپرسید چند سند به حداقل امتیاز مدنظر شما رسیده‌اند.",
-      "answer": "آیا میانگین ۹۷٪ یعنی ۹۵٪ سندها قبول شده‌اند؟"
+      "answer": "آیا میانگین ۹۷٪ یعنی ۹۵٪ سندها قبول شده‌اند؟",
+      "bridgeOrder": "اگر از دست دادن یک پاسخ از اصلاح چهار خطا مهم‌تر باشد، اول کدام پرونده را باز می‌کنید؟ در یک مرکز راهنمای فرضی، یک پرسش دربارهٔ فنجان ترک‌خورده می‌تواند برای تصمیم‌گیری کافی باشد.",
+      "linkOrder": "دو ترتیب بررسی را روی شش پرسش یکسان بیازمایید"
     },
     "ar": {
       "title": "مقارنة مورّدي الذكاء الاصطناعي عند التعادل",
@@ -203,8 +207,10 @@
       "bridge": "قارن النموذج بقاعدة يستطيع فريقك تطبيقها اليوم.",
       "bridge_link": "هل يساعد مبلغ الإنفاق في توقّع تكرار الشراء؟",
       "question": "اسأل كم مستندًا حقّق أدنى درجة اشترطتها.",
-      "answer": "هل يعني متوسط ٩٧٪ أن ٩٥٪ من المستندات نجحت؟"
+      "answer": "هل يعني متوسط ٩٧٪ أن ٩٥٪ من المستندات نجحت؟",
+      "bridgeOrder": "إذا كان فقدان إجابة أهم من تصحيح أربعة أخطاء، فأي ملف تفتح أولًا؟ في مركز مساعدة افتراضي قد يكفي سؤال عن فنجان مشروخ لحسم القرار.",
+      "linkOrder": "جرّب ترتيبين لمراجعة الأسئلة الستة نفسها"
     }
   },
-  "modified": "2026-12-29T05:12:12+03:30"
+  "modified": "2026-12-29T06:26:45+03:30"
 }

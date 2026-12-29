@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/ai-vendor-scorecard/"
 language: "ar"
 title: "مقارنة مورّدي الذكاء الاصطناعي عند التعادل | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-29T05:12:12+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-29T06:26:45+03:30"}]
 ---
 
 بطاقة تقييم مورّدي الذكاء الاصطناعي · اختبار افتراضي
@@ -91,6 +91,8 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#page", 
 في المثال الأول تغيّرت النتيجة في أربع حالات. وبما أن الدرجتين متساويتان، تراجعت حالتان وتحسّنت حالتان. قبل تغيير المورّد، اطلب معرّفَي الحالتين اللتين تراجعتا وراجع عواقب كل خطأ.
 
 [تحقّق من الصف الأول (CSV)](https://a-samadi.com/studies/ai-vendor-scorecard/two-checks.csv) · [جرّب درجاتك دون اتصال (ZIP)](https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip)
+
+إذا كان فقدان إجابة أهم من تصحيح أربعة أخطاء، فأي ملف تفتح أولًا؟ في مركز مساعدة افتراضي قد يكفي سؤال عن فنجان مشروخ لحسم القرار. [جرّب ترتيبين لمراجعة الأسئلة الستة نفسها](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#review-order)
 
 ## أعد حساب النتائج
 

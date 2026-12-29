@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/"
 language: "ar"
 title: "تقييم البحث متعدد اللغات | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#page", "datePublished": "2026-12-28T23:23:05+03:30", "dateModified": "2026-12-28T23:43:37+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#page", "datePublished": "2026-12-28T23:23:05+03:30", "dateModified": "2026-12-29T06:26:45+03:30"}]
 ---
 
 تقييم البحث متعدد اللغات في مركز مساعدة افتراضي
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-multilingual-search-evalu
 
 غيّرت مثالًا في مركز المساعدة فارتفع عدد الأسئلة التي وجدت إجابة مفيدة ضمن النتائج الثلاث الأولى من ١٢٣ إلى ١٢٦. حصلت أربعة أسئلة على إجابة وفقد سؤال واحد إجابته السابقة.
 
-[اكتشف الإجابة المفقودة](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#question) [استعرض ٦٤ حالة](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#results) [تنزيل الأداة](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#checker) [الاستشهاد بهذه النتيجة](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#cite)
+[اكتشف الإجابة المفقودة](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#question) [استعرض ٦٤ حالة](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#results) [رتّب الفحوص](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#review-order) [تنزيل الأداة](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#checker) [الاستشهاد بهذه النتيجة](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#cite)
 
 [أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · تحليل وكتابة بمساعدة الذكاء الاصطناعي
 
@@ -68,6 +68,35 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-multilingual-search-evalu
 ### ما النتيجة التي تستحق المراجعة أولًا؟
 
 اسأل إن كانت مقالة الصرّاف الآلي تفيد صاحب الفنجان المشروخ. هذه وحدها المراجعة التي قد تكشف خسارة. إذا اشترط الفريق تحسّن المجموع والحفاظ على كل نجاح سابق، تكفي هذه المراجعة لحسم قراره هنا. راجع الحالات الخمس الأخرى لمعرفة الأعداد الدقيقة.
+
+## أي نتيجة بحث تفحص أولًا؟
+
+وفق قاعدة النقاط الخمس، ابدأ بالإجابة التي قد تفقدها. في اختبار البحث الافتراضي الذي أجراه أحمدرضا صمدي، احتاج البدء بالسؤال q095 إلى ١٧٦ فحصًا عبر ٦٤ مفتاحًا محتملًا للإجابات. وعند تأجيله إلى النهاية لزم ٢٤٠ فحصًا. أضفنا نقطة لكل إجابة جديدة وخصمنا خمس نقاط عند فقدان إجابة سابقة.
+
+هل تغيّر البحث إذا عالج أربع حالات لكنه أفقد سؤالًا واحدًا إجابته؟ حصيلة التغيير وفق هذه القاعدة سالب نقطة واحدة. لا تغيّر النسخة إلا إذا كان المجموع موجبًا. توقّف حين يصبح القرار ثابتًا مهما كانت الأحكام المتبقية.
+
+هناك أربع إجابات جديدة مؤكدة. إذا أفاد المقال الجديد صاحب الفنجان المشروخ فلن تضيع أي إجابة، ويكفي فحص واحد. وإلا تكفي إجابتان إضافيتان لاعتماد التغيير، أو رفض أربعة من البدائل الخمسة للإبقاء على البحث القديم.
+
+ترتيب ثابت في كل صف اختُبر على المفاتيح الـ٦٤ كلها
+
+| موضع q095 | مجموع الفحوص | حُسمت بفحصين أو أقل |
+| --- | --- | --- |
+| ١ | ١٧٦ | ٣٢ |
+| ٢ | ٢٠٨ | ٣٢ |
+| ٣ | ٢٢٤ | ١٦ |
+| ٤ | ٢٣٢ | ١٦ |
+| ٥ | ٢٣٦ | ١٦ |
+| ٦ | ٢٤٠ | ١٦ |
+
+احتاج البدء بالسؤال q095 إلى فحوص أقل في ٣٤ حالة والعدد نفسه في أربع حالات وفحوص أكثر في ٢٦ حالة. بقيت الأسئلة الخمسة الأخرى مرتّبة حسب المعرّف. وقد يلزم إجراء الفحوص الستة في كلا الترتيبين. هذه أعداد حالات. لم نقس الوقت الموفّر أو احتمال وقوعها.
+
+جرّبت الترتيبات الـ٧٢٠ الممكنة للفحوص الستة. يمثّل كل موضع ١٢٠ ترتيبًا لها المجموع نفسه. اخترت أوزان المثال بعد الاطلاع على نتائج البحث. إذا خفّضت الخصم إلى أربع نقاط لزم ١٢٦ فحصًا في كلا الترتيبين. أبقِ المراجعات الإلزامية منفصلة.
+
+[قارن عشرة أوزان للخصم (CSV)](https://a-samadi.com/studies/ai-multilingual-search-evaluation/review-order.csv) · [الحالات الستّ المطلوب تقييمها](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/results/review-first.csv)
+
+[جرّب المراجعة دون اتصال مع البيانات والشفرة (ZIP)](https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Review-Order-1.0.zip)
+
+فكّ الضغط وافتح Review.html واختر العربية. جرّب الحالة case-03 بخصم خمس نقاط. في هذه الحالة يقلّ عدد الفحوص بواحد إذا وضعت q095 أخيرًا.
 
 ## قارن نتائج البحث لديك
 

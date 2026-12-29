@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-vendor-scorecard/"
 language: "en"
 title: "AI vendor scorecard for tied results | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-29T05:12:12+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-29T06:26:45+03:30"}]
 ---
 
 AI vendor scorecard · Fictional trial
@@ -91,6 +91,8 @@ Supplier B fails three cases. Any number from zero to three of those could be ca
 In the first example, four cases change status. With equal scores, two must be losses and two must be gains. Before switching suppliers, ask for the two lost case IDs and check what each error would cost.
 
 [Check the first row (CSV)](https://a-samadi.com/studies/ai-vendor-scorecard/two-checks.csv) · [Try your own scores offline (ZIP)](https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip)
+
+If one lost answer matters more than four fixes, which file do you open first? In a fictional help centre, one question about a cracked cup can settle the choice. [Try two review orders on the same six questions](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#review-order)
 
 ## Reproduce the comparison
 

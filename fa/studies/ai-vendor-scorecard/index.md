@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/ai-vendor-scorecard/"
 language: "fa"
 title: "مقایسه دو فروشنده هوش مصنوعی با امتیاز برابر | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-29T05:12:12+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-29T06:26:45+03:30"}]
 ---
 
 برگهٔ ارزیابی فروشندگان هوش مصنوعی · آزمون فرضی
@@ -91,6 +91,8 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-vendor-scorecard/#page", 
 در مثال اول، نتیجه در چهار پرونده تغییر کرد. چون امتیازها برابرند، دو افت و دو بهبود داریم. پیش از تغییر عرضه‌کننده، شناسهٔ هر دو پرونده‌ای را که افت داشته‌اند بخواهید و پیامد خطا را بررسی کنید.
 
 [بررسی ردیف اول (CSV)](https://a-samadi.com/studies/ai-vendor-scorecard/two-checks.csv) · [مقایسهٔ آفلاین با امتیازهای خودتان (ZIP)](https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip)
+
+اگر از دست دادن یک پاسخ از اصلاح چهار خطا مهم‌تر باشد، اول کدام پرونده را باز می‌کنید؟ در یک مرکز راهنمای فرضی، یک پرسش دربارهٔ فنجان ترک‌خورده می‌تواند برای تصمیم‌گیری کافی باشد. [دو ترتیب بررسی را روی شش پرسش یکسان بیازمایید](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#review-order)
 
 ## محاسبات را تکرار کنید
 

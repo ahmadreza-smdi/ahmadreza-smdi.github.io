@@ -29,6 +29,75 @@ def require(ok, message):
         raise ValueError(message)
 
 
+def order_rows(root, meta):
+    """Check all six positions against the original keys before rendering."""
+    import io
+    import zipfile
+    work = root / ROUTE
+    data = work / 'review-order.csv'
+    archive = work / 'Samadi-Review-Order-1.0.zip'
+    for f in (data, archive):
+        require(hashlib.sha256(f.read_bytes()).hexdigest() == meta['hashes'][f.name],
+                'Reproduce the review order study')
+    with zipfile.ZipFile(archive) as z:
+        require(z.testzip() is None and z.read(data.name) == data.read_bytes()
+                and z.read('same-total.csv') == (work / 'same-total.csv').read_bytes(),
+                'Check the review order package and original judgments')
+        pairs = list(csv.DictReader(io.StringIO(z.read('paired-checks.csv').decode())))
+    keys = list(csv.DictReader((work / 'same-total.csv').read_text(encoding='utf-8').splitlines()))
+    orders = list(csv.DictReader(data.read_text(encoding='utf-8').splitlines()))
+    require(len(orders) == 60 and len(pairs) == 640 and len(keys) == 64,
+            'Expect ten weights on the same keys')
+    gains = ['q043_ar-1B', 'q106_ar-1B', 'q108_fa-1B', 'q131_fa-1B', 'q143_ar-1B']
+    loss = 'q095_fa-1B'
+
+    def stop(key, position, weight):
+        labels = list(gains)
+        labels.insert(position - 1, loss)
+        floor, ceiling = 4 - weight, 9
+        used = 0
+        for label in labels:
+            if floor > 0 or ceiling <= 0:
+                break
+            value = weight if label == loss else 1
+            if key[label] == '1':
+                floor += value
+            else:
+                ceiling -= value
+            used += 1
+        require(floor > 0 or ceiling <= 0, 'Unresolved decision')
+        require((floor > 0) == (int(key['gains']) > weight * int(key['losses'])),
+                'Early decision differs from full key')
+        return used
+
+    paired = []
+    for weight in range(1, 11):
+        decisions = [int(k['gains']) - weight * int(k['losses']) for k in keys]
+        changes = sum(s > 0 for s in decisions)
+        groups = [[stop(k, pos, weight) for k in keys] for pos in range(1, 7)]
+        for position, group in enumerate(groups, 1):
+            values = [weight, position, 120, 64, changes, 64 - changes, sum(group),
+                      max(group), sum(n <= 1 for n in group), sum(n <= 2 for n in group),
+                      group[0], min(map(sum, groups))] + [group.count(i) for i in range(7)]
+            row = orders[(weight - 1) * 6 + position - 1]
+            require(list(map(int, row.values())) == values, 'Recheck the order counts')
+        for i, key in enumerate(keys):
+            values = [weight, key['case'], key['gains'], key['losses'], decisions[i],
+                      'switch' if decisions[i] > 0 else 'keep', groups[0][i], groups[-1][i]]
+            require(list(pairs[(weight - 1) * 64 + i].values()) == list(map(str, values)),
+                    'Recheck the paired comparison')
+            if weight == 5:
+                paired.append(groups[-1][i] - groups[0][i])
+    main = orders[24:30]
+    require([int(r['checks_total']) for r in main] == [176, 208, 224, 232, 236, 240]
+            and all(r['max_checks'] == '6' for r in main)
+            and sum(x > 0 for x in paired) == 34 and paired.count(0) == 4
+            and sum(x < 0 for x in paired) == 26 and keys[3]['case'] == 'case-03'
+            and paired[3] == -1 and orders[18]['checks_total'] == orders[23]['checks_total'] == '126',
+            'Check visible claims before publishing')
+    return main
+
+
 def counts(root, meta):
     import itertools
     import io
@@ -116,8 +185,11 @@ def render(root, meta, lang, first, fractions):
     downloads = [dict({'@type': 'DataDownload'}, name=d[label],
                       contentUrl=HOST + ROUTE + file, encodingFormat=mime)
                  for label, file, mime in [('data', 'same-total.csv', 'text/csv'),
-                                            ('rebuild', 'Samadi-Search-Judgments-1.0.zip', 'application/zip')]]
-    dataset.update(name=d['title'], description=d['scope'], isBasedOn=[source, SOURCES + 'results/same-total.csv'],
+                                            ('rebuild', 'Samadi-Search-Judgments-1.0.zip', 'application/zip'),
+                                            ('csvOrder', 'review-order.csv', 'text/csv'),
+                                            ('zipOrder', 'Samadi-Review-Order-1.0.zip', 'application/zip')]]
+    dataset.update(name=d['title'], description=d['scope'], isBasedOn=[
+        source, SOURCES + 'results/same-total.csv', SOURCES + 'results/review-first.csv'],
                    distribution=downloads)
     pre = pre.replace(graphs[0], json.dumps(graph, indent=2, ensure_ascii=False)).replace(ORIGINAL, ROUTE)
     require(pre.count(old) == pre.count(description) == 3, 'Review the share previews')
@@ -135,7 +207,11 @@ def render(root, meta, lang, first, fractions):
     e = lambda key: escape(d[key], quote=False)
     link = lambda address, label: '<a href="' + escape(address) + '">' + escape(d[label]) + '</a>'
     anchors = ' '.join(link('#' + target, label) for target, label in
-                       [('question', 'try'), ('results', 'proof'), ('checker', 'cta'), ('cite', 'cite')])
+                       [('question', 'try'), ('results', 'proof'), ('review-order', 'jump'),
+                        ('checker', 'cta'), ('cite', 'cite')])
+    matrix = table(d['captionOrder'], d['headsOrder'].split('~'),
+                   [(number(r['q095_position']), number(r['checks_total']), number(r['by_two']))
+                    for r in order_rows(root, meta)])
     cases, ranks = first
     preview = table(d['caption'], d['states'].split('|'), [
         (d[label], number(cases[case][0]), number(cases[case][1]))
@@ -166,6 +242,16 @@ def render(root, meta, lang, first, fractions):
 <p>{e('read')}</p>
 <p>{e('limit')}</p>
 <h3>{e('decision')}</h3><p>{e('advice')}</p></section>
+<section class="block" id="review-order"><div><h2>{e('heading')}</h2>
+<p>{e('answerOrder')}</p>
+<p>{e('decisionOrder')}</p>
+<p>{e('exampleOrder')}</p></div>
+<figure>{matrix}<p>{e('exceptionOrder')}</p></figure></section>
+<div class="narrow">
+<p>{e('methodOrder')}</p>
+<p>{link(HOST+ROUTE+'review-order.csv','csvOrder')} · {link(SOURCES+'results/review-first.csv','basisOrder')}</p>
+<p>{link(HOST+ROUTE+'Samadi-Review-Order-1.0.zip','zipOrder')}</p>
+<p>{e('useOrder')}</p></div>
 <section class="narrow" id="checker"><h2>{e('get')}</h2>
 <p>{e('step')}</p>
 <div class="actions">{link(FILES+'Samadi-Search-Judgments.html','reader')} {link(HOST+ROUTE+'Samadi-Search-Judgments-1.0.zip','rebuild')}</div>

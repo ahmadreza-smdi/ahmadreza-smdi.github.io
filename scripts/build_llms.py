@@ -107,6 +107,8 @@ SOURCE_NOTES = {
     ),
     'studies/ai-multilingual-search-evaluation/': (
         'Ahmadreza Samadi compared 144 fictional questions at three results per question. With the answer key and simulated ratings for the old results, 18 pairs still need a label. Only six can affect the count. Trying yes and no for each gives 64 combinations.',
+        'For this five-point rule, check the answer you might lose first. In Ahmadreza Samadi’s fictional search test, checking q095 first took 176 checks across 64 possible answer keys. Checking it last took 240. Each new answer earned one point and losing an old one cost five.',
+        'The first position took fewer checks in 34 cases, the same in four and more in 26. The five other questions stayed in ID order. Both orders could still take six checks. These are counts of scenarios. No time savings or probabilities were measured.',
         'All 64 combinations improve the total. In 32, a previous success disappears. Counting possible choices cannot tell us how likely a reviewer is to make them.',
         'This example uses one model and fictional questions. It cannot establish that one language performs better than another.',
     ),
@@ -212,7 +214,8 @@ STUDY_FILES = {
     'studies/ai-cost-per-resolution/': ('tickets.csv', 'Samadi-Ticket-Cost-1.0.zip', 'samadi-ai-cost-per-resolution-en.ris'),
     'studies/ai-time-savings/': ('schedules.csv', 'Samadi-AI-Invoices-1.0.zip', 'samadi-ai-time-savings-en.ris'),
     'studies/ai-repeat-purchase/': ('summary.csv', 'Samadi-Repeat-Purchase-1.0.zip', 'samadi-ai-repeat-purchase-en.ris'),
-    'studies/ai-multilingual-search-evaluation/': ('same-total.csv', 'Samadi-Search-Judgments-1.0.zip', 'samadi-ai-multilingual-search-evaluation-en.ris', '/assets/resources/Samadi-Score-Changes-1.0.zip'),
+    'studies/ai-multilingual-search-evaluation/': ('same-total.csv', 'Samadi-Search-Judgments-1.0.zip', 'samadi-ai-multilingual-search-evaluation-en.ris', '/assets/resources/Samadi-Score-Changes-1.0.zip',
+        'review-order.csv', 'Samadi-Review-Order-1.0.zip'),
     'studies/ai-vendor-scorecard/': ('two-checks.csv', 'review-method.zip', 'samadi-ai-vendor-scorecard-en.ris', '/assets/resources/Samadi-Score-Changes-1.0.zip'),
     'writing/property-data-enrichment.html': ('/assets/resources/samadi-photo-returns-v1.csv', '/assets/resources/Samadi-Photo-Returns-1.0.zip'),
     'studies/ai-document-conflicts/': ('breakdown.csv', 'rebuild.zip'),

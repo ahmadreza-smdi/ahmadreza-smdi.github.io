@@ -34,8 +34,8 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
   Ahmadreza Samadi compared two ranking rules and two logistic regression models on UCI Online Retail. At 50 places per period the model with spend found 184 hits in 200 places. The model without spend found 185. This historical test measures who bought again at one UK retailer. It cannot tell you who bought because of a message. Nobody was contacted and no revenue gain was measured. Ahmadreza Samadi used data from one historical retailer with many wholesale customers. Repeat purchases are observed outcomes. The effect of contacting customers is unknown.
   [Counts by list size (CSV)](https://a-samadi.com/studies/ai-repeat-purchase/summary.csv) · [Code, results and tests (ZIP)](https://a-samadi.com/studies/ai-repeat-purchase/Samadi-Repeat-Purchase-1.0.zip) · [RIS](https://a-samadi.com/studies/ai-repeat-purchase/samadi-ai-repeat-purchase-en.ris)
 - [Multilingual search evaluation](https://a-samadi.com/studies/ai-multilingual-search-evaluation/): Ahmadreza Samadi tests 144 fictional support questions in English, Persian and Arabic. Find the answer a better search score hid and try the offline checker.
-  Ahmadreza Samadi compared 144 fictional questions at three results per question. With the answer key and simulated ratings for the old results, 18 pairs still need a label. Only six can affect the count. Trying yes and no for each gives 64 combinations. All 64 combinations improve the total. In 32, a previous success disappears. Counting possible choices cannot tell us how likely a reviewer is to make them. This example uses one model and fictional questions. It cannot establish that one language performs better than another.
-  [All 64 combinations · CSV](https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv) · [Data, code and tests · ZIP](https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Search-Judgments-1.0.zip) · [RIS](https://a-samadi.com/studies/ai-multilingual-search-evaluation/samadi-ai-multilingual-search-evaluation-en.ris) · [Try your own scores offline (ZIP)](https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip)
+  Ahmadreza Samadi compared 144 fictional questions at three results per question. With the answer key and simulated ratings for the old results, 18 pairs still need a label. Only six can affect the count. Trying yes and no for each gives 64 combinations. For this five-point rule, check the answer you might lose first. In Ahmadreza Samadi’s fictional search test, checking q095 first took 176 checks across 64 possible answer keys. Checking it last took 240. Each new answer earned one point and losing an old one cost five. The first position took fewer checks in 34 cases, the same in four and more in 26. The five other questions stayed in ID order. Both orders could still take six checks. These are counts of scenarios. No time savings or probabilities were measured. All 64 combinations improve the total. In 32, a previous success disappears. Counting possible choices cannot tell us how likely a reviewer is to make them. This example uses one model and fictional questions. It cannot establish that one language performs better than another.
+  [All 64 combinations · CSV](https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv) · [Data, code and tests · ZIP](https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Search-Judgments-1.0.zip) · [RIS](https://a-samadi.com/studies/ai-multilingual-search-evaluation/samadi-ai-multilingual-search-evaluation-en.ris) · [Try your own scores offline (ZIP)](https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip) · [Compare ten penalty weights (CSV)](https://a-samadi.com/studies/ai-multilingual-search-evaluation/review-order.csv) · [Try the review offline with data and code (ZIP)](https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Review-Order-1.0.zip)
 - [AI vendor scorecard for tied results](https://a-samadi.com/studies/ai-vendor-scorecard/): Ahmadreza Samadi compares two fictional AI trials tied at 9 out of 12. Try the offline scorecard and see which shared error a two-file review can miss.
   In Ahmadreza Samadi’s fictional comparison, 7 of the 28 ways to choose two of eight agreements include the one shared mistake. Every file has seven possible partners. These are counts of possible pairs. If you draw uniformly within a row, the fraction gives the chance of including the wrong file. A reviewer can still miss the error after opening it. No supplier took this test. These constructed examples cannot tell you how often two real systems share an error or which one to buy.
   [All 672 selections · CSV](https://a-samadi.com/studies/ai-vendor-scorecard/two-checks.csv) · [Inputs, code and tests · ZIP](https://a-samadi.com/studies/ai-vendor-scorecard/review-method.zip) · [RIS](https://a-samadi.com/studies/ai-vendor-scorecard/samadi-ai-vendor-scorecard-en.ris) · [Try your own scores offline (ZIP)](https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip)
@@ -3472,6 +3472,8 @@ In the first example, four cases change status. With equal scores, two must be l
 
 Check the first row (CSV) · Try your own scores offline (ZIP)
 
+If one lost answer matters more than four fixes, which file do you open first? In a fictional help centre, one question about a cracked cup can settle the choice. Try two review orders on the same six questions
+
 ## Reproduce the comparison
 
 Each system makes three errors. Four disagreements account for four of the six errors because each binary decision has one correct answer. The other two errors fall on a single file where both systems are wrong.
@@ -3500,7 +3502,7 @@ Multilingual search evaluation · Fictional help centre
 
 When I changed one example in a help centre, the first three results answered 126 questions instead of 123. Four questions gained a useful article. One lost it.
 
-Find the loss See all 64 cases Try the checker Cite this result
+Find the loss See all 64 cases Choose a review order Try the checker Cite this result
 
 Ahmadreza Samadi · AI-assisted analysis and writing
 
@@ -3556,6 +3558,35 @@ All 64 combinations improve the total. In 32, a previous success disappears. Cou
 ### Which result needs a human decision first?
 
 Ask whether the cash article is useful for the cracked cup. It is the only open decision that can reveal a loss. If your rule requires an improvement without losing a single answer, this one check settles it here. Check the other five to report exact totals.
+
+## Which search result should you check first?
+
+For this five-point rule, check the answer you might lose first. In Ahmadreza Samadi’s fictional search test, checking q095 first took 176 checks across 64 possible answer keys. Checking it last took 240. Each new answer earned one point and losing an old one cost five.
+
+Would you change the search if it fixed four questions but broke one? Under this rule the change scores minus one. Switch only for a positive total. Stop when no remaining judgment could change your decision.
+
+Four gains are certain. If the new article helps the customer with the cracked cup, nothing can be lost. One check settles it. Otherwise two more gains are enough to switch. Four rejections among the five remaining alternatives are enough to keep the old search.
+
+One fixed order per row, tested on all 64 keys
+
+| Place of q095 | Total checks | Decided within two checks |
+| --- | --- | --- |
+| 1 | 176 | 32 |
+| 2 | 208 | 32 |
+| 3 | 224 | 16 |
+| 4 | 232 | 16 |
+| 5 | 236 | 16 |
+| 6 | 240 | 16 |
+
+The first position took fewer checks in 34 cases, the same in four and more in 26. The five other questions stayed in ID order. Both orders could still take six checks. These are counts of scenarios. No time savings or probabilities were measured.
+
+I tried all 720 orders of six checks. Each position represents 120 orders with the same total. I chose the example weights after seeing the search results. Change the penalty to four points and both orders take 126 checks. Keep mandatory reviews separate.
+
+Compare ten penalty weights (CSV) · Six judgment pairs
+
+Try the review offline with data and code (ZIP)
+
+Unzip and open Review.html. Try case-03 with five points. Moving q095 to the end saves one check in that case.
 
 ## Compare your own search results
 
