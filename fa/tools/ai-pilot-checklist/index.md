@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/tools/ai-pilot-checklist/"
 language: "fa"
 title: "چک‌لیست ارزیابی آزمایشی هوش مصنوعی | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/tools/ai-pilot-checklist/#tool", "dateModified": "2026-12-29T12:51:45+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/tools/ai-pilot-checklist/#tool", "dateModified": "2026-12-29T13:59:59+03:30"}]
 ---
 
 # چک‌لیست ارزیابی آزمایشی هوش مصنوعی
@@ -53,6 +53,8 @@ dates: [{"entity": "https://a-samadi.com/fa/tools/ai-pilot-checklist/#tool", "da
 برای هر پرونده حداقل امتیاز تعیین کنید. تعداد قبولی‌ها را پیش از گرد کردن از روی امتیازهای اصلی بشمارید.
 
 در داکیوبنچ، تنظیم بالای داکیوپایپ با حد نصاب ۹۵ درصد، در ۶۲ پرونده از ۷۲ پرونده قبول شد. با گرد کردن اولیه تعداد قبولی‌ها به ۶۳ می‌رسید. [بررسی پروندهٔ نزدیک به حد نصاب](https://a-samadi.com/fa/studies/ai-document-accuracy/#decision)
+
+از فروشنده بپرسید کدام موارد را از آزمون کنار گذاشته است. سه مدل به پرسش‌هایی دربارهٔ اسناد فرضی و متناقض انگلیسی در مجموع ۱۰۸ پاسخ دادند. یکی از مدل‌ها در ۱۳ پاسخ بدون اشاره به تناقض یکی از دو روایت را پذیرفت. اگر فقط موارد دارای دو سند را می‌آزمودیم، ۹ مورد از این پاسخ‌ها را نمی‌دیدیم. [مبلغ محاسبه‌شدهٔ ۲۷۰ دلار را با فاکتور ۳۰۰ دلاری مقایسه کنید](https://a-samadi.com/fa/tools/ai-document-sample/#chairs)
 
 ## کدام پاسخ‌ها از دست رفتند؟
 

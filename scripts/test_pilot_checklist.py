@@ -42,6 +42,29 @@ class PilotChecklistTest(unittest.TestCase):
                 self.assertEqual(len(samples(web)), 7)
                 self.assertEqual(samples(web), samples(desk))
 
+    def test_document_example(self):
+        config = json.loads((pilot.ROOT / 'locales/pilot-checklist.json').read_text(encoding='utf-8'))
+        sample = 'tools/ai-document-sample/'
+        files = pilot.outputs(pilot.ROOT)
+        for lang, prefix in pilot.LANG.items():
+            raw = files[prefix + pilot.ROUTE + 'index.html'].decode()
+            href = SITE + prefix + sample + '#chairs'
+            self.assertEqual(raw.count(href), 1)
+            section = raw.split('<section class="question" id="files"', 1)[1].split('</section>', 1)[0]
+            self.assertIn(href, section)
+            question = config['languages'][lang]['sample'].format(total=108, silent=13, missed=9)
+            self.assertIn(question.translate(str.maketrans('0123456789', config['digits'][lang])), section)
+            article = Document((pilot.ROOT / prefix / sample / 'index.html').read_text(encoding='utf-8'))
+            self.assertEqual([x.get('href') for x in article.links('canonical')], [href.split('#')[0]])
+            self.assertEqual([x.get('lang') for x in article.tags('html')], [lang])
+            self.assertEqual(sum(s.get('id') == 'chairs' for s in article.tags('section')), 1)
+        with TemporaryDirectory() as folder:
+            table = Path(folder) / sample / 'comparison.csv'
+            table.parent.mkdir(parents=True)
+            table.write_bytes((pilot.ROOT / sample / 'comparison.csv').read_bytes() + b'changed')
+            with self.assertRaisesRegex(ValueError, 'Recheck the document sample'):
+                pilot.document_example(Path(folder), config, 'en')
+
     def test_two_missing_grades(self):
         raw, breakdown, resolved = cases.outcome_table(pilot.ROOT)
         entries = list(csv.DictReader(io.StringIO(raw)))

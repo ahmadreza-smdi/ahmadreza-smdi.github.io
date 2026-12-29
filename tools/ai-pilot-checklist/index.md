@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/tools/ai-pilot-checklist/"
 language: "en"
 title: "AI pilot checklist for buyers | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/tools/ai-pilot-checklist/#tool", "dateModified": "2026-12-29T12:51:45+03:30"}]
+dates: [{"entity": "https://a-samadi.com/tools/ai-pilot-checklist/#tool", "dateModified": "2026-12-29T13:59:59+03:30"}]
 ---
 
 # AI pilot checklist for buyers
@@ -53,6 +53,8 @@ Which missing grade should you request first? In a fictional bakery trial, two s
 Set a minimum score for each file. Count passes from the original scores before rounding.
 
 In DocuBench, DocuPipe high met the 95% threshold on 62 of 72 files. Rounding first would show 63 passes. [Check the file near the cutoff](https://a-samadi.com/studies/ai-document-accuracy/#decision)
+
+Ask which cases the supplier left out. Three models gave 108 replies about conflicting fictional records in English. One model picked a side without flagging the conflict in 13 replies. Testing only two-document cases would have missed 9 of those replies. [Compare the $270 calculation with the $300 invoice](https://a-samadi.com/tools/ai-document-sample/#chairs)
 
 ## Which answers disappeared?
 

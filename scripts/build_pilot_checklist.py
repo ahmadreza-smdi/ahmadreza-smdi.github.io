@@ -172,7 +172,30 @@ def offline(page, css, js):
     return pre + head + body + footer + f'<script>{js}</script></body></html>\n'
 
 
-def online(page, lang, config):
+def document_example(root, config, lang):
+    """Check the sample before showing which replies a two-file pilot would omit."""
+    route = 'tools/ai-document-sample/'
+    raw = (root / route / 'comparison.csv').read_bytes()
+    require(sha256(raw).hexdigest() == config['sample_sha256'], 'Recheck the document sample')
+    rows = list(csv.DictReader(io.StringIO(raw.decode('utf-8-sig'))))
+
+    def result(size, model='all'):
+        row, = [r for r in rows if r['request'] == 'ordinary' and r['kind'] == 'conflict'
+                and r['model'] == model and r['documents'] == size]
+        return int(row['replies']), int(row['SILENT'])
+
+    short, missed = result('two'), result('three_or_four')
+    total, silent = result('all')
+    require(short == (54, 4) and missed == (54, 9) and (total, silent) == (108, 13)
+            and result('all', 'gpt-6-luna') == (36, silent), 'Recheck the example and model attribution')
+    d = config['languages'][lang]
+    text = d['sample'].format(total=total, silent=silent, missed=missed[1])
+    text = text.translate(str.maketrans('0123456789', config['digits'][lang]))
+    url = SITE + LANG[lang] + route + '#chairs'
+    return f'<p>{escape(text)} <a href="{url}">{escape(d["chairs"])}</a></p>\n'
+
+
+def online(page, lang, config, example):
     d = config['languages'][lang]
     path = SITE + ROUTE + PACKAGE
     download = f'<a href="{path}" download>{escape(d["download"])}</a>'
@@ -188,6 +211,9 @@ def online(page, lang, config):
     more = (f'<p>{escape(d["bridge"])} <a href="{result}">{escape(d["link"])}</a> · '
             f'<a href="{pilot.CHECKER}">{escape(d["checker"])}</a></p>\n')
     items = items.replace('</section>', more + '</section>', 1)
+    file_start = items.index('<section class="question" id="files"')
+    file_end = items.index('</section>', file_start)
+    items = items[:file_end] + example + items[file_end:]
     menu = ''.join(f'<li><a href="#{key}">{escape(d["items"][n][0])}</a></li>'
                    for n, (key, _, _, _) in enumerate(CHECKS))
     require('screen.js' not in start and '<select' not in items, 'Review static checklist')
@@ -215,7 +241,7 @@ def outputs(root):
             item.create_system = 3
             item.external_attr = 0o100644 << 16
             archive.writestr(item, offline(raw, css, js).encode('utf-8'))
-            result[prefix + ROUTE + 'index.html'] = online(raw, lang, config).encode('utf-8')
+            result[prefix + ROUTE + 'index.html'] = online(raw, lang, config, document_example(root, config, lang)).encode('utf-8')
     result[ROUTE + PACKAGE] = memory.getvalue()
     return result
 

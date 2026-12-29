@@ -8887,7 +8887,7 @@
     "prose_sha256": "19c2e0a05fdba85c86a98aac703a0d173f1407d9216ac0ebe44525a98ed5a95f"
   },
   "tools/ai-pilot-checklist/index.html": {
-    "prose_sha256": "358e6ba062495a9b642d598b65e08e2b1fdce5f956544d1a7e8d130890e19f8a",
+    "prose_sha256": "16721a64ee6bd7cea0d6e43fd4052b05b968cca4fdd086ef2fcca34f0deb8e43",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip",
@@ -8897,6 +8897,7 @@
       "https://a-samadi.com/studies/ai-vendor-scorecard/#missing-results",
       "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/pilot-evidence-v1.0.0/Samadi-Pilot-Evidence.html",
       "https://a-samadi.com/studies/ai-document-accuracy/#decision",
+      "https://a-samadi.com/tools/ai-document-sample/#chairs",
       "https://a-samadi.com/studies/ai-multilingual-search-evaluation/#question",
       "https://a-samadi.com/studies/ai-cost-per-resolution/#decision",
       "https://a-samadi.com/studies/ai-retry-cost/#results",
@@ -8948,6 +8949,12 @@
         ]
       },
       {
+        "sha256": "b901293f989b1b1ea80e6014a765aed57d26047c73b0eabf12ce5b9aedc0217e",
+        "sources": [
+          "https://a-samadi.com/tools/ai-document-sample/#chairs"
+        ]
+      },
+      {
         "sha256": "0469f85a03a898f875c3e5ece3d5a01ecf5d872725dcc452338adb5aae0a5486",
         "sources": [
           "https://a-samadi.com/studies/ai-multilingual-search-evaluation/#question"
@@ -8980,7 +8987,7 @@
     ]
   },
   "fa/tools/ai-pilot-checklist/index.html": {
-    "prose_sha256": "e3b9772589e3d531f1a63a897b0ecf8a1a6b4f12c8adb5bb3bfec7ddf6089b3e",
+    "prose_sha256": "e3ae2c353444a1284139e3afb95b236f076bf511baf946226a07caf3b18711a6",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip",
@@ -8990,6 +8997,7 @@
       "https://a-samadi.com/fa/studies/ai-vendor-scorecard/#missing-results",
       "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/pilot-evidence-v1.0.0/Samadi-Pilot-Evidence.html",
       "https://a-samadi.com/fa/studies/ai-document-accuracy/#decision",
+      "https://a-samadi.com/fa/tools/ai-document-sample/#chairs",
       "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#question",
       "https://a-samadi.com/fa/studies/ai-cost-per-resolution/#decision",
       "https://a-samadi.com/fa/studies/ai-retry-cost/#results",
@@ -9041,6 +9049,12 @@
         ]
       },
       {
+        "sha256": "e50b12d24f9a01cf61bc6537ce8d6a8acaf853de0e1bf3a8be4fc8fb68edae7f",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-document-sample/#chairs"
+        ]
+      },
+      {
         "sha256": "72477e51c1d4dc73f26455b7f620593cae3c1a1b3d60c89ed9202a9eeb065d2a",
         "sources": [
           "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#question"
@@ -9073,7 +9087,7 @@
     ]
   },
   "ar/tools/ai-pilot-checklist/index.html": {
-    "prose_sha256": "612dc15217d0e28b3b7e82ec45397f0debaacb694ce3ebdcc44b9d5c1c0f3867",
+    "prose_sha256": "371ac6d6ea893f278e087b463b1d0c53c6c76d8817aa54f6ad17f4c9e39ac1c0",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip",
@@ -9083,6 +9097,7 @@
       "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#missing-results",
       "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/pilot-evidence-v1.0.0/Samadi-Pilot-Evidence.html",
       "https://a-samadi.com/ar/studies/ai-document-accuracy/#decision",
+      "https://a-samadi.com/ar/tools/ai-document-sample/#chairs",
       "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#question",
       "https://a-samadi.com/ar/studies/ai-cost-per-resolution/#decision",
       "https://a-samadi.com/ar/studies/ai-retry-cost/#results",
@@ -9131,6 +9146,12 @@
         "sha256": "8a26af6e2bda4c4434b77f2e5c5ee95481c68e089c1e065a4ad84ab44298f771",
         "sources": [
           "https://a-samadi.com/ar/studies/ai-document-accuracy/#decision"
+        ]
+      },
+      {
+        "sha256": "a1f5b0e008468ef9963a7d1ad8ae1f308f625770ccf8d2fe5f6cd9e7d9095506",
+        "sources": [
+          "https://a-samadi.com/ar/tools/ai-document-sample/#chairs"
         ]
       },
       {

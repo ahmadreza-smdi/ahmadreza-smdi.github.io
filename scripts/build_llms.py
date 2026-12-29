@@ -109,6 +109,7 @@ SOURCE_NOTES = {
         'Examples use fictional scenarios, DocuBench document scores and historical UCI Online Retail records. They come from separate tests.',
         'This checklist organizes questions. It cannot certify a supplier or predict savings.',
         'Which missing grade should you request first? In a fictional bakery trial, two suppliers finish on five passes each. Only one failed the mandatory pickup test.',
+        'Ask which cases the supplier left out. Three models gave 108 replies about conflicting fictional records in English. One model picked a side without flagging the conflict in 13 replies. Testing only two-document cases would have missed 9 of those replies.',
     ),
     'studies/ai-document-accuracy/': (
         'I counted scores for the same 72 documents under ten configurations in DocuBench v0.2.0. DocuPipe high averaged 97.02%. At a 95% cutoff, 62 of 72 passed. The example requires 69.',
