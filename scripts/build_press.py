@@ -271,7 +271,7 @@ def build(data, lang):
     if lang == 'en':
         sources = copy['role_sources']
         parts[-1] = (f'<p class="lead">{escape(copy["lead"])} '
-                     f'<a href="#founder-roles">{escape(sources["jump"])}</a>.</p>')
+                     f'<a href="{BASE}/press.html#founder-roles">{escape(sources["jump"])}</a>.</p>')
         labels = data['brand']['labels'][lang]
         parts.append(
             f'<p id="business-ai-tests">{escape(labels["test_intro"])}<br>'

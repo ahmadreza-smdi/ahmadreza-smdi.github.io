@@ -190,6 +190,15 @@ def render(data, page, language):
               f'<p class="eyebrow">{escape(labels["name"])}</p>',
               f'<h1>{escape(copy["heading"])}</h1>', f'<p class="lead">{mixed(copy["lead"], language)}</p>',
               f'<p class="byline">{escape(labels["updated"])} <time datetime="{modified}">{display_date(instant, language)}</time></p>']
+    if page["id"] == "now" and "comparison" in copy:
+        check = copy["comparison"]
+        parts += [
+            '<div id="search-comparison">',
+            f'<p>{escape(check["example"])} {escape(check["result"])} '
+            f'<a href="{escape(check["source"], quote=True)}">{escape(check["label"])}</a>'
+            f' · <a href="{BASE}{prefix(language)}tools/ai-pilot-checklist/">{escape(check["plan"])}</a></p>',
+            '</div>',
+        ]
     if copy.get("identity_line"):
         # These two localized pages reuse the reviewed homepage text verbatim.
         at = parts.index(f'<p class="lead">{mixed(copy["lead"], language)}</p>')

@@ -534,9 +534,9 @@
     "reason": "Added a bedroom-count check for reviewers when several AI answers agree."
   },
   "now.html": {
-    "dateModified": "2026-12-29T10:42:51+03:30",
-    "sourceCommit": "6c1f5e1277857a39b13286cae6d7d6192a73c0e7",
-    "reason": "Linked to the business AI data finder and its source tables."
+    "dateModified": "2026-12-29T16:02:06+03:30",
+    "sourceCommit": "230520cb9febfd24b74a1e3ac8bd6726767c6acc",
+    "reason": "Showed a supplier comparison and linked its question-level evidence and pilot checklist."
   },
   "studies/ai-document-accuracy/index.html": {
     "dateModified": "2026-12-29T12:51:45+03:30",
@@ -627,5 +627,10 @@
     "dateModified": "2026-12-29T15:25:15+03:30",
     "sourceCommit": "8e3212bc2cd8c65a58ff291b7f4c470c55e5e3be",
     "reason": "Linked the comparison of three and five search results and complete document sets."
+  },
+  "ar/now.html": {
+    "dateModified": "2026-12-29T16:02:06+03:30",
+    "sourceCommit": "230520cb9febfd24b74a1e3ac8bd6726767c6acc",
+    "reason": "Showed a supplier comparison and linked its question-level evidence and pilot checklist."
   }
 }

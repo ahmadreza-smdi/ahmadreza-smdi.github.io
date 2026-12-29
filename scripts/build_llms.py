@@ -664,6 +664,9 @@ def catalogue(pages, curated):
         original = path[3:] if path.startswith(('fa/','ar/')) else path
         original_doc = Document(pages[public_url(original)]) if public_url(original) in pages else doc
         label = original_doc.tags('h1')[0].text() or original_doc.tags('title')[0].text()
+        # The Persian Now page still has its own general heading.
+        if path == 'fa/now.html' and doc.tags('h1')[0].text() == 'این روزها':
+            label = 'What I’m working on'
         if path.startswith(('fa/', 'ar/')):
             label += ' ('+('Persian' if path.startswith('fa/') else 'Arabic')+')'
         canonical = public_url(path)
