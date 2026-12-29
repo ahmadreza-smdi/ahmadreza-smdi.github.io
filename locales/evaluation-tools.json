@@ -127,7 +127,18 @@
       "pilot": "Choose an evaluation tool for the evidence you have",
       "finder": "Find a calculator or test for your next decision",
       "name": "Ahmadreza Samadi",
-      "credit": "Prepared with AI assistance. No independent review."
+      "credit": "Prepared with AI assistance. No independent review.",
+      "jump": "Compare the cost to finish all 100 requests",
+      "finish": "Which AI agent costs less after people finish the remaining tasks?",
+      "scenario": "In this fictional pilot, A costs $22.80 for 76 accepted requests. B costs $18 for 75. If every unfinished job costs the same to complete, A needs to save more than $4.80 on that extra job to win.",
+      "nested": "Suppose each remaining job costs $5 to $6. If both agents passed the same 75 requests and A passed one more, A saves $0.20 to $1.20 across the batch.",
+      "mixed": "With only 74 shared successes, A alone passed two jobs and B alone passed one. Set aside the 23 jobs both missed. If the two remaining jobs for B cost $5 each and the one A must finish costs $6, B saves $0.80. Reverse the prices and A saves $2.20.",
+      "missing": "Without matched IDs, the same totals allow anything from a $25.20 saving with A to a $23.80 saving with B. These are limits for the whole batch. They assume the same job has the same completion cost for both teams and no fixed fees.",
+      "action": "Ask for the IDs accepted by just one agent. Price those jobs first. The cost of the jobs both agents missed cancels out.",
+      "download": "Download Ahmadreza Samadi’s AI completion cost calculator (ZIP)",
+      "unpack": "Extract the files and open English.html. Compare 75 and 74 shared results, or leave the shared count blank. The 25 possible overlaps are in overlap.csv. Differences are in cents.",
+      "route": "Which tasks justify another attempt?",
+      "caseLink": "When can a $7.50 result cost more than an $8 manual job?"
     },
     "fa": {
       "title": "ابزارهای ارزیابی هوش مصنوعی در کسب‌وکار",
@@ -204,7 +215,18 @@
       "pilot": "بر اساس مدارکی که دارید ابزار ارزیابی را انتخاب کنید",
       "finder": "ماشین‌حساب یا آزمون مناسب را پیدا کنید",
       "name": "احمدرضا صمدی",
-      "credit": "تهیه‌شده با کمک هوش مصنوعی، بدون بازبینی مستقل"
+      "credit": "تهیه‌شده با کمک هوش مصنوعی، بدون بازبینی مستقل",
+      "jump": "مقایسهٔ هزینهٔ تکمیل هر ۱۰۰ درخواست",
+      "finish": "با احتساب کار باقی‌مانده، کدام عامل هوش مصنوعی ارزان‌تر است؟",
+      "scenario": "در این آزمایش فرضی، هزینهٔ گزینهٔ الف برای ۷۶ نتیجهٔ پذیرفته‌شده ۲۲٫۸۰ دلار و هزینهٔ ب برای ۷۵ نتیجه ۱۸ دلار است. اگر هزینهٔ تکمیل هر کار یکسان باشد، الف زمانی ارزان‌تر می‌شود که با انجام یک کار بیشتر، بیش از ۴٫۸۰ دلار صرفه‌جویی کند.",
+      "nested": "فرض کنید تکمیل هر کار بین ۵ تا ۶ دلار هزینه داشته باشد. اگر هر دو روش همان ۷۵ درخواست را با موفقیت انجام دهند و الف یک مورد دیگر را هم تمام کند، هزینهٔ کل الف بین ۰٫۲۰ تا ۱٫۲۰ دلار کمتر می‌شود.",
+      "mixed": "با ۷۴ موفقیت مشترک، دو کار را فقط الف و یک کار را فقط ب انجام داده است. ۲۳ کار ناتمام مشترک را کنار بگذارید. اگر تکمیل دو کار باقی‌مانده برای ب هر کدام ۵ دلار و تکمیل یک کار باقی‌مانده برای الف ۶ دلار هزینه داشته باشد، ب در کل ۰٫۸۰ دلار ارزان‌تر است. اگر قیمت‌ها جابه‌جا شوند، الف ۲٫۲۰ دلار ارزان‌تر می‌شود.",
+      "missing": "بدون تطبیق شناسه‌ها، همین تعداد موفقیت می‌تواند به ۲۵٫۲۰ دلار صرفه‌جویی با الف یا ۲۳٫۸۰ دلار صرفه‌جویی با ب برسد. این دو عدد حدهای اختلاف هزینهٔ کل هستند. فرض کرده‌ام هزینهٔ تکمیل هر درخواست برای هر دو تیم یکسان است و مبلغ ثابتی به هزینه‌ها اضافه نمی‌شود.",
+      "action": "شناسهٔ کارهایی را بگیرید که فقط یکی از دو روش انجام داده است. هزینهٔ تکمیل آن‌ها را زودتر مشخص کنید. هزینهٔ کارهایی که هر دو روش ناتمام گذاشته‌اند از اختلاف حذف می‌شود.",
+      "download": "دانلود ماشین‌حساب احمدرضا صمدی برای هزینهٔ تکمیل کار با هوش مصنوعی (ZIP)",
+      "unpack": "فایل‌ها را از حالت فشرده خارج کنید و فارسی.html را باز کنید. ۷۵ و ۷۴ نتیجهٔ مشترک را مقایسه کنید یا تعداد مشترک را خالی بگذارید. فایل overlap.csv هر ۲۵ حالت ممکن را نشان می‌دهد. اختلاف مبلغ‌ها به سنت است.",
+      "route": "کدام درخواست‌ها ارزش تلاش دوباره دارند؟",
+      "caseLink": "چطور ممکن است نتیجهٔ ۷٫۵۰ دلاری از کار دستی ۸ دلاری گران‌تر شود؟"
     },
     "ar": {
       "title": "أدوات تقييم الذكاء الاصطناعي للأعمال",
@@ -281,8 +303,30 @@
       "pilot": "اختر أداة التقييم حسب الأدلة المتاحة لديك",
       "finder": "ابحث عن حاسبة أو اختبار يناسب قرارك",
       "name": "أحمدرضا صمدي",
-      "credit": "أُعدّ بمساعدة الذكاء الاصطناعي من دون مراجعة مستقلة."
+      "credit": "أُعدّ بمساعدة الذكاء الاصطناعي من دون مراجعة مستقلة.",
+      "jump": "قارن تكلفة إتمام الطلبات المئة كلها",
+      "finish": "أي وكيل ذكاء اصطناعي أوفر بعد إتمام العمل المتبقي يدويًا؟",
+      "scenario": "في هذه التجربة الافتراضية، تكلف النتائج المقبولة الـ٧٦ في أ مبلغ ٢٢٫٨٠ دولارًا، مقابل ١٨ دولارًا لخمسة وسبعين طلبًا مقبولًا في ب. إذا كانت تكلفة الإتمام متساوية لكل المهام، فلا يكون أ أوفر إلا إذا وفّر أكثر من ٤٫٨٠ دولارات بإنجاز المهمة الإضافية.",
+      "nested": "لنفترض أن إتمام المهمة يكلف بين ٥ و٦ دولارات. إذا أنجز الوكيلان الطلبات الـ٧٥ نفسها وأنجز أ طلبًا إضافيًا، يوفر أ ما بين ٠٫٢٠ و١٫٢٠ دولار للدفعة كلها.",
+      "mixed": "إذا اشترك الوكيلان في ٧٤ نجاحًا، أنجز أ وحده مهمتين وأنجز ب وحده مهمة واحدة. نستبعد المهام الـ٢٣ التي أخفق فيها الاثنان. إذا كلفت كل مهمة من المهمتين المتبقيتين على ب ٥ دولارات وكلفت المهمة المتبقية على أ ٦ دولارات، يوفر ب ٠٫٨٠ دولار. اعكس السعرين فيوفّر أ ٢٫٢٠ دولار.",
+      "missing": "من دون مطابقة المعرّفات، تسمح الأعداد نفسها بوفر يصل إلى ٢٥٫٢٠ دولارًا مع أ أو ٢٣٫٨٠ دولارًا مع ب. هذان حدّا فرق تكلفة الدفعة كلها. نفترض أن إتمام الطلب نفسه يكلف الفريقين المبلغ ذاته من دون رسوم ثابتة.",
+      "action": "اطلب معرّفات المهام التي أنجزها وكيل واحد فقط. حدّد تكلفة إتمامها أولًا. لا تؤثر تكلفة المهام التي أخفق فيها الوكيلان في الفرق.",
+      "download": "تنزيل حاسبة أحمدرضا صمدي لتكلفة إتمام العمل بالذكاء الاصطناعي (ZIP)",
+      "unpack": "فك ضغط الملفات وافتح العربية.html. قارن بين ٧٥ و٧٤ نتيجة مشتركة أو اترك عدد النتائج المشتركة فارغًا. يعرض ملف overlap.csv الحالات الـ٢٥ الممكنة والفروق بالسنت.",
+      "route": "أي طلبات تستحق إعادة المحاولة؟",
+      "caseLink": "كيف تصبح نتيجة بتكلفة ٧٫٥٠ دولارات أغلى من إنجاز يدوي بثمانية دولارات؟"
     }
   },
-  "modified": "2026-12-29T23:32:21+03:30"
+  "modified": "2026-12-30T02:32:43+03:30",
+  "finish": {
+    "floorCents": 500,
+    "ceilingCents": 600,
+    "archive": "Samadi-Completion-Range-1.0.zip",
+    "sha256": "f6483f6d4c84d0e5d7fe110a67f3376c959f58de11a8f960c8d7dc5f0cd80aa9",
+    "guides": {
+      "en": "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ea647825762ff72ab5d286582028193e78c92d0e/docs/unit-cost/README.md",
+      "fa": "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ea647825762ff72ab5d286582028193e78c92d0e/docs/unit-cost/README.fa.md",
+      "ar": "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ea647825762ff72ab5d286582028193e78c92d0e/docs/unit-cost/README.ar.md"
+    }
+  }
 }

@@ -29,7 +29,7 @@
     }
   },
   "ar/writing/ai-human-review-real-estate.html": {
-    "prose_sha256": "3261750cc042ad3eb62d986889dd80bd0935525bb3a9bac4059c1775b6ab1d45",
+    "prose_sha256": "2d471bd75e056c303b6d2b441fa347eed470bb27c3723420901acb072dd66576",
     "references": [
       "https://www.nist.gov/itl/ai-risk-management-framework",
       "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
@@ -50,7 +50,8 @@
       "/ar/tools/before-you-build-ai.html",
       "/ar/writing/start-with-the-decision.html",
       "/ar/writing/human-review-property-ai-checklist.html",
-      "https://a-samadi.com/ar/studies/ai-property-id-search/#lookup"
+      "https://a-samadi.com/ar/studies/ai-property-id-search/#lookup",
+      "https://a-samadi.com/ar/tools/#finish"
     ],
     "passages": [
       {
@@ -141,6 +142,12 @@
         "sha256": "abd0372fc8044514f742feb5ebbe33da14ced597c27c12be40a420e645f4d5fd",
         "sources": [
           "https://a-samadi.com/ar/studies/ai-property-id-search/#lookup"
+        ]
+      },
+      {
+        "sha256": "93835065b44b8daffb8c050366e8d82e966b8f59ff3b8295a04b27dcdbbc89d3",
+        "sources": [
+          "https://a-samadi.com/ar/tools/#finish"
         ]
       }
     ]
@@ -890,7 +897,7 @@
     }
   },
   "fa/writing/ai-home-value-estimates.html": {
-    "prose_sha256": "a90394401a497da28f4d4c0c2717aaa1e46e9ff5b2256bf82603900bd44e4ea6",
+    "prose_sha256": "919c20a74a59988125f108df0b584af613456dd8c9cead67f49b772463d872dd",
     "references": [
       "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
       "https://www.zillow.com/zestimate/",
@@ -914,7 +921,8 @@
       "https://a-samadi.com/fa/studies/ai-property-id-search/",
       "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#repair",
       "/fa/writing/property-comparables-evidence.html",
-      "/fa/writing/avm-vs-appraisal.html"
+      "/fa/writing/avm-vs-appraisal.html",
+      "https://a-samadi.com/fa/tools/#finish"
     ],
     "passages": [
       {
@@ -931,7 +939,7 @@
         ]
       },
       {
-        "sha256": "786513733511e143da64c7db686717818c42660bc309d8659a8b20c98efd7d59",
+        "sha256": "61bef0b2a7ed6662a4ff16d31558493f541caeb5a276ccfd464d4ba54504360d",
         "sources": [
           "/fa/about.html",
           "/writing/ai-home-value-estimates.html"
@@ -1028,6 +1036,12 @@
         "sha256": "cbd7445efffefdbe12442229a56b9d6acd1df6e9c3f57308a8f945fed2b773a9",
         "sources": [
           "/fa/writing/avm-vs-appraisal.html"
+        ]
+      },
+      {
+        "sha256": "b534d7918f6324282f040e95487c2e7efeda14b268a0e50895836100cbbcd069",
+        "sources": [
+          "https://a-samadi.com/fa/tools/#finish"
         ]
       }
     ]
@@ -5671,7 +5685,7 @@
     ]
   },
   "press.html": {
-    "prose_sha256": "28d51da8f998c021aecbfe2df27aa4161516b784455f95f365c955078148fc9e",
+    "prose_sha256": "4ee5b33422f172acd312aebe48ee1a339125a257a01d86538bcec984ecddf737",
     "references": [
       "https://a-samadi.com/press.html#founder-roles",
       "/studies/business-ai/#photo-test",
@@ -9274,7 +9288,8 @@
   },
   "writing/small-ai-models-task-routing-explained.html": {
     "references": [
-      "/studies/ai-document-accuracy/#fallback"
+      "/studies/ai-document-accuracy/#fallback",
+      "https://a-samadi.com/tools/#finish"
     ],
     "passages": [
       {
@@ -9282,9 +9297,15 @@
         "sources": [
           "/studies/ai-document-accuracy/#fallback"
         ]
+      },
+      {
+        "sha256": "08b29605f9d1c335d19a58add20d815a00154f2572f014f66d99bc7a9bfbbf37",
+        "sources": [
+          "https://a-samadi.com/tools/#finish"
+        ]
       }
     ],
-    "prose_sha256": "19c2e0a05fdba85c86a98aac703a0d173f1407d9216ac0ebe44525a98ed5a95f"
+    "prose_sha256": "71dd5b52213b1846aee94bad547baa49ff0bd909d68718d780ef2e1b68ff2840"
   },
   "tools/ai-pilot-checklist/index.html": {
     "prose_sha256": "d79498eea5d73b7598a29293152dd00eb74c868c86bf60bb10c48add8c9dcc19",
@@ -13591,14 +13612,18 @@
     ]
   },
   "tools/index.html": {
-    "prose_sha256": "68d5d69b809d0c384e2a52ff99f22f8e6ba590c32a34ef6cd3d7caa08175fdb9",
+    "prose_sha256": "6354e5bd85df23571b42d2d83718e37a5ea58d934cd61eae411b157ca83bfbf9",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/tools/ai-agent-cost-calculator/",
+      "#finish",
       "https://a-samadi.com/tools/ai-agent-cost-calculator/",
       "https://a-samadi.com/tools/ai-api-cost-calculator/",
       "https://a-samadi.com/tools/ai-duplicate-charges/",
       "https://a-samadi.com/tools/ai-review-capacity/",
+      "https://a-samadi.com/tools/Samadi-Completion-Range-1.0.zip",
+      "https://a-samadi.com/studies/ai-retry-cost/#routing",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ea647825762ff72ab5d286582028193e78c92d0e/docs/unit-cost/README.md",
       "https://a-samadi.com/tools/ai-tool-error-rate/",
       "https://a-samadi.com/tools/ai-support-retest/",
       "https://a-samadi.com/tools/ai-inventory-check/",
@@ -13623,6 +13648,12 @@
         ]
       },
       {
+        "sha256": "fd3d3651c6f6cc7d06840ea5b031e3ce8c0203b9603537f6b0f271fe6abae843",
+        "sources": [
+          "#finish"
+        ]
+      },
+      {
         "sha256": "e710c303dd15983eb78acc33571c6b4d0099efe04f37b5ad443666edc8bf0b32",
         "sources": [
           "https://a-samadi.com/tools/ai-agent-cost-calculator/"
@@ -13644,6 +13675,19 @@
         "sha256": "fd5b7828945f75382457bb11105529390617708ec427b5e8d642e4f246c829bd",
         "sources": [
           "https://a-samadi.com/tools/ai-review-capacity/"
+        ]
+      },
+      {
+        "sha256": "c351333d0220cb2faac90fdf35036fa14f1e970be026e04730c57427e1cfc7b7",
+        "sources": [
+          "https://a-samadi.com/tools/Samadi-Completion-Range-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "c972a98b72feb982108b6188e529f9c1cf3b921ee1cef07967b09610f13b2bbe",
+        "sources": [
+          "https://a-samadi.com/studies/ai-retry-cost/#routing",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ea647825762ff72ab5d286582028193e78c92d0e/docs/unit-cost/README.md"
         ]
       },
       {
@@ -13703,14 +13747,18 @@
     ]
   },
   "fa/tools/index.html": {
-    "prose_sha256": "207e762dd8e0a3adac713434ce5ee11467f7b076d24316fa9919b8196ac3a506",
+    "prose_sha256": "b687bfe0e145fd0da3f4640517781e7320b8f58df51b8267833b5ed324e58e56",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/fa/tools/ai-agent-cost-calculator/",
+      "#finish",
       "https://a-samadi.com/fa/tools/ai-agent-cost-calculator/",
       "https://a-samadi.com/fa/tools/ai-api-cost-calculator/",
       "https://a-samadi.com/fa/tools/ai-duplicate-charges/",
       "https://a-samadi.com/fa/tools/ai-review-capacity/",
+      "https://a-samadi.com/tools/Samadi-Completion-Range-1.0.zip",
+      "https://a-samadi.com/fa/studies/ai-retry-cost/#routing",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ea647825762ff72ab5d286582028193e78c92d0e/docs/unit-cost/README.fa.md",
       "https://a-samadi.com/fa/tools/ai-tool-error-rate/",
       "https://a-samadi.com/fa/tools/ai-support-retest/",
       "https://a-samadi.com/fa/tools/ai-inventory-check/",
@@ -13735,6 +13783,12 @@
         ]
       },
       {
+        "sha256": "ec4dc3c98bf1126847050beed51e23a330144313fabf7823243b5cc3e4362a6d",
+        "sources": [
+          "#finish"
+        ]
+      },
+      {
         "sha256": "eb489b522d03d1a48ec06b673213334e1c9638fc9e388c8f18b1f0413b68babc",
         "sources": [
           "https://a-samadi.com/fa/tools/ai-agent-cost-calculator/"
@@ -13756,6 +13810,19 @@
         "sha256": "fdf4d926fd0e5b2a030da4cba341b05cd35d4c051f6677755d6f720ef87f8941",
         "sources": [
           "https://a-samadi.com/fa/tools/ai-review-capacity/"
+        ]
+      },
+      {
+        "sha256": "cd6df479b84f262a1fbf76baf1b22b260a2c92c7d8f5e1ce7652d71d61364490",
+        "sources": [
+          "https://a-samadi.com/tools/Samadi-Completion-Range-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "048ed0a158fa8863b8be8f1ed6750d314414b7eee85ecca45ea3019c19cbf146",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-retry-cost/#routing",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ea647825762ff72ab5d286582028193e78c92d0e/docs/unit-cost/README.fa.md"
         ]
       },
       {
@@ -13815,14 +13882,18 @@
     ]
   },
   "ar/tools/index.html": {
-    "prose_sha256": "314e4f562b3953e91493816b28258c83b42698a178542c9f6d27773b986b5922",
+    "prose_sha256": "ce227c258c9b4822e5960bbdc1f4ec11d1d2d3a0e0d2c3566247c126909529dc",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/ar/tools/compare-ai-offers/",
+      "#finish",
       "https://a-samadi.com/ar/tools/compare-ai-offers/",
       "https://a-samadi.com/ar/tools/ai-api-cost-calculator/",
       "https://a-samadi.com/ar/tools/ai-duplicate-charges/",
       "https://a-samadi.com/ar/tools/ai-review-capacity/",
+      "https://a-samadi.com/tools/Samadi-Completion-Range-1.0.zip",
+      "https://a-samadi.com/ar/studies/ai-retry-cost/#routing",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ea647825762ff72ab5d286582028193e78c92d0e/docs/unit-cost/README.ar.md",
       "https://a-samadi.com/ar/tools/ai-tool-error-rate/",
       "https://a-samadi.com/ar/tools/ai-support-retest/",
       "https://a-samadi.com/ar/tools/ai-inventory-check/",
@@ -13847,6 +13918,12 @@
         ]
       },
       {
+        "sha256": "6d20ce8ae33e9410f6449bbb5296ef3f98552ec03566fee30e9ea4f6d60bf055",
+        "sources": [
+          "#finish"
+        ]
+      },
+      {
         "sha256": "87e06dd2036280b3a27ac79c6a2418b8856945dd3f3ef4774423dcaf1b350411",
         "sources": [
           "https://a-samadi.com/ar/tools/compare-ai-offers/"
@@ -13868,6 +13945,19 @@
         "sha256": "d2d708aae89e6ec99431ac8249aba5c124786daf3b5570d78b41d8d73712f00b",
         "sources": [
           "https://a-samadi.com/ar/tools/ai-review-capacity/"
+        ]
+      },
+      {
+        "sha256": "dec1aee0fd4d318fee9c92f9701d3bc8e3f23c1a638c8fe63e28d873fd1e1359",
+        "sources": [
+          "https://a-samadi.com/tools/Samadi-Completion-Range-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "81f55d65278122326ed31839922b5e3297620474fac5875f06304e616eed7d2a",
+        "sources": [
+          "https://a-samadi.com/ar/studies/ai-retry-cost/#routing",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ea647825762ff72ab5d286582028193e78c92d0e/docs/unit-cost/README.ar.md"
         ]
       },
       {

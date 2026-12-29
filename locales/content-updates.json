@@ -58,9 +58,9 @@
     "reason": "Revised the visible explanation or reading links using the existing page and its sources."
   },
   "press.html": {
-    "dateModified": "2026-12-29T22:46:32+03:30",
-    "sourceCommit": "a78d08f20dc9f45fda0bd011eddc58c8fb81709d",
-    "reason": "Linked the comparison of reported AI use among all firms and among firms using AI in 27 EU countries."
+    "dateModified": "2026-12-30T02:32:43+03:30",
+    "sourceCommit": "9c5218490627d356dcdf5301d84f0d11b3aa3bd5",
+    "reason": "Connect the existing case to the matching completion cost comparison."
   },
   "fa/press.html": {
     "dateModified": "2026-10-28T21:13:31+03:30",
@@ -359,9 +359,9 @@
     "reason": "Linked the fictional practice case to a test for missing mandatory judgments."
   },
   "fa/writing/ai-home-value-estimates.html": {
-    "dateModified": "2026-12-29T18:56:06+03:30",
-    "sourceCommit": "96fada3655cbf9f5870092099e5f71faae6f1d5e",
-    "reason": "Showed why a buyer should ask which floor area discrepancies reached a reviewer."
+    "dateModified": "2026-12-30T02:32:43+03:30",
+    "sourceCommit": "9c5218490627d356dcdf5301d84f0d11b3aa3bd5",
+    "reason": "Connect the existing case to the matching completion cost comparison."
   },
   "writing/ai-agent-permissions-ability-authority.html": {
     "dateModified": "2026-12-29T07:05:18+03:30",
@@ -529,9 +529,9 @@
     "reason": "Linked the photo assignment test to a separate comparison of listing covers."
   },
   "ar/writing/ai-human-review-real-estate.html": {
-    "dateModified": "2026-12-30T00:41:20+03:30",
-    "sourceCommit": "5554075e20bbecdb466270058a320dbdf354894d",
-    "reason": "Compare stopping after a short list with opening the original property file, using fictional rankings and explicit timing assumptions."
+    "dateModified": "2026-12-30T02:32:43+03:30",
+    "sourceCommit": "9c5218490627d356dcdf5301d84f0d11b3aa3bd5",
+    "reason": "Connect the existing case to the matching completion cost comparison."
   },
   "now.html": {
     "dateModified": "2026-12-30T01:11:54+03:30",
@@ -634,19 +634,19 @@
     "reason": "Showed a supplier comparison and linked its question-level evidence and pilot checklist."
   },
   "tools/index.html": {
-    "dateModified": "2026-12-29T23:32:21+03:30",
-    "sourceCommit": "643e2e9ccf87757ad5423bf8f55d15d7e739f6a8",
-    "reason": "Included the calculator for monthly subscription limits with expiring API usage allowances."
+    "dateModified": "2026-12-30T02:32:43+03:30",
+    "sourceCommit": "9c5218490627d356dcdf5301d84f0d11b3aa3bd5",
+    "reason": "Show how matching accepted requests changes the cost of completing the same batch. Include the offline calculator and evidence."
   },
   "fa/tools/index.html": {
-    "dateModified": "2026-12-29T23:32:21+03:30",
-    "sourceCommit": "643e2e9ccf87757ad5423bf8f55d15d7e739f6a8",
-    "reason": "Included the calculator for monthly subscription limits with expiring API usage allowances."
+    "dateModified": "2026-12-30T02:32:43+03:30",
+    "sourceCommit": "9c5218490627d356dcdf5301d84f0d11b3aa3bd5",
+    "reason": "Show how matching accepted requests changes the cost of completing the same batch. Include the offline calculator and evidence."
   },
   "ar/tools/index.html": {
-    "dateModified": "2026-12-29T23:32:21+03:30",
-    "sourceCommit": "643e2e9ccf87757ad5423bf8f55d15d7e739f6a8",
-    "reason": "Included the calculator for monthly subscription limits with expiring API usage allowances."
+    "dateModified": "2026-12-30T02:32:43+03:30",
+    "sourceCommit": "9c5218490627d356dcdf5301d84f0d11b3aa3bd5",
+    "reason": "Show how matching accepted requests changes the cost of completing the same batch. Include the offline calculator and evidence."
   },
   "tools/ai-duplicate-charges/index.html": {
     "dateModified": "2026-12-29T23:32:21+03:30",
@@ -682,5 +682,10 @@
     "dateModified": "2026-12-30T00:41:20+03:30",
     "sourceCommit": "5554075e20bbecdb466270058a320dbdf354894d",
     "reason": "Compare stopping after a short list with opening the original property file, using fictional rankings and explicit timing assumptions."
+  },
+  "writing/small-ai-models-task-routing-explained.html": {
+    "dateModified": "2026-12-30T02:32:43+03:30",
+    "sourceCommit": "9c5218490627d356dcdf5301d84f0d11b3aa3bd5",
+    "reason": "Connect the existing case to the matching completion cost comparison."
   }
 }

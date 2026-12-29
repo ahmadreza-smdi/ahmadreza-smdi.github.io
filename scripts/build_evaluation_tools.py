@@ -1,5 +1,9 @@
 """Build the three business AI tool guides with locally verified destinations."""
 import argparse
+import csv
+import hashlib
+import io
+from zipfile import ZipFile
 from html import escape
 import json
 from pathlib import Path
@@ -67,6 +71,54 @@ def example(config, lang):
     return ''.join(f'<p>{part}</p>\n' for part in parts)
 
 
+def finish_bounds(case, low, high):
+    """Price A minus B after finishing the same requests, for every feasible overlap."""
+    require(type(low) is int and type(high) is int and 0 <= low <= high, 'Invalid finishing prices')
+    total = case['requests']
+    a, b = [offer(v, case['minuteCents'], total) for v in case['offers']]
+    lower = max(0, a['ok'] + b['ok'] - total)
+    upper = min(a['ok'], b['ok'])
+    difference = a['total'] - b['total']
+    for shared in range(upper, lower - 1, -1):
+        extra_a, extra_b = b['ok'] - shared, a['ok'] - shared
+        yield (shared, extra_b, extra_a, total - shared - extra_a - extra_b,
+               difference + extra_a * low - extra_b * high,
+               difference + extra_a * high - extra_b * low)
+
+
+def completion(root, config, lang):
+    spec = config['finish']
+    files = root / ROUTE / spec['archive']
+    require(files.resolve().parent == root / ROUTE and
+            hashlib.sha256(files.read_bytes()).hexdigest() == spec['sha256'],
+            'Verify the completion calculator and all three translations')
+    bounds = list(finish_bounds(config['case'], spec['floorCents'], spec['ceilingCents']))
+    require(len(bounds) == 25 and bounds[:2] == [(75, 1, 0, 24, -120, -20), (74, 2, 1, 23, -220, 80)]
+            and bounds[-1] == (51, 25, 24, 0, -2520, 2380), 'Review completion cost copy')
+    with ZipFile(files) as bundle:
+        require(set(bundle.namelist()) == {'English.html', 'فارسی.html', 'العربية.html',
+                                           'completion.py', 'test_completion.py', 'overlap.csv'},
+                'Check the completion download')
+        rows = csv.DictReader(io.StringIO(bundle.read('overlap.csv').decode('ascii')))
+        keys = ('shared_at_bounds', 'only_a', 'only_b', 'neither',
+                'min_a_minus_b_cents', 'max_a_minus_b_cents')
+        require([tuple(int(row[k]) for k in keys) for row in rows] == bounds,
+                'Reconcile the 25 finishing costs before publishing')
+    d = config['languages'][lang]
+    e = lambda name: escape(d[name], quote=False)
+    link = lambda name, url: f'<a href="{escape(url)}">{e(name)}</a>'
+    retry = SITE + LANG[lang] + 'studies/ai-retry-cost/#routing'
+    return f'''<section id="finish"><h2>{e('finish')}</h2>
+<p>{e('scenario')}</p>
+<p>{e('nested')}</p>
+<p>{e('mixed')}</p>
+<p>{e('missing')}</p>
+<p>{e('action')}</p>
+<p>{link('download', SITE + ROUTE + spec['archive'])}</p>
+<p class="note">{e('unpack')}</p>
+<p>{link('route', retry)} · {link('caseLink', spec['guides'][lang])}</p></section>'''
+
+
 def render(root, config, lang):
     here = SITE + LANG[lang]
     url = here + ROUTE
@@ -115,6 +167,8 @@ def render(root, config, lang):
         if key == 'cost':
             parts.append(f'<p class="note">{e("method")}</p>')
         sections.append('\n'.join(parts) + '</section>\n')
+        if key == 'cost':
+            sections.append(completion(root, config, lang))
     return pre + script + graph + end + extra + f"""<div class="intro">
 <h1>{e('title')}</h1>
 <p>{e('intro')}</p>
@@ -125,7 +179,7 @@ def render(root, config, lang):
 <ol>{''.join(menu)}</ol>
 <p><a href="{rows[0][1]}">{e('tryit')}</a></p></section>
 <section class="summary" id="example"><h2>{e('case')}</h2>
-{example(config, lang)}</section></div>
+{example(config, lang)}<p><a href="#finish">{e('jump')}</a></p></section></div>
 <div class="explain">
 {''.join(sections)}</div>
 </div>

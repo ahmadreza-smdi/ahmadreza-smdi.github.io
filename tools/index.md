@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/tools/"
 language: "en"
 title: "AI evaluation tools for business | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-29T23:32:21+03:30"}]
+dates: [{"entity": "https://a-samadi.com/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T02:32:43+03:30"}]
 ---
 
 # AI evaluation tools for business
@@ -34,6 +34,8 @@ B · 100 attempts at 6 cents each, 24 minutes of review and 75 accepted results.
 
 A costs 30 cents per accepted result. B costs 24 cents and delivers one fewer accepted result. Would you make that trade?
 
+[Compare the cost to finish all 100 requests](https://a-samadi.com/tools/#finish)
+
 ## Cost and review time
 
 [AI agent cost calculator](https://a-samadi.com/tools/ai-agent-cost-calculator/) · You have a bill and a list of accepted tasks. Include retries and review time to find the cost of one usable result.
@@ -45,6 +47,24 @@ A costs 30 cents per accepted result. B costs 24 cents and delivers one fewer ac
 [Human review capacity](https://a-samadi.com/tools/ai-review-capacity/) · You know when each batch is due. See which deadlines you would miss even if the total hours look sufficient.
 
 Add the cost of all attempts and human review. Divide by the number of distinct accepted results. Use the same task and acceptance rule for both offers. If none pass, the unit cost is undefined.
+
+## Which AI agent costs less after people finish the remaining tasks?
+
+In this fictional pilot, A costs $22.80 for 76 accepted requests. B costs $18 for 75. If every unfinished job costs the same to complete, A needs to save more than $4.80 on that extra job to win.
+
+Suppose each remaining job costs $5 to $6. If both agents passed the same 75 requests and A passed one more, A saves $0.20 to $1.20 across the batch.
+
+With only 74 shared successes, A alone passed two jobs and B alone passed one. Set aside the 23 jobs both missed. If the two remaining jobs for B cost $5 each and the one A must finish costs $6, B saves $0.80. Reverse the prices and A saves $2.20.
+
+Without matched IDs, the same totals allow anything from a $25.20 saving with A to a $23.80 saving with B. These are limits for the whole batch. They assume the same job has the same completion cost for both teams and no fixed fees.
+
+Ask for the IDs accepted by just one agent. Price those jobs first. The cost of the jobs both agents missed cancels out.
+
+[Download Ahmadreza Samadi’s AI completion cost calculator (ZIP)](https://a-samadi.com/tools/Samadi-Completion-Range-1.0.zip)
+
+Extract the files and open English.html. Compare 75 and 74 shared results, or leave the shared count blank. The 25 possible overlaps are in overlap.csv. Differences are in cents.
+
+[Which tasks justify another attempt?](https://a-samadi.com/studies/ai-retry-cost/#routing) · [When can a $7.50 result cost more than an $8 manual job?](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ea647825762ff72ab5d286582028193e78c92d0e/docs/unit-cost/README.md)
 
 ## Agent errors and repeat tests
 

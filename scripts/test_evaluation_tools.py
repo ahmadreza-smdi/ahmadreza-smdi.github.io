@@ -53,6 +53,33 @@ class ToolGuide(unittest.TestCase):
             self.assertEqual([int(t) for t in re.findall(r'\d+', lines)],
                              [100, 50, 120, 4, 36, 76, 2280, 100, 6, 24, 75, 1800, 30, 24])
 
+    def test_completion_bounds(self):
+        case = self.config['case']
+        points = list(guide.finish_bounds(case, 500, 600))
+        self.assertEqual(len(points), 25)
+        self.assertEqual(points[0], (75, 1, 0, 24, -120, -20))
+        self.assertEqual(points[1], (74, 2, 1, 23, -220, 80))
+        self.assertEqual(points[-1], (51, 25, 24, 0, -2520, 2380))
+        for shared, a, b, neither, start, end in points:
+            self.assertEqual(shared + a + b + neither, 100)
+            self.assertEqual((shared + a, shared + b), (76, 75))
+            self.assertEqual(end - start, 100 * (a + b))
+        self.assertTrue(all(x[-2:] == (0, 0) for x in guide.finish_bounds(case, 480, 480)))
+        for low, high in ((1, 0), (-1, 0), (False, 50), (100, 120.5)):
+            with self.assertRaises(ValueError):
+                list(guide.finish_bounds(case, low, high))
+
+    def test_completion_links(self):
+        for lang, prefix in guide.LANG.items():
+            output = guide.completion(guide.ROOT, self.config, lang)
+            urls = [a.get('href') for a in Document(output).tags('a')]
+            self.assertEqual(urls[0], SITE + 'tools/' + self.config['finish']['archive'])
+            self.assertEqual(urls[1], SITE + prefix + 'studies/ai-retry-cost/#routing')
+            self.assertIn('docs/unit-cost/', urls[2])
+        self.config['finish']['floorCents'] += 1
+        with self.assertRaises(ValueError):
+            guide.completion(guide.ROOT, self.config, 'en')
+
     def test_duplicate_destination(self):
         self.config['groups']['files'][1] = 'ai-document-sample'
         with self.assertRaises(ValueError):

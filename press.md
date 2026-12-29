@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/press.html"
 language: "en"
 title: "Ahmadreza Samadi press kit, biography and founder roles"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-29T22:46:32+03:30"}]
+dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-30T02:32:43+03:30"}]
 ---
 
 Ahmadreza Samadi
@@ -293,6 +293,8 @@ For written questions about published work or factual corrections, email [ahmadr
 - [AI use in small and large firms across Europe, with 27 country comparisons](https://a-samadi.com/studies/ai-adoption-gap/)
 
 - In 11 of 25 comparable EU countries, three different firm sizes led on three measures of AI use in 2026. [Compare AI adoption rates and two ways to measure growth](https://a-samadi.com/tools/ai-use-by-firm-size/#growth)
+
+- [Which AI agent costs less once every request is finished? A fictional example and offline calculator](https://a-samadi.com/tools/#finish)
 
 - [Business AI buyer’s guide with review costs, supplier tests and study references](https://a-samadi.com/studies/business-ai/)
 

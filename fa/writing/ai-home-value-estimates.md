@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/writing/ai-home-value-estimates.html"
 language: "fa"
 title: "چطور برآورد هوش مصنوعی از قیمت خانه را با معاملات بسنجیم؟"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/writing/ai-home-value-estimates.html#article", "datePublished": "2026-10-03", "dateModified": "2026-12-29T18:56:06+03:30"}, {"entity": "https://a-samadi.com/fa/writing/ai-home-value-estimates.html", "dateModified": "2026-12-29T18:56:06+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/writing/ai-home-value-estimates.html#article", "datePublished": "2026-10-03", "dateModified": "2026-12-30T02:32:43+03:30"}, {"entity": "https://a-samadi.com/fa/writing/ai-home-value-estimates.html", "dateModified": "2026-12-30T02:32:43+03:30"}]
 ---
 
 تحلیل · هوش مصنوعی در املاک
@@ -14,7 +14,7 @@ dates: [{"entity": "https://a-samadi.com/fa/writing/ai-home-value-estimates.html
 
 [آیا عکس به همین ملک تعلق دارد؟](https://a-samadi.com/fa/studies/business-ai/#photo-test)
 
-نوشتهٔ [احمدرضا صمدی](https://a-samadi.com/fa/about.html) · ۳ اکتبر ۲۰۲۶ · [نسخهٔ انگلیسی](https://a-samadi.com/writing/ai-home-value-estimates.html) · به‌روزرسانی: ۲۹ دسامبر ۲۰۲۶
+نوشتهٔ [احمدرضا صمدی](https://a-samadi.com/fa/about.html) · ۳ اکتبر ۲۰۲۶ · [نسخهٔ انگلیسی](https://a-samadi.com/writing/ai-home-value-estimates.html) · به‌روزرسانی: ۳۰ دسامبر ۲۰۲۶
 
 ## نکات کلیدی
 
@@ -81,6 +81,8 @@ dates: [{"entity": "https://a-samadi.com/fa/writing/ai-home-value-estimates.html
 میانگین دو عدد به‌تنهایی تناقض واقعیت‌های ملک را حل نمی‌کند. فرض کنید مساحت خانه در سند «۹۲٫۵» مترمربع است. اگر نرم‌افزار هنگام مقایسهٔ متن، ممیز را حذف کند، «۹۲٫۵» و «۹۲۵» یکسان به نظر می‌رسند. پیش از مقایسهٔ قیمت‌ها، مساحت را با خود سند تطبیق دهید. [در آزمون جداگانهٔ ۶۰۰ فیلد، با تغییر روش مقایسه چند تفاوت باقی ماند؟](https://a-samadi.com/fa/studies/ai-document-accuracy/#agreement) این شیوه‌ای پیشنهادی برای سامان‌دادن بررسی است؛ کاربردش به شواهد معتبر و هدف ارزش‌گذاری وابسته است.
 
 در یک آزمون فرضی، هر دو سامانه از سه پروندهٔ ملک، دو پرونده را برای بازبینی فرستادند. سامانهٔ اول پرونده‌های ۱ و ۳ را فرستاد و سامانهٔ دوم پرونده‌های ۲ و ۳ را. اگر اختلاف مساحت در پروندهٔ ۱ باشد، فقط سامانهٔ اول آن را به کارشناس ارجاع داده است. پیش از انتخاب سامانه، شناسهٔ پرونده‌ها را از هر دو فروشنده بخواهید. [در فهرست ارزیابی، نمونهٔ مقایسهٔ دو صف بازبینی را ببینید](https://a-samadi.com/fa/tools/ai-pilot-checklist/#human-review)
+
+فرض کنید هزینهٔ بررسی پروندهٔ ۳ در هر دو سامانه یکسان است. در این صورت، تفاوت هزینهٔ بازبینی فقط به پرونده‌های ۱ و ۲ بستگی دارد. [هزینهٔ دو سامانه را با احتساب کار باقی‌مانده مقایسه کنید](https://a-samadi.com/fa/tools/#finish).
 
 [چطور دستیار هوش مصنوعی را با دو سند ناسازگار بیازماییم و هزینهٔ بازبینی را بسنجیم؟](https://a-samadi.com/fa/studies/business-ai/)
 
