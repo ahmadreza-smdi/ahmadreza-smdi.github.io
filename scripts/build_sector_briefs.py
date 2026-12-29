@@ -12,6 +12,7 @@ from html import escape, unescape
 import io
 import json
 from pathlib import Path
+from study_citations import with_citation, without_citation
 import re
 from zipfile import ZipFile
 
@@ -235,6 +236,7 @@ def render(root, meta, key, lang, amounts):
     url = here + route
     csv_url = HOST + route + 'figures.csv'
     template = (root / LOCALES[lang] / ORIGINAL / 'index.html').read_text(encoding='utf8')
+    template = without_citation(template)
     pre = template.split('<main id="main">', 1)[0]
     byline = template.split('<p class="by">', 1)[1].split('</p>', 1)[0]
     end = template[template.index('<!-- follow-subscribe:start -->'):]
@@ -327,7 +329,7 @@ def render(root, meta, key, lang, amounts):
     fail_unless(ORIGINAL not in pre and (lang != "en" or graphs[1] in pre) and url in pre, 'Study head mismatch')
     ris = ('TY  - ELEC\nAU  - Samadi, Ahmadreza\nTI  - ' + d['head'] + '\nPY  - 2026\nLA  - ' +
            lang + '\nUR  - ' + url + '\nN1  - ' + d['lead'] + '\nER  -\n')
-    return page, filename, ris
+    return with_citation(page, filename, ris), filename, ris
 
 
 def outputs(root):

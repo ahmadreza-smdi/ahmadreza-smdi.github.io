@@ -117,6 +117,14 @@ def render(root, lang, sitemap):
     ET.SubElement(feed, "updated").text = iso(resources[rows[0]][0])
     ET.SubElement(feed, "link", href=feed_url, rel="self", type=TYPE)
     ET.SubElement(feed, "link", href=hub, rel="alternate", type="text/html")
+    library = {
+        "en": "Business AI references in English (RIS)",
+        "fa": "منابع فارسی هوش مصنوعی در کسب‌وکار (RIS)",
+        "ar": "مراجع الذكاء الاصطناعي للأعمال بالعربية (RIS)",
+    }
+    ET.SubElement(feed, "link", href=SITE + "studies/business-ai/references-" + lang + ".ris",
+                  rel="related", type="application/x-research-info-systems",
+                  hreflang=lang, title=library[lang])
     add_author(feed, name, prefix)
     for url in rows:
         updated, heading, summary, (citation, label) = resources[url]

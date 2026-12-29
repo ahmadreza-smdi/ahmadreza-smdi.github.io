@@ -5,6 +5,7 @@ import hashlib
 from html import escape, unescape
 import json
 from pathlib import Path
+from study_citations import with_citation, without_citation
 import re
 from build_sector_briefs import table
 
@@ -58,6 +59,7 @@ def render(root, meta, lang, rows):
     d = meta['languages'][lang]
     number = lambda n: str(n).translate(str.maketrans('0123456789', meta['digits'][lang]))
     template = (root / LOCALES[lang] / ORIGINAL / 'index.html').read_text(encoding='utf8')
+    template = without_citation(template)
     pre = template.split('<main id="main">', 1)[0]
     end = template[template.index('<!-- follow-subscribe:start -->'):]
     byline = template.split('<p class="by">', 1)[1].split('</p>', 1)[0]
@@ -155,7 +157,7 @@ def render(root, meta, lang, rows):
 """
     ris = ('TY  - ELEC\nAU  - Samadi, Ahmadreza\nTI  - ' + d['title'] + '\nPY  - 2026\nLA  - ' +
            lang + '\nUR  - ' + url + '\nN1  - ' + d['warning'] + '\nER  -\n')
-    return pre + article + end, filename, ris
+    return with_citation(pre + article + end, filename, ris), filename, ris
 
 
 def outputs(root):

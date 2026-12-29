@@ -200,6 +200,8 @@
     "scripts/test_rent_study_locales.mjs": "Previously served maintenance source; retained until the owner elects withdrawal.",
     "scripts/test_reviewed_image_bytes.py": "Previously served maintenance source; retained until the owner elects withdrawal.",
     "scripts/test_valuation_range.cjs": "Previously served maintenance source; retained until the owner elects withdrawal.",
+    "studies/business-ai/references-ar.ris": "Arabic RIS download linked directly from the business AI research feed.",
+    "studies/business-ai/references-fa.ris": "Persian RIS download linked directly from the business AI research feed.",
     "studies/rent-own-2026/embed.html": "Reviewed existing embeddable page; keep direct and iframe URLs available outside the indexable sitemap.",
     "studies/rent-own-2026/study-data.json": "Verified pre-existing public file. Preserve direct links when publishing from the reviewed tree.",
     "tools/embed/dubai-purchase-cost.html": "Reviewed existing embeddable page; keep direct and iframe URLs available outside the indexable sitemap.",
