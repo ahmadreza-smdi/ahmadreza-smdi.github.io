@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/ai-retry-cost/"
 language: "fa"
 title: "هزینهٔ تلاش دوباره یا واگذاری به کارشناس | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/ai-retry-cost/#page", "datePublished": "2026-12-29T04:00:30+03:30", "dateModified": "2026-12-29T16:57:26+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/ai-retry-cost/#page", "datePublished": "2026-12-29T04:00:30+03:30", "dateModified": "2026-12-30T01:51:11+03:30"}]
 ---
 
 پشتیبانی با هوش مصنوعی · مثال فرضی
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-retry-cost/#page", "dateP
 
 هوش مصنوعی در تلاش دوم ۱۰ مورد از ۷۵ درخواست ناموفق را حل کرد. آیا هزینه کم شد؟ در این مثال فقط وقتی که هزینهٔ رسیدگی کارشناس به دست‌کم سه مورد از آن ده درخواست، هر کدام ۱۶ دلار باشد.
 
-[بررسی هزینه‌ها](https://a-samadi.com/fa/studies/ai-retry-cost/#results) [زمان بازبینی](https://a-samadi.com/fa/studies/ai-retry-cost/#review) [محاسبه با هزینه‌های شما](https://a-samadi.com/fa/studies/ai-retry-cost/#next) [ارجاع به این مثال](https://a-samadi.com/fa/studies/ai-retry-cost/#cite)
+[بررسی هزینه‌ها](https://a-samadi.com/fa/studies/ai-retry-cost/#results) [زمان بازبینی](https://a-samadi.com/fa/studies/ai-retry-cost/#review) [انتخاب نوع درخواست](https://a-samadi.com/fa/studies/ai-retry-cost/#routing) [محاسبه با هزینه‌های شما](https://a-samadi.com/fa/studies/ai-retry-cost/#next) [ارجاع به این مثال](https://a-samadi.com/fa/studies/ai-retry-cost/#cite)
 
 [احمدرضا صمدی](https://a-samadi.com/fa/about.html) · تحلیل و نگارش با کمک هوش مصنوعی
 
@@ -68,6 +68,30 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-retry-cost/#page", "dateP
 فایل فشرده را باز کنید و Persian.html را اجرا کنید. مجموع دقایق بازبینی همهٔ تلاش‌های مجدد را وارد کنید. زمانی را که فروشنده در مبلغ خود حساب کرده دوباره وارد نکنید.
 
 تلاش مجدد هزینهٔ تازه‌ای دارد، اما خلاصهٔ عامل ممکن است هزینهٔ یک فراخوانی را تکرار کند. [کدام هزینه‌ها را نگه داریم؟](https://a-samadi.com/fa/tools/ai-duplicate-charges/#record)
+
+## برای کدام درخواست‌های ناموفق دوباره از هوش مصنوعی استفاده کنیم؟
+
+در این آزمایش فرضی، تلاش دوم ۷ عکس از ۵۰ عکس (۱۴٪) و ۳ نقشه از ۲۵ نقشه (۱۲٪) را اصلاح می‌کند. با اصلاح هر نقشه ۱۶ دلار و هر عکس ۴ دلار از هزینهٔ کار دستی کم می‌شود. برای همین ممکن است تکرار کار برای گروهی که نرخ موفقیت پایین‌تری دارد، ارزان‌تر تمام شود.
+
+فرض کنید جدا کردن یک گروه از درخواست‌ها برای کل مجموعه ۲۰ دلار هزینه دارد. هزینهٔ هر تلاش دوباره پیش از بازبینی ۰٫۸۰ دلار است. کارشناس بقیهٔ درخواست‌ها و موارد حل‌نشده را تکمیل می‌کند. اگر هر ۷۵ درخواست را از اول به کارشناس بسپاریم، هزینه ۶۰۰ دلار می‌شود.
+
+هزینهٔ تکمیل ۷۵ درخواست به دلار، با احتساب کار دستی باقی‌مانده
+
+| دقایق بازبینی نقشه‌ها | تکرار فقط برای نقشه‌ها | تکرار فقط برای عکس‌ها | تکرار برای هر دو |
+| --- | --- | --- | --- |
+| ۶ | ۵۹۵ | ۶۴۴ | ۵۹۹ |
+| ۱۴ | ۵۹۹ | ۶۴۰ | ۵۹۹ |
+| ۲۴ | ۶۰۴ | ۶۳۵ | ۵۹۹ |
+
+اگر از مجموع ۳۰ دقیقه بازبینی، ۶ دقیقه صرف نقشه‌ها شود، تلاش دوباره فقط برای نقشه‌ها ۵۹۵ دلار تمام می‌شود، یعنی ۴ دلار کمتر از تکرار برای هر دو گروه. در ۱۴ دقیقه، هزینهٔ هر دو روش ۵۹۹ دلار است. در ۲۴ دقیقه، هزینهٔ روش اول به ۶۰۴ دلار می‌رسد.
+
+برای ۴۴ صورت‌حساب فرضی، هر ۱٬۰۸۹ حالت تقسیم زمان بازبینی را با گام‌های یک‌دقیقه‌ای بررسی کردم. در ۶ صورت‌حساب، هیچ روشی در همهٔ حالت‌های تقسیم زمان کم‌هزینه‌ترین گزینه نبود.
+
+زمان بازبینی هر گروه را جداگانه ثبت کنید و تلاش‌های ناموفق را هم بشمارید. فرض محاسبه این است که گروه هر درخواست را از قبل می‌دانید و اگر فقط همان گروه را دوباره آزمایش کنید، نتیجه و زمان بازبینی آن ثابت می‌ماند.
+
+[دانلود ماشین‌حساب آفلاین (ZIP)](https://raw.githubusercontent.com/ahmadreza-smdi/ai-workflow-cost/ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/Samadi-Retry-Routing-1.0.zip) · [جدول ۱٬۰۸۹ حالت (CSV)](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/routing.csv) · [روش محاسبه و کد](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/README.fa.md)
+
+برای بررسی جداگانهٔ هزینهٔ ۷٫۵۰ دلاری هر نتیجهٔ پذیرفته‌شده، ۷۵ تلاش با قیمت هر بار ۰٫۸۰ دلار، ۳۰ دقیقه بازبینی با نرخ ساعتی ۳۰ دلار و ۱۰ نتیجهٔ پذیرفته‌شده را وارد کنید. [محاسبهٔ هزینهٔ هر نتیجهٔ پذیرفته‌شده](https://a-samadi.com/fa/tools/ai-agent-cost-calculator/)
 
 ## تیم شما چقدر می‌تواند صرفه‌جویی کند؟
 

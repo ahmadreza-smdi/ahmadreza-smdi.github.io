@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-retry-cost/"
 language: "en"
 title: "AI retry cost vs human handoff | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-retry-cost/#page", "datePublished": "2026-12-29T04:00:30+03:30", "dateModified": "2026-12-29T16:57:26+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-retry-cost/#page", "datePublished": "2026-12-29T04:00:30+03:30", "dateModified": "2026-12-30T01:51:11+03:30"}]
 ---
 
 AI support · Fictional example
@@ -12,7 +12,7 @@ AI support · Fictional example
 
 An AI agent fixes 10 of 75 failed requests on its second try. Did that save money? In this example, only if at least three of the ten would have cost $16 each to finish by hand.
 
-[Follow the bill](https://a-samadi.com/studies/ai-retry-cost/#results) [Include review time](https://a-samadi.com/studies/ai-retry-cost/#review) [Try your costs](https://a-samadi.com/studies/ai-retry-cost/#next) [Cite this example](https://a-samadi.com/studies/ai-retry-cost/#cite)
+[Follow the bill](https://a-samadi.com/studies/ai-retry-cost/#results) [Include review time](https://a-samadi.com/studies/ai-retry-cost/#review) [Which tasks to retry](https://a-samadi.com/studies/ai-retry-cost/#routing) [Try your costs](https://a-samadi.com/studies/ai-retry-cost/#next) [Cite this example](https://a-samadi.com/studies/ai-retry-cost/#cite)
 
 [Ahmadreza Samadi](https://a-samadi.com/about.html) · AI-assisted analysis and writing
 
@@ -68,6 +68,30 @@ This measures the extra cost of recovering a failed request. The first attempt i
 Extract the ZIP and open English.html. Enter total review minutes across all retries. Keep any review already billed by the supplier out of that total.
 
 A retry is a new attempt. A summary can repeat a call already billed. [Check which charges to keep.](https://a-samadi.com/tools/ai-duplicate-charges/#record)
+
+## Which failed requests should an AI agent retry?
+
+In this fictional trial, a second attempt fixes 7 of 50 photos (14%) and 3 of 25 floor plans (12%). A corrected plan saves $16 of manual work. A photo saves $4. The lower success rate can still be the better buy.
+
+Suppose choosing just one group costs $20 per batch. A retry costs $0.80 before review. Staff finish every skipped or unresolved request. Sending all 75 straight to staff costs $600.
+
+Cost to finish all 75 requests in dollars, including the remaining manual work
+
+| Minutes spent checking plans | Retry plans only | Retry photos only | Retry both |
+| --- | --- | --- | --- |
+| 6 | 595 | 644 | 599 |
+| 14 | 599 | 640 | 599 |
+| 24 | 604 | 635 | 599 |
+
+Of 30 minutes spent reviewing all retries, suppose 6 went to floor plans. Retrying just the plans costs $595, saving $4 over retrying both groups. At 14 minutes the two options tie at $599. At 24 minutes plans alone cost $604.
+
+Across 44 fictional bills, I tried all 1,089 ways to split review time in whole minutes. For 6 bills, no one option stayed cheapest across every split.
+
+Record review time separately for each group, including failures. This comparison assumes you know the group before a retry and that its results and review time stay the same when tested alone.
+
+[Download the offline calculator (ZIP)](https://raw.githubusercontent.com/ahmadreza-smdi/ai-workflow-cost/ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/Samadi-Retry-Routing-1.0.zip) · [All 1,089 cases (CSV)](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/routing.csv) · [Method and code](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/README.md)
+
+To check the $7.50 per recovered request separately, enter 75 attempts at $0.80, 30 minutes at $30 an hour and 10 accepted results. [Check the cost per accepted result](https://a-samadi.com/tools/ai-agent-cost-calculator/)
 
 ## How much could your own team save?
 

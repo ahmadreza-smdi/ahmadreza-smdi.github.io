@@ -599,19 +599,19 @@
     "reason": "Linked the comparison of reported AI use among all firms and among firms using AI in 27 EU countries."
   },
   "studies/ai-retry-cost/index.html": {
-    "dateModified": "2026-12-29T16:57:26+03:30",
-    "sourceCommit": "f02bdc8f016d152ccaa4e6332fbdefe7e021f5a1",
-    "reason": "Linked the check for duplicate model costs in a supplier report."
+    "dateModified": "2026-12-30T01:51:11+03:30",
+    "sourceCommit": "e480dd0c780f030ae19bd3eb5d91632850e5938e",
+    "reason": "Compare retrying one group with retrying both or neither under different splits of human review time."
   },
   "fa/studies/ai-retry-cost/index.html": {
-    "dateModified": "2026-12-29T16:57:26+03:30",
-    "sourceCommit": "f02bdc8f016d152ccaa4e6332fbdefe7e021f5a1",
-    "reason": "Linked the check for duplicate model costs in a supplier report."
+    "dateModified": "2026-12-30T01:51:11+03:30",
+    "sourceCommit": "e480dd0c780f030ae19bd3eb5d91632850e5938e",
+    "reason": "Compare retrying one group with retrying both or neither under different splits of human review time."
   },
   "ar/studies/ai-retry-cost/index.html": {
-    "dateModified": "2026-12-29T16:57:26+03:30",
-    "sourceCommit": "f02bdc8f016d152ccaa4e6332fbdefe7e021f5a1",
-    "reason": "Linked the check for duplicate model costs in a supplier report."
+    "dateModified": "2026-12-30T01:51:11+03:30",
+    "sourceCommit": "e480dd0c780f030ae19bd3eb5d91632850e5938e",
+    "reason": "Compare retrying one group with retrying both or neither under different splits of human review time."
   },
   "tools/ai-document-sample/index.html": {
     "dateModified": "2026-12-29T15:25:15+03:30",

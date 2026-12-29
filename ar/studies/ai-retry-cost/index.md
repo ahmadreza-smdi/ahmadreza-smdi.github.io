@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/ai-retry-cost/"
 language: "ar"
 title: "تكلفة إعادة المحاولة أم الإحالة إلى موظف | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/ai-retry-cost/#page", "datePublished": "2026-12-29T04:00:30+03:30", "dateModified": "2026-12-29T16:57:26+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/ai-retry-cost/#page", "datePublished": "2026-12-29T04:00:30+03:30", "dateModified": "2026-12-30T01:51:11+03:30"}]
 ---
 
 الدعم بالذكاء الاصطناعي · مثال افتراضي
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-retry-cost/#page", "dateP
 
 نجح وكيل الذكاء الاصطناعي في المحاولة الثانية في حلّ ١٠ طلبات من أصل ٧٥ أخفق فيها. هل انخفضت التكلفة؟ في هذا المثال يتحقق الوفر إذا كان الموظف سيتقاضى ١٦ دولارًا لكل طلب من ثلاثة طلبات على الأقل من العشرة.
 
-[تتبّع الفاتورة](https://a-samadi.com/ar/studies/ai-retry-cost/#results) [احسب وقت المراجعة](https://a-samadi.com/ar/studies/ai-retry-cost/#review) [جرّب أسعارك](https://a-samadi.com/ar/studies/ai-retry-cost/#next) [الاستشهاد بالمثال](https://a-samadi.com/ar/studies/ai-retry-cost/#cite)
+[تتبّع الفاتورة](https://a-samadi.com/ar/studies/ai-retry-cost/#results) [احسب وقت المراجعة](https://a-samadi.com/ar/studies/ai-retry-cost/#review) [اختيار الطلبات](https://a-samadi.com/ar/studies/ai-retry-cost/#routing) [جرّب أسعارك](https://a-samadi.com/ar/studies/ai-retry-cost/#next) [الاستشهاد بالمثال](https://a-samadi.com/ar/studies/ai-retry-cost/#cite)
 
 [أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · تحليل وكتابة بمساعدة الذكاء الاصطناعي
 
@@ -68,6 +68,30 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-retry-cost/#page", "dateP
 فك ضغط الملف وافتح Arabic.html. أدخل مجموع دقائق المراجعة لكل المحاولات الثانية. استبعد أي مراجعة احتسبها المورد في فاتورته.
 
 إعادة المحاولة عمل جديد. أما ملخص الوكيل فقد يكرر تكلفة استدعاء مسجل. [تحقق من البنود التي تدخل في الحساب.](https://a-samadi.com/ar/tools/ai-duplicate-charges/#record)
+
+## أي طلبات فاشلة تستحق أن يعيد وكيل الذكاء الاصطناعي المحاولة فيها؟
+
+في هذه التجربة الافتراضية، نجحت المحاولة الثانية في تصحيح ٧ صور من أصل ٥٠ (١٤٪) و٣ مخططات من أصل ٢٥ (١٢٪). يوفر تصحيح كل مخطط ١٦ دولارًا من العمل اليدوي مقابل ٤ دولارات للصورة. لذلك قد تكون الفئة الأقل نجاحًا أوفر.
+
+لنفترض أن اختيار فئة واحدة يكلف ٢٠ دولارًا للدفعة كلها. تكلفة المحاولة الإضافية ٠٫٨٠ دولار قبل المراجعة. يكمل الموظفون كل طلب لم نعد محاولته أو لم ينجح بعد الإعادة. إنجاز الطلبات الـ٧٥ كلها يدويًا يكلف ٦٠٠ دولار.
+
+تكلفة إتمام الطلبات الـ٧٥ بالدولار مع احتساب العمل اليدوي المتبقي
+
+| دقائق مراجعة المخططات | إعادة المخططات فقط | إعادة الصور فقط | إعادة الفئتين |
+| --- | --- | --- | --- |
+| ٦ | ٥٩٥ | ٦٤٤ | ٥٩٩ |
+| ١٤ | ٥٩٩ | ٦٤٠ | ٥٩٩ |
+| ٢٤ | ٦٠٤ | ٦٣٥ | ٥٩٩ |
+
+إذا استغرقت مراجعة المخططات ٦ دقائق من أصل ٣٠ دقيقة لمراجعة الفئتين، تكلف إعادة المخططات وحدها ٥٩٥ دولارًا، أي أقل بأربعة دولارات من إعادة الفئتين. عند ١٤ دقيقة تتساوى الكلفتان عند ٥٩٩ دولارًا. وعند ٢٤ دقيقة ترتفع تكلفة إعادة المخططات وحدها إلى ٦٠٤ دولارات.
+
+درست ٤٤ فاتورة افتراضية وجرّبت كل التوزيعات الممكنة لوقت المراجعة بالدقائق الكاملة، وعددها ١٬٠٨٩. في ٦ فواتير لم يبقَ أي خيار هو الأقل تكلفة في جميع التوزيعات.
+
+سجّل وقت المراجعة لكل فئة على حدة، بما في ذلك المحاولات الفاشلة. تفترض المقارنة أنك تعرف فئة الطلب قبل إعادته وأن نتائج الفئة ووقت مراجعتها لا يتغيران إذا أعدتها وحدها.
+
+[تنزيل الحاسبة للعمل دون اتصال (ZIP)](https://raw.githubusercontent.com/ahmadreza-smdi/ai-workflow-cost/ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/Samadi-Retry-Routing-1.0.zip) · [جدول الحالات الـ١٬٠٨٩ (CSV)](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/routing.csv) · [طريقة الحساب والكود](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/README.ar.md)
+
+للتحقق من تكلفة كل نتيجة مقبولة وهي ٧٫٥٠ دولارات، أدخل في خانة العرض الحالي ٧٥ محاولة بسعر ٠٫٨٠ دولار للمحاولة و٣٠ دقيقة مراجعة بأجر ٣٠ دولارًا في الساعة و١٠ نتائج مقبولة. [حساب التكلفة لكل نتيجة مقبولة](https://a-samadi.com/ar/tools/compare-ai-offers/)
 
 ## كم يمكن أن يوفّر فريقك؟
 

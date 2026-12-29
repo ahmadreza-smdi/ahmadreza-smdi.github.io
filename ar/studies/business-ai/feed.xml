@@ -3,7 +3,7 @@
   <id>https://a-samadi.com/ar/studies/business-ai/feed.xml</id>
   <title>أبحاث الذكاء الاصطناعي في الأعمال · أحمدرضا صمدي</title>
   <subtitle>دراسات واختبارات ودليل شراء للفرق التي تستخدم الذكاء الاصطناعي في العمل.</subtitle>
-  <updated>2026-12-29T21:11:20Z</updated>
+  <updated>2026-12-29T22:21:11Z</updated>
   <link href="https://a-samadi.com/ar/studies/business-ai/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://a-samadi.com/ar/studies/business-ai/" rel="alternate" type="text/html" />
   <link href="https://a-samadi.com/studies/business-ai/references-ar.ris" rel="related" type="application/x-research-info-systems" hreflang="ar" title="مراجع الذكاء الاصطناعي للأعمال بالعربية (RIS)" />
@@ -11,6 +11,18 @@
     <name>أحمدرضا صمدي</name>
     <uri>https://a-samadi.com/ar/about.html</uri>
   </author>
+  <entry>
+    <id>https://a-samadi.com/ar/studies/ai-retry-cost/</id>
+    <title>متى تكون إعادة المحاولة بالذكاء الاصطناعي أوفر من إحالة العمل إلى موظف؟</title>
+    <updated>2026-12-29T22:21:11Z</updated>
+    <link href="https://a-samadi.com/ar/studies/ai-retry-cost/" rel="alternate" type="text/html" hreflang="ar" />
+    <author>
+      <name>أحمدرضا صمدي</name>
+      <uri>https://a-samadi.com/ar/about.html</uri>
+    </author>
+    <link href="https://a-samadi.com/ar/studies/ai-retry-cost/samadi-ai-retry-cost-ar.ris" rel="related" hreflang="ar" title="مرجع هذه الدراسة (RIS)" />
+    <summary>يقارن أحمدرضا صمدي تكلفة إعادة المحاولة بالذكاء الاصطناعي بإحالة العمل إلى موظف. في مثال افتراضي قد تزيد عشر نجاحات التكلفة ٣٥ دولارًا أو توفّر ٨٥ دولارًا.</summary>
+  </entry>
   <entry>
     <id>https://a-samadi.com/ar/studies/ai-property-id-search/</id>
     <title>هل يختفي الإعلان بتغيير شكل الأرقام؟</title>
@@ -70,18 +82,6 @@
     </author>
     <link href="https://a-samadi.com/ar/studies/ai-document-accuracy/samadi-ai-document-accuracy-ar.ris" rel="related" hreflang="ar" title="مرجع هذه الدراسة (RIS)" />
     <summary>يفحص أحمدرضا صمدي درجات ٧٢ مستندًا. بلغ أعلى متوسط ٩٧٫٠٢٪، لكن ٦٢ مستندًا فقط حصلت على ٩٥٪ على الأقل. جرّب الحاسبة دون اتصال باستخدام أعدادك.</summary>
-  </entry>
-  <entry>
-    <id>https://a-samadi.com/ar/studies/ai-retry-cost/</id>
-    <title>متى تكون إعادة المحاولة بالذكاء الاصطناعي أوفر من إحالة العمل إلى موظف؟</title>
-    <updated>2026-12-29T13:27:26Z</updated>
-    <link href="https://a-samadi.com/ar/studies/ai-retry-cost/" rel="alternate" type="text/html" hreflang="ar" />
-    <author>
-      <name>أحمدرضا صمدي</name>
-      <uri>https://a-samadi.com/ar/about.html</uri>
-    </author>
-    <link href="https://a-samadi.com/ar/studies/ai-retry-cost/samadi-ai-retry-cost-ar.ris" rel="related" hreflang="ar" title="مرجع هذه الدراسة (RIS)" />
-    <summary>يقارن أحمدرضا صمدي تكلفة إعادة المحاولة بالذكاء الاصطناعي بإحالة العمل إلى موظف. في مثال افتراضي قد تزيد عشر نجاحات التكلفة ٣٥ دولارًا أو توفّر ٨٥ دولارًا.</summary>
   </entry>
   <entry>
     <id>https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/</id>
