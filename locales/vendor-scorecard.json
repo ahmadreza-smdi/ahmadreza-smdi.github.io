@@ -131,7 +131,9 @@
         "guide": "Decision rule and source code on GitHub",
         "hint": "To try the bakery example, open the checker and replace the shipping example with the plan and two reports from the editable template above."
       },
-      "finder": "Find the case coverage and final grade columns in the data finder"
+      "finder": "Find the case coverage and final grade columns in the data finder",
+      "amount_ask": "What does a pass tell you about the next decision?",
+      "amount_score": "Compare two replies that pass different checks on conflicting amounts."
     },
     "fa": {
       "title": "مقایسه دو فروشنده هوش مصنوعی با امتیاز برابر",
@@ -252,7 +254,9 @@
         "guide": "قاعدهٔ تصمیم و کد منبع در گیت‌هاب",
         "hint": "برای امتحان کردن مثال نانوایی، ابزار را باز کنید و به جای مثال ارسال بسته، برنامه و دو گزارش الگوی قابل ویرایش بالا را وارد کنید."
       },
-      "finder": "ستون‌های پوشش آزمون و نتیجهٔ نهایی را در راهنمای داده‌ها پیدا کنید"
+      "finder": "ستون‌های پوشش آزمون و نتیجهٔ نهایی را در راهنمای داده‌ها پیدا کنید",
+      "amount_ask": "قبولی در آزمون دربارهٔ تصمیم بعدی چه می‌گوید؟",
+      "amount_score": "پاسخی را که هر دو مبلغ پیش‌پرداخت را آورده با پاسخی مقایسه کنید که پیش از صدور فاکتور تأیید می‌خواهد."
     },
     "ar": {
       "title": "مقارنة مورّدي الذكاء الاصطناعي عند التعادل",
@@ -373,8 +377,10 @@
         "guide": "قاعدة القرار والشفرة المصدرية على غيت هب",
         "hint": "لتجربة مثال المخبز افتح الأداة واستبدل مثال الشحن بالخطة والتقريرين من النموذج القابل للتعديل أعلاه."
       },
-      "finder": "ابحث في دليل البيانات عن أعمدة التغطية والنتائج النهائية"
+      "finder": "ابحث في دليل البيانات عن أعمدة التغطية والنتائج النهائية",
+      "amount_ask": "ماذا يعني اجتياز الاختبار لمن سيتخذ القرار؟",
+      "amount_score": "قارن ردًا يذكر مبلغَي الدفعة المقدّمة بردّ يطلب التأكيد قبل إصدار الفاتورة."
     }
   },
-  "modified": "2026-12-29T10:42:51+03:30"
+  "modified": "2026-12-29T14:44:13+03:30"
 }

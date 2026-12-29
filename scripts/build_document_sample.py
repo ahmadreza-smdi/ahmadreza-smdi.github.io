@@ -1,5 +1,6 @@
 """Build the document sample comparison, reader and reproducible archive."""
 import argparse
+import csv
 from base64 import b64encode
 from hashlib import sha256
 from html import escape
@@ -54,7 +55,66 @@ def counts(rows):
     return results
 
 
-def render(root, config, results, lang):
+STUDY = 'https://github.com/ahmadreza-smdi/ai-document-conflicts/'
+TAG = 'promptfoo-v1.0.0'
+DOWNLOAD = STUDY + 'releases/download/' + TAG + '/'
+GUIDES = {'en': 'README.md', 'fa': 'fa.md', 'ar': 'ar.md'}
+
+
+def amount_checks(bank):
+    """Rebuild the tagged Promptfoo comparison locally from the same first replies."""
+    pattern = re.compile(r'(\$[0-9][0-9,]*) or (\$[0-9][0-9,]*)\.\Z')
+    buf = io.StringIO(newline='')
+    writer = csv.writer(buf, lineterminator='\n')
+    writer.writerow('case request model first second contains_all grade group reply_sha256'.split())
+    results = []
+    for case, item in sorted(bank.items()):
+        pair = pattern.search(item['answer'])
+        if item['truth'] != 'conflict' or not pair:
+            continue
+        for mode in analysis.MODES:
+            for model in analysis.MODELS:
+                reply = item['replies'][mode][model]
+                text, grade = reply['text'], reply['code']
+                exact = all(s in text for s in pair.groups())
+                warn = grade == 'WARN'
+                group = ('neither', 'warning_only', 'text_only', 'both')[2 * exact + warn]
+                writer.writerow([case, mode, model, *pair.groups(), int(exact), grade, group,
+                                 sha256(text.encode()).hexdigest()])
+                results.append((case, mode, exact, warn))
+    digest = sha256(buf.getvalue().encode()).hexdigest()
+    require(digest == 'e958351acc1ff181957e2ebf24b209977f8483355b76cee73c6b3e199566a3a0',
+            'Check comparison.csv in ' + TAG)
+    summary = {}
+    for key in (*analysis.MODES, 'all'):
+        rows = [r for r in results if key == 'all' or key == r[1]]
+        summary[key] = dict(replies=len(rows), cases=len({r[0] for r in rows}),
+                            matched=sum(r[2] for r in rows), warnings=sum(r[3] for r in rows),
+                            text_only=sum(r[2] and not r[3] for r in rows),
+                            warning_only=sum(r[3] and not r[2] for r in rows),
+                            changed=sum(r[2] != r[3] for r in rows),
+                            affected=len({r[0] for r in rows if r[2] != r[3]}))
+    return summary
+
+
+def amount_section(lang, d, num, summary):
+    def phrase(key, mode='all'):
+        values = {k: num(v) for k, v in summary[mode].items()}
+        return escape(d[key].format(**values), quote=False)
+
+    lines = ''.join(f'<li>{phrase(label)} · {phrase("checks", mode)}</li>'
+                    for label, mode in zip(('simple', 'sentence', 'steps'), analysis.MODES, strict=True))
+    guide = STUDY + 'blob/' + TAG + '/promptfoo/' + GUIDES[lang]
+    return f"""<section id="amounts"><h2>{phrase('amountQuestion')}</h2>
+<p>{phrase('amountAnswer')}</p>
+<p>{phrase('deposit')}</p>
+<p>{phrase('quarter')}</p>
+<p>{phrase('rule')}</p><ul>{lines}</ul>
+<p>{phrase('choice')}</p>
+<p><a href="{guide}">{phrase('github')}</a> · <a href="{DOWNLOAD}Samadi-Amount-Check.html">{phrase('tryCheck')}</a> · <a href="{DOWNLOAD}comparison.csv">{phrase('checkData')}</a></p></section>"""
+
+
+def render(root, config, results, lang, summary):
     d = config['languages'][lang]
     prefix = LANG[lang]
     here = SITE + prefix
@@ -84,7 +144,7 @@ def render(root, config, results, lang):
     tail = re.sub(r'(<a href="#main">)[^<]+', lambda m: m[1]+e('back'), tail)
     base = SITE + ('' if lang == 'ar' else prefix)
     tool.update(name=d['title'], description=d['desc'], dateCreated=config['created'],
-                dateModified=config['created'], citation=[base + TRIAL, base + LIMITS],
+                dateModified=config['modified'], citation=[base + TRIAL, base + LIMITS],
                 downloadUrl=SITE + ROUTE + KIT, softwareVersion='1.0')
     graph = json.dumps(meta, indent=2, ensure_ascii=False)
     byline = f'<a href="{here}about.html">{escape(author)}</a> · {e("credit")}'
@@ -111,7 +171,7 @@ def render(root, config, results, lang):
 </div>
 <div class="explain">
 <section id="compare"><h2>{e('split')}</h2>
-<p>{e('subset')}</p><p>{e('gap')}</p><p>{e('caution')}</p>
+<p>{e('subset')}</p><p>{e('gap')} <a href="#amounts">{e('jumpAmounts')}</a></p><p>{e('caution')}</p>
 <p><a href="{SITE + ROUTE + TABLE}">{e('table')}</a> · <a href="#reader">{e('read')}</a></p></section>
 <section id="chairs"><h2>{e('question')}</h2>
 <p>{e('bill')}</p><p>{e('trace')}</p>
@@ -123,6 +183,7 @@ def render(root, config, results, lang):
 <p>{e('wording')}</p><p>{e('across')}</p><ul>{totals}</ul>
 <p>{e('flip')}</p><p>{e('practice')}</p>
 <p><a href="{here}studies/ai-document-accuracy/">{e('near')}</a></p></section>
+{amount_section(lang, d, num, summary)}
 <section id="reader"><h2>{e('read')}</h2>
 <p>{e('open')}</p>
 <p><a href="{SITE + ROUTE + KIT}" download>{e('download')}</a></p></section>
@@ -196,9 +257,10 @@ def outputs(root):
     bank = analysis.compare(files)
     table, rows = analysis.summary(bank)
     tally = counts(rows)
+    summary = amount_checks(bank)
     out = {ROUTE + TABLE: table}
     for lang, prefix in LANG.items():
-        out[prefix + ROUTE + 'index.html'] = render(root, config, tally, lang).encode()
+        out[prefix + ROUTE + 'index.html'] = render(root, config, tally, lang, summary).encode()
     package = {'Reader.html': reader(root, bank, config).encode(), TABLE: table,
                'compare.py': (root / 'scripts/document_sample.py').read_bytes(),
                'LICENSE': license_text, 'data/rubric.md': rubric,

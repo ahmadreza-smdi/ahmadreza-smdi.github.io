@@ -196,7 +196,8 @@ def render(root, meta, lang, first, fractions):
 {results}
 <p>{e('read')}</p>
 <p>{e('limit')}</p>
-<h3>{e('decision')}</h3><p>{e('advice')}</p></section>
+<h3>{e('decision')}</h3><p>{e('advice')}</p>
+<p>{e('amount_ask')} {link(here+'tools/ai-document-sample/#amounts','amount_score')}</p></section>
 <section class="narrow" id="scorecard"><h2>{e('get')}</h2>
 <p>{e('step')}</p>
 <div class="actions">{link(FILES+'Samadi-Twelve-Decisions.html','reader')} {link(FILES+'Samadi-Twelve-Files-1.0.zip','test')} {link(FILES+'Samadi-Twelve-Decisions-1.0.zip','answers')}</div>

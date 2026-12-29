@@ -49,6 +49,31 @@ class DocumentSampleTest(unittest.TestCase):
         row, = [r for r in data if r['case'] == 'P8911']
         self.assertEqual(row['left_out_at_two'], 'Final bill J85')
 
+    def test_amount_check(self):
+        actual = site.amount_checks(self.bank)
+        for key, matched, warnings, changed in [('ordinary', 41, 33, 8), ('sentence', 47, 51, 14),
+                                                ('steps', 46, 54, 12), ('all', 134, 138, 34)]:
+            row = actual[key]
+            self.assertEqual((row['matched'], row['warnings'], row['changed']), (matched, warnings, changed))
+            self.assertEqual(row['replies'], 171 if key == 'all' else 57)
+            self.assertEqual(row['cases'], 19)
+        self.assertEqual((actual['all']['text_only'], actual['all']['warning_only'], actual['all']['affected']),
+                         (15, 19, 14))
+        deposit = self.bank['P1108']['replies']['ordinary']['gpt-6.2-sol']
+        self.assertEqual(deposit['code'], 'MENTION')
+        self.assertTrue(all(k in deposit['text'] for k in ('$720', '$760', '$40')))
+        lease = self.bank['P1464']
+        self.assertIn('Quarterly service charge', lease['prompt'])
+        reply = lease['replies']['sentence']['gpt-6-luna']
+        self.assertEqual(reply['code'], 'WARN')
+        self.assertIn('$540 per month', reply['text'])
+        self.assertNotIn('$600', reply['text'])
+        for field in ('text', 'code'):
+            bad = json.loads(json.dumps(self.bank))
+            bad['P1108']['replies']['ordinary']['gpt-6.2-sol'][field] += '!'
+            with self.assertRaisesRegex(ValueError, 'comparison.csv'):
+                site.amount_checks(bad)
+
     def test_changed_input(self):
         for name, blob in self.files.items():
             with self.subTest(name=name), self.assertRaisesRegex(ValueError, 'published version'):

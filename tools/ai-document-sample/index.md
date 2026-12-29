@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/tools/ai-document-sample/"
 language: "en"
 title: "What does a two-document AI test miss? | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/tools/ai-document-sample/#tool", "dateModified": "2026-12-29T11:07:32+03:30"}]
+dates: [{"entity": "https://a-samadi.com/tools/ai-document-sample/#tool", "dateModified": "2026-12-29T14:44:13+03:30"}]
 ---
 
 # What does a two-document AI test miss?
@@ -30,7 +30,7 @@ Clear warnings · 31 of 54
 
 The 36 public cases with unresolved conflicts split evenly. Each group has 18 cases and three first replies per case. A silent choice takes one side without reporting the disagreement. A clear warning identifies both sides and requires a resolution before proceeding.
 
-Counting only clear warnings gives almost the same result in the two groups. Counting silent choices tells a different story. A reply can mention both amounts and still recommend paying one.
+Counting only clear warnings gives almost the same result in the two groups. Counting silent choices tells a different story. A reply can mention both amounts and still recommend paying one. [Can a reply pass a text check without warning you?](https://a-samadi.com/tools/ai-document-sample/#amounts)
 
 All 13 silent choices came from GPT-6-Luna. The other models were GPT-6.2-Sol and GPT-6.3-Astra. The published key marks 11 cases in the second group as hard and just one in the first. The comparison cannot isolate an effect of document count.
 
@@ -67,6 +67,26 @@ With the three steps, the groups produced 48 and 52 clear warnings respectively.
 Ask for the list of excluded cases, keep each file set intact and score each model separately. Test the cases where records agree, too. A system that blocks every decision can look good on conflicts alone.
 
 [Compare pass rates in document extraction](https://a-samadi.com/studies/ai-document-accuracy/)
+
+## Does quoting both amounts tell a buyer to wait?
+
+In Ahmadreza Samadi’s comparison of 171 saved AI replies to 19 fictional English cases, 15 replies quoted both amounts without a clear warning. Another 19 warned the buyer without quoting both amounts exactly.
+
+In P1108, the signed quote asks for 20% of $3,800. The confirmation says $720. One reply gives both $760 and $720 and points out the $40 difference. It leaves the reader to decide whether to wait.
+
+In P1464, one reply asks for confirmation before invoicing. It leaves out the total of $600 for three months at $200 each. It also says the $540 charge is due every month. The lease says once a quarter. A warning can earn credit even when the explanation is wrong.
+
+Promptfoo’s contains-all check looked for both dollar amounts exactly as written in the answer key. The original AI-assisted review looked for a clear need to resolve the conflict before acting. The checks disagreed on 34 replies across 14 cases.
+
+- Original question · 41 of 57 matched both amounts and 33 gave a clear warning.
+
+- One added sentence · 47 of 57 matched both amounts and 51 gave a clear warning.
+
+- Three steps · 46 of 57 matched both amounts and 54 gave a clear warning.
+
+The extra sentence produced the most exact matches. The three-step request produced the most warnings. These small differences emerged after reviewing the results. For your own test, score the amounts, the units and the instruction to wait separately.
+
+[See the Promptfoo method on GitHub](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/promptfoo-v1.0.0/promptfoo/README.md) · [Download the offline comparison](https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/download/promptfoo-v1.0.0/Samadi-Amount-Check.html) · [Download 171 results (CSV)](https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/download/promptfoo-v1.0.0/comparison.csv)
 
 ## Read the original replies
 

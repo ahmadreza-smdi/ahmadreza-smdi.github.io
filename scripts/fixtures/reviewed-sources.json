@@ -6731,12 +6731,13 @@
     ]
   },
   "ar/studies/ai-vendor-scorecard/index.html": {
-    "prose_sha256": "9e7303366b50c204d593a788e40ccd888e36aa3792aab2d60cd31ab79a5bd57d",
+    "prose_sha256": "bca3d9bad9892bdab1059cdb3a5ed987afb03124b0957b2018e35f93a6368738",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/ar/studies/ai-transport-storage-eu/#compare-files",
       "https://a-samadi.com/ar/studies/ai-real-estate-eu/#compare-files",
       "https://a-samadi.com/studies/ai-vendor-scorecard/two-checks.csv",
+      "https://a-samadi.com/ar/tools/ai-document-sample/#amounts",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/ar.md",
       "https://a-samadi.com/studies/ai-vendor-scorecard/Samadi-Vendor-Template-1.0.zip",
       "https://a-samadi.com/studies/ai-vendor-scorecard/case-coverage.csv",
@@ -6780,6 +6781,12 @@
         "sha256": "eeacb0ce54dbf22b73f0110f8c359e5b8a90bbdf8e3792abd7dd2d63fb4bf941",
         "sources": [
           "https://a-samadi.com/studies/ai-vendor-scorecard/two-checks.csv"
+        ]
+      },
+      {
+        "sha256": "eb5e79552ff18ab863d0d95972af1c9fa38d1dafd3a186a14776acc286b3c36e",
+        "sources": [
+          "https://a-samadi.com/ar/tools/ai-document-sample/#amounts"
         ]
       },
       {
@@ -6869,12 +6876,13 @@
     ]
   },
   "fa/studies/ai-vendor-scorecard/index.html": {
-    "prose_sha256": "90a5247df83a0e31aeb635e5ed19fa7d25a8bbd1201f084d7db4a585b2011acf",
+    "prose_sha256": "c7834e78ac95a9d3fa058be05b3c78a029fea771865f87e7824bc28d33dd5ce0",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/fa/studies/ai-transport-storage-eu/#compare-files",
       "https://a-samadi.com/fa/studies/ai-real-estate-eu/#compare-files",
       "https://a-samadi.com/studies/ai-vendor-scorecard/two-checks.csv",
+      "https://a-samadi.com/fa/tools/ai-document-sample/#amounts",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/fa.md",
       "https://a-samadi.com/studies/ai-vendor-scorecard/Samadi-Vendor-Template-1.0.zip",
       "https://a-samadi.com/studies/ai-vendor-scorecard/case-coverage.csv",
@@ -6918,6 +6926,12 @@
         "sha256": "dc7d010741b08b7430fd6c667125851019d0f416fe190bb954b39cd13bd7653f",
         "sources": [
           "https://a-samadi.com/studies/ai-vendor-scorecard/two-checks.csv"
+        ]
+      },
+      {
+        "sha256": "e07a56b4eafcf5327293ee472b2db6769d9d5776cba391b31fd0e73575119d58",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-document-sample/#amounts"
         ]
       },
       {
@@ -7007,12 +7021,13 @@
     ]
   },
   "studies/ai-vendor-scorecard/index.html": {
-    "prose_sha256": "271ef1ed466ce8ea99b7e5c5b15413dc7dac41be9c860b56d4841c2c40740f7c",
+    "prose_sha256": "3a28056b5e76402ca0349d84093c0efa28f4d54a4797f459e4a8b1105fb1902b",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/studies/ai-transport-storage-eu/#compare-files",
       "https://a-samadi.com/studies/ai-real-estate-eu/#compare-files",
       "https://a-samadi.com/studies/ai-vendor-scorecard/two-checks.csv",
+      "https://a-samadi.com/tools/ai-document-sample/#amounts",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/README.md",
       "https://a-samadi.com/studies/ai-vendor-scorecard/Samadi-Vendor-Template-1.0.zip",
       "https://a-samadi.com/studies/ai-vendor-scorecard/case-coverage.csv",
@@ -7056,6 +7071,12 @@
         "sha256": "9e1571ad1e823f70608da53dd594b7be8c9509921010294e0dbced7a6746c2f6",
         "sources": [
           "https://a-samadi.com/studies/ai-vendor-scorecard/two-checks.csv"
+        ]
+      },
+      {
+        "sha256": "4e31918791d13b52276be682d2d6b19b78571a1f20d162ae65497bcb675436df",
+        "sources": [
+          "https://a-samadi.com/tools/ai-document-sample/#amounts"
         ]
       },
       {
@@ -10465,9 +10486,10 @@
     ]
   },
   "tools/ai-document-sample/index.html": {
-    "prose_sha256": "6a4ec57f5920089e5ad9e6e8d7f8a2924b37ba1e2c8425783daab045b688332f",
+    "prose_sha256": "bf3056780187aa23cbfe3c825770c4dcc1a52422ea3a389f03a063aa40017f3f",
     "references": [
       "https://a-samadi.com/about.html",
+      "#amounts",
       "https://a-samadi.com/tools/ai-document-sample/comparison.csv",
       "#reader",
       "https://a-samadi.com/studies/ai-document-conflicts/rebuild.zip",
@@ -10475,6 +10497,9 @@
       "https://a-samadi.com/studies/ai-summary-missing-clauses/limits.csv",
       "https://a-samadi.com/studies/ai-summary-missing-clauses/reproduce.zip",
       "https://a-samadi.com/studies/ai-document-accuracy/",
+      "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/promptfoo-v1.0.0/promptfoo/README.md",
+      "https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/download/promptfoo-v1.0.0/Samadi-Amount-Check.html",
+      "https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/download/promptfoo-v1.0.0/comparison.csv",
       "https://a-samadi.com/tools/ai-document-sample/Samadi-Document-Sample-1.0.zip",
       "https://a-samadi.com/studies/ai-document-conflicts/",
       "https://a-samadi.com/studies/ai-document-conflicts/breakdown.csv",
@@ -10485,6 +10510,12 @@
         "sha256": "14c7bcc0ec039f9b14e3a182774482e295e34128a84a64e58adecede17769ad2",
         "sources": [
           "https://a-samadi.com/about.html"
+        ]
+      },
+      {
+        "sha256": "edc5629ab0ae5500ecbc1c06c20b161e0d26b5845a7627097715501f0b039880",
+        "sources": [
+          "#amounts"
         ]
       },
       {
@@ -10515,6 +10546,14 @@
         ]
       },
       {
+        "sha256": "94c879e0361429759ff5e2acbc59ef9fd52c6abd21152c8cb311b1731ae770e1",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/promptfoo-v1.0.0/promptfoo/README.md",
+          "https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/download/promptfoo-v1.0.0/Samadi-Amount-Check.html",
+          "https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/download/promptfoo-v1.0.0/comparison.csv"
+        ]
+      },
+      {
         "sha256": "892ce1b1edbf04b973a31735509723c6bc3c480cb70ea85aafaba52c3db6b961",
         "sources": [
           "https://a-samadi.com/tools/ai-document-sample/Samadi-Document-Sample-1.0.zip"
@@ -10536,9 +10575,10 @@
     ]
   },
   "fa/tools/ai-document-sample/index.html": {
-    "prose_sha256": "2750a37d8cf8fabea9b5067d55a2bc8577e03bc0c1c368e886b88cac305880c1",
+    "prose_sha256": "21eac6b25b212c99124c9a0e64a5750c595e2b4e13fa64b326404013671d4594",
     "references": [
       "https://a-samadi.com/fa/about.html",
+      "#amounts",
       "https://a-samadi.com/tools/ai-document-sample/comparison.csv",
       "#reader",
       "https://a-samadi.com/studies/ai-document-conflicts/rebuild.zip",
@@ -10546,6 +10586,9 @@
       "https://a-samadi.com/studies/ai-summary-missing-clauses/limits.csv",
       "https://a-samadi.com/studies/ai-summary-missing-clauses/reproduce.zip",
       "https://a-samadi.com/fa/studies/ai-document-accuracy/",
+      "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/promptfoo-v1.0.0/promptfoo/fa.md",
+      "https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/download/promptfoo-v1.0.0/Samadi-Amount-Check.html",
+      "https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/download/promptfoo-v1.0.0/comparison.csv",
       "https://a-samadi.com/tools/ai-document-sample/Samadi-Document-Sample-1.0.zip",
       "https://a-samadi.com/fa/studies/ai-document-conflicts/",
       "https://a-samadi.com/studies/ai-document-conflicts/breakdown.csv",
@@ -10556,6 +10599,12 @@
         "sha256": "172d2d372b30441943707a2b8b6f64b72e2f60b6f18a762549146143c3ec6cf3",
         "sources": [
           "https://a-samadi.com/fa/about.html"
+        ]
+      },
+      {
+        "sha256": "19bc6c6810c740174b82994dd1e834fc863f8453786cfdde42895ddfbf11e83f",
+        "sources": [
+          "#amounts"
         ]
       },
       {
@@ -10586,6 +10635,14 @@
         ]
       },
       {
+        "sha256": "6103dfd865a8aad17744880a8a7f19d48fd34b8a7a45cc584f16a7a2dd0023e5",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/promptfoo-v1.0.0/promptfoo/fa.md",
+          "https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/download/promptfoo-v1.0.0/Samadi-Amount-Check.html",
+          "https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/download/promptfoo-v1.0.0/comparison.csv"
+        ]
+      },
+      {
         "sha256": "9a11c7cd70ad09106c643dbf7c925a2979fb1f9f44915be518420200bfd1089a",
         "sources": [
           "https://a-samadi.com/tools/ai-document-sample/Samadi-Document-Sample-1.0.zip"
@@ -10607,9 +10664,10 @@
     ]
   },
   "ar/tools/ai-document-sample/index.html": {
-    "prose_sha256": "fd0708f87195a53be847e0102a187316cbf2287d06bdf074fb4f2ffb894b68c6",
+    "prose_sha256": "7dbed530b195dc3ced780a1b093b683e5d130fa6e717ece36c530a8e6e37a01b",
     "references": [
       "https://a-samadi.com/ar/about.html",
+      "#amounts",
       "https://a-samadi.com/tools/ai-document-sample/comparison.csv",
       "#reader",
       "https://a-samadi.com/studies/ai-document-conflicts/rebuild.zip",
@@ -10617,6 +10675,9 @@
       "https://a-samadi.com/studies/ai-summary-missing-clauses/limits.csv",
       "https://a-samadi.com/studies/ai-summary-missing-clauses/reproduce.zip",
       "https://a-samadi.com/ar/studies/ai-document-accuracy/",
+      "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/promptfoo-v1.0.0/promptfoo/ar.md",
+      "https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/download/promptfoo-v1.0.0/Samadi-Amount-Check.html",
+      "https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/download/promptfoo-v1.0.0/comparison.csv",
       "https://a-samadi.com/tools/ai-document-sample/Samadi-Document-Sample-1.0.zip",
       "https://a-samadi.com/studies/ai-document-conflicts/",
       "https://a-samadi.com/studies/ai-document-conflicts/breakdown.csv",
@@ -10627,6 +10688,12 @@
         "sha256": "70624b9c1a9cb74f0fb0ad4abdec98a97c7b3f54fe14f36a4cfcd430a1d2210e",
         "sources": [
           "https://a-samadi.com/ar/about.html"
+        ]
+      },
+      {
+        "sha256": "3995edac2f794221ade8c839bc85ad98c23cfd90c3473f9b4ddb54ee4cc5c6cc",
+        "sources": [
+          "#amounts"
         ]
       },
       {
@@ -10654,6 +10721,14 @@
         "sha256": "4adbcc2195c44539ce6cdd9a77864bc7363b1d9c24cee98d4b701fdd6c42793d",
         "sources": [
           "https://a-samadi.com/ar/studies/ai-document-accuracy/"
+        ]
+      },
+      {
+        "sha256": "eeb8a964e15179ad2ea989227edd3b7af903d716c0d9d95559993aed3fccf92f",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/promptfoo-v1.0.0/promptfoo/ar.md",
+          "https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/download/promptfoo-v1.0.0/Samadi-Amount-Check.html",
+          "https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/download/promptfoo-v1.0.0/comparison.csv"
         ]
       },
       {

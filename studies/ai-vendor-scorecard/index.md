@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-vendor-scorecard/"
 language: "en"
 title: "AI vendor scorecard for tied results | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-29T10:42:51+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-29T14:44:13+03:30"}]
 ---
 
 AI vendor scorecard · Fictional trial
@@ -65,6 +65,8 @@ These are counts of possible pairs. If you draw uniformly within a row, the frac
 ### What to ask before buying
 
 Ask each supplier to show the source for one approval and one rejection they agree on. If a mistaken approval could release a shipment, check that record directly. Keep required checks in place.
+
+What does a pass tell you about the next decision? [Compare two replies that pass different checks on conflicting amounts.](https://a-samadi.com/tools/ai-document-sample/#amounts)
 
 ## Run a trial with twelve decisions
 

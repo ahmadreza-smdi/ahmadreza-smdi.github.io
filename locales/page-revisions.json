@@ -1656,5 +1656,17 @@
       "fa/tools/ai-pilot-checklist/index.html",
       "ar/tools/ai-pilot-checklist/index.html"
     ]
+  },
+  {
+    "source_base": "546cb82a2c126313089cd6494cd8aaf3e77296f3",
+    "modified": "2026-12-29T14:44:13+03:30",
+    "paths": [
+      "tools/ai-document-sample/index.html",
+      "fa/tools/ai-document-sample/index.html",
+      "ar/tools/ai-document-sample/index.html",
+      "studies/ai-vendor-scorecard/index.html",
+      "fa/studies/ai-vendor-scorecard/index.html",
+      "ar/studies/ai-vendor-scorecard/index.html"
+    ]
   }
 ]

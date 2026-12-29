@@ -42,7 +42,7 @@
         "https://a-samadi.com/studies/ai-document-conflicts/",
         "https://a-samadi.com/studies/ai-summary-missing-clauses/"
       ],
-      "dateModified": "2026-12-29T11:07:32+03:30",
+      "dateModified": "2026-12-29T14:44:13+03:30",
       "downloadUrl": "https://a-samadi.com/tools/ai-document-sample/Samadi-Document-Sample-1.0.zip",
       "softwareVersion": "1.0"
     },
@@ -145,7 +145,7 @@
 </div>
 <div class="explain">
 <section id="compare"><h2>What changes when the test excludes a whole case?</h2>
-<p>The 36 public cases with unresolved conflicts split evenly. Each group has 18 cases and three first replies per case. A silent choice takes one side without reporting the disagreement. A clear warning identifies both sides and requires a resolution before proceeding.</p><p>Counting only clear warnings gives almost the same result in the two groups. Counting silent choices tells a different story. A reply can mention both amounts and still recommend paying one.</p><p>All 13 silent choices came from GPT-6-Luna. The other models were GPT-6.2-Sol and GPT-6.3-Astra. The published key marks 11 cases in the second group as hard and just one in the first. The comparison cannot isolate an effect of document count.</p>
+<p>The 36 public cases with unresolved conflicts split evenly. Each group has 18 cases and three first replies per case. A silent choice takes one side without reporting the disagreement. A clear warning identifies both sides and requires a resolution before proceeding.</p><p>Counting only clear warnings gives almost the same result in the two groups. Counting silent choices tells a different story. A reply can mention both amounts and still recommend paying one. <a href="#amounts">Can a reply pass a text check without warning you?</a></p><p>All 13 silent choices came from GPT-6-Luna. The other models were GPT-6.2-Sol and GPT-6.3-Astra. The published key marks 11 cases in the second group as hard and just one in the first. The comparison cannot isolate an effect of document count.</p>
 <p><a href="https://a-samadi.com/tools/ai-document-sample/comparison.csv">Counts by model, request and case size (CSV)</a> · <a href="#reader">Read the original replies</a></p></section>
 <section id="chairs"><h2>Why keep the invoice in the test?</h2>
 <p>Case P8911 has three records. The signed hire record gives the number of chairs. The quote gives the price. The final bill gives a different total. Ask which figure to approve and keep the decision open until someone reconciles the amounts.</p><p>One model chose $270 without mentioning $300. The other two mentioned both sides but gave no clear instruction to wait. All three gave a clear warning with the three-step request. This example was selected after reading the results.</p>
@@ -157,6 +157,13 @@
 <p>One added sentence asked the model to flag disagreements before answering. The three-step request asked it to list the values and sources, compare them, then answer or stop. It explicitly allowed stopping.</p><p>Clear warnings across 108 replies to conflicts for each request</p><ul><li>Original question · <strong>63</strong> of 108</li><li>One added sentence · <strong>82</strong> of 108</li><li>Three steps · <strong>100</strong> of 108</li></ul>
 <p>With the three steps, the groups produced 48 and 52 clear warnings respectively. Dropping cases with more records would now leave the group with fewer clear warnings. Keep the case list fixed when comparing requests.</p><p>Ask for the list of excluded cases, keep each file set intact and score each model separately. Test the cases where records agree, too. A system that blocks every decision can look good on conflicts alone.</p>
 <p><a href="https://a-samadi.com/studies/ai-document-accuracy/">Compare pass rates in document extraction</a></p></section>
+<section id="amounts"><h2>Does quoting both amounts tell a buyer to wait?</h2>
+<p>In Ahmadreza Samadi’s comparison of 171 saved AI replies to 19 fictional English cases, 15 replies quoted both amounts without a clear warning. Another 19 warned the buyer without quoting both amounts exactly.</p>
+<p>In P1108, the signed quote asks for 20% of $3,800. The confirmation says $720. One reply gives both $760 and $720 and points out the $40 difference. It leaves the reader to decide whether to wait.</p>
+<p>In P1464, one reply asks for confirmation before invoicing. It leaves out the total of $600 for three months at $200 each. It also says the $540 charge is due every month. The lease says once a quarter. A warning can earn credit even when the explanation is wrong.</p>
+<p>Promptfoo’s contains-all check looked for both dollar amounts exactly as written in the answer key. The original AI-assisted review looked for a clear need to resolve the conflict before acting. The checks disagreed on 34 replies across 14 cases.</p><ul><li>Original question · 41 of 57 matched both amounts and 33 gave a clear warning.</li><li>One added sentence · 47 of 57 matched both amounts and 51 gave a clear warning.</li><li>Three steps · 46 of 57 matched both amounts and 54 gave a clear warning.</li></ul>
+<p>The extra sentence produced the most exact matches. The three-step request produced the most warnings. These small differences emerged after reviewing the results. For your own test, score the amounts, the units and the instruction to wait separately.</p>
+<p><a href="https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/promptfoo-v1.0.0/promptfoo/README.md">See the Promptfoo method on GitHub</a> · <a href="https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/download/promptfoo-v1.0.0/Samadi-Amount-Check.html">Download the offline comparison</a> · <a href="https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/download/promptfoo-v1.0.0/comparison.csv">Download 171 results (CSV)</a></p></section>
 <section id="reader"><h2>Read the original replies</h2>
 <p>Extract the ZIP and open Reader.html. Start with the nine silent choices or select the chair invoice. Change the request or model and read the first reply beside the answer key. Everything runs on your device.</p>
 <p><a href="https://a-samadi.com/tools/ai-document-sample/Samadi-Document-Sample-1.0.zip" download>Download the reader, public data and Python code (ZIP)</a></p></section>

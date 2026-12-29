@@ -52,7 +52,18 @@
       "credit": "Prepared with AI assistance. No independent review.",
       "skip": "Skip to content",
       "back": "Back to top",
-      "name": "Ahmadreza Samadi"
+      "name": "Ahmadreza Samadi",
+      "jumpAmounts": "Can a reply pass a text check without warning you?",
+      "amountQuestion": "Does quoting both amounts tell a buyer to wait?",
+      "amountAnswer": "In Ahmadreza Samadi’s comparison of {replies} saved AI replies to {cases} fictional English cases, {text_only} replies quoted both amounts without a clear warning. Another {warning_only} warned the buyer without quoting both amounts exactly.",
+      "deposit": "In P1108, the signed quote asks for 20% of $3,800. The confirmation says $720. One reply gives both $760 and $720 and points out the $40 difference. It leaves the reader to decide whether to wait.",
+      "quarter": "In P1464, one reply asks for confirmation before invoicing. It leaves out the total of $600 for three months at $200 each. It also says the $540 charge is due every month. The lease says once a quarter. A warning can earn credit even when the explanation is wrong.",
+      "rule": "Promptfoo’s contains-all check looked for both dollar amounts exactly as written in the answer key. The original AI-assisted review looked for a clear need to resolve the conflict before acting. The checks disagreed on {changed} replies across {affected} cases.",
+      "checks": "{matched} of {replies} matched both amounts and {warnings} gave a clear warning.",
+      "choice": "The extra sentence produced the most exact matches. The three-step request produced the most warnings. These small differences emerged after reviewing the results. For your own test, score the amounts, the units and the instruction to wait separately.",
+      "github": "See the Promptfoo method on GitHub",
+      "tryCheck": "Download the offline comparison",
+      "checkData": "Download {replies} results (CSV)"
     },
     "fa": {
       "title": "آزمون دو سندی هوش مصنوعی چه کم دارد؟",
@@ -100,7 +111,18 @@
       "credit": "تهیه‌شده با کمک هوش مصنوعی، بدون بازبینی مستقل",
       "skip": "رفتن به محتوا",
       "back": "بازگشت به بالا",
-      "name": "احمدرضا صمدی"
+      "name": "احمدرضا صمدی",
+      "jumpAmounts": "آیا پاسخ می‌تواند در آزمون متنی قبول شود و هشداری ندهد؟",
+      "amountQuestion": "آیا با ذکر هر دو مبلغ، خریدار متوجه می‌شود که باید دست نگه دارد؟",
+      "amountAnswer": "احمدرضا صمدی {replies} پاسخ ذخیره‌شدهٔ هوش مصنوعی را دربارهٔ {cases} مورد فرضی انگلیسی بررسی کرد. در {text_only} پاسخ هر دو مبلغ آمده بود اما هشدار روشنی وجود نداشت. در {warning_only} پاسخ دیگر، مدل هشدار داد ولی هر دو مبلغ را عیناً ننوشت.",
+      "deposit": "در مورد P1108، پیش‌پرداخت در پیشنهاد امضاشده ۲۰ درصد از ۳٬۸۰۰ دلار است. تأییدیهٔ رزرو مبلغ ۷۲۰ دلار را نشان می‌دهد. یکی از پاسخ‌ها هم ۷۶۰ دلار و هم ۷۲۰ دلار را ذکر می‌کند و اختلاف ۴۰ دلاری را توضیح می‌دهد. تصمیم دربارهٔ توقف پرداخت را به خواننده واگذار می‌کند.",
+      "quarter": "در مورد P1464، مدل پیش از صدور فاکتور درخواست تأیید می‌کند. مجموع سه پرداخت ۲۰۰ دلاری، یعنی ۶۰۰ دلار، را نمی‌نویسد. مبلغ ۵۴۰ دلار را هم ماهانه اعلام می‌کند، در حالی که طبق اجاره‌نامه این مبلغ برای سه ماه است. ممکن است پاسخ بابت هشدار امتیاز بگیرد و توضیحش اشتباه باشد.",
+      "rule": "آزمون contains-all در Promptfoo بررسی کرد که آیا هر دو مبلغ دلاری عیناً به شکل درج‌شده در کلید پاسخ آمده‌اند. در ارزیابی اولیه با کمک هوش مصنوعی، ملاک این بود که پاسخ به‌روشنی حل اختلاف را پیش‌شرط اقدام بداند. نتیجهٔ دو آزمون در {changed} پاسخ از {affected} مورد متفاوت بود.",
+      "checks": "از {replies} پاسخ، {matched} پاسخ هر دو مبلغ را عیناً آوردند و {warnings} پاسخ هشدار روشنی دادند.",
+      "choice": "با افزودن یک جمله، بیشترین تعداد تطابق دقیق به دست آمد. با درخواست سه‌مرحله‌ای، تعداد هشدارهای روشن بیشتر بود. این تفاوت‌های کوچک پس از بررسی نتایج به چشم آمدند. در آزمون خودتان به مبلغ، واحد و توصیه به صبر کردن جداگانه امتیاز بدهید.",
+      "github": "روش آزمون با Promptfoo در گیت‌هاب",
+      "tryCheck": "دریافت ابزار مقایسهٔ آفلاین",
+      "checkData": "دریافت {replies} نتیجه در قالب CSV"
     },
     "ar": {
       "title": "ماذا يغفل اختبار الذكاء الاصطناعي بمستندين؟",
@@ -148,7 +170,18 @@
       "credit": "أُعدّ بمساعدة الذكاء الاصطناعي من دون مراجعة مستقلة.",
       "skip": "انتقل إلى المحتوى",
       "back": "العودة إلى الأعلى",
-      "name": "أحمدرضا صمدي"
+      "name": "أحمدرضا صمدي",
+      "jumpAmounts": "هل يمكن أن يجتاز الرد اختبار النص من دون تحذير؟",
+      "amountQuestion": "هل يفهم المشتري من ذكر المبلغين أن عليه الانتظار؟",
+      "amountAnswer": "قارن أحمدرضا صمدي {replies} ردًا محفوظًا للذكاء الاصطناعي على {cases} حالة افتراضية بالإنجليزية. ورد المبلغان في {text_only} ردًا من دون تحذير واضح. وفي {warning_only} ردًا آخر تلقّى المشتري تحذيرًا واضحًا من دون أن يرد المبلغان معًا بالصيغة نفسها.",
+      "deposit": "في الحالة P1108، يحدّد عرض السعر الموقّع الدفعة المقدّمة بنسبة ٢٠٪ من ٣٬٨٠٠ دولار. ويذكر تأكيد الحجز ٧٢٠ دولارًا. أورد أحد الردود المبلغين، ٧٦٠ و٧٢٠ دولارًا، وبيّن أن الفارق ٤٠ دولارًا. وترك للقارئ أن يقرّر إن كان عليه الانتظار.",
+      "quarter": "في الحالة P1464، طلب أحد الردود التأكيد قبل إصدار الفاتورة. وأغفل مجموع ثلاث دفعات بقيمة ٢٠٠ دولار لكلّ منها، أي ٦٠٠ دولار. كما اعتبر أن مبلغ ٥٤٠ دولارًا يُدفع شهريًا مع أن عقد الإيجار يحدّد الرسوم لكل ثلاثة أشهر. قد يحصل الرد على نقطة التحذير رغم خطأ التفسير.",
+      "rule": "بحث اختبار contains-all في Promptfoo عن المبلغين بالدولار كما كُتبا في مفتاح الإجابة. وفي التقييم الأصلي بمساعدة الذكاء الاصطناعي كان المعيار أن يوضح الرد ضرورة حل التعارض قبل التصرّف. اختلف التقييمان في {changed} ردًا شملت {affected} حالة.",
+      "checks": "من أصل {replies} ردًا، طابق {matched} المبلغين حرفيًا وقدّم {warnings} تحذيرًا واضحًا.",
+      "choice": "حقّقت إضافة جملة واحدة أكبر عدد من المطابقات الحرفية. وسجّل طلب الخطوات الثلاث أكبر عدد من التحذيرات. ظهرت هذه الفروق الصغيرة عند مراجعة النتائج. في اختبارك، قيّم المبالغ والوحدات وطلب الانتظار كلًّا على حدة.",
+      "github": "طريقة الاختبار باستخدام Promptfoo على GitHub",
+      "tryCheck": "نزّل أداة المقارنة للعمل دون اتصال",
+      "checkData": "نزّل نتائج الردود البالغ عددها {replies} بصيغة CSV"
     }
   },
   "reader": {
@@ -284,5 +317,6 @@
       "name": "أحمدرضا صمدي",
       "digits": "٠١٢٣٤٥٦٧٨٩"
     }
-  }
+  },
+  "modified": "2026-12-29T14:44:13+03:30"
 }
