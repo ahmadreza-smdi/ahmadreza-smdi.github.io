@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/watch/business-ai-evaluation-cases.html"
 language: "en"
 title: "How to test an AI support demo | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/assets/writing/business-ai-evaluation-cases/film.mp4#video", "uploadDate": "2026-10-28T21:00:09+03:30"}, {"entity": "https://a-samadi.com/watch/business-ai-evaluation-cases.html#webpage", "dateModified": "2026-12-21T18:47:50+03:30"}]
+dates: [{"entity": "https://a-samadi.com/assets/writing/business-ai-evaluation-cases/film.mp4#video", "uploadDate": "2026-10-28T21:00:09+03:30"}, {"entity": "https://a-samadi.com/watch/business-ai-evaluation-cases.html#webpage", "dateModified": "2026-12-29T07:05:18+03:30"}]
 ---
 
 # Watch the bakery order the AI demo missed
@@ -29,6 +29,8 @@ Two fictional orders arrive at 9 am. Both customers ask to move pickup from 3 pm
 Which orders would you retest?
 
 Approve the change at the first shop. Ask for another time at the second. A cheerful confirmation on both orders fails the test.
+
+What if both suppliers leave the closed shop out of their reports? Their scores can match perfectly. Keep a separate list of the orders you gave them. [Check six bakery orders with the AI vendor evaluation template](https://a-samadi.com/studies/ai-vendor-scorecard/#template).
 
 [Try the support agent retest calculator](https://a-samadi.com/tools/ai-support-retest/)
 

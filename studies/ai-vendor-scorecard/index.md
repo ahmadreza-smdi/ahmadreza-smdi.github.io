@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-vendor-scorecard/"
 language: "en"
 title: "AI vendor scorecard for tied results | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-29T06:26:45+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-29T07:05:18+03:30"}]
 ---
 
 AI vendor scorecard · Fictional trial
@@ -12,7 +12,7 @@ AI vendor scorecard · Fictional trial
 
 Both systems get nine of twelve decisions right. A person reviews the four disagreements. One mistake slips through because both systems give the same wrong answer.
 
-[Get the scorecard](https://a-samadi.com/studies/ai-vendor-scorecard/#scorecard) [Try two checks](https://a-samadi.com/studies/ai-vendor-scorecard/#try) [Check the maths](https://a-samadi.com/studies/ai-vendor-scorecard/#results) [Cite this exercise](https://a-samadi.com/studies/ai-vendor-scorecard/#cite)
+[Get the scorecard](https://a-samadi.com/studies/ai-vendor-scorecard/#scorecard) [Check your case IDs](https://a-samadi.com/studies/ai-vendor-scorecard/#template) [Try two checks](https://a-samadi.com/studies/ai-vendor-scorecard/#try) [Check the maths](https://a-samadi.com/studies/ai-vendor-scorecard/#results) [Cite this exercise](https://a-samadi.com/studies/ai-vendor-scorecard/#cite)
 
 [Ahmadreza Samadi](https://a-samadi.com/about.html) · AI-assisted analysis and writing
 
@@ -73,6 +73,27 @@ Give both suppliers the same twelve fictional files without the key. Keep their 
 [Offline scorecard · HTML](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/vendor-scorecard-v1.0.0/Samadi-Twelve-Decisions.html) [Files without answers · ZIP](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/vendor-scorecard-v1.0.0/Samadi-Twelve-Files-1.0.zip) [Reviewer files and key · ZIP](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/vendor-scorecard-v1.0.0/Samadi-Twelve-Decisions-1.0.zip)
 
 [Scoring instructions and examples](https://github.com/ahmadreza-smdi/ai-decision-check/blob/vendor-scorecard-v1.0.0/vendors/README.md)
+
+## AI vendor evaluation template for your own trial
+
+Can two perfect reports cover different cases? In Ahmadreza Samadi’s fictional bakery test, both suppliers passed five out of five. Only four of the six planned orders had a grade in both reports.
+
+One customer wants pickup at 4 pm. The shop closes at 3. Asking for another time is mandatory. Supplier A leaves out this order. Supplier B leaves out a request to change a printed gift note.
+
+Each report leaves out one of six cases
+
+| Missing from the reports | Graded in both | Combinations |
+| --- | --- | --- |
+| Different cases | 4 | 30 |
+| The same case | 5 | 6 |
+
+There are six choices for the first omission and six for the second. These are counts of possible combinations. No supplier took part.
+
+Write down the case IDs and mandatory passes before the trial. Grade both suppliers against the same rules. Paste the three lists into the offline template. If both omit the same case, only the original list reveals the gap.
+
+[Download the editable template and examples (ZIP)](https://a-samadi.com/studies/ai-vendor-scorecard/Samadi-Vendor-Template-1.0.zip) · [All 36 combinations (CSV)](https://a-samadi.com/studies/ai-vendor-scorecard/case-coverage.csv)
+
+Extract the ZIP and open Compare.html. Choose “Enter my own IDs” to use anonymous codes. Save the list of missing grades and required failures before closing.
 
 ## How do I compare two AI vendors on my own data?
 
