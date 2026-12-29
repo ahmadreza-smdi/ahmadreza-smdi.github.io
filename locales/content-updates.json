@@ -444,9 +444,9 @@
     "reason": "Compared two baselines for a search repair on 133 follow-up trials."
   },
   "ar/studies/ai-vendor-scorecard/index.html": {
-    "dateModified": "2026-12-29T10:03:59+03:30",
-    "sourceCommit": "69cfe339ee08e1f026d803f48c6742a68ed02e12",
-    "reason": "Compared mandatory failures and equal scores across 144 fictional completions."
+    "dateModified": "2026-12-29T10:42:51+03:30",
+    "sourceCommit": "6c1f5e1277857a39b13286cae6d7d6192a73c0e7",
+    "reason": "Linked to the business AI data finder and its source tables."
   },
   "fa/studies/ai-multilingual-search-evaluation/index.html": {
     "dateModified": "2026-12-29T08:27:15+03:30",
@@ -454,9 +454,9 @@
     "reason": "Compared two baselines for a search repair on 133 follow-up trials."
   },
   "fa/studies/ai-vendor-scorecard/index.html": {
-    "dateModified": "2026-12-29T10:03:59+03:30",
-    "sourceCommit": "69cfe339ee08e1f026d803f48c6742a68ed02e12",
-    "reason": "Compared mandatory failures and equal scores across 144 fictional completions."
+    "dateModified": "2026-12-29T10:42:51+03:30",
+    "sourceCommit": "6c1f5e1277857a39b13286cae6d7d6192a73c0e7",
+    "reason": "Linked to the business AI data finder and its source tables."
   },
   "studies/ai-multilingual-search-evaluation/index.html": {
     "dateModified": "2026-12-29T08:27:15+03:30",
@@ -464,9 +464,9 @@
     "reason": "Compared two baselines for a search repair on 133 follow-up trials."
   },
   "studies/ai-vendor-scorecard/index.html": {
-    "dateModified": "2026-12-29T10:03:59+03:30",
-    "sourceCommit": "69cfe339ee08e1f026d803f48c6742a68ed02e12",
-    "reason": "Compared mandatory failures and equal scores across 144 fictional completions."
+    "dateModified": "2026-12-29T10:42:51+03:30",
+    "sourceCommit": "6c1f5e1277857a39b13286cae6d7d6192a73c0e7",
+    "reason": "Linked to the business AI data finder and its source tables."
   },
   "studies/ai-cost-per-resolution/index.html": {
     "dateModified": "2026-12-29T07:23:53+03:30",
@@ -534,38 +534,38 @@
     "reason": "Added a bedroom-count check for reviewers when several AI answers agree."
   },
   "now.html": {
-    "dateModified": "2026-12-29T08:27:15+03:30",
-    "sourceCommit": "ec75cfefb3e9eedb9565279924194ce87fad96c5",
-    "reason": "Linked a missed result to a three-version search test."
+    "dateModified": "2026-12-29T10:42:51+03:30",
+    "sourceCommit": "6c1f5e1277857a39b13286cae6d7d6192a73c0e7",
+    "reason": "Linked to the business AI data finder and its source tables."
   },
   "studies/ai-document-accuracy/index.html": {
-    "dateModified": "2026-12-29T09:31:54+03:30",
-    "sourceCommit": "bafd596460ed999303a569632605eb0de3b1f614",
-    "reason": "Added the checklist for following up on a document pass rate and six other supplier claims."
+    "dateModified": "2026-12-29T10:42:51+03:30",
+    "sourceCommit": "6c1f5e1277857a39b13286cae6d7d6192a73c0e7",
+    "reason": "Linked to the business AI data finder and its source tables."
   },
   "fa/studies/ai-document-accuracy/index.html": {
-    "dateModified": "2026-12-29T09:31:54+03:30",
-    "sourceCommit": "bafd596460ed999303a569632605eb0de3b1f614",
-    "reason": "Added the checklist for following up on a document pass rate and six other supplier claims."
+    "dateModified": "2026-12-29T10:42:51+03:30",
+    "sourceCommit": "6c1f5e1277857a39b13286cae6d7d6192a73c0e7",
+    "reason": "Linked to the business AI data finder and its source tables."
   },
   "ar/studies/ai-document-accuracy/index.html": {
-    "dateModified": "2026-12-29T09:31:54+03:30",
-    "sourceCommit": "bafd596460ed999303a569632605eb0de3b1f614",
-    "reason": "Added the checklist for following up on a document pass rate and six other supplier claims."
+    "dateModified": "2026-12-29T10:42:51+03:30",
+    "sourceCommit": "6c1f5e1277857a39b13286cae6d7d6192a73c0e7",
+    "reason": "Linked to the business AI data finder and its source tables."
   },
   "tools/ai-pilot-checklist/index.html": {
-    "dateModified": "2026-12-29T10:03:59+03:30",
-    "sourceCommit": "69cfe339ee08e1f026d803f48c6742a68ed02e12",
-    "reason": "Linked the first pilot question to the bakery comparison and the offline checker."
+    "dateModified": "2026-12-29T10:42:51+03:30",
+    "sourceCommit": "6c1f5e1277857a39b13286cae6d7d6192a73c0e7",
+    "reason": "Linked to the business AI data finder and its source tables."
   },
   "fa/tools/ai-pilot-checklist/index.html": {
-    "dateModified": "2026-12-29T10:03:59+03:30",
-    "sourceCommit": "69cfe339ee08e1f026d803f48c6742a68ed02e12",
-    "reason": "Linked the first pilot question to the bakery comparison and the offline checker."
+    "dateModified": "2026-12-29T10:42:51+03:30",
+    "sourceCommit": "6c1f5e1277857a39b13286cae6d7d6192a73c0e7",
+    "reason": "Linked to the business AI data finder and its source tables."
   },
   "ar/tools/ai-pilot-checklist/index.html": {
-    "dateModified": "2026-12-29T10:03:59+03:30",
-    "sourceCommit": "69cfe339ee08e1f026d803f48c6742a68ed02e12",
-    "reason": "Linked the first pilot question to the bakery comparison and the offline checker."
+    "dateModified": "2026-12-29T10:42:51+03:30",
+    "sourceCommit": "6c1f5e1277857a39b13286cae6d7d6192a73c0e7",
+    "reason": "Linked to the business AI data finder and its source tables."
   }
 }

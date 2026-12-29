@@ -234,6 +234,12 @@ def render(data, page, language):
             parts.append(
                 f'<p>{escape(example["lead"])}'
                 f'<a href="/studies/ai-multilingual-search-evaluation/#repair">{escape(example["link"])}</a>.</p>')
+        if section["id"] == "public-tools-data" and "finder_example" in copy:
+            sample = copy["finder_example"]
+            parts.append(
+                f'<p>{escape(sample["lead"])}'
+                f'<a href="{BASE}tools/business-ai-data/">{escape(sample["link"])}</a>'
+                f'{escape(sample["tail"])}</p>')
         if section["id"] == "public-tools-data" and "document_check" in copy:
             sample = copy["document_check"]
             parts.append(

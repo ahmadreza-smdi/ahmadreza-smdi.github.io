@@ -194,7 +194,7 @@ def online(page, lang, config):
     return start + f"""<div class="pair">
 <div class="sheet"><h2>{escape(d['short'])}</h2><ol>{menu}</ol></div>
 <section class="summary"><h2>{escape(d['meeting'])}</h2>
-<p>{escape(d['instructions'])}</p><p>{download}</p></section>
+<p>{escape(d['instructions'])}</p><p>{download}</p>\n<p><a href="{SITE + LANG[lang] + 'tools/business-ai-data/'}">{escape(d['finder'])}</a></p></section>
 </div>
 <div class="explain">
 """ + items

@@ -1,0 +1,5 @@
+rule,runs,runs_affected,positive_replies,replies,unsupported_replies,double_bookings,affected_runs_pct,unsupported_of_positive_pct,unsupported_of_replies_pct
+first,70,0,130,140,0,60,0.0,0.0,0.0
+again,70,0,106,140,0,36,0.0,0.0,0.0
+unique,70,36,106,140,36,0,51.4,34.0,25.7
+receipt,70,0,70,140,0,0,0.0,0.0,0.0

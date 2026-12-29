@@ -230,6 +230,7 @@ def render(root, meta, lang, first, fractions):
 <p class="by">{e('note')}</p></section>
 <section class="narrow" id="related"><h2>{e('more')}</h2>
 <p>{e('pilot_bridge')} {link(here+'tools/ai-pilot-checklist/','pilot_link')}</p>
+<p>{link(here+'tools/business-ai-data/#ai-vendor-scorecard-case-coverage','finder')}</p>
 <p>{e('question')} {link(here+'studies/ai-document-accuracy/','answer')}</p>
 <p>{e('bridge')} {link(here+'studies/ai-repeat-purchase/','bridge_link')}</p>
 <p>{link(here+'studies/ai-construction-eu/#compare-files','third')} · {link(here+'studies/business-ai/','hub')}</p></section>

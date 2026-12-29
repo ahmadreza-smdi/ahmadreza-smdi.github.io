@@ -83,7 +83,8 @@
       ],
       "download": "Download the three editions (ZIP)",
       "instructions": "To print only the questions that still need evidence, extract the ZIP and open Checklist-en.html. Mark your choices there and select Print agenda.",
-      "checker": "Check missing grades offline (HTML)"
+      "checker": "Check missing grades offline (HTML)",
+      "finder": "Find the source tables for a pilot report"
     },
     "fa": {
       "title": "چک‌لیست ارزیابی آزمایشی هوش مصنوعی",
@@ -153,7 +154,8 @@
       ],
       "download": "دریافت هر سه نسخه (ZIP)",
       "instructions": "برای چاپ پرسش‌هایی که هنوز مدرک لازم دارند، فایل فشرده را استخراج کنید. فایل Checklist-fa.html را باز کنید، گزینه‌ها را انتخاب کنید و دستور جلسه را چاپ کنید.",
-      "checker": "بررسی آفلاین نتایج غایب (HTML)"
+      "checker": "بررسی آفلاین نتایج غایب (HTML)",
+      "finder": "جدول‌های منبع گزارش آزمایشی را پیدا کنید"
     },
     "ar": {
       "title": "قائمة تحقق لتجربة الذكاء الاصطناعي قبل الشراء",
@@ -223,8 +225,9 @@
       ],
       "download": "نزّل النسخ الثلاث (ZIP)",
       "instructions": "لطباعة الأسئلة التي تنتظر دليلا فقط، فك ضغط الملف وافتح Checklist-ar.html وحدد اختياراتك ثم اختر طباعة جدول الاجتماع.",
-      "checker": "افحص النتائج الغائبة دون اتصال (HTML)"
+      "checker": "افحص النتائج الغائبة دون اتصال (HTML)",
+      "finder": "اعثر على جداول بيانات تقرير التجربة"
     }
   },
-  "modified": "2026-12-29T10:03:59+03:30"
+  "modified": "2026-12-29T10:42:51+03:30"
 }
