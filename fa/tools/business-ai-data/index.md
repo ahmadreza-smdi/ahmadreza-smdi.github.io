@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/tools/business-ai-data/"
 language: "fa"
 title: "جست‌وجوی داده‌های هوش مصنوعی در کسب‌وکار | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/tools/business-ai-data/#tool", "dateModified": "2026-12-29T10:42:51+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/tools/business-ai-data/#tool", "dateModified": "2026-12-29T11:07:32+03:30"}]
 ---
 
 # جست‌وجوی داده‌های هوش مصنوعی در کسب‌وکار
@@ -83,6 +83,8 @@ dates: [{"entity": "https://a-samadi.com/fa/tools/business-ai-data/#tool", "date
 ورودی عربی و اقدام مورد انتظار · ۲۴ ردیف داده · [answers-ar.csv](https://a-samadi.com/studies/ai-instruction-test/answers-ar.csv) · [پژوهش به عربی](https://a-samadi.com/ar/studies/ai-instruction-test/)
 
 ## سندها و منابع
+
+[آیا آزمون محدود به دو سند، صورتحساب ۳۰۰ دلاری صندلی‌ها را در بر می‌گرفت؟](https://a-samadi.com/fa/tools/ai-document-sample/#chairs)
 
 تعداد در یک وضعیت و دستهٔ پاسخ · ۱۶۱ ردیف داده · [breakdown.csv](https://a-samadi.com/studies/ai-document-conflicts/breakdown.csv) · [پژوهش](https://a-samadi.com/fa/studies/ai-document-conflicts/)
 

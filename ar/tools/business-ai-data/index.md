@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/tools/business-ai-data/"
 language: "ar"
 title: "دليل بيانات الذكاء الاصطناعي في الأعمال | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/tools/business-ai-data/#tool", "dateModified": "2026-12-29T10:42:51+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/tools/business-ai-data/#tool", "dateModified": "2026-12-29T11:07:32+03:30"}]
 ---
 
 # دليل بيانات الذكاء الاصطناعي في الأعمال
@@ -83,6 +83,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/business-ai-data/#tool", "date
 مدخل عربي والإجراء المتوقع · ٢٤ صف بيانات · [answers-ar.csv](https://a-samadi.com/studies/ai-instruction-test/answers-ar.csv) · [الدراسة](https://a-samadi.com/ar/studies/ai-instruction-test/)
 
 ## المستندات والمصادر
+
+[هل كان اختبار بمستندين سيشمل فاتورة الكراسي البالغة ٣٠٠ دولار؟](https://a-samadi.com/ar/tools/ai-document-sample/#chairs)
 
 عدد حسب الحالة وفئة الإجابة · ١٦١ صف بيانات · [breakdown.csv](https://a-samadi.com/studies/ai-document-conflicts/breakdown.csv) · [الدراسة بالإنجليزية](https://a-samadi.com/studies/ai-document-conflicts/)
 
