@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/tools/ai-duplicate-charges/"
 language: "fa"
 title: "هزینهٔ هوش مصنوعی را دو بار حساب کرده‌اید؟ | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/tools/ai-duplicate-charges/#tool", "dateModified": "2026-12-29T16:57:26+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/tools/ai-duplicate-charges/#tool", "dateModified": "2026-12-29T23:32:21+03:30"}]
 ---
 
 # هزینهٔ هوش مصنوعی را دو بار حساب کرده‌اید؟
@@ -65,5 +65,7 @@ dates: [{"entity": "https://a-samadi.com/fa/tools/ai-duplicate-charges/#tool", "
 اگر بیشترین هزینهٔ ممکن برای هر کار تأییدشده در یک طرح کمتر از کمترین هزینهٔ ممکن در طرح دیگر باشد، طرح اول ارزان‌تر است. کارها و معیار پذیرش را ثابت نگه دارید. اگر کاری تأیید نشده باشد، هزینهٔ واحد تعریف نمی‌شود.
 
 فرض می‌کنیم تعداد کارهای تأییدشده ثابت است، هزینه‌ها از هم جدا هستند و هزینه‌ای جا نیفتاده است. حتی اگر انتخاب روشن باشد، پیش از پرداخت کل گزارش را بررسی کنید.
+
+[بعد از حذف هزینه‌های تکراری، اشتراک ماهانه را با پرداخت به‌ازای هر درخواست مقایسه کن.](https://a-samadi.com/fa/tools/ai-api-cost-calculator/)
 
 [دریافت دو گزارش اصلی و کد](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/otel-v1.0.0) · [کدام هزینه‌های تلاش مجدد را حساب کنیم؟](https://a-samadi.com/fa/studies/ai-retry-cost/#review)

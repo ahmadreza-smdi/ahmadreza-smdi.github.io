@@ -95,6 +95,9 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 - [AI agent tool error rate calculator](https://a-samadi.com/tools/ai-tool-error-rate/): Compare errors per tool call with the share of AI agent runs affected. Explore six order changes in a retail simulation or enter your own counts.
   In 1,824 simulated retail runs, 280 of 2,757 order change calls returned an error (10.2%). Of the 1,607 runs that requested a change, 236 had at least one such reply (14.7%). Seven runs had errors on two different kinds of change. Count each of those runs once across all six kinds and the total falls from 243 to 236. The June 2025 τ²-bench retail archive repeats 114 simulated tasks four times for each of four configurations. The calculation covers six order changes. Of the 236 flagged runs, 131 passed the task. This test does not measure customer harm or production reliability.
   [Download the offline calculator, code and data (ZIP)](https://a-samadi.com/tools/ai-tool-error-rate/Samadi-Tool-Rates-1.0.zip) · [Get all counts and rates (CSV)](https://a-samadi.com/tools/ai-tool-error-rate/rates.csv)
+- [AI API subscription cost calculator](https://a-samadi.com/tools/ai-api-cost-calculator/): Compare an AI API subscription with pay as you go. Enter twelve monthly request totals to find the highest fee that fits your usage, including overage.
+  What monthly fee would you accept for 12,000 AI requests a year? In this fictional quote the limit is $200 with steady demand and $125 with six busy months. The annual volume is the same. This fictional subscription costs $150 a month. It includes 1,000 requests each month. Each extra request costs $0.30. Unused units expire. Paying $0.20 per request without a subscription costs $2,400 for 12,000 requests. With six months at 500 requests and six at 1,500, the 3,000 excess requests cost $900. Subtract $900 from $2,400 and divide the remaining $1,500 by 12. At $125 a month the bills tie. At $150 the subscription costs $300 more over the year. For each month, count only the requests above its allowance. Multiply their annual sum by the overage rate. Subtract that charge from the annual pay-as-you-go bill and divide by twelve. A negative result means no nonnegative fee works.
+  [Download the seven rows (CSV)](https://a-samadi.com/tools/ai-api-cost-calculator/fee-limits.csv)
 - [Did you count the same AI cost twice?](https://a-samadi.com/tools/ai-duplicate-charges/): Compare AI cost per successful task with Ahmadreza Samadi’s calculator. See when checking two duplicate charges changes the cheaper plan in a fictional example.
   In this fictional example, 6 of 10 pairs of confirmed duplicates prove A costs less. Any three confirmed duplicates settle the choice. A starts at 204 cents and B at 186. Because both have three accepted quotes, confirmed duplicates in A must exceed 18 cents to prove A is cheaper. Only A includes summary costs in this report. These are invented prices and traces. The mistake is in our report. We have no evidence of a provider billing twice.
   [Download the offline calculator and data (ZIP)](https://a-samadi.com/tools/ai-duplicate-charges/Samadi-Duplicate-Charges-1.0.zip) · [Check all 32 rows (CSV)](https://a-samadi.com/tools/ai-duplicate-charges/checks.csv)
@@ -314,6 +317,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Two AI suppliers tie. Which files would you check? (Arabic)](https://a-samadi.com/ar/studies/ai-vendor-scorecard/) · [Markdown](https://a-samadi.com/ar/studies/ai-vendor-scorecard/index.md)
 * [Business AI research and tools (Arabic)](https://a-samadi.com/ar/studies/business-ai/) · [Markdown](https://a-samadi.com/ar/studies/business-ai/index.md)
 * [Rent vs owning: what do the cash-budget scenarios show? (Arabic)](https://a-samadi.com/ar/studies/rent-own-2026/) · [Markdown](https://a-samadi.com/ar/studies/rent-own-2026/index.md)
+* [AI API subscription cost calculator (Arabic)](https://a-samadi.com/ar/tools/ai-api-cost-calculator/) · [Markdown](https://a-samadi.com/ar/tools/ai-api-cost-calculator/index.md)
 * [What does a two-document AI test miss? (Arabic)](https://a-samadi.com/ar/tools/ai-document-sample/) · [Markdown](https://a-samadi.com/ar/tools/ai-document-sample/index.md)
 * [Did you count the same AI cost twice? (Arabic)](https://a-samadi.com/ar/tools/ai-duplicate-charges/) · [Markdown](https://a-samadi.com/ar/tools/ai-duplicate-charges/index.md)
 * [Can an AI assistant oversell stock? (Arabic)](https://a-samadi.com/ar/tools/ai-inventory-check/) · [Markdown](https://a-samadi.com/ar/tools/ai-inventory-check/index.md)
@@ -446,6 +450,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Business AI research and tools (Persian)](https://a-samadi.com/fa/studies/business-ai/) · [Markdown](https://a-samadi.com/fa/studies/business-ai/index.md)
 * [Rent vs owning: what do the cash-budget scenarios show? (Persian)](https://a-samadi.com/fa/studies/rent-own-2026/) · [Markdown](https://a-samadi.com/fa/studies/rent-own-2026/index.md)
 * [AI agent cost calculator for accepted results (Persian)](https://a-samadi.com/fa/tools/ai-agent-cost-calculator/) · [Markdown](https://a-samadi.com/fa/tools/ai-agent-cost-calculator/index.md)
+* [AI API subscription cost calculator (Persian)](https://a-samadi.com/fa/tools/ai-api-cost-calculator/) · [Markdown](https://a-samadi.com/fa/tools/ai-api-cost-calculator/index.md)
 * [What does a two-document AI test miss? (Persian)](https://a-samadi.com/fa/tools/ai-document-sample/) · [Markdown](https://a-samadi.com/fa/tools/ai-document-sample/index.md)
 * [Does your AI speak up? (Persian)](https://a-samadi.com/fa/tools/ai-document-test/) · [Markdown](https://a-samadi.com/fa/tools/ai-document-test/index.md)
 * [Did you count the same AI cost twice? (Persian)](https://a-samadi.com/fa/tools/ai-duplicate-charges/) · [Markdown](https://a-samadi.com/fa/tools/ai-duplicate-charges/index.md)
@@ -575,6 +580,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [How much income goes to gross rent? · Markdown](https://a-samadi.com/studies/rent-burden/index.md)
 * [Rent vs owning: what do the cash-budget scenarios show? · Markdown](https://a-samadi.com/studies/rent-own-2026/index.md)
 * [AI agent cost calculator for accepted results · Markdown](https://a-samadi.com/tools/ai-agent-cost-calculator/index.md)
+* [AI API subscription cost calculator · Markdown](https://a-samadi.com/tools/ai-api-cost-calculator/index.md)
 * [What does a two-document AI test miss? · Markdown](https://a-samadi.com/tools/ai-document-sample/index.md)
 * [Does your AI speak up? · Markdown](https://a-samadi.com/tools/ai-document-test/index.md)
 * [Did you count the same AI cost twice? · Markdown](https://a-samadi.com/tools/ai-duplicate-charges/index.md)
@@ -3493,6 +3499,42 @@ We chose these cutoffs after inspecting one SQLite BM25 ranking of 144 fictional
 
 Read the retrieval study on GitHub · Inspect the ranked records · See the original document study
 
+# AI API subscription cost calculator
+
+What monthly fee would you accept for 12,000 AI requests a year? In this fictional quote the limit is $200 with steady demand and $125 with six busy months. The annual volume is the same. Check the seven examples
+
+Ahmadreza Samadi · 29 December 2026 · Prepared with AI assistance. No independent review.
+
+## How much is a monthly API plan worth?
+
+This fictional subscription costs $150 a month. It includes 1,000 requests each month. Each extra request costs $0.30. Unused units expire. Paying $0.20 per request without a subscription costs $2,400 for 12,000 requests.
+
+With six months at 500 requests and six at 1,500, the 3,000 excess requests cost $900. Subtract $900 from $2,400 and divide the remaining $1,500 by 12. At $125 a month the bills tie. At $150 the subscription costs $300 more over the year.
+
+Each row replaces two months of 1,000 requests with one quiet month of 500 and one busy month of 1,500. Read down the last column to see how the fee limit changes.
+
+| Busy months | Excess requests | Plan per year ($) | Fee limit per month ($) |
+| --- | --- | --- | --- |
+| 0 | 0 | 1800 | 200.00 |
+| 1 | 500 | 1950 | 187.50 |
+| 2 | 1000 | 2100 | 175.00 |
+| 3 | 1500 | 2250 | 162.50 |
+| 4 | 2000 | 2400 | 150.00 |
+| 5 | 2500 | 2550 | 137.50 |
+| 6 | 3000 | 2700 | 125.00 |
+
+Ahmadreza Samadi calculated the fee limits from seven fictional billing examples. Download the seven rows (CSV) · Original bills and code
+
+## How do I check a quote?
+
+For each month, count only the requests above its allowance. Multiply their annual sum by the overage rate. Subtract that charge from the annual pay-as-you-go bill and divide by twelve. A negative result means no nonnegative fee works.
+
+Check that both offers bill the same requests. Ask which retries count, when the quota resets and whether it rolls over. This comparison assumes twelve fixed fees, identical work and no rollover. It excludes token pricing, taxes, discounts and invoice rounding.
+
+To separate billed retries from initial requests, use the offline comparison. Offline comparison and tests (ZIP)
+
+Check for duplicate charges · Choose another AI evaluation tool
+
 # Did you count the same AI cost twice?
 
 Both AI plans produced three accepted quotes. The report says 68 cents per quote for A and 62 for B. But five lines in A might repeat costs already in the total.
@@ -3553,6 +3595,8 @@ Only name a cheaper plan when its highest possible cost per accepted task is bel
 
 The calculation assumes fixed acceptance counts, separate charges and no missing fees. Verify the whole report before payment, even if you can already rank the plans.
 
+After removing duplicate charges, compare a monthly AI API plan with paying per request.
+
 Download the two original reports and code · Which retry costs belong in the total?
 
 # AI evaluation tools for business
@@ -3586,6 +3630,8 @@ A costs 30 cents per accepted result. B costs 24 cents and delivers one fewer ac
 ## Cost and review time
 
 AI agent cost calculator · You have a bill and a list of accepted tasks. Include retries and review time to find the cost of one usable result.
+
+AI API subscription calculator · You have a year of request counts. Find the monthly fee where a plan with expiring units costs the same as paying per request.
 
 Check for duplicate charges · A summary and its line items both appear on the bill. Find which repeated entries could change the cheaper offer.
 
@@ -5010,6 +5056,8 @@ In this fictional batch the retries cost $75 and recovered ten requests. When tw
 Apply the actual billing rule to each day of work. Subtract the AI fee from the charges avoided.
 
 Two fictional teams each saved 520 minutes in a month. With daily half-hour billing, one saved $150 after the fee and the other paid $135 more, before setup costs. Rebuild the two invoices
+
+If unused requests expire each month, what is the most you should pay for an AI API subscription?
 
 ## Does the model win at our review capacity?
 
