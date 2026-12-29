@@ -162,7 +162,8 @@ def render(root, meta, lang, rows):
 <p>{e('threshold')}</p>
 <p>{e('scope2')}</p>
 <p>{link(HOST+ROUTE+'Samadi-Retry-Review-1.0.zip','reviewKit')} · {link(HOST+ROUTE+'review-minutes.csv','reviewData')}</p>
-<p>{e('open')}</p></section>
+<p>{e('open')}</p>
+<p>{e('chargeContext')} {link(here+'tools/ai-duplicate-charges/#record','chargeCheck')}</p></section>
 <section class="narrow" id="next"><h2>{e('decision')}</h2>
 <p>{e('advice')}</p>
 <p>{e('limit')}</p>

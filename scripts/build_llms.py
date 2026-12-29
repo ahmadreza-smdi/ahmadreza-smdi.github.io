@@ -72,6 +72,7 @@ BUSINESS_PATHS = (
     'tools/ai-use-by-firm-size/',
     'tools/ai-inventory-check/',
     'tools/ai-document-sample/',
+    'tools/ai-duplicate-charges/',
     'tools/rag-hit-rate/',
     'tools/review-ai-answers/',
     'writing/compare-two-documents/',
@@ -85,6 +86,11 @@ BUSINESS_PATHS = (
 # Keep findings, scope and caveats together. Check every sentence against visible
 # source copy. A missing qualification needs review, never silent removal.
 SOURCE_NOTES = {
+    'tools/ai-duplicate-charges/': (
+        'In this fictional example, 6 of 10 pairs of confirmed duplicates prove A costs less. Any three confirmed duplicates settle the choice.',
+        'A starts at 204 cents and B at 186. Because both have three accepted quotes, confirmed duplicates in A must exceed 18 cents to prove A is cheaper.',
+        'Only A includes summary costs in this report. These are invented prices and traces. The mistake is in our report. We have no evidence of a provider billing twice.',
+    ),
     'tools/rag-hit-rate/': (
         'In Ahmadreza Samadi’s test of 60 fictional English questions, search found at least one source for the same 58 questions at both cutoffs. Showing five results instead of three raised the number of complete files from 35 to 44.',
         'The two extra slots per question showed 120 more records. Only 11 belonged to the requested files. The other 109 came from different cases. For 51 questions, neither extra result supplied a missing source.',
@@ -270,6 +276,7 @@ SOURCE_NOTES = {
     ),
 }
 STUDY_FILES = {
+    'tools/ai-duplicate-charges/': ('Samadi-Duplicate-Charges-1.0.zip', 'checks.csv'),
     'tools/rag-hit-rate/': ('Samadi-Retrieval-Depth-1.0.zip', 'depth.csv'),
     'tools/ai-inventory-check/': ('Samadi-Two-Orders-1.0.zip', 'ledger.csv'),
     'tools/ai-use-by-firm-size/': ('Samadi-AI-by-Size-1.0.zip', 'ai-by-size.csv'),

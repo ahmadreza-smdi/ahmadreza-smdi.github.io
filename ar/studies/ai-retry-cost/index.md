@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/ai-retry-cost/"
 language: "ar"
 title: "تكلفة إعادة المحاولة أم الإحالة إلى موظف | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/ai-retry-cost/#page", "datePublished": "2026-12-29T04:00:30+03:30", "dateModified": "2026-12-29T13:21:16+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/ai-retry-cost/#page", "datePublished": "2026-12-29T04:00:30+03:30", "dateModified": "2026-12-29T16:57:26+03:30"}]
 ---
 
 الدعم بالذكاء الاصطناعي · مثال افتراضي
@@ -66,6 +66,8 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-retry-cost/#page", "dateP
 [تنزيل حاسبة تكلفة المراجعة بثلاث لغات دون اتصال](https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Review-1.0.zip) · [مراجعة الفواتير الـ٤٤ (CSV)](https://a-samadi.com/studies/ai-retry-cost/review-minutes.csv)
 
 فك ضغط الملف وافتح Arabic.html. أدخل مجموع دقائق المراجعة لكل المحاولات الثانية. استبعد أي مراجعة احتسبها المورد في فاتورته.
+
+إعادة المحاولة عمل جديد. أما ملخص الوكيل فقد يكرر تكلفة استدعاء مسجل. [تحقق من البنود التي تدخل في الحساب.](https://a-samadi.com/ar/tools/ai-duplicate-charges/#record)
 
 ## كم يمكن أن يوفّر فريقك؟
 

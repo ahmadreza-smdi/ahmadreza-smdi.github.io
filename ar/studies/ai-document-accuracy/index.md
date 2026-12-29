@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/ai-document-accuracy/"
 language: "ar"
 title: "دقة استخراج البيانات ونسبة نجاح المستندات | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/ai-document-accuracy/#page", "datePublished": "2026-12-29T05:12:12+03:30", "dateModified": "2026-12-29T12:51:45+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/ai-document-accuracy/#page", "datePublished": "2026-12-29T05:12:12+03:30", "dateModified": "2026-12-29T16:57:26+03:30"}]
 ---
 
 استخراج البيانات بالذكاء الاصطناعي · اختبار للمشترين
@@ -79,6 +79,8 @@ DocuPipe high · المستندات الـ٧٢ نفسها في كل صف
 أحال الشرط الإضافي ٢١ مستندًا آخر إلى البديل. انتقلت سبع حالات من الإخفاق إلى النجاح. وخسرت حالة واحدة نجاحها إذ انخفضت الدرجة من ١٠٠٪ إلى ٨٩٫٧٤٪. وفي عشرة مستندات أخرى بلغ البديل حدّ النجاح لكنّ أيًا من الشرطين لم يتحقق.
 
 أعدت تطبيق القاعدتين على نتائج منشورة وحددت نجاح المخرج المختار بالدرجة وحدها. لم أفحص مطابقة البديل للمخطط ولم أقس التكلفة. احسب في مستنداتك حالات النجاح التي خسرتها وتلك التي كسبتها وتكلفة الطلبات الإضافية.
+
+احسب تكلفة استدعاء النموذج الاحتياطي مرة واحدة. [هل تكررت التكلفة في ملخص الوكيل؟](https://a-samadi.com/ar/tools/ai-duplicate-charges/#checks)
 
 [افحص الحالات دون اتصال مع البيانات والشفرة (ZIP)](https://a-samadi.com/studies/ai-document-accuracy/Samadi-JSON-Schema-1.0.zip)
 

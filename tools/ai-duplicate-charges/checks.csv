@@ -1,0 +1,33 @@
+confirmed_count,confirmed_ids,confirmed_usd,unresolved_usd,A_low_usd,A_high_usd,B_usd,accepted_each,cheaper
+0,,0.000,0.540,1.500,2.040,1.860,3,unsettled
+1,Q1-first,0.180,0.360,1.500,1.860,1.860,3,A or tie
+1,Q2-first,0.077,0.463,1.500,1.963,1.860,3,unsettled
+1,Q2-retry,0.103,0.437,1.500,1.937,1.860,3,unsettled
+1,Q3-first,0.090,0.450,1.500,1.950,1.860,3,unsettled
+1,Q4-first,0.090,0.450,1.500,1.950,1.860,3,unsettled
+2,Q1-first Q2-first,0.257,0.283,1.500,1.783,1.860,3,A
+2,Q1-first Q2-retry,0.283,0.257,1.500,1.757,1.860,3,A
+2,Q1-first Q3-first,0.270,0.270,1.500,1.770,1.860,3,A
+2,Q1-first Q4-first,0.270,0.270,1.500,1.770,1.860,3,A
+2,Q2-first Q2-retry,0.180,0.360,1.500,1.860,1.860,3,A or tie
+2,Q2-first Q3-first,0.167,0.373,1.500,1.873,1.860,3,unsettled
+2,Q2-first Q4-first,0.167,0.373,1.500,1.873,1.860,3,unsettled
+2,Q2-retry Q3-first,0.193,0.347,1.500,1.847,1.860,3,A
+2,Q2-retry Q4-first,0.193,0.347,1.500,1.847,1.860,3,A
+2,Q3-first Q4-first,0.180,0.360,1.500,1.860,1.860,3,A or tie
+3,Q1-first Q2-first Q2-retry,0.360,0.180,1.500,1.680,1.860,3,A
+3,Q1-first Q2-first Q3-first,0.347,0.193,1.500,1.693,1.860,3,A
+3,Q1-first Q2-first Q4-first,0.347,0.193,1.500,1.693,1.860,3,A
+3,Q1-first Q2-retry Q3-first,0.373,0.167,1.500,1.667,1.860,3,A
+3,Q1-first Q2-retry Q4-first,0.373,0.167,1.500,1.667,1.860,3,A
+3,Q1-first Q3-first Q4-first,0.360,0.180,1.500,1.680,1.860,3,A
+3,Q2-first Q2-retry Q3-first,0.270,0.270,1.500,1.770,1.860,3,A
+3,Q2-first Q2-retry Q4-first,0.270,0.270,1.500,1.770,1.860,3,A
+3,Q2-first Q3-first Q4-first,0.257,0.283,1.500,1.783,1.860,3,A
+3,Q2-retry Q3-first Q4-first,0.283,0.257,1.500,1.757,1.860,3,A
+4,Q1-first Q2-first Q2-retry Q3-first,0.450,0.090,1.500,1.590,1.860,3,A
+4,Q1-first Q2-first Q2-retry Q4-first,0.450,0.090,1.500,1.590,1.860,3,A
+4,Q1-first Q2-first Q3-first Q4-first,0.437,0.103,1.500,1.603,1.860,3,A
+4,Q1-first Q2-retry Q3-first Q4-first,0.463,0.077,1.500,1.577,1.860,3,A
+4,Q2-first Q2-retry Q3-first Q4-first,0.360,0.180,1.500,1.680,1.860,3,A
+5,Q1-first Q2-first Q2-retry Q3-first Q4-first,0.540,0.000,1.500,1.500,1.860,3,A

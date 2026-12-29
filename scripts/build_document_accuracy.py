@@ -287,6 +287,7 @@ def render(root, meta, lang, rows):
 <p>{e('replay')}</p>
 <p>{e('trade')}</p>
 <p>{e('caveat')}</p>
+<p>{e('chargeContext')} {link(here+'tools/ai-duplicate-charges/#checks','chargeCheck')}</p>
 <p>{link(HOST+ROUTE+'Samadi-JSON-Schema-1.0.zip','kit')}</p>
 <p>{e('open')}</p>
 <p>{link(prior,'prior')} · {link(calc,'download')}</p></section>

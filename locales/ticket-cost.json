@@ -1,6 +1,6 @@
 {
   "published": "2026-12-29T02:04:44+03:30",
-  "modified": "2026-12-29T07:23:53+03:30",
+  "modified": "2026-12-29T16:57:26+03:30",
   "hashes": {
     "tickets.csv": "35d53d3ed4f5f7164499021040fc19301c42d66bb6d1c05816a05146a89b6460",
     "Samadi-Ticket-Cost-1.0.zip": "c099ec767609b97fd5ced690ddd9839f9da16c3f2c04a88d3e0300c5490e77a8",
@@ -77,7 +77,8 @@
       "getCases": "Compare completion costs offline (ZIP)",
       "csvCases": "All seven quotes by issue (CSV, US cents)",
       "useCases": "Extract the ZIP and open Compare.html to change prices. For your own list of issues, start with the separate four-case example.",
-      "sourceCases": "Match unfinished cases to quotes on GitHub"
+      "sourceCases": "Match unfinished cases to quotes on GitHub",
+      "chargeCheck": "If the cost report itself is in doubt, compare the possible cost per accepted result for each plan."
     },
     "fa": {
       "title": "هزینه هر تیکت حل‌شده با هوش مصنوعی",
@@ -143,7 +144,8 @@
       "getCases": "مقایسه آفلاین هزینه تکمیل کار (ZIP)",
       "csvCases": "هفت حالت قیمت‌گذاری به تفکیک مشکل (CSV، سنت آمریکا)",
       "useCases": "فایل فشرده را استخراج کنید و برای تغییر قیمت‌ها Compare.html را باز کنید. برای فهرست مشکلات خودتان از مثال جداگانه چهار موردی شروع کنید.",
-      "sourceCases": "تطبیق موارد حل‌نشده با قیمت‌ها در گیت‌هاب"
+      "sourceCases": "تطبیق موارد حل‌نشده با قیمت‌ها در گیت‌هاب",
+      "chargeCheck": "اگر مبلغ گزارش قطعی نیست، دامنهٔ هزینهٔ هر نتیجهٔ تأییدشده را برای دو طرح مقایسه کنید."
     },
     "ar": {
       "title": "تكلفة حل تذكرة دعم بالذكاء الاصطناعي",
@@ -209,7 +211,8 @@
       "getCases": "قارن تكلفة إتمام العمل دون اتصال (ZIP)",
       "csvCases": "حالات التسعير السبع حسب المشكلة (CSV بالسنت الأمريكي)",
       "useCases": "استخرج الملفات وافتح Compare.html لتغيير الأسعار. لاستخدام قائمة مشكلاتك، ابدأ بالمثال المنفصل الذي يتناول أربع حالات.",
-      "sourceCases": "طابق المشكلات المتبقية مع الأسعار على GitHub"
+      "sourceCases": "طابق المشكلات المتبقية مع الأسعار على GitHub",
+      "chargeCheck": "إذا كان إجمالي التقرير موضع شك، فقارن نطاق تكلفة كل نتيجة مقبولة في الخطتين."
     }
   }
 }

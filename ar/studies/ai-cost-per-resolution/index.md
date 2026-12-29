@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/ai-cost-per-resolution/"
 language: "ar"
 title: "تكلفة حل تذكرة دعم بالذكاء الاصطناعي | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/ai-cost-per-resolution/#page", "datePublished": "2026-12-29T02:04:44+03:30", "dateModified": "2026-12-29T07:23:53+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/ai-cost-per-resolution/#page", "datePublished": "2026-12-29T02:04:44+03:30", "dateModified": "2026-12-29T16:57:26+03:30"}]
 ---
 
 الدعم بالذكاء الاصطناعي · تجربة افتراضية
@@ -97,6 +97,8 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-cost-per-resolution/#page
 ### ماذا لو بقيت حلول قيد المتابعة في كلتا الخطتين؟
 
 قارن أعلى تكلفة ممكنة للحل في إحدى الخطتين بأدنى تكلفة في الأخرى. في مثال افتراضي منفصل يبقى حل واحد قيد المتابعة في كل خطة. في الخطة A خمسة حلول مؤكدة بسعر إجمالي ٥٦ دولارًا وفي B ثمانية حلول مؤكدة. عند سعر ٧٤٫٦٦ دولارًا تكون B أرخص في الحالات الأربع. وعند ٧٤٫٦٧ دولارًا قد تكون A أرخص حتى لو ظهرت تكلفة الحل في كلتا الخطتين بعد التقريب بمبلغ ٩٫٣٣ دولارات. [راجع الحالات الأربع على غيت هب](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/resolution-cost-v1.0.0/examples/resolution/README.ar.md)
+
+[إذا كان إجمالي التقرير موضع شك، فقارن نطاق تكلفة كل نتيجة مقبولة في الخطتين.](https://a-samadi.com/ar/tools/ai-duplicate-charges/#calculator)
 
 للعرضين سعر ثابت. إذا كان المورّد يحاسبك على كل محاولة إضافية، فتحقّق من الإحالات التي تتجنّبها هذه المحاولات فعلًا. [متى تكون إعادة المحاولة بالذكاء الاصطناعي أوفر من الإحالة إلى موظف؟](https://a-samadi.com/ar/studies/ai-retry-cost/)
 

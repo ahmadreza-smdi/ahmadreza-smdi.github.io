@@ -1,6 +1,6 @@
 {
   "published": "2026-12-29T04:00:30+03:30",
-  "modified": "2026-12-29T13:21:16+03:30",
+  "modified": "2026-12-29T16:57:26+03:30",
   "hashes": {
     "handoffs.csv": "06bcc92ca84b0ae11858496e271dc9e842709734af1c0263143c5624bb1b1c87",
     "Samadi-Retry-Handoffs-1.0.zip": "61dbbb50b9b0cc23ea818a8849f8aab3f77799b729b65b5b2b1fe49af99d4b68",
@@ -69,7 +69,9 @@
       "open": "Extract the ZIP and open English.html. Enter total review minutes across all retries. Keep any review already billed by the supplier out of that total.",
       "parallel": "A different test kept the accepted tasks fixed and changed which run came first.",
       "study": "Why a $711 bill showed a saving and a $706 bill showed a loss in a telecom simulation",
-      "cta2": "Include review time"
+      "cta2": "Include review time",
+      "chargeContext": "A retry is a new attempt. A summary can repeat a call already billed.",
+      "chargeCheck": "Check which charges to keep."
     },
     "fa": {
       "title": "هزینهٔ تلاش دوباره یا واگذاری به کارشناس",
@@ -127,7 +129,9 @@
       "open": "فایل فشرده را باز کنید و Persian.html را اجرا کنید. مجموع دقایق بازبینی همهٔ تلاش‌های مجدد را وارد کنید. زمانی را که فروشنده در مبلغ خود حساب کرده دوباره وارد نکنید.",
       "parallel": "در آزمونی جداگانه، کارهای پذیرفته‌شده ثابت ماندند و فقط ترتیب اجراها تغییر کرد.",
       "study": "چرا در شبیه‌سازی مخابراتی صورت‌حساب ۷۱۱ دلاری صرفه‌جویی و صورت‌حساب ۷۰۶ دلاری زیان نشان داد؟",
-      "cta2": "زمان بازبینی"
+      "cta2": "زمان بازبینی",
+      "chargeContext": "تلاش مجدد هزینهٔ تازه‌ای دارد، اما خلاصهٔ عامل ممکن است هزینهٔ یک فراخوانی را تکرار کند.",
+      "chargeCheck": "کدام هزینه‌ها را نگه داریم؟"
     },
     "ar": {
       "title": "تكلفة إعادة المحاولة أم الإحالة إلى موظف",
@@ -185,7 +189,9 @@
       "open": "فك ضغط الملف وافتح Arabic.html. أدخل مجموع دقائق المراجعة لكل المحاولات الثانية. استبعد أي مراجعة احتسبها المورد في فاتورته.",
       "parallel": "في اختبار منفصل عكسنا ترتيب التشغيلين وبقيت المهام المقبولة نفسها.",
       "study": "لماذا أظهرت فاتورة بقيمة ٧١١ دولارًا وفرًا وأخرى بقيمة ٧٠٦ دولارات خسارة في محاكاة الاتصالات؟",
-      "cta2": "احسب وقت المراجعة"
+      "cta2": "احسب وقت المراجعة",
+      "chargeContext": "إعادة المحاولة عمل جديد. أما ملخص الوكيل فقد يكرر تكلفة استدعاء مسجل.",
+      "chargeCheck": "تحقق من البنود التي تدخل في الحساب."
     }
   }
 }

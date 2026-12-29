@@ -237,6 +237,7 @@ def render(root, meta, lang, rows):
 <p>{e('unzip')}</p>
 <h3 id="pending">{e('pending_question')}</h3>
 <p>{e('pending_example')} {link(comparison,'pending_source')}</p>
+<p>{link(here+'tools/ai-duplicate-charges/#calculator','chargeCheck')}</p>
 <p>{e('bridge')} {link(here+'studies/ai-retry-cost/','bridge_link')}</p></section>
 <section class="narrow" id="method"><h2>{e('method')}</h2>
 <p>{e('scope')} {link(HOST+ROUTE+'tickets.csv', 'data')}</p>

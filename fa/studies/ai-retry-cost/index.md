@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/ai-retry-cost/"
 language: "fa"
 title: "هزینهٔ تلاش دوباره یا واگذاری به کارشناس | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/ai-retry-cost/#page", "datePublished": "2026-12-29T04:00:30+03:30", "dateModified": "2026-12-29T13:21:16+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/ai-retry-cost/#page", "datePublished": "2026-12-29T04:00:30+03:30", "dateModified": "2026-12-29T16:57:26+03:30"}]
 ---
 
 پشتیبانی با هوش مصنوعی · مثال فرضی
@@ -66,6 +66,8 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-retry-cost/#page", "dateP
 [دانلود ماشین‌حساب آفلاین هزینهٔ بازبینی به سه زبان](https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Review-1.0.zip) · [بررسی هر ۴۴ صورت‌حساب (CSV)](https://a-samadi.com/studies/ai-retry-cost/review-minutes.csv)
 
 فایل فشرده را باز کنید و Persian.html را اجرا کنید. مجموع دقایق بازبینی همهٔ تلاش‌های مجدد را وارد کنید. زمانی را که فروشنده در مبلغ خود حساب کرده دوباره وارد نکنید.
+
+تلاش مجدد هزینهٔ تازه‌ای دارد، اما خلاصهٔ عامل ممکن است هزینهٔ یک فراخوانی را تکرار کند. [کدام هزینه‌ها را نگه داریم؟](https://a-samadi.com/fa/tools/ai-duplicate-charges/#record)
 
 ## تیم شما چقدر می‌تواند صرفه‌جویی کند؟
 

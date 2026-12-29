@@ -3,7 +3,7 @@
   <id>https://a-samadi.com/ar/studies/business-ai/feed.xml</id>
   <title>أبحاث الذكاء الاصطناعي في الأعمال · أحمدرضا صمدي</title>
   <subtitle>دراسات واختبارات ودليل شراء للفرق التي تستخدم الذكاء الاصطناعي في العمل.</subtitle>
-  <updated>2026-12-29T11:55:15Z</updated>
+  <updated>2026-12-29T13:27:26Z</updated>
   <link href="https://a-samadi.com/ar/studies/business-ai/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://a-samadi.com/ar/studies/business-ai/" rel="alternate" type="text/html" />
   <link href="https://a-samadi.com/studies/business-ai/references-ar.ris" rel="related" type="application/x-research-info-systems" hreflang="ar" title="مراجع الذكاء الاصطناعي للأعمال بالعربية (RIS)" />
@@ -11,6 +11,42 @@
     <name>أحمدرضا صمدي</name>
     <uri>https://a-samadi.com/ar/about.html</uri>
   </author>
+  <entry>
+    <id>https://a-samadi.com/ar/studies/ai-cost-per-resolution/</id>
+    <title>كم تذكرة يجب أن تعود ليتغيّر اختيارك؟</title>
+    <updated>2026-12-29T13:27:26Z</updated>
+    <link href="https://a-samadi.com/ar/studies/ai-cost-per-resolution/" rel="alternate" type="text/html" hreflang="ar" />
+    <author>
+      <name>أحمدرضا صمدي</name>
+      <uri>https://a-samadi.com/ar/about.html</uri>
+    </author>
+    <link href="https://a-samadi.com/ar/studies/ai-cost-per-resolution/samadi-ai-cost-per-resolution-ar.ris" rel="related" hreflang="ar" title="مرجع هذه الدراسة (RIS)" />
+    <summary>يقارن أحمدرضا صمدي تكلفة كل تذكرة حلّها الذكاء الاصطناعي بتكلفة حلّ المشكلات الـ١٢ كلها في تجربة افتراضية. جرّب نقل سعر ١٢ دولارًا من تذكرة إلى أخرى.</summary>
+  </entry>
+  <entry>
+    <id>https://a-samadi.com/ar/studies/ai-document-accuracy/</id>
+    <title>المتوسط ٩٧٪. هل حصلت ٩٥٪ من المستندات على درجة ٩٥٪ على الأقل؟</title>
+    <updated>2026-12-29T13:27:26Z</updated>
+    <link href="https://a-samadi.com/ar/studies/ai-document-accuracy/" rel="alternate" type="text/html" hreflang="ar" />
+    <author>
+      <name>أحمدرضا صمدي</name>
+      <uri>https://a-samadi.com/ar/about.html</uri>
+    </author>
+    <link href="https://a-samadi.com/ar/studies/ai-document-accuracy/samadi-ai-document-accuracy-ar.ris" rel="related" hreflang="ar" title="مرجع هذه الدراسة (RIS)" />
+    <summary>يفحص أحمدرضا صمدي درجات ٧٢ مستندًا. بلغ أعلى متوسط ٩٧٫٠٢٪، لكن ٦٢ مستندًا فقط حصلت على ٩٥٪ على الأقل. جرّب الحاسبة دون اتصال باستخدام أعدادك.</summary>
+  </entry>
+  <entry>
+    <id>https://a-samadi.com/ar/studies/ai-retry-cost/</id>
+    <title>متى تكون إعادة المحاولة بالذكاء الاصطناعي أوفر من إحالة العمل إلى موظف؟</title>
+    <updated>2026-12-29T13:27:26Z</updated>
+    <link href="https://a-samadi.com/ar/studies/ai-retry-cost/" rel="alternate" type="text/html" hreflang="ar" />
+    <author>
+      <name>أحمدرضا صمدي</name>
+      <uri>https://a-samadi.com/ar/about.html</uri>
+    </author>
+    <link href="https://a-samadi.com/ar/studies/ai-retry-cost/samadi-ai-retry-cost-ar.ris" rel="related" hreflang="ar" title="مرجع هذه الدراسة (RIS)" />
+    <summary>يقارن أحمدرضا صمدي تكلفة إعادة المحاولة بالذكاء الاصطناعي بإحالة العمل إلى موظف. في مثال افتراضي قد تزيد عشر نجاحات التكلفة ٣٥ دولارًا أو توفّر ٨٥ دولارًا.</summary>
+  </entry>
   <entry>
     <id>https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/</id>
     <title>تحسّن البحث. أيّ سؤال فقد إجابته؟</title>
@@ -36,30 +72,6 @@
     <summary>استخدم نموذج أحمدرضا صمدي لتقييم مورّدي الذكاء الاصطناعي. تحقّق من الحالات الغائبة والنجاح الإلزامي وقارن نتائج تجربتك دون اتصال.</summary>
   </entry>
   <entry>
-    <id>https://a-samadi.com/ar/studies/ai-retry-cost/</id>
-    <title>متى تكون إعادة المحاولة بالذكاء الاصطناعي أوفر من إحالة العمل إلى موظف؟</title>
-    <updated>2026-12-29T09:51:16Z</updated>
-    <link href="https://a-samadi.com/ar/studies/ai-retry-cost/" rel="alternate" type="text/html" hreflang="ar" />
-    <author>
-      <name>أحمدرضا صمدي</name>
-      <uri>https://a-samadi.com/ar/about.html</uri>
-    </author>
-    <link href="https://a-samadi.com/ar/studies/ai-retry-cost/samadi-ai-retry-cost-ar.ris" rel="related" hreflang="ar" title="مرجع هذه الدراسة (RIS)" />
-    <summary>يقارن أحمدرضا صمدي تكلفة إعادة المحاولة بالذكاء الاصطناعي بإحالة العمل إلى موظف. في مثال افتراضي قد تزيد عشر نجاحات التكلفة ٣٥ دولارًا أو توفّر ٨٥ دولارًا.</summary>
-  </entry>
-  <entry>
-    <id>https://a-samadi.com/ar/studies/ai-document-accuracy/</id>
-    <title>المتوسط ٩٧٪. هل حصلت ٩٥٪ من المستندات على درجة ٩٥٪ على الأقل؟</title>
-    <updated>2026-12-29T09:21:45Z</updated>
-    <link href="https://a-samadi.com/ar/studies/ai-document-accuracy/" rel="alternate" type="text/html" hreflang="ar" />
-    <author>
-      <name>أحمدرضا صمدي</name>
-      <uri>https://a-samadi.com/ar/about.html</uri>
-    </author>
-    <link href="https://a-samadi.com/ar/studies/ai-document-accuracy/samadi-ai-document-accuracy-ar.ris" rel="related" hreflang="ar" title="مرجع هذه الدراسة (RIS)" />
-    <summary>يفحص أحمدرضا صمدي درجات ٧٢ مستندًا. بلغ أعلى متوسط ٩٧٫٠٢٪، لكن ٦٢ مستندًا فقط حصلت على ٩٥٪ على الأقل. جرّب الحاسبة دون اتصال باستخدام أعدادك.</summary>
-  </entry>
-  <entry>
     <id>https://a-samadi.com/ar/studies/ai-property-id-search/</id>
     <title>هل يختفي الإعلان بتغيير شكل الأرقام؟</title>
     <updated>2026-12-29T04:27:13Z</updated>
@@ -82,18 +94,6 @@
     </author>
     <link href="https://a-samadi.com/ar/studies/ai-repeat-purchase/samadi-ai-repeat-purchase-ar.ris" rel="related" hreflang="ar" title="مرجع هذه الدراسة (RIS)" />
     <summary>يقارن أحمدرضا صمدي نموذج RFM بقاعدة ترتيب بسيطة على بيانات متجر إلكتروني من UCI. لماذا يتفوّق النموذج عند اختيار ١٠٠ حالة ويتراجع عند اختيار ٥٠؟</summary>
-  </entry>
-  <entry>
-    <id>https://a-samadi.com/ar/studies/ai-cost-per-resolution/</id>
-    <title>كم تذكرة يجب أن تعود ليتغيّر اختيارك؟</title>
-    <updated>2026-12-29T03:53:53Z</updated>
-    <link href="https://a-samadi.com/ar/studies/ai-cost-per-resolution/" rel="alternate" type="text/html" hreflang="ar" />
-    <author>
-      <name>أحمدرضا صمدي</name>
-      <uri>https://a-samadi.com/ar/about.html</uri>
-    </author>
-    <link href="https://a-samadi.com/ar/studies/ai-cost-per-resolution/samadi-ai-cost-per-resolution-ar.ris" rel="related" hreflang="ar" title="مرجع هذه الدراسة (RIS)" />
-    <summary>يقارن أحمدرضا صمدي تكلفة كل تذكرة حلّها الذكاء الاصطناعي بتكلفة حلّ المشكلات الـ١٢ كلها في تجربة افتراضية. جرّب نقل سعر ١٢ دولارًا من تذكرة إلى أخرى.</summary>
   </entry>
   <entry>
     <id>https://a-samadi.com/ar/studies/ai-time-savings/</id>

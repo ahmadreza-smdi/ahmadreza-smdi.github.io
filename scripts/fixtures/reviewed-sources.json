@@ -7937,7 +7937,7 @@
     ]
   },
   "ar/studies/ai-cost-per-resolution/index.html": {
-    "prose_sha256": "7b3975463dd391ec43fecae5c47b9fbd8b71db61c152487e6f9fe81f7e3a4f8e",
+    "prose_sha256": "d3a81dac8173ae216837b47c0dad9a9d0665c608763202b3c9970fe2ab8a6cdd",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/studies/ai-cost-per-resolution/Samadi-Finish-Tickets-1.0.zip",
@@ -7945,6 +7945,7 @@
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/completion-cost-v1.0.0/examples/completion/README.ar.md",
       "https://a-samadi.com/studies/ai-cost-per-resolution/Samadi-Ticket-Cost-1.0.zip",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/resolution-cost-v1.0.0/examples/resolution/README.ar.md",
+      "https://a-samadi.com/ar/tools/ai-duplicate-charges/#calculator",
       "https://a-samadi.com/ar/studies/ai-retry-cost/",
       "https://a-samadi.com/studies/ai-cost-per-resolution/tickets.csv",
       "https://support.zendesk.com/hc/en-us/articles/8263915942938-About-the-ticket-lifecycle-and-ticket-statuses",
@@ -7984,6 +7985,12 @@
         "sha256": "083c86969d2b14dfedfba32767eb755f504b8e2dc2c008189838342d0431eb66",
         "sources": [
           "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/resolution-cost-v1.0.0/examples/resolution/README.ar.md"
+        ]
+      },
+      {
+        "sha256": "765ab89b40b53cbfb0f59fc2088f0cda7d251f14ab4adf01d129395b53ed2000",
+        "sources": [
+          "https://a-samadi.com/ar/tools/ai-duplicate-charges/#calculator"
         ]
       },
       {
@@ -8027,7 +8034,7 @@
     ]
   },
   "fa/studies/ai-cost-per-resolution/index.html": {
-    "prose_sha256": "b1f378ef1d91b8248ba8d9d5d672a045f0ab8d020df456ad8bf17716614884d6",
+    "prose_sha256": "f08d817b06037ad5839f9f255eb1848bc6995aadd27eb53eb55a5e05208ef2bd",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/studies/ai-cost-per-resolution/Samadi-Finish-Tickets-1.0.zip",
@@ -8035,6 +8042,7 @@
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/completion-cost-v1.0.0/examples/completion/README.fa.md",
       "https://a-samadi.com/studies/ai-cost-per-resolution/Samadi-Ticket-Cost-1.0.zip",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/resolution-cost-v1.0.0/examples/resolution/README.fa.md",
+      "https://a-samadi.com/fa/tools/ai-duplicate-charges/#calculator",
       "https://a-samadi.com/fa/studies/ai-retry-cost/",
       "https://a-samadi.com/studies/ai-cost-per-resolution/tickets.csv",
       "https://support.zendesk.com/hc/en-us/articles/8263915942938-About-the-ticket-lifecycle-and-ticket-statuses",
@@ -8074,6 +8082,12 @@
         "sha256": "b793633ad030b840140079c0de288a7d0d1e3bc6753de26adc9479f9aa2a5113",
         "sources": [
           "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/resolution-cost-v1.0.0/examples/resolution/README.fa.md"
+        ]
+      },
+      {
+        "sha256": "1889ef9134b153f0374bfa35f0a9f497520c0bf7fd74125f6a1eb27b82cbe394",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-duplicate-charges/#calculator"
         ]
       },
       {
@@ -8117,7 +8131,7 @@
     ]
   },
   "studies/ai-cost-per-resolution/index.html": {
-    "prose_sha256": "c43f6f8ff4645e1fd9a78d85d51c5b2f6de4d5f146eac997140fc934a78ec985",
+    "prose_sha256": "17f30297d4e9c569148615c88c6b0c6505eadb7b2532ef7177e7a85566d8120d",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/studies/ai-cost-per-resolution/Samadi-Finish-Tickets-1.0.zip",
@@ -8125,6 +8139,7 @@
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/completion-cost-v1.0.0/examples/completion/README.md",
       "https://a-samadi.com/studies/ai-cost-per-resolution/Samadi-Ticket-Cost-1.0.zip",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/resolution-cost-v1.0.0/examples/resolution/README.md",
+      "https://a-samadi.com/tools/ai-duplicate-charges/#calculator",
       "https://a-samadi.com/studies/ai-retry-cost/",
       "https://a-samadi.com/studies/ai-cost-per-resolution/tickets.csv",
       "https://support.zendesk.com/hc/en-us/articles/8263915942938-About-the-ticket-lifecycle-and-ticket-statuses",
@@ -8164,6 +8179,12 @@
         "sha256": "37d43ae0f05fd86addced333afb0a9503c0b3a16cdf7056b6af443b0a1404cfb",
         "sources": [
           "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/resolution-cost-v1.0.0/examples/resolution/README.md"
+        ]
+      },
+      {
+        "sha256": "a75c8f7a5a6b0737a43ec7d81553ce2eadd0d1a7a479a92b4bd402f561245a1b",
+        "sources": [
+          "https://a-samadi.com/tools/ai-duplicate-charges/#calculator"
         ]
       },
       {
@@ -8207,11 +8228,12 @@
     ]
   },
   "ar/studies/ai-retry-cost/index.html": {
-    "prose_sha256": "7048f05e14792bc91d34752988eac5588409cf5ef08b83b4903c8cdeb0d7007a",
+    "prose_sha256": "7fcb14fccafd81e04e58c08a217044672c02d31e64fad09605437b0826df3f8f",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Review-1.0.zip",
       "https://a-samadi.com/studies/ai-retry-cost/review-minutes.csv",
+      "https://a-samadi.com/ar/tools/ai-duplicate-charges/#record",
       "https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Handoffs-1.0.zip",
       "https://a-samadi.com/studies/ai-retry-cost/handoffs.csv",
       "https://arxiv.org/abs/2611.29133",
@@ -8234,6 +8256,12 @@
         "sources": [
           "https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Review-1.0.zip",
           "https://a-samadi.com/studies/ai-retry-cost/review-minutes.csv"
+        ]
+      },
+      {
+        "sha256": "52772ac69d5a1cb5a7670ffa11cd783fda336914bb2a4eea52f1dff346d5662c",
+        "sources": [
+          "https://a-samadi.com/ar/tools/ai-duplicate-charges/#record"
         ]
       },
       {
@@ -8283,11 +8311,12 @@
     ]
   },
   "fa/studies/ai-retry-cost/index.html": {
-    "prose_sha256": "5157369c11fc1184febb74207a230d335c8a14726ed1ea765cebbebfeeedd479",
+    "prose_sha256": "4b773e1354182fdb99c14ac6ee27787c8f045d01b27132bf91c5ce73086c6aef",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Review-1.0.zip",
       "https://a-samadi.com/studies/ai-retry-cost/review-minutes.csv",
+      "https://a-samadi.com/fa/tools/ai-duplicate-charges/#record",
       "https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Handoffs-1.0.zip",
       "https://a-samadi.com/studies/ai-retry-cost/handoffs.csv",
       "https://arxiv.org/abs/2611.29133",
@@ -8310,6 +8339,12 @@
         "sources": [
           "https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Review-1.0.zip",
           "https://a-samadi.com/studies/ai-retry-cost/review-minutes.csv"
+        ]
+      },
+      {
+        "sha256": "c21446396890777b072ec42d31083e120a4a979db6f2c203eb23c1921853ccd8",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-duplicate-charges/#record"
         ]
       },
       {
@@ -8359,11 +8394,12 @@
     ]
   },
   "studies/ai-retry-cost/index.html": {
-    "prose_sha256": "60598e09d0ed503eefddaf1bd7d0a0514208e2128026a53e71456297ae654e45",
+    "prose_sha256": "2aa329a3b6d8ab509e28ab5d63e98b7ba5bead59c630149f82678e9c9939d81c",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Review-1.0.zip",
       "https://a-samadi.com/studies/ai-retry-cost/review-minutes.csv",
+      "https://a-samadi.com/tools/ai-duplicate-charges/#record",
       "https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Handoffs-1.0.zip",
       "https://a-samadi.com/studies/ai-retry-cost/handoffs.csv",
       "https://arxiv.org/abs/2611.29133",
@@ -8386,6 +8422,12 @@
         "sources": [
           "https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Review-1.0.zip",
           "https://a-samadi.com/studies/ai-retry-cost/review-minutes.csv"
+        ]
+      },
+      {
+        "sha256": "2f349b7181b23c17ae34d5dc323166fdbde1a448d5e7056421a747d184eec956",
+        "sources": [
+          "https://a-samadi.com/tools/ai-duplicate-charges/#record"
         ]
       },
       {
@@ -8435,7 +8477,7 @@
     ]
   },
   "studies/ai-document-accuracy/index.html": {
-    "prose_sha256": "0cd0ab90df1fc46f8ed15ffed3d057be7cd66bd2f2031f9696784a33ad119a21",
+    "prose_sha256": "7ca2277e3d60b7d95f87d6f38dd1a3d86d7017e8f61d6d6e331937660062d518",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/studies/ai-document-accuracy/same-average.csv",
@@ -8443,6 +8485,7 @@
       "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/document-scores-v1.0.0",
       "https://a-samadi.com/writing/structured-output-source-checks.html",
       "https://a-samadi.com/studies/ai-document-accuracy/schema-results.csv",
+      "https://a-samadi.com/tools/ai-duplicate-charges/#checks",
       "https://a-samadi.com/studies/ai-document-accuracy/Samadi-JSON-Schema-1.0.zip",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/document-fallback-v1.0.0/document-fallback/README.md",
       "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/document-fallback-v1.0.0/Samadi-Document-Fallback.html",
@@ -8496,6 +8539,12 @@
         "sha256": "498631d4719c03a5cfc61a0cdcdef55ddb80e526c130016215bdd13d051ec113",
         "sources": [
           "https://a-samadi.com/studies/ai-document-accuracy/schema-results.csv"
+        ]
+      },
+      {
+        "sha256": "07ee1f1a892d146d3e06a4bef48afeabcffb3d3e5f6e9d6d09f62f424e1def01",
+        "sources": [
+          "https://a-samadi.com/tools/ai-duplicate-charges/#checks"
         ]
       },
       {
@@ -8598,7 +8647,7 @@
     ]
   },
   "fa/studies/ai-document-accuracy/index.html": {
-    "prose_sha256": "b6e168465d6b01e5c33f3c9c56f8a4acedd438e88dd9e93baee58e456a49607f",
+    "prose_sha256": "3e743909e3d511b1abf2af1dc0298aa21a4eaa8d3b2db3facb2d20b0c170093b",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/studies/ai-document-accuracy/same-average.csv",
@@ -8606,6 +8655,7 @@
       "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/document-scores-v1.0.0",
       "https://a-samadi.com/fa/writing/structured-output-source-checks.html",
       "https://a-samadi.com/studies/ai-document-accuracy/schema-results.csv",
+      "https://a-samadi.com/fa/tools/ai-duplicate-charges/#checks",
       "https://a-samadi.com/studies/ai-document-accuracy/Samadi-JSON-Schema-1.0.zip",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/document-fallback-v1.0.0/document-fallback/README.fa.md",
       "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/document-fallback-v1.0.0/Samadi-Document-Fallback.html",
@@ -8659,6 +8709,12 @@
         "sha256": "7ddc4654ccd858eefbf8c485570d6780e0116ef3f30d2b02228d71826943c7bc",
         "sources": [
           "https://a-samadi.com/studies/ai-document-accuracy/schema-results.csv"
+        ]
+      },
+      {
+        "sha256": "7391ee844149e080b3bbdf92b07603a72f0216dfa19da7d2d19262695111a9e8",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-duplicate-charges/#checks"
         ]
       },
       {
@@ -8761,7 +8817,7 @@
     ]
   },
   "ar/studies/ai-document-accuracy/index.html": {
-    "prose_sha256": "47b47d05225a3ecdb2345fae27c834806a25624e7fff7e352e1c7cee71c81599",
+    "prose_sha256": "18a0494f5d05f92786122c720a3e44d374d8c0d0b5a9350430b76b65ab529357",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/studies/ai-document-accuracy/same-average.csv",
@@ -8769,6 +8825,7 @@
       "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/document-scores-v1.0.0",
       "https://a-samadi.com/ar/writing/structured-output-source-checks.html",
       "https://a-samadi.com/studies/ai-document-accuracy/schema-results.csv",
+      "https://a-samadi.com/ar/tools/ai-duplicate-charges/#checks",
       "https://a-samadi.com/studies/ai-document-accuracy/Samadi-JSON-Schema-1.0.zip",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/document-fallback-v1.0.0/document-fallback/README.ar.md",
       "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/document-fallback-v1.0.0/Samadi-Document-Fallback.html",
@@ -8822,6 +8879,12 @@
         "sha256": "c7c60708c740df0487add1f6d04fe06dd228367f7128f90360467e8669b003c4",
         "sources": [
           "https://a-samadi.com/studies/ai-document-accuracy/schema-results.csv"
+        ]
+      },
+      {
+        "sha256": "747cf1285633c5917ac03cc7870ae2d9c22b58d600c61b6a129a9d42e6f49b53",
+        "sources": [
+          "https://a-samadi.com/ar/tools/ai-duplicate-charges/#checks"
         ]
       },
       {
@@ -12460,6 +12523,171 @@
         "sha256": "f4057654b7c383d1c2c5d7f4d00061d08ec55a732f2e76236ecc4bda18c6cc99",
         "sources": [
           "/ar/press.html"
+        ]
+      }
+    ]
+  },
+  "tools/ai-duplicate-charges/index.html": {
+    "prose_sha256": "9a22ef67d9d0946ad9afca3b69f69665f97b343f419c7389def159b1e6ef5040",
+    "references": [
+      "https://a-samadi.com/about.html",
+      "https://a-samadi.com/tools/ai-duplicate-charges/#calculator",
+      "https://a-samadi.com/tools/ai-duplicate-charges/checks.csv",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/otel-v1.0.0/otel/README.md",
+      "https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/README.md#how-to-aggregate-token-usage",
+      "https://a-samadi.com/tools/ai-duplicate-charges/checks.csv",
+      "https://a-samadi.com/tools/ai-duplicate-charges/Samadi-Duplicate-Charges-1.0.zip",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/otel-v1.0.0",
+      "https://a-samadi.com/studies/ai-retry-cost/#review"
+    ],
+    "passages": [
+      {
+        "sha256": "14c7bcc0ec039f9b14e3a182774482e295e34128a84a64e58adecede17769ad2",
+        "sources": [
+          "https://a-samadi.com/about.html"
+        ]
+      },
+      {
+        "sha256": "c87397deb9bde7907bcef73fc13b725e742b9ad5b717a4f01b6e4d616f9a3bcf",
+        "sources": [
+          "https://a-samadi.com/tools/ai-duplicate-charges/#calculator",
+          "https://a-samadi.com/tools/ai-duplicate-charges/checks.csv"
+        ]
+      },
+      {
+        "sha256": "ef94c1449341d4341df1b8d603ec93de36868bed54d12099c6c7ff8fe351d0a0",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/otel-v1.0.0/otel/README.md",
+          "https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/README.md#how-to-aggregate-token-usage"
+        ]
+      },
+      {
+        "sha256": "8cf5cb9048e3432a228e1f8af9abaea3c7b50b8b73f77c2633531189db6c24af",
+        "sources": [
+          "https://a-samadi.com/tools/ai-duplicate-charges/checks.csv"
+        ]
+      },
+      {
+        "sha256": "5d45b109d455f035e732244b61384631d75c2b148b306d55eecc4d299ae9e90b",
+        "sources": [
+          "https://a-samadi.com/tools/ai-duplicate-charges/Samadi-Duplicate-Charges-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "41f906061a7b2754358a954b2e43d98ec72d5cf7409f7705d0691b5f27196905",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/otel-v1.0.0",
+          "https://a-samadi.com/studies/ai-retry-cost/#review"
+        ]
+      }
+    ]
+  },
+  "fa/tools/ai-duplicate-charges/index.html": {
+    "prose_sha256": "cdaac493c3089b2fe9be513ca1bfa0883b430300b6f18f4e2f49c7b0e001c080",
+    "references": [
+      "https://a-samadi.com/fa/about.html",
+      "https://a-samadi.com/fa/tools/ai-duplicate-charges/#calculator",
+      "https://a-samadi.com/tools/ai-duplicate-charges/checks.csv",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/otel-v1.0.0/otel/README.fa.md",
+      "https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/README.md#how-to-aggregate-token-usage",
+      "https://a-samadi.com/tools/ai-duplicate-charges/checks.csv",
+      "https://a-samadi.com/tools/ai-duplicate-charges/Samadi-Duplicate-Charges-1.0.zip",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/otel-v1.0.0",
+      "https://a-samadi.com/fa/studies/ai-retry-cost/#review"
+    ],
+    "passages": [
+      {
+        "sha256": "172d2d372b30441943707a2b8b6f64b72e2f60b6f18a762549146143c3ec6cf3",
+        "sources": [
+          "https://a-samadi.com/fa/about.html"
+        ]
+      },
+      {
+        "sha256": "36020678e36efd2afcc300ed6f11a97c9377ff3f6572231c3c9e7fd66fe2fbc7",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-duplicate-charges/#calculator",
+          "https://a-samadi.com/tools/ai-duplicate-charges/checks.csv"
+        ]
+      },
+      {
+        "sha256": "0f9a11c007ac02441d462e8030b6530815ccc563737004c33c97911b69b08211",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/otel-v1.0.0/otel/README.fa.md",
+          "https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/README.md#how-to-aggregate-token-usage"
+        ]
+      },
+      {
+        "sha256": "30a46009b8f9dede019ab02acad0955c816b365304a23257103d53bba1f242a1",
+        "sources": [
+          "https://a-samadi.com/tools/ai-duplicate-charges/checks.csv"
+        ]
+      },
+      {
+        "sha256": "1e12894a1b9664f3a3566e223faef205f441da49c1954fd7d9c2ed3007858e58",
+        "sources": [
+          "https://a-samadi.com/tools/ai-duplicate-charges/Samadi-Duplicate-Charges-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "2f7e6b790b4fa4fdeb23ead81817ad054e2cf3906b5f171f087bdfc3ba0f6604",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/otel-v1.0.0",
+          "https://a-samadi.com/fa/studies/ai-retry-cost/#review"
+        ]
+      }
+    ]
+  },
+  "ar/tools/ai-duplicate-charges/index.html": {
+    "prose_sha256": "9e603bb0c280c3019886e726557773acc9998996e6379db469ad8b09ab8d60d0",
+    "references": [
+      "https://a-samadi.com/ar/about.html",
+      "https://a-samadi.com/ar/tools/ai-duplicate-charges/#calculator",
+      "https://a-samadi.com/tools/ai-duplicate-charges/checks.csv",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/otel-v1.0.0/otel/README.ar.md",
+      "https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/README.md#how-to-aggregate-token-usage",
+      "https://a-samadi.com/tools/ai-duplicate-charges/checks.csv",
+      "https://a-samadi.com/tools/ai-duplicate-charges/Samadi-Duplicate-Charges-1.0.zip",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/otel-v1.0.0",
+      "https://a-samadi.com/ar/studies/ai-retry-cost/#review"
+    ],
+    "passages": [
+      {
+        "sha256": "70624b9c1a9cb74f0fb0ad4abdec98a97c7b3f54fe14f36a4cfcd430a1d2210e",
+        "sources": [
+          "https://a-samadi.com/ar/about.html"
+        ]
+      },
+      {
+        "sha256": "ec5caff37018c8471b5998a6fd7c33e28b776bdc6d550895cb680f53ce7f70e9",
+        "sources": [
+          "https://a-samadi.com/ar/tools/ai-duplicate-charges/#calculator",
+          "https://a-samadi.com/tools/ai-duplicate-charges/checks.csv"
+        ]
+      },
+      {
+        "sha256": "28ea9cb071b324da0f5776ec0abda214c3553e9d12ab9d498a83c1db9e6adefc",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/otel-v1.0.0/otel/README.ar.md",
+          "https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/README.md#how-to-aggregate-token-usage"
+        ]
+      },
+      {
+        "sha256": "25f5401b5a0ef0de31d18945e658858b7e5606fa1247b70ea25ff3e6f4f4de1b",
+        "sources": [
+          "https://a-samadi.com/tools/ai-duplicate-charges/checks.csv"
+        ]
+      },
+      {
+        "sha256": "e0bfd6b3af3d89ee9758c1f6a34be31f9494620bfa93717e1fa2bd171345c199",
+        "sources": [
+          "https://a-samadi.com/tools/ai-duplicate-charges/Samadi-Duplicate-Charges-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "2efff4815b48fb7745d8e44161e5a930bf47bc73cdbf1bf4fd79dc557f4a6255",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/otel-v1.0.0",
+          "https://a-samadi.com/ar/studies/ai-retry-cost/#review"
         ]
       }
     ]
