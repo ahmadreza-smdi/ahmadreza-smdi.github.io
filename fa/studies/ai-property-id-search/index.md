@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/ai-property-id-search/"
 language: "fa"
 title: "چرا تغییر ارقام رتبهٔ ملک را عوض می‌کند؟ | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/ai-property-id-search/#page", "dateModified": "2026-12-30T00:41:20+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/ai-property-id-search/#page", "dateModified": "2026-12-30T03:08:00+03:30"}]
 ---
 
 آزمون هوش مصنوعی در کسب‌وکار · جست‌وجوی ملک
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-property-id-search/#page"
 
 در یک آزمایش جست‌وجوی متنی میان ۹۰۰ آگهی فرضی، در درخواست فارسی برای عکس پشت‌بام فقط شکل ارقام را از 357 به ۳۵۷ تغییر دادم. آگهی درست از رتبهٔ اول به ۵۰۶ رسید. کمتر آگهی‌ای این‌قدر افت کرد.
 
-[چه چیزی تغییر کرد؟](https://a-samadi.com/fa/studies/ai-property-id-search/#example) [تعداد بررسی‌ها](https://a-samadi.com/fa/studies/ai-property-id-search/#workload) [تا کجا جست‌وجو کنیم؟](https://a-samadi.com/fa/studies/ai-property-id-search/#lookup) [آزمون را تکرار کنید](https://a-samadi.com/fa/studies/ai-property-id-search/#review) [بررسی عکس اول](https://a-samadi.com/fa/studies/ai-property-id-search/#covers) [روش](https://a-samadi.com/fa/studies/ai-property-id-search/#method) [داده و کد](https://a-samadi.com/fa/studies/ai-property-id-search/#data)
+[چه چیزی تغییر کرد؟](https://a-samadi.com/fa/studies/ai-property-id-search/#example) [تعداد بررسی‌ها](https://a-samadi.com/fa/studies/ai-property-id-search/#workload) [تا کجا جست‌وجو کنیم؟](https://a-samadi.com/fa/studies/ai-property-id-search/#lookup) [تطبیق اشتباه](https://a-samadi.com/fa/studies/ai-property-id-search/#false-matches) [آزمون را تکرار کنید](https://a-samadi.com/fa/studies/ai-property-id-search/#review) [بررسی عکس اول](https://a-samadi.com/fa/studies/ai-property-id-search/#covers) [روش](https://a-samadi.com/fa/studies/ai-property-id-search/#method) [داده و کد](https://a-samadi.com/fa/studies/ai-property-id-search/#data)
 
 [احمدرضا صمدی](https://a-samadi.com/fa/about.html) · تحلیل و نگارش با کمک هوش مصنوعی
 
@@ -106,6 +106,44 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-property-id-search/#page"
 [مقایسهٔ آفلاین با زمان و دستمزد ساعتی خودتان (ZIP)](https://a-samadi.com/studies/ai-property-id-search/Samadi-Property-Review-1.0.zip) · [هر ۴۴ حالت (CSV)](https://a-samadi.com/studies/ai-property-id-search/review-lookup.csv) · [بررسی رتبه‌های اولیه](https://a-samadi.com/studies/ai-property-id-search/paired_ids.csv)
 
 [برآورد خودکار قیمت ملک چه تفاوتی با ارزیابی کارشناس دارد؟](https://a-samadi.com/fa/writing/avm-vs-appraisal.html)
+
+## آیا با تعداد بازبینی یکسان، خطاهای تطبیق ملک هم یکسان‌اند؟
+
+در آزمایش فارسی احمدرضا صمدی روی ۹۰۰ پروندهٔ فرضی ملک، دو چیدمان هر کدام ۸۶۲ پرونده را برای بازبینی کنار گذاشتند. از ۳۸ تطبیق پذیرفته‌شده، در یکی چهار مورد و در دیگری پنج مورد اشتباه بود.
+
+یک مدل متنی برای هر پرونده چهار جست‌وجو با عنوان عکس‌ها انجام داد. شرط اول این بود که هر چهار جست‌وجو یک آگهی را به‌تنهایی در رتبهٔ اول بگذارند. اگر در یک دسته چند پرونده با این شرط به یک آگهی می‌رسیدند، همه برای بازبینی می‌ماندند. شماره‌های ۱۰۰ تا ۹۹۹ را به ترتیب در ۹ دستهٔ ۱۰۰تایی قرار دادم.
+
+متن فارسی · ۹۰۰ پرونده · هر بار یک جابه‌جایی
+
+| شمارهٔ دو پرونده | بازبینی | پذیرفته | اشتباه میان پذیرفته‌ها |
+| --- | --- | --- | --- |
+| بدون تغییر | ۸۶۵ | ۳۵ | ۳ |
+| ۱۱۴ و ۵۹۷ | ۸۶۲ | ۳۸ | ۴ |
+| ۱۰۱ و ۵۹۷ | ۸۶۲ | ۳۸ | ۵ |
+
+برای ۲۳ پرونده، هر چهار جست‌وجو آگهی ۱۱۴ را پیشنهاد دادند. وقتی جای پرونده‌های ۱۱۴ و ۵۹۷ عوض شد، پروندهٔ ۱۱۴ در دستهٔ تازه تنها مدعی آن آگهی بود و درست پذیرفته شد. از چیدمان اولیه شروع کنید و این بار جای ۱۰۱ و ۵۹۷ را عوض کنید. اکنون پروندهٔ ۱۰۱ به اشتباه به آگهی ۱۱۴ وصل می‌شود.
+
+رتبه‌ها ثابت ماندند. در بررسی تکمیلی، هر ۳۶۰ هزار جابه‌جایی ممکنِ دو پرونده بین دسته‌ها را آزمودم. مدل فقط متن را دید. این مثال نرخ خطای یک سامانهٔ واقعی را نشان نمی‌دهد.
+
+شناسهٔ تطبیق‌های پذیرفته‌شده را از فروشنده بخواهید. اگر هر آگهی فقط به یک پرونده تعلق دارد، موارد تکراری را در کل مجموعه بررسی کنید. یک تطبیق اشتباه و بدون تکرار باز هم ممکن است پذیرفته شود. اگر شناسهٔ معتبر دارید، آن را مستقیم بررسی کنید.
+
+نتیجهٔ همهٔ ۳۶۰ هزار جابه‌جایی
+
+| بازبینی | پذیرفته | اشتباه میان پذیرفته‌ها | تعداد جابه‌جایی‌ها |
+| --- | --- | --- | --- |
+| ۸۶۲ | ۳۸ | ۴ | ۲ |
+| ۸۶۲ | ۳۸ | ۵ | ۴۴ |
+| ۸۶۳ | ۳۷ | ۴ | ۱۵۵۲ |
+| ۸۶۴ | ۳۶ | ۳ | ۷۹۸ |
+| ۸۶۴ | ۳۶ | ۴ | ۱۷۵۵۶ |
+| ۸۶۵ | ۳۵ | ۳ | ۳۳۹۸۵۲ |
+| ۸۶۷ | ۳۳ | ۲ | ۱۹۶ |
+
+ستون آخر نشان می‌دهد چند جابه‌جایی به نتیجهٔ آن ردیف رسیدند. در فایل swaps.csv داخل بسته، برای هر ردیف یک نمونه آمده است.
+
+[آزمون آفلاین دو جابه‌جایی (ZIP)](https://a-samadi.com/studies/ai-property-id-search/Samadi-Property-Batches-1.0.zip) · [آزمایش قبلی چهار عنوان و کد آن](https://github.com/ahmadreza-smdi/ai-decision-check/blob/listing-agreement-v1.0.0/property/agreement/README.fa.md)
+
+فایل فشرده را استخراج کنید و فارسی.html را باز کنید. هر جابه‌جایی از چیدمان اولیه شروع می‌شود.
 
 ## بازبین به آگهی درست دسترسی دارد؟
 

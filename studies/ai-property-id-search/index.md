@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-property-id-search/"
 language: "en"
 title: "Can AI search miss the same property ID? | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-property-id-search/#page", "dateModified": "2026-12-30T00:41:20+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-property-id-search/#page", "dateModified": "2026-12-30T03:08:00+03:30"}]
 ---
 
 Business AI tests · Property search
@@ -12,7 +12,7 @@ Business AI tests · Property search
 
 In a text search of 900 fictional listings, changing 357 to ٣٥٧ in an Arabic request for a roof photo moved the right listing from first to 762nd. Few listings fell that far.
 
-[What changed?](https://a-samadi.com/studies/ai-property-id-search/#example) [Review workload](https://a-samadi.com/studies/ai-property-id-search/#workload) [When to stop](https://a-samadi.com/studies/ai-property-id-search/#lookup) [Try the test](https://a-samadi.com/studies/ai-property-id-search/#review) [Check the cover photo](https://a-samadi.com/studies/ai-property-id-search/#covers) [Method](https://a-samadi.com/studies/ai-property-id-search/#method) [Data and code](https://a-samadi.com/studies/ai-property-id-search/#data)
+[What changed?](https://a-samadi.com/studies/ai-property-id-search/#example) [Review workload](https://a-samadi.com/studies/ai-property-id-search/#workload) [When to stop](https://a-samadi.com/studies/ai-property-id-search/#lookup) [False matches](https://a-samadi.com/studies/ai-property-id-search/#false-matches) [Try the test](https://a-samadi.com/studies/ai-property-id-search/#review) [Check the cover photo](https://a-samadi.com/studies/ai-property-id-search/#covers) [Method](https://a-samadi.com/studies/ai-property-id-search/#method) [Data and code](https://a-samadi.com/studies/ai-property-id-search/#data)
 
 [Ahmadreza Samadi](https://a-samadi.com/about.html) · AI-assisted analysis and writing
 
@@ -106,6 +106,40 @@ Time the difficult cases separately. If files left after three checks take 90 se
 [Compare your own times and hourly rate offline (ZIP)](https://a-samadi.com/studies/ai-property-id-search/Samadi-Property-Review-1.0.zip) · [All 44 options (CSV)](https://a-samadi.com/studies/ai-property-id-search/review-lookup.csv) · [Check the original ranks](https://a-samadi.com/studies/ai-property-id-search/paired_ids.csv)
 
 [When should a person check a property claim?](https://a-samadi.com/writing/ai-human-review-real-estate.html)
+
+## Can the same review workload hide a false property match?
+
+Yes. In Ahmadreza Samadi’s English test of 900 fictional property files, two arrangements both sent 890 files to review. One accepted ten correct matches. The other accepted nine correct matches and one wrong one.
+
+One text model searched four photo labels per file. I required all four searches to pick the same listing first, then held every file claiming a listing already claimed by another agreed file in its batch. I used nine batches of 100 files, ordered by ID from 100 to 999.
+
+English text · 900 files · one swap at a time
+
+| Files exchanged | For review | Accepted | Wrong among accepted |
+| --- | --- | --- | --- |
+| None | 891 | 9 | 0 |
+| 100 and 507 | 890 | 10 | 0 |
+| 100 and 508 | 890 | 10 | 1 |
+
+All four searches picked listing 507 for each of files 507, 508 and 509. File 100 had no agreement. Swap 100 with 507 and the correct file now stands alone in its new batch. Start over and swap 100 with 508 instead. This time the wrong file stands alone and passes.
+
+The rankings never changed. I checked all 360,000 ways to exchange two files across batches in this example. The comparison followed an earlier test and measures no live error rate. The model saw text alone.
+
+Ask for the IDs behind each automatic match. If each listing can belong to just one file, check for conflicts across the whole delivery. That check can still miss a unique wrong match. Use a trusted ID directly when you have one.
+
+All 360,000 swaps by outcome
+
+| For review | Accepted | Wrong among accepted | Swaps |
+| --- | --- | --- | --- |
+| 890 | 10 | 0 | 800 |
+| 890 | 10 | 1 | 1600 |
+| 891 | 9 | 0 | 357600 |
+
+Each row counts the swaps that produced that result. The ZIP includes swaps.csv with one example for each row.
+
+[Try two different swaps offline (ZIP)](https://a-samadi.com/studies/ai-property-id-search/Samadi-Property-Batches-1.0.zip) · [Earlier four-label experiment and code](https://github.com/ahmadreza-smdi/ai-decision-check/blob/listing-agreement-v1.0.0/property/agreement/README.md)
+
+Extract the ZIP and open English.html. The two swaps each start from the original order.
 
 ## Can your reviewer find the right record?
 
