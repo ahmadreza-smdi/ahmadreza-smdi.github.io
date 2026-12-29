@@ -1,10 +1,12 @@
 {
   "published": "2026-12-29T05:12:12+03:30",
-  "modified": "2026-12-29T05:12:12+03:30",
+  "modified": "2026-12-29T06:01:22+03:30",
   "hashes": {
     "pass-rates.csv": "73ce96a3859373c614a26324852154c7f9efffadadf768276536ab37e8ba4f20",
     "same-average.csv": "c8bb81c882bafad43040980787bc237db1a969c5b7e1e4508d6f6de5b4f00b9e",
-    "Samadi-Document-Pass-Rates-1.0.zip": "64d24725e76a52e804d5da326c833c7162eb9ce148eda3acd24d5f6fedbbbf98"
+    "Samadi-Document-Pass-Rates-1.0.zip": "64d24725e76a52e804d5da326c833c7162eb9ce148eda3acd24d5f6fedbbbf98",
+    "schema-results.csv": "c623f37328285d02a3e58e860271033a33cb02fa0cb850b1d131b2272adc30f9",
+    "Samadi-JSON-Schema-1.0.zip": "6a55e62faa315ca5cd708c637def6cec94cce7539f1d6bd6eb2aae9b85f19584"
   },
   "digits": {
     "en": "0123456789",
@@ -55,7 +57,27 @@
       "src": "Original DocuBench scores",
       "licence": "CC BY 4.0",
       "warning": "These 72 deliberately difficult documents cannot predict a production pass rate. A passing score alone cannot justify automatic approval.",
-      "cost": "Can two AI systems agree and both be wrong?"
+      "cost": "Can two AI systems agree and both be wrong?",
+      "schema": "Can JSON pass validation and still contain wrong values?",
+      "answer": "Yes. Of 132 outputs that passed JSON Schema validation, 48 scored below 95% against the reference answers. Three AI systems processed the same 72 DocuBench documents.",
+      "fiction": "Suppose a supplier promises delivery in 12 days. A field that accepts any integer also accepts 99. Ask the vendor to show you the line in the quote that supports the number.",
+      "example": "How to check a delivery date against a quote",
+      "conforming": "Scores among outputs that passed validation",
+      "labels2": "System~Valid~Below 95%~Full score",
+      "reject": "Of 216 runs, seven reported failure. Another 77 outputs failed validation. Of those, 21 scored 100% despite a data type mismatch. The benchmark grades selected fields. Your software may reject a value even if the answer earns full credit.",
+      "rowFile": "Inspect all 216 runs (CSV)",
+      "fallback": "When should you switch to a backup?",
+      "replay": "Gemini 3.5 Flash reached 95% on 40 of 72 documents. Switching to DocuPipe high after a reported failure raised that count to 47. Switching on schema errors as well brought it to 53.",
+      "trade": "The extra rule sent 21 more documents to the backup. Seven went from fail to pass. One went the other way, from 100% to 89.74%. On ten more documents the backup would have passed, but neither check triggered a switch.",
+      "caveat": "I replayed published results and graded the chosen output by score alone. I did not check the backup against the schema or measure cost. On your own files, count lost passes as well as gains and price the extra calls.",
+      "kit": "Inspect the cases offline with the reader, data and code (ZIP)",
+      "open": "Extract the ZIP and open Schema.html. Choose “Pass lost” to inspect the switch that hurt.",
+      "prior": "Earlier study of switching on failure alone",
+      "download": "Download the earlier fallback calculator (HTML)",
+      "validate": "I checked each successful run against its document schema without format checks or type conversion. For 46 schemas with no version I used draft 2020-12. Repeating those checks with draft 7 gave the same outcomes. The other 26 specified draft 7.",
+      "schemas": "Document schemas",
+      "outputs": "Published outputs",
+      "scoring": "Scoring rules"
     },
     "fa": {
       "note": "با کمک هوش مصنوعی تهیه شده و بازبینی مستقل نشده است.",
@@ -100,7 +122,27 @@
       "src": "امتیازهای اصلی DocuBench",
       "licence": "CC BY 4.0",
       "warning": "این ۷۲ سند را عمداً از میان موارد دشوار انتخاب کرده‌اند. از آن‌ها نمی‌توان نرخ قبولی در محیط واقعی را پیش‌بینی کرد. امتیاز قبولی به‌تنهایی برای تأیید خودکار کافی نیست.",
-      "cost": "ممکن است هر دو سامانه روی پاسخی اشتباه توافق کنند؟"
+      "cost": "ممکن است هر دو سامانه روی پاسخی اشتباه توافق کنند؟",
+      "schema": "آیا JSON معتبر می‌تواند مقدار نادرست داشته باشد؟",
+      "answer": "بله. از ۱۳۲ خروجی که با طرح‌وارهٔ JSON مطابقت داشتند، ۴۸ مورد در مقایسه با پاسخ‌های مرجع کمتر از ۹۵٪ امتیاز گرفتند. سه سامانه همان ۷۲ سند DocuBench را پردازش کردند.",
+      "fiction": "فرض کنید فروشنده تحویل کالا را در ۱۲ روز وعده داده است. فیلدی که هر عدد صحیحی را می‌پذیرد، ۹۹ را هم قبول می‌کند. از فروشنده بخواهید سطری از پیشنهاد قیمت را نشان دهد که این عدد را تأیید می‌کند.",
+      "example": "چطور تاریخ تحویل را با متن پیشنهاد تطبیق دهیم؟",
+      "conforming": "امتیاز خروجی‌های سازگار با طرح‌واره",
+      "labels2": "سامانه~معتبر~زیر ۹۵٪~نمرهٔ کامل",
+      "reject": "از ۲۱۶ اجرا، هفت اجرا ناموفق بود. ۷۷ خروجی دیگر با طرح‌واره مطابقت نداشتند. از این گروه ۲۱ مورد با وجود ناسازگاری نوع داده نمرهٔ کامل گرفتند. معیار ارزیابی فقط فیلدهای منتخب را می‌سنجد. ممکن است نرم‌افزار شما حتی مقداری با نمرهٔ کامل را نپذیرد.",
+      "rowFile": "بررسی هر ۲۱۶ اجرا (CSV)",
+      "fallback": "چه زمانی از سامانهٔ پشتیبان استفاده کنیم؟",
+      "replay": "جمنای ۳٫۵ فلش در ۴۰ سند از ۷۲ سند دست‌کم ۹۵٪ امتیاز گرفت. با انتخاب DocuPipe high پس از اعلام شکست اجرا، تعداد قبولی‌ها به ۴۷ رسید. با افزودن شرط ناسازگاری با طرح‌واره، این تعداد به ۵۳ رسید.",
+      "trade": "با افزودن شرط دوم، ۲۱ سند دیگر به پشتیبان ارجاع شد. هفت نتیجهٔ مردود به قبولی تبدیل شد. یک نتیجه برعکس بود و از ۱۰۰٪ به ۸۹٫۷۴٪ افت کرد. در ده سند دیگر پشتیبان نمرهٔ قبولی داشت ولی هیچ‌یک از دو شرط برقرار نشد.",
+      "caveat": "نتایج منتشرشده را بازسازی کردم و قبولی خروجی منتخب را فقط بر اساس نمره سنجیدم. سازگاری پشتیبان با طرح‌واره و هزینه را بررسی نکردم. روی اسناد خودتان قبولی‌های از دست رفته را هم بشمارید و هزینهٔ فراخوانی‌های اضافه را حساب کنید.",
+      "kit": "مرور آفلاین نمونه‌ها همراه با داده و کد (ZIP)",
+      "open": "فایل فشرده را باز کنید و در Schema.html زبان فارسی و سپس «قبولی از دست رفته» را انتخاب کنید.",
+      "prior": "مطالعهٔ قبلی دربارهٔ تغییر سامانه فقط پس از اعلام شکست",
+      "download": "دریافت ماشین‌حساب قاعدهٔ قبلی (HTML)",
+      "validate": "خروجی هر اجرای موفق را با طرح‌وارهٔ همان سند، بدون بررسی قالب یا تبدیل نوع، سنجیدم. برای ۴۶ طرح‌وارهٔ بدون نسخه از پیش‌نویس ۲۰۲۰-۱۲ استفاده کردم. با تکرار آزمون با پیش‌نویس ۷ همان نتیجه به دست آمد. ۲۶ طرح‌وارهٔ دیگر پیش‌نویس ۷ را مشخص کرده بودند.",
+      "schemas": "طرح‌واره‌های اسناد",
+      "outputs": "خروجی‌های منتشرشده",
+      "scoring": "قواعد امتیازدهی"
     },
     "ar": {
       "note": "أُعدّ بمساعدة الذكاء الاصطناعي ولم يخضع لمراجعة مستقلة.",
@@ -145,7 +187,27 @@
       "src": "درجات DocuBench الأصلية",
       "licence": "CC BY 4.0",
       "warning": "اختيرت هذه المستندات الـ٧٢ لصعوبتها. لا تصلح للتنبؤ بنسبة النجاح في العمل الفعلي. لا تكفي درجة النجاح وحدها لاعتماد المستند تلقائيًا.",
-      "cost": "هل يمكن أن يتفق نظامان على إجابة خاطئة؟"
+      "cost": "هل يمكن أن يتفق نظامان على إجابة خاطئة؟",
+      "schema": "هل يمكن أن تطابق بيانات JSON المخطط وتحمل قيمًا خاطئة؟",
+      "answer": "نعم. من بين ١٣٢ مخرجًا طابق مخطط JSON، حصل ٤٨ على أقل من ٩٥٪ عند المقارنة بالإجابات المرجعية. عالجت ثلاثة أنظمة المستندات الـ٧٢ نفسها من مجموعة DocuBench.",
+      "fiction": "لنفترض أن المورّد وعد بالتسليم خلال ١٢ يومًا. يقبل الحقل المخصّص لأي عدد صحيح الرقم ٩٩ أيضًا. اطلب من المورّد أن يريك السطر الذي يؤيد الرقم في عرض السعر.",
+      "example": "كيف تتحقق من موعد التسليم في عرض السعر؟",
+      "conforming": "درجات المخرجات المطابقة للمخطط",
+      "labels2": "النظام~مطابق~دون ٩٥٪~درجة كاملة",
+      "reject": "من أصل ٢١٦ محاولة، أبلغت سبع عن الفشل. خالف ٧٧ مخرجًا آخر المخطط. حصل ٢١ منها على الدرجة الكاملة رغم اختلاف نوع البيانات. يقيّم الاختبار حقولًا محددة وقد يرفض برنامجك قيمة حصلت على الدرجة الكاملة.",
+      "rowFile": "تصفّح المحاولات الـ٢١٦ (CSV)",
+      "fallback": "متى ننتقل إلى النظام الاحتياطي؟",
+      "replay": "بلغ نظام جيميني ٣٫٥ فلاش حدّ ٩٥٪ في ٤٠ مستندًا من أصل ٧٢. زاد العدد إلى ٤٧ عند اختيار DocuPipe high بعد الإبلاغ عن فشل المحاولة. وبلغ ٥٣ عند التبديل أيضًا في حال مخالفة المخطط.",
+      "trade": "أحال الشرط الإضافي ٢١ مستندًا آخر إلى البديل. انتقلت سبع حالات من الإخفاق إلى النجاح. وخسرت حالة واحدة نجاحها إذ انخفضت الدرجة من ١٠٠٪ إلى ٨٩٫٧٤٪. وفي عشرة مستندات أخرى بلغ البديل حدّ النجاح لكنّ أيًا من الشرطين لم يتحقق.",
+      "caveat": "أعدت تطبيق القاعدتين على نتائج منشورة وحددت نجاح المخرج المختار بالدرجة وحدها. لم أفحص مطابقة البديل للمخطط ولم أقس التكلفة. احسب في مستنداتك حالات النجاح التي خسرتها وتلك التي كسبتها وتكلفة الطلبات الإضافية.",
+      "kit": "افحص الحالات دون اتصال مع البيانات والشفرة (ZIP)",
+      "open": "فكّ الضغط وافتح Schema.html واختر العربية ثم «حالة خسرت النجاح».",
+      "prior": "الدراسة السابقة عن التبديل عند الإبلاغ عن فشل فقط",
+      "download": "نزّل حاسبة القاعدة السابقة (HTML)",
+      "validate": "فحصت مخرج كل محاولة ناجحة وفق مخطط المستند من دون فحص التنسيق أو تحويل نوع البيانات. استخدمت مسودة ٢٠٢٠-١٢ للمخططات الـ٤٦ التي لم تحدد الإصدار. أعطت المسودة السابعة النتائج نفسها عند إعادة الفحص. أما المخططات الـ٢٦ الأخرى فحدّدت المسودة السابعة.",
+      "schemas": "مخططات المستندات",
+      "outputs": "المخرجات المنشورة",
+      "scoring": "قواعد التقييم"
     }
   }
 }

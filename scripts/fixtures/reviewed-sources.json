@@ -6858,13 +6858,21 @@
     ]
   },
   "studies/ai-document-accuracy/index.html": {
-    "prose_sha256": "c22b0d6449baf421d106be97d803c4b07b3da364bd80d9e89e9cff127cc2af67",
+    "prose_sha256": "a73792cedc553a9eeb6af362a7904704c4ef6440d07cb75fdf38fa40747ea9c5",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/studies/ai-document-accuracy/same-average.csv",
       "https://a-samadi.com/studies/ai-document-accuracy/pass-rates.csv",
       "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/document-scores-v1.0.0",
+      "https://a-samadi.com/writing/structured-output-source-checks.html",
+      "https://a-samadi.com/studies/ai-document-accuracy/schema-results.csv",
+      "https://a-samadi.com/studies/ai-document-accuracy/Samadi-JSON-Schema-1.0.zip",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/document-fallback-v1.0.0/document-fallback/README.md",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/document-fallback-v1.0.0/Samadi-Document-Fallback.html",
       "https://a-samadi.com/studies/ai-document-accuracy/Samadi-Document-Pass-Rates-1.0.zip",
+      "https://github.com/DocuPipe/DocuBench/tree/62566c81e84089f23bf93b6ba4cccc2ec32d2259/schemas",
+      "https://github.com/DocuPipe/DocuBench/tree/62566c81e84089f23bf93b6ba4cccc2ec32d2259/results",
+      "https://github.com/DocuPipe/DocuBench/blob/62566c81e84089f23bf93b6ba4cccc2ec32d2259/docs/scoring.md",
       "https://github.com/DocuPipe/DocuBench/blob/62566c81e84089f23bf93b6ba4cccc2ec32d2259/results/summary.csv",
       "https://creativecommons.org/licenses/by/4.0/",
       "https://a-samadi.com/studies/ai-document-accuracy/",
@@ -6893,9 +6901,42 @@
         ]
       },
       {
+        "sha256": "ebaaafa0acca3d5c9b6fc340d046bda056d57556dbe6336de3bf5d67f2d205ba",
+        "sources": [
+          "https://a-samadi.com/writing/structured-output-source-checks.html"
+        ]
+      },
+      {
+        "sha256": "498631d4719c03a5cfc61a0cdcdef55ddb80e526c130016215bdd13d051ec113",
+        "sources": [
+          "https://a-samadi.com/studies/ai-document-accuracy/schema-results.csv"
+        ]
+      },
+      {
+        "sha256": "49f069e12015a95fcd2107920f6fa29c6b2f9dc3a46481f93502d0dc4822193c",
+        "sources": [
+          "https://a-samadi.com/studies/ai-document-accuracy/Samadi-JSON-Schema-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "8bd1338ea98cf4bf8311c8e4dd12cb1ff7f9b4d92f66d03a9889fc33f552017b",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/document-fallback-v1.0.0/document-fallback/README.md",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/document-fallback-v1.0.0/Samadi-Document-Fallback.html"
+        ]
+      },
+      {
         "sha256": "a3e3b74c46896fb7d5e0c17cb517facfc39311fb529e39ef3a9f12964026dda6",
         "sources": [
           "https://a-samadi.com/studies/ai-document-accuracy/Samadi-Document-Pass-Rates-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "aba8c036ca09bbae64d2c363ad500e0ea48b332624bdb5f1c5d08126cbd65812",
+        "sources": [
+          "https://github.com/DocuPipe/DocuBench/tree/62566c81e84089f23bf93b6ba4cccc2ec32d2259/schemas",
+          "https://github.com/DocuPipe/DocuBench/tree/62566c81e84089f23bf93b6ba4cccc2ec32d2259/results",
+          "https://github.com/DocuPipe/DocuBench/blob/62566c81e84089f23bf93b6ba4cccc2ec32d2259/docs/scoring.md"
         ]
       },
       {
@@ -6922,13 +6963,21 @@
     ]
   },
   "fa/studies/ai-document-accuracy/index.html": {
-    "prose_sha256": "ff3a25163bf7aa8495add54048657006878dc80efb66b352d7e4d03f19d6c0a6",
+    "prose_sha256": "812076251fd20087da2e18493d67ec9706aeb3c16176fd58010caaf62afbee10",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/studies/ai-document-accuracy/same-average.csv",
       "https://a-samadi.com/studies/ai-document-accuracy/pass-rates.csv",
       "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/document-scores-v1.0.0",
+      "https://a-samadi.com/fa/writing/structured-output-source-checks.html",
+      "https://a-samadi.com/studies/ai-document-accuracy/schema-results.csv",
+      "https://a-samadi.com/studies/ai-document-accuracy/Samadi-JSON-Schema-1.0.zip",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/document-fallback-v1.0.0/document-fallback/README.fa.md",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/document-fallback-v1.0.0/Samadi-Document-Fallback.html",
       "https://a-samadi.com/studies/ai-document-accuracy/Samadi-Document-Pass-Rates-1.0.zip",
+      "https://github.com/DocuPipe/DocuBench/tree/62566c81e84089f23bf93b6ba4cccc2ec32d2259/schemas",
+      "https://github.com/DocuPipe/DocuBench/tree/62566c81e84089f23bf93b6ba4cccc2ec32d2259/results",
+      "https://github.com/DocuPipe/DocuBench/blob/62566c81e84089f23bf93b6ba4cccc2ec32d2259/docs/scoring.md",
       "https://github.com/DocuPipe/DocuBench/blob/62566c81e84089f23bf93b6ba4cccc2ec32d2259/results/summary.csv",
       "https://creativecommons.org/licenses/by/4.0/",
       "https://a-samadi.com/fa/studies/ai-document-accuracy/",
@@ -6957,9 +7006,42 @@
         ]
       },
       {
+        "sha256": "a3b43d433af2108c555a3b301389a0022243dfb0fba41cf77c602f4ac92bb672",
+        "sources": [
+          "https://a-samadi.com/fa/writing/structured-output-source-checks.html"
+        ]
+      },
+      {
+        "sha256": "7ddc4654ccd858eefbf8c485570d6780e0116ef3f30d2b02228d71826943c7bc",
+        "sources": [
+          "https://a-samadi.com/studies/ai-document-accuracy/schema-results.csv"
+        ]
+      },
+      {
+        "sha256": "263c808bdc4745e23eac0dc973ebf7859be9ef92d2d75eb6f3d662322b28337a",
+        "sources": [
+          "https://a-samadi.com/studies/ai-document-accuracy/Samadi-JSON-Schema-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "3905cbba713d21e863338fcfd352dc81fe93eea245bbbe3819b7dd73357ff489",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/document-fallback-v1.0.0/document-fallback/README.fa.md",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/document-fallback-v1.0.0/Samadi-Document-Fallback.html"
+        ]
+      },
+      {
         "sha256": "8dedf3dcaea7c565a73caec07a19e5b9f577924c6b545bd6daed89c3f9541941",
         "sources": [
           "https://a-samadi.com/studies/ai-document-accuracy/Samadi-Document-Pass-Rates-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "ed5649e320c7f9a22565b8c7e969175a200989c52694357eab27e74a0ce005ea",
+        "sources": [
+          "https://github.com/DocuPipe/DocuBench/tree/62566c81e84089f23bf93b6ba4cccc2ec32d2259/schemas",
+          "https://github.com/DocuPipe/DocuBench/tree/62566c81e84089f23bf93b6ba4cccc2ec32d2259/results",
+          "https://github.com/DocuPipe/DocuBench/blob/62566c81e84089f23bf93b6ba4cccc2ec32d2259/docs/scoring.md"
         ]
       },
       {
@@ -6986,13 +7068,21 @@
     ]
   },
   "ar/studies/ai-document-accuracy/index.html": {
-    "prose_sha256": "b43d23f3002575e888c3c9571ec29f40a6fa19bf19e72b469627ac9e8807d717",
+    "prose_sha256": "816b1f48d942d8d61fa214ea6532cfd0883001a50105f51a548610880c82d862",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/studies/ai-document-accuracy/same-average.csv",
       "https://a-samadi.com/studies/ai-document-accuracy/pass-rates.csv",
       "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/document-scores-v1.0.0",
+      "https://a-samadi.com/ar/writing/structured-output-source-checks.html",
+      "https://a-samadi.com/studies/ai-document-accuracy/schema-results.csv",
+      "https://a-samadi.com/studies/ai-document-accuracy/Samadi-JSON-Schema-1.0.zip",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/document-fallback-v1.0.0/document-fallback/README.ar.md",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/document-fallback-v1.0.0/Samadi-Document-Fallback.html",
       "https://a-samadi.com/studies/ai-document-accuracy/Samadi-Document-Pass-Rates-1.0.zip",
+      "https://github.com/DocuPipe/DocuBench/tree/62566c81e84089f23bf93b6ba4cccc2ec32d2259/schemas",
+      "https://github.com/DocuPipe/DocuBench/tree/62566c81e84089f23bf93b6ba4cccc2ec32d2259/results",
+      "https://github.com/DocuPipe/DocuBench/blob/62566c81e84089f23bf93b6ba4cccc2ec32d2259/docs/scoring.md",
       "https://github.com/DocuPipe/DocuBench/blob/62566c81e84089f23bf93b6ba4cccc2ec32d2259/results/summary.csv",
       "https://creativecommons.org/licenses/by/4.0/",
       "https://a-samadi.com/ar/studies/ai-document-accuracy/",
@@ -7021,9 +7111,42 @@
         ]
       },
       {
+        "sha256": "79ae3eb28070d17808c5b88fa5ea2b82b290d3097994f57b112ed7a8c2e02d35",
+        "sources": [
+          "https://a-samadi.com/ar/writing/structured-output-source-checks.html"
+        ]
+      },
+      {
+        "sha256": "c7c60708c740df0487add1f6d04fe06dd228367f7128f90360467e8669b003c4",
+        "sources": [
+          "https://a-samadi.com/studies/ai-document-accuracy/schema-results.csv"
+        ]
+      },
+      {
+        "sha256": "81bffa681cb52aaf0684e41b5f7eef66424d6f79472ee38c55d6d9615ee53130",
+        "sources": [
+          "https://a-samadi.com/studies/ai-document-accuracy/Samadi-JSON-Schema-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "b858e41d4cfb43bd919172c3237ecc8e4965f0a8869513af25124caa9582a990",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/document-fallback-v1.0.0/document-fallback/README.ar.md",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/document-fallback-v1.0.0/Samadi-Document-Fallback.html"
+        ]
+      },
+      {
         "sha256": "e58e02724e60ce233a752208abb10820f3b00697c5a724cdac5646a424719c4a",
         "sources": [
           "https://a-samadi.com/studies/ai-document-accuracy/Samadi-Document-Pass-Rates-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "89022663d10c15bd8ea75f311b2f02d81c5feb01a38e545a798228a7a9065ca5",
+        "sources": [
+          "https://github.com/DocuPipe/DocuBench/tree/62566c81e84089f23bf93b6ba4cccc2ec32d2259/schemas",
+          "https://github.com/DocuPipe/DocuBench/tree/62566c81e84089f23bf93b6ba4cccc2ec32d2259/results",
+          "https://github.com/DocuPipe/DocuBench/blob/62566c81e84089f23bf93b6ba4cccc2ec32d2259/docs/scoring.md"
         ]
       },
       {

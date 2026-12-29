@@ -24,7 +24,7 @@
       "author": {
         "@id": "https://a-samadi.com/#person"
       },
-      "dateModified": "2026-12-29T05:12:12+03:30",
+      "dateModified": "2026-12-29T06:01:22+03:30",
       "isAccessibleForFree": true,
       "breadcrumb": {
         "@id": "https://a-samadi.com/ar/studies/ai-document-accuracy/#breadcrumbs"
@@ -100,7 +100,10 @@
       },
       "isBasedOn": [
         "https://github.com/DocuPipe/DocuBench/blob/62566c81e84089f23bf93b6ba4cccc2ec32d2259/results/summary.csv",
-        "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/document-scores-v1.0.0"
+        "https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/document-scores-v1.0.0",
+        "https://github.com/DocuPipe/DocuBench/tree/62566c81e84089f23bf93b6ba4cccc2ec32d2259/schemas",
+        "https://github.com/DocuPipe/DocuBench/tree/62566c81e84089f23bf93b6ba4cccc2ec32d2259/results",
+        "https://github.com/ahmadreza-smdi/ai-decision-check/blob/document-fallback-v1.0.0/document-fallback/README.ar.md"
       ],
       "url": "https://a-samadi.com/ar/studies/ai-document-accuracy/",
       "distribution": [
@@ -120,6 +123,18 @@
           "@type": "DataDownload",
           "name": "نزّل الحاسبة والدرجات والشيفرة للعمل دون اتصال (ZIP)",
           "contentUrl": "https://a-samadi.com/studies/ai-document-accuracy/Samadi-Document-Pass-Rates-1.0.zip",
+          "encodingFormat": "application/zip"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "تصفّح المحاولات الـ٢١٦ (CSV)",
+          "contentUrl": "https://a-samadi.com/studies/ai-document-accuracy/schema-results.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "افحص الحالات دون اتصال مع البيانات والشفرة (ZIP)",
+          "contentUrl": "https://a-samadi.com/studies/ai-document-accuracy/Samadi-JSON-Schema-1.0.zip",
           "encodingFormat": "application/zip"
         }
       ],
@@ -192,6 +207,21 @@
 <p>في البيانات المنشورة حصل المستند ENoM9faK على نحو ٩٤٫٧٧٪ مع إعداد DocuPipe high. عند التقريب إلى أقرب عدد صحيح تظهر الدرجة ٩٥٪. بذلك نحصي ٦٣ حالة نجاح من الدرجات المعروضة و٦٢ من الدرجات الأصلية.</p>
 <p>غيّر النسبة المطلوبة وحدها إلى ٨٧٫٥٪. ستحتاج إلى ٦٣ مستندًا ناجحًا. التقريب المسبق يجعل التجربة تبدو ناجحة بالخطأ. عند حد ٩٥٪ يضيف التقريب ١١ حالة نجاح ظاهرية بين الدرجات الـ٧٢٠. قد يظهر المستند نفسه في أكثر من إعداد.</p>
 <p><a href="https://a-samadi.com/studies/ai-document-accuracy/pass-rates.csv">المقارنات الأربعون (CSV)</a> · <a href="https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/document-scores-v1.0.0">راجع المستندات التي اختلف عليها نظامان</a></p></section>
+<section class="block" id="schema"><div><h2>هل يمكن أن تطابق بيانات JSON المخطط وتحمل قيمًا خاطئة؟</h2>
+<p>نعم. من بين ١٣٢ مخرجًا طابق مخطط JSON، حصل ٤٨ على أقل من ٩٥٪ عند المقارنة بالإجابات المرجعية. عالجت ثلاثة أنظمة المستندات الـ٧٢ نفسها من مجموعة DocuBench.</p>
+<p>لنفترض أن المورّد وعد بالتسليم خلال ١٢ يومًا. يقبل الحقل المخصّص لأي عدد صحيح الرقم ٩٩ أيضًا. اطلب من المورّد أن يريك السطر الذي يؤيد الرقم في عرض السعر.</p>
+<p><a href="https://a-samadi.com/ar/writing/structured-output-source-checks.html">كيف تتحقق من موعد التسليم في عرض السعر؟</a></p>
+</div><figure><table data-markdown-table><caption>درجات المخرجات المطابقة للمخطط</caption><thead><tr><th scope="col">النظام</th><th scope="col">مطابق</th><th scope="col">دون ٩٥٪</th><th scope="col">درجة كاملة</th></tr></thead><tbody><tr><th scope="row">Claude Sonnet 5</th><td>٥٢</td><td>٢٠</td><td>٢٢</td></tr>
+<tr><th scope="row">GPT-5.5</th><td>٣٦</td><td>١٣</td><td>١٨</td></tr>
+<tr><th scope="row">Gemini 3.5 Flash</th><td>٤٤</td><td>١٥</td><td>٢٢</td></tr></tbody></table><p>من أصل ٢١٦ محاولة، أبلغت سبع عن الفشل. خالف ٧٧ مخرجًا آخر المخطط. حصل ٢١ منها على الدرجة الكاملة رغم اختلاف نوع البيانات. يقيّم الاختبار حقولًا محددة وقد يرفض برنامجك قيمة حصلت على الدرجة الكاملة.</p>
+<p><a href="https://a-samadi.com/studies/ai-document-accuracy/schema-results.csv">تصفّح المحاولات الـ٢١٦ (CSV)</a></p></figure></section>
+<section class="narrow" id="fallback"><h2>متى ننتقل إلى النظام الاحتياطي؟</h2>
+<p>بلغ نظام جيميني ٣٫٥ فلاش حدّ ٩٥٪ في ٤٠ مستندًا من أصل ٧٢. زاد العدد إلى ٤٧ عند اختيار DocuPipe high بعد الإبلاغ عن فشل المحاولة. وبلغ ٥٣ عند التبديل أيضًا في حال مخالفة المخطط.</p>
+<p>أحال الشرط الإضافي ٢١ مستندًا آخر إلى البديل. انتقلت سبع حالات من الإخفاق إلى النجاح. وخسرت حالة واحدة نجاحها إذ انخفضت الدرجة من ١٠٠٪ إلى ٨٩٫٧٤٪. وفي عشرة مستندات أخرى بلغ البديل حدّ النجاح لكنّ أيًا من الشرطين لم يتحقق.</p>
+<p>أعدت تطبيق القاعدتين على نتائج منشورة وحددت نجاح المخرج المختار بالدرجة وحدها. لم أفحص مطابقة البديل للمخطط ولم أقس التكلفة. احسب في مستنداتك حالات النجاح التي خسرتها وتلك التي كسبتها وتكلفة الطلبات الإضافية.</p>
+<p><a href="https://a-samadi.com/studies/ai-document-accuracy/Samadi-JSON-Schema-1.0.zip">افحص الحالات دون اتصال مع البيانات والشفرة (ZIP)</a></p>
+<p>فكّ الضغط وافتح Schema.html واختر العربية ثم «حالة خسرت النجاح».</p>
+<p><a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/document-fallback-v1.0.0/document-fallback/README.ar.md">الدراسة السابقة عن التبديل عند الإبلاغ عن فشل فقط</a> · <a href="https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/document-fallback-v1.0.0/Samadi-Document-Fallback.html">نزّل حاسبة القاعدة السابقة (HTML)</a></p></section>
 <section class="narrow" id="next"><h2>ماذا أطلب من المورّد؟</h2>
 <p>اتفق قبل التجربة على المستندات وطريقة التقييم وأدنى درجة ونسبة النجاح المطلوبة. اطلب الدرجات قبل التقريب لكل مستند بما في ذلك حالات الفشل. افحص الحقول الحساسة على حدة. قد تحرز فاتورة درجة عالية رغم خطأ في رقم الحساب.</p>
 <p><a href="https://a-samadi.com/studies/ai-document-accuracy/Samadi-Document-Pass-Rates-1.0.zip">نزّل الحاسبة والدرجات والشيفرة للعمل دون اتصال (ZIP)</a></p>
@@ -199,6 +229,8 @@
 <section class="narrow" id="method"><h2>كيف تتحقق من النتيجة؟</h2>
 <p>أحصيت درجات المستندات الـ٧٢ نفسها في عشرة إعدادات ضمن DocuBench v0.2.0. بلغ متوسط DocuPipe high نحو ٩٧٫٠٢٪. عند حد ٩٥٪ نجح ٦٢ من أصل ٧٢ والمطلوب في المثال ٦٩.</p>
 <p>اخترت الحدود بعد الاطلاع على النتائج. استخدمت الدرجات المنشورة ولم أشغّل أي نموذج. تنشر شركة DocuPipe الاختبار وتشارك فيه أيضًا.</p>
+<p>فحصت مخرج كل محاولة ناجحة وفق مخطط المستند من دون فحص التنسيق أو تحويل نوع البيانات. استخدمت مسودة ٢٠٢٠-١٢ للمخططات الـ٤٦ التي لم تحدد الإصدار. أعطت المسودة السابعة النتائج نفسها عند إعادة الفحص. أما المخططات الـ٢٦ الأخرى فحدّدت المسودة السابعة.</p>
+<p><a href="https://github.com/DocuPipe/DocuBench/tree/62566c81e84089f23bf93b6ba4cccc2ec32d2259/schemas">مخططات المستندات</a> · <a href="https://github.com/DocuPipe/DocuBench/tree/62566c81e84089f23bf93b6ba4cccc2ec32d2259/results">المخرجات المنشورة</a> · <a href="https://github.com/DocuPipe/DocuBench/blob/62566c81e84089f23bf93b6ba4cccc2ec32d2259/docs/scoring.md">قواعد التقييم</a></p>
 <details><summary>كيف حسبت عدد حالات النجاح؟</summary>
 <p>احتفظت بالدرجات الصفرية واستبعدت صف الملخص الأخير. تعتمد درجة المستند على الحقول التي يفحصها الاختبار. قارنت الدرجة مباشرة بالحد الأدنى واحتسبت المساواة نجاحًا. في تجربة العرض قرّبت نصف النقطة إلى الأعلى.</p>
 <p>اقسم عدد المستندات الناجحة على جميع المستندات المختبرة لحساب نسبة النجاح. اضرب العدد الكلي في النسبة المطلوبة وقرّب أي كسر إلى العدد الصحيح الأعلى. اطرح عدد الناجحين لمعرفة النقص واعتبره صفرًا إن كانت النتيجة سالبة.</p></details>

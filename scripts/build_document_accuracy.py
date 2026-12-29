@@ -24,6 +24,58 @@ def require(ok, message):
         raise ValueError(message)
 
 
+def schema_counts(root, meta, scores):
+    from decimal import Decimal as D
+    from zipfile import ZipFile
+    work = root / ROUTE
+    csv_file = work / 'schema-results.csv'
+    archive = work / 'Samadi-JSON-Schema-1.0.zip'
+    for f in (csv_file, archive):
+        require(hashlib.sha256(f.read_bytes()).hexdigest() == meta['hashes'][f.name],
+                'Recheck schema validation and backup replay')
+    with ZipFile(archive) as z:
+        require(z.read(csv_file.name) == csv_file.read_bytes() and z.testzip() is None,
+                'Schema reader archive differs')
+    values = list(csv.DictReader(csv_file.read_text(encoding='utf-8').splitlines()))
+    models = {'claude5': 'Claude Sonnet 5', 'gpt': 'GPT-5.5', 'gemini': 'Gemini 3.5 Flash'}
+    index = {x['doc_id']: x for x in scores}
+    require(len(values) == 216 and {(v['system'], v['doc_id']) for v in values} ==
+            {(m, d) for m in models for d in index}, 'Check document and system pairs')
+    for v in values:
+        grades = index[v['doc_id']]
+        require(v['score'] == grades[v['system']] and v['backup_score'] == grades['docupipe_high']
+                and (v['status'], v['validation']) in
+                [('ok', 'valid'), ('ok', 'invalid'), ('failed', 'unavailable')]
+                and bool(v['issues']) == (v['validation'] == 'invalid'), 'Check inputs')
+    minimum = D('0.95')
+    results = []
+    for model, name in models.items():
+        valid = [D(v['score']) for v in values if v['system'] == model and v['validation'] == 'valid']
+        results.append((name, len(valid), sum(x < minimum for x in valid), valid.count(1)))
+    require([r[1:] for r in results] == [(52, 20, 22), (36, 13, 18), (44, 15, 22)],
+            'Recheck the 132 valid outputs and 48 scores below the minimum')
+    rejected = [v for v in values if v['validation'] == 'invalid']
+    require(len(rejected) == 77 and [v['issues'] for v in rejected if D(v['score']) == 1] ==
+            ['type'] * 21 and len({v['doc_id'] for v in values if v['declared'] == 'unspecified'}) == 46,
+            'Verify invalid outputs, full scores and schema drafts')
+    runs = [v for v in values if v['system'] == 'gemini']
+    def passed(row, key='score'):
+        return D(row[key]) >= minimum
+    def select(row, include_invalid):
+        switch = row['status'] == 'failed' or include_invalid and row['validation'] == 'invalid'
+        return passed(row, 'backup_score' if switch else 'score')
+    extra = [v for v in runs if v['validation'] == 'invalid']
+    lost = [v for v in extra if passed(v) and not passed(v, 'backup_score')]
+    require(sum(v['status'] == 'failed' for v in runs) == 7 and len(extra) == 21 and
+            sum(map(passed, runs)) == 40 and [sum(select(v, rule) for v in runs)
+            for rule in (False, True)] == [47, 53] and
+            sum(not passed(v) and passed(v, 'backup_score') for v in extra) == 7 and
+            [(D(v['score']), f"{D(v['backup_score'])*100:.2f}") for v in lost] == [(D(1), '89.74')] and
+            sum(v['validation'] == 'valid' and not passed(v) and passed(v, 'backup_score')
+                for v in runs) == 10, 'Review the tradeoff before updating copy')
+    return results
+
+
 def counts(root, meta):
     from decimal import Decimal as D, ROUND_HALF_UP
     from zipfile import ZipFile
@@ -77,7 +129,7 @@ def counts(root, meta):
         require(points == wanted and sum(points) == 97*72, 'Check fictional averages')
         passed = sum(x >= 95 for x in points)
         groups.append((key, passed, need-passed))
-    return high, groups
+    return high, groups, schema_counts(root, meta, scores)
 
 
 
@@ -107,8 +159,18 @@ def render(root, meta, lang, rows):
                       contentUrl=HOST + ROUTE + file, encodingFormat=mime)
                  for label, file, mime in [('data', 'pass-rates.csv', 'text/csv'),
                                             ('demo', 'same-average.csv', 'text/csv'),
-                                            ('rebuild', 'Samadi-Document-Pass-Rates-1.0.zip', 'application/zip')]]
-    dataset.update(name=d['title'], description=d['scope'], isBasedOn=[REPORT, FRAMEWORK],
+                                            ('rebuild', 'Samadi-Document-Pass-Rates-1.0.zip', 'application/zip'),
+                                            ('rowFile', 'schema-results.csv', 'text/csv'),
+                                            ('kit', 'Samadi-JSON-Schema-1.0.zip', 'application/zip')]]
+    upstream = REPORT.removesuffix('results/summary.csv')
+    tree = upstream.replace('/blob/', '/tree/')
+    schemas, outputs = tree + 'schemas', tree + 'results'
+    fallback = 'https://github.com/ahmadreza-smdi/ai-decision-check/'
+    release = 'document-fallback-v1.0.0'
+    suffix = '' if lang == 'en' else '.' + lang
+    prior = fallback + 'blob/' + release + '/document-fallback/README' + suffix + '.md'
+    calc = fallback + 'releases/download/' + release + '/Samadi-Document-Fallback.html'
+    dataset.update(name=d['title'], description=d['scope'], isBasedOn=[REPORT, FRAMEWORK, schemas, outputs, prior],
                    distribution=downloads)
     pre = pre.replace(graphs[0], json.dumps(graph, indent=2, ensure_ascii=False)).replace(ORIGINAL, ROUTE)
     require(pre.count(old) == pre.count(description) == 3, 'Review the share previews')
@@ -128,7 +190,9 @@ def render(root, meta, lang, rows):
     anchors = ' '.join(link('#' + target, label) for target, label in
                        [('results', 'cta'), ('next', 'try'), ('cite', 'cite')])
 
-    high, groups = rows
+    high, groups, conform = rows
+    checks = table(d['conforming'], d['labels2'].split('~'),
+                   [(name, number(n), number(below), number(full)) for name, n, below, full in conform])
     preview = table(d['caption'], d['labels'].split('~'),
                     [(number(r['minimum_pct']) + d['pct'], number(r['passed']), number(r['below']))
                      for r in high])
@@ -161,6 +225,19 @@ def render(root, meta, lang, rows):
 <p>{e('explain')}</p>
 <p>{e('loss')}</p>
 <p>{link(details,'data')} · {link(guide,'repo')}</p></section>
+<section class="block" id="schema"><div><h2>{e('schema')}</h2>
+<p>{e('answer')}</p>
+<p>{e('fiction')}</p>
+<p>{link(here+'writing/structured-output-source-checks.html','example')}</p>
+</div><figure>{checks}<p>{e('reject')}</p>
+<p>{link(HOST+ROUTE+'schema-results.csv','rowFile')}</p></figure></section>
+<section class="narrow" id="fallback"><h2>{e('fallback')}</h2>
+<p>{e('replay')}</p>
+<p>{e('trade')}</p>
+<p>{e('caveat')}</p>
+<p>{link(HOST+ROUTE+'Samadi-JSON-Schema-1.0.zip','kit')}</p>
+<p>{e('open')}</p>
+<p>{link(prior,'prior')} · {link(calc,'download')}</p></section>
 <section class="narrow" id="next"><h2>{e('decision')}</h2>
 <p>{e('advice')}</p>
 <p>{link(bundle,'rebuild')}</p>
@@ -168,6 +245,8 @@ def render(root, meta, lang, rows):
 <section class="narrow" id="method"><h2>{e('method')}</h2>
 <p>{e('scope')}</p>
 <p>{e('limit')}</p>
+<p>{e('validate')}</p>
+<p>{link(schemas,'schemas')} · {link(outputs,'outputs')} · {link(upstream+'docs/scoring.md','scoring')}</p>
 <details><summary>{e('why')}</summary>
 <p>{e('proof')}</p>
 <p>{e('formula')}</p></details>
