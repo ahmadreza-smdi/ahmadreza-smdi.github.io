@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/ai-document-accuracy/"
 language: "fa"
 title: "دقت استخراج اسناد و نرخ قبولی | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/ai-document-accuracy/#page", "datePublished": "2026-12-29T05:12:12+03:30", "dateModified": "2026-12-29T06:01:22+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/ai-document-accuracy/#page", "datePublished": "2026-12-29T05:12:12+03:30", "dateModified": "2026-12-29T08:57:11+03:30"}]
 ---
 
 استخراج اطلاعات از سند با هوش مصنوعی · آزمون خریدار
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-document-accuracy/#page",
 
 خیر. در آزمون DocuBench بالاترین میانگین متعلق به تنظیم DocuPipe high بود، با امتیاز ۹۷٫۰۲٪. فقط ۶۲ سند از ۷۲ سند به ۹۵٪ رسیدند. نرخ قبولی ۸۶٫۱۱٪ شد. برای رسیدن به حد نصاب فرضی، هفت سند دیگر باید قبول می‌شدند.
 
-[مقایسهٔ دو مجموعه](https://a-samadi.com/fa/studies/ai-document-accuracy/#results) [آزمون معیار خودتان](https://a-samadi.com/fa/studies/ai-document-accuracy/#next) [ارجاع به این تحلیل](https://a-samadi.com/fa/studies/ai-document-accuracy/#cite)
+[مقایسهٔ دو مجموعه](https://a-samadi.com/fa/studies/ai-document-accuracy/#results) [توافق سه سامانه](https://a-samadi.com/fa/studies/ai-document-accuracy/#agreement) [آزمون معیار خودتان](https://a-samadi.com/fa/studies/ai-document-accuracy/#next) [ارجاع به این تحلیل](https://a-samadi.com/fa/studies/ai-document-accuracy/#cite)
 
 [احمدرضا صمدی](https://a-samadi.com/fa/about.html) · تحلیل و نگارش با کمک هوش مصنوعی
 
@@ -86,6 +86,28 @@ DocuPipe high · در هر ردیف همان ۷۲ سند
 
 [مطالعهٔ قبلی دربارهٔ تغییر سامانه فقط پس از اعلام شکست](https://github.com/ahmadreza-smdi/ai-decision-check/blob/document-fallback-v1.0.0/document-fallback/README.fa.md) · [دریافت ماشین‌حساب قاعدهٔ قبلی (HTML)](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/document-fallback-v1.0.0/Samadi-Document-Fallback.html)
 
+## آیا سه سامانهٔ هوش مصنوعی می‌توانند بر مقداری توافق کنند که با پاسخ مرجع سند فرق دارد؟
+
+بله. هر سه سامانه برای ۴۹۱ فیلد مقدار یکسانی برگرداندند. در مقایسهٔ دقیق، هفت مقدار با مرجع فرق داشت. با قاعده‌ای آسان‌گیرانه‌تر، شش مورد از آن هفت مورد با مرجع مطابقت داشت.
+
+آیا مقدار سفارش را باید با سامانهٔ سوم بررسی کرد؟ ابتدا مشخص کنید چه چیزی را برابر می‌دانید. با حذف نشانه‌گذاری، دو متن «۱٫۲» و «۱۲» یکسان می‌شوند. چنین تغییری می‌تواند مقدار سفارش را عوض کند.
+
+Claude Sonnet 5 و GPT-5.5 بر سر ۴۹۶ فیلد توافق داشتند. شرط تأیید Gemini 3.5 Flash پنج فیلد دیگر را به صف بررسی فرستاد. در سه مورد مقدار با مرجع فرق داشت. دو مورد دیگر مطابق مرجع بودند.
+
+در مقایسهٔ دقیق چه اتفاقی برای ۶۰۰ فیلد می‌افتد؟
+
+| فیلدها | توافق دو سامانه | توافق سه سامانه |
+| --- | --- | --- |
+| ارسال برای بررسی | ۱۰۴ | ۱۰۹ |
+| بدون بررسی | ۴۹۶ | ۴۹۱ |
+| بدون بررسی و متفاوت با مرجع | ۱۰ | ۷ |
+
+[مقایسهٔ سه جفت سامانه به تفکیک فایل (CSV)](https://a-samadi.com/studies/ai-document-accuracy/field-agreement.csv)
+
+[آزمون آفلاین سامانهٔ سوم با داده و کد (ZIP)](https://a-samadi.com/studies/ai-document-accuracy/Samadi-Field-Agreement-1.0.zip)
+
+فایل فشرده را باز کنید و Agreement.html را اجرا کنید. قاعده را عوض کنید یا تعدادها را از آزمون خودتان وارد کنید. ماشین‌حساب به متن سند نیاز ندارد.
+
 ## از تأمین‌کننده چه بخواهم؟
 
 پیش از آزمون دربارهٔ سندها، روش امتیازدهی، حداقل امتیاز و سهم قبولی توافق کنید. امتیاز گردنشدهٔ هر سند، حتی موارد ناموفق، را بخواهید. فیلدهای حساس را جدا بررسی کنید. فاکتوری با شماره‌حساب اشتباه هم ممکن است امتیاز بالایی بگیرد.
@@ -101,6 +123,12 @@ DocuPipe high · در هر ردیف همان ۷۲ سند
 حد نصاب‌ها را پس از دیدن نتایج انتخاب کردم. از امتیازهای منتشرشده استفاده کردم و مدلی اجرا نکردم. شرکت DocuPipe هم منتشرکنندهٔ آزمون و هم یکی از شرکت‌کنندگان آن است.
 
 خروجی هر اجرای موفق را با طرح‌وارهٔ همان سند، بدون بررسی قالب یا تبدیل نوع، سنجیدم. برای ۴۶ طرح‌وارهٔ بدون نسخه از پیش‌نویس ۲۰۲۰-۱۲ استفاده کردم. با تکرار آزمون با پیش‌نویس ۷ همان نتیجه به دست آمد. ۲۶ طرح‌وارهٔ دیگر پیش‌نویس ۷ را مشخص کرده بودند.
+
+۶۰۰ فیلد مرجع غیرخالی را خارج از فهرست‌ها شمردم. این فیلدها از ۵۳ سند از ۷۲ سند DocuBench به دست آمدند. هر یک از هفت تفاوت باقی‌مانده در سندی جداگانه بود. زمان بررسی را اندازه نگرفتم و مشخص نکردم که آیا کسی این تفاوت‌ها را برطرف کرده است.
+
+مقادیر را در مسیر یکسان هر فیلد مقایسه کردم. پاسخ غایب به بررسی رفت. قاعدهٔ دوم بزرگی حروف، فاصله و نشانه‌گذاری را نادیده گرفت و اعداد را تا شش رقم اعشار گرد کرد. تفاوت می‌تواند فقط در قالب باشد. فیلدهای مهم را با سند اصلی تطبیق دهید.
+
+[پاسخ‌های مرجع DocuBench](https://github.com/DocuPipe/DocuBench/tree/62566c81e84089f23bf93b6ba4cccc2ec32d2259/labels) · [توافق سه سامانه](https://a-samadi.com/fa/studies/ai-document-accuracy/#agreement)
 
 [طرح‌واره‌های اسناد](https://github.com/DocuPipe/DocuBench/tree/62566c81e84089f23bf93b6ba4cccc2ec32d2259/schemas) · [خروجی‌های منتشرشده](https://github.com/DocuPipe/DocuBench/tree/62566c81e84089f23bf93b6ba4cccc2ec32d2259/results) · [قواعد امتیازدهی](https://github.com/DocuPipe/DocuBench/blob/62566c81e84089f23bf93b6ba4cccc2ec32d2259/docs/scoring.md)
 

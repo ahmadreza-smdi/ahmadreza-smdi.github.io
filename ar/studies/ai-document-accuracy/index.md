@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/ai-document-accuracy/"
 language: "ar"
 title: "دقة استخراج البيانات ونسبة نجاح المستندات | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/ai-document-accuracy/#page", "datePublished": "2026-12-29T05:12:12+03:30", "dateModified": "2026-12-29T06:01:22+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/ai-document-accuracy/#page", "datePublished": "2026-12-29T05:12:12+03:30", "dateModified": "2026-12-29T08:57:11+03:30"}]
 ---
 
 استخراج البيانات بالذكاء الاصطناعي · اختبار للمشترين
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-document-accuracy/#page",
 
 لا. سجّل إعداد DocuPipe high أعلى متوسط في اختبار DocuBench وبلغ ٩٧٫٠٢٪. وصل ٦٢ مستندًا من أصل ٧٢ إلى درجة ٩٥٪. أي أن نسبة النجاح بلغت ٨٦٫١١٪. كان يلزم أن ينجح سبعة أخرى لتحقيق هذا الشرط الافتراضي.
 
-[قارن مجموعتين](https://a-samadi.com/ar/studies/ai-document-accuracy/#results) [اختبر شرطك](https://a-samadi.com/ar/studies/ai-document-accuracy/#next) [استشهد بهذا التحليل](https://a-samadi.com/ar/studies/ai-document-accuracy/#cite)
+[قارن مجموعتين](https://a-samadi.com/ar/studies/ai-document-accuracy/#results) [عند اتّفاق ثلاثة](https://a-samadi.com/ar/studies/ai-document-accuracy/#agreement) [اختبر شرطك](https://a-samadi.com/ar/studies/ai-document-accuracy/#next) [استشهد بهذا التحليل](https://a-samadi.com/ar/studies/ai-document-accuracy/#cite)
 
 [أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · تحليل وكتابة بمساعدة الذكاء الاصطناعي
 
@@ -86,6 +86,28 @@ DocuPipe high · المستندات الـ٧٢ نفسها في كل صف
 
 [الدراسة السابقة عن التبديل عند الإبلاغ عن فشل فقط](https://github.com/ahmadreza-smdi/ai-decision-check/blob/document-fallback-v1.0.0/document-fallback/README.ar.md) · [نزّل حاسبة القاعدة السابقة (HTML)](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/document-fallback-v1.0.0/Samadi-Document-Fallback.html)
 
+## هل يمكن أن تتّفق ثلاثة أنظمة للذكاء الاصطناعي على قيمة تخالف مرجع المستند؟
+
+نعم. أعادت الأنظمة الثلاثة القيمة نفسها في ٤٩١ حقلًا. خالفت سبع قيم منها المرجع عند المقارنة الدقيقة. وبقاعدة أكثر تساهلًا طابقت ستّ من السبع المرجع.
+
+هل تطلب من نظام ثالث التحقّق من الكمية المطلوبة؟ حدّد أولًا ما تقبله كتطابق. فحذف علامات الترقيم يجعل النصّ «١٫٢» يطابق «١٢». قد يغيّر ذلك الكمية التي تطلبها.
+
+اتّفق Claude Sonnet 5 وGPT-5.5 على ٤٩٦ حقلًا. أضاف اشتراط موافقة Gemini 3.5 Flash خمس مراجعات. خالفت ثلاث قيم منها المرجع وطابقته القيمتان الأخريان.
+
+ماذا يحدث لـ٦٠٠ حقل عند المقارنة الدقيقة؟
+
+| الحقول | اتّفاق اثنين | اتّفاق ثلاثة |
+| --- | --- | --- |
+| أُحيلت للمراجعة | ١٠٤ | ١٠٩ |
+| مرّت دون مراجعة | ٤٩٦ | ٤٩١ |
+| مرّت رغم مخالفة المرجع | ١٠ | ٧ |
+
+[قارن الأزواج الثلاثة حسب الملف (CSV)](https://a-samadi.com/studies/ai-document-accuracy/field-agreement.csv)
+
+[اختبر فائدة النظام الثالث دون اتصال مع البيانات والشفرة (ZIP)](https://a-samadi.com/studies/ai-document-accuracy/Samadi-Field-Agreement-1.0.zip)
+
+فكّ الضغط وافتح Agreement.html. غيّر القاعدة أو أدخل أعداد تجربتك. لا تحتاج الحاسبة إلى نصّ المستند.
+
 ## ماذا أطلب من المورّد؟
 
 اتفق قبل التجربة على المستندات وطريقة التقييم وأدنى درجة ونسبة النجاح المطلوبة. اطلب الدرجات قبل التقريب لكل مستند بما في ذلك حالات الفشل. افحص الحقول الحساسة على حدة. قد تحرز فاتورة درجة عالية رغم خطأ في رقم الحساب.
@@ -101,6 +123,12 @@ DocuPipe high · المستندات الـ٧٢ نفسها في كل صف
 اخترت الحدود بعد الاطلاع على النتائج. استخدمت الدرجات المنشورة ولم أشغّل أي نموذج. تنشر شركة DocuPipe الاختبار وتشارك فيه أيضًا.
 
 فحصت مخرج كل محاولة ناجحة وفق مخطط المستند من دون فحص التنسيق أو تحويل نوع البيانات. استخدمت مسودة ٢٠٢٠-١٢ للمخططات الـ٤٦ التي لم تحدد الإصدار. أعطت المسودة السابعة النتائج نفسها عند إعادة الفحص. أما المخططات الـ٢٦ الأخرى فحدّدت المسودة السابعة.
+
+أحصيت ٦٠٠ حقل مرجعي غير فارغ خارج القوائم. جاءت الحقول من ٥٣ مستندًا من أصل ٧٢ في DocuBench. ظهر كلّ فرق من الفروق السبعة المتبقية في ملف مختلف. لم أقس زمن المراجعة ولم أتحقّق من تصحيح الفروق.
+
+قارنت القيم في مسار الحقل نفسه وأحلت الإجابة الغائبة للمراجعة. تجاهلت القاعدة الثانية حالة الأحرف والمسافات وعلامات الترقيم وقرّبت الأعداد إلى ستّ منازل عشرية. قد يقتصر الفرق على التنسيق. طابق الحقول المهمة مع المستند الأصلي.
+
+[الإجابات المرجعية في DocuBench](https://github.com/DocuPipe/DocuBench/tree/62566c81e84089f23bf93b6ba4cccc2ec32d2259/labels) · [عند اتّفاق ثلاثة](https://a-samadi.com/ar/studies/ai-document-accuracy/#agreement)
 
 [مخططات المستندات](https://github.com/DocuPipe/DocuBench/tree/62566c81e84089f23bf93b6ba4cccc2ec32d2259/schemas) · [المخرجات المنشورة](https://github.com/DocuPipe/DocuBench/tree/62566c81e84089f23bf93b6ba4cccc2ec32d2259/results) · [قواعد التقييم](https://github.com/DocuPipe/DocuBench/blob/62566c81e84089f23bf93b6ba4cccc2ec32d2259/docs/scoring.md)
 

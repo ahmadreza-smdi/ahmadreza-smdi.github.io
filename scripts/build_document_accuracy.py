@@ -76,6 +76,52 @@ def schema_counts(root, meta, scores):
     return results
 
 
+def agreement_counts(root, meta, scores):
+    """Check all three pair orders before displaying the field comparison."""
+    from zipfile import ZipFile
+    work = root / ROUTE
+    counts = work / 'field-agreement.csv'
+    archive = work / 'Samadi-Field-Agreement-1.0.zip'
+    for f in (counts, archive):
+        require(hashlib.sha256(f.read_bytes()).hexdigest() == meta['hashes'][f.name],
+                'Recheck the agreement counts and offline reader')
+    with ZipFile(archive) as z:
+        require(z.testzip() is None and z.read(counts.name) == counts.read_bytes(),
+                'Agreement data differ from the archive')
+        moves = list(csv.DictReader(z.read('changes.csv').decode().splitlines()))
+    rows = list(csv.DictReader(counts.read_text(encoding='utf-8').splitlines()))
+    ids = {x['doc_id'] for x in scores}
+    orders = [('claude5', 'gpt', 'gemini'), ('claude5', 'gemini', 'gpt'),
+              ('gpt', 'gemini', 'claude5')]
+    expected = {(doc, mode, *order) for doc in ids for mode in ('exact', 'folded') for order in orders}
+    require(len(rows) == 432 and
+            {(r['doc_id'], r['rule'], r['first'], r['second'], r['third']) for r in rows} == expected,
+            'Verify field comparison IDs and pair orders')
+    for r in rows:
+        require(all(v.isascii() and v.isdigit() for k, v in list(r.items())[6:]),
+                'Expected whole field counts')
+        require(int(r['fields']) == int(r['pair_review']) + int(r['pair_match']) + int(r['pair_difference']),
+                'Field partition differs')
+        for k in ('match', 'difference'):
+            require(int(r['pair_' + k]) == sum(int(r[p + k]) for p in
+                    ('third_missing_', 'third_changed_', 'three_')), 'Check third answers')
+    sample = [r for r in rows if r['rule'] == 'exact' and r['third'] == 'gemini']
+    def total(k):
+        return sum(int(r[k]) for r in sample)
+    require(total('fields') == 600 and sum(int(r['fields']) > 0 for r in sample) == 53 and
+            sum(int(r['three_difference']) > 0 for r in sample) == 7 and
+            total('third_changed_difference') == 3, 'Check agreement scope')
+    require(sum(int(m['fields']) for m in moves) == 600 and
+            sum(int(m['fields']) for m in moves if m['exact'] == 'same_difference'
+                and m['folded'] == 'same_match') == 6, 'Verify the looser comparison')
+    pair = total('pair_match') + total('pair_difference')
+    three = total('three_match') + total('three_difference')
+    result = [(total('fields') - pair, total('fields') - three), (pair, three),
+              (total('pair_difference'), total('three_difference'))]
+    require(result == [(104, 109), (496, 491), (10, 7)], 'Recheck the reader and all translations')
+    return result
+
+
 def counts(root, meta):
     from decimal import Decimal as D, ROUND_HALF_UP
     from zipfile import ZipFile
@@ -129,7 +175,7 @@ def counts(root, meta):
         require(points == wanted and sum(points) == 97*72, 'Check fictional averages')
         passed = sum(x >= 95 for x in points)
         groups.append((key, passed, need-passed))
-    return high, groups, schema_counts(root, meta, scores)
+    return high, groups, schema_counts(root, meta, scores), agreement_counts(root, meta, scores)
 
 
 
@@ -162,7 +208,9 @@ def render(root, meta, lang, rows):
                                             ('demo', 'same-average.csv', 'text/csv'),
                                             ('rebuild', 'Samadi-Document-Pass-Rates-1.0.zip', 'application/zip'),
                                             ('rowFile', 'schema-results.csv', 'text/csv'),
-                                            ('kit', 'Samadi-JSON-Schema-1.0.zip', 'application/zip')]]
+                                            ('kit', 'Samadi-JSON-Schema-1.0.zip', 'application/zip'),
+                                            ('agreeData', 'field-agreement.csv', 'text/csv'),
+                                            ('agreeDownload', 'Samadi-Field-Agreement-1.0.zip', 'application/zip')]]
     upstream = REPORT.removesuffix('results/summary.csv')
     tree = upstream.replace('/blob/', '/tree/')
     schemas, outputs = tree + 'schemas', tree + 'results'
@@ -171,7 +219,7 @@ def render(root, meta, lang, rows):
     suffix = '' if lang == 'en' else '.' + lang
     prior = fallback + 'blob/' + release + '/document-fallback/README' + suffix + '.md'
     calc = fallback + 'releases/download/' + release + '/Samadi-Document-Fallback.html'
-    dataset.update(name=d['title'], description=d['scope'], isBasedOn=[REPORT, FRAMEWORK, schemas, outputs, prior],
+    dataset.update(name=d['title'], description=d['scope'], isBasedOn=[REPORT, FRAMEWORK, schemas, outputs, prior, tree + 'labels'],
                    distribution=downloads)
     pre = pre.replace(graphs[0], json.dumps(graph, indent=2, ensure_ascii=False)).replace(ORIGINAL, ROUTE)
     require(pre.count(old) == pre.count(description) == 3, 'Review the share previews')
@@ -189,9 +237,12 @@ def render(root, meta, lang, rows):
     e = lambda key: escape(d[key], quote=False)
     link = lambda address, label: '<a href="' + escape(address) + '">' + escape(d[label]) + '</a>'
     anchors = ' '.join(link('#' + target, label) for target, label in
-                       [('results', 'cta'), ('next', 'try'), ('cite', 'cite')])
+                       [('results', 'cta'), ('agreement', 'agreeLink'), ('next', 'try'), ('cite', 'cite')])
 
-    high, groups, conform = rows
+    high, groups, conform, pairs = rows
+    agreement = table(d['agreeCaption'], d['agreeCols'].split('~'),
+                      [(label, number(a), number(b))
+                       for label, (a, b) in zip(d['agreeRows'].split('~'), pairs, strict=True)])
     checks = table(d['conforming'], d['labels2'].split('~'),
                    [(name, number(n), number(below), number(full)) for name, n, below, full in conform])
     preview = table(d['caption'], d['labels'].split('~'),
@@ -239,6 +290,14 @@ def render(root, meta, lang, rows):
 <p>{link(HOST+ROUTE+'Samadi-JSON-Schema-1.0.zip','kit')}</p>
 <p>{e('open')}</p>
 <p>{link(prior,'prior')} · {link(calc,'download')}</p></section>
+<section class="block" id="agreement"><div><h2>{e('agreement')}</h2>
+<p>{e('agreeBrief')}</p>
+<p>{e('agreeExample')}</p>
+<p>{e('agreeResult')}</p>
+</div><figure>{agreement}
+<p>{link(HOST+ROUTE+'field-agreement.csv','agreeData')}</p>
+<p>{link(HOST+ROUTE+'Samadi-Field-Agreement-1.0.zip','agreeDownload')}</p>
+<p>{e('agreeTry')}</p></figure></section>
 <section class="narrow" id="next"><h2>{e('decision')}</h2>
 <p>{e('advice')}</p>
 <p>{link(bundle,'rebuild')}</p>
@@ -247,6 +306,9 @@ def render(root, meta, lang, rows):
 <p>{e('scope')}</p>
 <p>{e('limit')}</p>
 <p>{e('validate')}</p>
+<p>{e('agreeScope')}</p>
+<p>{e('agreeMethod')}</p>
+<p>{link(tree+'labels','agreeRefs')} · {link('#agreement','agreeLink')}</p>
 <p>{link(schemas,'schemas')} · {link(outputs,'outputs')} · {link(upstream+'docs/scoring.md','scoring')}</p>
 <details><summary>{e('why')}</summary>
 <p>{e('proof')}</p>

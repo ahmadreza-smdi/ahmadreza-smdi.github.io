@@ -1,12 +1,14 @@
 {
   "published": "2026-12-29T05:12:12+03:30",
-  "modified": "2026-12-29T06:01:22+03:30",
+  "modified": "2026-12-29T08:57:11+03:30",
   "hashes": {
     "pass-rates.csv": "73ce96a3859373c614a26324852154c7f9efffadadf768276536ab37e8ba4f20",
     "same-average.csv": "c8bb81c882bafad43040980787bc237db1a969c5b7e1e4508d6f6de5b4f00b9e",
     "Samadi-Document-Pass-Rates-1.0.zip": "64d24725e76a52e804d5da326c833c7162eb9ce148eda3acd24d5f6fedbbbf98",
     "schema-results.csv": "c623f37328285d02a3e58e860271033a33cb02fa0cb850b1d131b2272adc30f9",
-    "Samadi-JSON-Schema-1.0.zip": "6a55e62faa315ca5cd708c637def6cec94cce7539f1d6bd6eb2aae9b85f19584"
+    "Samadi-JSON-Schema-1.0.zip": "6a55e62faa315ca5cd708c637def6cec94cce7539f1d6bd6eb2aae9b85f19584",
+    "field-agreement.csv": "43e7d7a894ddc25d12217a5cb78f4fa548ba809e5266669e915c5deacd84d5f5",
+    "Samadi-Field-Agreement-1.0.zip": "01f74481f4087619d30895f1779388082c3c95d2ed68333a71e95b19199f690e"
   },
   "digits": {
     "en": "0123456789",
@@ -77,7 +79,21 @@
       "validate": "I checked each successful run against its document schema without format checks or type conversion. For 46 schemas with no version I used draft 2020-12. Repeating those checks with draft 7 gave the same outcomes. The other 26 specified draft 7.",
       "schemas": "Document schemas",
       "outputs": "Published outputs",
-      "scoring": "Scoring rules"
+      "scoring": "Scoring rules",
+      "agreement": "Can three AI systems agree on a value that differs from the document reference?",
+      "agreeBrief": "Yes. All three systems returned the same value for 491 fields. Seven of those values differed from the reference under exact comparison. Six of the seven matched under a looser rule.",
+      "agreeExample": "Should a third system check the quantity on an order? First decide what counts as a match. Removing punctuation makes the text “1.2” match “12”. That could change the quantity you order.",
+      "agreeResult": "Claude Sonnet 5 and GPT-5.5 agreed on 496 fields. Requiring Gemini 3.5 Flash to agree added five reviews. Three of the five concerned a value that differed from the reference. The other two matched it.",
+      "agreeCaption": "What happens to 600 fields under the exact rule?",
+      "agreeCols": "Fields~Two agree~Three agree",
+      "agreeRows": "Sent for review~Kept without review~Kept but different from reference",
+      "agreeScope": "I counted 600 nonblank reference fields outside lists. They came from 53 of the 72 DocuBench documents. Each of the seven remaining differences came from a different file. I did not measure review time or check whether anyone corrected them.",
+      "agreeMethod": "I compared values at the same field path. A missing answer went to review. The second rule ignored case, spaces and punctuation and rounded numbers to six decimal places. A difference may be formatting. Check important fields against the original document.",
+      "agreeTry": "Extract the ZIP and open Agreement.html. Change the rule or enter counts from a trial. The calculator needs no document text.",
+      "agreeDownload": "Test a third check offline with the data and code (ZIP)",
+      "agreeData": "Compare the three pairs by file (CSV)",
+      "agreeRefs": "DocuBench reference answers",
+      "agreeLink": "When three agree"
     },
     "fa": {
       "note": "با کمک هوش مصنوعی تهیه شده و بازبینی مستقل نشده است.",
@@ -142,7 +158,21 @@
       "validate": "خروجی هر اجرای موفق را با طرح‌وارهٔ همان سند، بدون بررسی قالب یا تبدیل نوع، سنجیدم. برای ۴۶ طرح‌وارهٔ بدون نسخه از پیش‌نویس ۲۰۲۰-۱۲ استفاده کردم. با تکرار آزمون با پیش‌نویس ۷ همان نتیجه به دست آمد. ۲۶ طرح‌وارهٔ دیگر پیش‌نویس ۷ را مشخص کرده بودند.",
       "schemas": "طرح‌واره‌های اسناد",
       "outputs": "خروجی‌های منتشرشده",
-      "scoring": "قواعد امتیازدهی"
+      "scoring": "قواعد امتیازدهی",
+      "agreement": "آیا سه سامانهٔ هوش مصنوعی می‌توانند بر مقداری توافق کنند که با پاسخ مرجع سند فرق دارد؟",
+      "agreeBrief": "بله. هر سه سامانه برای ۴۹۱ فیلد مقدار یکسانی برگرداندند. در مقایسهٔ دقیق، هفت مقدار با مرجع فرق داشت. با قاعده‌ای آسان‌گیرانه‌تر، شش مورد از آن هفت مورد با مرجع مطابقت داشت.",
+      "agreeExample": "آیا مقدار سفارش را باید با سامانهٔ سوم بررسی کرد؟ ابتدا مشخص کنید چه چیزی را برابر می‌دانید. با حذف نشانه‌گذاری، دو متن «۱٫۲» و «۱۲» یکسان می‌شوند. چنین تغییری می‌تواند مقدار سفارش را عوض کند.",
+      "agreeResult": "Claude Sonnet 5 و GPT-5.5 بر سر ۴۹۶ فیلد توافق داشتند. شرط تأیید Gemini 3.5 Flash پنج فیلد دیگر را به صف بررسی فرستاد. در سه مورد مقدار با مرجع فرق داشت. دو مورد دیگر مطابق مرجع بودند.",
+      "agreeCaption": "در مقایسهٔ دقیق چه اتفاقی برای ۶۰۰ فیلد می‌افتد؟",
+      "agreeCols": "فیلدها~توافق دو سامانه~توافق سه سامانه",
+      "agreeRows": "ارسال برای بررسی~بدون بررسی~بدون بررسی و متفاوت با مرجع",
+      "agreeScope": "۶۰۰ فیلد مرجع غیرخالی را خارج از فهرست‌ها شمردم. این فیلدها از ۵۳ سند از ۷۲ سند DocuBench به دست آمدند. هر یک از هفت تفاوت باقی‌مانده در سندی جداگانه بود. زمان بررسی را اندازه نگرفتم و مشخص نکردم که آیا کسی این تفاوت‌ها را برطرف کرده است.",
+      "agreeMethod": "مقادیر را در مسیر یکسان هر فیلد مقایسه کردم. پاسخ غایب به بررسی رفت. قاعدهٔ دوم بزرگی حروف، فاصله و نشانه‌گذاری را نادیده گرفت و اعداد را تا شش رقم اعشار گرد کرد. تفاوت می‌تواند فقط در قالب باشد. فیلدهای مهم را با سند اصلی تطبیق دهید.",
+      "agreeTry": "فایل فشرده را باز کنید و Agreement.html را اجرا کنید. قاعده را عوض کنید یا تعدادها را از آزمون خودتان وارد کنید. ماشین‌حساب به متن سند نیاز ندارد.",
+      "agreeDownload": "آزمون آفلاین سامانهٔ سوم با داده و کد (ZIP)",
+      "agreeData": "مقایسهٔ سه جفت سامانه به تفکیک فایل (CSV)",
+      "agreeRefs": "پاسخ‌های مرجع DocuBench",
+      "agreeLink": "توافق سه سامانه"
     },
     "ar": {
       "note": "أُعدّ بمساعدة الذكاء الاصطناعي ولم يخضع لمراجعة مستقلة.",
@@ -207,7 +237,21 @@
       "validate": "فحصت مخرج كل محاولة ناجحة وفق مخطط المستند من دون فحص التنسيق أو تحويل نوع البيانات. استخدمت مسودة ٢٠٢٠-١٢ للمخططات الـ٤٦ التي لم تحدد الإصدار. أعطت المسودة السابعة النتائج نفسها عند إعادة الفحص. أما المخططات الـ٢٦ الأخرى فحدّدت المسودة السابعة.",
       "schemas": "مخططات المستندات",
       "outputs": "المخرجات المنشورة",
-      "scoring": "قواعد التقييم"
+      "scoring": "قواعد التقييم",
+      "agreement": "هل يمكن أن تتّفق ثلاثة أنظمة للذكاء الاصطناعي على قيمة تخالف مرجع المستند؟",
+      "agreeBrief": "نعم. أعادت الأنظمة الثلاثة القيمة نفسها في ٤٩١ حقلًا. خالفت سبع قيم منها المرجع عند المقارنة الدقيقة. وبقاعدة أكثر تساهلًا طابقت ستّ من السبع المرجع.",
+      "agreeExample": "هل تطلب من نظام ثالث التحقّق من الكمية المطلوبة؟ حدّد أولًا ما تقبله كتطابق. فحذف علامات الترقيم يجعل النصّ «١٫٢» يطابق «١٢». قد يغيّر ذلك الكمية التي تطلبها.",
+      "agreeResult": "اتّفق Claude Sonnet 5 وGPT-5.5 على ٤٩٦ حقلًا. أضاف اشتراط موافقة Gemini 3.5 Flash خمس مراجعات. خالفت ثلاث قيم منها المرجع وطابقته القيمتان الأخريان.",
+      "agreeCaption": "ماذا يحدث لـ٦٠٠ حقل عند المقارنة الدقيقة؟",
+      "agreeCols": "الحقول~اتّفاق اثنين~اتّفاق ثلاثة",
+      "agreeRows": "أُحيلت للمراجعة~مرّت دون مراجعة~مرّت رغم مخالفة المرجع",
+      "agreeScope": "أحصيت ٦٠٠ حقل مرجعي غير فارغ خارج القوائم. جاءت الحقول من ٥٣ مستندًا من أصل ٧٢ في DocuBench. ظهر كلّ فرق من الفروق السبعة المتبقية في ملف مختلف. لم أقس زمن المراجعة ولم أتحقّق من تصحيح الفروق.",
+      "agreeMethod": "قارنت القيم في مسار الحقل نفسه وأحلت الإجابة الغائبة للمراجعة. تجاهلت القاعدة الثانية حالة الأحرف والمسافات وعلامات الترقيم وقرّبت الأعداد إلى ستّ منازل عشرية. قد يقتصر الفرق على التنسيق. طابق الحقول المهمة مع المستند الأصلي.",
+      "agreeTry": "فكّ الضغط وافتح Agreement.html. غيّر القاعدة أو أدخل أعداد تجربتك. لا تحتاج الحاسبة إلى نصّ المستند.",
+      "agreeDownload": "اختبر فائدة النظام الثالث دون اتصال مع البيانات والشفرة (ZIP)",
+      "agreeData": "قارن الأزواج الثلاثة حسب الملف (CSV)",
+      "agreeRefs": "الإجابات المرجعية في DocuBench",
+      "agreeLink": "عند اتّفاق ثلاثة"
     }
   }
 }
