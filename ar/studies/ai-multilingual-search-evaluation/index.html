@@ -24,7 +24,7 @@
       "author": {
         "@id": "https://a-samadi.com/#person"
       },
-      "dateModified": "2026-12-28T23:43:37+03:30",
+      "dateModified": "2026-12-29T06:26:45+03:30",
       "isAccessibleForFree": true,
       "breadcrumb": {
         "@id": "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#breadcrumbs"
@@ -100,7 +100,8 @@
       },
       "isBasedOn": [
         "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/display-depth-v1.0.0/depth/results/screen/cases.csv",
-        "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/results/same-total.csv"
+        "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/results/same-total.csv",
+        "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/results/review-first.csv"
       ],
       "url": "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/",
       "distribution": [
@@ -114,6 +115,18 @@
           "@type": "DataDownload",
           "name": "البيانات والشفرة والاختبارات في ملف ZIP",
           "contentUrl": "https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Search-Judgments-1.0.zip",
+          "encodingFormat": "application/zip"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "قارن عشرة أوزان للخصم (CSV)",
+          "contentUrl": "https://a-samadi.com/studies/ai-multilingual-search-evaluation/review-order.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "جرّب المراجعة دون اتصال مع البيانات والشفرة (ZIP)",
+          "contentUrl": "https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Review-Order-1.0.zip",
           "encodingFormat": "application/zip"
         }
       ],
@@ -168,7 +181,7 @@
 <div><div class="eyebrow">تقييم البحث متعدد اللغات في مركز مساعدة افتراضي</div>
 <h1>تحسّن البحث. أيّ سؤال فقد إجابته؟</h1>
 <p class="intro">غيّرت مثالًا في مركز المساعدة فارتفع عدد الأسئلة التي وجدت إجابة مفيدة ضمن النتائج الثلاث الأولى من ١٢٣ إلى ١٢٦. حصلت أربعة أسئلة على إجابة وفقد سؤال واحد إجابته السابقة.</p>
-<div class="actions"><a href="#question">اكتشف الإجابة المفقودة</a> <a href="#results">استعرض ٦٤ حالة</a> <a href="#checker">تنزيل الأداة</a> <a href="#cite">الاستشهاد بهذه النتيجة</a></div>
+<div class="actions"><a href="#question">اكتشف الإجابة المفقودة</a> <a href="#results">استعرض ٦٤ حالة</a> <a href="#review-order">رتّب الفحوص</a> <a href="#checker">تنزيل الأداة</a> <a href="#cite">الاستشهاد بهذه النتيجة</a></div>
 <p class="by"><a href="https://a-samadi.com/ar/about.html">أحمدرضا صمدي</a> · تحليل وكتابة بمساعدة الذكاء الاصطناعي</p></div>
 <figure><table data-markdown-table><caption>تبدأ كل تجربة بنجاح ١٢٣ سؤالًا من أصل ١٤٤. الصف الأول وحده يستند إلى المفتاح الأصلي.</caption><thead><tr><th scope="col">العدد النهائي</th><th scope="col">نجاح جديد</th><th scope="col">فقدان إجابة</th></tr></thead><tbody><tr><th scope="row">١٢٦ في الاختبار الأصلي</th><td>٤</td><td>١</td></tr>
 <tr><th scope="row">١٢٧ في المثال أ</th><td>٥</td><td>١</td></tr>
@@ -192,6 +205,21 @@
 <p>كل صف يحصي حالات مختلفة. عند نجاح ١٢٧ سؤالًا يفقد السؤال q095 إجابته في خمس حالات ويحتفظ بها في حالة واحدة. في المثال أ يقبل المراجع بديلًا للسؤال q143 وفي المثال ب يقبل بديلًا للسؤال q095 عوضًا عنه. يرفض المفتاح الأصلي كلا البديلين.</p>
 <p>يرتفع المجموع في جميع الحالات الأربع والستين. في ٣٢ حالة يضيع نجاح سابق. لا يكشف تعداد الخيارات الممكنة عن احتمال أن يختار المراجع أيًّا منها.</p>
 <h3>ما النتيجة التي تستحق المراجعة أولًا؟</h3><p>اسأل إن كانت مقالة الصرّاف الآلي تفيد صاحب الفنجان المشروخ. هذه وحدها المراجعة التي قد تكشف خسارة. إذا اشترط الفريق تحسّن المجموع والحفاظ على كل نجاح سابق، تكفي هذه المراجعة لحسم قراره هنا. راجع الحالات الخمس الأخرى لمعرفة الأعداد الدقيقة.</p></section>
+<section class="block" id="review-order"><div><h2>أي نتيجة بحث تفحص أولًا؟</h2>
+<p>وفق قاعدة النقاط الخمس، ابدأ بالإجابة التي قد تفقدها. في اختبار البحث الافتراضي الذي أجراه أحمدرضا صمدي، احتاج البدء بالسؤال q095 إلى ١٧٦ فحصًا عبر ٦٤ مفتاحًا محتملًا للإجابات. وعند تأجيله إلى النهاية لزم ٢٤٠ فحصًا. أضفنا نقطة لكل إجابة جديدة وخصمنا خمس نقاط عند فقدان إجابة سابقة.</p>
+<p>هل تغيّر البحث إذا عالج أربع حالات لكنه أفقد سؤالًا واحدًا إجابته؟ حصيلة التغيير وفق هذه القاعدة سالب نقطة واحدة. لا تغيّر النسخة إلا إذا كان المجموع موجبًا. توقّف حين يصبح القرار ثابتًا مهما كانت الأحكام المتبقية.</p>
+<p>هناك أربع إجابات جديدة مؤكدة. إذا أفاد المقال الجديد صاحب الفنجان المشروخ فلن تضيع أي إجابة، ويكفي فحص واحد. وإلا تكفي إجابتان إضافيتان لاعتماد التغيير، أو رفض أربعة من البدائل الخمسة للإبقاء على البحث القديم.</p></div>
+<figure><table data-markdown-table><caption>ترتيب ثابت في كل صف اختُبر على المفاتيح الـ٦٤ كلها</caption><thead><tr><th scope="col">موضع q095</th><th scope="col">مجموع الفحوص</th><th scope="col">حُسمت بفحصين أو أقل</th></tr></thead><tbody><tr><th scope="row">١</th><td>١٧٦</td><td>٣٢</td></tr>
+<tr><th scope="row">٢</th><td>٢٠٨</td><td>٣٢</td></tr>
+<tr><th scope="row">٣</th><td>٢٢٤</td><td>١٦</td></tr>
+<tr><th scope="row">٤</th><td>٢٣٢</td><td>١٦</td></tr>
+<tr><th scope="row">٥</th><td>٢٣٦</td><td>١٦</td></tr>
+<tr><th scope="row">٦</th><td>٢٤٠</td><td>١٦</td></tr></tbody></table><p>احتاج البدء بالسؤال q095 إلى فحوص أقل في ٣٤ حالة والعدد نفسه في أربع حالات وفحوص أكثر في ٢٦ حالة. بقيت الأسئلة الخمسة الأخرى مرتّبة حسب المعرّف. وقد يلزم إجراء الفحوص الستة في كلا الترتيبين. هذه أعداد حالات. لم نقس الوقت الموفّر أو احتمال وقوعها.</p></figure></section>
+<div class="narrow">
+<p>جرّبت الترتيبات الـ٧٢٠ الممكنة للفحوص الستة. يمثّل كل موضع ١٢٠ ترتيبًا لها المجموع نفسه. اخترت أوزان المثال بعد الاطلاع على نتائج البحث. إذا خفّضت الخصم إلى أربع نقاط لزم ١٢٦ فحصًا في كلا الترتيبين. أبقِ المراجعات الإلزامية منفصلة.</p>
+<p><a href="https://a-samadi.com/studies/ai-multilingual-search-evaluation/review-order.csv">قارن عشرة أوزان للخصم (CSV)</a> · <a href="https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/results/review-first.csv">الحالات الستّ المطلوب تقييمها</a></p>
+<p><a href="https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Review-Order-1.0.zip">جرّب المراجعة دون اتصال مع البيانات والشفرة (ZIP)</a></p>
+<p>فكّ الضغط وافتح Review.html واختر العربية. جرّب الحالة case-03 بخصم خمس نقاط. في هذه الحالة يقلّ عدد الفحوص بواحد إذا وضعت q095 أخيرًا.</p></div>
 <section class="narrow" id="checker"><h2>قارن نتائج البحث لديك</h2>
 <p>نزّل الملف وافتحه في المتصفح. أعد التجربة أو استخدم معرّفات مجهولة للأسئلة والمقالات. ثبّت الأسئلة وعدد النتائج المعروضة في التجربتين. تعمل الأداة دون اتصال بالعربية والفارسية والإنجليزية.</p>
 <div class="actions"><a href="https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/review-judgments-v1.0.0/Samadi-Search-Judgments.html">أداة دون اتصال بصيغة HTML</a> <a href="https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Search-Judgments-1.0.zip">البيانات والشفرة والاختبارات في ملف ZIP</a></div>

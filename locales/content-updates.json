@@ -439,34 +439,34 @@
     "reason": "Added EU cost and expertise overlap by firm size with links to Eurostat and the calculation."
   },
   "ar/studies/ai-multilingual-search-evaluation/index.html": {
-    "dateModified": "2026-12-28T23:43:37+03:30",
-    "sourceCommit": "5db9d50af4d8a6a8f1d4a2303b4b177a46ad8c40",
-    "reason": "Added matched case counts, an offline comparison and references to the two examples."
+    "dateModified": "2026-12-29T06:26:45+03:30",
+    "sourceCommit": "73163f3a2fcacc77681c393222d3591e966c9402",
+    "reason": "Compared six review positions across 64 search answer keys and ten loss weights."
   },
   "ar/studies/ai-vendor-scorecard/index.html": {
-    "dateModified": "2026-12-29T05:12:12+03:30",
-    "sourceCommit": "c6305a372363a4a5dd42aa5e8353a8e8c7aa8c28",
-    "reason": "Linked the supplier comparison to a document pass rate calculation."
+    "dateModified": "2026-12-29T06:26:45+03:30",
+    "sourceCommit": "73163f3a2fcacc77681c393222d3591e966c9402",
+    "reason": "Linked the matched vendor results to a search example of a lost answer."
   },
   "fa/studies/ai-multilingual-search-evaluation/index.html": {
-    "dateModified": "2026-12-28T23:43:37+03:30",
-    "sourceCommit": "5db9d50af4d8a6a8f1d4a2303b4b177a46ad8c40",
-    "reason": "Added matched case counts, an offline comparison and references to the two examples."
+    "dateModified": "2026-12-29T06:26:45+03:30",
+    "sourceCommit": "73163f3a2fcacc77681c393222d3591e966c9402",
+    "reason": "Compared six review positions across 64 search answer keys and ten loss weights."
   },
   "fa/studies/ai-vendor-scorecard/index.html": {
-    "dateModified": "2026-12-29T05:12:12+03:30",
-    "sourceCommit": "c6305a372363a4a5dd42aa5e8353a8e8c7aa8c28",
-    "reason": "Linked the supplier comparison to a document pass rate calculation."
+    "dateModified": "2026-12-29T06:26:45+03:30",
+    "sourceCommit": "73163f3a2fcacc77681c393222d3591e966c9402",
+    "reason": "Linked the matched vendor results to a search example of a lost answer."
   },
   "studies/ai-multilingual-search-evaluation/index.html": {
-    "dateModified": "2026-12-28T23:43:37+03:30",
-    "sourceCommit": "5db9d50af4d8a6a8f1d4a2303b4b177a46ad8c40",
-    "reason": "Added matched case counts, an offline comparison and references to the two examples."
+    "dateModified": "2026-12-29T06:26:45+03:30",
+    "sourceCommit": "73163f3a2fcacc77681c393222d3591e966c9402",
+    "reason": "Compared six review positions across 64 search answer keys and ten loss weights."
   },
   "studies/ai-vendor-scorecard/index.html": {
-    "dateModified": "2026-12-29T05:12:12+03:30",
-    "sourceCommit": "c6305a372363a4a5dd42aa5e8353a8e8c7aa8c28",
-    "reason": "Linked the supplier comparison to a document pass rate calculation."
+    "dateModified": "2026-12-29T06:26:45+03:30",
+    "sourceCommit": "73163f3a2fcacc77681c393222d3591e966c9402",
+    "reason": "Linked the matched vendor results to a search example of a lost answer."
   },
   "studies/ai-cost-per-resolution/index.html": {
     "dateModified": "2026-12-29T04:00:30+03:30",

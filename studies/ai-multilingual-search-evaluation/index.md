@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-multilingual-search-evaluation/"
 language: "en"
 title: "Multilingual search evaluation | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-multilingual-search-evaluation/#page", "datePublished": "2026-12-28T23:23:05+03:30", "dateModified": "2026-12-28T23:43:37+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-multilingual-search-evaluation/#page", "datePublished": "2026-12-28T23:23:05+03:30", "dateModified": "2026-12-29T06:26:45+03:30"}]
 ---
 
 Multilingual search evaluation · Fictional help centre
@@ -12,7 +12,7 @@ Multilingual search evaluation · Fictional help centre
 
 When I changed one example in a help centre, the first three results answered 126 questions instead of 123. Four questions gained a useful article. One lost it.
 
-[Find the loss](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#question) [See all 64 cases](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#results) [Try the checker](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#checker) [Cite this result](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#cite)
+[Find the loss](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#question) [See all 64 cases](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#results) [Choose a review order](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#review-order) [Try the checker](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#checker) [Cite this result](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#cite)
 
 [Ahmadreza Samadi](https://a-samadi.com/about.html) · AI-assisted analysis and writing
 
@@ -68,6 +68,35 @@ All 64 combinations improve the total. In 32, a previous success disappears. Cou
 ### Which result needs a human decision first?
 
 Ask whether the cash article is useful for the cracked cup. It is the only open decision that can reveal a loss. If your rule requires an improvement without losing a single answer, this one check settles it here. Check the other five to report exact totals.
+
+## Which search result should you check first?
+
+For this five-point rule, check the answer you might lose first. In Ahmadreza Samadi’s fictional search test, checking q095 first took 176 checks across 64 possible answer keys. Checking it last took 240. Each new answer earned one point and losing an old one cost five.
+
+Would you change the search if it fixed four questions but broke one? Under this rule the change scores minus one. Switch only for a positive total. Stop when no remaining judgment could change your decision.
+
+Four gains are certain. If the new article helps the customer with the cracked cup, nothing can be lost. One check settles it. Otherwise two more gains are enough to switch. Four rejections among the five remaining alternatives are enough to keep the old search.
+
+One fixed order per row, tested on all 64 keys
+
+| Place of q095 | Total checks | Decided within two checks |
+| --- | --- | --- |
+| 1 | 176 | 32 |
+| 2 | 208 | 32 |
+| 3 | 224 | 16 |
+| 4 | 232 | 16 |
+| 5 | 236 | 16 |
+| 6 | 240 | 16 |
+
+The first position took fewer checks in 34 cases, the same in four and more in 26. The five other questions stayed in ID order. Both orders could still take six checks. These are counts of scenarios. No time savings or probabilities were measured.
+
+I tried all 720 orders of six checks. Each position represents 120 orders with the same total. I chose the example weights after seeing the search results. Change the penalty to four points and both orders take 126 checks. Keep mandatory reviews separate.
+
+[Compare ten penalty weights (CSV)](https://a-samadi.com/studies/ai-multilingual-search-evaluation/review-order.csv) · [Six judgment pairs](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/results/review-first.csv)
+
+[Try the review offline with data and code (ZIP)](https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Review-Order-1.0.zip)
+
+Unzip and open Review.html. Try case-03 with five points. Moving q095 to the end saves one check in that case.
 
 ## Compare your own search results
 

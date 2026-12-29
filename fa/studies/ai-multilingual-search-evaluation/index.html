@@ -24,7 +24,7 @@
       "author": {
         "@id": "https://a-samadi.com/#person"
       },
-      "dateModified": "2026-12-28T23:43:37+03:30",
+      "dateModified": "2026-12-29T06:26:45+03:30",
       "isAccessibleForFree": true,
       "breadcrumb": {
         "@id": "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#breadcrumbs"
@@ -100,7 +100,8 @@
       },
       "isBasedOn": [
         "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/display-depth-v1.0.0/depth/results/screen/cases.csv",
-        "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/results/same-total.csv"
+        "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/results/same-total.csv",
+        "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/results/review-first.csv"
       ],
       "url": "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/",
       "distribution": [
@@ -114,6 +115,18 @@
           "@type": "DataDownload",
           "name": "داده‌ها، کد و آزمون‌ها در فایل ZIP",
           "contentUrl": "https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Search-Judgments-1.0.zip",
+          "encodingFormat": "application/zip"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "مقایسهٔ ده وزن جریمه (CSV)",
+          "contentUrl": "https://a-samadi.com/studies/ai-multilingual-search-evaluation/review-order.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "آزمون آفلاین همراه با داده و کد (ZIP)",
+          "contentUrl": "https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Review-Order-1.0.zip",
           "encodingFormat": "application/zip"
         }
       ],
@@ -168,7 +181,7 @@
 <div><div class="eyebrow">ارزیابی جست‌وجوی چندزبانه در یک مرکز راهنمای فرضی</div>
 <h1>جست‌وجو بهتر شد. کدام پرسش بی‌پاسخ ماند؟</h1>
 <p class="intro">یک مثال را در مرکز راهنما تغییر دادم. تعداد پرسش‌هایی که در سه نتیجهٔ اول پاسخ مفید داشتند از ۱۲۳ به ۱۲۶ رسید. چهار پرسش صاحب پاسخ شدند و یک پرسش پاسخ قبلی‌اش را از دست داد.</p>
-<div class="actions"><a href="#question">پیدا کردن پاسخ گمشده</a> <a href="#results">بررسی ۶۴ حالت</a> <a href="#checker">دریافت ابزار</a> <a href="#cite">ارجاع به این نتیجه</a></div>
+<div class="actions"><a href="#question">پیدا کردن پاسخ گمشده</a> <a href="#results">بررسی ۶۴ حالت</a> <a href="#review-order">ترتیب بررسی</a> <a href="#checker">دریافت ابزار</a> <a href="#cite">ارجاع به این نتیجه</a></div>
 <p class="by"><a href="https://a-samadi.com/fa/about.html">احمدرضا صمدی</a> · تحلیل و نگارش با کمک هوش مصنوعی</p></div>
 <figure><table data-markdown-table><caption>هر سه حالت با ۱۲۳ پرسش موفق از ۱۴۴ پرسش شروع می‌شوند. فقط ردیف اول بر اساس کلید اصلی است.</caption><thead><tr><th scope="col">تعداد نهایی</th><th scope="col">موفقیت تازه</th><th scope="col">پاسخ ازدست‌رفته</th></tr></thead><tbody><tr><th scope="row">۱۲۶ در آزمون اصلی</th><td>۴</td><td>۱</td></tr>
 <tr><th scope="row">۱۲۷ در مثال الف</th><td>۵</td><td>۱</td></tr>
@@ -192,6 +205,21 @@
 <p>هر سطر تعداد حالت‌ها را نشان می‌دهد. از شش حالتی که به ۱۲۷ می‌رسند، در پنج حالت پرسش q095 پاسخ قبلی‌اش را از دست می‌دهد و در یک حالت آن را حفظ می‌کند. در مثال الف ارزیاب پاسخ جایگزین پرسش q143 و در مثال ب پاسخ جایگزین پرسش q095 را می‌پذیرد. کلید اصلی هر دو را رد می‌کند.</p>
 <p>تعداد پرسش‌های موفق در هر ۶۴ حالت بیشتر می‌شود. در ۳۲ حالت یک موفقیت قبلی از دست می‌رود. از شمارش حالت‌ها نمی‌توان احتمال انتخاب ارزیاب را به دست آورد.</p>
 <h3>اول کدام نتیجه را بررسی کنیم؟</h3><p>بپرسید آیا راهنمای خودپرداز به مشتری‌ای که فنجانش ترک خورده کمک می‌کند. فقط همین مورد ممکن است افت را آشکار کند. اگر شرط انتشار، بهبود نتیجه و حفظ همهٔ موفقیت‌های قبلی باشد، در این مثال یک بررسی کافی است. برای گزارش تعداد دقیق، پنج مورد دیگر را هم بررسی کنید.</p></section>
+<section class="block" id="review-order"><div><h2>اول کدام نتیجهٔ جست‌وجو را بررسی کنیم؟</h2>
+<p>با این قاعدهٔ پنج‌امتیازی از پاسخی شروع کنید که ممکن است از دست برود. در آزمون فرضی جست‌وجوی احمدرضا صمدی، با بررسی q095 در ابتدا برای ۶۴ کلید پاسخ ممکن در مجموع ۱۷۶ بررسی لازم بود. با بررسی آن در انتها این تعداد به ۲۴۰ رسید. هر پاسخ تازه یک امتیاز داشت و از دست دادن پاسخ قبلی پنج امتیاز کم می‌کرد.</p>
+<p>اگر با تغییر جست‌وجو چهار پرسش به پاسخ برسند و یک پرسش بی‌پاسخ بماند، نسخه را عوض می‌کنید؟ طبق این قاعده امتیاز تغییر منفی یک است. فقط با امتیاز مثبت نسخه را عوض کنید. وقتی هیچ‌کدام از داوری‌های باقی‌مانده نتواند تصمیم را تغییر دهد، توقف کنید.</p>
+<p>چهار پاسخ تازه قطعی است. اگر مقالهٔ جدید به خریدار فنجان ترک‌خورده کمک کند، دیگر هیچ پاسخی از دست نمی‌رود. همان یک بررسی کافی است. در غیر این صورت دو پاسخ تازهٔ دیگر برای تغییر نسخه کافی است. رد چهار گزینه از پنج گزینهٔ دیگر هم برای حفظ نسخهٔ قبلی کافی است.</p></div>
+<figure><table data-markdown-table><caption>هر ردیف یک ترتیب ثابت روی هر ۶۴ کلید پاسخ</caption><thead><tr><th scope="col">جایگاه q095</th><th scope="col">کل بررسی‌ها</th><th scope="col">تصمیم با حداکثر دو بررسی</th></tr></thead><tbody><tr><th scope="row">۱</th><td>۱۷۶</td><td>۳۲</td></tr>
+<tr><th scope="row">۲</th><td>۲۰۸</td><td>۳۲</td></tr>
+<tr><th scope="row">۳</th><td>۲۲۴</td><td>۱۶</td></tr>
+<tr><th scope="row">۴</th><td>۲۳۲</td><td>۱۶</td></tr>
+<tr><th scope="row">۵</th><td>۲۳۶</td><td>۱۶</td></tr>
+<tr><th scope="row">۶</th><td>۲۴۰</td><td>۱۶</td></tr></tbody></table><p>با قرار دادن q095 در ابتدا، در ۳۴ حالت بررسی کمتر، در چهار حالت به همان تعداد و در ۲۶ حالت بررسی بیشتری لازم بود. پنج پرسش دیگر به ترتیب شناسه ماندند. در هر دو ترتیب گاهی هر شش بررسی لازم بود. تعداد حالت‌ها را شمردیم. صرفه‌جویی در زمان یا احتمال وقوع را نسنجیدیم.</p></figure></section>
+<div class="narrow">
+<p>هر ۷۲۰ ترتیب ممکن را برای شش بررسی آزمودم. هر جایگاه نشان‌دهندهٔ ۱۲۰ ترتیب با مجموع یکسان است. وزن‌های نمونه را بعد از دیدن نتایج جست‌وجو انتخاب کردم. با جریمهٔ چهار امتیازی، هر دو ترتیب به ۱۲۶ بررسی نیاز دارند. بررسی‌های الزامی را جدا نگه دارید.</p>
+<p><a href="https://a-samadi.com/studies/ai-multilingual-search-evaluation/review-order.csv">مقایسهٔ ده وزن جریمه (CSV)</a> · <a href="https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/results/review-first.csv">شش مورد برای داوری</a></p>
+<p><a href="https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Review-Order-1.0.zip">آزمون آفلاین همراه با داده و کد (ZIP)</a></p>
+<p>فایل فشرده را باز کنید و در Review.html زبان فارسی را انتخاب کنید. حالت case-03 را با پنج امتیاز منفی بیازمایید. در این حالت با انتقال q095 به انتها یک بررسی کمتر لازم است.</p></div>
 <section class="narrow" id="checker"><h2>نتایج جست‌وجوی خودتان را مقایسه کنید</h2>
 <p>فایل را دریافت کنید و در مرورگر باز کنید. مثال را تکرار کنید یا از شناسه‌های ناشناس برای پرسش‌ها و مقاله‌ها استفاده کنید. پرسش‌ها و تعداد نتایج نمایشی باید در هر دو نوبت یکی باشند. این ابزار آفلاین به فارسی، انگلیسی و عربی کار می‌کند.</p>
 <div class="actions"><a href="https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/review-judgments-v1.0.0/Samadi-Search-Judgments.html">ابزار آفلاین با قالب HTML</a> <a href="https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Search-Judgments-1.0.zip">داده‌ها، کد و آزمون‌ها در فایل ZIP</a></div>
