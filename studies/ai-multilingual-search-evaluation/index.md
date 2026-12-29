@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-multilingual-search-evaluation/"
 language: "en"
 title: "Multilingual search evaluation | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-multilingual-search-evaluation/#page", "datePublished": "2026-12-28T23:23:05+03:30", "dateModified": "2026-12-29T06:26:45+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-multilingual-search-evaluation/#page", "datePublished": "2026-12-28T23:23:05+03:30", "dateModified": "2026-12-29T07:38:14+03:30"}]
 ---
 
 Multilingual search evaluation · Fictional help centre
@@ -12,7 +12,7 @@ Multilingual search evaluation · Fictional help centre
 
 When I changed one example in a help centre, the first three results answered 126 questions instead of 123. Four questions gained a useful article. One lost it.
 
-[Find the loss](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#question) [See all 64 cases](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#results) [Choose a review order](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#review-order) [Try the checker](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#checker) [Cite this result](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#cite)
+[Find the loss](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#question) [See all 64 cases](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#results) [Choose a review order](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#review-order) [Try the checker](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#checker) [Check a tie](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#export) [Cite this result](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#cite)
 
 [Ahmadreza Samadi](https://a-samadi.com/about.html) · AI-assisted analysis and writing
 
@@ -105,6 +105,30 @@ Download the file and open it in a browser. Replay the example or use anonymous 
 [Offline checker · HTML](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/review-judgments-v1.0.0/Samadi-Search-Judgments.html) [Data, code and tests · ZIP](https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Search-Judgments-1.0.zip)
 
 [Instructions and worked cases](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/review-judgments-v1.0.0/judgments/README.md) · [Study ZIP on GitHub](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/review-judgments-v1.0.0/Samadi-Search-Judgments-1.0.zip)
+
+## How many search results should a supplier export?
+
+Keep the order people saw. For a screen showing three results, ask for row four. If its score matches row three, keep going until the first lower score or the confirmed end of the list. This works when scores descend and no rows are missing.
+
+Take the Persian question about a card stuck in an ATM. After edit 1600, the third and fourth scores both read 0.25. Row five reads 0.24. At full precision the card article came fourth. Sorting the rounded scores by lower article ID first would put it back on screen.
+
+Lists still tied at the last exported row · two decimal places
+
+| Rows sent | Lists still tied |
+| --- | --- |
+| 4 | 27219 |
+| 5 | 4231 |
+| 6 | 400 |
+| 7 | 14 |
+| 8 | 0 |
+
+In Ahmadreza Samadi’s follow-up, 27,219 of 275,040 lists had a tie across the third and fourth results. The intended article was in that tie on 669 lists covering just five questions. A tie alone cannot establish that an answer was lost.
+
+I paired 144 fictional questions with 1,910 distinct versions of the search index from one model. I rounded the scores to two decimal places. Eight rows were enough here. Other lists may need more.
+
+[Check your score export offline (ZIP)](https://a-samadi.com/studies/ai-multilingual-search-evaluation/Samadi-Export-Depth-1.0.zip) · [Counts by export size (CSV)](https://a-samadi.com/studies/ai-multilingual-search-evaluation/export-depth.csv)
+
+Extract the ZIP and open Check.html. Paste one score per line for one query. Ask for the original scores and the rule for breaking ties before you re-sort. [Inspect the ATM example and original rankings on GitHub](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/ranking-ties-v1.0.0/ranking-ties/README.md)
 
 ## How many answers can a better search score hide?
 

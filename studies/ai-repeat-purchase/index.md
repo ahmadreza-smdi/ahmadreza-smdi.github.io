@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-repeat-purchase/"
 language: "en"
 title: "RFM and repeat purchase prediction | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-repeat-purchase/#page", "datePublished": "2026-12-29T00:41:23+03:30", "dateModified": "2026-12-29T00:41:23+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-repeat-purchase/#page", "datePublished": "2026-12-29T00:41:23+03:30", "dateModified": "2026-12-29T07:38:14+03:30"}]
 ---
 
 Business AI · Retail
@@ -89,5 +89,7 @@ Ahmadreza Samadi (2026). [RFM and repeat purchase prediction](https://a-samadi.c
 AI assisted with analysis, code and translation. No independent review.
 
 ## Related decisions
+
+A short list can hide a tie. If six customers share the last spot and the file ends at the first one, you cannot see the other five. The same issue arises in search results. [How many rows do you need to check a tie?](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#export)
 
 [How do you compare two AI suppliers with the same score?](https://a-samadi.com/studies/ai-vendor-scorecard/) · [Business AI studies](https://a-samadi.com/studies/business-ai/)

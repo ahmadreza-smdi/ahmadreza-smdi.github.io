@@ -439,9 +439,9 @@
     "reason": "Added EU cost and expertise overlap by firm size with links to Eurostat and the calculation."
   },
   "ar/studies/ai-multilingual-search-evaluation/index.html": {
-    "dateModified": "2026-12-29T06:26:45+03:30",
-    "sourceCommit": "73163f3a2fcacc77681c393222d3591e966c9402",
-    "reason": "Compared six review positions across 64 search answer keys and ten loss weights."
+    "dateModified": "2026-12-29T07:38:14+03:30",
+    "sourceCommit": "c62f0003e5f9ee4380687ee978f340a062598440",
+    "reason": "Measured export size for a tie at the third result across 275,040 fictional rankings and added a score checker."
   },
   "ar/studies/ai-vendor-scorecard/index.html": {
     "dateModified": "2026-12-29T07:05:18+03:30",
@@ -449,9 +449,9 @@
     "reason": "Added a six-case vendor template and enumerated the 36 pairs of omitted judgments."
   },
   "fa/studies/ai-multilingual-search-evaluation/index.html": {
-    "dateModified": "2026-12-29T06:26:45+03:30",
-    "sourceCommit": "73163f3a2fcacc77681c393222d3591e966c9402",
-    "reason": "Compared six review positions across 64 search answer keys and ten loss weights."
+    "dateModified": "2026-12-29T07:38:14+03:30",
+    "sourceCommit": "c62f0003e5f9ee4380687ee978f340a062598440",
+    "reason": "Measured export size for a tie at the third result across 275,040 fictional rankings and added a score checker."
   },
   "fa/studies/ai-vendor-scorecard/index.html": {
     "dateModified": "2026-12-29T07:05:18+03:30",
@@ -459,9 +459,9 @@
     "reason": "Added a six-case vendor template and enumerated the 36 pairs of omitted judgments."
   },
   "studies/ai-multilingual-search-evaluation/index.html": {
-    "dateModified": "2026-12-29T06:26:45+03:30",
-    "sourceCommit": "73163f3a2fcacc77681c393222d3591e966c9402",
-    "reason": "Compared six review positions across 64 search answer keys and ten loss weights."
+    "dateModified": "2026-12-29T07:38:14+03:30",
+    "sourceCommit": "c62f0003e5f9ee4380687ee978f340a062598440",
+    "reason": "Measured export size for a tie at the third result across 275,040 fictional rankings and added a score checker."
   },
   "studies/ai-vendor-scorecard/index.html": {
     "dateModified": "2026-12-29T07:05:18+03:30",
@@ -502,5 +502,20 @@
     "dateModified": "2026-12-29T07:23:53+03:30",
     "sourceCommit": "894da2aa2de2da5e65297a6297d430caedaa210d",
     "reason": "Linked to the support study comparing completion costs for the same 12 issues."
+  },
+  "ar/studies/ai-repeat-purchase/index.html": {
+    "dateModified": "2026-12-29T07:38:14+03:30",
+    "sourceCommit": "c62f0003e5f9ee4380687ee978f340a062598440",
+    "reason": "Linked the final tied place to a method for checking a truncated ranking."
+  },
+  "fa/studies/ai-repeat-purchase/index.html": {
+    "dateModified": "2026-12-29T07:38:14+03:30",
+    "sourceCommit": "c62f0003e5f9ee4380687ee978f340a062598440",
+    "reason": "Linked the final tied place to a method for checking a truncated ranking."
+  },
+  "studies/ai-repeat-purchase/index.html": {
+    "dateModified": "2026-12-29T07:38:14+03:30",
+    "sourceCommit": "c62f0003e5f9ee4380687ee978f340a062598440",
+    "reason": "Linked the final tied place to a method for checking a truncated ranking."
   }
 }
