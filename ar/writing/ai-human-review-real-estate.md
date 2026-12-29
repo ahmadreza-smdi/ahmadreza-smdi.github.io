@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/writing/ai-human-review-real-estate.html"
 language: "ar"
 title: "الذكاء الاصطناعي في قرارات العقار: متى يتوقف؟"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/writing/ai-human-review-real-estate.html#article", "datePublished": "2026-10-03", "dateModified": "2026-12-29T08:27:15+03:30"}, {"entity": "https://a-samadi.com/ar/writing/ai-human-review-real-estate.html", "dateModified": "2026-12-29T08:27:15+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/writing/ai-human-review-real-estate.html#article", "datePublished": "2026-10-03", "dateModified": "2026-12-29T09:07:39+03:30"}, {"entity": "https://a-samadi.com/ar/writing/ai-human-review-real-estate.html", "dateModified": "2026-12-29T09:07:39+03:30"}]
 ---
 
 تقنيات العقارات · مراجعة بشرية
@@ -57,6 +57,8 @@ dates: [{"entity": "https://a-samadi.com/ar/writing/ai-human-review-real-estate.
 يمكن للمساعد تنظيم بيانات العقار وتلخيص المستندات وصياغة مسودة إعلان أو رسالة متابعة. هذه بداية مفيدة، لكن سلاسة النص لا تثبت صحة تفاصيله. تبقى المستندات الأصلية وسجلات العقار والسياق المحلي أساس التحقق.
 
 لنفترض أن السجل الأصلي يذكر غرفتي نوم، بينما تذكر المسودة المولّدة ثلاثاً. قد تبدو الجملة واثقة، لكنها خاطئة. يجب أن يقارن شخص الادعاء بالمصدر قبل وصوله إلى المشتري. وينطبق ذلك على المساحة والمزايا والتوافر وغيرها من التفاصيل المؤثرة.
+
+ماذا لو ذكرت ثلاثة أنظمة أنّ للشقّة ثلاث غرف نوم؟ اطلب من المراجع أن يشير إلى السطر الذي يثبت العدد. في هذا المثال، يذكر السجلّ غرفتين فقط. [ماذا كشف اشتراط موافقة نظام ثالث في اختبار منفصل شمل ٦٠٠ حقل؟](https://a-samadi.com/ar/studies/ai-document-accuracy/#agreement)
 
 ### هل الصورة لهذا العقار فعلاً؟
 

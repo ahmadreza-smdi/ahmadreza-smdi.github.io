@@ -359,9 +359,9 @@
     "reason": "Linked the fictional practice case to a test for missing mandatory judgments."
   },
   "fa/writing/ai-home-value-estimates.html": {
-    "dateModified": "2026-12-29T08:27:15+03:30",
-    "sourceCommit": "ec75cfefb3e9eedb9565279924194ce87fad96c5",
-    "reason": "Linked a missed result to a three-version search test."
+    "dateModified": "2026-12-29T09:07:39+03:30",
+    "sourceCommit": "5a6fe44b8930f381c6650bfb849893acab1df6b0",
+    "reason": "Added a decimal-place check for recorded floor area and a link to the field agreement study."
   },
   "writing/ai-agent-permissions-ability-authority.html": {
     "dateModified": "2026-12-29T07:05:18+03:30",
@@ -529,9 +529,9 @@
     "reason": "Linked the photo assignment test to a separate comparison of listing covers."
   },
   "ar/writing/ai-human-review-real-estate.html": {
-    "dateModified": "2026-12-29T08:27:15+03:30",
-    "sourceCommit": "ec75cfefb3e9eedb9565279924194ce87fad96c5",
-    "reason": "Linked a missed result to a three-version search test."
+    "dateModified": "2026-12-29T09:07:39+03:30",
+    "sourceCommit": "5a6fe44b8930f381c6650bfb849893acab1df6b0",
+    "reason": "Added a bedroom-count check for reviewers when several AI answers agree."
   },
   "now.html": {
     "dateModified": "2026-12-29T08:27:15+03:30",
