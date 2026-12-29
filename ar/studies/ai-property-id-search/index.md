@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/ai-property-id-search/"
 language: "ar"
 title: "هل يختفي الإعلان بتغيير شكل الأرقام؟ | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/ai-property-id-search/#page", "dateModified": "2026-12-29T02:04:44+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/ai-property-id-search/#page", "dateModified": "2026-12-29T04:00:30+03:30"}]
 ---
 
 اختبارات الذكاء الاصطناعي في الأعمال · البحث العقاري
@@ -79,6 +79,8 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-property-id-search/#page"
 إلى أي خانة يستطيع فريقك متابعة المراجعة؟ [اكتشف لماذا يتغيّر النموذج الأفضل عند مراجعة ٥٠ حالة بدلًا من ١٠٠ في اختبار لتجارة التجزئة.](https://a-samadi.com/ar/studies/ai-repeat-purchase/#next)
 
 هل تقل الفاتورة إذا قلّ عدد المراجعات؟ [قارن بين فريقين يوفّر كل منهما ٢٦ دقيقة يوميًا.](https://a-samadi.com/ar/studies/ai-time-savings/)
+
+في مثال منفصل عن الدعم، قارن تكلفة استعادة صورة بتصحيح مخطط. [أي عشر نجاحات عند إعادة المحاولة توفّر المال؟](https://a-samadi.com/ar/studies/ai-retry-cost/)
 
 ## هل يصل السجل الصحيح إلى المراجع؟
 

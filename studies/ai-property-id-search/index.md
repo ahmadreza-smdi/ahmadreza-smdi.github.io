@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-property-id-search/"
 language: "en"
 title: "Can AI search miss the same property ID? | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-property-id-search/#page", "dateModified": "2026-12-29T02:04:44+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-property-id-search/#page", "dateModified": "2026-12-29T04:00:30+03:30"}]
 ---
 
 Business AI tests · Property search
@@ -79,6 +79,8 @@ Extract the ZIP and open Samadi-Search-Work.html. Choose Arabic requests. The ca
 How far down the list can your team look? [See why the better model changes when the team reviews 50 cases instead of 100 in a retail test.](https://a-samadi.com/studies/ai-repeat-purchase/#next)
 
 Would fewer checks reduce your bill? [Compare two teams that each save 26 minutes a day.](https://a-samadi.com/studies/ai-time-savings/)
+
+For a separate support example, compare the cost of restoring a photo with correcting a floor plan. [Which ten successful retries save money?](https://a-samadi.com/studies/ai-retry-cost/)
 
 ## Can your reviewer find the right record?
 

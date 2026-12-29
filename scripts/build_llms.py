@@ -50,6 +50,7 @@ CORE_PATHS = (
 BUSINESS_PATHS = (
     'studies/business-ai/',
     'studies/ai-cost-per-resolution/',
+    'studies/ai-retry-cost/',
     'studies/ai-time-savings/',
     'studies/ai-repeat-purchase/',
     'studies/ai-multilingual-search-evaluation/',
@@ -77,6 +78,11 @@ BUSINESS_PATHS = (
 # Keep findings, scope and caveats together. Check every sentence against visible
 # source copy. A missing qualification needs review, never silent removal.
 SOURCE_NOTES = {
+    'studies/ai-retry-cost/': (
+        'This fictional example holds ten successes constant across 75 retries. Depending on which handoffs they replace, the same ten successes can cost $35 extra or save $85.',
+        'Count only work you can safely skip. Include mandatory checks in the retry fee. If staff costs stay fixed, you may free time without reducing the bill.',
+        'These amounts are invented. The calculation assumes one safe retry, a reliable acceptance check and unchanged human prices for unresolved tasks.',
+    ),
     'studies/ai-cost-per-resolution/': (
         'Ahmadreza Samadi compares two fictional AI support offers on the same 12 issues. Two repeat requests reverse the initial cost advantage.',
         'Use the calculator only when both batch prices are fixed and plan B has no pending checks. With no qualifying fixes the unit cost is undefined.',
@@ -193,6 +199,7 @@ SOURCE_NOTES = {
     ),
 }
 STUDY_FILES = {
+    'studies/ai-retry-cost/': ('handoffs.csv', 'Samadi-Retry-Handoffs-1.0.zip', 'samadi-ai-retry-cost-en.ris'),
     'studies/ai-cost-per-resolution/': ('tickets.csv', 'Samadi-Ticket-Cost-1.0.zip', 'samadi-ai-cost-per-resolution-en.ris'),
     'studies/ai-time-savings/': ('schedules.csv', 'Samadi-AI-Invoices-1.0.zip', 'samadi-ai-time-savings-en.ris'),
     'studies/ai-repeat-purchase/': ('summary.csv', 'Samadi-Repeat-Purchase-1.0.zip', 'samadi-ai-repeat-purchase-en.ris'),

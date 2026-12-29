@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-cost-per-resolution/"
 language: "en"
 title: "AI support cost per resolved ticket | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-cost-per-resolution/#page", "datePublished": "2026-12-29T02:04:44+03:30", "dateModified": "2026-12-29T02:32:49+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-cost-per-resolution/#page", "datePublished": "2026-12-29T02:04:44+03:30", "dateModified": "2026-12-29T04:00:30+03:30"}]
 ---
 
 AI support · Fictional trial
@@ -75,6 +75,8 @@ Extract the ZIP and open English.html. Change the price or the number of cases. 
 ### What if both plans still have fixes awaiting confirmation?
 
 Compare the highest possible cost per fix in one plan with the lowest in the other. In a separate fictional test, A has five confirmed fixes for a $56 batch and B has eight confirmed fixes. Each has one left to check. At $74.66 B wins in all four cases. At $74.67 A can win, even though both unit costs can round to $9.33. [Check the four outcomes on GitHub](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/resolution-cost-v1.0.0/examples/resolution/README.md)
+
+These two plans have fixed fees. If a supplier charges separately for each retry, check which handoffs the extra attempts actually avoid. [When is an AI retry cheaper than a human handoff?](https://a-samadi.com/studies/ai-retry-cost/)
 
 ## How to check the arithmetic
 
