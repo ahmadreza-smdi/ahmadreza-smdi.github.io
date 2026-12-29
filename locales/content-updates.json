@@ -58,9 +58,9 @@
     "reason": "Revised the visible explanation or reading links using the existing page and its sources."
   },
   "press.html": {
-    "dateModified": "2026-12-28T23:43:37+03:30",
-    "sourceCommit": "5db9d50af4d8a6a8f1d4a2303b4b177a46ad8c40",
-    "reason": "Added matched case counts, an offline comparison and references to the two examples."
+    "dateModified": "2026-12-29T07:23:53+03:30",
+    "sourceCommit": "894da2aa2de2da5e65297a6297d430caedaa210d",
+    "reason": "Linked to the support study comparing completion costs for the same 12 issues."
   },
   "fa/press.html": {
     "dateModified": "2026-10-28T21:13:31+03:30",
@@ -469,23 +469,38 @@
     "reason": "Added a six-case vendor template and enumerated the 36 pairs of omitted judgments."
   },
   "studies/ai-cost-per-resolution/index.html": {
-    "dateModified": "2026-12-29T04:00:30+03:30",
-    "sourceCommit": "b1afe1a74443cc041d87b6bd5d64005845ed965f",
-    "reason": "Linked the work a retry avoids to a fictional comparison of photo and floor plan fixes."
+    "dateModified": "2026-12-29T07:23:53+03:30",
+    "sourceCommit": "894da2aa2de2da5e65297a6297d430caedaa210d",
+    "reason": "Priced the unfinished issues in a fictional support trial and tested every placement of one higher quote."
   },
   "fa/studies/ai-cost-per-resolution/index.html": {
-    "dateModified": "2026-12-29T04:00:30+03:30",
-    "sourceCommit": "b1afe1a74443cc041d87b6bd5d64005845ed965f",
-    "reason": "Linked the work a retry avoids to a fictional comparison of photo and floor plan fixes."
+    "dateModified": "2026-12-29T07:23:53+03:30",
+    "sourceCommit": "894da2aa2de2da5e65297a6297d430caedaa210d",
+    "reason": "Priced the unfinished issues in a fictional support trial and tested every placement of one higher quote."
   },
   "ar/studies/ai-cost-per-resolution/index.html": {
-    "dateModified": "2026-12-29T04:00:30+03:30",
-    "sourceCommit": "b1afe1a74443cc041d87b6bd5d64005845ed965f",
-    "reason": "Linked the work a retry avoids to a fictional comparison of photo and floor plan fixes."
+    "dateModified": "2026-12-29T07:23:53+03:30",
+    "sourceCommit": "894da2aa2de2da5e65297a6297d430caedaa210d",
+    "reason": "Priced the unfinished issues in a fictional support trial and tested every placement of one higher quote."
   },
   "watch/business-ai-evaluation-cases.html": {
     "dateModified": "2026-12-29T07:05:18+03:30",
     "sourceCommit": "20c948fa1d4ce14c2972fd42d986fab277ed7bf0",
     "reason": "Linked the fictional practice case to a test for missing mandatory judgments."
+  },
+  "ar/studies/ai-time-savings/index.html": {
+    "dateModified": "2026-12-29T07:23:53+03:30",
+    "sourceCommit": "894da2aa2de2da5e65297a6297d430caedaa210d",
+    "reason": "Linked to the support study comparing completion costs for the same 12 issues."
+  },
+  "fa/studies/ai-time-savings/index.html": {
+    "dateModified": "2026-12-29T07:23:53+03:30",
+    "sourceCommit": "894da2aa2de2da5e65297a6297d430caedaa210d",
+    "reason": "Linked to the support study comparing completion costs for the same 12 issues."
+  },
+  "studies/ai-time-savings/index.html": {
+    "dateModified": "2026-12-29T07:23:53+03:30",
+    "sourceCommit": "894da2aa2de2da5e65297a6297d430caedaa210d",
+    "reason": "Linked to the support study comparing completion costs for the same 12 issues."
   }
 }

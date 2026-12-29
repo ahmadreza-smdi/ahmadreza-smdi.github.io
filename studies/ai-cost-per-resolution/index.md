@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-cost-per-resolution/"
 language: "en"
 title: "AI support cost per resolved ticket | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-cost-per-resolution/#page", "datePublished": "2026-12-29T02:04:44+03:30", "dateModified": "2026-12-29T04:00:30+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-cost-per-resolution/#page", "datePublished": "2026-12-29T02:04:44+03:30", "dateModified": "2026-12-29T07:23:53+03:30"}]
 ---
 
 AI support · Fictional trial
@@ -12,7 +12,7 @@ AI support · Fictional trial
 
 Two AI support teams handle the same 12 property issues. Plan A costs $56 and B costs $72. Three fixes in A still need follow-up. If two of those issues come back, B costs less per fix that lasts seven days.
 
-[Check the tickets](https://a-samadi.com/studies/ai-cost-per-resolution/#results) [Try your numbers](https://a-samadi.com/studies/ai-cost-per-resolution/#next) [Cite this example](https://a-samadi.com/studies/ai-cost-per-resolution/#cite)
+[Check the tickets](https://a-samadi.com/studies/ai-cost-per-resolution/#results) [Finish all 12](https://a-samadi.com/studies/ai-cost-per-resolution/#finish) [Try your numbers](https://a-samadi.com/studies/ai-cost-per-resolution/#next) [Cite this example](https://a-samadi.com/studies/ai-cost-per-resolution/#cite)
 
 [Ahmadreza Samadi](https://a-samadi.com/about.html) · AI-assisted analysis and writing
 
@@ -61,6 +61,28 @@ At hour 408, a linked request about T07 removes A’s chance to win. At hour 480
 ### What if you miss one linked ticket?
 
 T09 reaches seven days at hour 516. A finishes at $56 ÷ 6, about $9.33. B finishes at $72 ÷ 9, or $8. Ignoring just the new ticket for T07 would incorrectly turn that result into a tie.
+
+## Which AI support plan costs less to resolve every ticket?
+
+B costs less per confirmed fix in this fictional trial. To finish all 12 issues, A costs $8 less if T04 needs the $12 fix. Move that price to T07 and B costs $6 less. The other six quotes stay at $5 each.
+
+At hour 516, A still needs T06, T07, T08 and T10. B still needs T04. Both need T11 and T12. Ask for the issue ID beside each quote. The average is $6 in every row.
+
+Total cost for 12 fixes in US dollars
+
+| $12 issue | A | B |
+| --- | --- | --- |
+| T04 | 86 | 94 |
+| T06, T07, T08, T10 | 93 | 87 |
+| T11, T12 | 93 | 94 |
+
+Add each plan’s remaining work to its trial fee. Assume a separate team starts after the trial, charges the same price per issue under either plan and passes the seven-day check at no further cost.
+
+If every fix has one flat price, A needs three more fixes but starts $16 cheaper. At $5.33 per fix, A saves one cent. At $5.34, B saves two cents.
+
+[Compare completion costs offline (ZIP)](https://a-samadi.com/studies/ai-cost-per-resolution/Samadi-Finish-Tickets-1.0.zip) · [All seven quotes by issue (CSV, US cents)](https://a-samadi.com/studies/ai-cost-per-resolution/seven-quotes.csv)
+
+Extract the ZIP and open Compare.html to change prices. For your own list of issues, start with the separate four-case example. [Match unfinished cases to quotes on GitHub](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/completion-cost-v1.0.0/examples/completion/README.md)
 
 ## Test your own two quotes
 

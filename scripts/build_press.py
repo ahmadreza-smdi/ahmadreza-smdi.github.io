@@ -206,6 +206,7 @@ def brand_identity(data, lang):
         for example, target in (
             ('photos', 'writing/property-data-enrichment.html#photo-retest'),
             ('support', 'tools/ai-support-retest/'),
+            ('completion', 'studies/ai-cost-per-resolution/#finish'),
             ('film', 'watch/business-ai-evaluation-cases.html'),
         ):
             sample = labels['citation_examples'][example]

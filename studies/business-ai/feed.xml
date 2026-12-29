@@ -3,7 +3,7 @@
   <id>https://a-samadi.com/studies/business-ai/feed.xml</id>
   <title>Business AI research · Ahmadreza Samadi</title>
   <subtitle>Studies, tests and a buyer’s guide for teams using AI at work.</subtitle>
-  <updated>2026-12-29T03:35:18Z</updated>
+  <updated>2026-12-29T03:53:53Z</updated>
   <link href="https://a-samadi.com/studies/business-ai/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://a-samadi.com/studies/business-ai/" rel="alternate" type="text/html" />
   <link href="https://a-samadi.com/studies/business-ai/references-en.ris" rel="related" type="application/x-research-info-systems" hreflang="en" title="Business AI references in English (RIS)" />
@@ -11,6 +11,30 @@
     <name>Ahmadreza Samadi</name>
     <uri>https://a-samadi.com/about.html</uri>
   </author>
+  <entry>
+    <id>https://a-samadi.com/studies/ai-cost-per-resolution/</id>
+    <title>How many repeat requests would change your choice?</title>
+    <updated>2026-12-29T03:53:53Z</updated>
+    <link href="https://a-samadi.com/studies/ai-cost-per-resolution/" rel="alternate" type="text/html" hreflang="en" />
+    <author>
+      <name>Ahmadreza Samadi</name>
+      <uri>https://a-samadi.com/about.html</uri>
+    </author>
+    <link href="https://a-samadi.com/studies/ai-cost-per-resolution/samadi-ai-cost-per-resolution-en.ris" rel="related" hreflang="en" title="Cite this study (RIS)" />
+    <summary>Ahmadreza Samadi compares AI support cost per resolved ticket with the cost to finish all 12 issues. In this fictional trial, one $12 quote flips the result.</summary>
+  </entry>
+  <entry>
+    <id>https://a-samadi.com/studies/ai-time-savings/</id>
+    <title>If AI saves 26 minutes a day, will you spend less?</title>
+    <updated>2026-12-29T03:53:53Z</updated>
+    <link href="https://a-samadi.com/studies/ai-time-savings/" rel="alternate" type="text/html" hreflang="en" />
+    <author>
+      <name>Ahmadreza Samadi</name>
+      <uri>https://a-samadi.com/about.html</uri>
+    </author>
+    <link href="https://a-samadi.com/studies/ai-time-savings/samadi-ai-time-savings-en.ris" rel="related" hreflang="en" title="Cite this study (RIS)" />
+    <summary>Ahmadreza Samadi compares two fictional teams that each save 26 minutes a day with AI. One spends $150 less a month, the other $135 more. Try your own hours.</summary>
+  </entry>
   <entry>
     <id>https://a-samadi.com/studies/ai-vendor-scorecard/</id>
     <title>Two AI suppliers tie. Which files would you check?</title>
@@ -60,18 +84,6 @@
     <summary>Ahmadreza Samadi tested 900 fictional listings. Switching to Arabic-Indic digits in a search moved property 357 from first to 762nd. Try the same test.</summary>
   </entry>
   <entry>
-    <id>https://a-samadi.com/studies/ai-cost-per-resolution/</id>
-    <title>How many repeat requests would change your choice?</title>
-    <updated>2026-12-29T00:30:30Z</updated>
-    <link href="https://a-samadi.com/studies/ai-cost-per-resolution/" rel="alternate" type="text/html" hreflang="en" />
-    <author>
-      <name>Ahmadreza Samadi</name>
-      <uri>https://a-samadi.com/about.html</uri>
-    </author>
-    <link href="https://a-samadi.com/studies/ai-cost-per-resolution/samadi-ai-cost-per-resolution-en.ris" rel="related" hreflang="en" title="Cite this study (RIS)" />
-    <summary>Ahmadreza Samadi compares AI support cost per resolved ticket in a fictional trial. See why two repeat requests change the cheaper offer.</summary>
-  </entry>
-  <entry>
     <id>https://a-samadi.com/studies/ai-retry-cost/</id>
     <title>When do AI retries cost less than a human handoff?</title>
     <updated>2026-12-29T00:30:30Z</updated>
@@ -118,18 +130,6 @@
     </author>
     <link href="https://a-samadi.com/studies/ai-transport-storage-eu/samadi-ai-transport-storage-eu-en.ris" rel="related" hreflang="en" title="Cite this study (RIS)" />
     <summary>Ahmadreza Samadi · In 2026, 4.0% of EU transport and storage firms with 10+ people reported AI use for logistics. Among AI users, the rate was 18.1%.</summary>
-  </entry>
-  <entry>
-    <id>https://a-samadi.com/studies/ai-time-savings/</id>
-    <title>If AI saves 26 minutes a day, will you spend less?</title>
-    <updated>2026-12-28T21:34:09Z</updated>
-    <link href="https://a-samadi.com/studies/ai-time-savings/" rel="alternate" type="text/html" hreflang="en" />
-    <author>
-      <name>Ahmadreza Samadi</name>
-      <uri>https://a-samadi.com/about.html</uri>
-    </author>
-    <link href="https://a-samadi.com/studies/ai-time-savings/samadi-ai-time-savings-en.ris" rel="related" hreflang="en" title="Cite this study (RIS)" />
-    <summary>Ahmadreza Samadi compares two fictional teams that each save 26 minutes a day with AI. One spends $150 less a month, the other $135 more. Try your own hours.</summary>
   </entry>
   <entry>
     <id>https://a-samadi.com/studies/ai-repeat-purchase/</id>

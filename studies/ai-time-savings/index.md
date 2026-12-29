@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-time-savings/"
 language: "en"
 title: "Will AI time savings cut your bill? | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-time-savings/#page", "datePublished": "2026-12-29T01:04:09+03:30", "dateModified": "2026-12-29T01:04:09+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-time-savings/#page", "datePublished": "2026-12-29T01:04:09+03:30", "dateModified": "2026-12-29T07:23:53+03:30"}]
 ---
 
 AI costs · Worked example
@@ -95,5 +95,7 @@ Ahmadreza Samadi (2026). [Will AI time savings cut your bill?](https://a-samadi.
 AI assisted with the analysis, code, writing and translations. There has been no independent human review.
 
 ## Related tools and studies
+
+Averages can also hide which supplier costs less. Given six $5 repair quotes and one $12 quote, ask which ticket needs the $12 repair. [Compare the cost of resolving all 12 support issues](https://a-samadi.com/studies/ai-cost-per-resolution/#finish)
 
 [Cost per accepted result](https://a-samadi.com/tools/ai-agent-cost-calculator/) · [Business AI studies](https://a-samadi.com/studies/business-ai/)

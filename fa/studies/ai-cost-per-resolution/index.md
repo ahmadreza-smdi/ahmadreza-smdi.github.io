@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/ai-cost-per-resolution/"
 language: "fa"
 title: "هزینه هر تیکت حل‌شده با هوش مصنوعی | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/ai-cost-per-resolution/#page", "datePublished": "2026-12-29T02:04:44+03:30", "dateModified": "2026-12-29T04:00:30+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/ai-cost-per-resolution/#page", "datePublished": "2026-12-29T02:04:44+03:30", "dateModified": "2026-12-29T07:23:53+03:30"}]
 ---
 
 پشتیبانی با هوش مصنوعی · آزمون فرضی
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-cost-per-resolution/#page
 
 دو تیم پشتیبانی با هوش مصنوعی به همان ۱۲ مشکل آگهی‌های ملک رسیدگی می‌کنند. هزینه طرح الف ۵۶ دلار و طرح ب ۷۲ دلار است. مهلت بررسی سه اصلاح در طرح الف هنوز تمام نشده است. اگر دو مورد از این سه مشکل دوباره گزارش شوند، هزینه هر اصلاح پایدار در پیشنهاد گران‌تر کمتر می‌شود.
 
-[بررسی تیکت‌ها](https://a-samadi.com/fa/studies/ai-cost-per-resolution/#results) [اعداد خودتان را امتحان کنید](https://a-samadi.com/fa/studies/ai-cost-per-resolution/#next) [ارجاع به این مثال](https://a-samadi.com/fa/studies/ai-cost-per-resolution/#cite)
+[بررسی تیکت‌ها](https://a-samadi.com/fa/studies/ai-cost-per-resolution/#results) [حل هر ۱۲ مشکل](https://a-samadi.com/fa/studies/ai-cost-per-resolution/#finish) [اعداد خودتان را امتحان کنید](https://a-samadi.com/fa/studies/ai-cost-per-resolution/#next) [ارجاع به این مثال](https://a-samadi.com/fa/studies/ai-cost-per-resolution/#cite)
 
 [احمدرضا صمدی](https://a-samadi.com/fa/about.html) · تحلیل و نگارش با کمک هوش مصنوعی
 
@@ -61,6 +61,28 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-cost-per-resolution/#page
 ### اگر یک تیکت مرتبط از قلم بیفتد چه می‌شود؟
 
 مهلت T09 در ساعت ۵۱۶ تمام می‌شود. هزینه الف با تقسیم ۵۶ دلار بر ۶ حدود ۹٫۳۳ دلار است. ب با تقسیم ۷۲ دلار بر ۹ به ۸ دلار می‌رسد. نادیده گرفتن فقط تیکت تازه T07 به‌اشتباه نتیجه را مساوی می‌کند.
+
+## حل همه تیکت‌ها با کدام طرح پشتیبانی هوش مصنوعی ارزان‌تر است؟
+
+در این آزمون فرضی هزینه هر رفع مشکل تأییدشده در طرح B کمتر است. اگر هزینه حل T04 برابر ۱۲ دلار باشد، حل هر ۱۲ مشکل با طرح A هشت دلار ارزان‌تر است. اگر قیمت ۱۲ دلاری برای T07 باشد، طرح B شش دلار ارزان‌تر است. شش قیمت دیگر هر کدام ۵ دلارند.
+
+در ساعت ۵۱۶، مشکلات T06، T07، T08 و T10 فقط در طرح A و مشکل T04 فقط در طرح B باقی مانده‌اند. هر دو طرح هنوز باید T11 و T12 را حل کنند. برای هر قیمت، شناسه مشکل را بخواهید. میانگین هفت قیمت در هر ردیف ۶ دلار است.
+
+هزینه کل حل ۱۲ مشکل به دلار آمریکا
+
+| مشکل ۱۲ دلاری | A | B |
+| --- | --- | --- |
+| T04 | ۸۶ | ۹۴ |
+| T06, T07, T08, T10 | ۹۳ | ۸۷ |
+| T11, T12 | ۹۳ | ۹۴ |
+
+هزینه کار باقی‌مانده هر طرح را به مبلغ آزمون همان طرح اضافه کنید. فرض کنید تیم دیگری پس از آزمون کار را شروع می‌کند، برای هر مشکل در هر دو طرح قیمت یکسانی می‌گیرد و بدون هزینه بیشتر از بررسی هفت‌روزه می‌گذرد.
+
+اگر قیمت رفع همه مشکلات یکسان باشد، طرح A از ابتدا ۱۶ دلار ارزان‌تر است اما سه مشکل بیشتر برای حل دارد. با قیمت ۵٫۳۳ دلار برای هر مشکل، طرح A یک سنت و با قیمت ۵٫۳۴ دلار، طرح B دو سنت ارزان‌تر است.
+
+[مقایسه آفلاین هزینه تکمیل کار (ZIP)](https://a-samadi.com/studies/ai-cost-per-resolution/Samadi-Finish-Tickets-1.0.zip) · [هفت حالت قیمت‌گذاری به تفکیک مشکل (CSV، سنت آمریکا)](https://a-samadi.com/studies/ai-cost-per-resolution/seven-quotes.csv)
+
+فایل فشرده را استخراج کنید و برای تغییر قیمت‌ها Compare.html را باز کنید. برای فهرست مشکلات خودتان از مثال جداگانه چهار موردی شروع کنید. [تطبیق موارد حل‌نشده با قیمت‌ها در گیت‌هاب](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/completion-cost-v1.0.0/examples/completion/README.fa.md)
 
 ## دو پیشنهاد خودتان را بسنجید
 

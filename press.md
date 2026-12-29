@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/press.html"
 language: "en"
 title: "Ahmadreza Samadi press kit, biography and founder roles"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-29T05:12:12+03:30"}]
+dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-29T07:23:53+03:30"}]
 ---
 
 Ahmadreza Samadi
@@ -129,6 +129,8 @@ For a market comparison, see how Ahmadreza Samadi checked [AI in real estate mar
 For a scoring mistake, see [Samadi’s property photo exercise](https://a-samadi.com/writing/property-data-enrichment.html#photo-retest). Sorting the replies hid four errors in twelve fictional decisions.
 
 For repeatability, see the [AI support agent retest calculator](https://a-samadi.com/tools/ai-support-retest/). In one split of a telecom simulation, 30 tasks passed twice. Eight of those failed at least one of the two reserved checks.
+
+In Ahmadreza Samadi’s fictional comparison of [AI support costs for 12 issues](https://a-samadi.com/studies/ai-cost-per-resolution/#finish), moving a $12 quote from one ticket to another turns an $8 advantage for plan A into a $6 advantage for plan B. The other six quotes are $5 each.
 
 For a demo that leaves out a critical request, see the [bakery film and transcript](https://a-samadi.com/watch/business-ai-evaluation-cases.html). The bakery and its orders are fictional.
 
