@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-document-accuracy/"
 language: "en"
 title: "Document AI accuracy vs pass rate | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-document-accuracy/#page", "datePublished": "2026-12-29T05:12:12+03:30", "dateModified": "2026-12-29T08:57:11+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-document-accuracy/#page", "datePublished": "2026-12-29T05:12:12+03:30", "dateModified": "2026-12-29T09:31:54+03:30"}]
 ---
 
 Document AI · A test for buyers
@@ -149,5 +149,7 @@ Ahmadreza Samadi (2026). [Document AI accuracy vs pass rate](https://a-samadi.co
 Prepared with AI assistance. No independent review.
 
 ## Related comparisons
+
+[Check six more claims alongside the document pass rate](https://a-samadi.com/tools/ai-pilot-checklist/)
 
 [Can two AI systems agree and both be wrong?](https://a-samadi.com/studies/ai-vendor-scorecard/) · [Compare AI suppliers](https://a-samadi.com/studies/business-ai/)

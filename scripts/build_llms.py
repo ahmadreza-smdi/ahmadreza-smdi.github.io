@@ -67,6 +67,7 @@ BUSINESS_PATHS = (
     'studies/ai-document-conflicts/',
     'tools/ai-document-test/',
     'tools/ai-support-retest/',
+    'tools/ai-pilot-checklist/',
     'tools/review-ai-answers/',
     'writing/compare-two-documents/',
     'writing/connected-ai-apps.html',
@@ -79,6 +80,11 @@ BUSINESS_PATHS = (
 # Keep findings, scope and caveats together. Check every sentence against visible
 # source copy. A missing qualification needs review, never silent removal.
 SOURCE_NOTES = {
+    'tools/ai-pilot-checklist/': (
+        'Review seven claims before buying an AI system. For each one, choose whether you need evidence, have checked it or can leave it out of this pilot.',
+        'Examples use fictional scenarios, DocuBench document scores and historical UCI Online Retail records. They come from separate tests.',
+        'This checklist organizes questions. It cannot certify a supplier or predict savings.',
+    ),
     'studies/ai-document-accuracy/': (
         'I counted scores for the same 72 documents under ten configurations in DocuBench v0.2.0. DocuPipe high averaged 97.02%. At a 95% cutoff, 62 of 72 passed. The example requires 69.',
         'Yes. Of 132 outputs that passed JSON Schema validation, 48 scored below 95% against the reference answers. Three AI systems processed the same 72 DocuBench documents.',
@@ -225,6 +231,7 @@ SOURCE_NOTES = {
     ),
 }
 STUDY_FILES = {
+    'tools/ai-pilot-checklist/': ('Samadi-AI-Pilot-Checklist-1.0.zip',),
     'studies/ai-document-accuracy/': ('pass-rates.csv', 'same-average.csv', 'Samadi-Document-Pass-Rates-1.0.zip', 'samadi-ai-document-accuracy-en.ris',
         'schema-results.csv', 'Samadi-JSON-Schema-1.0.zip',
         'field-agreement.csv', 'Samadi-Field-Agreement-1.0.zip'),
