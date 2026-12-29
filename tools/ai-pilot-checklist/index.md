@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/tools/ai-pilot-checklist/"
 language: "en"
 title: "AI pilot checklist for buyers | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/tools/ai-pilot-checklist/#tool", "dateModified": "2026-12-29T15:25:15+03:30"}]
+dates: [{"entity": "https://a-samadi.com/tools/ai-pilot-checklist/#tool", "dateModified": "2026-12-29T18:35:10+03:30"}]
 ---
 
 # AI pilot checklist for buyers
@@ -87,6 +87,8 @@ Two fictional teams each saved 520 minutes in a month. With daily half-hour bill
 Compare the lists at the number of cases your team can review. Keep the dates and the outcome rule fixed.
 
 Across four historical retail lists, adding spending history identified 6 more repeat purchases with 100 places per list. With 50 places it identified 1 fewer. [Compare the two list sizes](https://a-samadi.com/studies/ai-repeat-purchase/#capacity)
+
+Ask for the IDs of the cases each system sent to a person. In a simulation with 3080 support requests, A referred 843 and B referred 857. Both referred 626 of the same requests. Suppose one reviewer makes 15 mistakes and gets the rest right. If all the mistakes fall on shared cases, A finishes with 14 more correct answers. Move the mistakes to cases only A referred and B wins by one. [Check the handoff calculation for split 4 at 90%](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/handoff-audit-v1.0.0/examples/handoffs/README.md)
 
 Examples use fictional scenarios, DocuBench document scores and historical UCI Online Retail records. They come from separate tests.
 

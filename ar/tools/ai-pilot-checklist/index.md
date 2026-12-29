@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/tools/ai-pilot-checklist/"
 language: "ar"
 title: "قائمة تحقق لتجربة الذكاء الاصطناعي قبل الشراء | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/tools/ai-pilot-checklist/#tool", "dateModified": "2026-12-29T15:25:15+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/tools/ai-pilot-checklist/#tool", "dateModified": "2026-12-29T18:35:10+03:30"}]
 ---
 
 # قائمة تحقق لتجربة الذكاء الاصطناعي قبل الشراء
@@ -87,6 +87,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/ai-pilot-checklist/#tool", "da
 قارن القوائم عند عدد الحالات التي يستطيع فريقك مراجعتها. ثبّت التواريخ وتعريف النتيجة.
 
 في مجموع أربع قوائم تاريخية لتجارة التجزئة، ساعدت إضافة سجل الإنفاق في العثور على ٦ عمليات شراء متكررة إضافية عند اختيار ١٠٠ شخص لكل قائمة. وعند اختيار ٥٠ تراجع العدد بعملية واحدة. [قارن حجمي القائمة](https://a-samadi.com/ar/studies/ai-repeat-purchase/#capacity)
+
+اطلب معرّفات الطلبات التي أحالها كل نظام إلى موظف. في محاكاة شملت ٣٠٨٠ طلب دعم، أحال النظام A ما مجموعه ٨٤٣ طلبًا وأحال النظام B ما مجموعه ٨٥٧ طلبًا. كان بين القائمتين ٦٢٦ طلبًا مشتركًا. افترض أن موظفًا واحدًا أخطأ في ١٥ طلبًا وأصاب في البقية. إذا وقعت الأخطاء كلها في الطلبات المشتركة، يتقدّم النظام A بفارق ١٤ إجابة صحيحة. وإذا وقعت الأخطاء كلها في طلبات أحالها النظام A وحده، يتقدّم النظام B بإجابة صحيحة واحدة. [راجع حساب الإحالات في التقسيم الرابع عند حدّ دقة ٩٠٪](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/handoff-audit-v1.0.0/examples/handoffs/README.ar.md)
 
 تستند الأمثلة إلى سيناريوهات افتراضية ودرجات مستندات من دوكيوبنش وسجلات تاريخية لتجارة التجزئة عبر الإنترنت من جامعة كاليفورنيا في إرفاين. لكل اختبار بياناته الخاصة.
 
