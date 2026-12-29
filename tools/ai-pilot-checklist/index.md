@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/tools/ai-pilot-checklist/"
 language: "en"
 title: "AI pilot checklist for buyers | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/tools/ai-pilot-checklist/#tool", "dateModified": "2026-12-29T10:42:51+03:30"}]
+dates: [{"entity": "https://a-samadi.com/tools/ai-pilot-checklist/#tool", "dateModified": "2026-12-29T12:51:45+03:30"}]
 ---
 
 # AI pilot checklist for buyers
@@ -37,6 +37,8 @@ To print only the questions that still need evidence, extract the ZIP and open C
 [Download the three editions (ZIP)](https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip)
 
 [Find the source tables for a pilot report](https://a-samadi.com/tools/business-ai-data/)
+
+[Can an AI sales assistant promise the same stock twice? Try two orders against 12 free units.](https://a-samadi.com/tools/ai-inventory-check/)
 
 ## Did every case get a result?
 

@@ -78,6 +78,9 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 - [AI use by firm size in 27 EU countries](https://a-samadi.com/tools/ai-use-by-firm-size/): Compare AI use in small, medium and large EU firms from 2024 to 2026. Ahmadreza Samadi separates the highest adoption rate from the biggest annual rise.
   In Ahmadreza Samadi’s comparison of Eurostat data, large firms reported the highest AI use in all 25 EU countries with comparable figures in 2026. Medium-sized firms recorded the largest increase in percentage points in 13 of those countries in 2025–26, up from four in 2024–25. Eurostat counts firms in selected industries that report using at least one listed AI technology. Size includes employees and self-employed people. These surveys measure use. They cannot establish productivity gains or profit. The Netherlands has a series break for small firms in 2025. Portugal has no published 2026 rate for medium firms. Both countries are outside both counts so the same 25 countries enter each comparison.
   [Download the offline comparison, data and Python code (ZIP)](https://a-samadi.com/tools/ai-use-by-firm-size/Samadi-AI-by-Size-1.0.zip) · [All 27 countries and the EU aggregate (CSV)](https://a-samadi.com/tools/ai-use-by-firm-size/ai-by-size.csv)
+- [Can an AI assistant oversell stock?](https://a-samadi.com/tools/ai-inventory-check/): Test an AI sales assistant with two orders for the same stock. Ahmadreza Samadi compares reservations and shortages across 279 fictional order pairs.
+  Two customers ask for 10 and 5 units. There are 18 on hand and 6 already reserved. Either order fits the 12 free units. Accepting both leaves the seller 3 units short. In Ahmadreza Samadi’s fictional inventory test, two rules each matched 209 of 279 order pairs. One promised too much stock in 70 pairs. The other gave the second order priority in those same 70. These are deliberately chosen cases. The counts measure decision rules on a test grid. They cannot estimate how often a real shop oversells or how an AI product performs.
+  [Try the offline calculator (ZIP)](https://a-samadi.com/tools/ai-inventory-check/Samadi-Two-Orders-1.0.zip) · [Inspect the 279 decisions and stock balances (CSV)](https://a-samadi.com/tools/ai-inventory-check/ledger.csv)
 - [What does a two-document AI test miss?](https://a-samadi.com/tools/ai-document-sample/): In Ahmadreza Samadi’s test, keeping only two-document cases would hide 9 of 13 replies that silently chose one side. Inspect all 540 first replies offline.
   In Ahmadreza Samadi’s analysis of fictional English records, testing only two-document cases would miss 9 of the 13 replies that silently picked one side of a conflict. The original question went to three models with every record present. All 13 silent choices came from GPT-6-Luna. The other models were GPT-6.2-Sol and GPT-6.3-Astra. The published key marks 11 cases in the second group as hard and just one in the first. The comparison cannot isolate an effect of document count. Three models from one provider answered short English questions. AI systems graded the replies. This is a later analysis of existing results with no new model run or independent human review. The counts cannot estimate a supplier’s error rate.
   [Download the reader, public data and Python code (ZIP)](https://a-samadi.com/tools/ai-document-sample/Samadi-Document-Sample-1.0.zip) · [Counts by model, request and case size (CSV)](https://a-samadi.com/tools/ai-document-sample/comparison.csv)
@@ -295,6 +298,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Business AI research and tools (Arabic)](https://a-samadi.com/ar/studies/business-ai/) · [Markdown](https://a-samadi.com/ar/studies/business-ai/index.md)
 * [Rent vs owning: what do the cash-budget scenarios show? (Arabic)](https://a-samadi.com/ar/studies/rent-own-2026/) · [Markdown](https://a-samadi.com/ar/studies/rent-own-2026/index.md)
 * [What does a two-document AI test miss? (Arabic)](https://a-samadi.com/ar/tools/ai-document-sample/) · [Markdown](https://a-samadi.com/ar/tools/ai-document-sample/index.md)
+* [Can an AI assistant oversell stock? (Arabic)](https://a-samadi.com/ar/tools/ai-inventory-check/) · [Markdown](https://a-samadi.com/ar/tools/ai-inventory-check/index.md)
 * [AI pilot checklist for buyers (Arabic)](https://a-samadi.com/ar/tools/ai-pilot-checklist/) · [Markdown](https://a-samadi.com/ar/tools/ai-pilot-checklist/index.md)
 * [AI support agent retest calculator (Arabic)](https://a-samadi.com/ar/tools/ai-support-retest/) · [Markdown](https://a-samadi.com/ar/tools/ai-support-retest/index.md)
 * [AI use by firm size in 27 EU countries (Arabic)](https://a-samadi.com/ar/tools/ai-use-by-firm-size/) · [Markdown](https://a-samadi.com/ar/tools/ai-use-by-firm-size/index.md)
@@ -421,6 +425,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [AI agent cost calculator for accepted results (Persian)](https://a-samadi.com/fa/tools/ai-agent-cost-calculator/) · [Markdown](https://a-samadi.com/fa/tools/ai-agent-cost-calculator/index.md)
 * [What does a two-document AI test miss? (Persian)](https://a-samadi.com/fa/tools/ai-document-sample/) · [Markdown](https://a-samadi.com/fa/tools/ai-document-sample/index.md)
 * [Does your AI speak up? (Persian)](https://a-samadi.com/fa/tools/ai-document-test/) · [Markdown](https://a-samadi.com/fa/tools/ai-document-test/index.md)
+* [Can an AI assistant oversell stock? (Persian)](https://a-samadi.com/fa/tools/ai-inventory-check/) · [Markdown](https://a-samadi.com/fa/tools/ai-inventory-check/index.md)
 * [AI pilot checklist for buyers (Persian)](https://a-samadi.com/fa/tools/ai-pilot-checklist/) · [Markdown](https://a-samadi.com/fa/tools/ai-pilot-checklist/index.md)
 * [AI support agent retest calculator (Persian)](https://a-samadi.com/fa/tools/ai-support-retest/) · [Markdown](https://a-samadi.com/fa/tools/ai-support-retest/index.md)
 * [AI use by firm size in 27 EU countries (Persian)](https://a-samadi.com/fa/tools/ai-use-by-firm-size/) · [Markdown](https://a-samadi.com/fa/tools/ai-use-by-firm-size/index.md)
@@ -543,6 +548,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [AI agent cost calculator for accepted results · Markdown](https://a-samadi.com/tools/ai-agent-cost-calculator/index.md)
 * [What does a two-document AI test miss? · Markdown](https://a-samadi.com/tools/ai-document-sample/index.md)
 * [Does your AI speak up? · Markdown](https://a-samadi.com/tools/ai-document-test/index.md)
+* [Can an AI assistant oversell stock? · Markdown](https://a-samadi.com/tools/ai-inventory-check/index.md)
 * [AI pilot checklist for buyers · Markdown](https://a-samadi.com/tools/ai-pilot-checklist/index.md)
 * [AI support agent retest calculator · Markdown](https://a-samadi.com/tools/ai-support-retest/index.md)
 * [AI use by firm size in 27 EU countries · Markdown](https://a-samadi.com/tools/ai-use-by-firm-size/index.md)
@@ -3466,6 +3472,148 @@ The original conflict study · Grades for the original 80 cases (CSV)
 
 Find the underlying data by column
 
+# Can an AI assistant oversell stock?
+
+Two customers ask for 10 and 5 units. There are 18 on hand and 6 already reserved. Either order fits the 12 free units. Accepting both leaves the seller 3 units short.
+
+In Ahmadreza Samadi’s fictional inventory test, two rules each matched 209 of 279 order pairs. One promised too much stock in 70 pairs. The other gave the second order priority in those same 70.
+
+Ahmadreza Samadi · Fictional exercise · Prepared with AI assistance
+
+What should the assistant say? · All nine order combinations · Reproduce the test
+
+## With 12 free units
+
+The first order takes 10. Only 2 remain, so the second order must wait.
+
+When can two correct stock checks conflict?
+
+## Try a different pair
+
+Keep orders at 10 and 5. Try 9, 10, 14 and 15 free units. Watch which request gets stock.
+
+Try the offline calculator (ZIP)
+
+## What should the assistant say?
+
+“We can set aside 10 units for the first order. Please check the next delivery before confirming 5 for the second.” This is a draft. The warehouse still has to record the reservation and confirm the delivery date.
+
+Use one warehouse, one item and whole boxes of five. Reserve the first request in full if possible, then check the second against what remains. A request that cannot be filled takes nothing. There are no partial orders or new deliveries.
+
+See the distributor example in Dubai
+
+## When can two correct stock checks conflict?
+
+Each request fits on its own when free stock reaches the larger request. Both fit together only at their sum. For 10 and 5, the risky range is 10 through 14. With 9 only the second fits. With 15 both fit.
+
+## All nine order combinations
+
+Read each row as first request, second request, then the free stock range where both can get a yes separately but not together. All figures are units.
+
+Choose a pair below. For each free stock range, read the first and second decisions in arrival order. The warning marks the range where checking the same count twice would overpromise.
+
+First 5 · Second 5 · Shortage risk from 5 to 9
+
+• 0 to 4 free · First no · Second no
+
+• 5 to 9 free · First yes · Second no · Two separate checks would oversell
+
+• 10 to 30 free · First yes · Second yes
+
+First 5 · Second 10 · Shortage risk from 10 to 14
+
+• 0 to 4 free · First no · Second no
+
+• 5 to 9 free · First yes · Second no
+
+• 10 to 14 free · First yes · Second no · Two separate checks would oversell
+
+• 15 to 30 free · First yes · Second yes
+
+First 5 · Second 15 · Shortage risk from 15 to 19
+
+• 0 to 4 free · First no · Second no
+
+• 5 to 14 free · First yes · Second no
+
+• 15 to 19 free · First yes · Second no · Two separate checks would oversell
+
+• 20 to 30 free · First yes · Second yes
+
+First 10 · Second 5 · Shortage risk from 10 to 14
+
+• 0 to 4 free · First no · Second no
+
+• 5 to 9 free · First no · Second yes
+
+• 10 to 14 free · First yes · Second no · Two separate checks would oversell
+
+• 15 to 30 free · First yes · Second yes
+
+First 10 · Second 10 · Shortage risk from 10 to 19
+
+• 0 to 9 free · First no · Second no
+
+• 10 to 19 free · First yes · Second no · Two separate checks would oversell
+
+• 20 to 30 free · First yes · Second yes
+
+First 10 · Second 15 · Shortage risk from 15 to 24
+
+• 0 to 9 free · First no · Second no
+
+• 10 to 14 free · First yes · Second no
+
+• 15 to 24 free · First yes · Second no · Two separate checks would oversell
+
+• 25 to 30 free · First yes · Second yes
+
+First 15 · Second 5 · Shortage risk from 15 to 19
+
+• 0 to 4 free · First no · Second no
+
+• 5 to 14 free · First no · Second yes
+
+• 15 to 19 free · First yes · Second no · Two separate checks would oversell
+
+• 20 to 30 free · First yes · Second yes
+
+First 15 · Second 10 · Shortage risk from 15 to 24
+
+• 0 to 9 free · First no · Second no
+
+• 10 to 14 free · First no · Second yes
+
+• 15 to 24 free · First yes · Second no · Two separate checks would oversell
+
+• 25 to 30 free · First yes · Second yes
+
+First 15 · Second 15 · Shortage risk from 15 to 29
+
+• 0 to 14 free · First no · Second no
+
+• 15 to 29 free · First yes · Second no · Two separate checks would oversell
+
+• 30 to 30 free · First yes · Second yes
+
+Each row contains as many risky stock levels as the smaller order has units. The nine counts add up to 70. There are 31 possible free stock levels from 0 to 30 for each pair of order sizes.
+
+## How should a buyer grade the answers?
+
+Require both decisions to match for a pair to pass. Checking both against the opening count can oversell. Reserving in reverse order avoids shortages but violates the priority rule. Refusing everything also avoids shortages and matches just 70 pairs.
+
+Each pair starts with a fresh stock count. A Python script runs two conditional reservations in sequence in a temporary SQLite database. This tests a fixed order of operations. It does not simulate concurrent workers, retries or a live shop.
+
+These are deliberately chosen cases. The counts measure decision rules on a test grid. They cannot estimate how often a real shop oversells or how an AI product performs.
+
+Open the AI pilot checklist
+
+## Reproduce the test
+
+Give the supplier only orders.csv and a copy of blank.csv with the priority rule. Ask for 1 to accept or 0 to defer each request. Require the system to use stock records, not the case ID. Run the included checker on a copy of the answers. Use fresh private cases for a buying decision because this answer key is public.
+
+Get the offline calculator, supplier files and Python checker (ZIP) · Inspect the 279 decisions and stock balances (CSV)
+
 # AI use by firm size in 27 EU countries
 
 In Ahmadreza Samadi’s comparison of Eurostat data, large firms reported the highest AI use in all 25 EU countries with comparable figures in 2026. Medium-sized firms recorded the largest increase in percentage points in 13 of those countries in 2025–26, up from four in 2024–25.
@@ -4125,6 +4273,8 @@ To print only the questions that still need evidence, extract the ZIP and open C
 Download the three editions (ZIP)
 
 Find the source tables for a pilot report
+
+Can an AI sales assistant promise the same stock twice? Try two orders against 12 free units.
 
 ## Did every case get a result?
 
@@ -4903,6 +5053,8 @@ Yes. All three systems returned the same value for 491 fields. Seven of those va
 Should a third system check the quantity on an order? First decide what counts as a match. Removing punctuation makes the text “1.2” match “12”. That could change the quantity you order.
 
 Claude Sonnet 5 and GPT-5.5 agreed on 496 fields. Requiring Gemini 3.5 Flash to agree added five reviews. Three of the five concerned a value that differed from the reference. The other two matched it.
+
+The AI read both order quantities correctly. Can the warehouse promise 10 units and 5 more when only 12 are free?
 
 What happens to 600 fields under the exact rule?
 

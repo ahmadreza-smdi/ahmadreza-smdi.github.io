@@ -70,6 +70,7 @@ BUSINESS_PATHS = (
     'tools/ai-pilot-checklist/',
     'tools/business-ai-data/',
     'tools/ai-use-by-firm-size/',
+    'tools/ai-inventory-check/',
     'tools/ai-document-sample/',
     'tools/review-ai-answers/',
     'writing/compare-two-documents/',
@@ -83,6 +84,11 @@ BUSINESS_PATHS = (
 # Keep findings, scope and caveats together. Check every sentence against visible
 # source copy. A missing qualification needs review, never silent removal.
 SOURCE_NOTES = {
+    'tools/ai-inventory-check/': (
+        'Two customers ask for 10 and 5 units. There are 18 on hand and 6 already reserved. Either order fits the 12 free units. Accepting both leaves the seller 3 units short.',
+        'In Ahmadreza Samadi’s fictional inventory test, two rules each matched 209 of 279 order pairs. One promised too much stock in 70 pairs. The other gave the second order priority in those same 70.',
+        'These are deliberately chosen cases. The counts measure decision rules on a test grid. They cannot estimate how often a real shop oversells or how an AI product performs.',
+    ),
     'tools/ai-use-by-firm-size/': (
         'In Ahmadreza Samadi’s comparison of Eurostat data, large firms reported the highest AI use in all 25 EU countries with comparable figures in 2026. Medium-sized firms recorded the largest increase in percentage points in 13 of those countries in 2025–26, up from four in 2024–25.',
         'Eurostat counts firms in selected industries that report using at least one listed AI technology. Size includes employees and self-employed people. These surveys measure use. They cannot establish productivity gains or profit.',
@@ -253,6 +259,7 @@ SOURCE_NOTES = {
     ),
 }
 STUDY_FILES = {
+    'tools/ai-inventory-check/': ('Samadi-Two-Orders-1.0.zip', 'ledger.csv'),
     'tools/ai-use-by-firm-size/': ('Samadi-AI-by-Size-1.0.zip', 'ai-by-size.csv'),
     'tools/ai-document-sample/': ('Samadi-Document-Sample-1.0.zip', 'comparison.csv'),
     'tools/business-ai-data/': ('Samadi-Data-Finder-1.0.zip', 'confirmation-rates.csv', 'datapackage.json'),

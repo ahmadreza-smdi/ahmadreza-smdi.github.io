@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/ai-document-accuracy/"
 language: "ar"
 title: "دقة استخراج البيانات ونسبة نجاح المستندات | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/ai-document-accuracy/#page", "datePublished": "2026-12-29T05:12:12+03:30", "dateModified": "2026-12-29T11:43:50+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/ai-document-accuracy/#page", "datePublished": "2026-12-29T05:12:12+03:30", "dateModified": "2026-12-29T12:51:45+03:30"}]
 ---
 
 استخراج البيانات بالذكاء الاصطناعي · اختبار للمشترين
@@ -93,6 +93,8 @@ DocuPipe high · المستندات الـ٧٢ نفسها في كل صف
 هل تطلب من نظام ثالث التحقّق من الكمية المطلوبة؟ حدّد أولًا ما تقبله كتطابق. فحذف علامات الترقيم يجعل النصّ «١٫٢» يطابق «١٢». قد يغيّر ذلك الكمية التي تطلبها.
 
 اتّفق Claude Sonnet 5 وGPT-5.5 على ٤٩٦ حقلًا. أضاف اشتراط موافقة Gemini 3.5 Flash خمس مراجعات. خالفت ثلاث قيم منها المرجع وطابقته القيمتان الأخريان.
+
+[قرأ الذكاء الاصطناعي كميتي الطلبين بدقة. هل يمكن للمستودع أن يعِد بتسليم ١٠ قطع و٥ أخرى إذا كان المتاح ١٢ قطعة فقط؟](https://a-samadi.com/ar/tools/ai-inventory-check/#rule)
 
 ماذا يحدث لـ٦٠٠ حقل عند المقارنة الدقيقة؟
 
