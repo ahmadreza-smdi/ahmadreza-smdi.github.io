@@ -24,7 +24,7 @@
       "author": {
         "@id": "https://a-samadi.com/#person"
       },
-      "dateModified": "2026-12-29T09:31:54+03:30",
+      "dateModified": "2026-12-29T10:03:59+03:30",
       "isAccessibleForFree": true,
       "breadcrumb": {
         "@id": "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#breadcrumbs"
@@ -126,6 +126,12 @@
           "name": "تنزيل النموذج القابل للتعديل والأمثلة (ZIP)",
           "contentUrl": "https://a-samadi.com/studies/ai-vendor-scorecard/Samadi-Vendor-Template-1.0.zip",
           "encodingFormat": "application/zip"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "جميع الحالات المكتملة وعددها ١٤٤ (CSV)",
+          "contentUrl": "https://a-samadi.com/studies/ai-vendor-scorecard/pilot-outcomes.csv",
+          "encodingFormat": "text/csv"
         }
       ],
       "version": "1.0",
@@ -214,6 +220,19 @@
 <p>سجّل معرّفات الحالات وشروط النجاح الإلزامية قبل التجربة. قيّم المورّدين بالمعايير نفسها والصق القوائم الثلاث في النموذج دون اتصال. إذا أغفل الاثنان الحالة نفسها، فلن يكشفها سوى السجلّ الأصلي.</p>
 <p><a href="https://a-samadi.com/studies/ai-vendor-scorecard/Samadi-Vendor-Template-1.0.zip">تنزيل النموذج القابل للتعديل والأمثلة (ZIP)</a> · <a href="https://a-samadi.com/studies/ai-vendor-scorecard/case-coverage.csv">التركيبات الـ٣٦ (CSV)</a></p>
 <p>فكّ الضغط وافتح Compare.html. اختر «إدخال معرّفاتي» واستخدم رموزًا مجهولة فقط. احفظ قائمة التقييمات الناقصة والإخفاقات الإلزامية قبل الإغلاق.</p></div>
+<section class="block" id="missing-results"><div><h2>هل يمكن أن يفوز مورّد إذا نجح كل منهما في خمسة طلبات من ستة؟</h2>
+<p>نعم. في تجربة المخبز الافتراضية التي أعدّها أحمدرضا صمدي، نجح كل مورّد في خمسة طلبات وأخفق في واحد. اشترط المشتري النجاح في اختبار الاستلام بعد الإغلاق. أخفق المورّد الأول في هذا الاختبار وأخفق الثاني في طلب عادي لتغيير نص بطاقة هدية. تأهل الثاني وحده.</p>
+<p>حدّد المشتري طلبين إلزاميين من أصل ستة قبل الاختبار. يُستبعد المورّد إذا أخفق في أي منهما. إذا تأهل الاثنان نقارن عدد النجاحات. عندها فقط يعني تساوي العدد تعادلا.</p></div>
+<figure><table data-markdown-table><caption>تبيّن أن النتيجتين الغائبتين كانتا إخفاقين</caption><thead><tr><th scope="col">من أخفق في طلب إلزامي؟</th><th scope="col">النتيجة</th><th scope="col">عدد الأزواج</th></tr></thead><tbody><tr><th scope="row">لا أحد</th><td>تعادل</td><td>١٦</td></tr>
+<tr><th scope="row">الثاني فقط</th><td>فوز الأول</td><td>٨</td></tr>
+<tr><th scope="row">الأول فقط</th><td>فوز الثاني</td><td>٨</td></tr>
+<tr><th scope="row">الاثنان</th><td>استبعاد الاثنين</td><td>٤</td></tr></tbody></table><p>يشمل الجدول ٣٦ زوجا مرتبا من الطلبات الغائبة. يمكن لكل مورّد أن يغفل أي طلب من الستة حتى لو أغفل الآخر الطلب نفسه. لكل طرف أربعة اختيارات عادية، فتنتج ١٦ حالة تعادل. لا تقيس هذه الأعداد احتمالات النتائج.</p></figure></section>
+<section class="narrow" id="ask-first"><h2>أي نتيجة غائبة أطلب أولا؟</h2>
+<p>اطلب أولا إجابة المورّد الأول عن الاستلام. إذا أخفق في هذا الطلب الإلزامي تأهل الثاني حتى لو أخفق في طلب بطاقة الهدية. إذا نجح الأول فستحتاج إلى نتيجة الثاني لمعرفة إن كان الأول قد فاز أم تعادل الاثنان.</p>
+<p>في ١٦ زوجا من أصل ٣٦، يرتبط طلب غائب واحد فقط بشرط إلزامي. وحده الإخفاق في ذلك الطلب يحسم المقارنة بمفرده. في الأزواج الأخرى وعددها ٢٠ تبقى عدة نتائج ممكنة بعد معرفة أي من الدرجتين. اجمع الدرجتين للسجل النهائي.</p>
+<p>افحص الاحتمالات الأربعة للنجاح والإخفاق لكل زوج. يعرض ملف البيانات ١٤٤ حالة مكتملة. ظهور الرقم ١ في أحد العمودين الأخيرين يعني أن معرفة نتيجة ذلك المورّد وحدها تحسم المقارنة. لم يشارك أي مورّد في التجربة.</p>
+<p><a href="https://a-samadi.com/studies/ai-vendor-scorecard/pilot-outcomes.csv">جميع الحالات المكتملة وعددها ١٤٤ (CSV)</a> · <a href="https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/pilot-evidence-v1.0.0/Samadi-Pilot-Evidence.html">افحص النتائج الغائبة دون اتصال (HTML)</a></p>
+<p>لتجربة مثال المخبز افتح الأداة واستبدل مثال الشحن بالخطة والتقريرين من النموذج القابل للتعديل أعلاه. <a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/pilot-evidence-v1.0.0/pilot/README.ar.md">قاعدة القرار والشفرة المصدرية على غيت هب</a></p></section>
 <section class="narrow" id="score-changes"><h2>كيف أقارن بين مورّدين للذكاء الاصطناعي باستخدام بياناتي؟</h2>
 <p>حدّد معيار النجاح مسبقًا وأعطِ المورّدين الحالات نفسها. سجّل لكل معرّف نجاحًا أو إخفاقًا لكل مورّد. إذا نجح الأول وأخفق الثاني فهذه حالة تراجع، والعكس حالة تحسّن.</p>
 <table data-markdown-table><caption>نجح كل مورّد في ٩ حالات من أصل ١٢ في الاختبار نفسه</caption><thead><tr><th scope="col">الحالة</th><th scope="col">تراجع</th><th scope="col">تحسّن</th><th scope="col">مجموع التغييرات</th></tr></thead><tbody><tr><th scope="row">أقل تراجع</th><td>٠</td><td>٠</td><td>٠</td></tr>
