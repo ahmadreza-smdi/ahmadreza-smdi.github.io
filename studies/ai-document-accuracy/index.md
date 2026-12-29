@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-document-accuracy/"
 language: "en"
 title: "Document AI accuracy vs pass rate | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-document-accuracy/#page", "datePublished": "2026-12-29T05:12:12+03:30", "dateModified": "2026-12-29T05:12:12+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-document-accuracy/#page", "datePublished": "2026-12-29T05:12:12+03:30", "dateModified": "2026-12-29T06:01:22+03:30"}]
 ---
 
 Document AI · A test for buyers
@@ -52,6 +52,40 @@ Change only the required share to 87.5%. Now 63 files must pass. Rounding first 
 
 [All 40 comparisons (CSV)](https://a-samadi.com/studies/ai-document-accuracy/pass-rates.csv) · [See which files two systems disagree on](https://github.com/ahmadreza-smdi/ai-decision-check/releases/tag/document-scores-v1.0.0)
 
+## Can JSON pass validation and still contain wrong values?
+
+Yes. Of 132 outputs that passed JSON Schema validation, 48 scored below 95% against the reference answers. Three AI systems processed the same 72 DocuBench documents.
+
+Suppose a supplier promises delivery in 12 days. A field that accepts any integer also accepts 99. Ask the vendor to show you the line in the quote that supports the number.
+
+[How to check a delivery date against a quote](https://a-samadi.com/writing/structured-output-source-checks.html)
+
+Scores among outputs that passed validation
+
+| System | Valid | Below 95% | Full score |
+| --- | --- | --- | --- |
+| Claude Sonnet 5 | 52 | 20 | 22 |
+| GPT-5.5 | 36 | 13 | 18 |
+| Gemini 3.5 Flash | 44 | 15 | 22 |
+
+Of 216 runs, seven reported failure. Another 77 outputs failed validation. Of those, 21 scored 100% despite a data type mismatch. The benchmark grades selected fields. Your software may reject a value even if the answer earns full credit.
+
+[Inspect all 216 runs (CSV)](https://a-samadi.com/studies/ai-document-accuracy/schema-results.csv)
+
+## When should you switch to a backup?
+
+Gemini 3.5 Flash reached 95% on 40 of 72 documents. Switching to DocuPipe high after a reported failure raised that count to 47. Switching on schema errors as well brought it to 53.
+
+The extra rule sent 21 more documents to the backup. Seven went from fail to pass. One went the other way, from 100% to 89.74%. On ten more documents the backup would have passed, but neither check triggered a switch.
+
+I replayed published results and graded the chosen output by score alone. I did not check the backup against the schema or measure cost. On your own files, count lost passes as well as gains and price the extra calls.
+
+[Inspect the cases offline with the reader, data and code (ZIP)](https://a-samadi.com/studies/ai-document-accuracy/Samadi-JSON-Schema-1.0.zip)
+
+Extract the ZIP and open Schema.html. Choose “Pass lost” to inspect the switch that hurt.
+
+[Earlier study of switching on failure alone](https://github.com/ahmadreza-smdi/ai-decision-check/blob/document-fallback-v1.0.0/document-fallback/README.md) · [Download the earlier fallback calculator (HTML)](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/document-fallback-v1.0.0/Samadi-Document-Fallback.html)
+
 ## What should I ask a supplier for?
 
 Before the trial, agree on the files, the scoring rule, the cutoff and the required share. Ask for the unrounded score for every file, including failures. Check critical fields separately. An invoice can score highly with the wrong bank account.
@@ -65,6 +99,10 @@ Extract the ZIP and open Pass-rates.html. Change the thresholds or enter just yo
 I counted scores for the same 72 documents under ten configurations in DocuBench v0.2.0. DocuPipe high averaged 97.02%. At a 95% cutoff, 62 of 72 passed. The example requires 69.
 
 I chose these thresholds after seeing the results. I used published scores and ran no models. DocuPipe publishes the benchmark and is one of the participants.
+
+I checked each successful run against its document schema without format checks or type conversion. For 46 schemas with no version I used draft 2020-12. Repeating those checks with draft 7 gave the same outcomes. The other 26 specified draft 7.
+
+[Document schemas](https://github.com/DocuPipe/DocuBench/tree/62566c81e84089f23bf93b6ba4cccc2ec32d2259/schemas) · [Published outputs](https://github.com/DocuPipe/DocuBench/tree/62566c81e84089f23bf93b6ba4cccc2ec32d2259/results) · [Scoring rules](https://github.com/DocuPipe/DocuBench/blob/62566c81e84089f23bf93b6ba4cccc2ec32d2259/docs/scoring.md)
 
 How did I count the passes?
 

@@ -81,6 +81,7 @@ BUSINESS_PATHS = (
 SOURCE_NOTES = {
     'studies/ai-document-accuracy/': (
         'I counted scores for the same 72 documents under ten configurations in DocuBench v0.2.0. DocuPipe high averaged 97.02%. At a 95% cutoff, 62 of 72 passed. The example requires 69.',
+        'Yes. Of 132 outputs that passed JSON Schema validation, 48 scored below 95% against the reference answers. Three AI systems processed the same 72 DocuBench documents.',
         'I chose these thresholds after seeing the results. I used published scores and ran no models. DocuPipe publishes the benchmark and is one of the participants.',
         'These 72 deliberately difficult documents cannot predict a production pass rate. A passing score alone cannot justify automatic approval.',
     ),
@@ -205,7 +206,8 @@ SOURCE_NOTES = {
     ),
 }
 STUDY_FILES = {
-    'studies/ai-document-accuracy/': ('pass-rates.csv', 'same-average.csv', 'Samadi-Document-Pass-Rates-1.0.zip', 'samadi-ai-document-accuracy-en.ris'),
+    'studies/ai-document-accuracy/': ('pass-rates.csv', 'same-average.csv', 'Samadi-Document-Pass-Rates-1.0.zip', 'samadi-ai-document-accuracy-en.ris',
+        'schema-results.csv', 'Samadi-JSON-Schema-1.0.zip'),
     'studies/ai-retry-cost/': ('handoffs.csv', 'Samadi-Retry-Handoffs-1.0.zip', 'samadi-ai-retry-cost-en.ris'),
     'studies/ai-cost-per-resolution/': ('tickets.csv', 'Samadi-Ticket-Cost-1.0.zip', 'samadi-ai-cost-per-resolution-en.ris'),
     'studies/ai-time-savings/': ('schedules.csv', 'Samadi-AI-Invoices-1.0.zip', 'samadi-ai-time-savings-en.ris'),
