@@ -93,6 +93,44 @@ def about_parity(text,lang):
         return '<script type="application/ld+json">\n'+json.dumps({'@context':'https://schema.org','@graph':graph},ensure_ascii=False,indent=2)+'\n</script>'
     return re.sub(r'<script type="application/ld\+json">(.*?)</script>',align,text,flags=re.S)
 
+def link_profile_employers(text):
+    """Keep organization details inside their roles so they cannot be mistaken for the publisher."""
+    from site_structure import PERSON_ID, SCHEMA, roles_with_employers
+    seen = 0
+
+    def link(match):
+        nonlocal seen
+        data = json.loads(match[2])
+        graph = data.get('@graph', [])
+        profiles = [node for node in graph if node.get('@type') == 'ProfilePage']
+        if not profiles:
+            return match[0]
+        profile, = profiles
+        website, = [node for node in graph if node.get('@id') == profile['isPartOf']['@id']]
+        person = profile['mainEntity']
+        if (person['@id'] != PERSON_ID or person['name'] != 'Ahmadreza Samadi' or
+                website['@type'] != 'WebSite' or website['author'] != {'@id': PERSON_ID} or
+                website['publisher'] != {'@id': PERSON_ID}):
+            raise ValueError('Verify the site author and publisher before publishing the profile')
+        expanded = roles_with_employers(person['worksFor'])
+        for role in expanded:
+            graph.remove(role['worksFor'])
+        if any(node.get('@type') == 'Organization' for node in graph):
+            raise ValueError('Unexpected organization on the personal profile')
+        person['worksFor'] = expanded
+        seen += 1
+        return match[1] + '\n' + json.dumps(data, ensure_ascii=False, indent=2) + '\n' + match[3]
+
+    text = SCHEMA.sub(link, text)
+    if seen != 1:
+        raise ValueError('Expected one personal profile')
+    author = '<meta name="author" content="Ahmadreza Samadi">'
+    if not re.search(r'<meta\b[^>]*\bname=["\']author["\']', text, re.I):
+        text = text.replace('</head>', author + '\n</head>', 1)
+    if text.count(author) != 1:
+        raise ValueError('Expected the verified site author')
+    return text
+
 def main():
     check='--check' in sys.argv;changed=[]
     for lang,d in DATA.items():
@@ -112,6 +150,8 @@ def main():
                 if n!=1:raise ValueError('Missing facts section: '+str(path))
             if tail=='about.html' and lang!='en':text=about_parity(text,lang)
             text=re.sub(r'<script type="application/ld\+json">(.*?)</script>',lambda match: person_schema(match, lang),text,flags=re.S)
+            if lang=='ar' and tail=='about.html':
+                text=link_profile_employers(text)
             from enrich_metadata import enrich
             text=enrich(path,text)[0]
             if text!=old:
