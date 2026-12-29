@@ -3,14 +3,14 @@ canonical: "https://a-samadi.com/tools/ai-api-cost-calculator/"
 language: "en"
 title: "AI API subscription cost calculator | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/tools/ai-api-cost-calculator/#tool", "dateModified": "2026-12-29T23:32:21+03:30"}]
+dates: [{"entity": "https://a-samadi.com/tools/ai-api-cost-calculator/#tool", "dateModified": "2026-12-30T00:13:27+03:30"}]
 ---
 
 # AI API subscription cost calculator
 
-What monthly fee would you accept for 12,000 AI requests a year? In this fictional quote the limit is $200 with steady demand and $125 with six busy months. The annual volume is the same. [Check the seven examples](https://a-samadi.com/tools/ai-api-cost-calculator/#example)
+What monthly fee would you accept for 12,000 AI requests a year? Without rollover, this fictional quote has a limit of $200 with steady demand and $125 with six busy months. The annual volume is the same. [Compare seven patterns without rollover](https://a-samadi.com/tools/ai-api-cost-calculator/#example) · [How much extra is rollover worth?](https://a-samadi.com/tools/ai-api-cost-calculator/#rollover)
 
-[Ahmadreza Samadi](https://a-samadi.com/about.html) · 29 December 2026 · Prepared with AI assistance. No independent review.
+[Ahmadreza Samadi](https://a-samadi.com/about.html) · Updated 30 December 2026 · Prepared with AI assistance. No independent review.
 
 ## How much is a monthly API plan worth?
 
@@ -32,11 +32,34 @@ Each row replaces two months of 1,000 requests with one quiet month of 500 and o
 
 Ahmadreza Samadi calculated the fee limits from seven fictional billing examples. [Download the seven rows (CSV)](https://a-samadi.com/tools/ai-api-cost-calculator/fee-limits.csv) · [Original bills and code](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/monthly-usage-v1.0.0/examples/monthly-usage/README.md)
 
+## How much extra should I pay for API credit rollover?
+
+In this fictional AI API plan, one month of credit rollover is worth at most $50 extra per month when 500 and 1,500 requests alternate, starting at 500. Why only $50 when the plan saves $900 a year?
+
+At $150 a month for 1,000 calls plus $0.30 per extra call, the annual bill drops from $2,700 to $1,800. Paying $0.20 per call would cost $2,400. Use that cheaper alternative. Only $600 remains for rollover, or $50 per month.
+
+Ask which credits the supplier spends first. Each grant lasts through the following month. With two quiet months then two busy months, repeated three times, the fee limit is $50 if expiring units go first and $12.50 if fresh units go first.
+
+| Month order | Old first ($/month) | Fresh first ($/month) |
+| --- | --- | --- |
+| Alternate quiet and busy months | 50.00 | 50.00 |
+| Six quiet months first | 0.00 | — |
+| Six busy months first | — | — |
+| Two quiet months, then two busy | 50.00 | 12.50 |
+
+Subtract the annual rollover bill before any add-on from the lower annual cost without rollover. Divide by 12. A dash means even free rollover loses. Zero means free rollover ties.
+
+In the CSV, L means 500 calls, H means 1,500 and the first letter is month one. An empty fee cell means even free rollover costs more.
+
+Ahmadreza Samadi compared all 924 orders of six quiet and six busy months. These are possible arrangements. They do not predict how often a business will follow any of them. [924 monthly fee limits under both rules (CSV)](https://a-samadi.com/tools/ai-api-cost-calculator/rollover-fees.csv) · [Monthly bills, code and charts](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/rollover-v1.0.0/examples/rollover/README.md)
+
+[Download the study and tests (ZIP)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/rollover-v1.0.0/Samadi-API-Rollover-1.0.zip)
+
 ## How do I check a quote?
 
 For each month, count only the requests above its allowance. Multiply their annual sum by the overage rate. Subtract that charge from the annual pay-as-you-go bill and divide by twelve. A negative result means no nonnegative fee works.
 
-Check that both offers bill the same requests. Ask which retries count, when the quota resets and whether it rolls over. This comparison assumes twelve fixed fees, identical work and no rollover. It excludes token pricing, taxes, discounts and invoice rounding.
+Confirm that both offers bill the same requests. Ask which retries count and how unused units expire. The first comparison assumes no rollover. The second allows one extra month. Both assume twelve monthly fees for identical work and exclude token pricing, taxes, discounts and invoice rounding.
 
 To separate billed retries from initial requests, use the offline comparison. [Offline comparison and tests (ZIP)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/monthly-usage-v1.0.0/Samadi-AI-Monthly-Usage-1.0.zip)
 
