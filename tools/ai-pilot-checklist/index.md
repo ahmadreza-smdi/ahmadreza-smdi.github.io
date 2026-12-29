@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/tools/ai-pilot-checklist/"
 language: "en"
 title: "AI pilot checklist for buyers | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/tools/ai-pilot-checklist/#tool", "dateModified": "2026-12-29T22:46:32+03:30"}]
+dates: [{"entity": "https://a-samadi.com/tools/ai-pilot-checklist/#tool", "dateModified": "2026-12-29T23:32:21+03:30"}]
 ---
 
 # AI pilot checklist for buyers
@@ -85,6 +85,8 @@ In this fictional batch the retries cost $75 and recovered ten requests. When tw
 Apply the actual billing rule to each day of work. Subtract the AI fee from the charges avoided.
 
 Two fictional teams each saved 520 minutes in a month. With daily half-hour billing, one saved $150 after the fee and the other paid $135 more, before setup costs. [Rebuild the two invoices](https://a-samadi.com/studies/ai-time-savings/#results)
+
+[If unused requests expire each month, what is the most you should pay for an AI API subscription?](https://a-samadi.com/tools/ai-api-cost-calculator/)
 
 ## Does the model win at our review capacity?
 

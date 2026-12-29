@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/tools/ai-pilot-checklist/"
 language: "fa"
 title: "چک‌لیست ارزیابی آزمایشی هوش مصنوعی | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/tools/ai-pilot-checklist/#tool", "dateModified": "2026-12-29T22:46:32+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/tools/ai-pilot-checklist/#tool", "dateModified": "2026-12-29T23:32:21+03:30"}]
 ---
 
 # چک‌لیست ارزیابی آزمایشی هوش مصنوعی
@@ -85,6 +85,8 @@ dates: [{"entity": "https://a-samadi.com/fa/tools/ai-pilot-checklist/#tool", "da
 قانون واقعی صدور صورت‌حساب را برای کار هر روز اعمال کنید. هزینهٔ هوش مصنوعی را از مبلغ صرفه‌جویی کم کنید.
 
 دو گروه فرضی هرکدام در یک ماه ۵۲۰ دقیقه وقت آزاد کردند. با محاسبهٔ روزانه بر مبنای هر نیم ساعت شروع‌شده، پس از کسر هزینهٔ ابزار و پیش از هزینهٔ راه‌اندازی، یکی ۱۵۰ دلار کمتر و دیگری ۱۳۵ دلار بیشتر پرداخت. [محاسبهٔ دو صورت‌حساب](https://a-samadi.com/fa/studies/ai-time-savings/#results)
+
+[اگر سهمیهٔ استفاده‌نشده در پایان هر ماه از بین برود، حداکثر چقدر برای اشتراک API هوش مصنوعی بپردازیم؟](https://a-samadi.com/fa/tools/ai-api-cost-calculator/)
 
 ## با ظرفیت بررسی ما هم مدل برنده است؟
 

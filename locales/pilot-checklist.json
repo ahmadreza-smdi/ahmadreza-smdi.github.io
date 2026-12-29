@@ -94,7 +94,8 @@
       "reviewCapacity": "Ask for counts by shift. Test the busiest shift in the AI review calculator",
       "toolRates": "How many runs need review if the tool returns 280 errors?",
       "toolsLink": "Choose an evaluation tool for the evidence you have",
-      "technology": "A supplier quotes a national AI adoption rate. Did the survey count all firms or just AI users?"
+      "technology": "A supplier quotes a national AI adoption rate. Did the survey count all firms or just AI users?",
+      "monthlyFee": "If unused requests expire each month, what is the most you should pay for an AI API subscription?"
     },
     "fa": {
       "title": "چک‌لیست ارزیابی آزمایشی هوش مصنوعی",
@@ -175,7 +176,8 @@
       "reviewCapacity": "تعداد درخواست‌های هر نوبت را از تأمین‌کننده بخواهید و زمان بازبینی شلوغ‌ترین نوبت را حساب کنید",
       "toolRates": "اگر ابزار ۲۸۰ بار خطا برگرداند، چند اجرا به بازبینی نیاز دارند؟",
       "toolsLink": "بر اساس مدارکی که دارید ابزار ارزیابی را انتخاب کنید",
-      "technology": "فروشنده نرخ استفاده از هوش مصنوعی در یک کشور را نقل می‌کند. مبنای این عدد همهٔ شرکت‌ها بوده‌اند یا فقط کاربران هوش مصنوعی؟"
+      "technology": "فروشنده نرخ استفاده از هوش مصنوعی در یک کشور را نقل می‌کند. مبنای این عدد همهٔ شرکت‌ها بوده‌اند یا فقط کاربران هوش مصنوعی؟",
+      "monthlyFee": "اگر سهمیهٔ استفاده‌نشده در پایان هر ماه از بین برود، حداکثر چقدر برای اشتراک API هوش مصنوعی بپردازیم؟"
     },
     "ar": {
       "title": "قائمة تحقق لتجربة الذكاء الاصطناعي قبل الشراء",
@@ -256,10 +258,11 @@
       "reviewCapacity": "اطلب عدد الحالات في كل فترة واحسب وقت المراجعة في الفترة الأكثر ازدحامًا",
       "toolRates": "كم تجربة تحتاج إلى مراجعة إذا أعادت الأداة ٢٨٠ رسالة خطأ؟",
       "toolsLink": "اختر أداة التقييم حسب الأدلة المتاحة لديك",
-      "technology": "يستشهد المورّد بنسبة استخدام الذكاء الاصطناعي في بلدك. هل تخص جميع الشركات أم تقتصر على مستخدمي الذكاء الاصطناعي؟"
+      "technology": "يستشهد المورّد بنسبة استخدام الذكاء الاصطناعي في بلدك. هل تخص جميع الشركات أم تقتصر على مستخدمي الذكاء الاصطناعي؟",
+      "monthlyFee": "إذا انتهت صلاحية الطلبات غير المستخدمة كل شهر، فما أعلى رسم شهري مناسب لاشتراك واجهة الذكاء الاصطناعي؟"
     }
   },
-  "modified": "2026-12-29T22:46:32+03:30",
+  "modified": "2026-12-29T23:32:21+03:30",
   "sample_sha256": "7ed4844f2fcd8c9fe65481fb3c22e83bd68413a8a564a4b7f7993fc9ae443744",
   "handoff_sha256": "61c4b259ee0896a37ccdf47e07a051043fc140109bb36f6ef382c692665731a7"
 }

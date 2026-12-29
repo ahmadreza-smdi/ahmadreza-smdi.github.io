@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/tools/"
 language: "en"
 title: "AI evaluation tools for business | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-29T22:11:46+03:30"}]
+dates: [{"entity": "https://a-samadi.com/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-29T23:32:21+03:30"}]
 ---
 
 # AI evaluation tools for business
@@ -37,6 +37,8 @@ A costs 30 cents per accepted result. B costs 24 cents and delivers one fewer ac
 ## Cost and review time
 
 [AI agent cost calculator](https://a-samadi.com/tools/ai-agent-cost-calculator/) · You have a bill and a list of accepted tasks. Include retries and review time to find the cost of one usable result.
+
+[AI API subscription calculator](https://a-samadi.com/tools/ai-api-cost-calculator/) · You have a year of request counts. Find the monthly fee where a plan with expiring units costs the same as paying per request.
 
 [Check for duplicate charges](https://a-samadi.com/tools/ai-duplicate-charges/) · A summary and its line items both appear on the bill. Find which repeated entries could change the cheaper offer.
 

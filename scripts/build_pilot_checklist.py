@@ -253,6 +253,10 @@ def online(page, lang, config, example, handoff):
     rates_url = SITE + LANG[lang] + 'tools/ai-tool-error-rate/'
     handoff += f'<p><a href="{rates_url}">{escape(d["toolRates"])}</a></p>\n'
     items = items[:pos] + handoff + items[pos:]
+    invoice = items.index('<section class="question" id="invoice"')
+    pos = items.index('</section>', invoice)
+    calculator = SITE + LANG[lang] + 'tools/ai-api-cost-calculator/'
+    items = items[:pos] + f'<p><a href="{calculator}">{escape(d["monthlyFee"])}</a></p>\n' + items[pos:]
     search = items.index('<section class="question" id="search"')
     pos = items.index('</section>', search)
     depth = SITE + LANG[lang] + 'tools/rag-hit-rate/#calculator'

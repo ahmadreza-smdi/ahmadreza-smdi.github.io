@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/tools/"
 language: "ar"
 title: "أدوات تقييم الذكاء الاصطناعي للأعمال | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-29T22:11:46+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-29T23:32:21+03:30"}]
 ---
 
 # أدوات تقييم الذكاء الاصطناعي للأعمال
@@ -37,6 +37,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/#page", "datePublished": "2026
 ## التكلفة ووقت المراجعة
 
 [حاسبة تكلفة وكيل الذكاء الاصطناعي](https://a-samadi.com/ar/tools/compare-ai-offers/) · لديك فاتورة وقائمة بالمهام المقبولة. أضف تكلفة الإعادات ووقت المراجعة لمعرفة تكلفة النتيجة القابلة للاستخدام.
+
+[حاسبة اشتراك الذكاء الاصطناعي](https://a-samadi.com/ar/tools/ai-api-cost-calculator/) · استخدم طلبات كل شهر لحساب الحد الأقصى للرسم عند انتهاء الحصة غير المستخدمة.
 
 [كشف التكاليف المكررة](https://a-samadi.com/ar/tools/ai-duplicate-charges/) · تظهر الفاتورة الإجمالي وبنوده معًا. حدّد البنود المكررة التي قد تغيّر اختيار العرض الأقل تكلفة.
 

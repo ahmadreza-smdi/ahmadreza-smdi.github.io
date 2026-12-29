@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/tools/ai-duplicate-charges/"
 language: "ar"
 title: "هل حسبت تكلفة الذكاء الاصطناعي مرتين؟ | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/tools/ai-duplicate-charges/#tool", "dateModified": "2026-12-29T16:57:26+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/tools/ai-duplicate-charges/#tool", "dateModified": "2026-12-29T23:32:21+03:30"}]
 ---
 
 # هل حسبت تكلفة الذكاء الاصطناعي مرتين؟
@@ -65,5 +65,7 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/ai-duplicate-charges/#tool", "
 تكون إحدى الخطتين أرخص يقينًا إذا كان أعلى مبلغ ممكن لكل مهمة مقبولة فيها أقل من أدنى مبلغ ممكن في الأخرى. قارن المهام نفسها بمعيار قبول واحد. إذا لم تُقبل أي مهمة فلا يمكن حساب تكلفة الوحدة.
 
 يفترض الحساب ثبات عدد المهام المقبولة واستقلال البنود وعدم وجود رسوم ناقصة. افحص التقرير كاملًا قبل الدفع حتى لو حُسمت المقارنة.
+
+[بعد حذف الرسوم المكررة قارن الاشتراك الشهري بالدفع لكل طلب.](https://a-samadi.com/ar/tools/ai-api-cost-calculator/)
 
 [نزّل التقريرين الأصليين والشفرة](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/otel-v1.0.0) · [أي تكاليف لإعادة المحاولة تدخل في الحساب؟](https://a-samadi.com/ar/studies/ai-retry-cost/#review)

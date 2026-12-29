@@ -44,7 +44,7 @@ def entries(root, config, lang):
             require(links == [url] and doc.tags('html')[0].get('lang') == lang, url)
             label, hint = next(items)
             rows.append((area, url, label, hint))
-    require(len(rows) == len({row[1] for row in rows}) == 12 and next(items, None) is None,
+    require(len(rows) == len({row[1] for row in rows}) == 13 and next(items, None) is None,
             'Each question needs a distinct destination')
     return rows
 
@@ -94,7 +94,7 @@ def render(root, config, lang):
     page = {k: old[k] for k in ('url', 'author', 'inLanguage', 'isPartOf', 'isAccessibleForFree')}
     page.update({'@type': 'CollectionPage', '@id': url + '#page', 'name': d['title'],
                  'description': d['desc'], 'datePublished': config['created'],
-                 'dateModified': config['created'], 'breadcrumb': {'@id': crumb['@id']},
+                 'dateModified': config['modified'], 'breadcrumb': {'@id': crumb['@id']},
                  'mainEntity': {'@type': 'ItemList', 'numberOfItems': len(rows),
                                 'itemListElement': [
                                     {'@type': 'ListItem', 'position': i, 'url': href, 'name': label}
@@ -148,4 +148,4 @@ if __name__ == '__main__':
             (ROOT / path).write_text(content, encoding='utf-8')
         else:
             require((ROOT / path).read_bytes() == content.encode(), 'Stale guide ' + path)
-    print('Checked 36 localized destinations, three cost comparisons and three guides.')
+    print('Checked 39 localized destinations, three cost comparisons and three guides.')

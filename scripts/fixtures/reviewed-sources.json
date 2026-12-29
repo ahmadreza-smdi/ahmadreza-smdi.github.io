@@ -9186,7 +9186,7 @@
     "prose_sha256": "19c2e0a05fdba85c86a98aac703a0d173f1407d9216ac0ebe44525a98ed5a95f"
   },
   "tools/ai-pilot-checklist/index.html": {
-    "prose_sha256": "0267d0cbd44a6c2f4b11f0fe9cb70518eecc69956db2f6cc87e5946e3e7448ab",
+    "prose_sha256": "d79498eea5d73b7598a29293152dd00eb74c868c86bf60bb10c48add8c9dcc19",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip",
@@ -9204,6 +9204,7 @@
       "https://a-samadi.com/studies/ai-cost-per-resolution/#decision",
       "https://a-samadi.com/studies/ai-retry-cost/#results",
       "https://a-samadi.com/studies/ai-time-savings/#results",
+      "https://a-samadi.com/tools/ai-api-cost-calculator/",
       "https://a-samadi.com/studies/ai-repeat-purchase/#capacity",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/handoff-audit-v1.0.0/examples/handoffs/README.md",
       "https://a-samadi.com/tools/ai-review-capacity/#example",
@@ -9302,6 +9303,12 @@
         ]
       },
       {
+        "sha256": "0802c095514dc4bc3f835e7fc771af60b1e725b7d4573d3227c521ca3de22e53",
+        "sources": [
+          "https://a-samadi.com/tools/ai-api-cost-calculator/"
+        ]
+      },
+      {
         "sha256": "74fae94257fa91709e2b6035a606f4c3a6ed1d44367d4f1acc3c04aa07ff3367",
         "sources": [
           "https://a-samadi.com/studies/ai-repeat-purchase/#capacity"
@@ -9328,7 +9335,7 @@
     ]
   },
   "fa/tools/ai-pilot-checklist/index.html": {
-    "prose_sha256": "d515bff523c639dd2e3e336eec13341917adb1ec49793e500d23d8a38b6c3fd6",
+    "prose_sha256": "adc572ab16c696423c09d2f067d54c008be3ca10eb6474867576669bbe6e665a",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip",
@@ -9346,6 +9353,7 @@
       "https://a-samadi.com/fa/studies/ai-cost-per-resolution/#decision",
       "https://a-samadi.com/fa/studies/ai-retry-cost/#results",
       "https://a-samadi.com/fa/studies/ai-time-savings/#results",
+      "https://a-samadi.com/fa/tools/ai-api-cost-calculator/",
       "https://a-samadi.com/fa/studies/ai-repeat-purchase/#capacity",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/handoff-audit-v1.0.0/examples/handoffs/README.fa.md",
       "https://a-samadi.com/fa/tools/ai-review-capacity/#example",
@@ -9444,6 +9452,12 @@
         ]
       },
       {
+        "sha256": "318c661942f5b69bf35f18f5b173313429d52d545cc2f9ea5e5646a77aabb182",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-api-cost-calculator/"
+        ]
+      },
+      {
         "sha256": "5283c7a942dc621db64620eb1a140f1a4f9466aa16d12c6fbcd232aa4f5d8254",
         "sources": [
           "https://a-samadi.com/fa/studies/ai-repeat-purchase/#capacity"
@@ -9470,7 +9484,7 @@
     ]
   },
   "ar/tools/ai-pilot-checklist/index.html": {
-    "prose_sha256": "11e9c9d681b798240b0644c3a1519cca4248d191d8cb8f6dcdebde5baa2bd0f9",
+    "prose_sha256": "8af14f2d04a80ff8f45d87658c206ad06403e89fcc94c081edde33dead03b34c",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip",
@@ -9488,6 +9502,7 @@
       "https://a-samadi.com/ar/studies/ai-cost-per-resolution/#decision",
       "https://a-samadi.com/ar/studies/ai-retry-cost/#results",
       "https://a-samadi.com/ar/studies/ai-time-savings/#results",
+      "https://a-samadi.com/ar/tools/ai-api-cost-calculator/",
       "https://a-samadi.com/ar/studies/ai-repeat-purchase/#capacity",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/handoff-audit-v1.0.0/examples/handoffs/README.ar.md",
       "https://a-samadi.com/ar/tools/ai-review-capacity/#example",
@@ -9583,6 +9598,12 @@
         "sha256": "dba52c6f5e2d2ad2131ba3e852920b53d4179ea7b4440ff7cce33b443ee02133",
         "sources": [
           "https://a-samadi.com/ar/studies/ai-time-savings/#results"
+        ]
+      },
+      {
+        "sha256": "c2287bccb6e89503c2e85eee0bb201ca9beff12c45a8acdbf9b9fad3abf024e0",
+        "sources": [
+          "https://a-samadi.com/ar/tools/ai-api-cost-calculator/"
         ]
       },
       {
@@ -12935,7 +12956,7 @@
     ]
   },
   "tools/ai-duplicate-charges/index.html": {
-    "prose_sha256": "9a22ef67d9d0946ad9afca3b69f69665f97b343f419c7389def159b1e6ef5040",
+    "prose_sha256": "56cc44894eb60b5b3f40d18a753153457697011e065f8dc9346e4f8b207cd44e",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/tools/ai-duplicate-charges/#calculator",
@@ -12944,6 +12965,7 @@
       "https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/README.md#how-to-aggregate-token-usage",
       "https://a-samadi.com/tools/ai-duplicate-charges/checks.csv",
       "https://a-samadi.com/tools/ai-duplicate-charges/Samadi-Duplicate-Charges-1.0.zip",
+      "https://a-samadi.com/tools/ai-api-cost-calculator/",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/otel-v1.0.0",
       "https://a-samadi.com/studies/ai-retry-cost/#review"
     ],
@@ -12981,6 +13003,12 @@
         ]
       },
       {
+        "sha256": "13c5b872aa6f360916093f1ba2750498b83f86bb461b7839f11d202b775ab573",
+        "sources": [
+          "https://a-samadi.com/tools/ai-api-cost-calculator/"
+        ]
+      },
+      {
         "sha256": "41f906061a7b2754358a954b2e43d98ec72d5cf7409f7705d0691b5f27196905",
         "sources": [
           "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/otel-v1.0.0",
@@ -12990,7 +13018,7 @@
     ]
   },
   "fa/tools/ai-duplicate-charges/index.html": {
-    "prose_sha256": "cdaac493c3089b2fe9be513ca1bfa0883b430300b6f18f4e2f49c7b0e001c080",
+    "prose_sha256": "e63eb65dba3b5645881a760bd2a90ff8977c711c6b5293a1fc9c6dce32e4872e",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/fa/tools/ai-duplicate-charges/#calculator",
@@ -12999,6 +13027,7 @@
       "https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/README.md#how-to-aggregate-token-usage",
       "https://a-samadi.com/tools/ai-duplicate-charges/checks.csv",
       "https://a-samadi.com/tools/ai-duplicate-charges/Samadi-Duplicate-Charges-1.0.zip",
+      "https://a-samadi.com/fa/tools/ai-api-cost-calculator/",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/otel-v1.0.0",
       "https://a-samadi.com/fa/studies/ai-retry-cost/#review"
     ],
@@ -13036,6 +13065,12 @@
         ]
       },
       {
+        "sha256": "c277f05bbd6038c0ce49a412456d20a7c9d84599ee89aaea1c815d1c30c2d73f",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-api-cost-calculator/"
+        ]
+      },
+      {
         "sha256": "2f7e6b790b4fa4fdeb23ead81817ad054e2cf3906b5f171f087bdfc3ba0f6604",
         "sources": [
           "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/otel-v1.0.0",
@@ -13045,7 +13080,7 @@
     ]
   },
   "ar/tools/ai-duplicate-charges/index.html": {
-    "prose_sha256": "9e603bb0c280c3019886e726557773acc9998996e6379db469ad8b09ab8d60d0",
+    "prose_sha256": "4a4ecc45d4be7c17f9b911114d4cf4139e9de27daaef3aa012e20db0ef582049",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/ar/tools/ai-duplicate-charges/#calculator",
@@ -13054,6 +13089,7 @@
       "https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/README.md#how-to-aggregate-token-usage",
       "https://a-samadi.com/tools/ai-duplicate-charges/checks.csv",
       "https://a-samadi.com/tools/ai-duplicate-charges/Samadi-Duplicate-Charges-1.0.zip",
+      "https://a-samadi.com/ar/tools/ai-api-cost-calculator/",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/otel-v1.0.0",
       "https://a-samadi.com/ar/studies/ai-retry-cost/#review"
     ],
@@ -13088,6 +13124,12 @@
         "sha256": "e0bfd6b3af3d89ee9758c1f6a34be31f9494620bfa93717e1fa2bd171345c199",
         "sources": [
           "https://a-samadi.com/tools/ai-duplicate-charges/Samadi-Duplicate-Charges-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "5c30ea9c8e2de3fcc222cb7b06b7dc94a191423adce4f860f56a976c4725f24c",
+        "sources": [
+          "https://a-samadi.com/ar/tools/ai-api-cost-calculator/"
         ]
       },
       {
@@ -13346,11 +13388,12 @@
     ]
   },
   "tools/index.html": {
-    "prose_sha256": "998b09fdfb9b11a4cd850512b99274195ec73ac475412ca4e3dca315189b2edb",
+    "prose_sha256": "68d5d69b809d0c384e2a52ff99f22f8e6ba590c32a34ef6cd3d7caa08175fdb9",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/tools/ai-agent-cost-calculator/",
       "https://a-samadi.com/tools/ai-agent-cost-calculator/",
+      "https://a-samadi.com/tools/ai-api-cost-calculator/",
       "https://a-samadi.com/tools/ai-duplicate-charges/",
       "https://a-samadi.com/tools/ai-review-capacity/",
       "https://a-samadi.com/tools/ai-tool-error-rate/",
@@ -13380,6 +13423,12 @@
         "sha256": "e710c303dd15983eb78acc33571c6b4d0099efe04f37b5ad443666edc8bf0b32",
         "sources": [
           "https://a-samadi.com/tools/ai-agent-cost-calculator/"
+        ]
+      },
+      {
+        "sha256": "2460f40ed128c402f663170cad3235b98f7270faea0351269c0b9d1a207c9f41",
+        "sources": [
+          "https://a-samadi.com/tools/ai-api-cost-calculator/"
         ]
       },
       {
@@ -13451,11 +13500,12 @@
     ]
   },
   "fa/tools/index.html": {
-    "prose_sha256": "5da64da3f35b2d34541ae55eae7232930ea1c7a4a8438a12ccf70a21cc1908c6",
+    "prose_sha256": "207e762dd8e0a3adac713434ce5ee11467f7b076d24316fa9919b8196ac3a506",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/fa/tools/ai-agent-cost-calculator/",
       "https://a-samadi.com/fa/tools/ai-agent-cost-calculator/",
+      "https://a-samadi.com/fa/tools/ai-api-cost-calculator/",
       "https://a-samadi.com/fa/tools/ai-duplicate-charges/",
       "https://a-samadi.com/fa/tools/ai-review-capacity/",
       "https://a-samadi.com/fa/tools/ai-tool-error-rate/",
@@ -13485,6 +13535,12 @@
         "sha256": "eb489b522d03d1a48ec06b673213334e1c9638fc9e388c8f18b1f0413b68babc",
         "sources": [
           "https://a-samadi.com/fa/tools/ai-agent-cost-calculator/"
+        ]
+      },
+      {
+        "sha256": "9c848faff560e5fa00aa90c7f23a9cd788443f1f37162ef87efdfad33f7f0710",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-api-cost-calculator/"
         ]
       },
       {
@@ -13556,11 +13612,12 @@
     ]
   },
   "ar/tools/index.html": {
-    "prose_sha256": "84f5d6dfb801fd374c8f5c51f0c74e0892ab773338d6ad1b6d9eee98f6ec2a75",
+    "prose_sha256": "314e4f562b3953e91493816b28258c83b42698a178542c9f6d27773b986b5922",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/ar/tools/compare-ai-offers/",
       "https://a-samadi.com/ar/tools/compare-ai-offers/",
+      "https://a-samadi.com/ar/tools/ai-api-cost-calculator/",
       "https://a-samadi.com/ar/tools/ai-duplicate-charges/",
       "https://a-samadi.com/ar/tools/ai-review-capacity/",
       "https://a-samadi.com/ar/tools/ai-tool-error-rate/",
@@ -13590,6 +13647,12 @@
         "sha256": "87e06dd2036280b3a27ac79c6a2418b8856945dd3f3ef4774423dcaf1b350411",
         "sources": [
           "https://a-samadi.com/ar/tools/compare-ai-offers/"
+        ]
+      },
+      {
+        "sha256": "a1578a1c49193b746817a280a7ebb16bc2f51acd5247f05a99cfcff01661004c",
+        "sources": [
+          "https://a-samadi.com/ar/tools/ai-api-cost-calculator/"
         ]
       },
       {
@@ -13887,6 +13950,144 @@
         "sources": [
           "https://a-samadi.com/tools/ai-use-by-technology/samadi-ai-use-ar.ris",
           "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en"
+        ]
+      }
+    ]
+  },
+  "tools/ai-api-cost-calculator/index.html": {
+    "prose_sha256": "dc9b3a454be51437d75452ca556248f1c9fa3f026c56ea3010041f2bc8581781",
+    "references": [
+      "#example",
+      "https://a-samadi.com/about.html",
+      "https://a-samadi.com/tools/ai-api-cost-calculator/fee-limits.csv",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/monthly-usage-v1.0.0/examples/monthly-usage/README.md",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/monthly-usage-v1.0.0/Samadi-AI-Monthly-Usage-1.0.zip",
+      "https://a-samadi.com/tools/ai-duplicate-charges/",
+      "https://a-samadi.com/tools/"
+    ],
+    "passages": [
+      {
+        "sha256": "6ed4eb4226d257430bdf43f04a3fa13687e2cdeef94b09d10bb858bbec7e6995",
+        "sources": [
+          "#example"
+        ]
+      },
+      {
+        "sha256": "9b51e8313cb445d9226a5427b69d723f7220ae9abe52f4cf9b8d3814e31102e9",
+        "sources": [
+          "https://a-samadi.com/about.html"
+        ]
+      },
+      {
+        "sha256": "d21279aa3157735925aa950202574b1aa5bbe89a752f7ccae29fb7fa96ea2adb",
+        "sources": [
+          "https://a-samadi.com/tools/ai-api-cost-calculator/fee-limits.csv",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/monthly-usage-v1.0.0/examples/monthly-usage/README.md"
+        ]
+      },
+      {
+        "sha256": "b8e724c495192bac7c8530f68e9f4f7429915464350cc8ec9594235bca721f7b",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/monthly-usage-v1.0.0/Samadi-AI-Monthly-Usage-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "3bc01a6e3622380ba5cec6aea680d9c7e1e6fbb1cf2977b86869bf317f32c99a",
+        "sources": [
+          "https://a-samadi.com/tools/ai-duplicate-charges/",
+          "https://a-samadi.com/tools/"
+        ]
+      }
+    ]
+  },
+  "fa/tools/ai-api-cost-calculator/index.html": {
+    "prose_sha256": "76a02e6dba05c98361aaf8c8c37b5266491a00b4cebd64ecc8511732d9ea1040",
+    "references": [
+      "#example",
+      "https://a-samadi.com/fa/about.html",
+      "https://a-samadi.com/tools/ai-api-cost-calculator/fee-limits.csv",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/monthly-usage-v1.0.0/examples/monthly-usage/README.fa.md",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/monthly-usage-v1.0.0/Samadi-AI-Monthly-Usage-1.0.zip",
+      "https://a-samadi.com/fa/tools/ai-duplicate-charges/",
+      "https://a-samadi.com/fa/tools/"
+    ],
+    "passages": [
+      {
+        "sha256": "5215941689e2a9be6d3f37b66f887c9be298bc0d484cf9e70f34492557d894e3",
+        "sources": [
+          "#example"
+        ]
+      },
+      {
+        "sha256": "176047ad5d329815031fd5cf73b6e11aedcdcdf08e9dfdcb0b68a2f448f95f2a",
+        "sources": [
+          "https://a-samadi.com/fa/about.html"
+        ]
+      },
+      {
+        "sha256": "7e596a0d8431166c98ab32df089c26f176b1cc7ae8872c3ec35f952549e79a30",
+        "sources": [
+          "https://a-samadi.com/tools/ai-api-cost-calculator/fee-limits.csv",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/monthly-usage-v1.0.0/examples/monthly-usage/README.fa.md"
+        ]
+      },
+      {
+        "sha256": "dbae1715a3aa8a7bc6c43bbbcdbcab023cdd41b7d0f8c9f34217dcdf9072fa66",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/monthly-usage-v1.0.0/Samadi-AI-Monthly-Usage-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "f51184e80f13580da38044a597d1585954d503542acf05d93f033bc7a3d14087",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-duplicate-charges/",
+          "https://a-samadi.com/fa/tools/"
+        ]
+      }
+    ]
+  },
+  "ar/tools/ai-api-cost-calculator/index.html": {
+    "prose_sha256": "49ef1eaea1a25f3d658ef61a05af639cbb9dd16295ff7ec5b4bd04df3fb4cb81",
+    "references": [
+      "#example",
+      "https://a-samadi.com/ar/about.html",
+      "https://a-samadi.com/tools/ai-api-cost-calculator/fee-limits.csv",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/monthly-usage-v1.0.0/examples/monthly-usage/README.ar.md",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/monthly-usage-v1.0.0/Samadi-AI-Monthly-Usage-1.0.zip",
+      "https://a-samadi.com/ar/tools/ai-duplicate-charges/",
+      "https://a-samadi.com/ar/tools/"
+    ],
+    "passages": [
+      {
+        "sha256": "161d33a666b1194d421f08d56bed90b25f7899a67ecbf82d0e6744ccba6aca5b",
+        "sources": [
+          "#example"
+        ]
+      },
+      {
+        "sha256": "9b353819d825402688000e6ab9fe9fe36742a3e52c77a9beee31c9626535c307",
+        "sources": [
+          "https://a-samadi.com/ar/about.html"
+        ]
+      },
+      {
+        "sha256": "6b9277730bd84d3b06f0a66b273c3546bb2395f8ab9b6b23be9a72034e245138",
+        "sources": [
+          "https://a-samadi.com/tools/ai-api-cost-calculator/fee-limits.csv",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/monthly-usage-v1.0.0/examples/monthly-usage/README.ar.md"
+        ]
+      },
+      {
+        "sha256": "b08fb8e8f8d8ef31107cc13413d97dd07f28e69fa496cea2093fa89b7daf813a",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/monthly-usage-v1.0.0/Samadi-AI-Monthly-Usage-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "156a7357471da18e7b0a4086fbafe9f6f94752c224f57fafced9aec9d92e0ff2",
+        "sources": [
+          "https://a-samadi.com/ar/tools/ai-duplicate-charges/",
+          "https://a-samadi.com/ar/tools/"
         ]
       }
     ]

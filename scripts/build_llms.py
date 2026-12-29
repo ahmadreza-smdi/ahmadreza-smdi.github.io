@@ -76,6 +76,7 @@ BUSINESS_PATHS = (
     'tools/ai-review-capacity/',
     'tools/',
     'tools/ai-tool-error-rate/',
+    'tools/ai-api-cost-calculator/',
     'tools/ai-duplicate-charges/',
     'tools/rag-hit-rate/',
     'tools/review-ai-answers/',
@@ -90,6 +91,12 @@ BUSINESS_PATHS = (
 # Keep findings, scope and caveats together. Check every sentence against visible
 # source copy. A missing qualification needs review, never silent removal.
 SOURCE_NOTES = {
+    'tools/ai-api-cost-calculator/': (
+        'What monthly fee would you accept for 12,000 AI requests a year? In this fictional quote the limit is $200 with steady demand and $125 with six busy months. The annual volume is the same.',
+        'This fictional subscription costs $150 a month. It includes 1,000 requests each month. Each extra request costs $0.30. Unused units expire. Paying $0.20 per request without a subscription costs $2,400 for 12,000 requests.',
+        'With six months at 500 requests and six at 1,500, the 3,000 excess requests cost $900. Subtract $900 from $2,400 and divide the remaining $1,500 by 12. At $125 a month the bills tie. At $150 the subscription costs $300 more over the year.',
+        'For each month, count only the requests above its allowance. Multiply their annual sum by the overage rate. Subtract that charge from the annual pay-as-you-go bill and divide by twelve. A negative result means no nonnegative fee works.',
+    ),
     'tools/ai-use-by-technology/': (
         'In 2026, 15.2% of EU firms in the Eurostat survey reported using at least three AI technologies. Among firms that used any AI, the share was 46.8%. The same activity appears in both figures. The group being counted changes.',
         'In Ahmadreza Samadi’s comparison of 27 EU countries, the order reversed in 134 of 351 country pairs when the base changed. It stayed the same in 213 pairs. There was a tie on at least one measure in 4 pairs.',
@@ -306,6 +313,7 @@ SOURCE_NOTES = {
     ),
 }
 STUDY_FILES = {
+    'tools/ai-api-cost-calculator/': ('fee-limits.csv',),
     'tools/ai-use-by-technology/': ('Samadi-EU-AI-Technology-2026.zip', 'technology-use.csv', 'country-pairs.csv', 'samadi-ai-use-en.ris'),
     'tools/ai-tool-error-rate/': ('Samadi-Tool-Rates-1.0.zip', 'rates.csv'),
     'tools/ai-review-capacity/': ('Samadi-Review-Capacity-1.0.zip', 'capacity.csv'),

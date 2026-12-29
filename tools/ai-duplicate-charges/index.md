@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/tools/ai-duplicate-charges/"
 language: "en"
 title: "Did you count the same AI cost twice? | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/tools/ai-duplicate-charges/#tool", "dateModified": "2026-12-29T16:57:26+03:30"}]
+dates: [{"entity": "https://a-samadi.com/tools/ai-duplicate-charges/#tool", "dateModified": "2026-12-29T23:32:21+03:30"}]
 ---
 
 # Did you count the same AI cost twice?
@@ -65,5 +65,7 @@ Subtract confirmed duplicates from each total. For a lower bound, subtract every
 Only name a cheaper plan when its highest possible cost per accepted task is below the other plan’s lowest. Use the same task set and acceptance rule. A zero count leaves the unit cost undefined.
 
 The calculation assumes fixed acceptance counts, separate charges and no missing fees. Verify the whole report before payment, even if you can already rank the plans.
+
+[After removing duplicate charges, compare a monthly AI API plan with paying per request.](https://a-samadi.com/tools/ai-api-cost-calculator/)
 
 [Download the two original reports and code](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/otel-v1.0.0) · [Which retry costs belong in the total?](https://a-samadi.com/studies/ai-retry-cost/#review)

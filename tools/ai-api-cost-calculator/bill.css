@@ -1,0 +1,31 @@
+#api [hidden]{display:none!important}
+#api h3{margin-top:1.04rem;font:650 1.02rem/1.5 var(--head)}
+#api .prices{display:grid;grid-template-columns:1fr minmax(7rem,36%);gap:.6rem;align-items:center;margin-top:.7rem}
+#api label{font-weight:600}
+#api .months{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.6rem;margin-top:.65rem}
+#api .months label{font-size:.84rem;text-align:center}
+#api .months input{display:block;margin-top:.16rem;padding:.38rem .15rem;font-size:1rem}
+#api .summary{font-variant-numeric:tabular-nums}
+#api .summary bdi{overflow-wrap:anywhere;min-width:0}
+#captext{font:700 clamp(1.7rem,4vw,2.4rem)/1.3 var(--head);color:#abf8d6}
+#captext span{font-size:1.2rem}
+#api .bill{margin:.6rem 0}
+#api .bill div{display:flex;flex-wrap:wrap;gap:.45rem;justify-content:space-between;font-size:.95rem}
+#api .bill bdi{font-weight:700}
+#api .bill meter{display:block;height:.65rem;margin-top:.22rem}
+#api #metered-bar::-webkit-meter-optimum-value{background:#bfdeff}
+#api #subscription-bar::-webkit-meter-optimum-value{background:#97f2cc}
+#api .choice{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.45rem;padding:.75rem .8rem;background:#d7f6e8;color:#103c3c;border-radius:.68rem;font-weight:650;margin-top:1rem}
+#api .choice bdi{max-width:100%}
+#api dl>div{display:flex;gap:.55rem;flex-wrap:wrap;justify-content:space-between}
+#api dl>div:last-child{padding:0;background:transparent;color:inherit;margin-top:.6rem}
+#problem{color:#ffdea2;font-weight:600}
+#api .jump{display:none}
+table{width:100%;margin:1rem 0;border-spacing:0;font:inherit;font-size:.93rem;line-height:1.55;font-variant-numeric:tabular-nums}
+th,td{border-bottom:1px solid #bfd7d4;text-align:start;padding:.55rem .4rem}
+thead th{color:#134943;background:#d7f0e9}
+tbody th,td:last-child{font-weight:650}
+tbody tr:last-child{background:#e2eef9}
+@media(max-width:800px){#api .jump{display:inline-block;margin-top:.8rem}#api .months{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:550px){table{table-layout:fixed;font-size:.84rem}th,td{padding:.5rem .18rem;overflow-wrap:anywhere}th:first-child{width:19%}tr>:last-child{width:29%}#api .months{gap:.42rem}}
+@media print{#api .choice{border:1px solid}#api .jump{display:none}tr{break-inside:avoid}}

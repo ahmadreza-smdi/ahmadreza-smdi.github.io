@@ -42,7 +42,10 @@ class ToolGuide(unittest.TestCase):
             self.assertEqual(graph['@type'], 'CollectionPage')
             menu = graph['mainEntity']['itemListElement']
             visible = [(a.text(), a.get('href')) for a in page.tags('a') if a.within(lambda p: p.tag == 'strong')]
-            self.assertEqual(len(set(visible)), 12)
+            self.assertEqual(len(set(visible)), 13)
+            self.assertEqual(menu[1]['url'], url + 'ai-api-cost-calculator/')
+            self.assertEqual(graph['mainEntity']['numberOfItems'], 13)
+            self.assertEqual(graph['dateModified'], self.config['modified'])
             self.assertEqual(visible, [(v['name'], v['url']) for v in menu])
             self.assertEqual(menu[0]['url'], url + ('compare-ai-offers/' if lang == 'ar' else 'ai-agent-cost-calculator/'))
             self.assertTrue(all(v['url'].startswith(SITE + prefix) for v in menu))

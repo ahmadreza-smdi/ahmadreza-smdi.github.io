@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/tools/"
 language: "fa"
 title: "ابزارهای ارزیابی هوش مصنوعی در کسب‌وکار | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-29T22:11:46+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-29T23:32:21+03:30"}]
 ---
 
 # ابزارهای ارزیابی هوش مصنوعی در کسب‌وکار
@@ -37,6 +37,8 @@ dates: [{"entity": "https://a-samadi.com/fa/tools/#page", "datePublished": "2026
 ## هزینه و زمان بازبینی
 
 [محاسبهٔ هزینهٔ دستیار هوش مصنوعی](https://a-samadi.com/fa/tools/ai-agent-cost-calculator/) · صورتحساب و فهرست کارهای تأییدشده را دارید. با احتساب تکرارها و زمان بازبینی ببینید هر نتیجهٔ قابل استفاده چقدر هزینه دارد.
+
+[محاسبهٔ اشتراک هوش مصنوعی](https://a-samadi.com/fa/tools/ai-api-cost-calculator/) · از تعداد درخواست‌های هر ماه، سقف هزینهٔ اشتراک را با در نظر گرفتن سهمیهٔ منقضی‌شده حساب کن.
 
 [تشخیص هزینهٔ تکراری](https://a-samadi.com/fa/tools/ai-duplicate-charges/) · هم جمع هزینه‌ها و هم ریز آن‌ها در صورتحساب آمده است. ببینید حذف کدام موارد تکراری می‌تواند انتخاب بین دو پیشنهاد را عوض کند.
 

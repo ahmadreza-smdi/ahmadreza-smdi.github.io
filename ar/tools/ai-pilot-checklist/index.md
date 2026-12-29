@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/tools/ai-pilot-checklist/"
 language: "ar"
 title: "قائمة تحقق لتجربة الذكاء الاصطناعي قبل الشراء | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/tools/ai-pilot-checklist/#tool", "dateModified": "2026-12-29T22:46:32+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/tools/ai-pilot-checklist/#tool", "dateModified": "2026-12-29T23:32:21+03:30"}]
 ---
 
 # قائمة تحقق لتجربة الذكاء الاصطناعي قبل الشراء
@@ -85,6 +85,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/ai-pilot-checklist/#tool", "da
 طبّق طريقة الفوترة الفعلية على عمل كل يوم. اطرح رسوم الذكاء الاصطناعي من المبلغ الذي وفّرته.
 
 وفّر كل فريق من فريقين افتراضيين ٥٢٠ دقيقة في شهر. عند احتساب كل نصف ساعة بدأت يوميا، وبعد رسوم الأداة وقبل تكلفة الإعداد، وفّر فريق ١٥٠ دولارا ودفع الآخر ١٣٥ دولارا إضافية. [أعد حساب الفاتورتين](https://a-samadi.com/ar/studies/ai-time-savings/#results)
+
+[إذا انتهت صلاحية الطلبات غير المستخدمة كل شهر، فما أعلى رسم شهري مناسب لاشتراك واجهة الذكاء الاصطناعي؟](https://a-samadi.com/ar/tools/ai-api-cost-calculator/)
 
 ## هل يتفوّق النموذج ضمن قدرتنا على المراجعة؟
 

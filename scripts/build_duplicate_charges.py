@@ -55,7 +55,7 @@ def render(root, config, results, lang):
     extra = re.sub(r'(<a class="skip" href="#main">)[^<]+', lambda m: m[1]+e('skip'), extra)
     tail = re.sub(r'(<a href="#main">)[^<]+', lambda m: m[1]+e('back'), tail)
     tool.update(name=d['title'], description=d['desc'], dateCreated=config['created'],
-                dateModified=config['created'], citation=[guide, RULE, here + TRIAL + '#review'],
+                dateModified=config['modified'], citation=[guide, RULE, here + TRIAL + '#review'],
                 downloadUrl=SITE + ROUTE + KIT, softwareVersion='1.0')
     graph = json.dumps(meta, indent=2, ensure_ascii=False)
     byline = f'<a href="{here}about.html">{escape(author)}</a> · {e("credit")}'
@@ -90,6 +90,7 @@ def render(root, config, results, lang):
 <p>{e('run')}</p></section>
 <section id="method"><h2>{e('how')}</h2>
 <p>{e('method')}</p><p>{e('limit')}</p><p>{e('note')}</p>
+<p><a href="{here}tools/ai-api-cost-calculator/">{e('usage')}</a></p>
 <p><a href="{RELEASE}">{e('src')}</a> · <a href="{here + TRIAL}#review">{e('transfer')}</a></p></section>
 </div>
 </div>
