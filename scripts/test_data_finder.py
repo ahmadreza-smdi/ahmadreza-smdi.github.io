@@ -90,7 +90,11 @@ class FinderTest(unittest.TestCase):
         with ZipFile(BytesIO(files[finder.ROUTE + finder.KIT])) as z:
             self.assertEqual(len(z.namelist()), 3)
             for lang, prefix in finder.LANG.items():
-                page = Document(files[prefix + finder.ROUTE + 'index.html'].decode())
+                raw = files[prefix + finder.ROUTE + 'index.html'].decode()
+                marker = 'id="eu-ai-share-checks"'
+                self.assertEqual(raw.count(marker), 1)
+                self.assertIn(f'<p><span {marker}></span>', raw)
+                page = Document(raw)
                 desk = Document(z.read('Finder-' + lang + '.html').decode())
                 self.assertEqual([a.get('href') for a in page.tags('a') if 'download' in a.attrs],
                                  [SITE + finder.ROUTE + finder.KIT])

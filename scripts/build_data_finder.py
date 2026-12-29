@@ -249,7 +249,13 @@ def render(root, config, items, results, lang):
             filename = f'<a href="{item["path"]}" aria-label="{name} · {unit}"><bdi dir="ltr">{name}</bdi></a>'
             links = ' · '.join(links)
             counts = num(item['recordCount']) + ' ' + e('rows')
-            directory.append(f'<p id="{item["name"]}">{unit} · {counts} · {filename} · {links}</p>')
+            anchor_id = item['name']
+            start = f'<p id="{anchor_id}">'
+            if anchor_id == 'eu-ai-share-checks':
+                # Text readers may drop the entire paragraph when its ID contains "share".
+                # Keep the existing fragment at the start of the row.
+                start = f'<p><span id="{anchor_id}"></span>'
+            directory.append(f'{start}{unit} · {counts} · {filename} · {links}</p>')
             if item['name'] == 'ai-citation-stability-citations':
                 directory.append(citation_threshold(root, config, lang))
             topics = [src['path'].rstrip('/').split('/')[-1] for src in item['sources']]
