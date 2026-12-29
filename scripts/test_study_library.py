@@ -11,6 +11,7 @@ from study_citations import with_citation, without_citation
 # These page templates include publication metadata. Other pages can be cited
 # through their RIS records, including the original guide and calculators.
 ENRICHED = {
+    'ai-document-accuracy',
     'ai-cost-per-resolution', 'ai-property-id-search', 'ai-retry-cost',
     'ai-construction-eu', 'ai-real-estate-eu', 'ai-transport-storage-eu',
     'ai-time-savings', 'ai-repeat-purchase', 'ai-vendor-scorecard',
@@ -24,7 +25,7 @@ class CitationChecks(unittest.TestCase):
         works = set()
         with ZipFile(ROOT / EXPORT) as z:
             self.assertIsNone(z.testzip())
-            self.assertEqual(len(z.namelist()), 28)
+            self.assertEqual(len(z.namelist()), 37)
             for lang in SIZES:
                 channel = ('' if lang == 'en' else lang + '/') + GUIDE
                 feed = ET.parse(ROOT / channel / 'feed.xml')
@@ -51,7 +52,7 @@ class CitationChecks(unittest.TestCase):
                 for r in sets['complete']:
                     editions.add(r['UR'])
                     works.add(r['UR'].split('/')[-2])
-        self.assertEqual((len(works), len(editions)), (19, 52))
+        self.assertEqual((len(works), len(editions)), (20, 55))
 
     def test_page_citations(self):
         count = 0
@@ -69,7 +70,7 @@ class CitationChecks(unittest.TestCase):
                 self.assertEqual(without_citation(page).split('</head>')[1], page.split('</head>')[1])
                 self.assertEqual(page.count('name="DC.creator"'), 1)
                 self.assertEqual(page.count('rel="describedby"'), 1)
-        self.assertEqual(count, 32)
+        self.assertEqual(count, 35)
 
     def test_wrong_credit_and_date(self):
         path = ROOT / 'studies/ai-retry-cost'

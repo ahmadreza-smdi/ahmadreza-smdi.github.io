@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-property-id-search/"
 language: "en"
 title: "Can AI search miss the same property ID? | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-property-id-search/#page", "dateModified": "2026-12-29T04:00:30+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-property-id-search/#page", "dateModified": "2026-12-29T05:12:12+03:30"}]
 ---
 
 Business AI tests · Property search
@@ -91,6 +91,8 @@ Why check the ID first?
 This register has one verified issuer, no duplicates and three equivalent ways to write a number. Matching that number directly retrieves all 900 by construction. Formatting both sides as 357 and still using text search retrieved just 554 in the Arabic roof test at ten results.
 
 I would match a trusted ID before narrowing the list. With more than one issuer, check whose number it is, preserve significant zeros and send ambiguous records to a person.
+
+If AI reads the ID from a document, check the number separately. A high score across all fields can hide a wrong ID. [How many files passed the accuracy test?](https://a-samadi.com/studies/ai-document-accuracy/)
 
 [Recalculate the ranks offline · HTML](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/property-search-v1.0.0/Samadi-Listing-357.html) Open Samadi-Listing-357.html on your device. Choose Arabic search text and a ten-result limit. In the second comparison, try 105. Download both lists and compare the property numbers.
 

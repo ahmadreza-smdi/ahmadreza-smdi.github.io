@@ -71,7 +71,9 @@
       "next": "Which agreements should you check when two AI suppliers tie?",
       "name": "AI vendor scorecard",
       "bridge": "Compare a model with a rule your team can use today.",
-      "bridge_link": "Does spending history help predict a repeat purchase?"
+      "bridge_link": "Does spending history help predict a repeat purchase?",
+      "question": "Ask how many documents reached your minimum score.",
+      "answer": "Does a 97% average mean 95% of files passed?"
     },
     "fa": {
       "title": "مقایسه دو فروشنده هوش مصنوعی با امتیاز برابر",
@@ -134,7 +136,9 @@
       "next": "وقتی امتیاز دو سامانه برابر است کدام موارد توافق را بررسی کنیم؟",
       "name": "ارزیابی فروشندگان هوش مصنوعی",
       "bridge": "مدل را با روشی مقایسه کنید که تیم شما همین امروز می‌تواند به کار بگیرد.",
-      "bridge_link": "آیا مبلغ خرید به پیش‌بینی خرید مجدد کمک می‌کند؟"
+      "bridge_link": "آیا مبلغ خرید به پیش‌بینی خرید مجدد کمک می‌کند؟",
+      "question": "بپرسید چند سند به حداقل امتیاز مدنظر شما رسیده‌اند.",
+      "answer": "آیا میانگین ۹۷٪ یعنی ۹۵٪ سندها قبول شده‌اند؟"
     },
     "ar": {
       "title": "مقارنة مورّدي الذكاء الاصطناعي عند التعادل",
@@ -197,8 +201,10 @@
       "next": "إذا تعادل مورّدان فأي حالات الاتفاق تراجع؟",
       "name": "تقييم مورّدي الذكاء الاصطناعي",
       "bridge": "قارن النموذج بقاعدة يستطيع فريقك تطبيقها اليوم.",
-      "bridge_link": "هل يساعد مبلغ الإنفاق في توقّع تكرار الشراء؟"
+      "bridge_link": "هل يساعد مبلغ الإنفاق في توقّع تكرار الشراء؟",
+      "question": "اسأل كم مستندًا حقّق أدنى درجة اشترطتها.",
+      "answer": "هل يعني متوسط ٩٧٪ أن ٩٥٪ من المستندات نجحت؟"
     }
   },
-  "modified": "2026-12-29T00:41:23+03:30"
+  "modified": "2026-12-29T05:12:12+03:30"
 }

@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/ai-vendor-scorecard/"
 language: "ar"
 title: "مقارنة مورّدي الذكاء الاصطناعي عند التعادل | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-29T00:41:23+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-29T05:12:12+03:30"}]
 ---
 
 بطاقة تقييم مورّدي الذكاء الاصطناعي · اختبار افتراضي
@@ -107,6 +107,8 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#page", 
 استعنت بالذكاء الاصطناعي في التحليل والبرمجة والكتابة والترجمة. لم يخضع التمرين لمراجعة مستقلة.
 
 ## قرارات ذات صلة
+
+اسأل كم مستندًا حقّق أدنى درجة اشترطتها. [هل يعني متوسط ٩٧٪ أن ٩٥٪ من المستندات نجحت؟](https://a-samadi.com/ar/studies/ai-document-accuracy/)
 
 قارن النموذج بقاعدة يستطيع فريقك تطبيقها اليوم. [هل يساعد مبلغ الإنفاق في توقّع تكرار الشراء؟](https://a-samadi.com/ar/studies/ai-repeat-purchase/)
 

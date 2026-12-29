@@ -126,6 +126,7 @@ def main():
             "studies/ai-time-savings/index.html", "fa/studies/ai-time-savings/index.html", "ar/studies/ai-time-savings/index.html",
             "studies/ai-cost-per-resolution/index.html", "fa/studies/ai-cost-per-resolution/index.html", "ar/studies/ai-cost-per-resolution/index.html",
             "studies/ai-retry-cost/index.html", "fa/studies/ai-retry-cost/index.html", "ar/studies/ai-retry-cost/index.html",
+            "studies/ai-document-accuracy/index.html", "fa/studies/ai-document-accuracy/index.html", "ar/studies/ai-document-accuracy/index.html",
             "studies/ai-property-id-search/index.html", "fa/studies/ai-property-id-search/index.html", "ar/studies/ai-property-id-search/index.html",
             "studies/ai-real-estate-eu/index.html", "fa/studies/ai-real-estate-eu/index.html", "ar/studies/ai-real-estate-eu/index.html",
             "studies/ai-construction-eu/index.html", "fa/studies/ai-construction-eu/index.html", "ar/studies/ai-construction-eu/index.html",

@@ -414,19 +414,19 @@
     "reason": "Compared the reported task rate with a multiplication shortcut and checked rounding and country coverage."
   },
   "ar/studies/ai-property-id-search/index.html": {
-    "dateModified": "2026-12-29T04:00:30+03:30",
-    "sourceCommit": "b1afe1a74443cc041d87b6bd5d64005845ed965f",
-    "reason": "Linked the work a retry avoids to a fictional comparison of photo and floor plan fixes."
+    "dateModified": "2026-12-29T05:12:12+03:30",
+    "sourceCommit": "c6305a372363a4a5dd42aa5e8353a8e8c7aa8c28",
+    "reason": "Linked the ID check to a separate test of document extraction accuracy."
   },
   "fa/studies/ai-property-id-search/index.html": {
-    "dateModified": "2026-12-29T04:00:30+03:30",
-    "sourceCommit": "b1afe1a74443cc041d87b6bd5d64005845ed965f",
-    "reason": "Linked the work a retry avoids to a fictional comparison of photo and floor plan fixes."
+    "dateModified": "2026-12-29T05:12:12+03:30",
+    "sourceCommit": "c6305a372363a4a5dd42aa5e8353a8e8c7aa8c28",
+    "reason": "Linked the ID check to a separate test of document extraction accuracy."
   },
   "studies/ai-property-id-search/index.html": {
-    "dateModified": "2026-12-29T04:00:30+03:30",
-    "sourceCommit": "b1afe1a74443cc041d87b6bd5d64005845ed965f",
-    "reason": "Linked the work a retry avoids to a fictional comparison of photo and floor plan fixes."
+    "dateModified": "2026-12-29T05:12:12+03:30",
+    "sourceCommit": "c6305a372363a4a5dd42aa5e8353a8e8c7aa8c28",
+    "reason": "Linked the ID check to a separate test of document extraction accuracy."
   },
   "studies/ai-adoption-gap/index.html": {
     "dateModified": "2026-12-28T23:00:11+03:30",
@@ -444,9 +444,9 @@
     "reason": "Added matched case counts, an offline comparison and references to the two examples."
   },
   "ar/studies/ai-vendor-scorecard/index.html": {
-    "dateModified": "2026-12-29T00:41:23+03:30",
-    "sourceCommit": "7e71b54fef93bbca1a41a128ff22d3b5b0da8702",
-    "reason": "Linked supplier comparisons to a test of purchase rankings against a simple rule."
+    "dateModified": "2026-12-29T05:12:12+03:30",
+    "sourceCommit": "c6305a372363a4a5dd42aa5e8353a8e8c7aa8c28",
+    "reason": "Linked the supplier comparison to a document pass rate calculation."
   },
   "fa/studies/ai-multilingual-search-evaluation/index.html": {
     "dateModified": "2026-12-28T23:43:37+03:30",
@@ -454,9 +454,9 @@
     "reason": "Added matched case counts, an offline comparison and references to the two examples."
   },
   "fa/studies/ai-vendor-scorecard/index.html": {
-    "dateModified": "2026-12-29T00:41:23+03:30",
-    "sourceCommit": "7e71b54fef93bbca1a41a128ff22d3b5b0da8702",
-    "reason": "Linked supplier comparisons to a test of purchase rankings against a simple rule."
+    "dateModified": "2026-12-29T05:12:12+03:30",
+    "sourceCommit": "c6305a372363a4a5dd42aa5e8353a8e8c7aa8c28",
+    "reason": "Linked the supplier comparison to a document pass rate calculation."
   },
   "studies/ai-multilingual-search-evaluation/index.html": {
     "dateModified": "2026-12-28T23:43:37+03:30",
@@ -464,9 +464,9 @@
     "reason": "Added matched case counts, an offline comparison and references to the two examples."
   },
   "studies/ai-vendor-scorecard/index.html": {
-    "dateModified": "2026-12-29T00:41:23+03:30",
-    "sourceCommit": "7e71b54fef93bbca1a41a128ff22d3b5b0da8702",
-    "reason": "Linked supplier comparisons to a test of purchase rankings against a simple rule."
+    "dateModified": "2026-12-29T05:12:12+03:30",
+    "sourceCommit": "c6305a372363a4a5dd42aa5e8353a8e8c7aa8c28",
+    "reason": "Linked the supplier comparison to a document pass rate calculation."
   },
   "studies/ai-cost-per-resolution/index.html": {
     "dateModified": "2026-12-29T04:00:30+03:30",

@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/ai-property-id-search/"
 language: "fa"
 title: "چرا تغییر ارقام رتبهٔ ملک را عوض می‌کند؟ | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/ai-property-id-search/#page", "dateModified": "2026-12-29T04:00:30+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/ai-property-id-search/#page", "dateModified": "2026-12-29T05:12:12+03:30"}]
 ---
 
 آزمون هوش مصنوعی در کسب‌وکار · جست‌وجوی ملک
@@ -91,6 +91,8 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-property-id-search/#page"
 در این فهرست، شماره‌ها یک مرجع دارند و تکراری نیستند. هر سه شکل شماره معادل‌اند. بنابراین تطبیق مستقیم شمارهٔ تأییدشده هر ۹۰۰ آگهی را پیدا کرد. با ارقام لاتین در هر دو طرف، جست‌وجوی متنی فارسی فقط در ۶۱۲ مورد آگهی درست را در ده نتیجهٔ اول نشان داد.
 
 شمارهٔ معتبر را پیش از کوتاه کردن فهرست تطبیق می‌دهم. اگر چند مرجع شماره صادر می‌کنند، مرجع هر شماره و صفرهای معنادار را بررسی کنید و موارد مبهم را به بازبین بسپارید.
+
+اگر هوش مصنوعی شماره را از روی سند می‌خواند، خود شماره را جدا بررسی کنید. حتی با امتیاز کلی بالا ممکن است شماره اشتباه باشد. [چند سند در آزمون دقت قبول شدند؟](https://a-samadi.com/fa/studies/ai-document-accuracy/)
 
 [محاسبهٔ دوبارهٔ رتبه‌ها به‌صورت آفلاین · HTML](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/property-search-v1.0.0/Samadi-Listing-357.html) فایل Samadi-Listing-357.html را باز کنید. زبان جست‌وجو را فارسی و تعداد نتایج را ده انتخاب کنید. در مقایسهٔ دوم ۱۲۲ نتیجه را امتحان کنید. فایل را بگیرید و شماره‌های ملک‌ها را مقایسه کنید.
 

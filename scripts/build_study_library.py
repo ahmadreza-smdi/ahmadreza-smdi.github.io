@@ -1,4 +1,4 @@
-"""Build a reference library from verified study downloads and the two earlier collections."""
+"""Build a reference library from verified study downloads and the three earlier collections."""
 import argparse
 import io
 import json
@@ -13,8 +13,9 @@ ROOT = Path(__file__).resolve().parents[1]
 GUIDE = 'studies/business-ai/'
 EARLY = GUIDE + 'research.zip'
 LATER = 'assets/resources/Samadi-Score-Changes-1.0.zip'
-EXPORT = GUIDE + 'Samadi-Business-AI-2026-12-29.zip'
-SIZES = {'en': (13, 15, 19), 'fa': (13, 15, 19), 'ar': (8, 10, 14)}
+PREVIOUS = GUIDE + 'Samadi-Business-AI-2026-12-29.zip'
+EXPORT = GUIDE + 'Samadi-Business-AI-55.zip'
+SIZES = {'en': (13, 15, 19, 20), 'fa': (13, 15, 19, 20), 'ar': (8, 10, 14, 15)}
 
 
 def require(ok, what):
@@ -49,6 +50,8 @@ def collection(root, lang):
         require(z.read(name) == raw, 'Original collection changed')
     with ZipFile(root / LATER) as z:
         larger = parse(z.read(f'all-{lang}.ris'), lang)
+    with ZipFile(root / PREVIOUS) as z:
+        prior = parse(z.read(f'complete/samadi-{lang}.ris'), lang)
     early = parse(raw, lang)
     feed = ET.parse(root / prefix / GUIDE / 'feed.xml')
     complete = {}
@@ -67,11 +70,11 @@ def collection(root, lang):
         tool = SITE + prefix + 'tools/ai-agent-cost-calculator/'
         require(tool not in complete, 'Check the calculator in the feed')
         complete[tool] = early[tool]
-    require(tuple(map(len, (early, larger, complete))) == SIZES[lang], 'Review the edition counts')
-    for older in (early, larger):
+    require(tuple(map(len, (early, larger, prior, complete))) == SIZES[lang], 'Review the edition counts')
+    for older in (early, larger, prior):
         require(all(complete.get(url) == row for url, row in older.items()),
                 'Changed citation in a prior collection')
-    require(set(early) < set(larger), 'Earlier collections must be nested')
+    require(set(early) < set(larger) < set(prior) < set(complete), 'Earlier collections must be nested')
     for url, record in complete.items():
         doc = Document((root / url[len(SITE):] / 'index.html').read_text(encoding='utf-8'))
         title, = doc.tags('title')
@@ -79,7 +82,8 @@ def collection(root, lang):
                 and [v.get('lang') for v in doc.tags('html')] == [lang]
                 and title.text().split(' | ')[0] == record['TI'], 'Check title and address of ' + url)
     return {folder: [complete[u] for u in sorted(set(complete)-set(previous))]
-            for folder, previous in [('complete', {}), ('after-34', early), ('after-40', larger)]}
+            for folder, previous in [('complete', {}), ('after-34', early), ('after-40', larger),
+                                     ('after-52', prior)]}
 
 
 def key(row):
@@ -139,4 +143,4 @@ if __name__ == '__main__':
             target.write_bytes(payload)
         else:
             require(target.read_bytes() == payload, 'Rebuild '+name)
-    print('Verified 52 distinct addresses and additions to both previous collections.')
+    print('Verified 55 distinct addresses and additions to three previous collections.')

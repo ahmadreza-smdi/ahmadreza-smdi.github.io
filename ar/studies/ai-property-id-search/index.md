@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/ai-property-id-search/"
 language: "ar"
 title: "هل يختفي الإعلان بتغيير شكل الأرقام؟ | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/ai-property-id-search/#page", "dateModified": "2026-12-29T04:00:30+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/ai-property-id-search/#page", "dateModified": "2026-12-29T05:12:12+03:30"}]
 ---
 
 اختبارات الذكاء الاصطناعي في الأعمال · البحث العقاري
@@ -91,6 +91,8 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-property-id-search/#page"
 في هذا السجل جهة إصدار واحدة وأرقام فريدة وثلاث صيغ متكافئة. لذلك عثرت المطابقة المباشرة للرقم الموثّق على الإعلانات التسعمئة. أما البحث النصي بالعربية بصيغة 357 في الطرفين فأظهر الإعلان الصحيح ضمن العشرة الأوائل في ٥٥٤ حالة فقط.
 
 أطابق الرقم الموثّق قبل تقليص القائمة. عند تعدد الجهات المصدرة أتحقق من الجهة وأحافظ على الأصفار ذات الدلالة وأحيل الحالات الملتبسة إلى المراجع.
+
+إذا قرأ الذكاء الاصطناعي الرقم من مستند، فتحقّق من الرقم على حدة. قد تكون الدرجة الإجمالية مرتفعة رغم خطأ في الرقم. [كم مستندًا اجتاز اختبار الدقة؟](https://a-samadi.com/ar/studies/ai-document-accuracy/)
 
 [أعِد حساب المراتب دون اتصال · HTML](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/property-search-v1.0.0/Samadi-Listing-357.html) افتح ملف Samadi-Listing-357.html على جهازك. اختر البحث بالعربية وحدّد عشر نتائج. في المقارنة الثانية جرّب ١٠٥ نتائج. نزّل القائمتين وقارن أرقام العقارات.
 

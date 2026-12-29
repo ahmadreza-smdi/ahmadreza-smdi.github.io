@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/press.html"
 language: "en"
 title: "Ahmadreza Samadi press kit, biography and founder roles"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-29T04:16:52+03:30"}]
+dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-29T05:12:12+03:30"}]
 ---
 
 Ahmadreza Samadi
@@ -78,11 +78,15 @@ Cite Ahmadreza Samadi, the study title, release or edition, source-data year and
 
 ### Business AI references for writers
 
-Cite the edition you read. The collection covers 19 studies, guides and tools by Ahmadreza Samadi. It includes 19 English, 19 Persian and 14 Arabic records. Translations cover the same work.
+Cite the edition you read. The collection covers 20 studies, guides and tools by Ahmadreza Samadi. It includes 20 English, 20 Persian and 15 Arabic records. Translations cover the same work.
 
-[Download 19 English references (RIS)](https://a-samadi.com/studies/business-ai/references-en.ris) · [All three languages and updates (ZIP)](https://a-samadi.com/studies/business-ai/Samadi-Business-AI-2026-12-29.zip)
+[Download 20 English references (RIS)](https://a-samadi.com/studies/business-ai/references-en.ris) · [All three languages and updates (ZIP)](https://a-samadi.com/studies/business-ai/Samadi-Business-AI-55.zip)
 
-Choose one language and one format. The ZIP includes RIS, BibTeX and CSL JSON. If you already have the 13 English references from the buyer’s guide, import only the six new entries in after-34. If you have the 15 English references from the score comparison, use the four in after-40.
+Choose one language and one format. The ZIP includes RIS, BibTeX and CSL JSON. If you have 13 English references from the buyer’s guide, add seven from after-34. For 15 from the score comparison, add five from after-40. For the previous 19, add one from after-52.
+
+[Previous collection with 19 English references (ZIP)](https://a-samadi.com/studies/business-ai/Samadi-Business-AI-2026-12-29.zip)
+
+[New study on document AI accuracy and pass rates](https://a-samadi.com/studies/ai-document-accuracy/)
 
 ### How to cite a business AI finding
 

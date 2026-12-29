@@ -154,9 +154,13 @@ def brand_identity(data, lang):
             f'<p>{escape(labels["library"]["summary"])}</p>',
             f'<p id="study-downloads"><a href="{BASE}/studies/business-ai/references-en.ris" download>'
             f'{escape(labels["library"]["ris"])}</a> · '
-            f'<a href="{BASE}/studies/business-ai/Samadi-Business-AI-2026-12-29.zip" download>'
+            f'<a href="{BASE}/studies/business-ai/Samadi-Business-AI-55.zip" download>'
             f'{escape(labels["library"]["archive"])}</a></p>',
             f'<p>{escape(labels["library"]["hint"])}</p>',
+            f'<p id="previous-references"><a href="{BASE}/studies/business-ai/Samadi-Business-AI-2026-12-29.zip" download>'
+            f'{escape(labels["library"]["earlier"])}</a></p>',
+            f'<p id="document-result"><a href="{BASE}/studies/ai-document-accuracy/">'
+            f'{escape(labels["library"]["latest"])}</a></p>',
             f'<h3>{escape(labels["research"])}</h3>',
             f'<p>{escape(labels["cite_result"])}</p>',
             f'<p>Ahmadreza Samadi (2026). <a href="/studies/ai-citation-stability/">{escape(labels["cite_paper"])}</a></p>',
