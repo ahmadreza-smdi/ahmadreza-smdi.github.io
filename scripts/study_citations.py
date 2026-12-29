@@ -51,7 +51,13 @@ def with_citation(page, filename, reference):
         issued = datetime.fromisoformat(unique(list(dates), 'publication date')).date().isoformat()
         if issued[:4] != year:
             raise ValueError('Page publication date differs from RIS year')
-    data = (title, author, lang, url, issued)
+    # RIS keeps the family name first. Readers use DC.creator as a display name.
+    creator = unique(re.findall(r'<meta name="author" content="([^"]+)">', head), 'page author')
+    names = {'en': 'Ahmadreza Samadi', 'fa': 'احمدرضا صمدی', 'ar': 'أحمدرضا صمدي'}
+    byline = f'<p class="by"><a href="{SITE}{prefix}about.html">{escape(creator)}</a>'
+    if creator != names[lang] or body.count(byline) != 1:
+        raise ValueError('Study author must match the visible byline in this language')
+    data = (title, creator, lang, url, issued)
     tags = ''.join(f'<meta name="{key}" content="{escape(value)}">\n'
                    for key, value in zip(FIELDS, data))
     tags += f'<link rel="describedby" type="{FORMAT}" href="{url + filename}">\n'

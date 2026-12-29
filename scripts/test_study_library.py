@@ -68,6 +68,17 @@ class CitationChecks(unittest.TestCase):
                 ris = (directory / filename).read_text(encoding='utf-8')
                 self.assertEqual(page, with_citation(page, filename, ris))
                 self.assertEqual(without_citation(page).split('</head>')[1], page.split('</head>')[1])
+                name = {'en': 'Ahmadreza Samadi', 'fa': 'احمدرضا صمدی', 'ar': 'أحمدرضا صمدي'}[lang]
+                self.assertIn(f'<meta name="DC.creator" content="{name}">', page)
+                self.assertIn('AU  - Samadi, Ahmadreza', ris.splitlines())
+                meta = f'<meta name="author" content="{name}">'
+                prefix = '' if lang == 'en' else lang + '/'
+                visible = f'<p class="by"><a href="{SITE}{prefix}about.html">{name}</a>'
+                for wrong in (page.replace(meta, ''), page.replace(meta, meta + meta),
+                              page.replace(meta, meta.replace(name, 'Another Author')),
+                              page.replace(visible, visible.replace(name, 'Another Author'))):
+                    with self.assertRaises(ValueError):
+                        with_citation(wrong, filename, ris)
                 self.assertEqual(page.count('name="DC.creator"'), 1)
                 self.assertEqual(page.count('rel="describedby"'), 1)
         self.assertEqual(count, 35)
