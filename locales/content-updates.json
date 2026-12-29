@@ -582,5 +582,20 @@
     "dateModified": "2026-12-29T11:43:50+03:30",
     "sourceCommit": "593ff549fc5d170062ed7aadd3398f3012180982",
     "reason": "Linked to the comparison of AI use in small, medium and large EU firms."
+  },
+  "tools/ai-use-by-firm-size/index.html": {
+    "dateModified": "2026-12-29T12:28:46+03:30",
+    "sourceCommit": "e06f368f3dde05b65592ffb876eee757c9864071",
+    "reason": "Added the published combined rate for small and medium firms and the headcount comparison."
+  },
+  "fa/tools/ai-use-by-firm-size/index.html": {
+    "dateModified": "2026-12-29T12:28:46+03:30",
+    "sourceCommit": "e06f368f3dde05b65592ffb876eee757c9864071",
+    "reason": "Added the published combined rate for small and medium firms and the headcount comparison."
+  },
+  "ar/tools/ai-use-by-firm-size/index.html": {
+    "dateModified": "2026-12-29T12:28:46+03:30",
+    "sourceCommit": "e06f368f3dde05b65592ffb876eee757c9864071",
+    "reason": "Added the published combined rate for small and medium firms and the headcount comparison."
   }
 }

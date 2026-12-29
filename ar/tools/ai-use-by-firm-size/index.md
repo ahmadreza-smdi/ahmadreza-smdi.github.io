@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/tools/ai-use-by-firm-size/"
 language: "ar"
 title: "استخدام الذكاء الاصطناعي حسب حجم الشركة | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#tool", "dateModified": "2026-12-29T11:43:50+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#tool", "dateModified": "2026-12-29T12:28:46+03:30"}]
 ---
 
 # استخدام الذكاء الاصطناعي حسب حجم الشركة
@@ -14,7 +14,7 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#tool", "d
 
 [أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · ٢٩ ديسمبر ٢٠٢٦ · تحليل استكشافي وكتابة بمساعدة الذكاء الاصطناعي
 
-[قارن استخدام الذكاء الاصطناعي حسب الدولة](https://a-samadi.com/ar/tools/ai-use-by-firm-size/#countries) · [ما الرقم المناسب لشركة في إسبانيا يعمل فيها ٨٠ شخصا؟](https://a-samadi.com/ar/tools/ai-use-by-firm-size/#spain) · [كيف تتحقق من الأرقام؟](https://a-samadi.com/ar/tools/ai-use-by-firm-size/#method)
+[قارن استخدام الذكاء الاصطناعي حسب الدولة](https://a-samadi.com/ar/tools/ai-use-by-firm-size/#countries) · [ما الرقم المناسب لشركة في إسبانيا يعمل فيها ٨٠ شخصا؟](https://a-samadi.com/ar/tools/ai-use-by-firm-size/#spain) · [قارن بشركات مماثلة في الحجم](https://a-samadi.com/ar/tools/ai-use-by-firm-size/#peers) · [كيف تتحقق من الأرقام؟](https://a-samadi.com/ar/tools/ai-use-by-firm-size/#method)
 
 ## أي فئة سجلت أكبر زيادة؟
 
@@ -50,6 +50,16 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#tool", "d
 
 [إسبانيا](https://a-samadi.com/ar/tools/ai-use-by-firm-size/#country-es) · [خطط لاختبار المنتج](https://a-samadi.com/ar/tools/ai-pilot-checklist/)
 
+## هل تستخدم معظم الشركات المماثلة لشركتك في الحجم الذكاء الاصطناعي؟
+
+لمقارنة شركة بلجيكية يعمل فيها ٨٠ شخصًا، اختر فئة الشركات المتوسطة التي يعمل فيها ما بين ٥٠ و٢٤٩ شخصًا. في ٢٠٢٦، أفادت ٦٧٫٢٪ من الشركات المتوسطة باستخدام الذكاء الاصطناعي. وبلغت النسبة ٤٨٫٨٪ عند جمع الشركات الصغيرة والمتوسطة التي يعمل فيها ما بين ١٠ و٢٤٩ شخصًا. يعطي المتوسط البسيط الفئتين وزنًا متساويًا. استخدم النسبة المجمعة التي ينشرها يوروستات.
+
+في ٥ من أصل ٢٦ بلدًا في الاتحاد الأوروبي أمكن مقارنتها، أفادت أكثر من نصف الشركات المتوسطة باستخدام الذكاء الاصطناعي، مقابل أقل من نصف الشركات الصغيرة والمتوسطة مجتمعة. وهذه البلدان هي النمسا وبلجيكا ولوكسمبورغ والسويد وسلوفينيا.
+
+تشمل المقارنة لسنة واحدة هولندا. لا يتوفر تقدير موثوق للشركات المتوسطة في البرتغال. تبلغ النسبة المنشورة في التشيك ٥٠٫٠٪، أي النصف بالضبط. ويُعرض تقدير الاتحاد الأوروبي على حدة. لا تكشف هذه النسب ما إذا كان شراء أداة سيحقق عائدًا.
+
+[طريقة الحساب](https://github.com/ahmadreza-smdi/ai-adoption-gap/blob/firm-size-v1.0.0/size/README.ar.md) · [تنزيل أداة المقارنة حسب عدد العاملين للاستخدام دون اتصال](https://github.com/ahmadreza-smdi/ai-adoption-gap/releases/download/firm-size-v1.0.0/Samadi-AI-Peers.html) · [مقارنة البلدان (CSV)](https://github.com/ahmadreza-smdi/ai-adoption-gap/releases/download/firm-size-v1.0.0/comparisons.csv)
+
 ## قارن استخدام الذكاء الاصطناعي حسب الدولة
 
 اختر دولة لعرض نسب السنوات الثلاث وفروقها بالنقاط المئوية. لمقارنة دولتين جنبا إلى جنب افتح ملف Compare.html من الحزمة بعد فك الضغط.
@@ -76,6 +86,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#tool", "d
 
 - كبيرة (٢٥٠ شخصا فأكثر) ٢٠٢٤ (٤١٫٢٪) · ٢٠٢٥ (٥٥٫٠٪) · ٢٠٢٦ (٧٠٫٨٪)
 
+٢٠٢٦ · الشركات الصغيرة والمتوسطة مجتمعة (من ١٠ إلى ٢٤٩ شخصًا) · ٣١٫٣٪
+
 [الاتحاد الأوروبي · جدول يوروستات (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=EU27_2020) · [اختر دولة أخرى](https://a-samadi.com/ar/tools/ai-use-by-firm-size/#countries)
 
 ## النمسا
@@ -87,6 +99,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#tool", "d
 - متوسطة (٥٠ إلى ٢٤٩ شخصا) ٢٠٢٤ (٢٩٫١٪) · ٢٠٢٥ (٤٤٫٦٪) · ٢٠٢٦ (٦٥٫٤٪)
 
 - كبيرة (٢٥٠ شخصا فأكثر) ٢٠٢٤ (٤٩٫٩٪) · ٢٠٢٥ (٦٨٫٣٪) · ٢٠٢٦ (٨٤٫٦٪)
+
+٢٠٢٦ · الشركات الصغيرة والمتوسطة مجتمعة (من ١٠ إلى ٢٤٩ شخصًا) · ٤٧٫٠٪
 
 [النمسا · جدول يوروستات (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=AT) · [اختر دولة أخرى](https://a-samadi.com/ar/tools/ai-use-by-firm-size/#countries)
 
@@ -100,6 +114,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#tool", "d
 
 - كبيرة (٢٥٠ شخصا فأكثر) ٢٠٢٤ (٦٦٫٣٪) · ٢٠٢٥ (٧٦٫٤٪) · ٢٠٢٦ (٨٩٫٦٪)
 
+٢٠٢٦ · الشركات الصغيرة والمتوسطة مجتمعة (من ١٠ إلى ٢٤٩ شخصًا) · ٤٨٫٨٪
+
 [بلجيكا · جدول يوروستات (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=BE) · [اختر دولة أخرى](https://a-samadi.com/ar/tools/ai-use-by-firm-size/#countries)
 
 ## بلغاريا
@@ -111,6 +127,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#tool", "d
 - متوسطة (٥٠ إلى ٢٤٩ شخصا) ٢٠٢٤ (١٠٫٠٪) · ٢٠٢٥ (١٣٫٣٪) · ٢٠٢٦ (٢٤٫٣٪)
 
 - كبيرة (٢٥٠ شخصا فأكثر) ٢٠٢٤ (٢٠٫٢٪) · ٢٠٢٥ (٢٦٫٢٪) · ٢٠٢٦ (٤٢٫٧٪)
+
+٢٠٢٦ · الشركات الصغيرة والمتوسطة مجتمعة (من ١٠ إلى ٢٤٩ شخصًا) · ١٦٫٦٪
 
 [بلغاريا · جدول يوروستات (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=BG) · [اختر دولة أخرى](https://a-samadi.com/ar/tools/ai-use-by-firm-size/#countries)
 
@@ -124,6 +142,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#tool", "d
 
 - كبيرة (٢٥٠ شخصا فأكثر) ٢٠٢٤ (٣٤٫٩٪) · ٢٠٢٥ (٣٥٫١٪) · ٢٠٢٦ (٤٤٫٩٪)
 
+٢٠٢٦ · الشركات الصغيرة والمتوسطة مجتمعة (من ١٠ إلى ٢٤٩ شخصًا) · ١٩٫٧٪
+
 [قبرص · جدول يوروستات (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=CY) · [اختر دولة أخرى](https://a-samadi.com/ar/tools/ai-use-by-firm-size/#countries)
 
 ## التشيك
@@ -135,6 +155,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#tool", "d
 - متوسطة (٥٠ إلى ٢٤٩ شخصا) ٢٠٢٤ (١٦٫٩٪) · ٢٠٢٥ (٢٨٫٨٪) · ٢٠٢٦ (٥٠٫٠٪)
 
 - كبيرة (٢٥٠ شخصا فأكثر) ٢٠٢٤ (٤٠٫٥٪) · ٢٠٢٥ (٥٤٫١٪) · ٢٠٢٦ (٧٣٫٨٪)
+
+٢٠٢٦ · الشركات الصغيرة والمتوسطة مجتمعة (من ١٠ إلى ٢٤٩ شخصًا) · ٣٣٫٨٪
 
 [التشيك · جدول يوروستات (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=CZ) · [اختر دولة أخرى](https://a-samadi.com/ar/tools/ai-use-by-firm-size/#countries)
 
@@ -148,6 +170,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#tool", "d
 
 - كبيرة (٢٥٠ شخصا فأكثر) ٢٠٢٤ (٤٨٫٢٪) · ٢٠٢٥ (٥٧٫٠٪) · ٢٠٢٦ (٧٢٫٦٪)
 
+٢٠٢٦ · الشركات الصغيرة والمتوسطة مجتمعة (من ١٠ إلى ٢٤٩ شخصًا) · ٣٥٫٨٪
+
 [ألمانيا · جدول يوروستات (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=DE) · [اختر دولة أخرى](https://a-samadi.com/ar/tools/ai-use-by-firm-size/#countries)
 
 ## الدنمارك
@@ -159,6 +183,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#tool", "d
 - متوسطة (٥٠ إلى ٢٤٩ شخصا) ٢٠٢٤ (٤٠٫٩٪) · ٢٠٢٥ (٥٨٫٣٪) · ٢٠٢٦ (٧٢٫٦٪)
 
 - كبيرة (٢٥٠ شخصا فأكثر) ٢٠٢٤ (٦٣٫٤٪) · ٢٠٢٥ (٧٤٫٥٪) · ٢٠٢٦ (٨٧٫٨٪)
+
+٢٠٢٦ · الشركات الصغيرة والمتوسطة مجتمعة (من ١٠ إلى ٢٤٩ شخصًا) · ٥٧٫٨٪
 
 [الدنمارك · جدول يوروستات (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=DK) · [اختر دولة أخرى](https://a-samadi.com/ar/tools/ai-use-by-firm-size/#countries)
 
@@ -172,6 +198,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#tool", "d
 
 - كبيرة (٢٥٠ شخصا فأكثر) ٢٠٢٤ (٣٩٫٠٪) · ٢٠٢٥ (٥٢٫٩٪) · ٢٠٢٦ (٦٥٫٨٪)
 
+٢٠٢٦ · الشركات الصغيرة والمتوسطة مجتمعة (من ١٠ إلى ٢٤٩ شخصًا) · ٣٣٫٣٪
+
 [إستونيا · جدول يوروستات (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=EE) · [اختر دولة أخرى](https://a-samadi.com/ar/tools/ai-use-by-firm-size/#countries)
 
 ## اليونان
@@ -183,6 +211,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#tool", "d
 - متوسطة (٥٠ إلى ٢٤٩ شخصا) ٢٠٢٤ (١٥٫٩٪) · ٢٠٢٥ (١٥٫٢٪) · ٢٠٢٦ (٣٢٫١٪)
 
 - كبيرة (٢٥٠ شخصا فأكثر) ٢٠٢٤ (٢٤٫٣٪) · ٢٠٢٥ (٣٧٫٦٪) · ٢٠٢٦ (٥٣٫٦٪)
+
+٢٠٢٦ · الشركات الصغيرة والمتوسطة مجتمعة (من ١٠ إلى ٢٤٩ شخصًا) · ١٧٫٩٪
 
 [اليونان · جدول يوروستات (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=EL) · [اختر دولة أخرى](https://a-samadi.com/ar/tools/ai-use-by-firm-size/#countries)
 
@@ -196,6 +226,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#tool", "d
 
 - كبيرة (٢٥٠ شخصا فأكثر) ٢٠٢٤ (٤٤٫٠٪) · ٢٠٢٥ (٥٧٫٥٪) · ٢٠٢٦ (٧٤٫٤٪)
 
+٢٠٢٦ · الشركات الصغيرة والمتوسطة مجتمعة (من ١٠ إلى ٢٤٩ شخصًا) · ٣١٫٦٪
+
 [إسبانيا · جدول يوروستات (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=ES) · [اختر دولة أخرى](https://a-samadi.com/ar/tools/ai-use-by-firm-size/#countries)
 
 ## فنلندا
@@ -207,6 +239,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#tool", "d
 - متوسطة (٥٠ إلى ٢٤٩ شخصا) ٢٠٢٤ (٣٧٫٧٪) · ٢٠٢٥ (٥١٫٤٪) · ٢٠٢٦ (٧٣٫٥٪)
 
 - كبيرة (٢٥٠ شخصا فأكثر) ٢٠٢٤ (٧٠٫٤٪) · ٢٠٢٥ (٧٩٫٤٪) · ٢٠٢٦ (٩٢٫٥٪)
+
+٢٠٢٦ · الشركات الصغيرة والمتوسطة مجتمعة (من ١٠ إلى ٢٤٩ شخصًا) · ٥٣٫٨٪
 
 [فنلندا · جدول يوروستات (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=FI) · [اختر دولة أخرى](https://a-samadi.com/ar/tools/ai-use-by-firm-size/#countries)
 
@@ -220,6 +254,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#tool", "d
 
 - كبيرة (٢٥٠ شخصا فأكثر) ٢٠٢٤ (٣٢٫٧٪) · ٢٠٢٥ (٥٨٫٠٪) · ٢٠٢٦ (٧٣٫٠٪)
 
+٢٠٢٦ · الشركات الصغيرة والمتوسطة مجتمعة (من ١٠ إلى ٢٤٩ شخصًا) · ٣٠٫٠٪
+
 [فرنسا · جدول يوروستات (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=FR) · [اختر دولة أخرى](https://a-samadi.com/ar/tools/ai-use-by-firm-size/#countries)
 
 ## كرواتيا
@@ -231,6 +267,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#tool", "d
 - متوسطة (٥٠ إلى ٢٤٩ شخصا) ٢٠٢٤ (١٦٫٥٪) · ٢٠٢٥ (٢٥٫٥٪) · ٢٠٢٦ (٣٥٫٦٪)
 
 - كبيرة (٢٥٠ شخصا فأكثر) ٢٠٢٤ (٢٨٫٤٪) · ٢٠٢٥ (٣٩٫٦٪) · ٢٠٢٦ (٥٥٫٥٪)
+
+٢٠٢٦ · الشركات الصغيرة والمتوسطة مجتمعة (من ١٠ إلى ٢٤٩ شخصًا) · ٢٣٫٠٪
 
 [كرواتيا · جدول يوروستات (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=HR) · [اختر دولة أخرى](https://a-samadi.com/ar/tools/ai-use-by-firm-size/#countries)
 
@@ -244,6 +282,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#tool", "d
 
 - كبيرة (٢٥٠ شخصا فأكثر) ٢٠٢٤ (٢٣٫٥٪) · ٢٠٢٥ (٤٠٫٠٪) · ٢٠٢٦ (٥٦٫٨٪)
 
+٢٠٢٦ · الشركات الصغيرة والمتوسطة مجتمعة (من ١٠ إلى ٢٤٩ شخصًا) · ١٦٫٤٪
+
 [المجر · جدول يوروستات (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=HU) · [اختر دولة أخرى](https://a-samadi.com/ar/tools/ai-use-by-firm-size/#countries)
 
 ## أيرلندا
@@ -255,6 +295,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#tool", "d
 - متوسطة (٥٠ إلى ٢٤٩ شخصا) ٢٠٢٤ (٢٤٫٨٪) · ٢٠٢٥ (٢٨٫٠٪) · ٢٠٢٦ (٤٣٫٢٪)
 
 - كبيرة (٢٥٠ شخصا فأكثر) ٢٠٢٤ (٥٠٫٨٪) · ٢٠٢٥ (٥٧٫٣٪) · ٢٠٢٦ (٧١٫٠٪)
+
+٢٠٢٦ · الشركات الصغيرة والمتوسطة مجتمعة (من ١٠ إلى ٢٤٩ شخصًا) · ٢٧٫٩٪
 
 [أيرلندا · جدول يوروستات (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=IE) · [اختر دولة أخرى](https://a-samadi.com/ar/tools/ai-use-by-firm-size/#countries)
 
@@ -268,6 +310,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#tool", "d
 
 - كبيرة (٢٥٠ شخصا فأكثر) ٢٠٢٤ (٣٢٫٥٪) · ٢٠٢٥ (٥٣٫١٪) · ٢٠٢٦ (٦٨٫٠٪)
 
+٢٠٢٦ · الشركات الصغيرة والمتوسطة مجتمعة (من ١٠ إلى ٢٤٩ شخصًا) · ٢٨٫٧٪
+
 [إيطاليا · جدول يوروستات (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=IT) · [اختر دولة أخرى](https://a-samadi.com/ar/tools/ai-use-by-firm-size/#countries)
 
 ## ليتوانيا
@@ -279,6 +323,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#tool", "d
 - متوسطة (٥٠ إلى ٢٤٩ شخصا) ٢٠٢٤ (١٥٫١٪) · ٢٠٢٥ (٣٠٫٤٪) · ٢٠٢٦ (٤٦٫٧٪)
 
 - كبيرة (٢٥٠ شخصا فأكثر) ٢٠٢٤ (٣١٫٢٪) · ٢٠٢٥ (٥١٫٨٪) · ٢٠٢٦ (٧١٫٦٪)
+
+٢٠٢٦ · الشركات الصغيرة والمتوسطة مجتمعة (من ١٠ إلى ٢٤٩ شخصًا) · ٣٣٫٥٪
 
 [ليتوانيا · جدول يوروستات (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=LT) · [اختر دولة أخرى](https://a-samadi.com/ar/tools/ai-use-by-firm-size/#countries)
 
@@ -292,6 +338,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#tool", "d
 
 - كبيرة (٢٥٠ شخصا فأكثر) ٢٠٢٤ (٤٥٫٦٪) · ٢٠٢٥ (٥٨٫٠٪) · ٢٠٢٦ (٧٤٫١٪)
 
+٢٠٢٦ · الشركات الصغيرة والمتوسطة مجتمعة (من ١٠ إلى ٢٤٩ شخصًا) · ٤٨٫٩٪
+
 [لوكسمبورغ · جدول يوروستات (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=LU) · [اختر دولة أخرى](https://a-samadi.com/ar/tools/ai-use-by-firm-size/#countries)
 
 ## لاتفيا
@@ -303,6 +351,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#tool", "d
 - متوسطة (٥٠ إلى ٢٤٩ شخصا) ٢٠٢٤ (١٣٫٦٪) · ٢٠٢٥ (١٩٫٨٪) · ٢٠٢٦ (٢٨٫٨٪)
 
 - كبيرة (٢٥٠ شخصا فأكثر) ٢٠٢٤ (٣٣٫٣٪) · ٢٠٢٥ (٤٧٫١٪) · ٢٠٢٦ (٦٢٫٩٪)
+
+٢٠٢٦ · الشركات الصغيرة والمتوسطة مجتمعة (من ١٠ إلى ٢٤٩ شخصًا) · ١٧٫٣٪
 
 [لاتفيا · جدول يوروستات (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=LV) · [اختر دولة أخرى](https://a-samadi.com/ar/tools/ai-use-by-firm-size/#countries)
 
@@ -316,6 +366,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#tool", "d
 
 - كبيرة (٢٥٠ شخصا فأكثر) ٢٠٢٤ (٤٦٫٧٪) · ٢٠٢٥ (٥١٫٧٪) · ٢٠٢٦ (٦٦٫٢٪)
 
+٢٠٢٦ · الشركات الصغيرة والمتوسطة مجتمعة (من ١٠ إلى ٢٤٩ شخصًا) · ٣٠٫٦٪
+
 [مالطا · جدول يوروستات (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=MT) · [اختر دولة أخرى](https://a-samadi.com/ar/tools/ai-use-by-firm-size/#countries)
 
 ## هولندا
@@ -327,6 +379,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#tool", "d
 - متوسطة (٥٠ إلى ٢٤٩ شخصا) ٢٠٢٤ (٣١٫٢٪) · ٢٠٢٥ (٤٦٫٦٪) · ٢٠٢٦ (٧٤٫٥٪)
 
 - كبيرة (٢٥٠ شخصا فأكثر) ٢٠٢٤ (٥٤٫١٪) · ٢٠٢٥ (٦٧٫٦٪) · ٢٠٢٦ (٨٧٫٦٪)
+
+٢٠٢٦ · الشركات الصغيرة والمتوسطة مجتمعة (من ١٠ إلى ٢٤٩ شخصًا) · ٥٧٫٦٪
 
 [هولندا · جدول يوروستات (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=NL) · [اختر دولة أخرى](https://a-samadi.com/ar/tools/ai-use-by-firm-size/#countries)
 
@@ -340,6 +394,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#tool", "d
 
 - كبيرة (٢٥٠ شخصا فأكثر) ٢٠٢٤ (٣٣٫٠٪) · ٢٠٢٥ (٤٥٫٨٪) · ٢٠٢٦ (٦٢٫٦٪)
 
+٢٠٢٦ · الشركات الصغيرة والمتوسطة مجتمعة (من ١٠ إلى ٢٤٩ شخصًا) · ١٥٫٩٪
+
 [بولندا · جدول يوروستات (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=PL) · [اختر دولة أخرى](https://a-samadi.com/ar/tools/ai-use-by-firm-size/#countries)
 
 ## البرتغال
@@ -351,6 +407,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#tool", "d
 - متوسطة (٥٠ إلى ٢٤٩ شخصا) ٢٠٢٤ (١٥٫٤٪) · ٢٠٢٥ (١٨٫٢٪) · ٢٠٢٦ (غير متاح)
 
 - كبيرة (٢٥٠ شخصا فأكثر) ٢٠٢٤ (٤١٫٩٪) · ٢٠٢٥ (٤٩٫١٪) · ٢٠٢٦ (٦٥٫٥٪)
+
+٢٠٢٦ · الشركات الصغيرة والمتوسطة مجتمعة (من ١٠ إلى ٢٤٩ شخصًا) · ١٨٫٥٪
 
 [البرتغال · جدول يوروستات (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=PT) · [اختر دولة أخرى](https://a-samadi.com/ar/tools/ai-use-by-firm-size/#countries)
 
@@ -364,6 +422,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#tool", "d
 
 - كبيرة (٢٥٠ شخصا فأكثر) ٢٠٢٤ (١١٫٣٪) · ٢٠٢٥ (٢٠٫٨٪) · ٢٠٢٦ (٣٤٫٣٪)
 
+٢٠٢٦ · الشركات الصغيرة والمتوسطة مجتمعة (من ١٠ إلى ٢٤٩ شخصًا) · ١١٫٢٪
+
 [رومانيا · جدول يوروستات (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=RO) · [اختر دولة أخرى](https://a-samadi.com/ar/tools/ai-use-by-firm-size/#countries)
 
 ## السويد
@@ -375,6 +435,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#tool", "d
 - متوسطة (٥٠ إلى ٢٤٩ شخصا) ٢٠٢٤ (٣٤٫٥٪) · ٢٠٢٥ (٤٩٫٦٪) · ٢٠٢٦ (٦٤٫٥٪)
 
 - كبيرة (٢٥٠ شخصا فأكثر) ٢٠٢٤ (٥٦٫٣٪) · ٢٠٢٥ (٧١٫٩٪) · ٢٠٢٦ (٨٤٫١٪)
+
+٢٠٢٦ · الشركات الصغيرة والمتوسطة مجتمعة (من ١٠ إلى ٢٤٩ شخصًا) · ٤٧٫٥٪
 
 [السويد · جدول يوروستات (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=SE) · [اختر دولة أخرى](https://a-samadi.com/ar/tools/ai-use-by-firm-size/#countries)
 
@@ -388,6 +450,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#tool", "d
 
 - كبيرة (٢٥٠ شخصا فأكثر) ٢٠٢٤ (٥٩٫٧٪) · ٢٠٢٥ (٧١٫٧٪) · ٢٠٢٦ (٨٢٫٦٪)
 
+٢٠٢٦ · الشركات الصغيرة والمتوسطة مجتمعة (من ١٠ إلى ٢٤٩ شخصًا) · ٣٦٫٥٪
+
 [سلوفينيا · جدول يوروستات (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=SI) · [اختر دولة أخرى](https://a-samadi.com/ar/tools/ai-use-by-firm-size/#countries)
 
 ## سلوفاكيا
@@ -399,6 +463,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/ai-use-by-firm-size/#tool", "d
 - متوسطة (٥٠ إلى ٢٤٩ شخصا) ٢٠٢٤ (١٥٫٧٪) · ٢٠٢٥ (٢٣٫١٪) · ٢٠٢٦ (٤٠٫٣٪)
 
 - كبيرة (٢٥٠ شخصا فأكثر) ٢٠٢٤ (٢٩٫١٪) · ٢٠٢٥ (٤٣٫٧٪) · ٢٠٢٦ (٥٩٫٦٪)
+
+٢٠٢٦ · الشركات الصغيرة والمتوسطة مجتمعة (من ١٠ إلى ٢٤٩ شخصًا) · ٢٦٫٧٪
 
 [سلوفاكيا · جدول يوروستات (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=SK) · [اختر دولة أخرى](https://a-samadi.com/ar/tools/ai-use-by-firm-size/#countries)
 

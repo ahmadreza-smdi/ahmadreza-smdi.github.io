@@ -267,5 +267,41 @@
         "SK": "سلوفاكيا"
       }
     }
+  },
+  "modified": "2026-12-29T12:28:46+03:30",
+  "peers": {
+    "en": {
+      "title": "Do most firms your size use AI?",
+      "jump": "Compare firms your size",
+      "example": "For a Belgian firm with 80 people, use the medium group (50–249). In 2026, {medium} of medium firms reported AI use. Across small and medium firms together (10–249), the rate was {combined}. Averaging the small and medium rates gives each group equal weight. Use Eurostat’s published figure for the combined group.",
+      "result": "In {count} of {total} comparable EU countries, more than half of medium firms reported AI use while fewer than half of the combined group did. The countries were {places}.",
+      "limit": "This single-year comparison includes the Netherlands. Portugal lacks a reliable medium rate. Czechia’s published 50.0% counts as half. The EU figure is separate. A survey rate cannot tell you whether buying a tool will pay off.",
+      "row": "2026 · Small and medium firms together (10–249 people) · {share}",
+      "guide": "See the calculation",
+      "reader": "Download the offline headcount comparison",
+      "csv": "Country comparisons (CSV)"
+    },
+    "fa": {
+      "title": "آیا بیشتر شرکت‌های هم‌اندازهٔ شما از هوش مصنوعی استفاده می‌کنند؟",
+      "jump": "شرکت‌های هم‌اندازهٔ شما",
+      "example": "برای مقایسه با یک شرکت بلژیکی ۸۰ نفره، گروه متوسط را در نظر بگیرید که ۵۰ تا ۲۴۹ نفر دارند. در سال ۲۰۲۶، {medium} از شرکت‌های این گروه گفته‌اند که از هوش مصنوعی استفاده می‌کنند. این سهم برای مجموع شرکت‌های کوچک و متوسط با ۱۰ تا ۲۴۹ نفر، {combined} بود. میانگین ساده به دو گروه وزن یکسان می‌دهد. برای مجموع دو گروه، رقم منتشرشدهٔ یورواستات را به کار ببرید.",
+      "result": "در {count} کشور از {total} کشور قابل مقایسهٔ اتحادیهٔ اروپا، بیش از نیمی از شرکت‌های متوسط و کمتر از نیمی از مجموع شرکت‌های کوچک و متوسط از هوش مصنوعی استفاده می‌کردند. این کشورها عبارت بودند از {places}.",
+      "limit": "هلند در این مقایسهٔ یک‌ساله حضور دارد. برای شرکت‌های متوسط پرتغال رقم قابل اتکایی در دست نیست. رقم منتشرشده برای چک، ۵۰٫۰٪، دقیقاً نصف است. رقم کل اتحادیه جداست. از این درصدها نمی‌توان سود خرید یک ابزار را نتیجه گرفت.",
+      "row": "۲۰۲۶ · مجموع شرکت‌های کوچک و متوسط با ۱۰ تا ۲۴۹ نفر · {share}",
+      "guide": "روش محاسبه",
+      "reader": "دریافت ابزار آفلاین مقایسه بر اساس تعداد افراد",
+      "csv": "مقایسهٔ کشورها (CSV)"
+    },
+    "ar": {
+      "title": "هل تستخدم معظم الشركات المماثلة لشركتك في الحجم الذكاء الاصطناعي؟",
+      "jump": "قارن بشركات مماثلة في الحجم",
+      "example": "لمقارنة شركة بلجيكية يعمل فيها ٨٠ شخصًا، اختر فئة الشركات المتوسطة التي يعمل فيها ما بين ٥٠ و٢٤٩ شخصًا. في ٢٠٢٦، أفادت {medium} من الشركات المتوسطة باستخدام الذكاء الاصطناعي. وبلغت النسبة {combined} عند جمع الشركات الصغيرة والمتوسطة التي يعمل فيها ما بين ١٠ و٢٤٩ شخصًا. يعطي المتوسط البسيط الفئتين وزنًا متساويًا. استخدم النسبة المجمعة التي ينشرها يوروستات.",
+      "result": "في {count} من أصل {total} بلدًا في الاتحاد الأوروبي أمكن مقارنتها، أفادت أكثر من نصف الشركات المتوسطة باستخدام الذكاء الاصطناعي، مقابل أقل من نصف الشركات الصغيرة والمتوسطة مجتمعة. وهذه البلدان هي {places}.",
+      "limit": "تشمل المقارنة لسنة واحدة هولندا. لا يتوفر تقدير موثوق للشركات المتوسطة في البرتغال. تبلغ النسبة المنشورة في التشيك ٥٠٫٠٪، أي النصف بالضبط. ويُعرض تقدير الاتحاد الأوروبي على حدة. لا تكشف هذه النسب ما إذا كان شراء أداة سيحقق عائدًا.",
+      "row": "٢٠٢٦ · الشركات الصغيرة والمتوسطة مجتمعة (من ١٠ إلى ٢٤٩ شخصًا) · {share}",
+      "guide": "طريقة الحساب",
+      "reader": "تنزيل أداة المقارنة حسب عدد العاملين للاستخدام دون اتصال",
+      "csv": "مقارنة البلدان (CSV)"
+    }
   }
 }

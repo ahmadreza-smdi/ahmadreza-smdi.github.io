@@ -23,7 +23,37 @@ PRIOR = 'studies/ai-adoption-gap/'
 BY_COUNTRY = '&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo='
 
 
-def render(root, config, results, lang):
+def combined_rates(raw, results):
+    """Read the published 10–249 estimate. Never average small and medium rates."""
+    from decimal import Decimal
+    from firm_size import DIGEST
+
+    require(sha256(raw).hexdigest() == DIGEST, 'Check the source used for the peer comparison')
+    data = json.loads(raw, parse_float=Decimal)
+    keys = ['freq', 'sizeclas', 'nace_r2_1', 'ai_tech', 'unit', 'geo', 'time']
+    require(data['id'] == keys, 'Review peer dimensions')
+    rates = {}
+    for row in results:
+        geo = row['geo']
+        index = 0
+        coord = ['A', '10-249', 'C10-T951_X_L', 'ANY', 'PC_ENT', geo, '2026']
+        for dim, width, value in zip(keys, data['size'], coord, strict=True):
+            index = index * width + data['dimension'][dim]['category']['index'][value]
+        n = data['value'].get(str(index))
+        require(n is not None and not data['status'].get(str(index)), 'Check combined survey rate')
+        require(0 <= n <= 100 and n * 10 == int(n * 10), 'Check combined percentage')
+        rates[geo] = int(n * 10)
+
+    peers = {r['geo']: r['medium_2026_pct'] for r in results if r['geo'] != EU
+             and r['medium_2026_pct'] is not None and not r['medium_2026_flag']}
+    require(len(rates) == 28 and len(peers) == 26 and 'NL' in peers and 'PT' not in peers,
+            'Check the single-year sample separately from the change panel')
+    crossed = [g for g, v in peers.items() if rates[g] < 500 < v]
+    require(set(crossed) == {'AT', 'BE', 'LU', 'SE', 'SI'}, 'Check majority changes')
+    return rates, peers, crossed
+
+
+def render(root, config, results, lang, peer_data):
     d = config['languages'][lang]
     prefix = LANG[lang]
     here = SITE + prefix
@@ -51,7 +81,7 @@ def render(root, config, results, lang):
     tail = re.sub(r'(<a href="#main">)[^<]+', lambda m: m[1]+e('back'), tail)
     base = SITE + ('' if lang == 'ar' else prefix)
     tool.update(name=d['title'], description=d['desc'], dateCreated=config['created'],
-                dateModified=config['created'], citation=[SOURCE, base + PRIOR],
+                dateModified=config['modified'], citation=[SOURCE, base + PRIOR],
                 downloadUrl=SITE + ROUTE + KIT, softwareVersion='1.0')
     graph = json.dumps(meta, indent=2, ensure_ascii=False)
     byline = f'<a href="{here}about.html">{escape(author)}</a> · {e("credit")}'
@@ -61,6 +91,18 @@ def render(root, config, results, lang):
 
     def fraction(v):
         return e('missing') if v is None else point(v) + ('%' if lang == 'en' else '٪')
+
+    rates, peers, crossed = peer_data
+    peer = lambda key: escape(config['peers'][lang][key], quote=False)
+    sample = peer('example').format(medium=fraction(peers['BE']), combined=fraction(rates['BE']))
+    places = [escape(d['places'][code]) for code in crossed]
+    sep, last = {'en': (', ', ' and '), 'fa': ('، ', ' و '), 'ar': (' و', ' و')}[lang]
+    change = peer('result').format(count=num(len(crossed)), total=num(len(peers)),
+                                    places=sep.join(places[:-1]) + last + places[-1])
+    project = 'https://github.com/ahmadreza-smdi/ai-adoption-gap/'
+    version = 'firm-size-v1.0.0'
+    downloads = project + 'releases/download/' + version + '/'
+    guide = project + 'blob/' + version + '/size/README' + ('' if lang == 'en' else '.' + lang) + '.md'
 
     def tally(year, style):
         items = []
@@ -86,6 +128,7 @@ def render(root, config, results, lang):
         return f"""<section id="{anchor(r)}"><h2>{name}</h2>
 <p>{line}</p>
 <ul>{''.join(body)}</ul>
+<p>{peer('row').format(share=fraction(rates[r['geo']]))}</p>
 <p class="note"><a href="{escape(SOURCE + BY_COUNTRY + r['geo'])}">{name} · {e('source')}</a> · <a href="#countries">{e('countriesLink')}</a></p></section>"""
 
     def anchor(r):
@@ -104,7 +147,7 @@ def render(root, config, results, lang):
 <h1>{e('title')}</h1>
 <p>{e('answer')}</p><p>{e('scope')}</p>
 <p class="note">{byline}</p>
-<p><a href="#countries">{e('countries')}</a> · <a href="#spain">{e('why')}</a> · <a href="#method">{e('method')}</a></p>
+<p><a href="#countries">{e('countries')}</a> · <a href="#spain">{e('why')}</a> · <a href="#peers">{peer('jump')}</a> · <a href="#method">{e('method')}</a></p>
 </div>
 <h2>{e('tally')}</h2><p>{e('unit')}</p>
 <div class="pair">
@@ -117,6 +160,9 @@ def render(root, config, results, lang):
 <section id="spain"><h2>{e('why')}</h2>
 <p>{e('spain')}</p><p>{e('action')}</p>
 <p><a href="#country-es">{escape(d["places"]["ES"])}</a> · <a href="{here}tools/ai-pilot-checklist/">{e('pilot')}</a></p></section>
+<section id="peers"><h2>{peer('title')}</h2>
+<p>{sample}</p><p>{change}</p><p>{peer('limit')}</p>
+<p><a href="{guide}">{peer('guide')}</a> · <a href="{downloads}Samadi-AI-Peers.html">{peer('reader')}</a> · <a href="{downloads}comparisons.csv">{peer('csv')}</a></p></section>
 <section id="countries"><h2>{e('countries')}</h2>
 <p>{e('navigation')}</p>
 <p><a href="{SITE + ROUTE + KIT}" download>{e('download')}</a> · <a href="{SITE + ROUTE + TABLE}">{e('table')}</a></p>
@@ -179,9 +225,10 @@ def outputs(root):
     raw = sources(root)
     results = compare(extract(raw))
     table = csv_bytes(results)
+    peer_data = combined_rates(raw, results)
     out = {ROUTE + TABLE: table}
     for lang, prefix in LANG.items():
-        out[prefix + ROUTE + 'index.html'] = render(root, config, results, lang).encode()
+        out[prefix + ROUTE + 'index.html'] = render(root, config, results, lang, peer_data).encode()
     package = {'Compare.html': reader(root, results, config).encode(), TABLE: table,
                'compare.py': (root / 'scripts/firm_size.py').read_bytes(),
                'isoc_e_aits.json': raw, 'README.md': (root / 'scripts/firm-size/guide.md').read_bytes()}

@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/tools/ai-use-by-firm-size/"
 language: "en"
 title: "AI use by firm size in 27 EU countries | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/tools/ai-use-by-firm-size/#tool", "dateModified": "2026-12-29T11:43:50+03:30"}]
+dates: [{"entity": "https://a-samadi.com/tools/ai-use-by-firm-size/#tool", "dateModified": "2026-12-29T12:28:46+03:30"}]
 ---
 
 # AI use by firm size in 27 EU countries
@@ -14,7 +14,7 @@ Eurostat counts firms in selected industries that report using at least one list
 
 [Ahmadreza Samadi](https://a-samadi.com/about.html) · 29 December 2026 · Exploratory analysis and writing with AI assistance
 
-[Compare AI use by country](https://a-samadi.com/tools/ai-use-by-firm-size/#countries) · [What would you tell a team of 80 in Spain?](https://a-samadi.com/tools/ai-use-by-firm-size/#spain) · [How to check the figures](https://a-samadi.com/tools/ai-use-by-firm-size/#method)
+[Compare AI use by country](https://a-samadi.com/tools/ai-use-by-firm-size/#countries) · [What would you tell a team of 80 in Spain?](https://a-samadi.com/tools/ai-use-by-firm-size/#spain) · [Compare firms your size](https://a-samadi.com/tools/ai-use-by-firm-size/#peers) · [How to check the figures](https://a-samadi.com/tools/ai-use-by-firm-size/#method)
 
 ## Which firms saw the biggest increase?
 
@@ -50,6 +50,16 @@ Ask which firms the vendor counted and what they used AI for. A survey covering 
 
 [Spain](https://a-samadi.com/tools/ai-use-by-firm-size/#country-es) · [Plan a supplier test](https://a-samadi.com/tools/ai-pilot-checklist/)
 
+## Do most firms your size use AI?
+
+For a Belgian firm with 80 people, use the medium group (50–249). In 2026, 67.2% of medium firms reported AI use. Across small and medium firms together (10–249), the rate was 48.8%. Averaging the small and medium rates gives each group equal weight. Use Eurostat’s published figure for the combined group.
+
+In 5 of 26 comparable EU countries, more than half of medium firms reported AI use while fewer than half of the combined group did. The countries were Austria, Belgium, Luxembourg, Sweden and Slovenia.
+
+This single-year comparison includes the Netherlands. Portugal lacks a reliable medium rate. Czechia’s published 50.0% counts as half. The EU figure is separate. A survey rate cannot tell you whether buying a tool will pay off.
+
+[See the calculation](https://github.com/ahmadreza-smdi/ai-adoption-gap/blob/firm-size-v1.0.0/size/README.md) · [Download the offline headcount comparison](https://github.com/ahmadreza-smdi/ai-adoption-gap/releases/download/firm-size-v1.0.0/Samadi-AI-Peers.html) · [Country comparisons (CSV)](https://github.com/ahmadreza-smdi/ai-adoption-gap/releases/download/firm-size-v1.0.0/comparisons.csv)
+
 ## Compare AI use by country
 
 Choose a country for three annual shares and the changes in percentage points. For a side-by-side comparison, open Compare.html in the download.
@@ -76,6 +86,8 @@ Eurostat’s EU figure weights firms. In 2025–26 the medium rate gained 16.0 p
 
 - Large (250 or more) 2024 (41.2%) · 2025 (55.0%) · 2026 (70.8%)
 
+2026 · Small and medium firms together (10–249 people) · 31.3%
+
 [European Union · Eurostat table (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=EU27_2020) · [Choose another country](https://a-samadi.com/tools/ai-use-by-firm-size/#countries)
 
 ## Austria
@@ -87,6 +99,8 @@ From 2025 to 2026, AI use rose most among medium-sized firms. Their share grew b
 - Medium (50–249) 2024 (29.1%) · 2025 (44.6%) · 2026 (65.4%)
 
 - Large (250 or more) 2024 (49.9%) · 2025 (68.3%) · 2026 (84.6%)
+
+2026 · Small and medium firms together (10–249 people) · 47.0%
 
 [Austria · Eurostat table (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=AT) · [Choose another country](https://a-samadi.com/tools/ai-use-by-firm-size/#countries)
 
@@ -100,6 +114,8 @@ From 2025 to 2026, AI use rose most among small firms. Their share grew by 16.4 
 
 - Large (250 or more) 2024 (66.3%) · 2025 (76.4%) · 2026 (89.6%)
 
+2026 · Small and medium firms together (10–249 people) · 48.8%
+
 [Belgium · Eurostat table (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=BE) · [Choose another country](https://a-samadi.com/tools/ai-use-by-firm-size/#countries)
 
 ## Bulgaria
@@ -111,6 +127,8 @@ From 2025 to 2026, AI use rose most among large firms. Their share grew by 16.5 
 - Medium (50–249) 2024 (10.0%) · 2025 (13.3%) · 2026 (24.3%)
 
 - Large (250 or more) 2024 (20.2%) · 2025 (26.2%) · 2026 (42.7%)
+
+2026 · Small and medium firms together (10–249 people) · 16.6%
 
 [Bulgaria · Eurostat table (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=BG) · [Choose another country](https://a-samadi.com/tools/ai-use-by-firm-size/#countries)
 
@@ -124,6 +142,8 @@ From 2025 to 2026, AI use rose most among medium-sized firms. Their share grew b
 
 - Large (250 or more) 2024 (34.9%) · 2025 (35.1%) · 2026 (44.9%)
 
+2026 · Small and medium firms together (10–249 people) · 19.7%
+
 [Cyprus · Eurostat table (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=CY) · [Choose another country](https://a-samadi.com/tools/ai-use-by-firm-size/#countries)
 
 ## Czechia
@@ -135,6 +155,8 @@ From 2025 to 2026, AI use rose most among medium-sized firms. Their share grew b
 - Medium (50–249) 2024 (16.9%) · 2025 (28.8%) · 2026 (50.0%)
 
 - Large (250 or more) 2024 (40.5%) · 2025 (54.1%) · 2026 (73.8%)
+
+2026 · Small and medium firms together (10–249 people) · 33.8%
 
 [Czechia · Eurostat table (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=CZ) · [Choose another country](https://a-samadi.com/tools/ai-use-by-firm-size/#countries)
 
@@ -148,6 +170,8 @@ From 2025 to 2026, AI use rose most among large firms. Their share grew by 15.6 
 
 - Large (250 or more) 2024 (48.2%) · 2025 (57.0%) · 2026 (72.6%)
 
+2026 · Small and medium firms together (10–249 people) · 35.8%
+
 [Germany · Eurostat table (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=DE) · [Choose another country](https://a-samadi.com/tools/ai-use-by-firm-size/#countries)
 
 ## Denmark
@@ -159,6 +183,8 @@ From 2025 to 2026, AI use rose most among small firms. Their share grew by 17.3 
 - Medium (50–249) 2024 (40.9%) · 2025 (58.3%) · 2026 (72.6%)
 
 - Large (250 or more) 2024 (63.4%) · 2025 (74.5%) · 2026 (87.8%)
+
+2026 · Small and medium firms together (10–249 people) · 57.8%
 
 [Denmark · Eurostat table (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=DK) · [Choose another country](https://a-samadi.com/tools/ai-use-by-firm-size/#countries)
 
@@ -172,6 +198,8 @@ From 2025 to 2026, AI use rose most among medium-sized firms. Their share grew b
 
 - Large (250 or more) 2024 (39.0%) · 2025 (52.9%) · 2026 (65.8%)
 
+2026 · Small and medium firms together (10–249 people) · 33.3%
+
 [Estonia · Eurostat table (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=EE) · [Choose another country](https://a-samadi.com/tools/ai-use-by-firm-size/#countries)
 
 ## Greece
@@ -183,6 +211,8 @@ From 2025 to 2026, AI use rose most among medium-sized firms. Their share grew b
 - Medium (50–249) 2024 (15.9%) · 2025 (15.2%) · 2026 (32.1%)
 
 - Large (250 or more) 2024 (24.3%) · 2025 (37.6%) · 2026 (53.6%)
+
+2026 · Small and medium firms together (10–249 people) · 17.9%
 
 [Greece · Eurostat table (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=EL) · [Choose another country](https://a-samadi.com/tools/ai-use-by-firm-size/#countries)
 
@@ -196,6 +226,8 @@ From 2025 to 2026, AI use rose most among medium-sized firms. Their share grew b
 
 - Large (250 or more) 2024 (44.0%) · 2025 (57.5%) · 2026 (74.4%)
 
+2026 · Small and medium firms together (10–249 people) · 31.6%
+
 [Spain · Eurostat table (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=ES) · [Choose another country](https://a-samadi.com/tools/ai-use-by-firm-size/#countries)
 
 ## Finland
@@ -207,6 +239,8 @@ From 2025 to 2026, AI use rose most among medium-sized firms. Their share grew b
 - Medium (50–249) 2024 (37.7%) · 2025 (51.4%) · 2026 (73.5%)
 
 - Large (250 or more) 2024 (70.4%) · 2025 (79.4%) · 2026 (92.5%)
+
+2026 · Small and medium firms together (10–249 people) · 53.8%
 
 [Finland · Eurostat table (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=FI) · [Choose another country](https://a-samadi.com/tools/ai-use-by-firm-size/#countries)
 
@@ -220,6 +254,8 @@ From 2025 to 2026, AI use rose most among large firms. Their share grew by 15.0 
 
 - Large (250 or more) 2024 (32.7%) · 2025 (58.0%) · 2026 (73.0%)
 
+2026 · Small and medium firms together (10–249 people) · 30.0%
+
 [France · Eurostat table (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=FR) · [Choose another country](https://a-samadi.com/tools/ai-use-by-firm-size/#countries)
 
 ## Croatia
@@ -231,6 +267,8 @@ From 2025 to 2026, AI use rose most among large firms. Their share grew by 15.9 
 - Medium (50–249) 2024 (16.5%) · 2025 (25.5%) · 2026 (35.6%)
 
 - Large (250 or more) 2024 (28.4%) · 2025 (39.6%) · 2026 (55.5%)
+
+2026 · Small and medium firms together (10–249 people) · 23.0%
 
 [Croatia · Eurostat table (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=HR) · [Choose another country](https://a-samadi.com/tools/ai-use-by-firm-size/#countries)
 
@@ -244,6 +282,8 @@ From 2025 to 2026, AI use rose most among large firms. Their share grew by 16.8 
 
 - Large (250 or more) 2024 (23.5%) · 2025 (40.0%) · 2026 (56.8%)
 
+2026 · Small and medium firms together (10–249 people) · 16.4%
+
 [Hungary · Eurostat table (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=HU) · [Choose another country](https://a-samadi.com/tools/ai-use-by-firm-size/#countries)
 
 ## Ireland
@@ -255,6 +295,8 @@ From 2025 to 2026, AI use rose most among medium-sized firms. Their share grew b
 - Medium (50–249) 2024 (24.8%) · 2025 (28.0%) · 2026 (43.2%)
 
 - Large (250 or more) 2024 (50.8%) · 2025 (57.3%) · 2026 (71.0%)
+
+2026 · Small and medium firms together (10–249 people) · 27.9%
 
 [Ireland · Eurostat table (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=IE) · [Choose another country](https://a-samadi.com/tools/ai-use-by-firm-size/#countries)
 
@@ -268,6 +310,8 @@ From 2025 to 2026, AI use rose most among medium-sized firms. Their share grew b
 
 - Large (250 or more) 2024 (32.5%) · 2025 (53.1%) · 2026 (68.0%)
 
+2026 · Small and medium firms together (10–249 people) · 28.7%
+
 [Italy · Eurostat table (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=IT) · [Choose another country](https://a-samadi.com/tools/ai-use-by-firm-size/#countries)
 
 ## Lithuania
@@ -279,6 +323,8 @@ From 2025 to 2026, AI use rose most among large firms. Their share grew by 19.8 
 - Medium (50–249) 2024 (15.1%) · 2025 (30.4%) · 2026 (46.7%)
 
 - Large (250 or more) 2024 (31.2%) · 2025 (51.8%) · 2026 (71.6%)
+
+2026 · Small and medium firms together (10–249 people) · 33.5%
 
 [Lithuania · Eurostat table (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=LT) · [Choose another country](https://a-samadi.com/tools/ai-use-by-firm-size/#countries)
 
@@ -292,6 +338,8 @@ From 2025 to 2026, AI use rose most among medium-sized firms. Their share grew b
 
 - Large (250 or more) 2024 (45.6%) · 2025 (58.0%) · 2026 (74.1%)
 
+2026 · Small and medium firms together (10–249 people) · 48.9%
+
 [Luxembourg · Eurostat table (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=LU) · [Choose another country](https://a-samadi.com/tools/ai-use-by-firm-size/#countries)
 
 ## Latvia
@@ -303,6 +351,8 @@ From 2025 to 2026, AI use rose most among large firms. Their share grew by 15.8 
 - Medium (50–249) 2024 (13.6%) · 2025 (19.8%) · 2026 (28.8%)
 
 - Large (250 or more) 2024 (33.3%) · 2025 (47.1%) · 2026 (62.9%)
+
+2026 · Small and medium firms together (10–249 people) · 17.3%
 
 [Latvia · Eurostat table (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=LV) · [Choose another country](https://a-samadi.com/tools/ai-use-by-firm-size/#countries)
 
@@ -316,6 +366,8 @@ From 2025 to 2026, AI use rose most among large firms. Their share grew by 14.5 
 
 - Large (250 or more) 2024 (46.7%) · 2025 (51.7%) · 2026 (66.2%)
 
+2026 · Small and medium firms together (10–249 people) · 30.6%
+
 [Malta · Eurostat table (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=MT) · [Choose another country](https://a-samadi.com/tools/ai-use-by-firm-size/#countries)
 
 ## Netherlands
@@ -327,6 +379,8 @@ The 2025 small-firm rate has a series break. Both comparisons exclude the Nether
 - Medium (50–249) 2024 (31.2%) · 2025 (46.6%) · 2026 (74.5%)
 
 - Large (250 or more) 2024 (54.1%) · 2025 (67.6%) · 2026 (87.6%)
+
+2026 · Small and medium firms together (10–249 people) · 57.6%
 
 [Netherlands · Eurostat table (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=NL) · [Choose another country](https://a-samadi.com/tools/ai-use-by-firm-size/#countries)
 
@@ -340,6 +394,8 @@ From 2025 to 2026, AI use rose most among large firms. Their share grew by 16.8 
 
 - Large (250 or more) 2024 (33.0%) · 2025 (45.8%) · 2026 (62.6%)
 
+2026 · Small and medium firms together (10–249 people) · 15.9%
+
 [Poland · Eurostat table (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=PL) · [Choose another country](https://a-samadi.com/tools/ai-use-by-firm-size/#countries)
 
 ## Portugal
@@ -351,6 +407,8 @@ The 2026 medium-firm rate is missing. Both comparisons exclude Portugal.
 - Medium (50–249) 2024 (15.4%) · 2025 (18.2%) · 2026 (Unavailable)
 
 - Large (250 or more) 2024 (41.9%) · 2025 (49.1%) · 2026 (65.5%)
+
+2026 · Small and medium firms together (10–249 people) · 18.5%
 
 [Portugal · Eurostat table (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=PT) · [Choose another country](https://a-samadi.com/tools/ai-use-by-firm-size/#countries)
 
@@ -364,6 +422,8 @@ From 2025 to 2026, AI use rose most among large firms. Their share grew by 13.5 
 
 - Large (250 or more) 2024 (11.3%) · 2025 (20.8%) · 2026 (34.3%)
 
+2026 · Small and medium firms together (10–249 people) · 11.2%
+
 [Romania · Eurostat table (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=RO) · [Choose another country](https://a-samadi.com/tools/ai-use-by-firm-size/#countries)
 
 ## Sweden
@@ -375,6 +435,8 @@ From 2025 to 2026, AI use rose most among medium-sized firms. Their share grew b
 - Medium (50–249) 2024 (34.5%) · 2025 (49.6%) · 2026 (64.5%)
 
 - Large (250 or more) 2024 (56.3%) · 2025 (71.9%) · 2026 (84.1%)
+
+2026 · Small and medium firms together (10–249 people) · 47.5%
 
 [Sweden · Eurostat table (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=SE) · [Choose another country](https://a-samadi.com/tools/ai-use-by-firm-size/#countries)
 
@@ -388,6 +450,8 @@ From 2025 to 2026, AI use rose most among medium-sized firms. Their share grew b
 
 - Large (250 or more) 2024 (59.7%) · 2025 (71.7%) · 2026 (82.6%)
 
+2026 · Small and medium firms together (10–249 people) · 36.5%
+
 [Slovenia · Eurostat table (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=SI) · [Choose another country](https://a-samadi.com/tools/ai-use-by-firm-size/#countries)
 
 ## Slovakia
@@ -399,6 +463,8 @@ From 2025 to 2026, AI use rose most among medium-sized firms. Their share grew b
 - Medium (50–249) 2024 (15.7%) · 2025 (23.1%) · 2026 (40.3%)
 
 - Large (250 or more) 2024 (29.1%) · 2025 (43.7%) · 2026 (59.6%)
+
+2026 · Small and medium firms together (10–249 people) · 26.7%
 
 [Slovakia · Eurostat table (JSON)](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN&freq=A&nace_r2_1=C10-T951_X_L&ai_tech=ANY&unit=PC_ENT&sinceTimePeriod=2024&untilTimePeriod=2026&geo=SK) · [Choose another country](https://a-samadi.com/tools/ai-use-by-firm-size/#countries)
 

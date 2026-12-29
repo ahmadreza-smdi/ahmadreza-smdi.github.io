@@ -100,5 +100,39 @@ class FirmSizeTest(unittest.TestCase):
             self.assertEqual(z.read('ai-by-size.csv'), (site.ROOT / site.ROUTE / 'ai-by-size.csv').read_bytes())
 
 
+    def test_published_combined_rates(self):
+        combined, peers, crossed = site.combined_rates(self.raw, list(self.rows.values()))
+        with ZipFile(site.ROOT / site.STUDY / 'reproduce.zip') as archive:
+            data = gzip.decompress(archive.read('raw/isoc_e_aits.tsv.gz')).decode()
+        table = csv.reader(io.StringIO(data), delimiter='\t')
+        col = [k.strip() for k in next(table)].index('2026')
+        expected = {}
+        for r in table:
+            stem, geo = r[0].rsplit(',', 1)
+            if stem == 'A,10-249,C10-T951_X_L,ANY,PC_ENT' and geo in self.rows:
+                expected[geo] = int(Decimal(r[col]) * 10)
+        self.assertEqual(len(expected), 28)
+        self.assertEqual(combined, expected)
+        self.assertEqual((peers['BE'], combined['BE']), (672, 488))
+        self.assertEqual((peers['CZ'], combined['CZ']), (500, 338))
+        self.assertNotIn('CZ', crossed)
+        self.assertIn('NL', peers)
+        self.assertNotIn('PT', peers)
+        self.assertEqual({g for g in peers if (peers[g] > 500) != (combined[g] > 500)}, set(crossed))
+
+    def test_peer_sources(self):
+        with self.assertRaises(ValueError):
+            site.combined_rates(self.raw + b' ', list(self.rows.values()))
+        with self.assertRaises(ValueError):
+            site.combined_rates(self.raw, self.included)
+        for prefix in site.LANG.values():
+            text = (site.ROOT / prefix / site.ROUTE / 'index.html').read_text(encoding='utf-8')
+            self.assertEqual(text.count('id="peers"'), 1)
+            self.assertEqual(text.count('href="#peers"'), 1)
+            self.assertEqual(text.count('firm-size-v1.0.0/'), 3)
+            self.assertIn('Samadi-AI-Peers.html', text)
+            self.assertIn('comparisons.csv', text)
+
+
 if __name__ == '__main__':
     unittest.main()
