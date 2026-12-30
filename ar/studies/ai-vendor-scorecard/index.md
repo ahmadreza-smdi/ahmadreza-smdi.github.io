@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/ai-vendor-scorecard/"
 language: "ar"
 title: "مقارنة مورّدي الذكاء الاصطناعي عند التعادل | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-29T17:55:44+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-30T04:00:10+03:30"}]
 ---
 
 بطاقة تقييم مورّدي الذكاء الاصطناعي · اختبار افتراضي
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#page", 
 
 أصاب كل نظام في تسعة قرارات من أصل ١٢. راجع موظف الملفات الأربعة التي اختلف فيها النظامان. ظل خطأ واحد خفيًا لأن النظامين أعطيا الإجابة الخاطئة نفسها.
 
-[نزّل بطاقة التقييم](https://a-samadi.com/ar/studies/ai-vendor-scorecard/#scorecard) [فحص المعرّفات](https://a-samadi.com/ar/studies/ai-vendor-scorecard/#template) [اختر ملفين](https://a-samadi.com/ar/studies/ai-vendor-scorecard/#try) [تحقق من الحساب](https://a-samadi.com/ar/studies/ai-vendor-scorecard/#results) [استشهد بهذا التمرين](https://a-samadi.com/ar/studies/ai-vendor-scorecard/#cite)
+[نزّل بطاقة التقييم](https://a-samadi.com/ar/studies/ai-vendor-scorecard/#scorecard) [فحص المعرّفات](https://a-samadi.com/ar/studies/ai-vendor-scorecard/#template) [اختر ملفين](https://a-samadi.com/ar/studies/ai-vendor-scorecard/#try) [تحقق من الحساب](https://a-samadi.com/ar/studies/ai-vendor-scorecard/#results) [مقارنة طابورَي المراجعة](https://a-samadi.com/ar/studies/ai-vendor-scorecard/#model-disagreement) [استشهد بهذا التمرين](https://a-samadi.com/ar/studies/ai-vendor-scorecard/#cite)
 
 [أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · تحليل وكتابة بمساعدة الذكاء الاصطناعي
 
@@ -143,6 +143,27 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#page", 
 في المثال الأول تغيّرت النتيجة في أربع حالات. وبما أن الدرجتين متساويتان، تراجعت حالتان وتحسّنت حالتان. قبل تغيير المورّد، اطلب معرّفَي الحالتين اللتين تراجعتا وراجع عواقب كل خطأ.
 
 [تحقّق من الصف الأول (CSV)](https://a-samadi.com/studies/ai-vendor-scorecard/two-checks.csv) · [جرّب درجاتك دون اتصال (ZIP)](https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip)
+
+## هل يمكن أن يختلف نموذجان في التصنيف ويخطئا معًا؟
+
+نعم. في اختبار منفصل على ٣٠٨٠ طلب دعم باللغة الإنجليزية من مجموعة BANKING77، اختلف النموذجان في تصنيف ٣٥١ طلبًا. وفي ١١٦ حالة من حالات الاختلاف اختار كل نموذج فئة خاطئة. واختارا الفئة الخاطئة نفسها في ٣٩٣ طلبًا آخر.
+
+اعتمد النموذج الأول على الكلمات وأضاف الثاني أزواج الكلمات المتجاورة. اختار كل منهما فئة من بين ٧٧ فئة. عندما يكون هناك خياران فقط وإجابة صحيحة واحدة، فإن اختلاف النموذجين يضمن صحة أحدهما. إذا تعددت الخيارات، اطلب من المورّد تصنيف كل نموذج والفئة المرجعية لكل طلب.
+
+أي أخطاء تصل إلى الموظف؟
+
+| طريقة اختيار ٣٥١ طلبًا | أخطاء داخل الطابور | أخطاء خارج الطابور |
+| --- | --- | --- |
+| اختلاف النموذجين | ٢٢٦ | ٣٩٣ |
+| تقارب الدرجات | ٢٣١ | ٣٨٨ |
+
+تختار الطريقة الثانية الطلبات التي تتقارب فيها درجتا أفضل فئتين لدى النموذج الأول. لم يشترك الطابوران إلا في ١٧٩ طلبًا. عند الانتقال إلى تقارب الدرجات خرج ٩٨ خطأ من أخطاء النموذج الأول ودخل ١٠٣ خطأ آخر.
+
+اسأل المورّد عن الطلبات التي ستخرج من المراجعة. افحص تبعات الخطأ فيها قبل تغيير القاعدة. عندما غيّرت النموذج الثاني انعكست النتيجة في مقارنة شملت ٤٥١ طلبًا لكل طابور.
+
+الخطأ هنا اختلاف عن التصنيف المرجعي. أجريت محاكاة للإحالات ولم أقس عدد التصحيحات البشرية أو الوقت الموفّر.
+
+[المقارنات الست ومصدر بيانات BANKING77](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/review-queues-v1.0.0/examples/disagreement/README.ar.md) · [تنزيل أداة المقارنة للاستخدام دون اتصال](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/review-queues-v1.0.0/Samadi-Review-Queues.html)
 
 ## هل ينجح الذكاء الاصطناعي في ٧٥٪ من الاختبارات ويخطئ في كل مهمة مرة على الأقل؟
 
