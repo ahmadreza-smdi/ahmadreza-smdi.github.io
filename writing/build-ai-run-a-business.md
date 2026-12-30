@@ -3,14 +3,14 @@ canonical: "https://a-samadi.com/writing/build-ai-run-a-business.html"
 language: "en"
 title: "I build AI, and I run a business that has to live with it"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/writing/build-ai-run-a-business.html#article", "datePublished": "2026-11-09T02:34:42+03:30", "dateModified": "2026-12-15T11:42:09+03:30"}, {"entity": "https://a-samadi.com/writing/build-ai-run-a-business.html", "dateModified": "2026-12-15T11:42:09+03:30"}]
+dates: [{"entity": "https://a-samadi.com/writing/build-ai-run-a-business.html#article", "datePublished": "2026-11-09T02:34:42+03:30", "dateModified": "2026-12-30T20:08:42+03:30"}, {"entity": "https://a-samadi.com/writing/build-ai-run-a-business.html", "dateModified": "2026-12-30T20:08:42+03:30"}]
 ---
 
 Essay · Building and operating
 
 # I build AI, and I run a business that has to live with it
 
-By [Ahmadreza Samadi](https://a-samadi.com/about.html) · 9 November 2026 · Updated 15 December 2026
+By [Ahmadreza Samadi](https://a-samadi.com/about.html) · 9 November 2026 · Updated 30 December 2026
 
 Running a business changed how I build AI products. I’m Ahmadreza Samadi. At Appraiva, I start with the decision the product should improve. At Royal Abraj, I ask who will check the answer and what an accepted result costs once review and corrections are included.
 
@@ -45,6 +45,12 @@ The builder in me wants the model to do more. The operator in me asks who answer
 - Decide in advance who checks, and make the route to that person visible to the customer.
 
 - Measure what was accepted, not what was generated.
+
+## Which correct answers did the update lose?
+
+I compared two simple models on 3,080 English BANKING77 support requests. The second model got 15 more right overall. It fixed 125 mistakes and lost 110 correct routes. If I had checked only topics where the score fell, [31 of those 110 new mistakes would have escaped review](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/16496cde465f32f2961a119f877755dd625b0279/docs/reading/business-ai/regression/README.md).
+
+Before switching, [ask for both answers on the same case IDs](https://a-samadi.com/tools/compare-ai-models/#supplier). My [AI pilot checklist](https://a-samadi.com/tools/ai-pilot-checklist/#search) includes a question about lost answers. These benchmark counts cannot tell you what a mistake will cost your business.
 
 AI is worth it where it shortens the path to a decision that a person still owns. It must stop where a wrong answer becomes a commitment.
 

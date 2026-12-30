@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/writing/start-with-the-decision.html"
 language: "ar"
 title: "ابدأ بالقرار، ثم ابنِ الذكاء الاصطناعي | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/writing/start-with-the-decision.html#article", "datePublished": "2026-09-25", "dateModified": "2026-12-15T11:42:09+03:30"}, {"entity": "https://a-samadi.com/ar/writing/start-with-the-decision.html", "dateModified": "2026-12-15T11:42:09+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/writing/start-with-the-decision.html#article", "datePublished": "2026-09-25", "dateModified": "2026-12-30T20:08:42+03:30"}, {"entity": "https://a-samadi.com/ar/writing/start-with-the-decision.html", "dateModified": "2026-12-30T20:08:42+03:30"}]
 ---
 
 مقال · ابدأ بالقرار
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/ar/writing/start-with-the-decision.html
 
 يستحق منتج الذكاء الاصطناعي مكانه عندما يساعد شخصاً على اتخاذ قرار مفيد والتصرف بناءً عليه.
 
-بقلم [أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · ٢٥ سبتمبر ٢٠٢٦ · تحديث ١٥ ديسمبر ٢٠٢٦
+بقلم [أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · ٢٥ سبتمبر ٢٠٢٦ · تحديث ٣٠ ديسمبر ٢٠٢٦
 
 ## نظرة سريعة
 
@@ -59,6 +59,12 @@ dates: [{"entity": "https://a-samadi.com/ar/writing/start-with-the-decision.html
 عندما أقيّم فكرة منتج للذكاء الاصطناعي، أبدأ بسؤال تجاري: ما القرار الصعب اليوم، وما الذي يجعله أسهل؟
 
 يمنح هذا السؤال نقطة انطلاق عملية لاستراتيجية المنتج وللهندسة معاً. فهو يحدد من يحتاج إلى النتيجة، وأي المعلومات مهمة، وما الذي يجب أن يفعله النظام إلى جانب تقديم إجابة.
+
+## متى ترفض نتيجة التجربة؟
+
+لنفترض أن متجرًا يشترط توجيه ثلاثة طلبات من أصل خمسة على الأقل إلى الفريق الصحيح. طلب أحد العملاء إيقاف الشحن. إذا وصل طلبه إلى الفريق الخطأ، فارفض التغيير حتى لو تحسّنت النتيجة الإجمالية.
+
+حدّد الأدلة التي تحتاج إليها باستخدام [قائمة التحقق من التجربة](https://a-samadi.com/ar/tools/ai-pilot-checklist/#search). ثم [اختر بين نموذجين أصاب كلّ منهما في ثلاثة طلبات من خمسة](https://a-samadi.com/ar/tools/compare-ai-models/#supplier).
 
 ## ما القرار الذي ينبغي أن يساعد منتج الذكاء الاصطناعي شخصًا على اتخاذه؟
 

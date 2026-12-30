@@ -3,14 +3,14 @@ canonical: "https://a-samadi.com/ar/writing/build-ai-run-a-business.html"
 language: "ar"
 title: "لماذا أبني الذكاء الاصطناعي وأدير شركة في دبي | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/writing/build-ai-run-a-business.html#article", "datePublished": "2026-11-09T02:34:42+03:30", "dateModified": "2026-12-15T11:42:09+03:30"}, {"entity": "https://a-samadi.com/ar/writing/build-ai-run-a-business.html", "dateModified": "2026-12-15T11:42:09+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/writing/build-ai-run-a-business.html#article", "datePublished": "2026-11-09T02:34:42+03:30", "dateModified": "2026-12-30T20:08:42+03:30"}, {"entity": "https://a-samadi.com/ar/writing/build-ai-run-a-business.html", "dateModified": "2026-12-30T20:08:42+03:30"}]
 ---
 
 مقال · البناء والتشغيل
 
 # أبني الذكاء الاصطناعي، وأدير شركةً عليها أن تتعايش معه
 
-بقلم [أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · ٩ نوفمبر ٢٠٢٦ · تحديث ١٥ ديسمبر ٢٠٢٦
+بقلم [أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · ٩ نوفمبر ٢٠٢٦ · تحديث ٣٠ ديسمبر ٢٠٢٦
 
 أعمل في وظيفتين تنظر كلٌّ منهما إلى الذكاء الاصطناعي من جهة معاكسة للأخرى. في Appraiva أبنيه، وفي Royal Abraj Group في دبي أدير شركةً عليها أن تتعايش مع ما يفعله. وكلٌّ من الدورين يُبقي الآخر صادقًا مع نفسه.
 
@@ -45,6 +45,12 @@ dates: [{"entity": "https://a-samadi.com/ar/writing/build-ai-run-a-business.html
 - حدّد مسبقًا من يتحقّق، واجعل الطريق إلى ذلك الشخص واضحًا أمام العميل.
 
 - قِس ما قُبِل، لا ما وُلِّد.
+
+## ما الإجابات الصحيحة التي خسرناها بعد التحديث؟
+
+قارنت نموذجين بسيطين لتوجيه ٣٬٠٨٠ طلب دعم باللغة الإنجليزية من مجموعة BANKING77. زاد مجموع الإجابات الصحيحة بمقدار ١٥. صحّح النموذج الثاني ١٢٥ خطأً وأخطأ في توجيه ١١٠ طلبات كان النموذج الأول يوجّهها بشكل صحيح. لو راجعت فقط الفئات التي تراجعت دقتها [لفاتني ٣١ من هذه الأخطاء الجديدة](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/16496cde465f32f2961a119f877755dd625b0279/docs/reading/business-ai/regression/README.ar.md).
+
+قبل تبديل النموذج، [اطلب إجابتَي النسختين لكل معرّف طلب](https://a-samadi.com/ar/tools/compare-ai-models/#supplier). وفي [قائمة مراجعة تجربة الذكاء الاصطناعي](https://a-samadi.com/ar/tools/ai-pilot-checklist/#search) سؤال عن الإجابات الصحيحة التي فُقدت. لا تحدّد أرقام هذا الاختبار تكلفة الخطأ على شركتك.
 
 يستحق الذكاء الاصطناعي العناء حيث يختصر الطريق إلى قرارٍ لا يزال يملكه شخص. ويجب أن يتوقّف حيث تتحوّل الإجابة الخاطئة إلى التزام.
 

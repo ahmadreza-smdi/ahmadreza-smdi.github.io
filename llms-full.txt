@@ -1526,7 +1526,7 @@ Generated text alone is not completion
 
 By Ahmadreza Samadi · 13 September 2026
 
-Updated 17 December 2026
+Updated 30 December 2026
 
 ## What belongs in a decision brief?
 
@@ -1573,6 +1573,12 @@ A fictional shop can draft order updates or issue refunds. Start with drafts. A 
 Ahmadreza Samadi’s rule for a first business AI trial is to agree on the decision, evidence and stopping condition before choosing a model.
 
 Suppose 20 manual updates take 80 minutes. The assistant produces 16 usable drafts. Checking all 20 takes 40 minutes and rewriting four takes 24 more. That saves 16 minutes before setup. If setup took 160 minutes, it would take ten comparable batches to recover that time. Reject the trial if even one unsupported date reaches a customer. NIST’s playbook can help frame the risks.
+
+## What would make you reject the pilot?
+
+Imagine the shop receives five requests. At least three must reach the right team. One customer has asked to stop a shipment. If that request goes to the wrong desk, reject the change even if the total improves.
+
+Use the pilot checklist to write down the evidence you need. Then choose between two models that both score three out of five.
 
 ## Which decision should this AI product help someone make?
 
@@ -1719,6 +1725,12 @@ Make the gaps visible. Identify missing sources and define when the tool must as
 The evidence supports the intended action, failures have a clear fallback, and the combined workflow improves on the baseline. If it does not, narrow the decision or revisit the inputs.
 
 A structured thinking aid, not an AI assessment or a readiness score. Guidance follows your selections; it does not validate the evidence.
+
+## How do you write a pass rule a supplier can test?
+
+Write down the one request that must succeed. In a fictional shop, both models route three of five requests correctly. Only one sends a stop-shipment request to the team that can still act.
+
+Try the five requests and copy the question for your supplier. Use the AI pilot checklist to flag missing results before you sign off.
 
 Keep a working copy
 
@@ -2432,7 +2444,7 @@ Essay · Building and operating
 
 # I build AI, and I run a business that has to live with it
 
-By Ahmadreza Samadi · 9 November 2026 · Updated 15 December 2026
+By Ahmadreza Samadi · 9 November 2026 · Updated 30 December 2026
 
 Running a business changed how I build AI products. I’m Ahmadreza Samadi. At Appraiva, I start with the decision the product should improve. At Royal Abraj, I ask who will check the answer and what an accepted result costs once review and corrections are included.
 
@@ -2467,6 +2479,12 @@ The builder in me wants the model to do more. The operator in me asks who answer
 • Decide in advance who checks, and make the route to that person visible to the customer.
 
 • Measure what was accepted, not what was generated.
+
+## Which correct answers did the update lose?
+
+I compared two simple models on 3,080 English BANKING77 support requests. The second model got 15 more right overall. It fixed 125 mistakes and lost 110 correct routes. If I had checked only topics where the score fell, 31 of those 110 new mistakes would have escaped review.
+
+Before switching, ask for both answers on the same case IDs. My AI pilot checklist includes a question about lost answers. These benchmark counts cannot tell you what a mistake will cost your business.
 
 AI is worth it where it shortens the path to a decision that a person still owns. It must stop where a wrong answer becomes a commitment.
 

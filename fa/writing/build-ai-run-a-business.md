@@ -3,14 +3,14 @@ canonical: "https://a-samadi.com/fa/writing/build-ai-run-a-business.html"
 language: "fa"
 title: "چرا هوش مصنوعی می‌سازم و کسب‌وکار دارم | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/writing/build-ai-run-a-business.html#article", "datePublished": "2026-11-09T02:34:42+03:30", "dateModified": "2026-12-15T11:42:09+03:30"}, {"entity": "https://a-samadi.com/fa/writing/build-ai-run-a-business.html", "dateModified": "2026-12-15T11:42:09+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/writing/build-ai-run-a-business.html#article", "datePublished": "2026-11-09T02:34:42+03:30", "dateModified": "2026-12-30T20:08:42+03:30"}, {"entity": "https://a-samadi.com/fa/writing/build-ai-run-a-business.html", "dateModified": "2026-12-30T20:08:42+03:30"}]
 ---
 
 جستار · ساختن و اداره کردن
 
 # هوش مصنوعی می‌سازم و کسب‌وکاری را اداره می‌کنم که باید با آن کنار بیاید
 
-نوشته [احمدرضا صمدی](https://a-samadi.com/fa/about.html) · ۹ نوامبر ۲۰۲۶ · به‌روزرسانی ۱۵ دسامبر ۲۰۲۶
+نوشته [احمدرضا صمدی](https://a-samadi.com/fa/about.html) · ۹ نوامبر ۲۰۲۶ · به‌روزرسانی ۳۰ دسامبر ۲۰۲۶
 
 دو کار دارم که از دو سوی مخالف به هوش مصنوعی نگاه می‌کنند. در Appraiva آن را می‌سازم. در Royal Abraj Group (گروه رویال ابراج) در دبی، کسب‌وکاری را اداره می‌کنم که باید با پیامدهای آن کنار بیاید. هر کدام از این دو کار، دیگری را صادق نگه می‌دارد.
 
@@ -45,6 +45,12 @@ dates: [{"entity": "https://a-samadi.com/fa/writing/build-ai-run-a-business.html
 - از پیش تعیین کنید چه کسی بررسی می‌کند، و راه رسیدن به آن فرد را برای مشتری آشکار کنید.
 
 - آنچه را پذیرفته شده بسنجید، نه آنچه را تولید شده.
+
+## کدام پاسخ‌های درست بعد از تغییر مدل اشتباه شدند؟
+
+دو مدل ساده را برای ارجاع ۳٬۰۸۰ درخواست انگلیسی پشتیبانی در مجموعهٔ BANKING77 مقایسه کردم. مدل دوم در مجموع ۱۵ پاسخ درست بیشتر داشت. ۱۲۵ اشتباه را اصلاح کرد، اما ۱۱۰ درخواست را که قبلاً درست ارجاع داده بودیم، اشتباه فرستاد. اگر فقط دسته‌هایی را بررسی می‌کردم که امتیازشان پایین آمده بود، [۳۱ مورد از این ۱۱۰ خطای تازه از دیدم پنهان می‌ماند](https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/16496cde465f32f2961a119f877755dd625b0279/docs/reading/business-ai/regression/README.fa.md).
+
+پیش از تغییر مدل، [پاسخ هر دو نسخه را برای شناسه‌های یکسان بخواهید](https://a-samadi.com/fa/tools/compare-ai-models/#supplier). در [چک‌لیست آزمایش هوش مصنوعی](https://a-samadi.com/fa/tools/ai-pilot-checklist/#search) هم سؤالی برای پیدا کردن همین خطاها گذاشته‌ام. از روی این آزمایش نمی‌توان هزینهٔ اشتباه را برای کسب‌وکار شما تعیین کرد.
 
 هوش مصنوعی جایی ارزشش را دارد که راه رسیدن به تصمیمی را کوتاه کند که صاحبش هنوز یک انسان است. و باید جایی بایستد که پاسخ اشتباه به تعهد تبدیل می‌شود.
 

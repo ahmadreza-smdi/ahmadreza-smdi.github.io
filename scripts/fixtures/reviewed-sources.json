@@ -1906,10 +1906,12 @@
     }
   },
   "fa/writing/start-with-the-decision.html": {
-    "prose_sha256": "2ab14d148c28f8e9c3274e654340f0482ac4c7723d02cd3bb22bfc99c1e20a77",
+    "prose_sha256": "54e87e6c6cf047db05afb3ab5a08508427e11d556dff7e0640b056a30e051dcd",
     "references": [
       "https://developers.google.com/machine-learning/guides/rules-of-ml",
-      "https://www.nist.gov/itl/ai-risk-management-framework"
+      "https://www.nist.gov/itl/ai-risk-management-framework",
+      "https://a-samadi.com/fa/tools/ai-pilot-checklist/#search",
+      "https://a-samadi.com/fa/tools/compare-ai-models/#supplier"
     ],
     "passages": [
       {
@@ -1918,6 +1920,13 @@
           "https://developers.google.com/machine-learning/guides/rules-of-ml",
           "https://www.nist.gov/itl/ai-risk-management-framework"
         ]
+      },
+      {
+        "sha256": "23250f03f541c39731bb889f3a9d36ef9dcad0d04ad00d800d8c46e993b843e9",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-pilot-checklist/#search",
+          "https://a-samadi.com/fa/tools/compare-ai-models/#supplier"
+        ]
       }
     ],
     "opening": {
@@ -1925,7 +1934,7 @@
         "https://developers.google.com/machine-learning/guides/rules-of-ml",
         "https://www.nist.gov/itl/ai-risk-management-framework"
       ],
-      "modified": "2026-12-17T14:38:20+03:30",
+      "modified": "2026-12-30T20:08:42+03:30",
       "article_citations": [
         "https://developers.google.com/machine-learning/guides/rules-of-ml",
         "https://www.nist.gov/itl/ai-risk-management-framework"
@@ -2672,11 +2681,13 @@
     }
   },
   "writing/start-with-the-decision.html": {
-    "prose_sha256": "0ea2988c45b091de2ce76c9c701b60b2a5f0c21127fca080e5976ded2087c51d",
+    "prose_sha256": "d3370a3b58eeb93efe74b2eafd7f34cdc8a13509de3e2d0ee259e4364646119f",
     "references": [
       "https://developers.google.com/machine-learning/guides/rules-of-ml",
       "https://www.nist.gov/itl/ai-risk-management-framework",
-      "https://www.microsoft.com/en-us/research/project/guidelines-for-human-ai-interaction/"
+      "https://www.microsoft.com/en-us/research/project/guidelines-for-human-ai-interaction/",
+      "https://a-samadi.com/tools/ai-pilot-checklist/#search",
+      "https://a-samadi.com/tools/compare-ai-models/#supplier"
     ],
     "passages": [
       {
@@ -2685,6 +2696,13 @@
           "https://developers.google.com/machine-learning/guides/rules-of-ml",
           "https://www.nist.gov/itl/ai-risk-management-framework"
         ]
+      },
+      {
+        "sha256": "df62cac8eac2a34e0433d53f64f70e253ae20db9cb3a0475324e8a9f86f668d1",
+        "sources": [
+          "https://a-samadi.com/tools/ai-pilot-checklist/#search",
+          "https://a-samadi.com/tools/compare-ai-models/#supplier"
+        ]
       }
     ],
     "opening": {
@@ -2692,7 +2710,7 @@
         "https://developers.google.com/machine-learning/guides/rules-of-ml",
         "https://www.nist.gov/itl/ai-risk-management-framework"
       ],
-      "modified": "2026-12-17T14:38:20+03:30",
+      "modified": "2026-12-30T20:08:42+03:30",
       "article_citations": [
         "https://developers.google.com/machine-learning/guides/rules-of-ml",
         "https://www.nist.gov/itl/ai-risk-management-framework",
@@ -17084,6 +17102,123 @@
         "sources": [
           "https://a-samadi.com/ar/writing/why-ai-loses-earlier-chat-context.html",
           "https://a-samadi.com/ar/tools/"
+        ]
+      }
+    ]
+  },
+  "ar/writing/start-with-the-decision.html": {
+    "prose_sha256": "6edfb6366e4e703010244e65ad3950847605af7f4c2770f1ec041ca85b3406df",
+    "references": [
+      "https://a-samadi.com/ar/tools/ai-pilot-checklist/#search",
+      "https://a-samadi.com/ar/tools/compare-ai-models/#supplier"
+    ],
+    "passages": [
+      {
+        "sha256": "92e4e0dcbd3ba6dfa781ecad82ce17e64328414c1c19a77c735af39cb11fe333",
+        "sources": [
+          "https://a-samadi.com/ar/tools/ai-pilot-checklist/#search",
+          "https://a-samadi.com/ar/tools/compare-ai-models/#supplier"
+        ]
+      }
+    ]
+  },
+  "writing/build-ai-run-a-business.html": {
+    "prose_sha256": "ecccb855b3b2dd496d74020a499909db25e794b2f7633a4a96065002c63c37f9",
+    "references": [
+      "https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/16496cde465f32f2961a119f877755dd625b0279/docs/reading/business-ai/regression/README.md",
+      "https://a-samadi.com/tools/compare-ai-models/#supplier",
+      "https://a-samadi.com/tools/ai-pilot-checklist/#search"
+    ],
+    "passages": [
+      {
+        "sha256": "254134f81e7824c3780664a3d2439e4d62de7c036a12d5b96e7864d2cd5e6be3",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/16496cde465f32f2961a119f877755dd625b0279/docs/reading/business-ai/regression/README.md"
+        ]
+      },
+      {
+        "sha256": "d7e68cd16fa0632a569ca22f57d0dc4f6fae077e2ea4dd84ce963afd43a15abc",
+        "sources": [
+          "https://a-samadi.com/tools/compare-ai-models/#supplier",
+          "https://a-samadi.com/tools/ai-pilot-checklist/#search"
+        ]
+      }
+    ]
+  },
+  "fa/writing/build-ai-run-a-business.html": {
+    "prose_sha256": "b58d594759044d635c0f25a435ab8b9e1ac3905b61f14889a495c6cdfba3984d",
+    "references": [
+      "https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/16496cde465f32f2961a119f877755dd625b0279/docs/reading/business-ai/regression/README.fa.md",
+      "https://a-samadi.com/fa/tools/compare-ai-models/#supplier",
+      "https://a-samadi.com/fa/tools/ai-pilot-checklist/#search"
+    ],
+    "passages": [
+      {
+        "sha256": "708a63420a46449deaf11a30b9276eb8c90511b0d1ffdd0bb5da6a94ae56c68d",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/16496cde465f32f2961a119f877755dd625b0279/docs/reading/business-ai/regression/README.fa.md"
+        ]
+      },
+      {
+        "sha256": "e3fb1d20115d6f9b5106bc49d4552469a1721e860d9d19331762a7eec697c509",
+        "sources": [
+          "https://a-samadi.com/fa/tools/compare-ai-models/#supplier",
+          "https://a-samadi.com/fa/tools/ai-pilot-checklist/#search"
+        ]
+      }
+    ]
+  },
+  "ar/writing/build-ai-run-a-business.html": {
+    "prose_sha256": "4ce59b15ddc8d50453a35734eb7c8c1c5aa435d7fbad3d101be5eb1d78d449bd",
+    "references": [
+      "https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/16496cde465f32f2961a119f877755dd625b0279/docs/reading/business-ai/regression/README.ar.md",
+      "https://a-samadi.com/ar/tools/compare-ai-models/#supplier",
+      "https://a-samadi.com/ar/tools/ai-pilot-checklist/#search"
+    ],
+    "passages": [
+      {
+        "sha256": "c7527ebae6ee91d4294357c7b21efd7ce26d396f3dfa480bcdba23f4de9bd17d",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/16496cde465f32f2961a119f877755dd625b0279/docs/reading/business-ai/regression/README.ar.md"
+        ]
+      },
+      {
+        "sha256": "ebe7580451450f6fcc8f183f7529beabf5931c7fdfc357dfe64433e9d6b4e630",
+        "sources": [
+          "https://a-samadi.com/ar/tools/compare-ai-models/#supplier",
+          "https://a-samadi.com/ar/tools/ai-pilot-checklist/#search"
+        ]
+      }
+    ]
+  },
+  "tools/before-you-build-ai.html": {
+    "prose_sha256": "c7a20fc8f4cfa015758f52ce778087a082bb2e2054fdf021da8058b8e80c896c",
+    "references": [
+      "https://a-samadi.com/tools/compare-ai-models/#supplier",
+      "https://a-samadi.com/tools/ai-pilot-checklist/#orders"
+    ],
+    "passages": [
+      {
+        "sha256": "b4e7e63b42561acc637734d447fcfe7b8da1e34e27b8872f6b8e75931caaa147",
+        "sources": [
+          "https://a-samadi.com/tools/compare-ai-models/#supplier",
+          "https://a-samadi.com/tools/ai-pilot-checklist/#orders"
+        ]
+      }
+    ]
+  },
+  "fa/tools/before-you-build-ai.html": {
+    "prose_sha256": "d1c4d6e3e909cbd21aea63d10602e59e4cee3ac6c817ed2aaecef823e6391747",
+    "references": [
+      "https://a-samadi.com/fa/tools/compare-ai-models/#supplier",
+      "https://a-samadi.com/fa/tools/ai-pilot-checklist/#orders"
+    ],
+    "passages": [
+      {
+        "sha256": "0d879fa442185fb7b57bab835cbcdb4de9459e346faf06c0be7cfbeabf850abb",
+        "sources": [
+          "https://a-samadi.com/fa/tools/compare-ai-models/#supplier",
+          "https://a-samadi.com/fa/tools/ai-pilot-checklist/#orders"
         ]
       }
     ]

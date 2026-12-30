@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/writing/start-with-the-decision.html"
 language: "en"
 title: "How to start using AI in a small business"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/writing/start-with-the-decision.html#article", "datePublished": "2026-09-13T13:36:07+03:30", "dateModified": "2026-12-17T14:38:20+03:30"}, {"entity": "https://a-samadi.com/writing/start-with-the-decision.html", "dateModified": "2026-12-17T14:38:20+03:30"}]
+dates: [{"entity": "https://a-samadi.com/writing/start-with-the-decision.html#article", "datePublished": "2026-09-13T13:36:07+03:30", "dateModified": "2026-12-30T20:08:42+03:30"}, {"entity": "https://a-samadi.com/writing/start-with-the-decision.html", "dateModified": "2026-12-30T20:08:42+03:30"}]
 ---
 
 Essay · Start with the decision
@@ -48,7 +48,7 @@ Generated text alone is not completion
 
 By [Ahmadreza Samadi](https://a-samadi.com/about.html) · 13 September 2026
 
-Updated 17 December 2026
+Updated 30 December 2026
 
 ## What belongs in a decision brief?
 
@@ -95,6 +95,12 @@ A fictional shop can draft order updates or issue refunds. Start with drafts. A 
 Ahmadreza Samadi’s rule for a first business AI trial is to agree on the decision, evidence and stopping condition before choosing a model.
 
 Suppose 20 manual updates take 80 minutes. The assistant produces 16 usable drafts. Checking all 20 takes 40 minutes and rewriting four takes 24 more. That saves 16 minutes before setup. If setup took 160 minutes, it would take ten comparable batches to recover that time. Reject the trial if even one unsupported date reaches a customer. [NIST’s playbook](https://airc.nist.gov/airmf-resources/playbook/) can help frame the risks.
+
+## What would make you reject the pilot?
+
+Imagine the shop receives five requests. At least three must reach the right team. One customer has asked to stop a shipment. If that request goes to the wrong desk, reject the change even if the total improves.
+
+Use the [pilot checklist](https://a-samadi.com/tools/ai-pilot-checklist/#search) to write down the evidence you need. Then [choose between two models that both score three out of five](https://a-samadi.com/tools/compare-ai-models/#supplier).
 
 ## Which decision should this AI product help someone make?
 

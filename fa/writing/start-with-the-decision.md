@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/writing/start-with-the-decision.html"
 language: "fa"
 title: "هوش مصنوعی در کسب و کار را از کجا شروع کنیم؟"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/writing/start-with-the-decision.html#article", "datePublished": "2026-09-25", "dateModified": "2026-12-17T14:38:20+03:30"}, {"entity": "https://a-samadi.com/fa/writing/start-with-the-decision.html", "dateModified": "2026-12-17T14:38:20+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/writing/start-with-the-decision.html#article", "datePublished": "2026-09-25", "dateModified": "2026-12-30T20:08:42+03:30"}, {"entity": "https://a-samadi.com/fa/writing/start-with-the-decision.html", "dateModified": "2026-12-30T20:08:42+03:30"}]
 ---
 
 جستار · از تصمیم شروع کنید
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/fa/writing/start-with-the-decision.html
 
 برای شروع استفاده از هوش مصنوعی در کسب و کار، یک کار تکراری با نتیجهٔ قابل بررسی انتخاب کنید. زمان روش فعلی را بنویسید و پیش از خرید ابزار ببینید با احتساب وقت بازبینی چند دقیقه از کار کم می‌شود. [[منبع ۱]](https://developers.google.com/machine-learning/guides/rules-of-ml) [[منبع ۲]](https://www.nist.gov/itl/ai-risk-management-framework)
 
-نوشته [احمدرضا صمدی](https://a-samadi.com/fa/about.html) · ۲۵ سپتامبر ۲۰۲۶ · به‌روزرسانی ۱۷ دسامبر ۲۰۲۶
+نوشته [احمدرضا صمدی](https://a-samadi.com/fa/about.html) · ۲۵ سپتامبر ۲۰۲۶ · به‌روزرسانی ۳۰ دسامبر ۲۰۲۶
 
 ## در یک نگاه
 
@@ -63,6 +63,12 @@ dates: [{"entity": "https://a-samadi.com/fa/writing/start-with-the-decision.html
 پیشنهاد احمدرضا صمدی برای شروع هوش مصنوعی در کسب و کار این است که پیش از انتخاب ابزار، تصمیم، مدرک لازم و شرط توقف را بنویسید.
 
 فرض کنید پاسخ به ۲۰ استعلام ۸۰ دقیقه طول می‌کشد. بررسی ۲۰ پیش‌نویس ۴۰ دقیقه و بازنویسی چهار پاسخ ۲۴ دقیقه وقت می‌برد. صرفه‌جویی ۱۶ دقیقه است. برای جبران ۱۶۰ دقیقه راه‌اندازی، ده نوبت مشابه لازم دارید. اگر تاریخ بی‌مدرک به مشتری برسد، آزمایش را متوقف کنید. [راهنمای سنجش ریسک](https://airc.nist.gov/airmf-resources/playbook/) را هم ببینید.
+
+## چه نتیجه‌ای برای رد کردن آزمایش کافی است؟
+
+فرض کنید از پنج درخواست فروشگاه، دست‌کم سه مورد باید به تیم درست برسد. یکی از مشتری‌ها خواسته ارسال سفارش را متوقف کنید. اگر این درخواست به تیم اشتباه برسد، تغییر را نپذیرید، حتی اگر امتیاز کل بهتر شده باشد.
+
+با [چک‌لیست آزمایش هوش مصنوعی](https://a-samadi.com/fa/tools/ai-pilot-checklist/#search) مشخص کنید چه مدرکی می‌خواهید. سپس [بین دو مدلی انتخاب کنید که هر دو سه پاسخ درست از پنج درخواست دارند](https://a-samadi.com/fa/tools/compare-ai-models/#supplier).
 
 ## این محصول هوش مصنوعی باید به گرفتن کدام تصمیم کمک کند؟
 

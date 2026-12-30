@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/tools/before-you-build-ai.html"
 language: "en"
 title: "Before You Build the AI | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/tools/before-you-build-ai.html#app", "dateModified": "2026-12-25T16:02:28+03:30"}]
+dates: [{"entity": "https://a-samadi.com/tools/before-you-build-ai.html#app", "dateModified": "2026-12-30T20:08:42+03:30"}]
 ---
 
 An interactive tool by Ahmadreza Samadi
@@ -87,6 +87,12 @@ Make the gaps visible. Identify missing sources and define when the tool must as
 The evidence supports the intended action, failures have a clear fallback, and the combined workflow improves on the baseline. If it does not, narrow the decision or revisit the inputs.
 
 A structured thinking aid, not an AI assessment or a readiness score. Guidance follows your selections; it does not validate the evidence.
+
+## How do you write a pass rule a supplier can test?
+
+Write down the one request that must succeed. In a fictional shop, both models route three of five requests correctly. Only one sends a stop-shipment request to the team that can still act.
+
+[Try the five requests and copy the question for your supplier](https://a-samadi.com/tools/compare-ai-models/#supplier). Use the [AI pilot checklist](https://a-samadi.com/tools/ai-pilot-checklist/#orders) to flag missing results before you sign off.
 
 Keep a working copy
 
