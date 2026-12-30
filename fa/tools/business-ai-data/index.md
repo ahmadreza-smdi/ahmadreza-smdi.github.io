@@ -3,14 +3,14 @@ canonical: "https://a-samadi.com/fa/tools/business-ai-data/"
 language: "fa"
 title: "جست‌وجوی داده‌های هوش مصنوعی در کسب‌وکار | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/tools/business-ai-data/#tool", "dateModified": "2026-12-30T01:11:54+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/tools/business-ai-data/#tool", "dateModified": "2026-12-30T16:02:13+03:30"}]
 ---
 
 # جست‌وجوی داده‌های هوش مصنوعی در کسب‌وکار
 
 از کجا بفهمیم برای چه کسی پیام تأیید رفته ولی رزرو ثبت نشده است؟ از فایل outcomes.csv شروع کنید. ستون unsupported_yes اجراهایی را نشان می‌دهد که دست‌کم یک نفر بدون ثبت رزرو، پاسخ مثبت گرفته است.
 
-این راهنمای احمدرضا صمدی ۴۲ فایل CSV از ۱۸ پژوهش دربارهٔ هوش مصنوعی در کسب‌وکار را پوشش می‌دهد. موضوع را انتخاب کنید یا در نسخهٔ آفلاین میان ۴۶۲ نام ستون جست‌وجو کنید.
+این راهنمای احمدرضا صمدی ۴۳ فایل CSV از ۱۸ پژوهش دربارهٔ هوش مصنوعی در کسب‌وکار را پوشش می‌دهد. موضوع را انتخاب کنید یا در نسخهٔ آفلاین میان ۴۷۴ نام ستون جست‌وجو کنید.
 
 [احمدرضا صمدی](https://a-samadi.com/fa/about.html) · با کمک هوش مصنوعی و بدون بازبینی مستقل تهیه شده است.
 
@@ -34,9 +34,11 @@ dates: [{"entity": "https://a-samadi.com/fa/tools/business-ai-data/#tool", "date
 
 فایل ZIP را باز کنید و Finder-fa.html را اجرا کنید. نام فایل یا unsupported_yes را جست‌وجو کنید. با انتخاب فایل ذخیره‌شده می‌توانید حتی پس از تغییر نام، محتوای آن را تطبیق دهید.
 
-[دانلود ابزار جست‌وجو به سه زبان (ZIP)](https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.1.zip)
+[دانلود ابزار جست‌وجو به سه زبان (ZIP)](https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.2.zip)
 
 جست‌وجو و تطبیق فایل روی همین دستگاه انجام می‌شود. بسته شامل فهرست است. برای باز کردن پیوند فایل‌ها و پژوهش‌ها به اینترنت نیاز دارید.
+
+[نسخهٔ قبلی برای ۴۲ فایل (نسخهٔ ۱٫۱، ZIP)](https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.1.zip) · [مشخصات جدول‌های نسخهٔ ۱٫۱ (JSON)](https://a-samadi.com/tools/business-ai-data/datapackage.json)
 
 [نسخهٔ پیشین برای بازتولید نتایج قبلی (نسخهٔ ۱٫۰، ۲۹ دسامبر ۲۰۲۶، ZIP)](https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.0.zip)
 
@@ -72,7 +74,7 @@ dates: [{"entity": "https://a-samadi.com/fa/tools/business-ai-data/#tool", "date
 
 برای روش، منابع اصلی و شرایط استفاده به پژوهش مراجعه کنید. چند مثال داده‌های ساختگی دارند. تعداد ردیف‌ها بدون سرستون است. فهرست مجوز تازه‌ای برای استفاده نمی‌دهد.
 
-[دانلود مشخصات بستهٔ داده (JSON)](https://a-samadi.com/tools/business-ai-data/datapackage.json) · [چک‌لیست ارزیابی آزمایشی هوش مصنوعی](https://a-samadi.com/fa/tools/ai-pilot-checklist/)
+[دانلود مشخصات بستهٔ داده (JSON)](https://a-samadi.com/tools/business-ai-data/datapackage-1.2.json) · [چک‌لیست ارزیابی آزمایشی هوش مصنوعی](https://a-samadi.com/fa/tools/ai-pilot-checklist/)
 
 ## رزرو و ارزیابی فروشندگان
 
@@ -143,6 +145,8 @@ dates: [{"entity": "https://a-samadi.com/fa/tools/business-ai-data/#tool", "date
 نتایج مدل‌ها برای یک اندازهٔ فهرست مشتریان · ۳ ردیف داده · [summary.csv](https://a-samadi.com/studies/ai-repeat-purchase/summary.csv) · [پژوهش](https://a-samadi.com/fa/studies/ai-repeat-purchase/)
 
 برنامهٔ زمانی و روش محاسبهٔ دستمزد · ۲۰ ردیف داده · [schedules.csv](https://a-samadi.com/studies/ai-time-savings/schedules.csv) · [پژوهش](https://a-samadi.com/fa/studies/ai-time-savings/)
+
+هزینهٔ اضافه‌کاری در یک برنامهٔ فرضی دو‌روزه · ۷ ردیف داده · [overtime.csv](https://a-samadi.com/studies/ai-time-savings/overtime.csv) · [پژوهش](https://a-samadi.com/fa/studies/ai-time-savings/)
 
 ترکیبی از اصلاحات گران و ارزان · ۱۱ ردیف داده · [handoffs.csv](https://a-samadi.com/studies/ai-retry-cost/handoffs.csv) · [پژوهش](https://a-samadi.com/fa/studies/ai-retry-cost/)
 

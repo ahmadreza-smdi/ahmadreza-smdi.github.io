@@ -3,14 +3,14 @@ canonical: "https://a-samadi.com/ar/tools/business-ai-data/"
 language: "ar"
 title: "دليل بيانات الذكاء الاصطناعي في الأعمال | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/tools/business-ai-data/#tool", "dateModified": "2026-12-30T01:11:54+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/tools/business-ai-data/#tool", "dateModified": "2026-12-30T16:02:13+03:30"}]
 ---
 
 # دليل بيانات الذكاء الاصطناعي في الأعمال
 
 كيف أعرف من تلقى تأكيداً دون تسجيل حجزه؟ ابدأ بملف outcomes.csv. يحدد العمود unsupported_yes التجارب التي تلقى فيها شخص على الأقل رداً بالإيجاب دون تسجيل حجزه.
 
-يغطي دليل أحمدرضا صمدي ٤٢ ملف CSV من ١٨ دراسة للذكاء الاصطناعي في الأعمال. اختر موضوعاً أو ابحث في ٤٦٢ اسماً للأعمدة في النسخة التي تعمل دون اتصال.
+يغطي دليل أحمدرضا صمدي ٤٣ ملف CSV من ١٨ دراسة للذكاء الاصطناعي في الأعمال. اختر موضوعاً أو ابحث في ٤٧٤ اسماً للأعمدة في النسخة التي تعمل دون اتصال.
 
 [أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · أُعدّ بمساعدة الذكاء الاصطناعي ودون مراجعة مستقلة.
 
@@ -34,9 +34,11 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/business-ai-data/#tool", "date
 
 فك ضغط الملف وافتح Finder-ar.html. ابحث عن unsupported_yes أو اسم ملف. يمكنك أيضاً اختيار ملف محفوظ لمطابقة محتواه حتى لو تغيّر اسمه.
 
-[تنزيل أداة البحث بثلاث لغات (ZIP)](https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.1.zip)
+[تنزيل أداة البحث بثلاث لغات (ZIP)](https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.2.zip)
 
 يجري البحث وفحص الملفات على هذا الجهاز. يتضمن الملف المضغوط فهرساً. تحتاج إلى الإنترنت لفتح روابط الجداول والدراسات.
+
+[الإصدار السابق للبحث في ٤٢ ملفاً (١٫١، ZIP)](https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.1.zip) · [وصف جداول الإصدار ١٫١ (JSON)](https://a-samadi.com/tools/business-ai-data/datapackage.json)
 
 [النسخة السابقة لإعادة فحص النتائج القديمة (الإصدار ١٫٠، ٢٩ ديسمبر ٢٠٢٦، ZIP)](https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.0.zip)
 
@@ -72,7 +74,7 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/business-ai-data/#tool", "date
 
 راجع الدراسة للاطلاع على المنهج والمصادر وشروط الاستخدام. تستعمل بعض الأمثلة سجلات افتراضية. عدد الصفوف يستثني العناوين. لا يمنح الفهرس حقوق استخدام إضافية.
 
-[تنزيل وصف حزمة البيانات (JSON)](https://a-samadi.com/tools/business-ai-data/datapackage.json) · [قائمة التحقق من التجربة قبل الشراء](https://a-samadi.com/ar/tools/ai-pilot-checklist/)
+[تنزيل وصف حزمة البيانات (JSON)](https://a-samadi.com/tools/business-ai-data/datapackage-1.2.json) · [قائمة التحقق من التجربة قبل الشراء](https://a-samadi.com/ar/tools/ai-pilot-checklist/)
 
 ## الحجوزات واختبارات المورّدين
 
@@ -143,6 +145,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/business-ai-data/#tool", "date
 نتائج النماذج عند حجم محدد لقائمة العملاء · ٣ صف بيانات · [summary.csv](https://a-samadi.com/studies/ai-repeat-purchase/summary.csv) · [الدراسة](https://a-samadi.com/ar/studies/ai-repeat-purchase/)
 
 جدول العمل وطريقة احتساب الأجر · ٢٠ صف بيانات · [schedules.csv](https://a-samadi.com/studies/ai-time-savings/schedules.csv) · [الدراسة](https://a-samadi.com/ar/studies/ai-time-savings/)
+
+تكلفة العمل الإضافي في جدول افتراضي ليومين · ٧ صف بيانات · [overtime.csv](https://a-samadi.com/studies/ai-time-savings/overtime.csv) · [الدراسة](https://a-samadi.com/ar/studies/ai-time-savings/)
 
 مزيج من الإصلاحات المرتفعة والمنخفضة التكلفة · ١١ صف بيانات · [handoffs.csv](https://a-samadi.com/studies/ai-retry-cost/handoffs.csv) · [الدراسة](https://a-samadi.com/ar/studies/ai-retry-cost/)
 

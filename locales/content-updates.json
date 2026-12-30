@@ -489,19 +489,19 @@
     "reason": "Linked the fictional practice case to a test for missing mandatory judgments."
   },
   "ar/studies/ai-time-savings/index.html": {
-    "dateModified": "2026-12-29T21:36:05+03:30",
-    "sourceCommit": "a7e684aa939cbafe6411956b48a433a0faa1b8e0",
-    "reason": "Compared AI tool error rates by call and by run in a simulated order workflow."
+    "dateModified": "2026-12-30T16:02:13+03:30",
+    "sourceCommit": "fc46f299ec2e4f331f8c44dee1848bee7ee59279",
+    "reason": "Added the two-day overtime example and offline calculator."
   },
   "fa/studies/ai-time-savings/index.html": {
-    "dateModified": "2026-12-29T21:36:05+03:30",
-    "sourceCommit": "a7e684aa939cbafe6411956b48a433a0faa1b8e0",
-    "reason": "Compared AI tool error rates by call and by run in a simulated order workflow."
+    "dateModified": "2026-12-30T16:02:13+03:30",
+    "sourceCommit": "fc46f299ec2e4f331f8c44dee1848bee7ee59279",
+    "reason": "Added the two-day overtime example and offline calculator."
   },
   "studies/ai-time-savings/index.html": {
-    "dateModified": "2026-12-29T21:36:05+03:30",
-    "sourceCommit": "a7e684aa939cbafe6411956b48a433a0faa1b8e0",
-    "reason": "Compared AI tool error rates by call and by run in a simulated order workflow."
+    "dateModified": "2026-12-30T16:02:13+03:30",
+    "sourceCommit": "fc46f299ec2e4f331f8c44dee1848bee7ee59279",
+    "reason": "Added the two-day overtime example and offline calculator."
   },
   "ar/studies/ai-repeat-purchase/index.html": {
     "dateModified": "2026-12-29T07:38:14+03:30",
@@ -569,19 +569,19 @@
     "reason": "Check whether repeated request IDs change the cost of a pilot."
   },
   "tools/business-ai-data/index.html": {
-    "dateModified": "2026-12-30T01:11:54+03:30",
-    "sourceCommit": "9cf98cf908662fb212cb368b726eb86e9339fbd4",
-    "reason": "Include the property lookup and retry review tables and give readers a study reference for each CSV in the offline finder."
+    "dateModified": "2026-12-30T16:02:13+03:30",
+    "sourceCommit": "fc46f299ec2e4f331f8c44dee1848bee7ee59279",
+    "reason": "Added the overtime table and archived the 42-file catalogue."
   },
   "fa/tools/business-ai-data/index.html": {
-    "dateModified": "2026-12-30T01:11:54+03:30",
-    "sourceCommit": "9cf98cf908662fb212cb368b726eb86e9339fbd4",
-    "reason": "Include the property lookup and retry review tables and give readers a study reference for each CSV in the offline finder."
+    "dateModified": "2026-12-30T16:02:13+03:30",
+    "sourceCommit": "fc46f299ec2e4f331f8c44dee1848bee7ee59279",
+    "reason": "Added the overtime table and archived the 42-file catalogue."
   },
   "ar/tools/business-ai-data/index.html": {
-    "dateModified": "2026-12-30T01:11:54+03:30",
-    "sourceCommit": "9cf98cf908662fb212cb368b726eb86e9339fbd4",
-    "reason": "Include the property lookup and retry review tables and give readers a study reference for each CSV in the offline finder."
+    "dateModified": "2026-12-30T16:02:13+03:30",
+    "sourceCommit": "fc46f299ec2e4f331f8c44dee1848bee7ee59279",
+    "reason": "Added the overtime table and archived the 42-file catalogue."
   },
   "tools/ai-use-by-firm-size/index.html": {
     "dateModified": "2026-12-29T22:46:32+03:30",
@@ -634,19 +634,19 @@
     "reason": "Showed a supplier comparison and linked its question-level evidence and pilot checklist."
   },
   "tools/index.html": {
-    "dateModified": "2026-12-30T15:29:03+03:30",
-    "sourceCommit": "3fb57e5f9ff9b93ca301590e1d6678f0cd7368d2",
-    "reason": "Added a replay comparing cost per successful run with cost per distinct task and linked the 96 order checks."
+    "dateModified": "2026-12-30T16:02:13+03:30",
+    "sourceCommit": "fc46f299ec2e4f331f8c44dee1848bee7ee59279",
+    "reason": "Linked to the fixed salary example from the review cost section."
   },
   "fa/tools/index.html": {
-    "dateModified": "2026-12-30T15:29:03+03:30",
-    "sourceCommit": "3fb57e5f9ff9b93ca301590e1d6678f0cd7368d2",
-    "reason": "Added a replay comparing cost per successful run with cost per distinct task and linked the 96 order checks."
+    "dateModified": "2026-12-30T16:02:13+03:30",
+    "sourceCommit": "fc46f299ec2e4f331f8c44dee1848bee7ee59279",
+    "reason": "Linked to the fixed salary example from the review cost section."
   },
   "ar/tools/index.html": {
-    "dateModified": "2026-12-30T15:29:03+03:30",
-    "sourceCommit": "3fb57e5f9ff9b93ca301590e1d6678f0cd7368d2",
-    "reason": "Added a replay comparing cost per successful run with cost per distinct task and linked the 96 order checks."
+    "dateModified": "2026-12-30T16:02:13+03:30",
+    "sourceCommit": "fc46f299ec2e4f331f8c44dee1848bee7ee59279",
+    "reason": "Linked to the fixed salary example from the review cost section."
   },
   "tools/ai-duplicate-charges/index.html": {
     "dateModified": "2026-12-29T23:32:21+03:30",

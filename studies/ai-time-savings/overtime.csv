@@ -1,0 +1,8 @@
+day_1_hours,day_2_hours,covered_hours_per_day,before_day_1_hours,before_day_2_hours,extra_hour_usd,ai_fee_usd,overtime_hours_before,overtime_hours_after,cost_before_usd,cost_after_usd,saved_usd
+5,11,8,9,9,40,30,2,3,80,150,-70
+6,10,8,9,9,40,30,2,2,80,110,-30
+7,9,8,9,9,40,30,2,1,80,70,10
+8,8,8,9,9,40,30,2,0,80,30,50
+9,7,8,9,9,40,30,2,1,80,70,10
+10,6,8,9,9,40,30,2,2,80,110,-30
+11,5,8,9,9,40,30,2,3,80,150,-70

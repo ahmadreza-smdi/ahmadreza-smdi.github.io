@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-time-savings/"
 language: "en"
 title: "Will AI time savings cut your bill? | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-time-savings/#page", "datePublished": "2026-12-29T01:04:09+03:30", "dateModified": "2026-12-29T21:36:05+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-time-savings/#page", "datePublished": "2026-12-29T01:04:09+03:30", "dateModified": "2026-12-30T16:02:13+03:30"}]
 ---
 
 AI costs · Worked example
@@ -12,7 +12,7 @@ AI costs · Worked example
 
 Check where the clock stops. When a supplier bills each started half hour, cutting a task from 86 minutes to 60 saves one charge. Cutting it from 87 to 61 saves nothing on that bill.
 
-[Compare the bills](https://a-samadi.com/studies/ai-time-savings/#results) [Try your hours](https://a-samadi.com/studies/ai-time-savings/#next) [Cite this example](https://a-samadi.com/studies/ai-time-savings/#cite)
+[Compare the bills](https://a-samadi.com/studies/ai-time-savings/#results) [Try your hours](https://a-samadi.com/studies/ai-time-savings/#next) [Cite this example](https://a-samadi.com/studies/ai-time-savings/#cite) [Why overtime can rise](https://a-samadi.com/studies/ai-time-savings/#overtime)
 
 [Ahmadreza Samadi](https://a-samadi.com/about.html) · AI-assisted analysis and writing
 
@@ -71,6 +71,31 @@ A fixed salary can stay the same even if you free up hours. This calculation ass
 [Download the offline calculator, code and tests · ZIP](https://a-samadi.com/studies/ai-time-savings/Samadi-AI-Invoices-1.0.zip)
 
 Extract the ZIP and open English.html. Enter the number of days, then minutes before and after per day. Use a new line for each pattern. The calculator works offline.
+
+## Can AI save time and still increase overtime costs?
+
+Yes. In Ahmadreza Samadi’s fictional example, AI cuts work from 18 to 16 hours, yet paid overtime rises from 2 to 3 hours. The team finishes early on the first day and works late on the second. Its deadlines prevent moving work between days.
+
+Suppose the team has 8 hours available each day at the same fixed salary. Each extra hour costs $40. Before AI the team works 9 hours on each day and spends $80 on overtime. The AI fee is $30 for both days together. The work and quality standard stay the same. Hours include checking and correcting the results.
+
+Cost for two days, excluding unchanged salaries
+
+| Day 1 (h) | Day 2 (h) | Extra hours | Total ($) |
+| --- | --- | --- | --- |
+| 5 | 11 | 3 | 150 |
+| 6 | 10 | 2 | 110 |
+| 7 | 9 | 1 | 70 |
+| 8 | 8 | 0 | 30 |
+
+With 5 hours on day one and 11 on day two, overtime costs $120. Including AI, the team spends $150, up $70. Split the same 16 hours evenly and it spends only $30, down $50. Reversing the days gives the same cost in each case.
+
+For a salaried team, first check which paid hours actually disappear. For each day, count only the hours above that day’s capacity. Multiply the reduction in those extra hours by the extra hourly cost and subtract the tool fee. If overtime stays the same, two hours saved still leave the team paying $30 more.
+
+These seven whole-hour splits each total 16 hours, with 5 to 11 hours on either day. They illustrate a cost assumption. Use actual paid hours if pay rules differ.
+
+[Compare the seven schedules (CSV)](https://a-samadi.com/studies/ai-time-savings/overtime.csv) · [Try the offline overtime calculator (ZIP)](https://a-samadi.com/studies/ai-time-savings/Samadi-AI-Overtime-1.0.zip)
+
+Extract the ZIP and open Samadi-AI-Overtime.html. Change the hours or the price. All calculations stay on your device.
 
 ## Would two hours cover the reviews?
 

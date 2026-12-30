@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/tools/"
 language: "ar"
 title: "أدوات تقييم الذكاء الاصطناعي للأعمال | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T15:29:03+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T16:02:13+03:30"}]
 ---
 
 # أدوات تقييم الذكاء الاصطناعي للأعمال
@@ -67,6 +67,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/#page", "datePublished": "2026
 [المراجعة البشرية لكل مهمة](https://a-samadi.com/ar/tools/ai-agent-review-budget/) · في هذا المثال تكفي ٩٧ مراجعة لفريق مشترك وترتفع السعة اللازمة إلى ١٠١ مع الحصص المنفصلة. اختبر أثر تجميع مهامك.
 
 اجمع تكلفة المحاولات كلها وتكلفة المراجعة البشرية ثم اقسم المجموع على عدد النتائج المقبولة دون تكرار. ثبّت المهمة ومعيار القبول عند مقارنة العرضين. إذا لم تُقبل أي نتيجة فلا يمكن حساب تكلفة النتيجة الواحدة.
+
+وفّر الفريق ساعتين بالذكاء الاصطناعي. لماذا زادت التكلفة ٧٠ دولارا؟ في هذا المثال الافتراضي تركز مزيد من العمل في اليوم الأكثر ازدحاما. [مقارنة تكلفة العمل الإضافي لفريق برواتب ثابتة](https://a-samadi.com/ar/studies/ai-time-savings/#overtime)
 
 ## ما تكلفة المهمة المنجزة عند تكرار اختبار الذكاء الاصطناعي أربع مرات؟
 

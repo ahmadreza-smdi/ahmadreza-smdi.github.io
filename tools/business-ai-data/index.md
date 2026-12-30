@@ -3,14 +3,14 @@ canonical: "https://a-samadi.com/tools/business-ai-data/"
 language: "en"
 title: "Business AI data finder | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/tools/business-ai-data/#tool", "dateModified": "2026-12-30T01:11:54+03:30"}]
+dates: [{"entity": "https://a-samadi.com/tools/business-ai-data/#tool", "dateModified": "2026-12-30T16:02:13+03:30"}]
 ---
 
 # Business AI data finder
 
 Which file tells you who got a confirmation without a booking? Start with outcomes.csv. The unsupported_yes column flags each run where someone was told to come without a saved booking.
 
-Ahmadreza Samadi’s data finder covers 42 CSV files from 18 business AI studies. Pick a question below or search all 462 column entries in the offline edition.
+Ahmadreza Samadi’s data finder covers 43 CSV files from 18 business AI studies. Pick a question below or search all 474 column entries in the offline edition.
 
 [Ahmadreza Samadi](https://a-samadi.com/about.html) · Prepared with AI assistance. No independent review.
 
@@ -34,9 +34,11 @@ Ahmadreza Samadi’s data finder covers 42 CSV files from 18 business AI studies
 
 Extract the ZIP and open Finder-en.html. Try unsupported_yes or a file name. Choose a saved file to match it by content even if you renamed it.
 
-[Download the data finder in three languages (ZIP)](https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.1.zip)
+[Download the data finder in three languages (ZIP)](https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.2.zip)
 
 Search and file checks stay on this device. The ZIP contains an index. Opening a CSV or study link requires an internet connection.
+
+[Earlier finder for 42 files (v1.1 ZIP)](https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.1.zip) · [Table descriptions for v1.1 (JSON)](https://a-samadi.com/tools/business-ai-data/datapackage.json)
 
 [Previous edition for reproducing earlier results (v1.0 ZIP, 29 December 2026)](https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.0.zip)
 
@@ -72,7 +74,7 @@ Each file has its own unit. The three files called figures.csv have the same hea
 
 Use the study for its methods, original data sources and terms. Several examples use invented records. The catalogue counts data rows without the header and does not grant new reuse rights.
 
-[Download the data package description (JSON)](https://a-samadi.com/tools/business-ai-data/datapackage.json) · [See the AI pilot checklist](https://a-samadi.com/tools/ai-pilot-checklist/)
+[Download the data package description (JSON)](https://a-samadi.com/tools/business-ai-data/datapackage-1.2.json) · [See the AI pilot checklist](https://a-samadi.com/tools/ai-pilot-checklist/)
 
 ## Bookings and supplier trials
 
@@ -143,6 +145,8 @@ One candidate edit tested · 133 data rows · [repair-checks.csv](https://a-sama
 Model results for one customer list size · 3 data rows · [summary.csv](https://a-samadi.com/studies/ai-repeat-purchase/summary.csv) · [Study](https://a-samadi.com/studies/ai-repeat-purchase/)
 
 Schedule and billing method · 20 data rows · [schedules.csv](https://a-samadi.com/studies/ai-time-savings/schedules.csv) · [Study](https://a-samadi.com/studies/ai-time-savings/)
+
+Overtime cost for one fictional two-day schedule · 7 data rows · [overtime.csv](https://a-samadi.com/studies/ai-time-savings/overtime.csv) · [Study](https://a-samadi.com/studies/ai-time-savings/)
 
 Mix of expensive and inexpensive fixes · 11 data rows · [handoffs.csv](https://a-samadi.com/studies/ai-retry-cost/handoffs.csv) · [Study](https://a-samadi.com/studies/ai-retry-cost/)
 
