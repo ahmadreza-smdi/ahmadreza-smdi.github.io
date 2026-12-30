@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/tools/compare-review-queues/"
 language: "fa"
 title: "برای مقایسهٔ دو فهرست چند بررسی لازم است؟ | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/tools/compare-review-queues/#page", "datePublished": "2026-12-30T06:29:54+03:30", "dateModified": "2026-12-30T06:29:54+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/tools/compare-review-queues/#page", "datePublished": "2026-12-30T06:29:54+03:30", "dateModified": "2026-12-30T07:53:57+03:30"}]
 ---
 
 # برای مقایسهٔ دو فهرست چند بررسی لازم است؟
@@ -47,6 +47,10 @@ dates: [{"entity": "https://a-samadi.com/fa/tools/compare-review-queues/#page", 
 در عمل ۸ پروندهٔ تازه خطای بزرگ داشتند و ۱۷ مورد دیگر چنین خطایی نداشتند. هر فهرست ۱۵ خطای بزرگ داشت. تا وقتی حتی یک نتیجه نامعلوم بود، تساوی قطعی نبود. بیرون هر دو فهرست ۱۴ خطای بزرگ دیگر هم پیدا شد.
 
 اگر فقط تعداد خطاهای دو فهرست را مقایسه می‌کنید، گاهی می‌توان زودتر متوقف شد. برای پیدا کردن خطاهایی که از چشم هر دو روش دور مانده‌اند، بیرون فهرست‌ها را هم بررسی کنید.
+
+در فهرست ۲۹تایی، با معیار فاصله ۱۳ خطای بزرگ و با معیار دامنهٔ قیمت ۹ خطای بزرگ داشتیم. با افزودن ۱۶ جای دیگر، به‌ترتیب ۲ و ۶ خطای بزرگ به فهرست‌ها اضافه شد. فقط یک معامله در هر دو گروه تازه بود. [کدام پرونده‌ها به هر فهرست اضافه شدند؟](https://a-samadi.com/fa/writing/avm-vs-appraisal.html#more-reviews)
+
+[هر دو رتبه‌بندی برای ۱۵۷ معامله (CSV)](https://a-samadi.com/tools/compare-review-queues/review-capacity.csv) · [مشخصات دو پژوهش و مجموعه‌داده (RIS)](https://a-samadi.com/tools/compare-review-queues/property-sources.ris)
 
 ## تیم پشتیبانی چه زمانی زودتر به نتیجه می‌رسد؟
 

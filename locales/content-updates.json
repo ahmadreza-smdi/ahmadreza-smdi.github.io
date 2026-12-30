@@ -359,9 +359,9 @@
     "reason": "Linked the fictional practice case to a test for missing mandatory judgments."
   },
   "fa/writing/ai-home-value-estimates.html": {
-    "dateModified": "2026-12-30T02:32:43+03:30",
-    "sourceCommit": "9c5218490627d356dcdf5301d84f0d11b3aa3bd5",
-    "reason": "Connect the existing case to the matching completion cost comparison."
+    "dateModified": "2026-12-30T07:53:57+03:30",
+    "sourceCommit": "3e43c84e4f9ed070e76288ead48c21807a1e997e",
+    "reason": "Compare the extra valuation errors selected at two review capacities and link the case rankings and sources."
   },
   "writing/ai-agent-permissions-ability-authority.html": {
     "dateModified": "2026-12-29T07:05:18+03:30",
@@ -524,14 +524,14 @@
     "reason": "Show what repeated coordinates can and cannot tell a reviewer about historical sales. Include the dataset and reproducible analysis."
   },
   "writing/property-data-enrichment.html": {
-    "dateModified": "2026-12-30T06:29:54+03:30",
-    "sourceCommit": "196497b930a0a5838fb46fb6a4a04dd5a5f5409d",
-    "reason": "Link the comparison of human review queues with partial labels and the worked stopping conditions."
+    "dateModified": "2026-12-30T07:53:57+03:30",
+    "sourceCommit": "3e43c84e4f9ed070e76288ead48c21807a1e997e",
+    "reason": "Compare the extra valuation errors selected at two review capacities and link the case rankings and sources."
   },
   "ar/writing/ai-human-review-real-estate.html": {
-    "dateModified": "2026-12-30T06:29:54+03:30",
-    "sourceCommit": "196497b930a0a5838fb46fb6a4a04dd5a5f5409d",
-    "reason": "Link the comparison of human review queues with partial labels and the worked stopping conditions."
+    "dateModified": "2026-12-30T07:53:57+03:30",
+    "sourceCommit": "3e43c84e4f9ed070e76288ead48c21807a1e997e",
+    "reason": "Compare the extra valuation errors selected at two review capacities and link the case rankings and sources."
   },
   "now.html": {
     "dateModified": "2026-12-30T04:17:43+03:30",
@@ -679,13 +679,28 @@
     "reason": "Compare both spending rules for one month of API credit rollover with the lower annual cost without rollover."
   },
   "fa/writing/avm-vs-appraisal.html": {
-    "dateModified": "2026-12-30T06:29:54+03:30",
-    "sourceCommit": "196497b930a0a5838fb46fb6a4a04dd5a5f5409d",
-    "reason": "Link the comparison of human review queues with partial labels and the worked stopping conditions."
+    "dateModified": "2026-12-30T07:53:57+03:30",
+    "sourceCommit": "3e43c84e4f9ed070e76288ead48c21807a1e997e",
+    "reason": "Compare the extra valuation errors selected at two review capacities and link the case rankings and sources."
   },
   "writing/small-ai-models-task-routing-explained.html": {
     "dateModified": "2026-12-30T02:32:43+03:30",
     "sourceCommit": "9c5218490627d356dcdf5301d84f0d11b3aa3bd5",
     "reason": "Connect the existing case to the matching completion cost comparison."
+  },
+  "tools/compare-review-queues/index.html": {
+    "dateModified": "2026-12-30T07:53:57+03:30",
+    "sourceCommit": "3e43c84e4f9ed070e76288ead48c21807a1e997e",
+    "reason": "Compare the extra valuation errors selected at two review capacities and link the case rankings and sources."
+  },
+  "fa/tools/compare-review-queues/index.html": {
+    "dateModified": "2026-12-30T07:53:57+03:30",
+    "sourceCommit": "3e43c84e4f9ed070e76288ead48c21807a1e997e",
+    "reason": "Compare the extra valuation errors selected at two review capacities and link the case rankings and sources."
+  },
+  "ar/tools/compare-review-queues/index.html": {
+    "dateModified": "2026-12-30T07:53:57+03:30",
+    "sourceCommit": "3e43c84e4f9ed070e76288ead48c21807a1e997e",
+    "reason": "Compare the extra valuation errors selected at two review capacities and link the case rankings and sources."
   }
 }

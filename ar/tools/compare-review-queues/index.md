@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/tools/compare-review-queues/"
 language: "ar"
 title: "كم ملفًا يلزم لمقارنة قاعدتين للمراجعة؟ | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/tools/compare-review-queues/#page", "datePublished": "2026-12-30T06:29:54+03:30", "dateModified": "2026-12-30T06:29:54+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/tools/compare-review-queues/#page", "datePublished": "2026-12-30T06:29:54+03:30", "dateModified": "2026-12-30T07:53:57+03:30"}]
 ---
 
 # كم ملفًا يلزم لمقارنة قاعدتين للمراجعة؟
@@ -47,6 +47,10 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/compare-review-queues/#page", 
 في البيانات الفعلية وجدنا ٨ أخطاء كبيرة في الملفات الجديدة، وخلت منها الملفات الـ١٧ الأخرى. شملت كل قائمة ١٥ خطأً كبيرًا. لو بقيت نتيجة واحدة مجهولة لما أمكن تأكيد التعادل. وخارج القائمتين وجدنا ١٤ خطأً كبيرًا آخر.
 
 يمكنك التوقف مبكرًا إذا كان سؤالك الوحيد أيّ القائمتين تضمّ أخطاء أكثر. لمعرفة ما فات القاعدتين معًا افحص ملفات خارجهما أيضًا.
+
+عند مراجعة ٢٩ ملفًا، ضمّت قائمة المسافة ١٣ خطأً كبيرًا وقائمة نطاق الأسعار ٩ أخطاء كبيرة. ومع زيادة السعة بمقدار ١٦ ملفًا، أضيف خطآن كبيران إلى قائمة المسافة و٦ أخطاء كبيرة إلى قائمة نطاق الأسعار. لم تشترك المجموعتان المضافتان إلا في صفقة واحدة. [ما الملفات التي أضيفت إلى كل قائمة؟](https://a-samadi.com/ar/writing/ai-human-review-real-estate.html#more-reviews)
+
+[ترتيب الصفقات الـ١٥٧ بكلتا الطريقتين (CSV)](https://a-samadi.com/tools/compare-review-queues/review-capacity.csv) · [بيانات الاستشهاد بالدراستين ومجموعة البيانات (RIS)](https://a-samadi.com/tools/compare-review-queues/property-sources.ris)
 
 ## متى يستطيع فريق الدعم التوقف مبكرًا؟
 

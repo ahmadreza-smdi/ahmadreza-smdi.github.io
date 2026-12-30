@@ -48,7 +48,12 @@
       "sales": "UCI sale data",
       "decide": "What must stay fixed?",
       "next": "Use one set of decisions and one definition of error before any correction. Only the rule for selecting cases can change. If a new model also changes the answers, compare the models on the same test cases instead.",
-      "more": "Compare two models on your workload"
+      "more": "Compare two models on your workload",
+      "change": "With {oldslots} places, the distance rule selected {oldfar} large errors and the price range rule selected {oldwide}. Expanding both lists by {more} places brought in {far} more large errors by distance and {wide} by price range. Only one sale appeared in both groups of additional files.",
+      "details": "Which files entered each list?",
+      "article": "writing/property-data-enrichment.html",
+      "casesFile": "All {total} sales and both rankings (CSV)",
+      "referencesFile": "Two studies and the dataset (RIS)"
     },
     "fa": {
       "name": "احمدرضا صمدی",
@@ -92,7 +97,12 @@
       "sales": "داده‌های معاملات در UCI",
       "decide": "چه چیزهایی باید ثابت بمانند؟",
       "next": "تصمیم‌های اولیه و تعریف خطا را پیش از اصلاح ثابت نگه دارید. فقط روش انتخاب پرونده را عوض کنید. اگر پاسخ خود مدل هم تغییر می‌کند، هر دو مدل را روی نمونه‌های یکسان بسنجید.",
-      "more": "مقایسهٔ دو مدل با حجم کار خودتان"
+      "more": "مقایسهٔ دو مدل با حجم کار خودتان",
+      "change": "در فهرست {oldslots}تایی، با معیار فاصله {oldfar} خطای بزرگ و با معیار دامنهٔ قیمت {oldwide} خطای بزرگ داشتیم. با افزودن {more} جای دیگر، به‌ترتیب {far} و {wide} خطای بزرگ به فهرست‌ها اضافه شد. فقط یک معامله در هر دو گروه تازه بود.",
+      "details": "کدام پرونده‌ها به هر فهرست اضافه شدند؟",
+      "article": "fa/writing/avm-vs-appraisal.html",
+      "casesFile": "هر دو رتبه‌بندی برای {total} معامله (CSV)",
+      "referencesFile": "مشخصات دو پژوهش و مجموعه‌داده (RIS)"
     },
     "ar": {
       "name": "أحمدرضا صمدي",
@@ -136,10 +146,18 @@
       "sales": "بيانات المبيعات من UCI",
       "decide": "ما الذي يجب تثبيته؟",
       "next": "ثبّت القرارات الأصلية وتعريف الخطأ قبل أي تصحيح. غيّر فقط قاعدة اختيار الملفات. إذا تغيّرت إجابات النموذج أيضًا، فقارن النموذجين على حالات الاختبار نفسها.",
-      "more": "قارن نموذجين حسب حجم العمل لديك"
+      "more": "قارن نموذجين حسب حجم العمل لديك",
+      "change": "عند مراجعة {oldslots} ملفًا، ضمّت قائمة المسافة {oldfar} خطأً كبيرًا وقائمة نطاق الأسعار {oldwide} أخطاء كبيرة. ومع زيادة السعة بمقدار {more} ملفًا، أضيف خطآن كبيران إلى قائمة المسافة و{wide} أخطاء كبيرة إلى قائمة نطاق الأسعار. لم تشترك المجموعتان المضافتان إلا في صفقة واحدة.",
+      "details": "ما الملفات التي أضيفت إلى كل قائمة؟",
+      "article": "ar/writing/ai-human-review-real-estate.html",
+      "casesFile": "ترتيب الصفقات الـ{total} بكلتا الطريقتين (CSV)",
+      "referencesFile": "بيانات الاستشهاد بالدراستين ومجموعة البيانات (RIS)"
     }
   },
   "sources": {
-    "examples.csv": "b31248d2dbf324de638c2d9ce529a6edda72f8f512bb8b801820f2fdaf51fd8a"
-  }
+    "examples.csv": "b31248d2dbf324de638c2d9ce529a6edda72f8f512bb8b801820f2fdaf51fd8a",
+    "review-capacity.csv": "a4a928957b858391b29192c9931d5215099a3d9edaf857ff05f09ce78bbc39ec",
+    "property-sources.ris": "7a82a94c153543199774c43444ff6addddd456ccac26a063cc59ab7ac63ab207"
+  },
+  "modified": "2026-12-30T07:53:57+03:30"
 }

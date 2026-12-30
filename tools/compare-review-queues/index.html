@@ -27,7 +27,7 @@
       "name": "Compare review queues with missing labels",
       "description": "Compare two AI review queues with missing labels. Ahmadreza Samadi shows which files to check first and when the remaining cases cannot change the winner.",
       "datePublished": "2026-12-30T06:29:54+03:30",
-      "dateModified": "2026-12-30T06:29:54+03:30",
+      "dateModified": "2026-12-30T07:53:57+03:30",
       "breadcrumb": {
         "@id": "https://a-samadi.com/tools/compare-review-queues/#breadcrumbs"
       },
@@ -146,7 +146,9 @@
 <div class="explain">
 <section id="example"><h2>Why did the tie require all 25 checks?</h2>
 <p>I used 157 historical sales in Taiwan. Each unit price estimate was the median of the five nearest earlier sales. A large error was a gap of at least 20% of the recorded unit price. Both rules selected 45 estimates across four periods.</p><p>A ranked files by distance to the fifth nearest sale, farthest first. B ranked them by price range, widest first. The lists shared 20 files with 7 large errors. The files unique to A contained 8 large errors. For B to win, its 25 new files must contain at least 9 errors. A wins as soon as 18 of those files are confirmed free of large errors.</p><p>The new files actually had 8 large errors and 17 other estimates. Each list selected 15 large errors. With even one new label missing, the tie was still uncertain. Checking outside both lists revealed 14 more large errors that neither rule selected.</p>
-<p><strong>Stop early only if the question is which list contains more errors. To learn what both lists miss, also check cases outside them.</strong></p></section>
+<p><strong>Stop early only if the question is which list contains more errors. To learn what both lists miss, also check cases outside them.</strong></p>
+<p id="more-reviews">With 29 places, the distance rule selected 13 large errors and the price range rule selected 9. Expanding both lists by 16 places brought in 2 more large errors by distance and 6 by price range. Only one sale appeared in both groups of additional files. <a href="https://a-samadi.com/writing/property-data-enrichment.html#more-reviews">Which files entered each list?</a></p>
+<p><a href="https://a-samadi.com/tools/compare-review-queues/review-capacity.csv" download>All 157 sales and both rankings (CSV)</a> · <a href="https://a-samadi.com/tools/compare-review-queues/property-sources.ris" download>Two studies and the dataset (RIS)</a></p></section>
 <section id="research"><h2>When can a support team stop earlier?</h2>
 <p>I kept a word classifier fixed on 3,080 English BANKING77 requests. A selected disagreements with a second classifier. B selected small gaps between the top two scores. Each queue had 351 requests. An error here means a mismatch with the supplied category.</p><p>Of 172 requests unique to B, 103 had mismatches. A alone had 98. Once the team finds the 99th mismatch among B’s new requests, B must lead. Checking them all gives the exact difference of 5. The order of checks determines when that threshold is reached.</p>
 <p><a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/review-switch-v1.0.0/review-switch/README.md">Study and source code</a> · <a href="https://a-samadi.com/tools/compare-review-queues/examples.csv">48 worked comparisons (CSV)</a></p>

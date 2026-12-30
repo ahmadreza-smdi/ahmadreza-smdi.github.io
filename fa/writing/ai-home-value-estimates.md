@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/writing/ai-home-value-estimates.html"
 language: "fa"
 title: "چطور برآورد هوش مصنوعی از قیمت خانه را با معاملات بسنجیم؟"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/writing/ai-home-value-estimates.html#article", "datePublished": "2026-10-03", "dateModified": "2026-12-30T02:32:43+03:30"}, {"entity": "https://a-samadi.com/fa/writing/ai-home-value-estimates.html", "dateModified": "2026-12-30T02:32:43+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/writing/ai-home-value-estimates.html#article", "datePublished": "2026-10-03", "dateModified": "2026-12-30T07:53:57+03:30"}, {"entity": "https://a-samadi.com/fa/writing/ai-home-value-estimates.html", "dateModified": "2026-12-30T07:53:57+03:30"}]
 ---
 
 تحلیل · هوش مصنوعی در املاک
@@ -59,6 +59,12 @@ dates: [{"entity": "https://a-samadi.com/fa/writing/ai-home-value-estimates.html
 ### ارتباط این موضوع با کار من
 
 من هم‌بنیان‌گذار و مدیر ارشد فناوری [Appraiva](https://a-samadi.com/fa/work/appraiva.html) هستم؛ شرکتی آمریکایی در کلیولند، اوهایو. از دبی به‌صورت دورکار فعالیت می‌کنم. Appraiva ابزارهای هوش مصنوعی می‌سازد که با تحلیل تصاویر و داده‌های غنی‌شدهٔ املاک به سرمایه‌گذاران و توسعه‌دهندگان املاک کمک می‌کنند املاک مسئله‌دار و خارج از بازار را پیدا کنند.
+
+### آیا دو فهرست با تعداد خطای برابر، یک گروه از خانه‌ها را نشان می‌دهند؟
+
+در بررسی احمدرضا صمدی با کمک هوش مصنوعی روی ۱۵۷ معاملهٔ تاریخی تایوان، هر دو روش ۱۵ خطای بزرگ را در ۴۵ پرونده جای دادند. اما وقتی ظرفیت از ۲۹ به ۴۵ رسید، از ۱۶ معامله‌ای که به هر فهرست اضافه شد فقط یکی مشترک بود. با معیار فاصله تا پنجمین معاملهٔ نزدیک، ۲ خطای بزرگ دیگر به فهرست رسید و با معیار اختلاف بیشترین و کمترین قیمت پنج معامله، ۶ خطا. [روش انتخاب پرونده‌ها و جدول هر دو فهرست](https://a-samadi.com/fa/writing/avm-vs-appraisal.html#more-reviews)
+
+در این محاسبه با [داده‌های ارزش‌گذاری ملک تایوان](https://archive.ics.uci.edu/dataset/477/real+estate+valuation+data+set)، خطای بزرگ یعنی برآورد قیمت هر واحد مساحت دست‌کم ۲۰٪ با قیمت ثبت‌شده اختلاف داشته باشد. نمی‌دانیم اگر کارشناس این پرونده‌ها را می‌دید، چند برآورد را اصلاح می‌کرد. [دریافت مشخصات دو پژوهش و دادهٔ اصلی (RIS)](https://a-samadi.com/tools/compare-review-queues/property-sources.ris)
 
 ### سه پرسش پیش از اعتماد به برآورد
 

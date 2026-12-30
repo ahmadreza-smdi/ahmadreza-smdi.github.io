@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/writing/avm-vs-appraisal.html"
 language: "fa"
 title: "تفاوت مدل ارزش‌گذاری خودکار ملک و ارزیابی کارشناس چیست؟"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/writing/avm-vs-appraisal.html#article", "datePublished": "2026-10-20T18:56:08+03:30", "dateModified": "2026-12-30T06:29:54+03:30"}, {"entity": "https://a-samadi.com/fa/writing/avm-vs-appraisal.html", "dateModified": "2026-12-30T06:29:54+03:30"}, {"entity": "https://a-samadi.com/fa/writing/avm-vs-appraisal.html", "dateModified": "2026-12-30T06:29:54+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/writing/avm-vs-appraisal.html#article", "datePublished": "2026-10-20T18:56:08+03:30", "dateModified": "2026-12-30T07:53:57+03:30"}, {"entity": "https://a-samadi.com/fa/writing/avm-vs-appraisal.html", "dateModified": "2026-12-30T07:53:57+03:30"}, {"entity": "https://a-samadi.com/fa/writing/avm-vs-appraisal.html", "dateModified": "2026-12-30T07:53:57+03:30"}]
 ---
 
 داده برای تصمیم‌های ملکی
@@ -87,6 +87,14 @@ RICS طیفی از دخالت خودکار و انسانی را در ارزیا�
 اگر به‌جای فاصله، اختلاف بیشترین و کمترین قیمت پنج معامله را ملاک بگیریم، [تعداد خطاهای بزرگ در فهرست به ۹ می‌رسد](https://github.com/ahmadreza-smdi/ai-decision-check/blob/valuation-review-v1.0.0/property/review/results.csv). دو فهرست فقط ۸ پروندهٔ مشترک داشتند. برای سنجش کیفیت برآورد، نمونه‌ای از پرونده‌های کنارگذاشته‌شده را هم بررسی کنید. این آزمایش نشان نمی‌دهد کارشناس چند خطا را اصلاح می‌کند.
 
 با ظرفیت ۴۵ پرونده، هر دو فهرست ۱۵ خطای بزرگ دارند. [برای اثبات تساوی چند پروندهٔ تازه باید بررسی شود؟](https://a-samadi.com/fa/tools/compare-review-queues/)
+
+### با بازبینی ۱۶ پروندهٔ بیشتر، چند خطای دیگر به فهرست رسید؟
+
+در آزمایشم روی ۱۵۷ معاملهٔ تاریخی تایوان، ظرفیت بازبینی را از ۲۹ به ۴۵ پرونده رساندم. به فهرست مبتنی بر فاصله ۲ خطای بزرگ دیگر اضافه شد و به فهرست مبتنی بر دامنهٔ قیمت ۶ خطای بزرگ دیگر. روش دوم در ابتدا ۴ خطا کمتر داشت. در پایان، هر دو به ۱۵ خطا رسیدند. [رتبهٔ هر معامله را در دو فهرست مقایسه کنید (CSV)](https://a-samadi.com/tools/compare-review-queues/review-capacity.csv).
+
+برآوردها را ثابت نگه داشتم. در هر یک از چهار دوره، سهم بازبینی را از ۲۰٪ به ۳۰٪ رساندم و هر بار تعداد پرونده‌ها را رو به پایین گرد کردم. در هر ستون گروه، ردیف‌های دارای مقدار added را جدا کنید. برای خواندن قیمت‌ها در واحد اصلی، اعداد ستون‌هایی را که نامشان به x100 ختم می‌شود بر ۱۰۰ تقسیم کنید. فقط معاملهٔ ۳۷۸ در هر دو گروه ۱۶تایی است. در [رتبه‌بندی اولیه](https://github.com/ahmadreza-smdi/ai-decision-check/blob/valuation-review-v1.0.0/property/review/trace.csv)، هنگام تساوی به شناسهٔ کوچک‌تر اولویت دادم. جابه‌جایی موارد هم‌امتیاز در مرز این فهرست‌ها تعداد خطاها را تغییر نمی‌دهد.
+
+تحلیل احمدرضا صمدی با کمک هوش مصنوعی بر پایهٔ [داده‌های ارزش‌گذاری ملک از آی‌چنگ یه](https://archive.ics.uci.edu/dataset/477/real+estate+valuation+data+set). در جدول، مواردی را علامت زدم که برآورد قیمت هر واحد مساحت دست‌کم ۲۰٪ با قیمت ثبت‌شده اختلاف داشت. داده‌ها و جدول با [مجوز CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) منتشر شده‌اند. [دریافت مشخصات دو پژوهش و مجموعه‌داده برای ارجاع (RIS)](https://a-samadi.com/tools/compare-review-queues/property-sources.ris)
 
 ### پیش از مقایسهٔ قیمت‌ها، چطور پروندهٔ درست را پیدا کنیم؟
 

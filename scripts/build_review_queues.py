@@ -85,9 +85,54 @@ def cases(f):
             yield checked, errors, left, f['a'], lo, hi, status
 
 
+def expansion(root, config):
+    """Rebuild the four review lists from scores, using the original sale ID for ties."""
+    for name in ('review-capacity.csv', 'property-sources.ris'):
+        require(sha256((root / ROUTE / name).read_bytes()).hexdigest() == config['sources'][name],
+                'Recheck the valuation sources')
+    with (root / ROUTE / 'review-capacity.csv').open(encoding='utf-8', newline='') as stream:
+        sales = list(csv.DictReader(stream))
+    require(len(sales) == len({int(r['id']) for r in sales}) == 157, 'Check sale IDs')
+    periods = sorted({r['period'] for r in sales})
+    require(len(periods) == 4, 'Check the test periods')
+    for s in sales:
+        actual = int(s['unit_price_x100'])
+        require(actual > 0 and int(s['large_error']) == (5 * abs(int(s['estimate_x100']) - actual) >= actual),
+                'Check the unit price threshold')
+    require(sum(int(s['large_error']) for s in sales) == 37, 'Check all large errors')
+    counts = {}
+    groups = []
+    for rule, score in (('distance', 'distance_mm'), ('spread', 'price_range_x100')):
+        initial, extra = {}, {}
+        for period in periods:
+            batch = sorted((s for s in sales if s['period'] == period),
+                           key=lambda s: (-int(s[score]), int(s['id'])))
+            lower, upper = len(batch) // 5, 3 * len(batch) // 10
+            for cut in (lower, upper):
+                if batch[cut - 1][score] == batch[cut][score]:
+                    tied = [s for s in batch if s[score] == batch[cut][score]]
+                    require(len({s['large_error'] for s in tied}) == 1, 'Check tie sensitivity')
+            for rank, s in enumerate(batch, 1):
+                group = 'initial' if rank <= lower else 'added' if rank <= upper else 'outside'
+                require((int(s['places_20']), int(s['places_30']), int(s[rule + '_rank']), s[rule + '_group'])
+                        == (lower, upper, rank, group), 'Check each sale against its period')
+                if rank <= upper:
+                    dest = initial if rank <= lower else extra
+                    dest[int(s['id'])] = int(s['large_error'])
+        require((len(initial), len(extra)) == (29, 16), 'Review the capacity change')
+        counts[rule] = sum(initial.values()), sum(extra.values())
+        groups.append(set(extra))
+    require(counts == {'distance': (13, 2), 'spread': (9, 6)} and groups[0] & groups[1] == {378},
+            'Review the additional files')
+    return dict(oldslots=len(initial), more=len(extra), oldfar=counts['distance'][0],
+                oldwide=counts['spread'][0], far=counts['distance'][1], wide=counts['spread'][1])
+
+
+
 def outputs(root):
     config = json.loads((root / 'locales/review-queues.json').read_text(encoding='utf-8'))
     f = results(root, config)
+    f.update(expansion(root, config))
     grid = list(cases(f))
     require(len(grid) == 351, 'Review the number of cases')
     out = {p + ROUTE + 'index.html': render(root, config, f, grid, k).encode('utf-8')
@@ -129,7 +174,7 @@ def render(root, config, results, grid, lang):
     tool = {k: tool[k] for k in ('url', 'author', 'inLanguage', 'isPartOf', 'isAccessibleForFree')}
     tool.update({'@type': 'WebPage', '@id': page + '#page', 'name': d['title'],
                  'description': d['desc'], 'datePublished': config['created'],
-                 'dateModified': config['created'], 'breadcrumb': {'@id': crumb['@id']},
+                 'dateModified': config['modified'], 'breadcrumb': {'@id': crumb['@id']},
                  'citation': [study, UCI, PAPER]})
     if lang == 'en':
         tool['workTranslation'] = [{'@id': SITE + p + ROUTE + '#page'} for p in LANG.values() if p]
@@ -166,7 +211,9 @@ def render(root, config, results, grid, lang):
 <div class="explain">
 <section id="example"><h2>{text('example')}</h2>
 <p>{text('story')}</p><p>{text('forecast')}</p><p>{text('cross')}</p>
-<p><strong>{e('lesson')}</strong></p></section>
+<p><strong>{e('lesson')}</strong></p>
+<p id="more-reviews">{text('change')} <a href="{SITE}{e('article')}#more-reviews">{e('details')}</a></p>
+<p><a href="{SITE+ROUTE}review-capacity.csv" download>{text('casesFile')}</a> · <a href="{SITE+ROUTE}property-sources.ris" download>{e('referencesFile')}</a></p></section>
 <section id="research"><h2>{e('research')}</h2>
 <p>{text('observed')}</p><p>{text('test')}</p>
 <p><a href="{study}">{e('evidence')}</a> · <a href="{SITE+ROUTE}examples.csv">{e('data')}</a></p>

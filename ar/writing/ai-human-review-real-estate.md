@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/writing/ai-human-review-real-estate.html"
 language: "ar"
 title: "الذكاء الاصطناعي في قرارات العقار: متى يتوقف؟"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/writing/ai-human-review-real-estate.html#article", "datePublished": "2026-10-03", "dateModified": "2026-12-30T06:29:54+03:30"}, {"entity": "https://a-samadi.com/ar/writing/ai-human-review-real-estate.html", "dateModified": "2026-12-30T06:29:54+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/writing/ai-human-review-real-estate.html#article", "datePublished": "2026-10-03", "dateModified": "2026-12-30T07:53:57+03:30"}, {"entity": "https://a-samadi.com/ar/writing/ai-human-review-real-estate.html", "dateModified": "2026-12-30T07:53:57+03:30"}]
 ---
 
 تقنيات العقارات · مراجعة بشرية
@@ -71,6 +71,14 @@ dates: [{"entity": "https://a-samadi.com/ar/writing/ai-human-review-real-estate.
 عند إعطاء الأولوية لأكبر فرق بين أعلى سعر وأدناه في الصفقات الخمس، [شملت القائمة ٩ أخطاء كبيرة](https://github.com/ahmadreza-smdi/ai-decision-check/blob/valuation-review-v1.0.0/property/review/results.csv). ولم تشترك القائمتان إلا في ٨ ملفات. افحص عيّنة من الملفات المستبعدة أيضًا، فاختيار الملف لا يضمن تصحيح الخطأ.
 
 عندما تتّسع كل قائمة لـ٤٥ ملفًا، تضمّ كلّ منهما ١٥ خطأً كبيرًا. [كم ملفًا إضافيًا يلزم فحصه لإثبات التعادل؟](https://a-samadi.com/ar/tools/compare-review-queues/)
+
+### كم خطأً إضافيًا ظهر عند توسيع القائمة بمقدار ١٦ ملفًا؟
+
+في تجربتي على ١٥٧ صفقة عقارية سابقة في تايوان، رفعت سعة المراجعة من ٢٩ إلى ٤٥ ملفًا. أضاف ترتيب الصفقات حسب المسافة خطأين كبيرين، وأضاف ترتيبها حسب نطاق الأسعار ٦ أخطاء كبيرة. بدأت القائمة الثانية بأربعة أخطاء أقل وانتهت كل قائمة بـ١٥ خطأً. [قارن ترتيب كل صفقة بالطريقتين (CSV)](https://a-samadi.com/tools/compare-review-queues/review-capacity.csv).
+
+أبقيت التقديرات ثابتة ورفعت حصة المراجعة في كل فترة من الفترات الأربع من ٢٠٪ إلى ٣٠٪، مع حذف الكسر في كل مرة. اختر القيمة added في كل عمود للمجموعة على حدة. اقسم القيم في الأعمدة التي ينتهي اسمها بـx100 على ١٠٠ للحصول على الأسعار بوحدتها الأصلية. الصفقة ٣٧٨ وحدها مشتركة بين المجموعتين المضافتين. عند التعادل في [الترتيب الأصلي](https://github.com/ahmadreza-smdi/ai-decision-check/blob/valuation-review-v1.0.0/property/review/trace.csv) أعطيت الأولوية لرقم الصفقة الأصغر. تبادل المراكز عند حدود الاختيار هنا لا يغيّر عدد الأخطاء.
+
+تحليل أحمدرضا صمدي بمساعدة الذكاء الاصطناعي، استنادًا إلى [بيانات تقييم العقارات التي أعدّها آي تشنغ يه](https://archive.ics.uci.edu/dataset/477/real+estate+valuation+data+set). وضعت علامة على التقديرات التي تختلف عن سعر وحدة المساحة المسجّل بنسبة ٢٠٪ على الأقل. البيانات والجدول المشتق منها متاحان بموجب [رخصة CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [تنزيل بيانات الاستشهاد بالدراستين ومجموعة البيانات (RIS)](https://a-samadi.com/tools/compare-review-queues/property-sources.ris).
 
 ### كم يستغرق العثور على ملف الإعلان الصحيح؟
 

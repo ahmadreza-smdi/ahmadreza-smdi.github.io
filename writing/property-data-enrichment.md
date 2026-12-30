@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/writing/property-data-enrichment.html"
 language: "en"
 title: "How does property data enrichment connect the right records?"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/writing/property-data-enrichment.html#article", "datePublished": "2026-10-10T20:30:06+03:30", "dateModified": "2026-12-30T06:29:54+03:30"}, {"entity": "https://a-samadi.com/writing/property-data-enrichment.html", "dateModified": "2026-12-30T06:29:54+03:30"}]
+dates: [{"entity": "https://a-samadi.com/writing/property-data-enrichment.html#article", "datePublished": "2026-10-10T20:30:06+03:30", "dateModified": "2026-12-30T07:53:57+03:30"}, {"entity": "https://a-samadi.com/writing/property-data-enrichment.html", "dateModified": "2026-12-30T07:53:57+03:30"}]
 ---
 
 Practical guide · Property data
@@ -135,6 +135,14 @@ In my [review test on 157 historical sales in Taiwan](https://github.com/ahmadre
 Ranking by the price range of the five sales instead [put 9 large errors on the list](https://github.com/ahmadreza-smdi/ai-decision-check/blob/valuation-review-v1.0.0/property/review/results.csv). The two lists shared just 8 files. Check a sample of the excluded files before relying on either rule. Selection does not show how many errors a reviewer would correct.
 
 With 45 places, both lists contain 15 large errors. [How many more files do you need to check to establish the tie?](https://a-samadi.com/tools/compare-review-queues/)
+
+### Which errors reached the next 16 places?
+
+In my test on 157 historical sales in Taiwan, expanding the review list from 29 to 45 files brought in 2 more large errors by distance and 6 by price range. The second list started four errors behind. Both ended with 15. [Compare the two rankings for every sale (CSV)](https://a-samadi.com/tools/compare-review-queues/review-capacity.csv).
+
+I kept the estimates fixed and raised the share selected in each of four periods from 20% to 30%, rounding down each time. Filter each group column separately to “added”. To read prices in the original units, divide columns ending in x100 by 100. Only sale 378 appears in both sets of 16. The [original rankings](https://github.com/ahmadreza-smdi/ai-decision-check/blob/valuation-review-v1.0.0/property/review/trace.csv) break ties by lower sale ID. Ties at these cutoffs do not change the error counts.
+
+Analysis by Ahmadreza Samadi with AI assistance. I used [I-Cheng Yeh’s Real Estate Valuation data](https://archive.ics.uci.edu/dataset/477/real+estate+valuation+data+set) to calculate ranks and flag estimates at least 20% above or below the recorded unit price. Data and derived table under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Import the two studies and dataset (RIS)](https://a-samadi.com/tools/compare-review-queues/property-sources.ris).
 
 ### How can a false match survive a property data check?
 

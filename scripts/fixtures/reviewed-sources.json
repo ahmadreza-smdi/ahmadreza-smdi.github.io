@@ -29,7 +29,7 @@
     }
   },
   "ar/writing/ai-human-review-real-estate.html": {
-    "prose_sha256": "751151c7f5edb991b3edd57d9897e314c665844643d2442cfa7ef1db678f1ff3",
+    "prose_sha256": "3a270b07b0de69e2cb3dcdb8fe2bcb2b6f895bf9d33ec448f0fd479ce209323f",
     "references": [
       "https://www.nist.gov/itl/ai-risk-management-framework",
       "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
@@ -54,7 +54,12 @@
       "https://a-samadi.com/ar/tools/#finish",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/valuation-review-v1.0.0/property/review/README.ar.md",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/valuation-review-v1.0.0/property/review/results.csv",
-      "https://a-samadi.com/ar/tools/compare-review-queues/"
+      "https://a-samadi.com/ar/tools/compare-review-queues/",
+      "https://a-samadi.com/tools/compare-review-queues/review-capacity.csv",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/valuation-review-v1.0.0/property/review/trace.csv",
+      "https://archive.ics.uci.edu/dataset/477/real+estate+valuation+data+set",
+      "https://creativecommons.org/licenses/by/4.0/",
+      "https://a-samadi.com/tools/compare-review-queues/property-sources.ris"
     ],
     "passages": [
       {
@@ -169,6 +174,26 @@
         "sha256": "90a8e6e2cfaf82626e283d501745c1f4b1de29e128d88f0f387286081e6b6ad4",
         "sources": [
           "https://a-samadi.com/ar/tools/compare-review-queues/"
+        ]
+      },
+      {
+        "sha256": "2b4fb62b43446a2141ebe11cafbe245a4fc9c27a2a18df3928a156367fd4919f",
+        "sources": [
+          "https://a-samadi.com/tools/compare-review-queues/review-capacity.csv"
+        ]
+      },
+      {
+        "sha256": "e778b90a4c6d1eb859c8423fc9dba836679a1448772b9771efab1a5120d44c9e",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/valuation-review-v1.0.0/property/review/trace.csv"
+        ]
+      },
+      {
+        "sha256": "eaaebd478f545dcb8be047a63f3c90a6ee85917e0579e33dc3b18e2ce72de38f",
+        "sources": [
+          "https://archive.ics.uci.edu/dataset/477/real+estate+valuation+data+set",
+          "https://creativecommons.org/licenses/by/4.0/",
+          "https://a-samadi.com/tools/compare-review-queues/property-sources.ris"
         ]
       }
     ]
@@ -918,7 +943,7 @@
     }
   },
   "fa/writing/ai-home-value-estimates.html": {
-    "prose_sha256": "919c20a74a59988125f108df0b584af613456dd8c9cead67f49b772463d872dd",
+    "prose_sha256": "84678643264a390c40711adeb8a733b29d7e96de601ba26388728dc28e8a2810",
     "references": [
       "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
       "https://www.zillow.com/zestimate/",
@@ -943,7 +968,10 @@
       "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#repair",
       "/fa/writing/property-comparables-evidence.html",
       "/fa/writing/avm-vs-appraisal.html",
-      "https://a-samadi.com/fa/tools/#finish"
+      "https://a-samadi.com/fa/tools/#finish",
+      "https://a-samadi.com/fa/writing/avm-vs-appraisal.html#more-reviews",
+      "https://archive.ics.uci.edu/dataset/477/real+estate+valuation+data+set",
+      "https://a-samadi.com/tools/compare-review-queues/property-sources.ris"
     ],
     "passages": [
       {
@@ -1064,6 +1092,19 @@
         "sources": [
           "https://a-samadi.com/fa/tools/#finish"
         ]
+      },
+      {
+        "sha256": "4dc2dc2196d5a1a80e90f20950d9886925f9256d6a9b7218033b3f6286d0fb48",
+        "sources": [
+          "https://a-samadi.com/fa/writing/avm-vs-appraisal.html#more-reviews"
+        ]
+      },
+      {
+        "sha256": "5ae1d6223bda577f7081c9b3eb9b14ea69ac2ab5ffde0d298aaf0d9239b06b9b",
+        "sources": [
+          "https://archive.ics.uci.edu/dataset/477/real+estate+valuation+data+set",
+          "https://a-samadi.com/tools/compare-review-queues/property-sources.ris"
+        ]
       }
     ]
   },
@@ -1159,7 +1200,7 @@
     }
   },
   "fa/writing/avm-vs-appraisal.html": {
-    "prose_sha256": "8b1ff2170b88b98a4cf585d4d75c12c6a63330119b828b2f0df02be98481e160",
+    "prose_sha256": "0ba15affa0f769cc3b8cd80b0b79ba5c33f04ca32dcaa97b84d1c5b6940c2418",
     "references": [
       "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
       "https://www.zillow.com/zestimate/",
@@ -1169,7 +1210,12 @@
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/comparable-sales-v1.0.0/property/comparables/README.fa.md",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/valuation-review-v1.0.0/property/review/README.fa.md",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/valuation-review-v1.0.0/property/review/results.csv",
-      "https://a-samadi.com/fa/tools/compare-review-queues/"
+      "https://a-samadi.com/fa/tools/compare-review-queues/",
+      "https://a-samadi.com/tools/compare-review-queues/review-capacity.csv",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/valuation-review-v1.0.0/property/review/trace.csv",
+      "https://archive.ics.uci.edu/dataset/477/real+estate+valuation+data+set",
+      "https://creativecommons.org/licenses/by/4.0/",
+      "https://a-samadi.com/tools/compare-review-queues/property-sources.ris"
     ],
     "passages": [
       {
@@ -1215,6 +1261,26 @@
         "sources": [
           "https://a-samadi.com/fa/tools/compare-review-queues/"
         ]
+      },
+      {
+        "sha256": "55c4ed7afcf786a4f3d2ced69a47cef7fa426e8e95b458f4d052acd2531b3a4b",
+        "sources": [
+          "https://a-samadi.com/tools/compare-review-queues/review-capacity.csv"
+        ]
+      },
+      {
+        "sha256": "06d3f3aa5c41e442fbb1ed03823a729a10da17e9aef15838f1b1e6c6e2e52644",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/valuation-review-v1.0.0/property/review/trace.csv"
+        ]
+      },
+      {
+        "sha256": "64231cd37458cb5429a3ecae57e894b4da41ca72d0a8b421287d0db90183e1d1",
+        "sources": [
+          "https://archive.ics.uci.edu/dataset/477/real+estate+valuation+data+set",
+          "https://creativecommons.org/licenses/by/4.0/",
+          "https://a-samadi.com/tools/compare-review-queues/property-sources.ris"
+        ]
       }
     ],
     "opening": {
@@ -1223,7 +1289,7 @@
         "https://www.zillow.com/zestimate/",
         "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/valuation-standards/automated-valuation-models"
       ],
-      "modified": "2026-12-30T06:29:54+03:30",
+      "modified": "2026-12-30T07:53:57+03:30",
       "article_citations": [
         "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
         "https://www.zillow.com/zestimate/",
@@ -4914,7 +4980,7 @@
     ]
   },
   "writing/property-data-enrichment.html": {
-    "prose_sha256": "edbd2531adab3c317a37b779d691e61ad9cda391175869c27b110684b2f70ca6",
+    "prose_sha256": "32005482a33943d456efb56f8ec783feb610016cbe72e6a5a5015681e86bcd7e",
     "references": [
       "https://a-samadi.com/studies/business-ai/#photo-test",
       "/about.html",
@@ -4937,7 +5003,12 @@
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/comparable-sales-v1.0.0/property/comparables/README.md",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/valuation-review-v1.0.0/property/review/README.md",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/valuation-review-v1.0.0/property/review/results.csv",
-      "https://a-samadi.com/tools/compare-review-queues/"
+      "https://a-samadi.com/tools/compare-review-queues/",
+      "https://a-samadi.com/tools/compare-review-queues/review-capacity.csv",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/valuation-review-v1.0.0/property/review/trace.csv",
+      "https://archive.ics.uci.edu/dataset/477/real+estate+valuation+data+set",
+      "https://creativecommons.org/licenses/by/4.0/",
+      "https://a-samadi.com/tools/compare-review-queues/property-sources.ris"
     ],
     "passages": [
       {
@@ -5050,6 +5121,26 @@
         "sha256": "601cbade37c879597ca2a89ce4bdb34bda4f925d522dc38a06c829507705de08",
         "sources": [
           "https://a-samadi.com/tools/compare-review-queues/"
+        ]
+      },
+      {
+        "sha256": "5874d55b7fdf3159db66e2e115854fcd225e8557abd8f54c24c4a7dbd89a37e3",
+        "sources": [
+          "https://a-samadi.com/tools/compare-review-queues/review-capacity.csv"
+        ]
+      },
+      {
+        "sha256": "272374515117034217ced971cd50db36a8179bd4559f8aab1359e18d1c7990a8",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/valuation-review-v1.0.0/property/review/trace.csv"
+        ]
+      },
+      {
+        "sha256": "5a917c316539ff319198460cc4e32d8e1af0761adc2658cab697d12922af5ffc",
+        "sources": [
+          "https://archive.ics.uci.edu/dataset/477/real+estate+valuation+data+set",
+          "https://creativecommons.org/licenses/by/4.0/",
+          "https://a-samadi.com/tools/compare-review-queues/property-sources.ris"
         ]
       }
     ]
@@ -14950,7 +15041,7 @@
     ]
   },
   "tools/compare-review-queues/index.html": {
-    "prose_sha256": "e9aab57b65c320c89cef266e342b41f3b0fa93014adda7fb50d13f23d75d96c1",
+    "prose_sha256": "39202a81753ede61ce86f58301fec15261b8cab56108aeb9c919f35df81fe34d",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/tools/compare-review-queues/#cases",
@@ -14964,7 +15055,10 @@
       "https://aclanthology.org/2020.nlp4convai-1.5/",
       "https://creativecommons.org/licenses/by/4.0/",
       "https://a-samadi.com/tools/",
-      "https://a-samadi.com/tools/compare-ai-models/"
+      "https://a-samadi.com/tools/compare-ai-models/",
+      "https://a-samadi.com/writing/property-data-enrichment.html#more-reviews",
+      "https://a-samadi.com/tools/compare-review-queues/review-capacity.csv",
+      "https://a-samadi.com/tools/compare-review-queues/property-sources.ris"
     ],
     "passages": [
       {
@@ -15014,11 +15108,24 @@
           "https://a-samadi.com/tools/",
           "https://a-samadi.com/tools/compare-ai-models/"
         ]
+      },
+      {
+        "sha256": "53df02bc5c1f7f91b9cb5904132b0d50632e8faf4824b701f1a78259ed92c4b8",
+        "sources": [
+          "https://a-samadi.com/writing/property-data-enrichment.html#more-reviews"
+        ]
+      },
+      {
+        "sha256": "e5a7c7a0c3f669f5ca2100fe2fc83b218e2a703900cb569104911a53bf542a5c",
+        "sources": [
+          "https://a-samadi.com/tools/compare-review-queues/review-capacity.csv",
+          "https://a-samadi.com/tools/compare-review-queues/property-sources.ris"
+        ]
       }
     ]
   },
   "fa/tools/compare-review-queues/index.html": {
-    "prose_sha256": "a418a1cc860a0166f6b41a16a90523c4ae44f4cb1902d0beba1d1e7bbad0d24d",
+    "prose_sha256": "1fe6d4006bb37d7e8c84a8a50714680502a08f5ee5246dcc56d7107b7b51e7ac",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/fa/tools/compare-review-queues/#cases",
@@ -15032,7 +15139,10 @@
       "https://aclanthology.org/2020.nlp4convai-1.5/",
       "https://creativecommons.org/licenses/by/4.0/",
       "https://a-samadi.com/fa/tools/",
-      "https://a-samadi.com/fa/tools/compare-ai-models/"
+      "https://a-samadi.com/fa/tools/compare-ai-models/",
+      "https://a-samadi.com/fa/writing/avm-vs-appraisal.html#more-reviews",
+      "https://a-samadi.com/tools/compare-review-queues/review-capacity.csv",
+      "https://a-samadi.com/tools/compare-review-queues/property-sources.ris"
     ],
     "passages": [
       {
@@ -15082,11 +15192,24 @@
           "https://a-samadi.com/fa/tools/",
           "https://a-samadi.com/fa/tools/compare-ai-models/"
         ]
+      },
+      {
+        "sha256": "13d4ffe3133f78a148bd6573c50fe7aef73b72d3c5fafddf2cead64a27247731",
+        "sources": [
+          "https://a-samadi.com/fa/writing/avm-vs-appraisal.html#more-reviews"
+        ]
+      },
+      {
+        "sha256": "ed0c38cf774e6347c7032fe2c728b7727206c071978bd7cb31ab68ca8ac1e617",
+        "sources": [
+          "https://a-samadi.com/tools/compare-review-queues/review-capacity.csv",
+          "https://a-samadi.com/tools/compare-review-queues/property-sources.ris"
+        ]
       }
     ]
   },
   "ar/tools/compare-review-queues/index.html": {
-    "prose_sha256": "67014a0598e97bfb679cae3c59e0ad21f14d42bf80b3d6b61edffe6f8346a64c",
+    "prose_sha256": "e9c79f641a48baaa3f0eba612ca21f2cd04714affa6384ae777646afa6344af3",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/ar/tools/compare-review-queues/#cases",
@@ -15100,7 +15223,10 @@
       "https://aclanthology.org/2020.nlp4convai-1.5/",
       "https://creativecommons.org/licenses/by/4.0/",
       "https://a-samadi.com/ar/tools/",
-      "https://a-samadi.com/ar/tools/compare-ai-models/"
+      "https://a-samadi.com/ar/tools/compare-ai-models/",
+      "https://a-samadi.com/ar/writing/ai-human-review-real-estate.html#more-reviews",
+      "https://a-samadi.com/tools/compare-review-queues/review-capacity.csv",
+      "https://a-samadi.com/tools/compare-review-queues/property-sources.ris"
     ],
     "passages": [
       {
@@ -15149,6 +15275,19 @@
         "sources": [
           "https://a-samadi.com/ar/tools/",
           "https://a-samadi.com/ar/tools/compare-ai-models/"
+        ]
+      },
+      {
+        "sha256": "7c7ea272fbbabcb5a3fc79098174d807c4054e3eb442c28a0e84a6302c5bc32a",
+        "sources": [
+          "https://a-samadi.com/ar/writing/ai-human-review-real-estate.html#more-reviews"
+        ]
+      },
+      {
+        "sha256": "c8fd426089ddd939e20b9d5a31a4a0ab6a3f087d4afcd8ddaf224f5f6899fb3b",
+        "sources": [
+          "https://a-samadi.com/tools/compare-review-queues/review-capacity.csv",
+          "https://a-samadi.com/tools/compare-review-queues/property-sources.ris"
         ]
       }
     ]
