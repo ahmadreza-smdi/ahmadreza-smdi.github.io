@@ -28,14 +28,15 @@
       "name": "برای مقایسهٔ دو فهرست چند بررسی لازم است؟",
       "description": "برای مقایسهٔ دو روش بازبینی خروجی هوش مصنوعی چند پرونده را باید بررسی کنیم؟ احمدرضا صمدی با مثال قیمت ملک و پشتیبانی مشتری روش محاسبه را نشان می‌دهد.",
       "datePublished": "2026-12-30T06:29:54+03:30",
-      "dateModified": "2026-12-30T07:53:57+03:30",
+      "dateModified": "2026-12-30T08:22:49+03:30",
       "breadcrumb": {
         "@id": "https://a-samadi.com/fa/tools/compare-review-queues/#breadcrumbs"
       },
       "citation": [
         "https://github.com/ahmadreza-smdi/ai-decision-check/blob/review-switch-v1.0.0/review-switch/README.fa.md",
         "https://doi.org/10.24432/C5J30W",
-        "https://aclanthology.org/2020.nlp4convai-1.5/"
+        "https://aclanthology.org/2020.nlp4convai-1.5/",
+        "https://github.com/ahmadreza-smdi/ai-decision-check/blob/7c6285cb913ab121813df8bb55e24603bd4deab0/property/extra-reviews/README.fa.md"
       ],
       "translationOfWork": {
         "@id": "https://a-samadi.com/tools/compare-review-queues/#page"
@@ -130,7 +131,7 @@
 <h1>برای مقایسهٔ دو فهرست چند بررسی لازم است؟</h1>
 <p>اگر یک فهرست را بررسی کرده‌اید، از پرونده‌هایی شروع کنید که فقط در فهرست دوم هستند. در آزمایش من با قیمت ملک، بررسی ۲۵ پروندهٔ تازه برای اثبات تساوی کافی بود. حتی اگر هر ۸۷ پروندهٔ بیرون دو فهرست هم خطای بزرگ داشتند، نتیجهٔ مقایسه تغییر نمی‌کرد.</p>
 <p class="note"><a href="https://a-samadi.com/fa/about.html">احمدرضا صمدی</a> · بازبینی انسانی تصمیم‌های خودکار</p>
-<p><a href="https://a-samadi.com/fa/tools/compare-review-queues/#cases">سه حالت را امتحان کنید</a> · <a href="https://a-samadi.com/fa/tools/compare-review-queues/#example">روش محاسبه</a> · <a href="https://a-samadi.com/fa/tools/compare-review-queues/#research">مثال پشتیبانی</a></p></div>
+<p><a href="https://a-samadi.com/fa/tools/compare-review-queues/#cases">سه حالت را امتحان کنید</a> · <a href="https://a-samadi.com/fa/tools/compare-review-queues/#example">روش محاسبه</a> · <a href="https://a-samadi.com/fa/tools/compare-review-queues/#next-reviews">انتخاب پرونده‌های بعدی</a> · <a href="https://a-samadi.com/fa/tools/compare-review-queues/#research">مثال پشتیبانی</a></p></div>
 <div class="pair">
 <section class="sheet" id="cases"><h2>بعد از بررسی ۲۰ پرونده از ۲۵ پرونده می‌توانیم متوقف شویم؟</h2>
 <p>فهرست فعلی را A و فهرست پیشنهادی را B بنامیم. فهرست A شامل ۱۵ خطای بزرگ است. از این خطاها ۷ مورد در B هم هستند. فهرست B علاوه بر موارد مشترک، ۲۵ پروندهٔ تازه دارد. سه نتیجهٔ فرضی برای ۲۰ بررسی اول را ببینید. در هر حالت هنوز ۵ پرونده مانده است.</p>
@@ -145,6 +146,11 @@
 <p><strong>اگر فقط تعداد خطاهای دو فهرست را مقایسه می‌کنید، گاهی می‌توان زودتر متوقف شد. برای پیدا کردن خطاهایی که از چشم هر دو روش دور مانده‌اند، بیرون فهرست‌ها را هم بررسی کنید.</strong></p>
 <p id="more-reviews">در فهرست ۲۹تایی، با معیار فاصله ۱۳ خطای بزرگ و با معیار دامنهٔ قیمت ۹ خطای بزرگ داشتیم. با افزودن ۱۶ جای دیگر، به‌ترتیب ۲ و ۶ خطای بزرگ به فهرست‌ها اضافه شد. فقط یک معامله در هر دو گروه تازه بود. <a href="https://a-samadi.com/fa/writing/avm-vs-appraisal.html#more-reviews">کدام پرونده‌ها به هر فهرست اضافه شدند؟</a></p>
 <p><a href="https://a-samadi.com/tools/compare-review-queues/review-capacity.csv" download>هر دو رتبه‌بندی برای ۱۵۷ معامله (CSV)</a> · <a href="https://a-samadi.com/tools/compare-review-queues/property-sources.ris" download>مشخصات دو پژوهش و مجموعه‌داده (RIS)</a></p></section>
+<section id="next-reviews"><h2>اگر ۲۹ پروندهٔ اول از قبل انتخاب شده باشند، چه کنیم؟</h2>
+<p>در بررسی احمدرضا صمدی روی ۱۵۷ معاملهٔ تاریخی تایوان، ۲۹ پروندهٔ اول بر اساس فاصله انتخاب شده بودند. برای ۱۶ جای تازه، ادامه با معیار فاصله ۲ خطای بزرگ دیگر را به فهرست آورد و تغییر معیار به دامنهٔ قیمت ۵ خطای بزرگ دیگر را.</p><p>عدد ۶ در مثال قبلی مربوط به فهرستی است که از ابتدا با دامنهٔ قیمت انتخاب شد. وقتی همان ۲۹ پروندهٔ اول را نگه می‌داریم، هر دو روش از ۱۳ خطا شروع می‌کنند. در ۴۵ پروندهٔ نهایی، روش اول ۱۵ خطا و روش دوم ۱۸ خطا را به بازبینی می‌رساند. خطای بزرگ یعنی برآورد قیمت هر واحد مساحت دست‌کم ۲۰٪ با قیمت ثبت‌شده اختلاف دارد. معلوم نیست کارشناس چند مورد را اصلاح می‌کرد.</p>
+<p>معاملهٔ ۲۲۱ از نظر فاصله چهاردهم و از نظر دامنهٔ قیمت اول بود. در دورهٔ این معامله، پنج پرونده انتخاب شده بودند و سه جای دیگر داشتیم. تنها با تغییر معیار، این معامله هم به فهرست رسید. <a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/7c6285cb913ab121813df8bb55e24603bd4deab0/property/extra-reviews/README.fa.md">پرونده‌های منتخب و فرض‌های بررسی</a></p>
+<p><a href="https://a-samadi.com/tools/compare-review-queues/Samadi-Next-Reviews-1.0.zip" download>دریافت کاربرگ آفلاین (ZIP)</a>. فایل فشرده را استخراج کنید و Next-fa.html را باز کنید. دو فهرست کامل از شناسه‌های بی‌نام را به ترتیب اولویت، همراه با شناسه‌های انتخاب‌شدهٔ قبلی و تعداد جای خالی وارد کنید. کاربرگ پرونده‌هایی را نشان می‌دهد که فقط یکی از دو روش اضافه می‌کند. می‌توانید هر چهار دورهٔ مثال تایوان را هم بررسی کنید.</p>
+<p><a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/7c6285cb913ab121813df8bb55e24603bd4deab0/property/extra-reviews/extra-reviews.ipynb">دفترچهٔ محاسباتی پایتون</a> · <a href="https://a-samadi.com/tools/compare-review-queues/next-reviews.ris" download>مشخصات این تحلیل و داده‌ها برای ارجاع (RIS)</a></p></section>
 <section id="research"><h2>تیم پشتیبانی چه زمانی زودتر به نتیجه می‌رسد؟</h2>
 <p>برای ۳٬۰۸۰ درخواست انگلیسی مجموعهٔ BANKING77 پیش‌بینی مدل مبتنی بر واژه‌ها را ثابت نگه داشتم. روش A اختلاف نظر دو مدل و روش B نزدیکی دو امتیاز برتر مدل اول را ملاک قرار داد. هر فهرست ۳۵۱ درخواست داشت. خطا در اینجا یعنی اختلاف پیش‌بینی با برچسب داده.</p><p>از ۱۷۲ درخواست تازهٔ B، تعداد ۱۰۳ مورد اختلاف داشتند. در درخواست‌های مختص A تعداد اختلاف‌ها ۹۸ بود. پس به محض پیدا کردن اختلاف شمارهٔ ۹۹ در درخواست‌های تازه، برتری B قطعی می‌شود. با بررسی همه، اختلاف نهایی ۵ مورد است. ترتیب بررسی تعیین می‌کند چه زمانی به این حد می‌رسیم.</p>
 <p><a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/review-switch-v1.0.0/review-switch/README.fa.md">مطالعه و کد محاسبه</a> · <a href="https://a-samadi.com/tools/compare-review-queues/examples.csv">۴۸ مقایسه در قالب CSV</a></p>

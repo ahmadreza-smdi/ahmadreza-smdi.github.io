@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/tools/compare-review-queues/"
 language: "fa"
 title: "برای مقایسهٔ دو فهرست چند بررسی لازم است؟ | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/tools/compare-review-queues/#page", "datePublished": "2026-12-30T06:29:54+03:30", "dateModified": "2026-12-30T07:53:57+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/tools/compare-review-queues/#page", "datePublished": "2026-12-30T06:29:54+03:30", "dateModified": "2026-12-30T08:22:49+03:30"}]
 ---
 
 # برای مقایسهٔ دو فهرست چند بررسی لازم است؟
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/fa/tools/compare-review-queues/#page", 
 
 [احمدرضا صمدی](https://a-samadi.com/fa/about.html) · بازبینی انسانی تصمیم‌های خودکار
 
-[سه حالت را امتحان کنید](https://a-samadi.com/fa/tools/compare-review-queues/#cases) · [روش محاسبه](https://a-samadi.com/fa/tools/compare-review-queues/#example) · [مثال پشتیبانی](https://a-samadi.com/fa/tools/compare-review-queues/#research)
+[سه حالت را امتحان کنید](https://a-samadi.com/fa/tools/compare-review-queues/#cases) · [روش محاسبه](https://a-samadi.com/fa/tools/compare-review-queues/#example) · [انتخاب پرونده‌های بعدی](https://a-samadi.com/fa/tools/compare-review-queues/#next-reviews) · [مثال پشتیبانی](https://a-samadi.com/fa/tools/compare-review-queues/#research)
 
 ## بعد از بررسی ۲۰ پرونده از ۲۵ پرونده می‌توانیم متوقف شویم؟
 
@@ -51,6 +51,18 @@ dates: [{"entity": "https://a-samadi.com/fa/tools/compare-review-queues/#page", 
 در فهرست ۲۹تایی، با معیار فاصله ۱۳ خطای بزرگ و با معیار دامنهٔ قیمت ۹ خطای بزرگ داشتیم. با افزودن ۱۶ جای دیگر، به‌ترتیب ۲ و ۶ خطای بزرگ به فهرست‌ها اضافه شد. فقط یک معامله در هر دو گروه تازه بود. [کدام پرونده‌ها به هر فهرست اضافه شدند؟](https://a-samadi.com/fa/writing/avm-vs-appraisal.html#more-reviews)
 
 [هر دو رتبه‌بندی برای ۱۵۷ معامله (CSV)](https://a-samadi.com/tools/compare-review-queues/review-capacity.csv) · [مشخصات دو پژوهش و مجموعه‌داده (RIS)](https://a-samadi.com/tools/compare-review-queues/property-sources.ris)
+
+## اگر ۲۹ پروندهٔ اول از قبل انتخاب شده باشند، چه کنیم؟
+
+در بررسی احمدرضا صمدی روی ۱۵۷ معاملهٔ تاریخی تایوان، ۲۹ پروندهٔ اول بر اساس فاصله انتخاب شده بودند. برای ۱۶ جای تازه، ادامه با معیار فاصله ۲ خطای بزرگ دیگر را به فهرست آورد و تغییر معیار به دامنهٔ قیمت ۵ خطای بزرگ دیگر را.
+
+عدد ۶ در مثال قبلی مربوط به فهرستی است که از ابتدا با دامنهٔ قیمت انتخاب شد. وقتی همان ۲۹ پروندهٔ اول را نگه می‌داریم، هر دو روش از ۱۳ خطا شروع می‌کنند. در ۴۵ پروندهٔ نهایی، روش اول ۱۵ خطا و روش دوم ۱۸ خطا را به بازبینی می‌رساند. خطای بزرگ یعنی برآورد قیمت هر واحد مساحت دست‌کم ۲۰٪ با قیمت ثبت‌شده اختلاف دارد. معلوم نیست کارشناس چند مورد را اصلاح می‌کرد.
+
+معاملهٔ ۲۲۱ از نظر فاصله چهاردهم و از نظر دامنهٔ قیمت اول بود. در دورهٔ این معامله، پنج پرونده انتخاب شده بودند و سه جای دیگر داشتیم. تنها با تغییر معیار، این معامله هم به فهرست رسید. [پرونده‌های منتخب و فرض‌های بررسی](https://github.com/ahmadreza-smdi/ai-decision-check/blob/7c6285cb913ab121813df8bb55e24603bd4deab0/property/extra-reviews/README.fa.md)
+
+[دریافت کاربرگ آفلاین (ZIP)](https://a-samadi.com/tools/compare-review-queues/Samadi-Next-Reviews-1.0.zip). فایل فشرده را استخراج کنید و Next-fa.html را باز کنید. دو فهرست کامل از شناسه‌های بی‌نام را به ترتیب اولویت، همراه با شناسه‌های انتخاب‌شدهٔ قبلی و تعداد جای خالی وارد کنید. کاربرگ پرونده‌هایی را نشان می‌دهد که فقط یکی از دو روش اضافه می‌کند. می‌توانید هر چهار دورهٔ مثال تایوان را هم بررسی کنید.
+
+[دفترچهٔ محاسباتی پایتون](https://github.com/ahmadreza-smdi/ai-decision-check/blob/7c6285cb913ab121813df8bb55e24603bd4deab0/property/extra-reviews/extra-reviews.ipynb) · [مشخصات این تحلیل و داده‌ها برای ارجاع (RIS)](https://a-samadi.com/tools/compare-review-queues/next-reviews.ris)
 
 ## تیم پشتیبانی چه زمانی زودتر به نتیجه می‌رسد؟
 

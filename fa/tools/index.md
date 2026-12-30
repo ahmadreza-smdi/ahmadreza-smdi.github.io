@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/tools/"
 language: "fa"
 title: "ابزارهای ارزیابی هوش مصنوعی در کسب‌وکار | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T07:28:48+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T08:22:49+03:30"}]
 ---
 
 # ابزارهای ارزیابی هوش مصنوعی در کسب‌وکار
@@ -88,7 +88,7 @@ dates: [{"entity": "https://a-samadi.com/fa/tools/#page", "datePublished": "2026
 
 [مقایسهٔ دو مدل هوش مصنوعی](https://a-samadi.com/fa/tools/compare-ai-models/) · اگر سهم یک نوع درخواست بیشتر شود، باز هم همان مدل جلو می‌افتد؟ تعداد پاسخ‌های درست و حجم مورد انتظار هر دسته را وارد کنید تا نقطهٔ تساوی را ببینید.
 
-[مقایسهٔ دو فهرست بازبینی انسانی](https://a-samadi.com/fa/tools/compare-review-queues/) · کدام پرونده‌ها را زودتر بررسی کنیم؟ ببینید چه زمانی می‌توان روش برتر را از نظر تعداد خطاهای انتخاب‌شده مشخص کرد.
+[مقایسهٔ دو فهرست بازبینی انسانی](https://a-samadi.com/fa/tools/compare-review-queues/) · پرونده‌های بعدی را بدون تکرار انتخاب‌های قبلی پیدا کنید. دو روش را مقایسه کنید و ببینید چه زمانی اختلاف تعداد خطاها قطعی می‌شود.
 
 [چک‌لیست آزمون اولیهٔ هوش مصنوعی](https://a-samadi.com/fa/tools/ai-pilot-checklist/) · گزارش فروشنده را دارید. نتیجه‌ها را با شناسهٔ موارد اولیه تطبیق دهید و مدارکی را که هنوز لازم دارید یادداشت کنید.
 

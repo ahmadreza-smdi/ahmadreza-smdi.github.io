@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/tools/compare-review-queues/"
 language: "en"
 title: "Compare review queues with missing labels | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/tools/compare-review-queues/#page", "datePublished": "2026-12-30T06:29:54+03:30", "dateModified": "2026-12-30T07:53:57+03:30"}]
+dates: [{"entity": "https://a-samadi.com/tools/compare-review-queues/#page", "datePublished": "2026-12-30T06:29:54+03:30", "dateModified": "2026-12-30T08:22:49+03:30"}]
 ---
 
 # Compare review queues with missing labels
@@ -12,7 +12,7 @@ To find which rule sends more errors to a person, check the cases that change li
 
 [Ahmadreza Samadi](https://a-samadi.com/about.html) · Human review of automated decisions
 
-[Try three outcomes](https://a-samadi.com/tools/compare-review-queues/#cases) · [Check the calculation](https://a-samadi.com/tools/compare-review-queues/#example) · [Support example](https://a-samadi.com/tools/compare-review-queues/#research)
+[Try three outcomes](https://a-samadi.com/tools/compare-review-queues/#cases) · [Check the calculation](https://a-samadi.com/tools/compare-review-queues/#example) · [Fill the remaining places](https://a-samadi.com/tools/compare-review-queues/#next-reviews) · [Support example](https://a-samadi.com/tools/compare-review-queues/#research)
 
 ## Can you stop after checking 20 of 25 files?
 
@@ -51,6 +51,18 @@ Stop early only if the question is which list contains more errors. To learn wha
 With 29 places, the distance rule selected 13 large errors and the price range rule selected 9. Expanding both lists by 16 places brought in 2 more large errors by distance and 6 by price range. Only one sale appeared in both groups of additional files. [Which files entered each list?](https://a-samadi.com/writing/property-data-enrichment.html#more-reviews)
 
 [All 157 sales and both rankings (CSV)](https://a-samadi.com/tools/compare-review-queues/review-capacity.csv) · [Two studies and the dataset (RIS)](https://a-samadi.com/tools/compare-review-queues/property-sources.ris)
+
+## What if the first 29 review choices are fixed?
+
+In Ahmadreza Samadi’s test on 157 historical sales in Taiwan, 29 files were already chosen by distance. For the next 16 places, continuing by distance selected 2 more large errors. Switching to price range selected 5.
+
+The earlier result of 6 starts with a different list. Keeping the same 29 files gives both options the same 13 initial errors. With 45 places, the totals are 15 and 18. A large error here means a gap of at least 20% of the recorded unit price. The test counts selections. It cannot tell us what a reviewer would correct.
+
+Sale 221 ranked fourteenth by distance and first by price range. With five places taken and three to add in its period, only the change of rule brings it to review. [Check the selections and assumptions](https://github.com/ahmadreza-smdi/ai-decision-check/blob/7c6285cb913ab121813df8bb55e24603bd4deab0/property/extra-reviews/README.md)
+
+[Download the offline worksheet (ZIP)](https://a-samadi.com/tools/compare-review-queues/Samadi-Next-Reviews-1.0.zip). Extract the ZIP and open Next-en.html. Paste two full rankings of anonymous IDs, the files already chosen and the number of new places. The worksheet shows which files only one option adds. It also includes all four periods of the sales example.
+
+[Run the Python notebook](https://github.com/ahmadreza-smdi/ai-decision-check/blob/7c6285cb913ab121813df8bb55e24603bd4deab0/property/extra-reviews/extra-reviews.ipynb) · [Cite this analysis and the data (RIS)](https://a-samadi.com/tools/compare-review-queues/next-reviews.ris)
 
 ## When can a support team stop earlier?
 

@@ -1,0 +1,20 @@
+TY  - COMP
+AU  - Samadi, Ahmadreza
+TI  - Which property estimates should get the next 16 human reviews?
+PY  - 2026
+DA  - 2026/12/30
+ET  - 1.0.0
+PB  - GitHub
+UR  - https://github.com/ahmadreza-smdi/ai-decision-check/tree/7c6285cb913ab121813df8bb55e24603bd4deab0/property/extra-reviews
+N1  - Additional review selections after freezing the first 29 files. Adapted from I-Cheng Yeh's Real Estate Valuation data, DOI 10.24432/C5J30W.
+ER  -
+
+TY  - DATA
+AU  - Yeh, I-Cheng
+TI  - Real Estate Valuation
+PY  - 2018
+PB  - UCI Machine Learning Repository
+DO  - 10.24432/C5J30W
+UR  - https://doi.org/10.24432/C5J30W
+N1  - Historical real estate data used in the property comparisons.
+ER  -

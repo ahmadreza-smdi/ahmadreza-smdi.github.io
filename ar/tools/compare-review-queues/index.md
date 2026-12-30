@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/tools/compare-review-queues/"
 language: "ar"
 title: "كم ملفًا يلزم لمقارنة قاعدتين للمراجعة؟ | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/tools/compare-review-queues/#page", "datePublished": "2026-12-30T06:29:54+03:30", "dateModified": "2026-12-30T07:53:57+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/tools/compare-review-queues/#page", "datePublished": "2026-12-30T06:29:54+03:30", "dateModified": "2026-12-30T08:22:49+03:30"}]
 ---
 
 # كم ملفًا يلزم لمقارنة قاعدتين للمراجعة؟
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/compare-review-queues/#page", 
 
 [أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · المراجعة البشرية للقرارات الآلية
 
-[جرّب ثلاث حالات](https://a-samadi.com/ar/tools/compare-review-queues/#cases) · [طريقة الحساب](https://a-samadi.com/ar/tools/compare-review-queues/#example) · [مثال دعم العملاء](https://a-samadi.com/ar/tools/compare-review-queues/#research)
+[جرّب ثلاث حالات](https://a-samadi.com/ar/tools/compare-review-queues/#cases) · [طريقة الحساب](https://a-samadi.com/ar/tools/compare-review-queues/#example) · [اختيار الملفات التالية](https://a-samadi.com/ar/tools/compare-review-queues/#next-reviews) · [مثال دعم العملاء](https://a-samadi.com/ar/tools/compare-review-queues/#research)
 
 ## هل يكفي فحص ٢٠ ملفًا من أصل ٢٥؟
 
@@ -51,6 +51,18 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/compare-review-queues/#page", 
 عند مراجعة ٢٩ ملفًا، ضمّت قائمة المسافة ١٣ خطأً كبيرًا وقائمة نطاق الأسعار ٩ أخطاء كبيرة. ومع زيادة السعة بمقدار ١٦ ملفًا، أضيف خطآن كبيران إلى قائمة المسافة و٦ أخطاء كبيرة إلى قائمة نطاق الأسعار. لم تشترك المجموعتان المضافتان إلا في صفقة واحدة. [ما الملفات التي أضيفت إلى كل قائمة؟](https://a-samadi.com/ar/writing/ai-human-review-real-estate.html#more-reviews)
 
 [ترتيب الصفقات الـ١٥٧ بكلتا الطريقتين (CSV)](https://a-samadi.com/tools/compare-review-queues/review-capacity.csv) · [بيانات الاستشهاد بالدراستين ومجموعة البيانات (RIS)](https://a-samadi.com/tools/compare-review-queues/property-sources.ris)
+
+## ماذا لو تعذّر تغيير أول ٢٩ ملفًا؟
+
+في تحليل أحمدرضا صمدي لـ١٥٧ صفقة سابقة في تايوان، اختير أول ٢٩ ملفًا حسب المسافة. للأماكن الـ١٦ الإضافية، أضاف الاستمرار بمعيار المسافة خطأين كبيرين، بينما أضاف الانتقال إلى نطاق الأسعار ٥ أخطاء كبيرة.
+
+ظهر الرقم ٦ في المثال السابق لأن الاختيار بدأ بنطاق الأسعار. عندما نحتفظ بالملفات الـ٢٩ نفسها، نبدأ في الحالتين بـ١٣ خطأً. من أصل ٤٥ ملفًا تضمّ القائمة الأولى ١٥ خطأً والثانية ١٨ خطأً. الخطأ الكبير فرق يعادل ٢٠٪ على الأقل من السعر المسجّل لوحدة المساحة. لا نعرف كم خطأً كان سيصحّحه الخبير.
+
+جاءت الصفقة ٢٢١ في المرتبة الرابعة عشرة حسب المسافة والأولى حسب نطاق الأسعار. اختيرت خمسة ملفات في فترتها وتوفّرت ثلاثة أماكن إضافية. لم تدخل الصفقة القائمة إلا بعد تغيير المعيار. [راجع الملفات المختارة والافتراضات](https://github.com/ahmadreza-smdi/ai-decision-check/blob/7c6285cb913ab121813df8bb55e24603bd4deab0/property/extra-reviews/README.ar.md)
+
+[تنزيل ورقة العمل دون اتصال (ZIP)](https://a-samadi.com/tools/compare-review-queues/Samadi-Next-Reviews-1.0.zip). فك الضغط وافتح Next-ar.html. أدخل القائمتين كاملتين بحسب الأولوية باستخدام معرّفات مجهولة، ثم المعرّفات المختارة سابقًا وعدد الأماكن الإضافية. توضح ورقة العمل الملفات التي تضيفها طريقة واحدة فقط. يمكنك تجربة الفترات الأربع لصفقات تايوان.
+
+[دفتر الحسابات بلغة بايثون](https://github.com/ahmadreza-smdi/ai-decision-check/blob/7c6285cb913ab121813df8bb55e24603bd4deab0/property/extra-reviews/extra-reviews.ipynb) · [بيانات الاستشهاد بالتحليل والبيانات (RIS)](https://a-samadi.com/tools/compare-review-queues/next-reviews.ris)
 
 ## متى يستطيع فريق الدعم التوقف مبكرًا؟
 
