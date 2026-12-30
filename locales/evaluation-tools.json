@@ -18,6 +18,7 @@
       "ai-document-accuracy"
     ],
     "trial": [
+      "compare-ai-models",
       "ai-pilot-checklist",
       "business-ai-data",
       "ai-use-by-firm-size",
@@ -113,6 +114,10 @@
           "You have a score for every file. Count how many clear your threshold before relying on an average."
         ],
         [
+          "Compare two AI models",
+          "Do your test results hold when one kind of support request is more common? Enter both scores and your expected volumes to find where the models tie."
+        ],
+        [
           "AI pilot checklist",
           "You have a supplier report. Match its results to your original case IDs and record the evidence you still need."
         ],
@@ -203,6 +208,10 @@
         [
           "بررسی نرخ قبولی اسناد",
           "امتیاز هر فایل را دارید. پیش از اتکا به میانگین، تعداد فایل‌هایی را بشمارید که حداقل امتیاز لازم را گرفته‌اند."
+        ],
+        [
+          "مقایسهٔ دو مدل هوش مصنوعی",
+          "اگر سهم یک نوع درخواست بیشتر شود، باز هم همان مدل جلو می‌افتد؟ تعداد پاسخ‌های درست و حجم مورد انتظار هر دسته را وارد کنید تا نقطهٔ تساوی را ببینید."
         ],
         [
           "چک‌لیست آزمون اولیهٔ هوش مصنوعی",
@@ -297,6 +306,10 @@
           "لديك درجة لكل ملف. احسب عدد الملفات التي بلغت الحد المطلوب قبل الاعتماد على المتوسط."
         ],
         [
+          "مقارنة نموذجين للذكاء الاصطناعي",
+          "هل يظل النموذج نفسه متفوقًا إذا زادت حصة نوع معين من الطلبات؟ أدخل الإجابات الصحيحة والحجم المتوقع لكل فئة لمعرفة نقطة التعادل."
+        ],
+        [
           "قائمة التحقق من التجربة الأولية",
           "لديك تقرير من المورّد. طابق النتائج مع معرّفات الحالات الأصلية وسجّل الأدلة التي ما زلت بحاجة إليها."
         ],
@@ -330,7 +343,7 @@
       "caseLink": "كيف تصبح نتيجة بتكلفة ٧٫٥٠ دولارات أغلى من إنجاز يدوي بثمانية دولارات؟"
     }
   },
-  "modified": "2026-12-30T04:58:15+03:30",
+  "modified": "2026-12-30T05:26:16+03:30",
   "finish": {
     "floorCents": 500,
     "ceilingCents": 600,

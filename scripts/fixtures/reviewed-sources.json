@@ -13729,7 +13729,7 @@
     ]
   },
   "tools/index.html": {
-    "prose_sha256": "4a54d58bc031cd697612989a3d8738e49b8b5322869a8cea90a1e65d018586e8",
+    "prose_sha256": "778e0053dbac19a229ec381cd8c837d4c3de11027740249c14ef28945b5d0804",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/tools/ai-agent-cost-calculator/",
@@ -13747,6 +13747,7 @@
       "https://a-samadi.com/tools/ai-document-sample/",
       "https://a-samadi.com/tools/rag-hit-rate/",
       "https://a-samadi.com/studies/ai-document-accuracy/",
+      "https://a-samadi.com/tools/compare-ai-models/",
       "https://a-samadi.com/tools/ai-pilot-checklist/",
       "https://a-samadi.com/tools/business-ai-data/",
       "https://a-samadi.com/tools/ai-use-by-firm-size/",
@@ -13845,6 +13846,12 @@
         ]
       },
       {
+        "sha256": "5529700dbb6e68c74346977cb2af8311d714a7662cb8fa2b72802d8b39972dcb",
+        "sources": [
+          "https://a-samadi.com/tools/compare-ai-models/"
+        ]
+      },
+      {
         "sha256": "9a3c6649e3aefbfbfac07c473f17b17ed6e257c7b5efa904372f08b8337e01be",
         "sources": [
           "https://a-samadi.com/tools/ai-pilot-checklist/"
@@ -13871,7 +13878,7 @@
     ]
   },
   "fa/tools/index.html": {
-    "prose_sha256": "54de80dc2098adb37273b4a8ab6d8bfd608ee4ac55877cee40c73b0d3ae8450a",
+    "prose_sha256": "b53b4de72a5448baf3666ae369b09e6d38992827732abe196290fb92182b7a49",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/fa/tools/ai-agent-cost-calculator/",
@@ -13889,6 +13896,7 @@
       "https://a-samadi.com/fa/tools/ai-document-sample/",
       "https://a-samadi.com/fa/tools/rag-hit-rate/",
       "https://a-samadi.com/fa/studies/ai-document-accuracy/",
+      "https://a-samadi.com/fa/tools/compare-ai-models/",
       "https://a-samadi.com/fa/tools/ai-pilot-checklist/",
       "https://a-samadi.com/fa/tools/business-ai-data/",
       "https://a-samadi.com/fa/tools/ai-use-by-firm-size/",
@@ -13987,6 +13995,12 @@
         ]
       },
       {
+        "sha256": "3e61fedcbeeda1cb951467bfa7b1975e93326cf25e73e37f0eac0caa978f89b1",
+        "sources": [
+          "https://a-samadi.com/fa/tools/compare-ai-models/"
+        ]
+      },
+      {
         "sha256": "7c4b74f785602fef93fe346674645a06b0e8eef221b5667bbf6ad41c70503915",
         "sources": [
           "https://a-samadi.com/fa/tools/ai-pilot-checklist/"
@@ -14013,7 +14027,7 @@
     ]
   },
   "ar/tools/index.html": {
-    "prose_sha256": "19fa2e270d386ce80e5d72da9bae6adb853bf961242745ae7b3f08d89bf1e3c8",
+    "prose_sha256": "5d28e605fed82d3b654096c6b0677d64a6727dbc2fdac294ae38ab2db927482c",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/ar/tools/compare-ai-offers/",
@@ -14031,6 +14045,7 @@
       "https://a-samadi.com/ar/tools/ai-document-sample/",
       "https://a-samadi.com/ar/tools/rag-hit-rate/",
       "https://a-samadi.com/ar/studies/ai-document-accuracy/",
+      "https://a-samadi.com/ar/tools/compare-ai-models/",
       "https://a-samadi.com/ar/tools/ai-pilot-checklist/",
       "https://a-samadi.com/ar/tools/business-ai-data/",
       "https://a-samadi.com/ar/tools/ai-use-by-firm-size/",
@@ -14126,6 +14141,12 @@
         "sha256": "c6a88d690f85e80091c5fa877de369966f1e5ccaa1d745257860ce98590718f6",
         "sources": [
           "https://a-samadi.com/ar/studies/ai-document-accuracy/"
+        ]
+      },
+      {
+        "sha256": "0dc2dda315819fcc40347e0760a0398d3af4614f322f2c516384e903c7c3937c",
+        "sources": [
+          "https://a-samadi.com/ar/tools/compare-ai-models/"
         ]
       },
       {
@@ -14573,6 +14594,231 @@
         "sources": [
           "https://a-samadi.com/ar/tools/ai-duplicate-charges/",
           "https://a-samadi.com/ar/tools/"
+        ]
+      }
+    ]
+  },
+  "tools/compare-ai-models/index.html": {
+    "prose_sha256": "717f666ffba0d66118489986b548acd05694f0e78823ac1f8257a2183be1ffbf",
+    "references": [
+      "https://a-samadi.com/about.html",
+      "https://a-samadi.com/tools/compare-ai-models/#cases",
+      "https://a-samadi.com/tools/compare-ai-models/#example",
+      "https://a-samadi.com/tools/compare-ai-models/#research",
+      "https://a-samadi.com/tools/compare-ai-models/shop.csv",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/routing-mix-v1.0.0/Samadi-Compare-Two-Models.html",
+      "https://a-samadi.com/tools/compare-ai-models/example.csv",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/routing-mix-v1.0.0/examples/mix/README.md",
+      "https://a-samadi.com/tools/compare-ai-models/weights.csv",
+      "https://a-samadi.com/tools/compare-ai-models/directions.csv",
+      "https://aclanthology.org/2020.nlp4convai-1.5/",
+      "https://creativecommons.org/licenses/by/4.0/",
+      "https://a-samadi.com/tools/",
+      "https://a-samadi.com/tools/ai-review-capacity/"
+    ],
+    "passages": [
+      {
+        "sha256": "d6aa4d1ece8d16ec836e0ff2f2af02c6442dce551c566701eef8368421ff9d6d",
+        "sources": [
+          "https://a-samadi.com/about.html"
+        ]
+      },
+      {
+        "sha256": "08a7f5344484fb75699d666fcf7176028c432ca35f590637b9dbb09b594b8bec",
+        "sources": [
+          "https://a-samadi.com/tools/compare-ai-models/#cases",
+          "https://a-samadi.com/tools/compare-ai-models/#example",
+          "https://a-samadi.com/tools/compare-ai-models/#research"
+        ]
+      },
+      {
+        "sha256": "1c13783b80f8a27dfab608796c57a752a85e3882d07511db6d8455ec32add76d",
+        "sources": [
+          "https://a-samadi.com/tools/compare-ai-models/shop.csv"
+        ]
+      },
+      {
+        "sha256": "40db76d6bc7c237396fe5c5708afc5fba7071fd4d7840dc28e4a98e8e1e1e809",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/routing-mix-v1.0.0/Samadi-Compare-Two-Models.html"
+        ]
+      },
+      {
+        "sha256": "9f8faf8ab15eec5b9b5d99f22af8056f31bb9c72d1f52d189cf6ac695ba9e85e",
+        "sources": [
+          "https://a-samadi.com/tools/compare-ai-models/example.csv"
+        ]
+      },
+      {
+        "sha256": "3f70a4be8d5ebd7222c660f687e620ffd72dabdbee46a086dfd7058ffd6b4ba5",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/routing-mix-v1.0.0/examples/mix/README.md",
+          "https://a-samadi.com/tools/compare-ai-models/weights.csv",
+          "https://a-samadi.com/tools/compare-ai-models/directions.csv"
+        ]
+      },
+      {
+        "sha256": "55e32aade1cb6cfa9c956b9819fed2714ad54d199b3310c134da453a5bccb939",
+        "sources": [
+          "https://aclanthology.org/2020.nlp4convai-1.5/",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ]
+      },
+      {
+        "sha256": "37bf721838a9c0c131aa0fb43eb8265a4dfbada4a952f5e12389f73f8557eb12",
+        "sources": [
+          "https://a-samadi.com/tools/",
+          "https://a-samadi.com/tools/ai-review-capacity/"
+        ]
+      }
+    ]
+  },
+  "fa/tools/compare-ai-models/index.html": {
+    "prose_sha256": "3eb016f95694708652f95025daa7e9af55c85d19c64a5dcdaf1af95dd9fc0231",
+    "references": [
+      "https://a-samadi.com/fa/about.html",
+      "https://a-samadi.com/fa/tools/compare-ai-models/#cases",
+      "https://a-samadi.com/fa/tools/compare-ai-models/#example",
+      "https://a-samadi.com/fa/tools/compare-ai-models/#research",
+      "https://a-samadi.com/tools/compare-ai-models/shop.csv",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/routing-mix-v1.0.0/Samadi-Compare-Two-Models.html",
+      "https://a-samadi.com/tools/compare-ai-models/example.csv",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/routing-mix-v1.0.0/examples/mix/README.fa.md",
+      "https://a-samadi.com/tools/compare-ai-models/weights.csv",
+      "https://a-samadi.com/tools/compare-ai-models/directions.csv",
+      "https://aclanthology.org/2020.nlp4convai-1.5/",
+      "https://creativecommons.org/licenses/by/4.0/",
+      "https://a-samadi.com/fa/tools/",
+      "https://a-samadi.com/fa/tools/ai-review-capacity/"
+    ],
+    "passages": [
+      {
+        "sha256": "d88d189540eddd13f1e53304133dffcce987dab260819a8d0a2bb0383dbd59f0",
+        "sources": [
+          "https://a-samadi.com/fa/about.html"
+        ]
+      },
+      {
+        "sha256": "22dee340f80e04f39bbfbe6360369e11f5c6682d5b3ec09f032d143aa0155d33",
+        "sources": [
+          "https://a-samadi.com/fa/tools/compare-ai-models/#cases",
+          "https://a-samadi.com/fa/tools/compare-ai-models/#example",
+          "https://a-samadi.com/fa/tools/compare-ai-models/#research"
+        ]
+      },
+      {
+        "sha256": "dd868308004e347699e92e0a268031c7434445c33a90f295f04bd92ac63bd7b4",
+        "sources": [
+          "https://a-samadi.com/tools/compare-ai-models/shop.csv"
+        ]
+      },
+      {
+        "sha256": "0d015463267bba089693185287e294fcc786a4bcb7c87c5788117bcd5265580f",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/routing-mix-v1.0.0/Samadi-Compare-Two-Models.html"
+        ]
+      },
+      {
+        "sha256": "9c300e4a5938e65899c19037bd47092219021ee4ac61ef3eb893937088e646f9",
+        "sources": [
+          "https://a-samadi.com/tools/compare-ai-models/example.csv"
+        ]
+      },
+      {
+        "sha256": "4e0fd24c78606232dbcf5fc008a2d5a07292e5c34d161c857af9299b7c987b8b",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/routing-mix-v1.0.0/examples/mix/README.fa.md",
+          "https://a-samadi.com/tools/compare-ai-models/weights.csv",
+          "https://a-samadi.com/tools/compare-ai-models/directions.csv"
+        ]
+      },
+      {
+        "sha256": "8339671dacf03f89b1264d3d0c3e57990665fad6a58d5e6dfe97c31a0b1ae2c3",
+        "sources": [
+          "https://aclanthology.org/2020.nlp4convai-1.5/",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ]
+      },
+      {
+        "sha256": "92359cbeaca228603cc4d8034f16e3923beee66e0a461d4e87dcede5804b5f38",
+        "sources": [
+          "https://a-samadi.com/fa/tools/",
+          "https://a-samadi.com/fa/tools/ai-review-capacity/"
+        ]
+      }
+    ]
+  },
+  "ar/tools/compare-ai-models/index.html": {
+    "prose_sha256": "ee6a70c3d0a66eabf0f020682da9554fdc9f03b69e6330ad4d74316bc736c550",
+    "references": [
+      "https://a-samadi.com/ar/about.html",
+      "https://a-samadi.com/ar/tools/compare-ai-models/#cases",
+      "https://a-samadi.com/ar/tools/compare-ai-models/#example",
+      "https://a-samadi.com/ar/tools/compare-ai-models/#research",
+      "https://a-samadi.com/tools/compare-ai-models/shop.csv",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/routing-mix-v1.0.0/Samadi-Compare-Two-Models.html",
+      "https://a-samadi.com/tools/compare-ai-models/example.csv",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/routing-mix-v1.0.0/examples/mix/README.ar.md",
+      "https://a-samadi.com/tools/compare-ai-models/weights.csv",
+      "https://a-samadi.com/tools/compare-ai-models/directions.csv",
+      "https://aclanthology.org/2020.nlp4convai-1.5/",
+      "https://creativecommons.org/licenses/by/4.0/",
+      "https://a-samadi.com/ar/tools/",
+      "https://a-samadi.com/ar/tools/ai-review-capacity/"
+    ],
+    "passages": [
+      {
+        "sha256": "d981c6f96df748416bc588ca71296c0d3290b8c5eb50399592d13c7841ea670b",
+        "sources": [
+          "https://a-samadi.com/ar/about.html"
+        ]
+      },
+      {
+        "sha256": "65865090dc81937d8bd7ad1d67e79386f7f7539d27c58a5276272369366b734c",
+        "sources": [
+          "https://a-samadi.com/ar/tools/compare-ai-models/#cases",
+          "https://a-samadi.com/ar/tools/compare-ai-models/#example",
+          "https://a-samadi.com/ar/tools/compare-ai-models/#research"
+        ]
+      },
+      {
+        "sha256": "f418edca0902d6ab9fb0a136f77cacf634dce9433403b8b2aae25d6cb9db8bd4",
+        "sources": [
+          "https://a-samadi.com/tools/compare-ai-models/shop.csv"
+        ]
+      },
+      {
+        "sha256": "50caac5a5274cbd4e83f5d58c698db98003a0504a95bb73264077e5ed10ff6ee",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/routing-mix-v1.0.0/Samadi-Compare-Two-Models.html"
+        ]
+      },
+      {
+        "sha256": "e5299e00aa565c1b99c802380dfc8ac82052bea72a0e7c64be1df9eece803992",
+        "sources": [
+          "https://a-samadi.com/tools/compare-ai-models/example.csv"
+        ]
+      },
+      {
+        "sha256": "839cc0eaec093c1fba4ef706b17fec27d6f798bdf7ad38e22527ca9bad8d3024",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/routing-mix-v1.0.0/examples/mix/README.ar.md",
+          "https://a-samadi.com/tools/compare-ai-models/weights.csv",
+          "https://a-samadi.com/tools/compare-ai-models/directions.csv"
+        ]
+      },
+      {
+        "sha256": "3f7f2f5d136fa16290fafb1d14e708d8d602a2cd5973f02af6a9c2071aa0b698",
+        "sources": [
+          "https://aclanthology.org/2020.nlp4convai-1.5/",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ]
+      },
+      {
+        "sha256": "19981052aab7a9a52ff2e6f263ee281f7b3bbe29dc7a42371332ccf000bd3d11",
+        "sources": [
+          "https://a-samadi.com/ar/tools/",
+          "https://a-samadi.com/ar/tools/ai-review-capacity/"
         ]
       }
     ]

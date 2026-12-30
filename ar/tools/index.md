@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/tools/"
 language: "ar"
 title: "أدوات تقييم الذكاء الاصطناعي للأعمال | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T04:58:15+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T05:26:16+03:30"}]
 ---
 
 # أدوات تقييم الذكاء الاصطناعي للأعمال
@@ -83,6 +83,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/#page", "datePublished": "2026
 [دراسة نسبة اجتياز المستندات](https://a-samadi.com/ar/studies/ai-document-accuracy/) · لديك درجة لكل ملف. احسب عدد الملفات التي بلغت الحد المطلوب قبل الاعتماد على المتوسط.
 
 ## ادعاءات المورّد والبيانات
+
+[مقارنة نموذجين للذكاء الاصطناعي](https://a-samadi.com/ar/tools/compare-ai-models/) · هل يظل النموذج نفسه متفوقًا إذا زادت حصة نوع معين من الطلبات؟ أدخل الإجابات الصحيحة والحجم المتوقع لكل فئة لمعرفة نقطة التعادل.
 
 [قائمة التحقق من التجربة الأولية](https://a-samadi.com/ar/tools/ai-pilot-checklist/) · لديك تقرير من المورّد. طابق النتائج مع معرّفات الحالات الأصلية وسجّل الأدلة التي ما زلت بحاجة إليها.
 
