@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="@@lang@@" dir="@@dir@@">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-@@digest@@'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'; connect-src 'none'">
+<title>@@app@@ | @@name@@</title>
+<style>
+*{box-sizing:border-box}html{background:#f4f9f8;color:#0c3038;font:17px/1.6 system-ui,sans-serif}
+html[dir=rtl]{font:18px/1.9 Tahoma,Arial,sans-serif}body{margin:0;background:linear-gradient(125deg,#d4fae8,#e3f3ff 42%,#f4f9f8 78%);min-height:100vh}
+main{width:min(65rem,94%);margin:auto;padding:2rem 0}header{max-width:45rem;margin-bottom:1.55rem}
+header b{font-size:.92rem;color:#075755}h1{font-size:clamp(1.7rem,4vw,2.4rem);line-height:1.35;margin:.38em 0}
+h2{font-size:1.23rem;margin:0}p{margin:.5rem 0}small{font-size:.88rem}summary{cursor:pointer;font-weight:650;color:#075755}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;align-items:start}
+section{min-width:0;background:white;padding:clamp(.95rem,3vw,1.65rem);border-radius:1.35rem;box-shadow:0 .5rem 2rem #143e4320}
+.out{background:#0b3d42;color:#f3fffe;position:sticky;top:.7rem}.out h2{color:#b4fae0}
+input,select,textarea,button{font:inherit;line-height:1.55;border-radius:.6rem;padding:.54rem .64rem}
+input,select,textarea{width:100%;margin-top:.18rem;border:1px solid #557979;color:#103c3c;background:white}
+textarea{display:block;min-height:4rem;resize:vertical}#preview{min-height:16rem;font-size:1rem}
+label{display:block;font-weight:620;margin-top:.7rem}button{background:#06594f;color:white;font-weight:650;border:1px solid transparent;cursor:pointer;margin:.75rem .18rem 0 0}
+.out button{color:#063934;background:#b4fae0}.quiet{background:white;color:#0c3038;border-color:#416567}
+button:disabled{opacity:.69;cursor:default}#error{color:#942a19;font-weight:650}[aria-invalid=true]{border:2px solid #942a19}
+:focus-visible{outline:3px solid #a13279;outline-offset:3px}.out :focus-visible{outline-color:#99edcd}
+[hidden]{display:none!important}#confirm{border-top:1px solid #bbd6d3;margin-top:1rem;padding-top:.7rem}
+@media(max-width:780px){.grid{grid-template-columns:1fr}.out{position:static}main{padding-top:1rem}}
+@media print{header,section:first-child,button,label,#preview,#status,.out h2{display:none!important}.grid{display:block}.out{background:white;box-shadow:none;color:black;position:static}#paper{display:block!important;white-space:pre-wrap;overflow-wrap:anywhere}}
+</style>
+</head>
+<body><main>
+<header><b>@@name@@ · @@credit@@</b><h1>@@app@@</h1>
+<p>@@intro@@</p>
+<details><summary>@@example@@</summary><p>@@question@@</p><p>@@solution@@</p></details>
+</header>
+<div class="grid">
+<section id="editor" aria-labelledby="inputs"><h2 id="inputs">@@details@@</h2>
+<p><small>@@required@@</small></p>
+<label for="label">@@label@@ *</label><input id="label" autocomplete="off" dir="auto" maxlength="60" required>
+<label for="goal">@@goal@@ *</label><textarea id="goal" autocomplete="off" dir="auto" maxlength="750" required></textarea>
+<label for="state">@@state@@ *</label>
+<select id="state" autocomplete="off"><option value="unknown">@@unknown@@</option><option value="active">@@active@@</option><option value="hold">@@hold@@</option></select>
+<div id="known" hidden>
+<label for="decision">@@decision@@ *</label><textarea id="decision" dir="auto" autocomplete="off" maxlength="750"></textarea>
+<label for="basis">@@basis@@ *</label><input id="basis" dir="auto" autocomplete="off" maxlength="200">
+<label for="superseded">@@superseded@@ · @@optional@@</label><input id="superseded" dir="auto" autocomplete="off" maxlength="300">
+</div>
+<label for="limits">@@limits@@ · @@optional@@</label><input id="limits" dir="auto" autocomplete="off" maxlength="400">
+<label for="open">@@open@@ <span id="star">*</span></label><textarea id="open" autocomplete="off" dir="auto" maxlength="450" required></textarea>
+<p role="alert" id="error"></p>
+<button type="button" id="generate">@@show@@</button>
+<button type="button" id="clear" class="quiet">@@clear@@</button>
+<div id="confirm" hidden><strong>@@confirm@@</strong><br>
+<button type="button" id="cancel">@@cancel@@</button>
+<button type="button" class="quiet" id="approve">@@yes@@</button></div>
+</section>
+<section class="out" aria-labelledby="result"><h2 id="result">@@note@@</h2>
+<label for="preview">@@preview@@</label>
+<textarea id="preview" rows="12" readonly></textarea>
+<button type="button" id="copy" disabled>@@copy@@</button>
+<p aria-live="polite" id="status"></p><div id="paper" hidden></div></section>
+</div></main>
+<script>
+'use strict';
+const t=@@dictionary@@;
+const el=id=>document.getElementById(id);
+const fields=['label','goal','decision','basis','superseded','limits','open'];
+function invalidate(){
+  el('preview').value='';
+  el('paper').textContent='';
+  el('copy').disabled=true;
+  el('status').textContent='';
+  el('error').textContent='';
+  el('confirm').hidden=true;
+  for(const field of fields)el(field).removeAttribute('aria-invalid');
+}
+function mode(){
+  const unknown=el('state').value==='unknown';
+  el('known').hidden=unknown;
+  el('decision').required=el('basis').required=!unknown;
+  el('open').required=unknown;
+  el('star').textContent=unknown?'*':'';
+  invalidate();
+}
+function value(field){
+  return el(field).value.replace(/[\u0000-\u001f\u007f\u202a-\u202e\u2066-\u2069]+/g,' ').replace(/\s+/g,' ').trim();
+}
+el('editor').addEventListener('input',invalidate);
+const versions={};
+let last=el('state').value;
+el('state').addEventListener('change',()=>{
+  const keys=['decision','basis','superseded','open'];
+  versions[last]=keys.map(k=>el(k).value);
+  last=el('state').value;
+  keys.forEach((k,i)=>{el(k).value=versions[last]?.[i]||'';});
+  mode();
+});
+el('generate').addEventListener('click',()=>{
+  mode();
+  const state=el('state').value;
+  const missing=fields.filter(id=>el(id).required&&!value(id));
+  if(missing.length){
+    for(const id of missing)el(id).setAttribute('aria-invalid','true');
+    el('error').textContent=t.empty;
+    el(missing[0]).focus();return;
+  }
+  const lines=[t.check];
+  function add(id){if(value(id))lines.push(t[id]+' — '+value(id));}
+  add('label');add('goal');
+  lines.push(t.state+' — '+t[state]);
+  if(state!=='unknown'){add('decision');add('basis');add('superseded');}
+  add('limits');add('open');
+  lines.push('',state==='active'?t.go:state==='hold'?t.halt:t.ask);
+  const out=lines.join('\n');
+  el('preview').value=out;
+  el('paper').textContent=out;
+  el('copy').disabled=false;
+  el('status').textContent=t.ready;
+  el('preview').focus();
+});
+el('copy').addEventListener('click',async()=>{
+  const text=el('preview').value;
+  if(!text)return;
+  try{
+    await navigator.clipboard.writeText(text);
+    if(el('preview').value===text)el('status').textContent=t.copied;
+  }catch{
+    if(el('preview').value!==text)return;
+    el('preview').focus();el('preview').select();
+    el('status').textContent=t.select;
+  }
+});
+el('clear').addEventListener('click',()=>{el('confirm').hidden=false;el('cancel').focus();});
+el('cancel').addEventListener('click',()=>{el('confirm').hidden=true;el('clear').focus();});
+el('approve').addEventListener('click',()=>{
+  if(el('confirm').hidden)return;
+  for(const field of fields)el(field).value='';
+  for(const key of Object.keys(versions))delete versions[key];
+  last=el('state').value='unknown';mode();el('label').focus();
+});
+mode();
+</script></body></html>

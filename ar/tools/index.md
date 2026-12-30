@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/tools/"
 language: "ar"
 title: "أدوات تقييم الذكاء الاصطناعي للأعمال | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T18:07:34+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T18:35:36+03:30"}]
 ---
 
 # أدوات تقييم الذكاء الاصطناعي للأعمال
@@ -121,6 +121,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/#page", "datePublished": "2026
 [دراسة نسبة اجتياز المستندات](https://a-samadi.com/ar/studies/ai-document-accuracy/) · لديك درجة لكل ملف. احسب عدد الملفات التي بلغت الحد المطلوب قبل الاعتماد على المتوسط.
 
 [حاسبة MRR وRecall](https://a-samadi.com/ar/tools/mrr-calculator/) · قارن ترتيبين لنتائج البحث واكتشف الإجابات التي خرجت من النتائج الأولى حتى عندما يتحسن المقياسان.
+
+[متابعة العمل في محادثة جديدة](https://a-samadi.com/ar/tools/ai-chat-handoff/) · كيف تنقل آخر قرار دون إعادة العمل بقرار ملغى؟
 
 ## ادعاءات المورّد والبيانات
 

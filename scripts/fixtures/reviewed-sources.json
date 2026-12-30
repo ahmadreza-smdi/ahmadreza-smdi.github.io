@@ -2022,7 +2022,7 @@
     }
   },
   "fa/writing/why-ai-loses-earlier-chat-context.html": {
-    "prose_sha256": "6573e881d2cdd08ad39318603baab59b951ac03a9a1f1e48bfda26ad2a3d9da5",
+    "prose_sha256": "66f1df2303a71dd451f69ff861348f4a812f65f7cd1d373fe056fedbd91b9e7b",
     "references": [
       "https://platform.claude.com/docs/en/build-with-claude/context-windows",
       "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
@@ -2031,7 +2031,8 @@
       "https://a-samadi.com/fa/studies/ai-instruction-test/",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/14c2d0ef5fbc8b915151c331d5a91c251b922896/approvals/context/README.fa.md",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/14c2d0ef5fbc8b915151c331d5a91c251b922896/approvals/context/METHOD.md",
-      "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/14c2d0ef5fbc8b915151c331d5a91c251b922896/approvals/context/Samadi-Order-Context-1.0.zip"
+      "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/14c2d0ef5fbc8b915151c331d5a91c251b922896/approvals/context/Samadi-Order-Context-1.0.zip",
+      "https://a-samadi.com/fa/tools/ai-chat-handoff/"
     ],
     "passages": [
       {
@@ -2064,6 +2065,12 @@
         "sources": [
           "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/14c2d0ef5fbc8b915151c331d5a91c251b922896/approvals/context/Samadi-Order-Context-1.0.zip"
         ]
+      },
+      {
+        "sha256": "46a21d6afda090257f0734a1f687b3c2f338eb2dede31f34b7f8187c6e70d52b",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-chat-handoff/"
+        ]
       }
     ],
     "opening": {
@@ -2071,7 +2078,7 @@
         "https://platform.claude.com/docs/en/build-with-claude/context-windows",
         "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents"
       ],
-      "modified": "2026-12-30T09:44:25+03:30",
+      "modified": "2026-12-30T18:35:36+03:30",
       "article_citations": [
         "https://platform.claude.com/docs/en/build-with-claude/context-windows",
         "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
@@ -14383,7 +14390,7 @@
     ]
   },
   "tools/index.html": {
-    "prose_sha256": "19c327b6f55231de8d69e12136bbd5bfa80426aaa5d2b74b765bcd429275f69b",
+    "prose_sha256": "8db7af0c52f34b46623692b661132052aa297c25916ff6df5575d61640e25cc4",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/tools/ai-agent-cost-calculator/",
@@ -14413,6 +14420,7 @@
       "https://a-samadi.com/tools/rag-hit-rate/",
       "https://a-samadi.com/studies/ai-document-accuracy/",
       "https://a-samadi.com/tools/mrr-calculator/",
+      "https://a-samadi.com/tools/ai-chat-handoff/",
       "https://a-samadi.com/tools/compare-ai-models/",
       "https://a-samadi.com/tools/compare-review-queues/",
       "https://a-samadi.com/tools/ai-pilot-checklist/",
@@ -14568,6 +14576,12 @@
         ]
       },
       {
+        "sha256": "8c42a5a254f11d552e99248e9c6bd2b5c02e960892cc212b398aec0289cfacfb",
+        "sources": [
+          "https://a-samadi.com/tools/ai-chat-handoff/"
+        ]
+      },
+      {
         "sha256": "5529700dbb6e68c74346977cb2af8311d714a7662cb8fa2b72802d8b39972dcb",
         "sources": [
           "https://a-samadi.com/tools/compare-ai-models/"
@@ -14619,7 +14633,7 @@
     ]
   },
   "fa/tools/index.html": {
-    "prose_sha256": "2b099479d5c12bc431713f440ff3eaff7916e5093f67219f3d9f398f76805b48",
+    "prose_sha256": "55fee356ca57ea65866ab5489eec3bf1f92213d31e8ea14681399e87e4727eb3",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/fa/tools/ai-agent-cost-calculator/",
@@ -14649,6 +14663,7 @@
       "https://a-samadi.com/fa/tools/rag-hit-rate/",
       "https://a-samadi.com/fa/studies/ai-document-accuracy/",
       "https://a-samadi.com/fa/tools/mrr-calculator/",
+      "https://a-samadi.com/fa/tools/ai-chat-handoff/",
       "https://a-samadi.com/fa/tools/compare-ai-models/",
       "https://a-samadi.com/fa/tools/compare-review-queues/",
       "https://a-samadi.com/fa/tools/ai-pilot-checklist/",
@@ -14804,6 +14819,12 @@
         ]
       },
       {
+        "sha256": "2f1bba03cf207208fc983247fe9625f627f14bf8c9dc3fcf81bf89286ef2ed0b",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-chat-handoff/"
+        ]
+      },
+      {
         "sha256": "3e61fedcbeeda1cb951467bfa7b1975e93326cf25e73e37f0eac0caa978f89b1",
         "sources": [
           "https://a-samadi.com/fa/tools/compare-ai-models/"
@@ -14855,7 +14876,7 @@
     ]
   },
   "ar/tools/index.html": {
-    "prose_sha256": "e1e0f70ac88166d09e383d413e0ac780eac1d31ff8da0f4ded47a1bdecaf8075",
+    "prose_sha256": "54a3d0efc4d828816ffea39889de3edfaf082852775ed2170ba7eb461d976d4a",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/ar/tools/compare-ai-offers/",
@@ -14885,6 +14906,7 @@
       "https://a-samadi.com/ar/tools/rag-hit-rate/",
       "https://a-samadi.com/ar/studies/ai-document-accuracy/",
       "https://a-samadi.com/ar/tools/mrr-calculator/",
+      "https://a-samadi.com/ar/tools/ai-chat-handoff/",
       "https://a-samadi.com/ar/tools/compare-ai-models/",
       "https://a-samadi.com/ar/tools/compare-review-queues/",
       "https://a-samadi.com/ar/tools/ai-pilot-checklist/",
@@ -15037,6 +15059,12 @@
         "sha256": "21db91ffe4f021dc8291ed96b1fb3729157731dec0290f18f85b0919c0b3588c",
         "sources": [
           "https://a-samadi.com/ar/tools/mrr-calculator/"
+        ]
+      },
+      {
+        "sha256": "5fd9caa280c2f97609668189d4689f09f5ff5dda19ab010b709348e6629db258",
+        "sources": [
+          "https://a-samadi.com/ar/tools/ai-chat-handoff/"
         ]
       },
       {
@@ -16836,6 +16864,129 @@
         "sources": [
           "https://api.census.gov/data/2024/acs/acs1/groups/B25070.html",
           "https://a-samadi.com/ar/tools/ai-pilot-checklist/",
+          "https://a-samadi.com/ar/tools/"
+        ]
+      }
+    ]
+  },
+  "tools/ai-chat-handoff/index.html": {
+    "prose_sha256": "14e429e1a1f4697216cd90d6032244f9a7e4937a8234eb1e99b338501e611a47",
+    "references": [
+      "https://a-samadi.com/about.html",
+      "https://a-samadi.com/tools/ai-chat-handoff/Samadi-Chat-Handoff-1.0.zip",
+      "https://a-samadi.com/tools/ai-chat-handoff/decision-windows.csv",
+      "https://a-samadi.com/studies/ai-instruction-test/",
+      "https://github.com/ahmadreza-smdi/ahmadreza-smdi.github.io/blob/main/scripts/build_chat_handoff.py",
+      "https://a-samadi.com/writing/why-ai-loses-earlier-chat-context.html",
+      "https://a-samadi.com/tools/"
+    ],
+    "passages": [
+      {
+        "sha256": "0154d0e6c47a723ddb008b1c0ceb2262655e288d82bb25666e66df5e8b7914f5",
+        "sources": [
+          "https://a-samadi.com/about.html"
+        ]
+      },
+      {
+        "sha256": "53c148270b4100f0247e1793e160d9656ad77ae96c3c3a8ad8dc49976f311347",
+        "sources": [
+          "https://a-samadi.com/tools/ai-chat-handoff/Samadi-Chat-Handoff-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "f81ddc8e3d70acfb16901ed9f38d5f3b6205ef3ad31f3ac5ddc7a6afc671b655",
+        "sources": [
+          "https://a-samadi.com/tools/ai-chat-handoff/decision-windows.csv",
+          "https://a-samadi.com/studies/ai-instruction-test/",
+          "https://github.com/ahmadreza-smdi/ahmadreza-smdi.github.io/blob/main/scripts/build_chat_handoff.py"
+        ]
+      },
+      {
+        "sha256": "c7535e26d5b484369ee303a395650ba85bc3f7806fdf1dee1f6b725cf542785a",
+        "sources": [
+          "https://a-samadi.com/writing/why-ai-loses-earlier-chat-context.html",
+          "https://a-samadi.com/tools/"
+        ]
+      }
+    ]
+  },
+  "fa/tools/ai-chat-handoff/index.html": {
+    "prose_sha256": "061ba94f9b0044f7b0eaa01258137ee84fdf2dd48827cc461d2a2c21230db749",
+    "references": [
+      "https://a-samadi.com/fa/about.html",
+      "https://a-samadi.com/tools/ai-chat-handoff/Samadi-Chat-Handoff-1.0.zip",
+      "https://a-samadi.com/tools/ai-chat-handoff/decision-windows.csv",
+      "https://a-samadi.com/fa/studies/ai-instruction-test/",
+      "https://github.com/ahmadreza-smdi/ahmadreza-smdi.github.io/blob/main/scripts/build_chat_handoff.py",
+      "https://a-samadi.com/fa/writing/why-ai-loses-earlier-chat-context.html",
+      "https://a-samadi.com/fa/tools/"
+    ],
+    "passages": [
+      {
+        "sha256": "3622386f2ac709a03b5ec370f073e9957aa08c7c4fd344748c304c8708e1d6af",
+        "sources": [
+          "https://a-samadi.com/fa/about.html"
+        ]
+      },
+      {
+        "sha256": "4737bb6952ce4dd4b83462b221c858e28b530b7ae7180e2115365b99c5b1a5e8",
+        "sources": [
+          "https://a-samadi.com/tools/ai-chat-handoff/Samadi-Chat-Handoff-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "1a723147f0f31a420e643332d676b6b57369a10c936ade286849271a3865f483",
+        "sources": [
+          "https://a-samadi.com/tools/ai-chat-handoff/decision-windows.csv",
+          "https://a-samadi.com/fa/studies/ai-instruction-test/",
+          "https://github.com/ahmadreza-smdi/ahmadreza-smdi.github.io/blob/main/scripts/build_chat_handoff.py"
+        ]
+      },
+      {
+        "sha256": "f25e156eb110ea4d31a7aa5510517c426118079c3414154975dbd2d5ac6da7ae",
+        "sources": [
+          "https://a-samadi.com/fa/writing/why-ai-loses-earlier-chat-context.html",
+          "https://a-samadi.com/fa/tools/"
+        ]
+      }
+    ]
+  },
+  "ar/tools/ai-chat-handoff/index.html": {
+    "prose_sha256": "9c00dba43bf97f2af33313b5f8629fd62b74bb2543597e37f5d60377e51c9675",
+    "references": [
+      "https://a-samadi.com/ar/about.html",
+      "https://a-samadi.com/tools/ai-chat-handoff/Samadi-Chat-Handoff-1.0.zip",
+      "https://a-samadi.com/tools/ai-chat-handoff/decision-windows.csv",
+      "https://a-samadi.com/ar/studies/ai-instruction-test/",
+      "https://github.com/ahmadreza-smdi/ahmadreza-smdi.github.io/blob/main/scripts/build_chat_handoff.py",
+      "https://a-samadi.com/ar/writing/why-ai-loses-earlier-chat-context.html",
+      "https://a-samadi.com/ar/tools/"
+    ],
+    "passages": [
+      {
+        "sha256": "3b5a0437c22c566742d1447271cf70021a34aa6570c90e5e2e42dffeb26823bc",
+        "sources": [
+          "https://a-samadi.com/ar/about.html"
+        ]
+      },
+      {
+        "sha256": "a3af7d48c61279adbd4cca2cd80207086ee72429194f5bb6425a8c08d45b6cec",
+        "sources": [
+          "https://a-samadi.com/tools/ai-chat-handoff/Samadi-Chat-Handoff-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "ee1ab040a9cb8b61efa64e14b7c5ffcf4a8342e9b8baffec80519ffa0ba5b56b",
+        "sources": [
+          "https://a-samadi.com/tools/ai-chat-handoff/decision-windows.csv",
+          "https://a-samadi.com/ar/studies/ai-instruction-test/",
+          "https://github.com/ahmadreza-smdi/ahmadreza-smdi.github.io/blob/main/scripts/build_chat_handoff.py"
+        ]
+      },
+      {
+        "sha256": "3f7ba84723d46fd03f35f2fa0d9b35712c818ad604b3e001ff8942b99d3715cb",
+        "sources": [
+          "https://a-samadi.com/ar/writing/why-ai-loses-earlier-chat-context.html",
           "https://a-samadi.com/ar/tools/"
         ]
       }
