@@ -69,6 +69,7 @@ BUSINESS_PATHS = (
     'tools/ai-support-retest/',
     'tools/ai-pilot-checklist/',
     'tools/business-ai-data/',
+    'tools/compare-review-queues/',
     'tools/compare-ai-models/',
     'tools/ai-use-by-technology/',
     'tools/ai-use-by-firm-size/',
@@ -92,6 +93,12 @@ BUSINESS_PATHS = (
 # Keep findings, scope and caveats together. Check every sentence against visible
 # source copy. A missing qualification needs review, never silent removal.
 SOURCE_NOTES = {
+    'tools/compare-review-queues/': (
+        'To find which rule sends more errors to a person, check the cases that change lists. In my property test, I knew the outcomes on the current list. It took 25 more checks to establish a tie. The 87 files outside both lists could not change it.',
+        'I used 157 historical sales in Taiwan. Each unit price estimate was the median of the five nearest earlier sales. A large error was a gap of at least 20% of the recorded unit price. Both rules selected 45 estimates across four periods.',
+        'A ranked files by distance to the fifth nearest sale, farthest first. B ranked them by price range, widest first. The lists shared 20 files with 7 large errors. The files unique to A contained 8 large errors. For B to win, its 25 new files must contain at least 9 errors. A wins as soon as 18 of those files are confirmed free of large errors.',
+        'The new files actually had 8 large errors and 17 other estimates. Each list selected 15 large errors. With even one new label missing, the tie was still uncertain. Checking outside both lists revealed 14 more large errors that neither rule selected.',
+    ),
     'tools/compare-ai-models/': (
         'Test both models on the same requests. For each type, multiply the share each model gets right by the number of requests you expect. Add the two results for each model.',
         'The shop tests each model on 100 delivery questions and 100 returns. Model A gets 95 deliveries and 70 returns right. Model B gets 85 deliveries and 90 returns right. B leads by 10 correct answers on the test.',
@@ -347,6 +354,7 @@ SOURCE_NOTES = {
     ),
 }
 STUDY_FILES = {
+    'tools/compare-review-queues/': ('examples.csv', 'remaining.csv'),
     'tools/compare-ai-models/': ('example.csv', 'weights.csv', 'directions.csv', 'shop.csv'),
     'tools/ai-api-cost-calculator/': ('fee-limits.csv', 'rollover-fees.csv'),
     'tools/ai-use-by-technology/': ('Samadi-EU-AI-Technology-2026.zip', 'technology-use.csv', 'country-pairs.csv', 'samadi-ai-use-en.ris'),

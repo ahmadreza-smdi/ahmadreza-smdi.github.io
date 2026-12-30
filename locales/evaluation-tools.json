@@ -19,6 +19,7 @@
     ],
     "trial": [
       "compare-ai-models",
+      "compare-review-queues",
       "ai-pilot-checklist",
       "business-ai-data",
       "ai-use-by-firm-size",
@@ -118,6 +119,10 @@
           "Do your test results hold when one kind of support request is more common? Enter both scores and your expected volumes to find where the models tie."
         ],
         [
+          "Compare human review queues",
+          "Which cases should you label next? Learn when you can tell which rule flags more errors, even if some files are still unchecked."
+        ],
+        [
           "AI pilot checklist",
           "You have a supplier report. Match its results to your original case IDs and record the evidence you still need."
         ],
@@ -212,6 +217,10 @@
         [
           "مقایسهٔ دو مدل هوش مصنوعی",
           "اگر سهم یک نوع درخواست بیشتر شود، باز هم همان مدل جلو می‌افتد؟ تعداد پاسخ‌های درست و حجم مورد انتظار هر دسته را وارد کنید تا نقطهٔ تساوی را ببینید."
+        ],
+        [
+          "مقایسهٔ دو فهرست بازبینی انسانی",
+          "کدام پرونده‌ها را زودتر بررسی کنیم؟ ببینید چه زمانی می‌توان روش برتر را از نظر تعداد خطاهای انتخاب‌شده مشخص کرد."
         ],
         [
           "چک‌لیست آزمون اولیهٔ هوش مصنوعی",
@@ -310,6 +319,10 @@
           "هل يظل النموذج نفسه متفوقًا إذا زادت حصة نوع معين من الطلبات؟ أدخل الإجابات الصحيحة والحجم المتوقع لكل فئة لمعرفة نقطة التعادل."
         ],
         [
+          "مقارنة قائمتين للمراجعة البشرية",
+          "أيّ الملفات تفحص أولًا؟ اعرف متى يمكن حسم المقارنة بين قاعدتين في عدد الأخطاء المختارة قبل فحص بقية الملفات."
+        ],
+        [
           "قائمة التحقق من التجربة الأولية",
           "لديك تقرير من المورّد. طابق النتائج مع معرّفات الحالات الأصلية وسجّل الأدلة التي ما زلت بحاجة إليها."
         ],
@@ -343,7 +356,7 @@
       "caseLink": "كيف تصبح نتيجة بتكلفة ٧٫٥٠ دولارات أغلى من إنجاز يدوي بثمانية دولارات؟"
     }
   },
-  "modified": "2026-12-30T05:26:16+03:30",
+  "modified": "2026-12-30T06:29:54+03:30",
   "finish": {
     "floorCents": 500,
     "ceilingCents": 600,

@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/writing/avm-vs-appraisal.html"
 language: "fa"
 title: "تفاوت مدل ارزش‌گذاری خودکار ملک و ارزیابی کارشناس چیست؟"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/writing/avm-vs-appraisal.html#article", "datePublished": "2026-10-20T18:56:08+03:30", "dateModified": "2026-12-30T06:04:13+03:30"}, {"entity": "https://a-samadi.com/fa/writing/avm-vs-appraisal.html", "dateModified": "2026-12-30T06:04:13+03:30"}, {"entity": "https://a-samadi.com/fa/writing/avm-vs-appraisal.html", "dateModified": "2026-12-30T06:04:13+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/writing/avm-vs-appraisal.html#article", "datePublished": "2026-10-20T18:56:08+03:30", "dateModified": "2026-12-30T06:29:54+03:30"}, {"entity": "https://a-samadi.com/fa/writing/avm-vs-appraisal.html", "dateModified": "2026-12-30T06:29:54+03:30"}, {"entity": "https://a-samadi.com/fa/writing/avm-vs-appraisal.html", "dateModified": "2026-12-30T06:29:54+03:30"}]
 ---
 
 داده برای تصمیم‌های ملکی
@@ -85,6 +85,8 @@ RICS طیفی از دخالت خودکار و انسانی را در ارزیا�
 در [آزمایش اولویت بازبینی](https://github.com/ahmadreza-smdi/ai-decision-check/blob/valuation-review-v1.0.0/property/review/README.fa.md) با ۱۵۷ معاملهٔ تاریخی تایوان، ۳۷ برآورد دست‌کم ۲۰٪ با قیمت ثبت‌شده اختلاف داشتند. وقتی پرونده‌ها را بر اساس فاصله تا پنجمین معاملهٔ نزدیک، از دور به نزدیک مرتب کردم، ۱۳ خطای بزرگ به فهرست ۲۹تایی رسید و ۲۴ خطا بیرون ماند.
 
 اگر به‌جای فاصله، اختلاف بیشترین و کمترین قیمت پنج معامله را ملاک بگیریم، [تعداد خطاهای بزرگ در فهرست به ۹ می‌رسد](https://github.com/ahmadreza-smdi/ai-decision-check/blob/valuation-review-v1.0.0/property/review/results.csv). دو فهرست فقط ۸ پروندهٔ مشترک داشتند. برای سنجش کیفیت برآورد، نمونه‌ای از پرونده‌های کنارگذاشته‌شده را هم بررسی کنید. این آزمایش نشان نمی‌دهد کارشناس چند خطا را اصلاح می‌کند.
+
+با ظرفیت ۴۵ پرونده، هر دو فهرست ۱۵ خطای بزرگ دارند. [برای اثبات تساوی چند پروندهٔ تازه باید بررسی شود؟](https://a-samadi.com/fa/tools/compare-review-queues/)
 
 ### پیش از مقایسهٔ قیمت‌ها، چطور پروندهٔ درست را پیدا کنیم؟
 

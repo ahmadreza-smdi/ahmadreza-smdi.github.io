@@ -132,6 +132,7 @@ def main():
             "tools/ai-use-by-firm-size/index.html", "fa/tools/ai-use-by-firm-size/index.html", "ar/tools/ai-use-by-firm-size/index.html",
             "tools/ai-use-by-technology/index.html", "fa/tools/ai-use-by-technology/index.html", "ar/tools/ai-use-by-technology/index.html",
             "tools/compare-ai-models/index.html", "fa/tools/compare-ai-models/index.html", "ar/tools/compare-ai-models/index.html",
+            "tools/compare-review-queues/index.html", "fa/tools/compare-review-queues/index.html", "ar/tools/compare-review-queues/index.html",
             "tools/business-ai-data/index.html", "fa/tools/business-ai-data/index.html", "ar/tools/business-ai-data/index.html",
             "tools/ai-pilot-checklist/index.html", "fa/tools/ai-pilot-checklist/index.html", "ar/tools/ai-pilot-checklist/index.html",
             "studies/ai-vendor-scorecard/index.html", "fa/studies/ai-vendor-scorecard/index.html", "ar/studies/ai-vendor-scorecard/index.html",

@@ -42,13 +42,14 @@ class ToolGuide(unittest.TestCase):
             self.assertEqual(graph['@type'], 'CollectionPage')
             menu = graph['mainEntity']['itemListElement']
             visible = [(a.text(), a.get('href')) for a in page.tags('a') if a.within(lambda p: p.tag == 'strong')]
-            self.assertEqual(len(set(visible)), 15)
+            self.assertEqual(len(set(visible)), 16)
             self.assertEqual(menu[1]['url'], url + 'ai-api-cost-calculator/')
-            self.assertEqual(graph['mainEntity']['numberOfItems'], 15)
+            self.assertEqual(graph['mainEntity']['numberOfItems'], 16)
             self.assertEqual(menu[10]['url'], url + 'compare-ai-models/')
+            self.assertEqual(menu[11]['url'], url + 'compare-review-queues/')
             self.assertEqual(menu[-2]['url'], url + 'ai-use-by-firm-size/')
             self.assertEqual(menu[-1]['url'], url + 'ai-use-by-technology/')
-            self.assertEqual([x['position'] for x in menu], list(range(1, 16)))
+            self.assertEqual([x['position'] for x in menu], list(range(1, 17)))
             self.assertEqual(graph['dateModified'], self.config['modified'])
             self.assertEqual(visible, [(v['name'], v['url']) for v in menu])
             self.assertEqual(menu[0]['url'], url + ('compare-ai-offers/' if lang == 'ar' else 'ai-agent-cost-calculator/'))
