@@ -219,9 +219,9 @@
     "sourceCommit": "885f2d4a4d6ad5a703fcaff0e416db502ecc7c27"
   },
   "tools/before-you-build-ai.html": {
-    "dateModified": "2026-12-25T16:02:28+03:30",
-    "sourceCommit": "bafddd9e7688c108b58824b0492dc804bc034925",
-    "reason": "Added the exact retry ID check and formula row limits before the workbook download."
+    "dateModified": "2026-12-30T20:08:42+03:30",
+    "sourceCommit": "5456d035cdbf2a228d028b331e8dfbe057ee32a5",
+    "reason": "Added an example acceptance rule and supplier request for the completed decision brief."
   },
   "writing/ai-cost-per-verified-result.html": {
     "dateModified": "2026-12-25T16:02:28+03:30",
@@ -244,14 +244,14 @@
     "reason": "New worked example, direct answer and decision criteria for business use of AI."
   },
   "writing/start-with-the-decision.html": {
-    "dateModified": "2026-12-17T14:38:20+03:30",
-    "sourceCommit": "9aaf2ca85a4e7ae79c131eb7f1a9108d0a24b312",
-    "reason": "New worked example, direct answer and decision criteria for business use of AI."
+    "dateModified": "2026-12-30T20:08:42+03:30",
+    "sourceCommit": "5456d035cdbf2a228d028b331e8dfbe057ee32a5",
+    "reason": "Added a pass rule and two tools for checking a five-request pilot."
   },
   "fa/writing/start-with-the-decision.html": {
-    "dateModified": "2026-12-17T14:38:20+03:30",
-    "sourceCommit": "9aaf2ca85a4e7ae79c131eb7f1a9108d0a24b312",
-    "reason": "New worked example, direct answer and decision criteria for business use of AI."
+    "dateModified": "2026-12-30T20:08:42+03:30",
+    "sourceCommit": "5456d035cdbf2a228d028b331e8dfbe057ee32a5",
+    "reason": "Added a pass rule and two tools for checking a five-request pilot."
   },
   "topics/business-systems-dubai.html": {
     "dateModified": "2026-12-17T14:38:20+03:30",
@@ -727,5 +727,30 @@
     "dateModified": "2026-12-30T14:42:54+03:30",
     "sourceCommit": "356c26d689447761948e534974fb1a703c44e709",
     "reason": "Show how two copies of a property estimate change the median and one review flag. Include all ten fictional combinations."
+  },
+  "ar/writing/start-with-the-decision.html": {
+    "dateModified": "2026-12-30T20:08:42+03:30",
+    "sourceCommit": "5456d035cdbf2a228d028b331e8dfbe057ee32a5",
+    "reason": "Added a pass rule and two tools for checking a five-request pilot."
+  },
+  "writing/build-ai-run-a-business.html": {
+    "dateModified": "2026-12-30T20:08:42+03:30",
+    "sourceCommit": "5456d035cdbf2a228d028b331e8dfbe057ee32a5",
+    "reason": "Explained the lost routes in a support update with a reproducible topic review and buyer questions."
+  },
+  "fa/writing/build-ai-run-a-business.html": {
+    "dateModified": "2026-12-30T20:08:42+03:30",
+    "sourceCommit": "5456d035cdbf2a228d028b331e8dfbe057ee32a5",
+    "reason": "Explained the lost routes in a support update with a reproducible topic review and buyer questions."
+  },
+  "ar/writing/build-ai-run-a-business.html": {
+    "dateModified": "2026-12-30T20:08:42+03:30",
+    "sourceCommit": "5456d035cdbf2a228d028b331e8dfbe057ee32a5",
+    "reason": "Explained the lost routes in a support update with a reproducible topic review and buyer questions."
+  },
+  "fa/tools/before-you-build-ai.html": {
+    "dateModified": "2026-12-30T20:08:42+03:30",
+    "sourceCommit": "5456d035cdbf2a228d028b331e8dfbe057ee32a5",
+    "reason": "Added an example acceptance rule and supplier request for the completed decision brief."
   }
 }

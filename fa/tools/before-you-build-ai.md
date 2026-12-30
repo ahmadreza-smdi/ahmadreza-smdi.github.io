@@ -3,6 +3,7 @@ canonical: "https://a-samadi.com/fa/tools/before-you-build-ai.html"
 language: "fa"
 title: "برنامه‌ریزی اولین پروژه هوش مصنوعی برای کسب و کار"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
+dates: [{"entity": "https://a-samadi.com/fa/tools/before-you-build-ai.html#app", "dateModified": "2026-12-30T20:08:42+03:30"}]
 ---
 
 ابزاری تعاملی از احمدرضا صمدی
@@ -98,6 +99,12 @@ The evidence supports the intended action, failures have a clear fallback, and t
 در برگهٔ آزمایش احمدرضا صمدی، معیار موفقیت پروژهٔ هوش مصنوعی باید پیش از دیدن خروجی نوشته شود. این فرم برای طراحی آزمون است و نتیجهٔ کار را پیش‌بینی نمی‌کند. برای انتخاب معیار از [راهنمای سنجش ریسک](https://airc.nist.gov/airmf-resources/playbook/) کمک بگیرید. اگر هنوز بین دو کار مردد هستید، [روش انتخاب اولین کاربرد](https://a-samadi.com/fa/writing/start-with-the-decision.html) را بخوانید.
 
 ۱۷ دسامبر ۲۰۲۶ · با کمک هوش مصنوعی.
+
+## شرط قبولی را چطور بنویسیم؟
+
+در فرم، یک درخواست را مشخص کنید که حتماً باید درست انجام شود. در مثال فروشگاه فرضی، هر دو مدل سه درخواست از پنج درخواست را درست ارجاع می‌دهند. فقط یکی از آن‌ها درخواست توقف ارسال را به تیمی می‌فرستد که هنوز می‌تواند جلوی ارسال را بگیرد.
+
+[پنج درخواست و متن آماده برای فروشنده را ببینید](https://a-samadi.com/fa/tools/compare-ai-models/#supplier). پیش از تأیید نتیجه، با [چک‌لیست آزمایش هوش مصنوعی](https://a-samadi.com/fa/tools/ai-pilot-checklist/#orders) موارد بی‌پاسخ را پیدا کنید.
 
 نسخه‌ای برای کار خودتان
 

@@ -20,6 +20,11 @@ for key, value in (('title', 'Before You Build the AI — Ahmadreza Samadi'),
     html = re.sub(r'(<meta (?:property="og:|name="twitter:)' + key + r'" content=")[^"]*',
                   lambda m: m[1] + value, html)
 
+# The English acceptance example stands alone. Translations opt in through planning.
+html, removed = re.subn(r'<section class="guide-outro" aria-labelledby="pilot-rule">.*?</section>\n',
+                        '', html, flags=re.S)
+assert removed == 1, 'Expected one English pilot example'
+
 script = (ROOT / 'js/decision-guide.js').read_text()
 for lang in ('fa', 'ar'):
     data = json.loads((ROOT / f'locales/decision-guide-{lang}.json').read_text())
@@ -79,7 +84,7 @@ for lang in ('fa', 'ar'):
         page = re.sub(r'(<h1 id="tool-title">).*?</h1>', lambda m: m[1] + item["heading"] + '</h1>', page)
         page = re.sub(r'(<p class="guide-lead">).*?</p>', lambda m: m[1] + item["lead"] + '</p>', page)
         page = re.sub(r'<section class="guide-outro" aria-labelledby="offline-card-heading">.*?</section>',
-                      lambda m: item["worked_example"] + item["offline"], page, flags=re.S)
+                      lambda m: item["worked_example"] + item.get("pilot_rule", "") + item["offline"], page, flags=re.S)
         page = re.sub(r'(<meta (?:property|name)="(?:og|twitter):image" content=")[^"]*',
                       lambda m: m[1] + item["image"], page)
     page, _ = enrich(destination, page)
