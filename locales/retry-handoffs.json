@@ -1,11 +1,13 @@
 {
   "published": "2026-12-29T04:00:30+03:30",
-  "modified": "2026-12-30T01:51:11+03:30",
+  "modified": "2026-12-30T11:41:47+03:30",
   "hashes": {
     "handoffs.csv": "06bcc92ca84b0ae11858496e271dc9e842709734af1c0263143c5624bb1b1c87",
     "Samadi-Retry-Handoffs-1.0.zip": "61dbbb50b9b0cc23ea818a8849f8aab3f77799b729b65b5b2b1fe49af99d4b68",
     "Samadi-Retry-Review-1.0.zip": "6846e3713d2b46fec0fea3a38ad6a75d33d1b0c224b69d6d95417050da5f819c",
-    "review-minutes.csv": "a69576fcbc5fc1b77a984a38f41d62c0c25700af77504463ebb551d5abc47c51"
+    "review-minutes.csv": "a69576fcbc5fc1b77a984a38f41d62c0c25700af77504463ebb551d5abc47c51",
+    "verified-retries.json": "995ed447cc57e1986e058dca0758862159fea41c82c8759b342b3b39bd5b5319",
+    "Samadi-Retry-Review-Limits-1.0.zip": "a3ffa3117d9d5b6e9e76ad14324d81dd04f84463c5693273a8b809e0bf14d295"
   },
   "digits": {
     "en": "0123456789",
@@ -85,7 +87,31 @@
       "dataRouting": "All 1,089 cases (CSV)",
       "guideRouting": "Method and code",
       "verifyUnit": "To check the $7.50 per recovered request separately, enter 75 attempts at $0.80, 30 minutes at $30 an hour and 10 accepted results.",
-      "unitLink": "Check the cost per accepted result"
+      "unitLink": "Check the cost per accepted result",
+      "verified": {
+        "jump": "Check the ten fixes",
+        "heading": "How many of the ten fixes do I need to verify?",
+        "answer": "In Ahmadreza Samadi’s fictional example, {plans} verified floor plans prove the retries saved money. Alternatively, {photos} verified photos prove the retries cost more. The ten fixes must be distinct and the retry bill must stay at ${bill}.",
+        "ask": "Try each set of records. Would another check change which option costs less?",
+        "yes": "You verified three floor plans. What if all seven remaining fixes are photos?",
+        "yup": "The work avoided is worth at least ${minwork}. After the ${bill} bill, you save at least ${tiny}.",
+        "no": "You verified eight photos. What if both remaining fixes are floor plans?",
+        "nope": "The work avoided is worth at most ${maxwork}. Retrying costs at least ${loss} extra.",
+        "unknown": "You verified two floor plans and seven photos. Can you decide?",
+        "why": "Look up the last request. A photo means an extra ${loss}. A floor plan means a ${tiny} saving. Check the original request ID before counting the fix.",
+        "rule": "This settles the cost comparison only. Reconcile every charge before payment. The calculation excludes additional audit costs.",
+        "sheet": "All {pairs} possible counts (JSON)",
+        "kit": "Try your prices offline (ZIP, CSV)",
+        "open": "Extract the ZIP and open Retry.html. Enter the costs of both kinds of work and the full retry bill, including failures and review time.",
+        "idTitle": "Can the total be right when a retry is on the wrong order?",
+        "idBody": "In a separate fictional workbook test by Ahmadreza Samadi, moving a ${moved} retry left the AI total at ${total} and the cost per accepted result at ${unit}. The cost attributed to the rejected order rose from ${before} to ${after}.",
+        "idNote": "The original workbook flagged {caught} of {trials} changes in an Artifact Tool recalculation. A check against a saved copy of the original attempt log found all {trials}. In practice, get the log from a separate source. Native Excel and Google Sheets were not tested.",
+        "idGuide": "Check the order IDs",
+        "idData": "View the {trials} tests (CSV)",
+        "idKit": "Workbook and Python checker (ZIP)"
+      },
+      "verifyJson": "Savings bounds for all 66 verified counts",
+      "verifyZip": "Try your prices offline (ZIP, CSV)"
     },
     "fa": {
       "title": "هزینهٔ تلاش دوباره یا واگذاری به کارشناس",
@@ -159,7 +185,31 @@
       "dataRouting": "جدول ۱٬۰۸۹ حالت (CSV)",
       "guideRouting": "روش محاسبه و کد",
       "verifyUnit": "برای بررسی جداگانهٔ هزینهٔ ۷٫۵۰ دلاری هر نتیجهٔ پذیرفته‌شده، ۷۵ تلاش با قیمت هر بار ۰٫۸۰ دلار، ۳۰ دقیقه بازبینی با نرخ ساعتی ۳۰ دلار و ۱۰ نتیجهٔ پذیرفته‌شده را وارد کنید.",
-      "unitLink": "محاسبهٔ هزینهٔ هر نتیجهٔ پذیرفته‌شده"
+      "unitLink": "محاسبهٔ هزینهٔ هر نتیجهٔ پذیرفته‌شده",
+      "verified": {
+        "jump": "بررسی ده درخواست حل‌شده",
+        "heading": "چند مورد از ده موفقیت را باید بررسی کنم؟",
+        "answer": "در مثال فرضی احمدرضا صمدی، تأیید {plans} نقشه برای اثبات صرفه‌جویی کافی است. اگر {photos} عکس تأیید شود، تلاش دوباره گران‌تر تمام می‌شود. ده درخواست حل‌شده باید مجزا باشند و هزینهٔ کل تلاش‌های دوباره همان {bill} دلار بماند.",
+        "ask": "هر حالت را باز کن و ببین بررسی یک مورد دیگر می‌تواند تصمیم را تغییر دهد یا نه.",
+        "yes": "سه نقشه تأیید شده است. اگر هفت مورد دیگر عکس باشند چه می‌شود؟",
+        "yup": "دست‌کم {minwork} دلار از هزینهٔ کار انسانی کم می‌شود. پس از کسر {bill} دلار، حداقل {tiny} دلار صرفه‌جویی باقی می‌ماند.",
+        "no": "هشت عکس تأیید شده است. اگر دو مورد دیگر نقشه باشند چه می‌شود؟",
+        "nope": "حداکثر {maxwork} دلار از هزینهٔ کار انسانی کم می‌شود. تلاش دوباره حداقل {loss} دلار هزینهٔ اضافه دارد.",
+        "unknown": "دو نقشه و هفت عکس تأیید شده است. می‌توان تصمیم گرفت؟",
+        "why": "درخواست آخر را پیدا کن. اگر عکس باشد، {loss} دلار هزینهٔ اضافه داری. اگر نقشه باشد، {tiny} دلار صرفه‌جویی می‌کنی. پیش از شمردن این موفقیت، شناسه را با درخواست اصلی تطبیق بده.",
+        "rule": "این محاسبه فقط برای مقایسهٔ هزینه‌هاست. پیش از پرداخت باید همهٔ ردیف‌ها را تطبیق بدهی. هزینهٔ اضافی حسابرسی در این مثال نیامده است.",
+        "sheet": "هر {pairs} ترکیب ممکن (JSON)",
+        "kit": "آزمون آفلاین با قیمت‌های دلخواه (ZIP + CSV)",
+        "open": "فایل فشرده را باز کن و Retry.html را اجرا کن. هزینهٔ هر دو نوع کار و کل هزینهٔ تلاش‌های دوباره را با احتساب تلاش‌های ناموفق و زمان بررسی وارد کن.",
+        "idTitle": "ممکن است جمع هزینه درست باشد ولی هزینهٔ یک تلاش به سفارش اشتباه برسد؟",
+        "idBody": "در آزمون جداگانهٔ احمدرضا صمدی با یک فایل اکسل فرضی، جابه‌جایی هزینهٔ {moved} دلاری یک تلاش، جمع هزینهٔ هوش مصنوعی را روی {total} دلار و هزینهٔ هر نتیجهٔ پذیرفته‌شده را روی {unit} دلار ثابت نگه داشت. هزینهٔ منتسب به سفارش ردشده از {before} به {after} دلار رسید.",
+        "idNote": "در محاسبه با Artifact Tool، فایل اصلی {caught} مورد از {trials} تغییر را تشخیص داد. تطبیق با نسخهٔ ذخیره‌شدهٔ گزارش اولیه هر {trials} اختلاف را نشان داد. برای کار واقعی، گزارش تلاش‌ها را از منبعی جداگانه بگیر. این آزمون در خود اکسل و گوگل شیتس انجام نشده است.",
+        "idGuide": "تطبیق شناسهٔ سفارش‌ها",
+        "idData": "مشاهدهٔ {trials} آزمون (CSV)",
+        "idKit": "فایل اکسل و ابزار پایتون (ZIP)"
+      },
+      "verifyJson": "بازهٔ صرفه‌جویی برای هر ۶۶ ترکیب",
+      "verifyZip": "آزمون آفلاین با قیمت‌های دلخواه (ZIP + CSV)"
     },
     "ar": {
       "title": "تكلفة إعادة المحاولة أم الإحالة إلى موظف",
@@ -233,7 +283,187 @@
       "dataRouting": "جدول الحالات الـ١٬٠٨٩ (CSV)",
       "guideRouting": "طريقة الحساب والكود",
       "verifyUnit": "للتحقق من تكلفة كل نتيجة مقبولة وهي ٧٫٥٠ دولارات، أدخل في خانة العرض الحالي ٧٥ محاولة بسعر ٠٫٨٠ دولار للمحاولة و٣٠ دقيقة مراجعة بأجر ٣٠ دولارًا في الساعة و١٠ نتائج مقبولة.",
-      "unitLink": "حساب التكلفة لكل نتيجة مقبولة"
+      "unitLink": "حساب التكلفة لكل نتيجة مقبولة",
+      "verified": {
+        "jump": "تحقّق من الطلبات العشرة",
+        "heading": "كم حالة من أصل عشر حالات ناجحة يجب أن أراجع؟",
+        "answer": "في مثال أحمدرضا صمدي الافتراضي، يكفي تأكيد إصلاح {plans} مخططات لإثبات التوفير. أما تأكيد إصلاح {photos} صور فيثبت أن إعادة المحاولة أغلى. يشترط أن تكون الطلبات العشرة مختلفة وأن تبقى التكلفة الإجمالية لإعادة المحاولة {bill} دولارًا.",
+        "ask": "افتح كل حالة لترى هل تغيّر مراجعة طلب آخر القرار.",
+        "yes": "تأكدت من إصلاح ثلاثة مخططات. ماذا لو كانت الحالات السبع الأخرى صورًا؟",
+        "yup": "تتجنب عملًا بشريًا قيمته {minwork} دولارًا على الأقل. بعد دفع {bill} دولارًا، توفّر دولارًا واحدًا على الأقل.",
+        "no": "تأكدت من إصلاح ثماني صور. ماذا لو كانت الحالتان المتبقيتان مخططين؟",
+        "nope": "تتجنب عملًا بشريًا لا تتجاوز قيمته {maxwork} دولارًا. تدفع مقابل إعادة المحاولة {loss} دولارًا إضافيًا على الأقل.",
+        "unknown": "تأكدت من إصلاح مخططين وسبع صور. هل يمكنك الحسم؟",
+        "why": "راجع الطلب الأخير. إن كان صورة تدفع {loss} دولارًا إضافيًا، وإن كان مخططًا توفّر دولارًا واحدًا. طابق المعرّف مع الطلب الأصلي قبل احتساب النجاح.",
+        "rule": "تحدد المقارنة الخيار الأقل تكلفة فقط. طابق جميع الرسوم قبل الدفع. لا يشمل المثال تكلفة أي تدقيق إضافي.",
+        "sheet": "جميع التركيبات الممكنة وعددها {pairs} (JSON)",
+        "kit": "جرّب أسعارك دون اتصال (ZIP + CSV)",
+        "open": "فكّ الضغط وافتح Retry.html. أدخل تكلفة كل نوع من العمل والتكلفة الكاملة لإعادة المحاولة بما فيها المحاولات الفاشلة ووقت المراجعة.",
+        "idTitle": "هل يمكن أن يصحّ المجموع وتُنسب المحاولة إلى الطلب الخطأ؟",
+        "idBody": "في اختبار منفصل أجراه أحمدرضا صمدي على ملف إكسل افتراضي، نُقلت رسوم محاولة قيمتها {moved} دولارات إلى طلب آخر. بقيت التكلفة الإجمالية للذكاء الاصطناعي {total} دولارًا وتكلفة كل نتيجة مقبولة {unit} دولارات. وارتفعت حصة الطلب المرفوض من {before} إلى {after} دولارات.",
+        "idNote": "عند إعادة الحساب باستخدام Artifact Tool، كشف الملف الأصلي {caught} تغييرًا من أصل {trials}. أظهرت المطابقة مع نسخة محفوظة من السجل الأصلي جميع الفروق وعددها {trials}. عند التطبيق الفعلي احصل على السجل من مصدر منفصل. لم نختبر النتيجة في إكسل أو جداول بيانات غوغل.",
+        "idGuide": "طابق معرّفات الطلبات",
+        "idData": "نتائج الاختبارات وعددها {trials} (CSV)",
+        "idKit": "ملف إكسل وأداة بايثون (ZIP)"
+      },
+      "verifyJson": "حدود التوفير لجميع التركيبات البالغ عددها ٦٦",
+      "verifyZip": "جرّب أسعارك دون اتصال (ZIP + CSV)"
     }
-  }
+  },
+  "orderChecks": [
+    {
+      "cell": "B7",
+      "original": "record-1",
+      "replacement": "record-2",
+      "workbook_status": "Fix inputs",
+      "rows": "stop",
+      "log": "stop",
+      "ai_total": "",
+      "per_accepted": "",
+      "rejected_or_error": ""
+    },
+    {
+      "cell": "B7",
+      "original": "record-1",
+      "replacement": "record-3",
+      "workbook_status": "Fix inputs",
+      "rows": "stop",
+      "log": "stop",
+      "ai_total": "",
+      "per_accepted": "",
+      "rejected_or_error": ""
+    },
+    {
+      "cell": "B8",
+      "original": "record-2",
+      "replacement": "record-1",
+      "workbook_status": "Fix inputs",
+      "rows": "stop",
+      "log": "stop",
+      "ai_total": "",
+      "per_accepted": "",
+      "rejected_or_error": ""
+    },
+    {
+      "cell": "B8",
+      "original": "record-2",
+      "replacement": "record-3",
+      "workbook_status": "Fix inputs",
+      "rows": "stop",
+      "log": "stop",
+      "ai_total": "",
+      "per_accepted": "",
+      "rejected_or_error": ""
+    },
+    {
+      "cell": "B9",
+      "original": "record-3",
+      "replacement": "record-1",
+      "workbook_status": "Fix inputs",
+      "rows": "stop",
+      "log": "stop",
+      "ai_total": "",
+      "per_accepted": "",
+      "rejected_or_error": ""
+    },
+    {
+      "cell": "B9",
+      "original": "record-3",
+      "replacement": "record-2",
+      "workbook_status": "Fix inputs",
+      "rows": "stop",
+      "log": "stop",
+      "ai_total": "",
+      "per_accepted": "",
+      "rejected_or_error": ""
+    },
+    {
+      "cell": "B10",
+      "original": "record-1",
+      "replacement": "record-2",
+      "workbook_status": "Fix inputs",
+      "rows": "stop",
+      "log": "stop",
+      "ai_total": "",
+      "per_accepted": "",
+      "rejected_or_error": ""
+    },
+    {
+      "cell": "B10",
+      "original": "record-1",
+      "replacement": "record-3",
+      "workbook_status": "Fix inputs",
+      "rows": "stop",
+      "log": "stop",
+      "ai_total": "",
+      "per_accepted": "",
+      "rejected_or_error": ""
+    },
+    {
+      "cell": "B11",
+      "original": "record-1",
+      "replacement": "record-2",
+      "workbook_status": "Ready",
+      "rows": "rows-only",
+      "log": "stop",
+      "ai_total": "18.40",
+      "per_accepted": "9.20",
+      "rejected_or_error": "2.10"
+    },
+    {
+      "cell": "B11",
+      "original": "record-1",
+      "replacement": "record-3",
+      "workbook_status": "Ready",
+      "rows": "rows-only",
+      "log": "stop",
+      "ai_total": "18.40",
+      "per_accepted": "9.20",
+      "rejected_or_error": "8.20"
+    },
+    {
+      "cell": "B12",
+      "original": "record-2",
+      "replacement": "record-1",
+      "workbook_status": "Fix inputs",
+      "rows": "stop",
+      "log": "stop",
+      "ai_total": "",
+      "per_accepted": "",
+      "rejected_or_error": ""
+    },
+    {
+      "cell": "B12",
+      "original": "record-2",
+      "replacement": "record-3",
+      "workbook_status": "Fix inputs",
+      "rows": "stop",
+      "log": "stop",
+      "ai_total": "",
+      "per_accepted": "",
+      "rejected_or_error": ""
+    },
+    {
+      "cell": "B13",
+      "original": "record-3",
+      "replacement": "record-1",
+      "workbook_status": "Fix inputs",
+      "rows": "stop",
+      "log": "stop",
+      "ai_total": "",
+      "per_accepted": "",
+      "rejected_or_error": ""
+    },
+    {
+      "cell": "B13",
+      "original": "record-3",
+      "replacement": "record-2",
+      "workbook_status": "Fix inputs",
+      "rows": "stop",
+      "log": "stop",
+      "ai_total": "",
+      "per_accepted": "",
+      "rejected_or_error": ""
+    }
+  ]
 }

@@ -5945,7 +5945,7 @@
     ]
   },
   "press.html": {
-    "prose_sha256": "7de4bba3ba42c77b73ee138e06ef14ae2913109e0b9d07c2682c977e752b5089",
+    "prose_sha256": "eb0fc3616701dad7cf2cd1ba85dd5d64cd9f2d340a47bde3e85479367df387da",
     "references": [
       "https://a-samadi.com/press.html#founder-roles",
       "/studies/business-ai/#photo-test",
@@ -6011,7 +6011,10 @@
       "https://github.com/ahmadreza-smdi/evidence-note/releases/download/v0.1.1/evidence-note-builder.zip",
       "https://github.com/ahmadreza-smdi/evidence-note/blob/v0.1.1/CITATION.cff",
       "mailto:ahmadreza.smdi@gmail.com",
-      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/review-queues-v1.0.0/examples/disagreement/README.md"
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/review-queues-v1.0.0/examples/disagreement/README.md",
+      "/studies/ai-retry-cost/#order",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/observations.csv",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/Samadi-Retry-Reconciliation-1.0.zip"
     ],
     "passages": [
       {
@@ -6272,6 +6275,14 @@
         "sha256": "da51c9084f8e7d7828b6f82bb62e68951d46834396197d4eb2a8e2eeeedfc34f",
         "sources": [
           "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/review-queues-v1.0.0/examples/disagreement/README.md"
+        ]
+      },
+      {
+        "sha256": "2b93016d0a9da0744b47198bc808fcf4538afa2cd8bdf9d5ca0068339f0eac7b",
+        "sources": [
+          "/studies/ai-retry-cost/#order",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/observations.csv",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/Samadi-Retry-Reconciliation-1.0.zip"
         ]
       }
     ]
@@ -8789,7 +8800,7 @@
     ]
   },
   "ar/studies/ai-retry-cost/index.html": {
-    "prose_sha256": "6ae626e2b07cdbec5f5c602855ee56a15a9725dde5a72238095dc6a8a85505cc",
+    "prose_sha256": "2f0e097882c9f7bf7e05cf03685a5d2ab6aa176f038a9b01e52a0d4f38473454",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Review-1.0.zip",
@@ -8807,7 +8818,12 @@
       "https://a-samadi.com/ar/studies/ai-retry-cost/samadi-ai-retry-cost-ar.ris",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-evidence-v1.0.0/references/README.ar.md",
       "https://a-samadi.com/ar/studies/ai-cost-per-resolution/",
-      "https://a-samadi.com/ar/studies/business-ai/"
+      "https://a-samadi.com/ar/studies/business-ai/",
+      "https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Review-Limits-1.0.zip",
+      "https://a-samadi.com/studies/ai-retry-cost/verified-retries.json",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-reconciliation-v1.0.0/examples/retry-reconciliation/README.ar.md",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/observations.csv",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/Samadi-Retry-Reconciliation-1.0.zip"
     ],
     "passages": [
       {
@@ -8886,11 +8902,26 @@
           "https://a-samadi.com/ar/studies/ai-cost-per-resolution/",
           "https://a-samadi.com/ar/studies/business-ai/"
         ]
+      },
+      {
+        "sha256": "035f3a43c4975bbedbb210629c4a49450eb9c55acc839a9b696d2da4089288d2",
+        "sources": [
+          "https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Review-Limits-1.0.zip",
+          "https://a-samadi.com/studies/ai-retry-cost/verified-retries.json"
+        ]
+      },
+      {
+        "sha256": "dc5c1e054da3ad6b453141a9d7cfc7b30a43765a9f0374b609c368362f834a02",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-reconciliation-v1.0.0/examples/retry-reconciliation/README.ar.md",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/observations.csv",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/Samadi-Retry-Reconciliation-1.0.zip"
+        ]
       }
     ]
   },
   "fa/studies/ai-retry-cost/index.html": {
-    "prose_sha256": "5013da8271de2cac3724210a5df5c1ef0086cef7c00252b308b5a8be487e453a",
+    "prose_sha256": "5eab858aaebe23405fd374201b2e4cbcfdf7a253c916179d9638db8539fbd571",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Review-1.0.zip",
@@ -8908,7 +8939,12 @@
       "https://a-samadi.com/fa/studies/ai-retry-cost/samadi-ai-retry-cost-fa.ris",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-evidence-v1.0.0/references/README.fa.md",
       "https://a-samadi.com/fa/studies/ai-cost-per-resolution/",
-      "https://a-samadi.com/fa/studies/business-ai/"
+      "https://a-samadi.com/fa/studies/business-ai/",
+      "https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Review-Limits-1.0.zip",
+      "https://a-samadi.com/studies/ai-retry-cost/verified-retries.json",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-reconciliation-v1.0.0/examples/retry-reconciliation/README.fa.md",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/observations.csv",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/Samadi-Retry-Reconciliation-1.0.zip"
     ],
     "passages": [
       {
@@ -8987,11 +9023,26 @@
           "https://a-samadi.com/fa/studies/ai-cost-per-resolution/",
           "https://a-samadi.com/fa/studies/business-ai/"
         ]
+      },
+      {
+        "sha256": "5c994f430fbbea2bf3501b8a205902e36963a7dd0129f8558ce8d92249f65486",
+        "sources": [
+          "https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Review-Limits-1.0.zip",
+          "https://a-samadi.com/studies/ai-retry-cost/verified-retries.json"
+        ]
+      },
+      {
+        "sha256": "d7e1ff347697c18eb6f1ebe893977ad2c2026831c11c71b337e19b17adf4313d",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-reconciliation-v1.0.0/examples/retry-reconciliation/README.fa.md",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/observations.csv",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/Samadi-Retry-Reconciliation-1.0.zip"
+        ]
       }
     ]
   },
   "studies/ai-retry-cost/index.html": {
-    "prose_sha256": "aa2ae7785fbdeacfa4eb6bed0e96da56331b503f52ea4109bea606e15f9e7480",
+    "prose_sha256": "61e109d8cb0fd536f45b08fe30d0de67a82b1d340b6dfb5947b36cb42933d1f7",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Review-1.0.zip",
@@ -9009,7 +9060,12 @@
       "https://a-samadi.com/studies/ai-retry-cost/samadi-ai-retry-cost-en.ris",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-evidence-v1.0.0/references/README.md",
       "https://a-samadi.com/studies/ai-cost-per-resolution/",
-      "https://a-samadi.com/studies/business-ai/"
+      "https://a-samadi.com/studies/business-ai/",
+      "https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Review-Limits-1.0.zip",
+      "https://a-samadi.com/studies/ai-retry-cost/verified-retries.json",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-reconciliation-v1.0.0/examples/retry-reconciliation/README.md",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/observations.csv",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/Samadi-Retry-Reconciliation-1.0.zip"
     ],
     "passages": [
       {
@@ -9087,6 +9143,21 @@
         "sources": [
           "https://a-samadi.com/studies/ai-cost-per-resolution/",
           "https://a-samadi.com/studies/business-ai/"
+        ]
+      },
+      {
+        "sha256": "88b5ec5d4a8757479ed632ac91f3a6e3d4d0149e1abcd7f23688cd7c3917126b",
+        "sources": [
+          "https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Review-Limits-1.0.zip",
+          "https://a-samadi.com/studies/ai-retry-cost/verified-retries.json"
+        ]
+      },
+      {
+        "sha256": "53c7d2299af05c4bc469c745a4978bf888ab837b87c68edcf8fb35ac696d48c8",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-reconciliation-v1.0.0/examples/retry-reconciliation/README.md",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/observations.csv",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/Samadi-Retry-Reconciliation-1.0.zip"
         ]
       }
     ]

@@ -167,6 +167,12 @@
             "workbook": "Download English workbook (XLSX)",
             "license": "Project licence",
             "retry_check": "Check retries and missing charges offline (ZIP)"
+          },
+          "reconciliation": {
+            "answer": "Can the total be right when a retry went to the wrong order? In Ahmadreza Samadi’s fictional workbook test, moving a $6.10 charge left the AI total at $18.40. The cost assigned to the rejected order went from $2.10 to $8.20. The example uses simulated records and was recalculated in Artifact Tool.",
+            "source": "Check the calculation and its limits",
+            "data": "Review all 14 substitutions (CSV)",
+            "kit": "Match a workbook to an attempt log (ZIP, Python 3.10+)"
           }
         },
         "linter": {

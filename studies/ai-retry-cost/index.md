@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-retry-cost/"
 language: "en"
 title: "AI retry cost vs human handoff | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-retry-cost/#page", "datePublished": "2026-12-29T04:00:30+03:30", "dateModified": "2026-12-30T01:51:11+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-retry-cost/#page", "datePublished": "2026-12-29T04:00:30+03:30", "dateModified": "2026-12-30T11:41:47+03:30"}]
 ---
 
 AI support · Fictional example
@@ -12,7 +12,7 @@ AI support · Fictional example
 
 An AI agent fixes 10 of 75 failed requests on its second try. Did that save money? In this example, only if at least three of the ten would have cost $16 each to finish by hand.
 
-[Follow the bill](https://a-samadi.com/studies/ai-retry-cost/#results) [Include review time](https://a-samadi.com/studies/ai-retry-cost/#review) [Which tasks to retry](https://a-samadi.com/studies/ai-retry-cost/#routing) [Try your costs](https://a-samadi.com/studies/ai-retry-cost/#next) [Cite this example](https://a-samadi.com/studies/ai-retry-cost/#cite)
+[Follow the bill](https://a-samadi.com/studies/ai-retry-cost/#results) [Include review time](https://a-samadi.com/studies/ai-retry-cost/#review) [Which tasks to retry](https://a-samadi.com/studies/ai-retry-cost/#routing) [Check the ten fixes](https://a-samadi.com/studies/ai-retry-cost/#verified) [Try your costs](https://a-samadi.com/studies/ai-retry-cost/#next) [Cite this example](https://a-samadi.com/studies/ai-retry-cost/#cite)
 
 [Ahmadreza Samadi](https://a-samadi.com/about.html) · AI-assisted analysis and writing
 
@@ -92,6 +92,38 @@ Record review time separately for each group, including failures. This compariso
 [Download the offline calculator (ZIP)](https://raw.githubusercontent.com/ahmadreza-smdi/ai-workflow-cost/ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/Samadi-Retry-Routing-1.0.zip) · [All 1,089 cases (CSV)](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/routing.csv) · [Method and code](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/README.md)
 
 To check the $7.50 per recovered request separately, enter 75 attempts at $0.80, 30 minutes at $30 an hour and 10 accepted results. [Check the cost per accepted result](https://a-samadi.com/tools/ai-agent-cost-calculator/)
+
+## How many of the ten fixes do I need to verify?
+
+In Ahmadreza Samadi’s fictional example, 3 verified floor plans prove the retries saved money. Alternatively, 8 verified photos prove the retries cost more. The ten fixes must be distinct and the retry bill must stay at $75.
+
+Try each set of records. Would another check change which option costs less?
+
+You verified three floor plans. What if all seven remaining fixes are photos?
+
+The work avoided is worth at least $76. After the $75 bill, you save at least $1.
+
+You verified eight photos. What if both remaining fixes are floor plans?
+
+The work avoided is worth at most $64. Retrying costs at least $11 extra.
+
+You verified two floor plans and seven photos. Can you decide?
+
+Look up the last request. A photo means an extra $11. A floor plan means a $1 saving. Check the original request ID before counting the fix.
+
+This settles the cost comparison only. Reconcile every charge before payment. The calculation excludes additional audit costs.
+
+[Try your prices offline (ZIP, CSV)](https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Review-Limits-1.0.zip) · [All 66 possible counts (JSON)](https://a-samadi.com/studies/ai-retry-cost/verified-retries.json)
+
+Extract the ZIP and open Retry.html. Enter the costs of both kinds of work and the full retry bill, including failures and review time.
+
+### Can the total be right when a retry is on the wrong order?
+
+In a separate fictional workbook test by Ahmadreza Samadi, moving a $6.10 retry left the AI total at $18.40 and the cost per accepted result at $9.20. The cost attributed to the rejected order rose from $2.10 to $8.20.
+
+The original workbook flagged 12 of 14 changes in an Artifact Tool recalculation. A check against a saved copy of the original attempt log found all 14. In practice, get the log from a separate source. Native Excel and Google Sheets were not tested.
+
+[Check the order IDs](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-reconciliation-v1.0.0/examples/retry-reconciliation/README.md) · [View the 14 tests (CSV)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/observations.csv) · [Workbook and Python checker (ZIP)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/Samadi-Retry-Reconciliation-1.0.zip)
 
 ## How much could your own team save?
 

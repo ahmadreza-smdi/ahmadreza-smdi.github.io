@@ -394,6 +394,15 @@ def build(data, lang):
         entry = copy['original_work_entries'][asset['id']]
         parts.append(f'<li><p><strong>{mixed(entry["title"], lang)}</strong></p><p>{mixed(entry["description"], lang)}</p><p>')
         parts.append(' · '.join(f'<a href="{escape(link["url"], quote=True)}">{mixed(entry["link_labels"][link["id"]], lang)}</a>' for link in asset['links']))
+        if lang == 'en' and asset['id'] == 'workflow':
+            check = entry['reconciliation']
+            release = 'https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/'
+            parts.extend([
+                f'</p><p>{escape(check["answer"])}</p><p>',
+                f'<a href="/studies/ai-retry-cost/#order">{escape(check["source"])}</a> · '
+                f'<a href="{release}observations.csv">{escape(check["data"])}</a> · '
+                f'<a href="{release}Samadi-Retry-Reconciliation-1.0.zip">{escape(check["kit"])}</a>',
+            ])
         parts.append('</p></li>')
     parts += ['</ul></section>', f'<section class="profile-resources" id="press-contact" aria-labelledby="press-contact-title"><h2 id="press-contact-title">{escape(copy["contact_heading"])}</h2><p>{escape(copy["contact_copy"])} <a href="mailto:{data["email"]}" dir="ltr">{data["email"]}</a>.</p></section>',
               f'<section class="profile-resources" aria-labelledby="press-context-title"><h2 id="press-context-title">{escape(copy["context_heading"])}</h2><ul>']

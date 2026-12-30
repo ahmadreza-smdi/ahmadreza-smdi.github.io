@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/ai-retry-cost/"
 language: "fa"
 title: "هزینهٔ تلاش دوباره یا واگذاری به کارشناس | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/ai-retry-cost/#page", "datePublished": "2026-12-29T04:00:30+03:30", "dateModified": "2026-12-30T01:51:11+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/ai-retry-cost/#page", "datePublished": "2026-12-29T04:00:30+03:30", "dateModified": "2026-12-30T11:41:47+03:30"}]
 ---
 
 پشتیبانی با هوش مصنوعی · مثال فرضی
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-retry-cost/#page", "dateP
 
 هوش مصنوعی در تلاش دوم ۱۰ مورد از ۷۵ درخواست ناموفق را حل کرد. آیا هزینه کم شد؟ در این مثال فقط وقتی که هزینهٔ رسیدگی کارشناس به دست‌کم سه مورد از آن ده درخواست، هر کدام ۱۶ دلار باشد.
 
-[بررسی هزینه‌ها](https://a-samadi.com/fa/studies/ai-retry-cost/#results) [زمان بازبینی](https://a-samadi.com/fa/studies/ai-retry-cost/#review) [انتخاب نوع درخواست](https://a-samadi.com/fa/studies/ai-retry-cost/#routing) [محاسبه با هزینه‌های شما](https://a-samadi.com/fa/studies/ai-retry-cost/#next) [ارجاع به این مثال](https://a-samadi.com/fa/studies/ai-retry-cost/#cite)
+[بررسی هزینه‌ها](https://a-samadi.com/fa/studies/ai-retry-cost/#results) [زمان بازبینی](https://a-samadi.com/fa/studies/ai-retry-cost/#review) [انتخاب نوع درخواست](https://a-samadi.com/fa/studies/ai-retry-cost/#routing) [بررسی ده درخواست حل‌شده](https://a-samadi.com/fa/studies/ai-retry-cost/#verified) [محاسبه با هزینه‌های شما](https://a-samadi.com/fa/studies/ai-retry-cost/#next) [ارجاع به این مثال](https://a-samadi.com/fa/studies/ai-retry-cost/#cite)
 
 [احمدرضا صمدی](https://a-samadi.com/fa/about.html) · تحلیل و نگارش با کمک هوش مصنوعی
 
@@ -92,6 +92,38 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-retry-cost/#page", "dateP
 [دانلود ماشین‌حساب آفلاین (ZIP)](https://raw.githubusercontent.com/ahmadreza-smdi/ai-workflow-cost/ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/Samadi-Retry-Routing-1.0.zip) · [جدول ۱٬۰۸۹ حالت (CSV)](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/routing.csv) · [روش محاسبه و کد](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/README.fa.md)
 
 برای بررسی جداگانهٔ هزینهٔ ۷٫۵۰ دلاری هر نتیجهٔ پذیرفته‌شده، ۷۵ تلاش با قیمت هر بار ۰٫۸۰ دلار، ۳۰ دقیقه بازبینی با نرخ ساعتی ۳۰ دلار و ۱۰ نتیجهٔ پذیرفته‌شده را وارد کنید. [محاسبهٔ هزینهٔ هر نتیجهٔ پذیرفته‌شده](https://a-samadi.com/fa/tools/ai-agent-cost-calculator/)
+
+## چند مورد از ده موفقیت را باید بررسی کنم؟
+
+در مثال فرضی احمدرضا صمدی، تأیید ۳ نقشه برای اثبات صرفه‌جویی کافی است. اگر ۸ عکس تأیید شود، تلاش دوباره گران‌تر تمام می‌شود. ده درخواست حل‌شده باید مجزا باشند و هزینهٔ کل تلاش‌های دوباره همان ۷۵ دلار بماند.
+
+هر حالت را باز کن و ببین بررسی یک مورد دیگر می‌تواند تصمیم را تغییر دهد یا نه.
+
+سه نقشه تأیید شده است. اگر هفت مورد دیگر عکس باشند چه می‌شود؟
+
+دست‌کم ۷۶ دلار از هزینهٔ کار انسانی کم می‌شود. پس از کسر ۷۵ دلار، حداقل ۱ دلار صرفه‌جویی باقی می‌ماند.
+
+هشت عکس تأیید شده است. اگر دو مورد دیگر نقشه باشند چه می‌شود؟
+
+حداکثر ۶۴ دلار از هزینهٔ کار انسانی کم می‌شود. تلاش دوباره حداقل ۱۱ دلار هزینهٔ اضافه دارد.
+
+دو نقشه و هفت عکس تأیید شده است. می‌توان تصمیم گرفت؟
+
+درخواست آخر را پیدا کن. اگر عکس باشد، ۱۱ دلار هزینهٔ اضافه داری. اگر نقشه باشد، ۱ دلار صرفه‌جویی می‌کنی. پیش از شمردن این موفقیت، شناسه را با درخواست اصلی تطبیق بده.
+
+این محاسبه فقط برای مقایسهٔ هزینه‌هاست. پیش از پرداخت باید همهٔ ردیف‌ها را تطبیق بدهی. هزینهٔ اضافی حسابرسی در این مثال نیامده است.
+
+[آزمون آفلاین با قیمت‌های دلخواه (ZIP + CSV)](https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Review-Limits-1.0.zip) · [هر ۶۶ ترکیب ممکن (JSON)](https://a-samadi.com/studies/ai-retry-cost/verified-retries.json)
+
+فایل فشرده را باز کن و Retry.html را اجرا کن. هزینهٔ هر دو نوع کار و کل هزینهٔ تلاش‌های دوباره را با احتساب تلاش‌های ناموفق و زمان بررسی وارد کن.
+
+### ممکن است جمع هزینه درست باشد ولی هزینهٔ یک تلاش به سفارش اشتباه برسد؟
+
+در آزمون جداگانهٔ احمدرضا صمدی با یک فایل اکسل فرضی، جابه‌جایی هزینهٔ ۶٫۱۰ دلاری یک تلاش، جمع هزینهٔ هوش مصنوعی را روی ۱۸٫۴۰ دلار و هزینهٔ هر نتیجهٔ پذیرفته‌شده را روی ۹٫۲۰ دلار ثابت نگه داشت. هزینهٔ منتسب به سفارش ردشده از ۲٫۱۰ به ۸٫۲۰ دلار رسید.
+
+در محاسبه با Artifact Tool، فایل اصلی ۱۲ مورد از ۱۴ تغییر را تشخیص داد. تطبیق با نسخهٔ ذخیره‌شدهٔ گزارش اولیه هر ۱۴ اختلاف را نشان داد. برای کار واقعی، گزارش تلاش‌ها را از منبعی جداگانه بگیر. این آزمون در خود اکسل و گوگل شیتس انجام نشده است.
+
+[تطبیق شناسهٔ سفارش‌ها](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-reconciliation-v1.0.0/examples/retry-reconciliation/README.fa.md) · [مشاهدهٔ ۱۴ آزمون (CSV)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/observations.csv) · [فایل اکسل و ابزار پایتون (ZIP)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/Samadi-Retry-Reconciliation-1.0.zip)
 
 ## تیم شما چقدر می‌تواند صرفه‌جویی کند؟
 

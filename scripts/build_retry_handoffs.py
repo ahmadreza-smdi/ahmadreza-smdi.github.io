@@ -98,7 +98,107 @@ def routing(root):
     return sample
 
 
+VERIFY_JSON = 'verified-retries.json'
+VERIFY_KIT = 'Samadi-Retry-Review-Limits-1.0.zip'
+LEDGER = 'https://github.com/ahmadreza-smdi/ai-workflow-cost/'
+EDITION = 'retry-reconciliation-v1.0.0'
+DOWNLOADS = LEDGER + 'releases/download/' + EDITION + '/'
+GUIDES = LEDGER + 'blob/' + EDITION + '/examples/retry-reconciliation/'
+
+
+def partial_reviews(bills):
+    """Bound savings over all mixes compatible with each pair of confirmed counts."""
+    require(len(bills) == 11 and {b['high_fixes'] for b in bills} == set(range(11)),
+            'Check all eleven final bills')
+    states = []
+    for seen in range(11):
+        for plans in range(seen+1):
+            photos = seen - plans
+            choices = [r['saved_usd'] for r in bills
+                       if r['low_fixes'] >= photos and r['high_fixes'] >= plans]
+            require(len(choices) == 11-seen, 'Missing a compatible final bill')
+            low, high = min(choices), max(choices)
+            status = 'retry_less' if low > 0 else 'people_less' if high < 0 else 'check_more'
+            states.append(dict(verified_plans=plans, verified_photos=photos, unverified=10-seen,
+                               min_saved_usd=low, max_saved_usd=high, conclusion=status))
+    return states
+
+
+def verified_figures(root, meta, bills):
+    """Keep the workbook example separate from the handoff data."""
+    from decimal import Decimal
+    from zipfile import ZipFile
+    states = partial_reviews(bills)
+    for name in (VERIFY_JSON, VERIFY_KIT):
+        path = root / ROUTE / name
+        require(hashlib.sha256(path.read_bytes()).hexdigest() == meta['hashes'][name],
+                'Recheck ' + name)
+    data = json.loads((root / ROUTE / VERIFY_JSON).read_text(encoding='utf-8'))
+    require(data['cases'] == states and data['source'] == HOST + ROUTE + 'handoffs.csv'
+            and data['study'] == HOST + ROUTE + '#verified'
+            and data['assumptions'] == dict(distinct_fixes=10, retry_fees_usd=75, plan_usd=16, photo_usd=4),
+            'Rebuild the verified mixes')
+    with ZipFile(root / ROUTE / VERIFY_KIT) as z:
+        require(z.read('handoffs.csv') == (root / ROUTE / 'handoffs.csv').read_bytes(),
+                'Inconsistent retry data')
+        csv_rows = csv.DictReader(z.read('verified-retries.csv').decode('utf-8').splitlines())
+        require(list(csv_rows) == [{k: str(v) for k, v in r.items()} for r in states],
+                'Recheck the calculator CSV')
+    plans = min(s['verified_plans'] for s in states if s['conclusion'] == 'retry_less')
+    photos = min(s['verified_photos'] for s in states if s['conclusion'] == 'people_less')
+    beside, = [s for s in states if (s['verified_plans'], s['verified_photos']) == (plans-1, photos-1)]
+    tiny, loss = beside['max_saved_usd'], -beside['min_saved_usd']
+    require((plans, photos, tiny, loss, beside['unverified']) == (3, 8, 1, 11, 1),
+            'Check each worked example before changing the fees')
+    bill = bills[0]['retry_fees_usd']
+    observations = meta['orderChecks']
+    ready = [r for r in observations if r['workbook_status'] == 'Ready']
+    caught = sum(r['workbook_status'] == 'Fix inputs' for r in observations)
+    require(len(observations) == 14 and all(r['log'] == 'stop' for r in observations)
+            and caught == 12 and len(ready) == 2
+            and all((r['cell'], r['ai_total'], r['per_accepted']) == ('B11', '18.40', '9.20')
+                    for r in ready), 'Review the independent workbook test')
+    before, after = [r['rejected_or_error'] for r in ready]
+    moved = Decimal(after)-Decimal(before)
+    require(moved == Decimal('6.10') and before == '2.10', 'Review the amount moved')
+    return dict(bill=bill, pairs=len(states), plans=plans, photos=photos, tiny=tiny, loss=loss,
+                minwork=bill+tiny, maxwork=bill-loss, before=before, after=after, moved=moved,
+                total=ready[0]['ai_total'], unit=ready[0]['per_accepted'],
+                caught=caught, trials=len(observations))
+
+
+def verified_section(lang, meta, figures):
+    words = meta['languages'][lang]['verified']
+    digits = meta['digits'][lang] + ('.' if lang == 'en' else '٫')
+    numbers = {k: str(v).translate(str.maketrans('0123456789.', digits))
+               for k, v in figures.items()}
+
+    def show(key):
+        return escape(words[key].format(**numbers), quote=False)
+
+    def anchor(url, key):
+        return f'<a href="{escape(url)}">{show(key)}</a>'
+
+    address = HOST + ROUTE
+    guide = GUIDES + {'en': 'README.md', 'fa': 'README.fa.md', 'ar': 'README.ar.md'}[lang]
+    cases = '\n'.join(f'<details><summary>{show(q)}</summary>\n<p>{show(a)}</p></details>'
+                      for q, a in [('yes', 'yup'), ('no', 'nope'), ('unknown', 'why')])
+    return f"""<section class="narrow" id="verified"><h2>{show('heading')}</h2>
+<p>{show('answer')}</p>
+<p>{show('ask')}</p>
+{cases}
+<p>{show('rule')}</p>
+<p>{anchor(address + VERIFY_KIT, 'kit')} · {anchor(address + VERIFY_JSON, 'sheet')}</p>
+<p>{show('open')}</p>
+<h3 id="order">{show('idTitle')}</h3>
+<p>{show('idBody')}</p>
+<p>{show('idNote')}</p>
+<p>{anchor(guide, 'idGuide')} · {anchor(DOWNLOADS + 'observations.csv', 'idData')} · {anchor(DOWNLOADS + 'Samadi-Retry-Reconciliation-1.0.zip', 'idKit')}</p>
+</section>"""
+
+
 def render(root, meta, lang, rows):
+    figures = verified_figures(root, meta, rows)
     here = HOST + LOCALES[lang]
     url = here + ROUTE
     d = meta['languages'][lang]
@@ -126,7 +226,9 @@ def render(root, meta, lang, rows):
                  for label, file, mime in [('data', 'handoffs.csv', 'text/csv'),
                                             ('rebuild', 'Samadi-Retry-Handoffs-1.0.zip', 'application/zip'),
                                             ('reviewData', 'review-minutes.csv', 'text/csv'),
-                                            ('reviewKit', 'Samadi-Retry-Review-1.0.zip', 'application/zip')]]
+                                            ('reviewKit', 'Samadi-Retry-Review-1.0.zip', 'application/zip'),
+                                            ('verifyJson', VERIFY_JSON, 'application/json'),
+                                            ('verifyZip', VERIFY_KIT, 'application/zip')]]
     dataset.update(name=d['title'], description=d['scope'], isBasedOn=[REPORT, FRAMEWORK],
                    distribution=downloads)
     pre = pre.replace(graphs[0], json.dumps(graph, indent=2, ensure_ascii=False)).replace(ORIGINAL, ROUTE)
@@ -144,9 +246,10 @@ def render(root, meta, lang, rows):
             'Verify the author, template and canonical')
     e = lambda key: escape(d[key], quote=False)
     link = lambda address, label: '<a href="' + escape(address) + '">' + escape(d[label]) + '</a>'
+    d = dict(d, jumpVerified=d['verified']['jump'])
     anchors = ' '.join(link('#' + target, label) for target, label in
                        [('results', 'cta'), ('review', 'cta2'), ('routing', 'jumpRouting'),
-                        ('next', 'try'), ('cite', 'cite')])
+                        ('verified', 'jumpVerified'), ('next', 'try'), ('cite', 'cite')])
 
     def change(n):
         return d['less' if n > 0 else 'extra'].format(n=number(abs(n)))
@@ -209,6 +312,7 @@ def render(root, meta, lang, rows):
 <p>{e('recordTime')}</p>
 <p>{link(archive,'toolRouting')} · {link(source+'routing.csv','dataRouting')} · {link(routing_guide,'guideRouting')}</p>
 <p>{e('verifyUnit')} {link(calc,'unitLink')}</p></section>
+{verified_section(lang, meta, figures)}
 <section class="narrow" id="next"><h2>{e('decision')}</h2>
 <p>{e('advice')}</p>
 <p>{e('limit')}</p>
