@@ -23,7 +23,7 @@
       "author": {
         "@id": "https://a-samadi.com/#person"
       },
-      "dateModified": "2026-12-30T11:41:47+03:30",
+      "dateModified": "2026-12-30T13:28:35+03:30",
       "isAccessibleForFree": true,
       "breadcrumb": {
         "@id": "https://a-samadi.com/studies/ai-retry-cost/#breadcrumbs"
@@ -199,7 +199,7 @@
 <div><div class="eyebrow">AI support · Fictional example</div>
 <h1>When do AI retries cost less than a human handoff?</h1>
 <p class="intro">An AI agent fixes 10 of 75 failed requests on its second try. Did that save money? In this example, only if at least three of the ten would have cost $16 each to finish by hand.</p>
-<div class="actions"><a href="#results">Follow the bill</a> <a href="#review">Include review time</a> <a href="#routing">Which tasks to retry</a> <a href="#verified">Check the ten fixes</a> <a href="#next">Try your costs</a> <a href="#cite">Cite this example</a></div>
+<div class="actions"><a href="#results">Follow the bill</a> <a href="#review">Include review time</a> <a href="#routing">Which tasks to retry</a> <a href="#verified">Check the ten fixes</a> <a href="#pairing">Check task IDs</a> <a href="#next">Try your costs</a> <a href="#cite">Cite this example</a></div>
 <p class="by"><a href="https://a-samadi.com/about.html">Ahmadreza Samadi</a> · AI-assisted analysis and writing</p></div>
 <figure><table data-markdown-table><caption>Ten fixes in every row, amounts in US dollars</caption><thead><tr><th scope="col">$16 fixes</th><th scope="col">Total bill</th><th scope="col">Change</th></tr></thead><tbody><tr><th scope="row">0</th><td>635</td><td>35 more</td></tr>
 <tr><th scope="row">2</th><td>611</td><td>11 more</td></tr>
@@ -252,6 +252,11 @@
 <p>The original workbook flagged 12 of 14 changes in an Artifact Tool recalculation. A check against a saved copy of the original attempt log found all 14. In practice, get the log from a separate source. Native Excel and Google Sheets were not tested.</p>
 <p><a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-reconciliation-v1.0.0/examples/retry-reconciliation/README.md">Check the order IDs</a> · <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/observations.csv">View the 14 tests (CSV)</a> · <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/Samadi-Retry-Reconciliation-1.0.zip">Workbook and Python checker (ZIP)</a></p>
 </section>
+<section class="narrow" id="pairing"><h2>Can matching AI results by row turn a loss into a saving?</h2>
+<p>Yes. In Ahmadreza Samadi’s replay of two GPT-4.1 telecom trials from τ²-bench, matching by task ID found 7 successful retries. Matching by row suggested 22. The same 114 simulated tasks appeared in a different order.</p>
+<p>Of 72 first failures, sending all to people at $8 each would cost $576. Retry each once at $1, then pay people for the rest. The correct bill is $592, or $16 extra. The wrong pairing gives $472, an apparent saving of $104.</p>
+<p>Keep a stable ID for each task. Check for duplicates and missing tasks before matching. The prices and retry policy are illustrative. This analysis deliberately introduced the row error. It had no independent review.</p>
+<p><a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-pairs-v1.0.0/Samadi-Retry-Pairs.html">Compare two files offline (HTML)</a> · <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-pairs-v1.0.0/Samadi-Retry-Pairs.csv">Check 96 comparisons in cents (CSV)</a> · <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-pairs-v1.0.0/examples/retry-pairs/README.md">Read the method</a> · <a href="https://arxiv.org/abs/2506.07982">Original benchmark</a></p></section>
 <section class="narrow" id="next"><h2>How much could your own team save?</h2>
 <p>Enter the number of failures in each price group, what a person would charge, the full retry cost per request and how many retries succeeded. Leave the last count blank to see the range. Enter the number of higher-cost fixes when you know it.</p>
 <p>Count only work you can safely skip. Include mandatory checks in the retry fee. If staff costs stay fixed, you may free time without reducing the bill.</p>

@@ -24,7 +24,7 @@
       "author": {
         "@id": "https://a-samadi.com/#person"
       },
-      "dateModified": "2026-12-30T11:41:47+03:30",
+      "dateModified": "2026-12-30T13:28:35+03:30",
       "isAccessibleForFree": true,
       "breadcrumb": {
         "@id": "https://a-samadi.com/fa/studies/ai-retry-cost/#breadcrumbs"
@@ -192,7 +192,7 @@
 <div><div class="eyebrow">پشتیبانی با هوش مصنوعی · مثال فرضی</div>
 <h1>چه وقت تلاش دوبارهٔ هوش مصنوعی از واگذاری به کارشناس ارزان‌تر است؟</h1>
 <p class="intro">هوش مصنوعی در تلاش دوم ۱۰ مورد از ۷۵ درخواست ناموفق را حل کرد. آیا هزینه کم شد؟ در این مثال فقط وقتی که هزینهٔ رسیدگی کارشناس به دست‌کم سه مورد از آن ده درخواست، هر کدام ۱۶ دلار باشد.</p>
-<div class="actions"><a href="#results">بررسی هزینه‌ها</a> <a href="#review">زمان بازبینی</a> <a href="#routing">انتخاب نوع درخواست</a> <a href="#verified">بررسی ده درخواست حل‌شده</a> <a href="#next">محاسبه با هزینه‌های شما</a> <a href="#cite">ارجاع به این مثال</a></div>
+<div class="actions"><a href="#results">بررسی هزینه‌ها</a> <a href="#review">زمان بازبینی</a> <a href="#routing">انتخاب نوع درخواست</a> <a href="#verified">بررسی ده درخواست حل‌شده</a> <a href="#pairing">بررسی شناسهٔ کار</a> <a href="#next">محاسبه با هزینه‌های شما</a> <a href="#cite">ارجاع به این مثال</a></div>
 <p class="by"><a href="https://a-samadi.com/fa/about.html">احمدرضا صمدی</a> · تحلیل و نگارش با کمک هوش مصنوعی</p></div>
 <figure><table data-markdown-table><caption>در هر ردیف ده مورد حل شده است. مبالغ به دلار آمریکا هستند.</caption><thead><tr><th scope="col">موارد ۱۶ دلاری</th><th scope="col">کل هزینه</th><th scope="col">تغییر</th></tr></thead><tbody><tr><th scope="row">۰</th><td>۶۳۵</td><td>۳۵ بیشتر</td></tr>
 <tr><th scope="row">۲</th><td>۶۱۱</td><td>۱۱ بیشتر</td></tr>
@@ -245,6 +245,11 @@
 <p>در محاسبه با Artifact Tool، فایل اصلی ۱۲ مورد از ۱۴ تغییر را تشخیص داد. تطبیق با نسخهٔ ذخیره‌شدهٔ گزارش اولیه هر ۱۴ اختلاف را نشان داد. برای کار واقعی، گزارش تلاش‌ها را از منبعی جداگانه بگیر. این آزمون در خود اکسل و گوگل شیتس انجام نشده است.</p>
 <p><a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-reconciliation-v1.0.0/examples/retry-reconciliation/README.fa.md">تطبیق شناسهٔ سفارش‌ها</a> · <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/observations.csv">مشاهدهٔ ۱۴ آزمون (CSV)</a> · <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/Samadi-Retry-Reconciliation-1.0.zip">فایل اکسل و ابزار پایتون (ZIP)</a></p>
 </section>
+<section class="narrow" id="pairing"><h2>آیا مقایسهٔ ردیفی می‌تواند زیان را به شکل صرفه‌جویی نشان دهد؟</h2>
+<p>بله. احمدرضا صمدی دو اجرای مدل GPT-4.1 را در شبیه‌سازی مخابراتی τ²-bench بررسی کرد. تطبیق با شناسهٔ کار ۷ مورد رفع خطا را نشان داد. مقایسهٔ ردیفی این عدد را ۲۲ نشان داد. همان ۱۱۴ کار در دو جدول به ترتیب متفاوتی آمده بودند.</p>
+<p>در اجرای اول ۷۲ کار ناموفق بود. سپردن همه به انسان با هزینهٔ ۸ دلار برای هر کار، ۵۷۶ دلار می‌شود. اگر هر کار را یک بار با هزینهٔ ۱ دلار تکرار کنیم و انسان بقیه را تمام کند، هزینهٔ کل ۵۹۲ دلار است، یعنی ۱۶ دلار بیشتر. مقایسهٔ اشتباه هزینه را ۴۷۲ دلار نشان می‌دهد و ظاهراً ۱۰۴ دلار صرفه‌جویی می‌شود.</p>
+<p>برای هر کار شناسه‌ای ثابت نگه دارید. قبل از تطبیق، شناسه‌های تکراری یا گمشده را بررسی کنید. قیمت‌ها و تکرار درخواست فرضی‌اند. این خطا را عمداً در محاسبه ایجاد کردیم. تحلیل بازبینی مستقل نشده است.</p>
+<p><a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-pairs-v1.0.0/Samadi-Retry-Pairs.html">مقایسهٔ آفلاین دو فایل (HTML)</a> · <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-pairs-v1.0.0/Samadi-Retry-Pairs.csv">جدول ۹۶ مقایسه به سنت (CSV)</a> · <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-pairs-v1.0.0/examples/retry-pairs/README.fa.md">روش محاسبه</a> · <a href="https://arxiv.org/abs/2506.07982">پژوهش اصلی</a></p></section>
 <section class="narrow" id="next"><h2>تیم شما چقدر می‌تواند صرفه‌جویی کند؟</h2>
 <p>تعداد کارهای ناموفق در هر گروه، نرخ کارشناس، هزینهٔ کامل هر تلاش دوم و تعداد موفقیت‌ها را وارد کنید. برای دیدن بازه، خانهٔ آخر را خالی بگذارید. اگر تعداد موفقیت‌ها در گروه گران‌تر را می‌دانید، آن را در خانهٔ آخر بنویسید.</p>
 <p>فقط کاری را حساب کنید که حذفش بی‌خطر است. هزینهٔ بررسی‌های الزامی را به هزینهٔ تلاش دوم بیفزایید. اگر حقوق کارکنان ثابت باشد، ممکن است زمان آزاد شود اما مبلغ پرداختی تغییر نکند.</p>

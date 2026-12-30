@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/ai-retry-cost/"
 language: "ar"
 title: "تكلفة إعادة المحاولة أم الإحالة إلى موظف | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/ai-retry-cost/#page", "datePublished": "2026-12-29T04:00:30+03:30", "dateModified": "2026-12-30T11:41:47+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/ai-retry-cost/#page", "datePublished": "2026-12-29T04:00:30+03:30", "dateModified": "2026-12-30T13:28:35+03:30"}]
 ---
 
 الدعم بالذكاء الاصطناعي · مثال افتراضي
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-retry-cost/#page", "dateP
 
 نجح وكيل الذكاء الاصطناعي في المحاولة الثانية في حلّ ١٠ طلبات من أصل ٧٥ أخفق فيها. هل انخفضت التكلفة؟ في هذا المثال يتحقق الوفر إذا كان الموظف سيتقاضى ١٦ دولارًا لكل طلب من ثلاثة طلبات على الأقل من العشرة.
 
-[تتبّع الفاتورة](https://a-samadi.com/ar/studies/ai-retry-cost/#results) [احسب وقت المراجعة](https://a-samadi.com/ar/studies/ai-retry-cost/#review) [اختيار الطلبات](https://a-samadi.com/ar/studies/ai-retry-cost/#routing) [تحقّق من الطلبات العشرة](https://a-samadi.com/ar/studies/ai-retry-cost/#verified) [جرّب أسعارك](https://a-samadi.com/ar/studies/ai-retry-cost/#next) [الاستشهاد بالمثال](https://a-samadi.com/ar/studies/ai-retry-cost/#cite)
+[تتبّع الفاتورة](https://a-samadi.com/ar/studies/ai-retry-cost/#results) [احسب وقت المراجعة](https://a-samadi.com/ar/studies/ai-retry-cost/#review) [اختيار الطلبات](https://a-samadi.com/ar/studies/ai-retry-cost/#routing) [تحقّق من الطلبات العشرة](https://a-samadi.com/ar/studies/ai-retry-cost/#verified) [معرّفات المهام](https://a-samadi.com/ar/studies/ai-retry-cost/#pairing) [جرّب أسعارك](https://a-samadi.com/ar/studies/ai-retry-cost/#next) [الاستشهاد بالمثال](https://a-samadi.com/ar/studies/ai-retry-cost/#cite)
 
 [أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · تحليل وكتابة بمساعدة الذكاء الاصطناعي
 
@@ -124,6 +124,16 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-retry-cost/#page", "dateP
 عند إعادة الحساب باستخدام Artifact Tool، كشف الملف الأصلي ١٢ تغييرًا من أصل ١٤. أظهرت المطابقة مع نسخة محفوظة من السجل الأصلي جميع الفروق وعددها ١٤. عند التطبيق الفعلي احصل على السجل من مصدر منفصل. لم نختبر النتيجة في إكسل أو جداول بيانات غوغل.
 
 [طابق معرّفات الطلبات](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-reconciliation-v1.0.0/examples/retry-reconciliation/README.ar.md) · [نتائج الاختبارات وعددها ١٤ (CSV)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/observations.csv) · [ملف إكسل وأداة بايثون (ZIP)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/Samadi-Retry-Reconciliation-1.0.zip)
+
+## هل يمكن أن تُظهر المطابقة حسب الصف الخسارة على أنها توفير؟
+
+نعم. راجع أحمدرضا صمدي تجربتين لنموذج GPT-4.1 في محاكاة الاتصالات ضمن τ²-bench. كشفت المطابقة حسب المعرّف عن ٧ مهام نجحت عند الإعادة، بينما أوحت المطابقة حسب الصف بنجاح ٢٢ مهمة. ظهرت المهام الـ١١٤ نفسها بترتيب مختلف.
+
+أخفقت ٧٢ مهمة أولًا. إسنادها إلى أشخاص بسعر ٨ دولارات للمهمة يكلف ٥٧٦ دولارًا. إذا أعدنا كل مهمة مقابل دولار واحد وأسندنا الباقي إلى أشخاص تصبح التكلفة ٥٩٢ دولارًا، أي ١٦ دولارًا إضافية. أعطت المطابقة الخاطئة تكلفة ٤٧٢ دولارًا وتوفيرًا ظاهريًا قدره ١٠٤ دولارات.
+
+احتفظ بمعرّف ثابت لكل مهمة وتحقق من المعرّفات المكررة والناقصة قبل المطابقة. الأسعار وسياسة الإعادة افتراضية. أدخلنا الخطأ عمدًا في الحساب ولم يخضع التحليل لمراجعة مستقلة.
+
+[مقارنة ملفين دون اتصال (HTML)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-pairs-v1.0.0/Samadi-Retry-Pairs.html) · [جدول يضم ٩٦ مقارنة بالسنت (CSV)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-pairs-v1.0.0/Samadi-Retry-Pairs.csv) · [طريقة الحساب](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-pairs-v1.0.0/examples/retry-pairs/README.ar.md) · [البحث الأصلي](https://arxiv.org/abs/2506.07982)
 
 ## كم يمكن أن يوفّر فريقك؟
 

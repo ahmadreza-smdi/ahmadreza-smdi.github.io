@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/ai-retry-cost/"
 language: "fa"
 title: "هزینهٔ تلاش دوباره یا واگذاری به کارشناس | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/ai-retry-cost/#page", "datePublished": "2026-12-29T04:00:30+03:30", "dateModified": "2026-12-30T11:41:47+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/ai-retry-cost/#page", "datePublished": "2026-12-29T04:00:30+03:30", "dateModified": "2026-12-30T13:28:35+03:30"}]
 ---
 
 پشتیبانی با هوش مصنوعی · مثال فرضی
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-retry-cost/#page", "dateP
 
 هوش مصنوعی در تلاش دوم ۱۰ مورد از ۷۵ درخواست ناموفق را حل کرد. آیا هزینه کم شد؟ در این مثال فقط وقتی که هزینهٔ رسیدگی کارشناس به دست‌کم سه مورد از آن ده درخواست، هر کدام ۱۶ دلار باشد.
 
-[بررسی هزینه‌ها](https://a-samadi.com/fa/studies/ai-retry-cost/#results) [زمان بازبینی](https://a-samadi.com/fa/studies/ai-retry-cost/#review) [انتخاب نوع درخواست](https://a-samadi.com/fa/studies/ai-retry-cost/#routing) [بررسی ده درخواست حل‌شده](https://a-samadi.com/fa/studies/ai-retry-cost/#verified) [محاسبه با هزینه‌های شما](https://a-samadi.com/fa/studies/ai-retry-cost/#next) [ارجاع به این مثال](https://a-samadi.com/fa/studies/ai-retry-cost/#cite)
+[بررسی هزینه‌ها](https://a-samadi.com/fa/studies/ai-retry-cost/#results) [زمان بازبینی](https://a-samadi.com/fa/studies/ai-retry-cost/#review) [انتخاب نوع درخواست](https://a-samadi.com/fa/studies/ai-retry-cost/#routing) [بررسی ده درخواست حل‌شده](https://a-samadi.com/fa/studies/ai-retry-cost/#verified) [بررسی شناسهٔ کار](https://a-samadi.com/fa/studies/ai-retry-cost/#pairing) [محاسبه با هزینه‌های شما](https://a-samadi.com/fa/studies/ai-retry-cost/#next) [ارجاع به این مثال](https://a-samadi.com/fa/studies/ai-retry-cost/#cite)
 
 [احمدرضا صمدی](https://a-samadi.com/fa/about.html) · تحلیل و نگارش با کمک هوش مصنوعی
 
@@ -124,6 +124,16 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-retry-cost/#page", "dateP
 در محاسبه با Artifact Tool، فایل اصلی ۱۲ مورد از ۱۴ تغییر را تشخیص داد. تطبیق با نسخهٔ ذخیره‌شدهٔ گزارش اولیه هر ۱۴ اختلاف را نشان داد. برای کار واقعی، گزارش تلاش‌ها را از منبعی جداگانه بگیر. این آزمون در خود اکسل و گوگل شیتس انجام نشده است.
 
 [تطبیق شناسهٔ سفارش‌ها](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-reconciliation-v1.0.0/examples/retry-reconciliation/README.fa.md) · [مشاهدهٔ ۱۴ آزمون (CSV)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/observations.csv) · [فایل اکسل و ابزار پایتون (ZIP)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/Samadi-Retry-Reconciliation-1.0.zip)
+
+## آیا مقایسهٔ ردیفی می‌تواند زیان را به شکل صرفه‌جویی نشان دهد؟
+
+بله. احمدرضا صمدی دو اجرای مدل GPT-4.1 را در شبیه‌سازی مخابراتی τ²-bench بررسی کرد. تطبیق با شناسهٔ کار ۷ مورد رفع خطا را نشان داد. مقایسهٔ ردیفی این عدد را ۲۲ نشان داد. همان ۱۱۴ کار در دو جدول به ترتیب متفاوتی آمده بودند.
+
+در اجرای اول ۷۲ کار ناموفق بود. سپردن همه به انسان با هزینهٔ ۸ دلار برای هر کار، ۵۷۶ دلار می‌شود. اگر هر کار را یک بار با هزینهٔ ۱ دلار تکرار کنیم و انسان بقیه را تمام کند، هزینهٔ کل ۵۹۲ دلار است، یعنی ۱۶ دلار بیشتر. مقایسهٔ اشتباه هزینه را ۴۷۲ دلار نشان می‌دهد و ظاهراً ۱۰۴ دلار صرفه‌جویی می‌شود.
+
+برای هر کار شناسه‌ای ثابت نگه دارید. قبل از تطبیق، شناسه‌های تکراری یا گمشده را بررسی کنید. قیمت‌ها و تکرار درخواست فرضی‌اند. این خطا را عمداً در محاسبه ایجاد کردیم. تحلیل بازبینی مستقل نشده است.
+
+[مقایسهٔ آفلاین دو فایل (HTML)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-pairs-v1.0.0/Samadi-Retry-Pairs.html) · [جدول ۹۶ مقایسه به سنت (CSV)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-pairs-v1.0.0/Samadi-Retry-Pairs.csv) · [روش محاسبه](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-pairs-v1.0.0/examples/retry-pairs/README.fa.md) · [پژوهش اصلی](https://arxiv.org/abs/2506.07982)
 
 ## تیم شما چقدر می‌تواند صرفه‌جویی کند؟
 

@@ -24,7 +24,7 @@
       "author": {
         "@id": "https://a-samadi.com/#person"
       },
-      "dateModified": "2026-12-30T11:41:47+03:30",
+      "dateModified": "2026-12-30T13:28:35+03:30",
       "isAccessibleForFree": true,
       "breadcrumb": {
         "@id": "https://a-samadi.com/ar/studies/ai-retry-cost/#breadcrumbs"
@@ -192,7 +192,7 @@
 <div><div class="eyebrow">الدعم بالذكاء الاصطناعي · مثال افتراضي</div>
 <h1>متى تكون إعادة المحاولة بالذكاء الاصطناعي أوفر من إحالة العمل إلى موظف؟</h1>
 <p class="intro">نجح وكيل الذكاء الاصطناعي في المحاولة الثانية في حلّ ١٠ طلبات من أصل ٧٥ أخفق فيها. هل انخفضت التكلفة؟ في هذا المثال يتحقق الوفر إذا كان الموظف سيتقاضى ١٦ دولارًا لكل طلب من ثلاثة طلبات على الأقل من العشرة.</p>
-<div class="actions"><a href="#results">تتبّع الفاتورة</a> <a href="#review">احسب وقت المراجعة</a> <a href="#routing">اختيار الطلبات</a> <a href="#verified">تحقّق من الطلبات العشرة</a> <a href="#next">جرّب أسعارك</a> <a href="#cite">الاستشهاد بالمثال</a></div>
+<div class="actions"><a href="#results">تتبّع الفاتورة</a> <a href="#review">احسب وقت المراجعة</a> <a href="#routing">اختيار الطلبات</a> <a href="#verified">تحقّق من الطلبات العشرة</a> <a href="#pairing">معرّفات المهام</a> <a href="#next">جرّب أسعارك</a> <a href="#cite">الاستشهاد بالمثال</a></div>
 <p class="by"><a href="https://a-samadi.com/ar/about.html">أحمدرضا صمدي</a> · تحليل وكتابة بمساعدة الذكاء الاصطناعي</p></div>
 <figure><table data-markdown-table><caption>عشرة طلبات حُلّت في كل صف والمبالغ بالدولار الأمريكي</caption><thead><tr><th scope="col">حلول من فئة ١٦</th><th scope="col">الفاتورة</th><th scope="col">التغيّر</th></tr></thead><tbody><tr><th scope="row">٠</th><td>٦٣٥</td><td>زيادة ٣٥</td></tr>
 <tr><th scope="row">٢</th><td>٦١١</td><td>زيادة ١١</td></tr>
@@ -245,6 +245,11 @@
 <p>عند إعادة الحساب باستخدام Artifact Tool، كشف الملف الأصلي ١٢ تغييرًا من أصل ١٤. أظهرت المطابقة مع نسخة محفوظة من السجل الأصلي جميع الفروق وعددها ١٤. عند التطبيق الفعلي احصل على السجل من مصدر منفصل. لم نختبر النتيجة في إكسل أو جداول بيانات غوغل.</p>
 <p><a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-reconciliation-v1.0.0/examples/retry-reconciliation/README.ar.md">طابق معرّفات الطلبات</a> · <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/observations.csv">نتائج الاختبارات وعددها ١٤ (CSV)</a> · <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/Samadi-Retry-Reconciliation-1.0.zip">ملف إكسل وأداة بايثون (ZIP)</a></p>
 </section>
+<section class="narrow" id="pairing"><h2>هل يمكن أن تُظهر المطابقة حسب الصف الخسارة على أنها توفير؟</h2>
+<p>نعم. راجع أحمدرضا صمدي تجربتين لنموذج GPT-4.1 في محاكاة الاتصالات ضمن τ²-bench. كشفت المطابقة حسب المعرّف عن ٧ مهام نجحت عند الإعادة، بينما أوحت المطابقة حسب الصف بنجاح ٢٢ مهمة. ظهرت المهام الـ١١٤ نفسها بترتيب مختلف.</p>
+<p>أخفقت ٧٢ مهمة أولًا. إسنادها إلى أشخاص بسعر ٨ دولارات للمهمة يكلف ٥٧٦ دولارًا. إذا أعدنا كل مهمة مقابل دولار واحد وأسندنا الباقي إلى أشخاص تصبح التكلفة ٥٩٢ دولارًا، أي ١٦ دولارًا إضافية. أعطت المطابقة الخاطئة تكلفة ٤٧٢ دولارًا وتوفيرًا ظاهريًا قدره ١٠٤ دولارات.</p>
+<p>احتفظ بمعرّف ثابت لكل مهمة وتحقق من المعرّفات المكررة والناقصة قبل المطابقة. الأسعار وسياسة الإعادة افتراضية. أدخلنا الخطأ عمدًا في الحساب ولم يخضع التحليل لمراجعة مستقلة.</p>
+<p><a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-pairs-v1.0.0/Samadi-Retry-Pairs.html">مقارنة ملفين دون اتصال (HTML)</a> · <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-pairs-v1.0.0/Samadi-Retry-Pairs.csv">جدول يضم ٩٦ مقارنة بالسنت (CSV)</a> · <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-pairs-v1.0.0/examples/retry-pairs/README.ar.md">طريقة الحساب</a> · <a href="https://arxiv.org/abs/2506.07982">البحث الأصلي</a></p></section>
 <section class="narrow" id="next"><h2>كم يمكن أن يوفّر فريقك؟</h2>
 <p>أدخل عدد المهام التي أخفقت في كل فئة وسعر إنجاز الموظف وتكلفة كل محاولة ثانية وعدد النجاحات. اترك الحقل الأخير فارغًا لرؤية النطاق، أو أدخل عدد النجاحات في الفئة الأعلى تكلفة إذا عرفته.</p>
 <p>احسب فقط العمل الذي يمكن الاستغناء عنه بأمان. أدرج المراجعة الإلزامية في تكلفة الإعادة. إذا كانت أجور الفريق ثابتة، فقد تكسب وقتًا دون أن ينخفض المبلغ المدفوع.</p>
