@@ -679,9 +679,9 @@
     "reason": "Compare both spending rules for one month of API credit rollover with the lower annual cost without rollover."
   },
   "fa/writing/avm-vs-appraisal.html": {
-    "dateModified": "2026-12-30T07:53:57+03:30",
-    "sourceCommit": "3e43c84e4f9ed070e76288ead48c21807a1e997e",
-    "reason": "Compare the extra valuation errors selected at two review capacities and link the case rankings and sources."
+    "dateModified": "2026-12-30T14:42:54+03:30",
+    "sourceCommit": "356c26d689447761948e534974fb1a703c44e709",
+    "reason": "Show how two copies of a property estimate change the median and one review flag. Include all ten fictional combinations."
   },
   "writing/small-ai-models-task-routing-explained.html": {
     "dateModified": "2026-12-30T02:32:43+03:30",
@@ -717,5 +717,15 @@
     "dateModified": "2026-12-30T14:27:46+03:30",
     "sourceCommit": "80e21b8ccf2381e4635f37e6c9c85e669f64bde9",
     "reason": "Added two ways of pricing support ticket routing errors, with a reproducible study and offline calculator."
+  },
+  "tools/valuation-range.html": {
+    "dateModified": "2026-12-30T14:42:54+03:30",
+    "sourceCommit": "356c26d689447761948e534974fb1a703c44e709",
+    "reason": "Show how two copies of a property estimate change the median and one review flag. Include all ten fictional combinations."
+  },
+  "ar/writing/avm-vs-appraisal.html": {
+    "dateModified": "2026-12-30T14:42:54+03:30",
+    "sourceCommit": "356c26d689447761948e534974fb1a703c44e709",
+    "reason": "Show how two copies of a property estimate change the median and one review flag. Include all ten fictional combinations."
   }
 }
