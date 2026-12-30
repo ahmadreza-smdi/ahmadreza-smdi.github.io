@@ -452,10 +452,10 @@
           "@id": "https://a-samadi.com/ar/topics/ai-real-estate.html#page"
         }
       ],
+      "dateModified": "2026-12-30T20:53:24+03:30",
       "breadcrumb": {
         "@id": "https://a-samadi.com/topics/ai-real-estate.html#breadcrumbs"
-      },
-      "dateModified": "2026-12-25T17:12:29+03:30"
+      }
     },
     {
       "@type": "BreadcrumbList",
@@ -499,6 +499,13 @@
 <section aria-labelledby="property-search-heading">
 <h2 id="property-search-heading">Will the reviewer see the right listing?</h2>
 <p>One text model searched 900 fictional listings. In Arabic, changing 357 to ٣٥٧ moved the correct listing from first to 762nd. Few fell that far. Across all 900 searches, 399 correct listings dropped out of the top ten and none entered. The model saw no photos. <a href="/studies/ai-property-id-search/">See Ahmadreza Samadi’s property search test</a></p></section>
+<section aria-labelledby="listing-review">
+<h2 id="listing-review">When should a person check an AI property match?</h2>
+<p>If each listing should receive one file, flag every file that claims the same listing. Keep that warning even if a later check leaves just one candidate. Use a verified property ID directly when you have one.</p>
+<p>In a test with one text model and fictional listings, four searches per file picked listing 507 for files 507, 508 and 509. Holding shared matches left just 9 of 900 English files accepted and 891 for review. The model saw no photos. <a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/listing-agreement-v1.0.0/property/agreement/README.md">See Ahmadreza Samadi’s listing agreement test.</a></p>
+<p>A later check can hide a mistake. In Persian, the balcony and bathroom searches picked listing 612 for both 602 and 612. Adding roof and kitchen removed the correct file because its kitchen search picked 525. The wrong file, 602, now passed alone. <a href="/assets/resources/Samadi-Listing-Review-1.0.zip">Inspect the changed matches offline (ZIP).</a></p>
+<p>The four searches let 2 wrong matches through among 33 accepted files. Keeping the earlier warning would catch one of them and send 6 more files to review, including 5 correct matches. This follow-up uses the same rankings and has no independent review. <a href="/assets/resources/samadi-listing-review-v1.csv">Compare both starting pairs in three languages (CSV).</a></p>
+</section>
 <section aria-labelledby="topic-context-heading">
 <h2 id="topic-context-heading">From an image to a research workflow</h2>
 <p>Co-Founder &amp; CTO, Appraiva. Appraiva is a US company in Cleveland, Ohio; he works remotely from Dubai. It builds AI tools that help real estate investors and developers find distressed and off-market properties through imagery analysis and enriched property data.</p>

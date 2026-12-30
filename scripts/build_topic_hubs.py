@@ -117,6 +117,36 @@ def identifier_check(copy):
     )
 
 
+def listing_review(copy):
+    """Populate the worked example from the same public table readers download."""
+    item = copy.get("listing_review")
+    if item is None:
+        return ""
+    import csv
+    from hashlib import sha256
+    from io import StringIO
+
+    data = (ROOT / item["table"].lstrip("/")).read_bytes()
+    if sha256(data).hexdigest() != item["digest"]:
+        raise ValueError("Recheck the listing examples against the updated comparison")
+    rows = list(csv.DictReader(StringIO(data.decode("utf-8"))))
+    values = {}
+    for language in ("en", "fa"):
+        row, = [r for r in rows if r["language"] == language and r["first_pair"] == "balcony+bathroom"]
+        fields = {k: int(v) for k, v in row.items() if k not in ("language", "first_pair")}
+        fields["held"] = fields["files"] - fields["four_retained"]
+        values[language] = fields
+    lines = [escape(item[k].format(**values)) for k in ("rule", "english", "persian", "cost")]
+    links = [f'<a href="{escape(item[key], quote=True)}">{escape(item[key + "_label"])}</a>'
+             for key in ("study", "archive", "table")]
+    return (
+        '<section aria-labelledby="listing-review">\n'
+        f'<h2 id="listing-review">{escape(item["heading"])}</h2>\n'
+        f'<p>{lines[0]}</p>\n<p>{lines[1]} {links[0]}</p>\n'
+        f'<p>{lines[2]} {links[1]}</p>\n<p>{lines[3]} {links[2]}</p>\n</section>\n'
+    )
+
+
 def _render(data, hub, language):
     copy = hub["locales"][language]
     labels = LABELS[language]
@@ -334,7 +364,7 @@ def _render(data, hub, language):
 {entry_start}<h1>{escape(copy["heading"])}</h1>
 <p class="lead">{lead_html}</p>
 <p class="byline">{escape(labels["by"])} <a rel="author" href="/{prefix}about.html">{escape(labels["name"])}</a></p>
-{original_link}{identifier_check(copy)}<section aria-labelledby="topic-context-heading">
+{original_link}{identifier_check(copy)}{listing_review(copy)}<section aria-labelledby="topic-context-heading">
 <h2 id="topic-context-heading">{escape(copy["context_heading"])}</h2>
 {context}
 <p>{tagged_link(destinations[case["resource"]], case["resource"], case["label"])}: {escape(case["summary"])}</p>
