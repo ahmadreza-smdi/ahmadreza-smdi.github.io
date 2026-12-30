@@ -161,7 +161,16 @@
         "limit": "An error here means a difference from the supplied label. This comparison simulated referrals. It measured neither human corrections nor time saved.",
         "study": "Check the six comparisons and the BANKING77 source",
         "tool": "Download the offline comparison"
-      }
+      },
+      "fourthTitle": "Can an AI support agent pass three tests and fail the fourth?",
+      "fourthAnswer": "Yes. In Ahmadreza Samadi’s analysis of a τ²-bench telecom simulation, GPT-4.1 passed the first three tests on {three} of 114 tasks. On the fourth test it failed {late} of those {three}.",
+      "fourthOrder": "Start with the {both} tasks that passed twice. The third test caught {caught} failures. Stopping there would have left {late} more failures unseen. Reverse the last two tests and {other} of {base} tasks fail only at the end. The same {all} tasks pass all four tests.",
+      "fourthAdvice": "Ask for the task IDs and every run. Decide in advance which run to reserve. These results reuse the same simulated tasks and cannot predict how often a customer will receive a wrong answer.",
+      "fourthTool": "Swap the tests or use your own scores offline (ZIP)",
+      "fourthCSV": "Compare 48 test orders (CSV)",
+      "fourthCounts": "Check the original counts",
+      "fourthPaper": "Read the benchmark paper",
+      "fourthNote": "Open Fourth.html after extracting the ZIP. This exploratory analysis uses archived scores and has no independent review."
     },
     "fa": {
       "title": "مقایسه دو فروشنده هوش مصنوعی با امتیاز برابر",
@@ -312,7 +321,16 @@
         "limit": "اینجا خطا یعنی تفاوت با برچسب مرجع. ارجاع به کارشناس را شبیه‌سازی کردم. تعداد اصلاحات انسانی و صرفه‌جویی در زمان را اندازه نگرفتم.",
         "study": "شش مقایسه و منبع داده‌های BANKING77",
         "tool": "دریافت ابزار آفلاین مقایسه"
-      }
+      },
+      "fourthTitle": "آیا دستیار پشتیبانی هوش مصنوعی ممکن است سه بار موفق شود و بار چهارم اشتباه کند؟",
+      "fourthAnswer": "بله. احمدرضا صمدی نتایج یک شبیه‌سازی پشتیبانی مخابراتی τ²-bench را بررسی کرد. مدل GPT-4.1 در {three} کار از ۱۱۴ کار، سه آزمون اول را با موفقیت گذراند. در آزمون چهارم، {late} مورد از آن {three} کار را اشتباه انجام داد.",
+      "fourthOrder": "از {both} کاری شروع کنید که دو بار موفق بودند. آزمون سوم {caught} خطا را آشکار کرد. اگر همان‌جا متوقف می‌شدیم، {late} خطای دیگر پنهان می‌ماند. با جابه‌جایی دو آزمون آخر، {other} مورد از {base} کار فقط در آزمون آخر شکست خوردند. در هر دو ترتیب، همان {all} کار در هر چهار آزمون موفق بودند.",
+      "fourthAdvice": "از فروشنده شناسهٔ هر کار و نتیجهٔ تمام اجراها را بخواهید. از قبل مشخص کنید کدام اجرا را برای بررسی آخر کنار می‌گذارید. این شبیه‌سازی‌ها روی کارهای تکراری انجام شده‌اند و میزان خطا در پاسخ به مشتری واقعی را پیش‌بینی نمی‌کنند.",
+      "fourthTool": "تغییر ترتیب آزمون‌ها و بررسی داده‌های خودتان به‌صورت آفلاین (ZIP)",
+      "fourthCSV": "مقایسهٔ ۴۸ حالت (CSV)",
+      "fourthCounts": "شمارش‌های مبنا",
+      "fourthPaper": "مقالهٔ اصلی شبیه‌سازی",
+      "fourthNote": "پس از استخراج بسته، فایل Fourth.html را باز کنید و «فارسی» را بزنید. این تحلیل اکتشافی از امتیازهای ثبت‌شده استفاده می‌کند و بازبینی مستقل نشده است."
     },
     "ar": {
       "title": "مقارنة مورّدي الذكاء الاصطناعي عند التعادل",
@@ -463,8 +481,17 @@
         "limit": "الخطأ هنا اختلاف عن التصنيف المرجعي. أجريت محاكاة للإحالات ولم أقس عدد التصحيحات البشرية أو الوقت الموفّر.",
         "study": "المقارنات الست ومصدر بيانات BANKING77",
         "tool": "تنزيل أداة المقارنة للاستخدام دون اتصال"
-      }
+      },
+      "fourthTitle": "هل يمكن أن ينجح مساعد خدمة العملاء بالذكاء الاصطناعي ثلاث مرات ويخفق في الرابعة؟",
+      "fourthAnswer": "نعم. حلّل أحمدرضا صمدي نتائج محاكاة لدعم عملاء الاتصالات في τ²-bench. اجتاز نموذج GPT-4.1 الاختبارات الثلاثة الأولى في {three} مهمة من أصل ١١٤. وفي الاختبار الرابع أخفق في {late} من تلك المهام البالغ عددها {three}.",
+      "fourthOrder": "ابدأ بالمهام التي نجح فيها المساعد مرتين وعددها {both}. كشف الاختبار الثالث {caught} أخطاء. ولو توقفنا عنده لما اكتشفنا {late} أخطاء أخرى. وعند تبديل ترتيب الاختبارين الأخيرين، ظهر الإخفاق في الاختبار الأخير وحده في {other} مهام من أصل {base}. وفي الحالتين نجح المساعد في المهام نفسها وعددها {all} في الاختبارات الأربعة.",
+      "fourthAdvice": "اطلب من المورّد معرّف كل مهمة ونتائج جميع المحاولات. حدّد مسبقًا أيّ محاولة ستحتفظ بها للفحص الأخير. هذه قياسات متكررة للمهام نفسها في محاكاة ولا تتنبأ بمعدل الخطأ في الرد على العملاء الفعليين.",
+      "fourthTool": "بدّل الترتيب أو اختبر بياناتك دون اتصال (ZIP)",
+      "fourthCSV": "قارن ٤٨ حالة (CSV)",
+      "fourthCounts": "الأعداد الأصلية",
+      "fourthPaper": "ورقة الاختبار المرجعي",
+      "fourthNote": "بعد فكّ الضغط افتح Fourth.html واختر العربية. يستند هذا التحليل الاستكشافي إلى نتائج مؤرشفة ولم يخضع لمراجعة مستقلة."
     }
   },
-  "modified": "2026-12-30T04:00:10+03:30"
+  "modified": "2026-12-30T12:52:13+03:30"
 }

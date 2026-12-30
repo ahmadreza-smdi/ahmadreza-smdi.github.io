@@ -168,7 +168,8 @@
         "route": "Check two claims in a supplier report",
         "missing": "Did every case get a grade?",
         "queues": "Can the right team review every request?"
-      }
+      },
+      "fourthLink": "What did the fourth test catch after three passes?"
     },
     "fa": {
       "title": "ابزارهای ارزیابی هوش مصنوعی در کسب‌وکار",
@@ -281,7 +282,8 @@
         "route": "دو ادعای فروشنده را بررسی کنید",
         "missing": "آیا هر مورد آزمایشی امتیاز گرفته است؟",
         "queues": "آیا تیم مربوط به هر درخواست فرصت بازبینی آن را دارد؟"
-      }
+      },
+      "fourthLink": "پس از سه موفقیت، آزمون چهارم چه خطاهایی را آشکار کرد؟"
     },
     "ar": {
       "title": "أدوات تقييم الذكاء الاصطناعي للأعمال",
@@ -394,10 +396,11 @@
         "route": "تحقّق من ادعاءين في تقرير المورّد",
         "missing": "هل حصلت كل حالة اختبار على درجة؟",
         "queues": "هل لدى الفريق المختص سعة لمراجعة كل طلب؟"
-      }
+      },
+      "fourthLink": "بعد ثلاثة نجاحات، ما الأخطاء التي كشفها الاختبار الرابع؟"
     }
   },
-  "modified": "2026-12-30T11:04:29+03:30",
+  "modified": "2026-12-30T12:52:13+03:30",
   "finish": {
     "floorCents": 500,
     "ceilingCents": 600,

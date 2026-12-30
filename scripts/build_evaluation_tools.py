@@ -168,6 +168,9 @@ def render(root, config, lang):
         for area, href, name, hint in rows:
             if area == key:
                 parts.append(f'<p><strong><a href="{href}">{escape(name)}</a></strong> · {escape(hint)}</p>')
+                if href == here + 'tools/ai-support-retest/':
+                    study = here + 'studies/ai-vendor-scorecard/#fourth-check'
+                    parts.append(f'<p><a href="{study}">{e("fourthLink")}</a></p>')
         if key == 'trial':
             checks = d['teams']
             checklist = here + 'tools/ai-pilot-checklist/'

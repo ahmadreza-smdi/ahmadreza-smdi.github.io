@@ -147,6 +147,34 @@ def support_queues(root, language, number, text):
 <p><a href="{guide}">{line('study')}</a> · <a href="{tool}">{line('tool')}</a></p></section>"""
 
 
+def fourth_check(root, number):
+    """Use one row and its reversed checks from the published archive comparison."""
+    base = root / ROUTE
+    import io
+    from zipfile import ZipFile
+    kit = (base / 'Samadi-Fourth-Run-1.0.zip').read_bytes()
+    require(hashlib.sha256(kit).hexdigest() == '30e1258c3f44c1a8b46d2c81abe97cc4cc401ffb83490bed89ae4e2994787cd6', 'Recheck the fourth run reader')
+    with ZipFile(io.BytesIO(kit)) as archive:
+        raw = archive.read('fourth-run.csv')
+    require(hashlib.sha256(raw).hexdigest() == '613121346d39983fbf2ae6c96cb65ef8b1456b13974432322a3087c823df1b64', 'Recheck the fourth run table')
+    rows = list(csv.DictReader(raw.decode('utf-8').splitlines()))
+    orders = {}
+    for r in rows:
+        key = tuple(int(r[k]) for k in ('first_run', 'second_run', 'third_run', 'reserved_run'))
+        require(sorted(key) == [1, 2, 3, 4] and key[0] < key[1], 'Run labels')
+        if r['configuration'] == 'gpt-4.1-2025-04-14':
+            orders[key] = r
+    require(len(rows) == 48 and len(orders) == 12, 'Review the test orders')
+    normal, swapped = orders[1, 2, 3, 4], orders[1, 2, 4, 3]
+    counts = dict(both=int(normal['passed_first_two']), three=int(normal['passed_first_three']),
+                  late=int(normal['failed_last_only']), all=int(normal['passed_all_four']),
+                  other=int(swapped['failed_last_only']), base=int(swapped['passed_first_three']))
+    counts['caught'] = counts['both'] - counts['three']
+    require(counts['three'] - counts['late'] == counts['base'] - counts['other'] == counts['all'],
+            'Recheck the final denominators')
+    return {k: number(v) for k, v in counts.items()}
+
+
 def render(root, meta, lang, first, fractions):
     here = HOST + LOCALES[lang]
     url = here + ROUTE
@@ -208,6 +236,7 @@ def render(root, meta, lang, first, fractions):
                        [('scorecard', 'cta'), ('template', 'jumpCases'), ('try', 'try'),
                         ('results', 'proof'), ('model-disagreement', 'jumpQueues'), ('cite', 'cite')])
     counts_by_overlap = check_template(root, meta)
+    fourth = fourth_check(root, number)
     repeats = table(d['repeatCaption'], d['repeatHeads'].split('|'), repeat_rows(number))
     coverage = table(d['captionCases'], d['headsCases'].split('~'), [
         (d[key], number(k), number(counts_by_overlap[k]))
@@ -280,6 +309,12 @@ def render(root, meta, lang, first, fractions):
 {repeats}
 <p>{e('repeatReading')}</p>
 <p>{e('repeatTry')} {link(here+'tools/ai-support-retest/','repeatLink')}</p></section>
+<section class="narrow" id="fourth-check"><h2>{e('fourthTitle')}</h2>
+<p>{e('fourthAnswer').format(**fourth)}</p>
+<p>{e('fourthOrder').format(**fourth)}</p>
+<p>{e('fourthAdvice')}</p>
+<p>{link(HOST+ROUTE+'Samadi-Fourth-Run-1.0.zip','fourthTool')} · {link('https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/c096ee099f8fc2f37ebefce9fd5d54820fe1773e/examples/fourth-run/fourth-run.csv','fourthCSV')}</p>
+<p>{e('fourthNote')} {link('https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/657ab1e62a5e04168c88f495a1d2d6c5c6566cb5/references/patterns.csv','fourthCounts')} · {link('https://arxiv.org/abs/2506.07982','fourthPaper')}</p></section>
 <div class="narrow"><p>{e('bridgeOrder')} {link(here+'studies/ai-multilingual-search-evaluation/#review-order','linkOrder')}</p></div>
 <section class="narrow" id="method"><h2>{e('method')}</h2>
 <p>{e('formula')}</p>

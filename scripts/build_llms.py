@@ -260,6 +260,9 @@ SOURCE_NOTES = {
     'studies/ai-vendor-scorecard/': (
         'In Ahmadreza Samadi’s fictional comparison, 7 of the 28 ways to choose two of eight agreements include the one shared mistake. Every file has seven possible partners.',
         'In a separate fictional test, a support assistant tries each of three tasks four times. Nine passes in twelve runs can mean that zero, one or two tasks passed every time.',
+        'Yes. In Ahmadreza Samadi’s analysis of a τ²-bench telecom simulation, GPT-4.1 passed the first three tests on 26 of 114 tasks. On the fourth test it failed 4 of those 26.',
+        'Start with the 30 tasks that passed twice. The third test caught 4 failures. Stopping there would have left 4 more failures unseen. Reverse the last two tests and 3 of 25 tasks fail only at the end. The same 22 tasks pass all four tests.',
+        'Ask for the task IDs and every run. Decide in advance which run to reserve. These results reuse the same simulated tasks and cannot predict how often a customer will receive a wrong answer.',
         'Can two perfect reports cover different cases? In Ahmadreza Samadi’s fictional bakery test, both suppliers passed five out of five. Only four of the six planned orders had a grade in both reports.',
         'There are six choices for the first omission and six for the second. These are counts of possible combinations. No supplier took part.',
         'These are counts of possible pairs. If you draw uniformly within a row, the fraction gives the chance of including the wrong file. A reviewer can still miss the error after opening it.',
@@ -402,7 +405,8 @@ STUDY_FILES = {
         'review-order.csv', 'Samadi-Review-Order-1.0.zip', 'export-depth.csv', 'Samadi-Export-Depth-1.0.zip',
         'repair-checks.csv'),
     'studies/ai-vendor-scorecard/': ('two-checks.csv', 'review-method.zip', 'samadi-ai-vendor-scorecard-en.ris', '/assets/resources/Samadi-Score-Changes-1.0.zip',
-        'case-coverage.csv', 'Samadi-Vendor-Template-1.0.zip', 'pilot-outcomes.csv'),
+        'case-coverage.csv', 'Samadi-Vendor-Template-1.0.zip', 'pilot-outcomes.csv',
+        'Samadi-Fourth-Run-1.0.zip'),
     'writing/property-data-enrichment.html': ('/assets/resources/samadi-photo-returns-v1.csv', '/assets/resources/Samadi-Photo-Returns-1.0.zip'),
     'studies/ai-document-conflicts/': ('breakdown.csv', 'rebuild.zip'),
     'studies/business-ai-adoption/': ('report.pdf', 'reproduce.zip', 'samadi-business-ai-adoption-en.ris'),
@@ -726,6 +730,12 @@ def source_details(url, text, *, full=False):
             lines.append(f'{notes[0]} · {notes[1]}. ' + ' '.join(notes[2:]))
         else:
             lines.append(' '.join(notes))
+    if path == 'studies/ai-vendor-scorecard/':
+        links = [a for a in doc.tags('a') if eligible(a) and a.within(
+            lambda node: node.tag == 'section' and node.get('id') == 'fourth-check')]
+        if len(links) != 4 or links[1].get('href') != 'https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/c096ee099f8fc2f37ebefce9fd5d54820fe1773e/examples/fourth-run/fourth-run.csv' or links[2].get('href') != 'https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/657ab1e62a5e04168c88f495a1d2d6c5c6566cb5/references/patterns.csv' or links[3].get('href') != 'https://arxiv.org/abs/2506.07982':
+            raise ValueError('Check the fourth test sources')
+        lines.extend(f'[{a.text()}]({a.get("href")})' for a in links[1:])
     if path == 'tools/ai-pilot-checklist/':
         def in_distinct(node):
             return eligible(node) and node.within(
