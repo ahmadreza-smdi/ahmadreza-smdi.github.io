@@ -58,9 +58,9 @@
     "reason": "Revised the visible explanation or reading links using the existing page and its sources."
   },
   "press.html": {
-    "dateModified": "2026-12-30T02:32:43+03:30",
-    "sourceCommit": "9c5218490627d356dcdf5301d84f0d11b3aa3bd5",
-    "reason": "Connect the existing case to the matching completion cost comparison."
+    "dateModified": "2026-12-30T04:17:43+03:30",
+    "sourceCommit": "e505eb97ede6a1a0489b73e4ae1adda0c60723a8",
+    "reason": "Show which support tickets leave human review in the two queues and provide the relevant study alongside the claim."
   },
   "fa/press.html": {
     "dateModified": "2026-10-28T21:13:31+03:30",
@@ -534,9 +534,9 @@
     "reason": "Connect the existing case to the matching completion cost comparison."
   },
   "now.html": {
-    "dateModified": "2026-12-30T01:11:54+03:30",
-    "sourceCommit": "9cf98cf908662fb212cb368b726eb86e9339fbd4",
-    "reason": "Include the property lookup and retry review tables and give readers a study reference for each CSV in the offline finder."
+    "dateModified": "2026-12-30T04:17:43+03:30",
+    "sourceCommit": "e505eb97ede6a1a0489b73e4ae1adda0c60723a8",
+    "reason": "Show which support tickets leave human review in the two queues and provide the relevant study alongside the claim."
   },
   "studies/ai-document-accuracy/index.html": {
     "dateModified": "2026-12-29T16:57:26+03:30",

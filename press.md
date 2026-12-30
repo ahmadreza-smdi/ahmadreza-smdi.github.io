@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/press.html"
 language: "en"
 title: "Ahmadreza Samadi press kit, biography and founder roles"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-30T02:32:43+03:30"}]
+dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-30T04:17:43+03:30"}]
 ---
 
 Ahmadreza Samadi
@@ -120,7 +120,11 @@ Ahmadreza Samadi tested two models on Daqing Chen’s UCI Online Retail data fro
 
 ### Does a reported 90.0% pass a strict 90% target?
 
-In Ahmadreza Samadi’s simulation with 3,080 English BANKING77 requests, 2,040 of a classifier’s 2,267 automatic decisions matched the reference labels. That rounds to 90.0%. The minimum was 2,041 matches. The model left 813 requests for people. No reviewers were tested. [When 90.0% falls short in an AI support trial](https://github.com/ahmadreza-smdi/ai-workflow-cost/tree/support-target-v1.0.0/examples/target) · [Download the citation (RIS)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/support-target-v1.0.0/Samadi-Support-Target.ris)
+In Ahmadreza Samadi’s simulation with 3,080 English BANKING77 requests, 2,040 of a classifier’s 2,267 automatic decisions matched the reference labels. That rounds to 90.0%. The minimum was 2,041 matches. The model left 813 requests for people. No reviewers were tested. [When 90.0% falls short in an AI support trial](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/support-target-v1.0.0/examples/target/README.md) · [Download the citation (RIS)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/support-target-v1.0.0/Samadi-Support-Target.ris)
+
+### Which support tickets did the new rule stop flagging?
+
+In Ahmadreza Samadi’s simulation with 3,080 English BANKING77 requests, two rules each flagged 351 tickets for review. Switching from model disagreements to small score gaps put 231 errors in the queue instead of 226. The net gain was 5, but 201 errors moved in or out of review. The new rule dropped 98 and flagged 103 others. An error means the first classifier disagreed with the reference label. No human corrections were measured. [Check both queues and the case counts](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/review-queues-v1.0.0/examples/disagreement/README.md)
 
 ### How can 14 extra reviews hide 448 changes in who decides?
 

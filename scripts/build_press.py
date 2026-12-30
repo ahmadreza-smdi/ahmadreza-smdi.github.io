@@ -26,6 +26,27 @@ def mixed(value, lang):
     return text
 
 
+def support_queues():
+    """Compare two equal-sized referral queues in the primary BANKING77 test."""
+    from hashlib import sha256
+    path = ROOT / 'scripts/fixtures/support-queues.csv'
+    if sha256(path.read_bytes()).hexdigest() != 'b031a0c9ab4fa0a99f18f812d93f9b415ede9a7f27f9a406f77d84a57f5ffdf2':
+        raise ValueError('Check the support queue release before citing it')
+    with path.open(encoding='ascii', newline='') as stream:
+        row, = [r for r in csv.DictReader(stream)
+                if (r['sample'], r['primary'], r['partner']) == ('all', 'words', 'pairs')]
+    common, lost, gained = (int(row[k]) for k in
+                            ('caught_by_both', 'only_disagreement_caught', 'only_gap_caught'))
+    old, new = common + lost, common + gained
+    total = int(row['primary_misses'])
+    if (total - old != int(row['missed_after_disagreement'])
+            or total - new != int(row['missed_after_gap'])
+            or gained <= lost):
+        raise ValueError('Check how errors move between review queues')
+    return dict(cases=int(row['cases']), checks=int(row['checks']), shared=int(row['same_queue_ids']),
+                old=old, new=new, lost=lost, gained=gained, delta=new-old, changed=lost+gained)
+
+
 def review_lists():
     """Reconstruct the two sets of referrals in split 4 of the BANKING77 handoff study."""
     path = ROOT / 'scripts/fixtures/pilot-handoffs.csv'
@@ -220,8 +241,14 @@ def brand_identity(data, lang):
         parts.extend([
             f'<h3 id="routing-accuracy">{escape(trial["heading"])}</h3>',
             f'<p>{escape(trial["before"])}'
-            f'<a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/tree/support-target-v1.0.0/examples/target">{escape(trial["study"])}</a> · '
+            f'<a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/support-target-v1.0.0/examples/target/README.md">{escape(trial["study"])}</a> · '
             f'<a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/support-target-v1.0.0/Samadi-Support-Target.ris">{escape(trial["citation"])}</a></p>',
+        ])
+        queues = labels['support_queues']
+        parts.extend([
+            f'<h3 id="review-queues">{escape(queues["heading"])}</h3>',
+            f'<p>{escape(queues["copy"].format(**support_queues()))} '
+            f'<a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/review-queues-v1.0.0/examples/disagreement/README.md">{escape(queues["study"])}</a></p>',
         ])
         handoff = labels['handoff']
         parts.extend([

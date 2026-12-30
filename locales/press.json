@@ -933,6 +933,11 @@
           "hint": "Choose one language and one format. The ZIP includes RIS, BibTeX and CSL JSON. If you have 13 English references from the buyer’s guide, add seven from after-34. For 15 from the score comparison, add five from after-40. For the previous 19, add one from after-52.",
           "earlier": "Previous collection with 19 English references (ZIP)",
           "latest": "New study on document AI accuracy and pass rates"
+        },
+        "support_queues": {
+          "heading": "Which support tickets did the new rule stop flagging?",
+          "copy": "In Ahmadreza Samadi’s simulation with {cases:,} English BANKING77 requests, two rules each flagged {checks} tickets for review. Switching from model disagreements to small score gaps put {new} errors in the queue instead of {old}. The net gain was {delta}, but {changed} errors moved in or out of review. The new rule dropped {lost} and flagged {gained} others. An error means the first classifier disagreed with the reference label. No human corrections were measured.",
+          "study": "Check both queues and the case counts"
         }
       },
       "fa": {

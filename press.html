@@ -72,7 +72,7 @@
           "@id": "https://a-samadi.com/ar/press.html#press"
         }
       ],
-      "dateModified": "2026-12-30T02:32:43+03:30"
+      "dateModified": "2026-12-30T04:17:43+03:30"
     },
     {
       "@type": "BreadcrumbList",
@@ -227,7 +227,9 @@
 <p>Ahmadreza Samadi tested two models on Daqing Chen’s UCI Online Retail data from one UK retailer. Each model picked 100 customer IDs on each of four dates in 2011. Of the 400 places on the spending model’s lists, 345 went to customers who bought again within 28 days. The model without spending history had 339 such hits. In October the model with spending history trailed 82 to 84. A customer could appear on several lists. The test cannot show whether contacting customers would change sales. <a href="/studies/ai-repeat-purchase/">Read the repeat purchase study</a> · <a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/f55c8abc721161384157f23c497d1599062ba579/retail/results.csv">Check all four dates on GitHub</a>.</p>
 <p><a href="/studies/ai-repeat-purchase/samadi-ai-repeat-purchase-en.ris" download>Download the study citation (RIS)</a></p>
 <h3 id="routing-accuracy">Does a reported 90.0% pass a strict 90% target?</h3>
-<p>In Ahmadreza Samadi’s simulation with 3,080 English BANKING77 requests, 2,040 of a classifier’s 2,267 automatic decisions matched the reference labels. That rounds to 90.0%. The minimum was 2,041 matches. The model left 813 requests for people. No reviewers were tested. <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/tree/support-target-v1.0.0/examples/target">When 90.0% falls short in an AI support trial</a> · <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/support-target-v1.0.0/Samadi-Support-Target.ris">Download the citation (RIS)</a></p>
+<p>In Ahmadreza Samadi’s simulation with 3,080 English BANKING77 requests, 2,040 of a classifier’s 2,267 automatic decisions matched the reference labels. That rounds to 90.0%. The minimum was 2,041 matches. The model left 813 requests for people. No reviewers were tested. <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/support-target-v1.0.0/examples/target/README.md">When 90.0% falls short in an AI support trial</a> · <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/support-target-v1.0.0/Samadi-Support-Target.ris">Download the citation (RIS)</a></p>
+<h3 id="review-queues">Which support tickets did the new rule stop flagging?</h3>
+<p>In Ahmadreza Samadi’s simulation with 3,080 English BANKING77 requests, two rules each flagged 351 tickets for review. Switching from model disagreements to small score gaps put 231 errors in the queue instead of 226. The net gain was 5, but 201 errors moved in or out of review. The new rule dropped 98 and flagged 103 others. An error means the first classifier disagreed with the reference label. No human corrections were measured. <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/review-queues-v1.0.0/examples/disagreement/README.md">Check both queues and the case counts</a></p>
 <h3 id="review-lists">How can 14 extra reviews hide 448 changes in who decides?</h3>
 <p>In Ahmadreza Samadi’s follow-up on 3,080 English BANKING77 requests, two models would have sent 843 and 857 requests to a person. The difference was just 14, but only 626 requests appeared on both lists. For 448 requests, one model decided automatically while the other asked for help. No staff were tested. <a href="/tools/ai-pilot-checklist/#human-review">What to ask for in an AI pilot</a> · <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/handoff-audit-v1.0.0/examples/handoffs/README.md">Check split 4 at 90%</a></p>
 <h3 id="order-reviews">How much review time can a conversation count miss?</h3>

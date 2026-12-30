@@ -245,12 +245,18 @@ def render(data, page, language):
                 f'{escape(rates["then"])}'
                 f'<a href="/studies/ai-time-savings/#tool-errors">{escape(rates["cost"])}</a>.</p>')
         if section["id"] == "focus" and "trial_checks" in copy:
+            from build_press import support_queues
             checks = copy["trial_checks"]
+            queue = checks["queues"]
+            values = support_queues()
             parts.extend([
                 f'<h3 id="trial-checks">{escape(checks["heading"])}</h3>',
                 f'<p>{escape(checks["agreement"])}'
                 f'<a href="/studies/ai-vendor-scorecard/#try">{escape(checks["check"])}</a>'
                 f'{escape(checks["conclusion"])}</p>',
+                f'<p id="support-queues">{escape(queue["intro"].format(**values))}'
+                f'<a href="/studies/ai-vendor-scorecard/#model-disagreement">{escape(queue["link"])}</a>'
+                f'{escape(queue["close"].format(**values))}</p>',
                 f'<p>{escape(checks["capacity"])}'
                 f'<a href="/studies/ai-repeat-purchase/#next">{escape(checks["compare"])}</a>.</p>',
             ])
