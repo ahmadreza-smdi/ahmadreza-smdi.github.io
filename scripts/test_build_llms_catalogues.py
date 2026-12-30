@@ -11,6 +11,21 @@ import build_llms as catalog
 
 
 class Catalogues(unittest.TestCase):
+    def test_support_rules_cite_their_own_results(self):
+        full = catalog.build()['llms-full.txt']
+        for target, values in [
+            (catalog.SUPPORT_ACCURACY_GUIDE, ('2,040', '2,267', '2,041', '813', 'No reviewers were tested.')),
+            (catalog.QUEUE_COMPARISON_GUIDE, ('351', '226', '231', '201', '98', '103',
+                                             'No human corrections were measured.')),
+        ]:
+            link = '](' + target + ')'
+            self.assertEqual(full.count(link), 1)
+            line, = [line for line in full.splitlines() if link in line]
+            for value in ('Ahmadreza Samadi', '3,080', 'BANKING77') + values:
+                self.assertIn(value, line)
+            self.assertIn('/blob/', target)
+            self.assertTrue(target.endswith('/README.md'))
+
     def test_press_handoffs_keep_the_calculation_and_context(self):
         full = catalog.build()['llms-full.txt']
         line, = [line for line in full.splitlines() if 'For 448 requests' in line]

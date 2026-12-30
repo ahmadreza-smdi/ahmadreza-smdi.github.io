@@ -161,7 +161,12 @@
             "check": "Try the two-file review",
             "conclusion": " on the same twelve cases.",
             "capacity": "Before a trial I ask how many cases the team can review. I used one UK retailer’s historical data to predict who would buy again. Across four lists of 100, adding spending history to the model helped it find six more repeat purchases. When I cut each list to 50, it found one fewer than the model without spending history. ",
-            "compare": "See which half of the list made the difference"
+            "compare": "See which half of the list made the difference",
+            "queues": {
+              "intro": "Which support tickets should a person check? In a separate test on {cases:,} English BANKING77 requests, I filled two queues with {checks} tickets each. The first rule flagged tickets when two classifiers disagreed. The other picked the smallest gaps between the first classifier’s top two scores. Only {shared} tickets appeared in both queues. ",
+              "link": "See which mistakes each rule missed",
+              "close": ". Before switching, I’d ask what happens to the {lost} mistakes that would drop out of review."
+            }
           },
           "document_check": {
             "lead": "Would a form catch a delivery estimate of 99 days when a supplier promised 12? I checked the outputs of three AI systems on the same 72 DocuBench documents. Of 132 outputs that passed JSON Schema validation, 48 scored below 95% against the reference answers. ",

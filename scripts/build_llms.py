@@ -680,6 +680,10 @@ VENDOR_FILES = {
 }
 
 
+SUPPORT_ACCURACY_GUIDE = 'https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/support-target-v1.0.0/examples/target/README.md'
+QUEUE_COMPARISON_GUIDE = 'https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/review-queues-v1.0.0/examples/disagreement/README.md'
+
+
 REVIEW_LIST_SOURCES = (
     BASE + 'tools/ai-pilot-checklist/#human-review',
     'https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/handoff-audit-v1.0.0/examples/handoffs/README.md',
@@ -698,7 +702,8 @@ TOOL_RATE_SOURCES = (BASE + 'tools/ai-tool-error-rate/#example', BASE + 'studies
 def passage_link(match, path):
     # Keep the evidence links beside each workload example in the press kit.
     if path == 'press.html' and any(match.group(0) == f'[{match.group(1)}]({url})'
-                                    for url in REVIEW_LIST_SOURCES + ORDER_REVIEW_SOURCES + TOOL_RATE_SOURCES):
+                                    for url in REVIEW_LIST_SOURCES + ORDER_REVIEW_SOURCES + TOOL_RATE_SOURCES
+                                    + (SUPPORT_ACCURACY_GUIDE, QUEUE_COMPARISON_GUIDE)):
         return match.group(0)
     # Local pages already appear in the catalogue. Keep the specific external
     # files that allow a reader to check the fictional trial in this passage.

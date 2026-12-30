@@ -5590,7 +5590,7 @@
     ]
   },
   "now.html": {
-    "prose_sha256": "7414780b585123bd8150e7691329d5c7d090d2ed2b1c36c8d303732023a752eb",
+    "prose_sha256": "754bd2864e3bcbd18628ce86c7b1fdb7b706bceca4291e310fd6ca19c4de10e9",
     "references": [
       "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/retrieval-regression-v1.0.0/regression/README.md",
       "https://a-samadi.com/tools/ai-pilot-checklist/",
@@ -5612,7 +5612,8 @@
       "/studies/ai-document-accuracy/#schema",
       "/press.html",
       "/studies/ai-property-id-search/",
-      "https://a-samadi.com/writing/property-data-enrichment.html#photo-retest"
+      "https://a-samadi.com/writing/property-data-enrichment.html#photo-retest",
+      "/studies/ai-vendor-scorecard/#model-disagreement"
     ],
     "passages": [
       {
@@ -5715,11 +5716,17 @@
         "sources": [
           "https://a-samadi.com/writing/property-data-enrichment.html#photo-retest"
         ]
+      },
+      {
+        "sha256": "05b1757f9816c79c4b88a914053adcb3df469b60168b0678b1fe2791688ae596",
+        "sources": [
+          "/studies/ai-vendor-scorecard/#model-disagreement"
+        ]
       }
     ]
   },
   "press.html": {
-    "prose_sha256": "4ee5b33422f172acd312aebe48ee1a339125a257a01d86538bcec984ecddf737",
+    "prose_sha256": "7de4bba3ba42c77b73ee138e06ef14ae2913109e0b9d07c2682c977e752b5089",
     "references": [
       "https://a-samadi.com/press.html#founder-roles",
       "/studies/business-ai/#photo-test",
@@ -5744,7 +5751,7 @@
       "/studies/ai-repeat-purchase/",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/f55c8abc721161384157f23c497d1599062ba579/retail/results.csv",
       "/studies/ai-repeat-purchase/samadi-ai-repeat-purchase-en.ris",
-      "https://github.com/ahmadreza-smdi/ai-workflow-cost/tree/support-target-v1.0.0/examples/target",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/support-target-v1.0.0/examples/target/README.md",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/support-target-v1.0.0/Samadi-Support-Target.ris",
       "/tools/ai-pilot-checklist/#human-review",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/handoff-audit-v1.0.0/examples/handoffs/README.md",
@@ -5784,7 +5791,8 @@
       "https://github.com/ahmadreza-smdi/evidence-note/blob/v0.1.1/README.md",
       "https://github.com/ahmadreza-smdi/evidence-note/releases/download/v0.1.1/evidence-note-builder.zip",
       "https://github.com/ahmadreza-smdi/evidence-note/blob/v0.1.1/CITATION.cff",
-      "mailto:ahmadreza.smdi@gmail.com"
+      "mailto:ahmadreza.smdi@gmail.com",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/review-queues-v1.0.0/examples/disagreement/README.md"
     ],
     "passages": [
       {
@@ -5893,7 +5901,7 @@
       {
         "sha256": "7a9dbdbc2308c6146c3246ba659c9667b209f4dd7cac207d93ecba976ebe4fa5",
         "sources": [
-          "https://github.com/ahmadreza-smdi/ai-workflow-cost/tree/support-target-v1.0.0/examples/target",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/support-target-v1.0.0/examples/target/README.md",
           "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/support-target-v1.0.0/Samadi-Support-Target.ris"
         ]
       },
@@ -6039,6 +6047,12 @@
         "sha256": "850f336e18cc6dc883fe6ace7d78f800bd21b53ad1a21570c6225130d52c8b63",
         "sources": [
           "mailto:ahmadreza.smdi@gmail.com"
+        ]
+      },
+      {
+        "sha256": "da51c9084f8e7d7828b6f82bb62e68951d46834396197d4eb2a8e2eeeedfc34f",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/review-queues-v1.0.0/examples/disagreement/README.md"
         ]
       }
     ]

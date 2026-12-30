@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/now.html"
 language: "en"
 title: "How I test AI for business decisions | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/now.html#page", "dateModified": "2026-12-30T01:11:54+03:30"}]
+dates: [{"entity": "https://a-samadi.com/now.html#page", "dateModified": "2026-12-30T04:17:43+03:30"}]
 ---
 
 Ahmadreza Samadi
@@ -49,6 +49,8 @@ Would you open 280 conversations to investigate 280 tool errors? I found those r
 ### Why check the cases where two AI suppliers agree?
 
 In my fictional trial, both suppliers got 9 of 12 decisions right. Checking all four disagreements would still miss a mistake. Both confirmed a full load after 24 scans. Pallet 23 appeared twice and 24 never appeared. [Try the two-file review](https://a-samadi.com/studies/ai-vendor-scorecard/#try) on the same twelve cases.
+
+Which support tickets should a person check? In a separate test on 3,080 English BANKING77 requests, I filled two queues with 351 tickets each. The first rule flagged tickets when two classifiers disagreed. The other picked the smallest gaps between the first classifier’s top two scores. Only 179 tickets appeared in both queues. [See which mistakes each rule missed](https://a-samadi.com/studies/ai-vendor-scorecard/#model-disagreement). Before switching, I’d ask what happens to the 98 mistakes that would drop out of review.
 
 Before a trial I ask how many cases the team can review. I used one UK retailer’s historical data to predict who would buy again. Across four lists of 100, adding spending history to the model helped it find six more repeat purchases. When I cut each list to 50, it found one fewer than the model without spending history. [See which half of the list made the difference](https://a-samadi.com/studies/ai-repeat-purchase/#next).
 
