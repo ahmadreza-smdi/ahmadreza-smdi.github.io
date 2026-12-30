@@ -102,6 +102,7 @@ SOURCE_NOTES = {
         'These are hypothetical checks on attempted changes. No reviewer was timed. The comparison assumes equal effort per check and cannot predict staffing needs, future peaks or required approvals.',
     ),
     'tools/compare-review-queues/': (
+        'With 29 places, the distance rule selected 13 large errors and the price range rule selected 9. Expanding both lists by 16 places brought in 2 more large errors by distance and 6 by price range. Only one sale appeared in both groups of additional files. Which files entered each list?',
         'To find which rule sends more errors to a person, check the cases that change lists. In my property test, I knew the outcomes on the current list. It took 25 more checks to establish a tie. The 87 files outside both lists could not change it.',
         'I used 157 historical sales in Taiwan. Each unit price estimate was the median of the five nearest earlier sales. A large error was a gap of at least 20% of the recorded unit price. Both rules selected 45 estimates across four periods.',
         'A ranked files by distance to the fifth nearest sale, farthest first. B ranked them by price range, widest first. The lists shared 20 files with 7 large errors. The files unique to A contained 8 large errors. For B to win, its 25 new files must contain at least 9 errors. A wins as soon as 18 of those files are confirmed free of large errors.',
@@ -363,7 +364,7 @@ SOURCE_NOTES = {
 }
 STUDY_FILES = {
     'tools/ai-agent-review-budget/': ('groups.csv', 'budgets.csv', 'Samadi-AI-Review-Budget-1.0.zip'),
-    'tools/compare-review-queues/': ('examples.csv', 'remaining.csv'),
+    'tools/compare-review-queues/': ('examples.csv', 'remaining.csv', 'review-capacity.csv', 'property-sources.ris'),
     'tools/compare-ai-models/': ('example.csv', 'weights.csv', 'directions.csv', 'shop.csv'),
     'tools/ai-api-cost-calculator/': ('fee-limits.csv', 'rollover-fees.csv'),
     'tools/ai-use-by-technology/': ('Samadi-EU-AI-Technology-2026.zip', 'technology-use.csv', 'country-pairs.csv', 'samadi-ai-use-en.ris'),

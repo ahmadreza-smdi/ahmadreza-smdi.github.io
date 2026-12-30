@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/tools/compare-review-queues/"
 language: "en"
 title: "Compare review queues with missing labels | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/tools/compare-review-queues/#page", "datePublished": "2026-12-30T06:29:54+03:30", "dateModified": "2026-12-30T06:29:54+03:30"}]
+dates: [{"entity": "https://a-samadi.com/tools/compare-review-queues/#page", "datePublished": "2026-12-30T06:29:54+03:30", "dateModified": "2026-12-30T07:53:57+03:30"}]
 ---
 
 # Compare review queues with missing labels
@@ -47,6 +47,10 @@ A ranked files by distance to the fifth nearest sale, farthest first. B ranked t
 The new files actually had 8 large errors and 17 other estimates. Each list selected 15 large errors. With even one new label missing, the tie was still uncertain. Checking outside both lists revealed 14 more large errors that neither rule selected.
 
 Stop early only if the question is which list contains more errors. To learn what both lists miss, also check cases outside them.
+
+With 29 places, the distance rule selected 13 large errors and the price range rule selected 9. Expanding both lists by 16 places brought in 2 more large errors by distance and 6 by price range. Only one sale appeared in both groups of additional files. [Which files entered each list?](https://a-samadi.com/writing/property-data-enrichment.html#more-reviews)
+
+[All 157 sales and both rankings (CSV)](https://a-samadi.com/tools/compare-review-queues/review-capacity.csv) · [Two studies and the dataset (RIS)](https://a-samadi.com/tools/compare-review-queues/property-sources.ris)
 
 ## When can a support team stop earlier?
 

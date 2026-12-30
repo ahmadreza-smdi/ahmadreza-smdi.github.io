@@ -1,0 +1,27 @@
+TY  - COMP
+AU  - Samadi, Ahmadreza
+TI  - Which automated property valuations should a person check first?
+PY  - 2026
+ET  - 1.0.0
+UR  - https://github.com/ahmadreza-smdi/ai-decision-check/tree/valuation-review-v1.0.0/property/review
+N1  - Twenty percent review capacity per period, rounded down. A large error is at least 20% of observed unit price.
+ER  -
+
+TY  - COMP
+AU  - Samadi, Ahmadreza
+TI  - Can you compare two review queues when only one has labels?
+PY  - 2026
+ET  - 1.0.0
+UR  - https://github.com/ahmadreza-smdi/ai-decision-check/tree/review-switch-v1.0.0/review-switch
+N1  - The property example uses 30% capacity per period. The support example uses a fixed word classifier. Missing outcomes were simulated.
+ER  -
+
+TY  - DATA
+AU  - Yeh, I-Cheng
+TI  - Real Estate Valuation
+PY  - 2018
+PB  - UCI Machine Learning Repository
+DO  - 10.24432/C5J30W
+UR  - https://doi.org/10.24432/C5J30W
+N1  - Historical real estate data used in the property comparisons.
+ER  -
