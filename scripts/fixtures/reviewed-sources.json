@@ -1997,13 +1997,16 @@
     }
   },
   "fa/writing/why-ai-loses-earlier-chat-context.html": {
-    "prose_sha256": "32a8cb577bd75536fe5077f4e415e0fee569ff98f8e9e853205a056de9982a54",
+    "prose_sha256": "6573e881d2cdd08ad39318603baab59b951ac03a9a1f1e48bfda26ad2a3d9da5",
     "references": [
       "https://platform.claude.com/docs/en/build-with-claude/context-windows",
       "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
       "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context",
       "https://www.ibm.com/think/topics/ai-inference",
-      "https://a-samadi.com/fa/studies/ai-instruction-test/"
+      "https://a-samadi.com/fa/studies/ai-instruction-test/",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/14c2d0ef5fbc8b915151c331d5a91c251b922896/approvals/context/README.fa.md",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/14c2d0ef5fbc8b915151c331d5a91c251b922896/approvals/context/METHOD.md",
+      "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/14c2d0ef5fbc8b915151c331d5a91c251b922896/approvals/context/Samadi-Order-Context-1.0.zip"
     ],
     "passages": [
       {
@@ -2018,6 +2021,24 @@
         "sources": [
           "https://a-samadi.com/fa/studies/ai-instruction-test/"
         ]
+      },
+      {
+        "sha256": "809b20c938625d0c53ff018b2c44777820232fd35ec76f5c27da7fb6a04c2546",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/14c2d0ef5fbc8b915151c331d5a91c251b922896/approvals/context/README.fa.md"
+        ]
+      },
+      {
+        "sha256": "01433a0d730b337a846bd50ecf911a6fe9f1f82b9f8eb588cf8770a99d478908",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/14c2d0ef5fbc8b915151c331d5a91c251b922896/approvals/context/METHOD.md"
+        ]
+      },
+      {
+        "sha256": "d4a5c101c9cd0981fc6c90edfc763332cb855efc64aa9c98bb4767ac1d30833a",
+        "sources": [
+          "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/14c2d0ef5fbc8b915151c331d5a91c251b922896/approvals/context/Samadi-Order-Context-1.0.zip"
+        ]
       }
     ],
     "opening": {
@@ -2025,12 +2046,14 @@
         "https://platform.claude.com/docs/en/build-with-claude/context-windows",
         "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents"
       ],
-      "modified": "2026-12-15T02:44:12+03:30",
+      "modified": "2026-12-30T09:44:25+03:30",
       "article_citations": [
         "https://platform.claude.com/docs/en/build-with-claude/context-windows",
         "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
         "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context",
-        "https://www.ibm.com/think/topics/ai-inference"
+        "https://www.ibm.com/think/topics/ai-inference",
+        "https://github.com/ahmadreza-smdi/ai-decision-check/blob/14c2d0ef5fbc8b915151c331d5a91c251b922896/approvals/context/README.fa.md",
+        "https://github.com/ahmadreza-smdi/ai-decision-check/blob/14c2d0ef5fbc8b915151c331d5a91c251b922896/approvals/context/METHOD.md"
       ]
     }
   },
