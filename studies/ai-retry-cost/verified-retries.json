@@ -1,0 +1,548 @@
+{
+  "author": "Ahmadreza Samadi",
+  "study": "https://a-samadi.com/studies/ai-retry-cost/#verified",
+  "source": "https://a-samadi.com/studies/ai-retry-cost/handoffs.csv",
+  "scenario": "Fictional. Each confirmed success replaces one human task. No extra audit charges.",
+  "assumptions": {
+    "distinct_fixes": 10,
+    "retry_fees_usd": 75,
+    "plan_usd": 16,
+    "photo_usd": 4
+  },
+  "metric": "USD saved against immediate human handoff. Negative values mean extra cost. Bounds are not probabilities.",
+  "conclusions": {
+    "retry_less": "Savings for every remaining mix",
+    "people_less": "Extra cost for every remaining mix",
+    "check_more": "Check more IDs"
+  },
+  "cases": [
+    {
+      "verified_plans": 0,
+      "verified_photos": 0,
+      "unverified": 10,
+      "min_saved_usd": -35,
+      "max_saved_usd": 85,
+      "conclusion": "check_more"
+    },
+    {
+      "verified_plans": 0,
+      "verified_photos": 1,
+      "unverified": 9,
+      "min_saved_usd": -35,
+      "max_saved_usd": 73,
+      "conclusion": "check_more"
+    },
+    {
+      "verified_plans": 1,
+      "verified_photos": 0,
+      "unverified": 9,
+      "min_saved_usd": -23,
+      "max_saved_usd": 85,
+      "conclusion": "check_more"
+    },
+    {
+      "verified_plans": 0,
+      "verified_photos": 2,
+      "unverified": 8,
+      "min_saved_usd": -35,
+      "max_saved_usd": 61,
+      "conclusion": "check_more"
+    },
+    {
+      "verified_plans": 1,
+      "verified_photos": 1,
+      "unverified": 8,
+      "min_saved_usd": -23,
+      "max_saved_usd": 73,
+      "conclusion": "check_more"
+    },
+    {
+      "verified_plans": 2,
+      "verified_photos": 0,
+      "unverified": 8,
+      "min_saved_usd": -11,
+      "max_saved_usd": 85,
+      "conclusion": "check_more"
+    },
+    {
+      "verified_plans": 0,
+      "verified_photos": 3,
+      "unverified": 7,
+      "min_saved_usd": -35,
+      "max_saved_usd": 49,
+      "conclusion": "check_more"
+    },
+    {
+      "verified_plans": 1,
+      "verified_photos": 2,
+      "unverified": 7,
+      "min_saved_usd": -23,
+      "max_saved_usd": 61,
+      "conclusion": "check_more"
+    },
+    {
+      "verified_plans": 2,
+      "verified_photos": 1,
+      "unverified": 7,
+      "min_saved_usd": -11,
+      "max_saved_usd": 73,
+      "conclusion": "check_more"
+    },
+    {
+      "verified_plans": 3,
+      "verified_photos": 0,
+      "unverified": 7,
+      "min_saved_usd": 1,
+      "max_saved_usd": 85,
+      "conclusion": "retry_less"
+    },
+    {
+      "verified_plans": 0,
+      "verified_photos": 4,
+      "unverified": 6,
+      "min_saved_usd": -35,
+      "max_saved_usd": 37,
+      "conclusion": "check_more"
+    },
+    {
+      "verified_plans": 1,
+      "verified_photos": 3,
+      "unverified": 6,
+      "min_saved_usd": -23,
+      "max_saved_usd": 49,
+      "conclusion": "check_more"
+    },
+    {
+      "verified_plans": 2,
+      "verified_photos": 2,
+      "unverified": 6,
+      "min_saved_usd": -11,
+      "max_saved_usd": 61,
+      "conclusion": "check_more"
+    },
+    {
+      "verified_plans": 3,
+      "verified_photos": 1,
+      "unverified": 6,
+      "min_saved_usd": 1,
+      "max_saved_usd": 73,
+      "conclusion": "retry_less"
+    },
+    {
+      "verified_plans": 4,
+      "verified_photos": 0,
+      "unverified": 6,
+      "min_saved_usd": 13,
+      "max_saved_usd": 85,
+      "conclusion": "retry_less"
+    },
+    {
+      "verified_plans": 0,
+      "verified_photos": 5,
+      "unverified": 5,
+      "min_saved_usd": -35,
+      "max_saved_usd": 25,
+      "conclusion": "check_more"
+    },
+    {
+      "verified_plans": 1,
+      "verified_photos": 4,
+      "unverified": 5,
+      "min_saved_usd": -23,
+      "max_saved_usd": 37,
+      "conclusion": "check_more"
+    },
+    {
+      "verified_plans": 2,
+      "verified_photos": 3,
+      "unverified": 5,
+      "min_saved_usd": -11,
+      "max_saved_usd": 49,
+      "conclusion": "check_more"
+    },
+    {
+      "verified_plans": 3,
+      "verified_photos": 2,
+      "unverified": 5,
+      "min_saved_usd": 1,
+      "max_saved_usd": 61,
+      "conclusion": "retry_less"
+    },
+    {
+      "verified_plans": 4,
+      "verified_photos": 1,
+      "unverified": 5,
+      "min_saved_usd": 13,
+      "max_saved_usd": 73,
+      "conclusion": "retry_less"
+    },
+    {
+      "verified_plans": 5,
+      "verified_photos": 0,
+      "unverified": 5,
+      "min_saved_usd": 25,
+      "max_saved_usd": 85,
+      "conclusion": "retry_less"
+    },
+    {
+      "verified_plans": 0,
+      "verified_photos": 6,
+      "unverified": 4,
+      "min_saved_usd": -35,
+      "max_saved_usd": 13,
+      "conclusion": "check_more"
+    },
+    {
+      "verified_plans": 1,
+      "verified_photos": 5,
+      "unverified": 4,
+      "min_saved_usd": -23,
+      "max_saved_usd": 25,
+      "conclusion": "check_more"
+    },
+    {
+      "verified_plans": 2,
+      "verified_photos": 4,
+      "unverified": 4,
+      "min_saved_usd": -11,
+      "max_saved_usd": 37,
+      "conclusion": "check_more"
+    },
+    {
+      "verified_plans": 3,
+      "verified_photos": 3,
+      "unverified": 4,
+      "min_saved_usd": 1,
+      "max_saved_usd": 49,
+      "conclusion": "retry_less"
+    },
+    {
+      "verified_plans": 4,
+      "verified_photos": 2,
+      "unverified": 4,
+      "min_saved_usd": 13,
+      "max_saved_usd": 61,
+      "conclusion": "retry_less"
+    },
+    {
+      "verified_plans": 5,
+      "verified_photos": 1,
+      "unverified": 4,
+      "min_saved_usd": 25,
+      "max_saved_usd": 73,
+      "conclusion": "retry_less"
+    },
+    {
+      "verified_plans": 6,
+      "verified_photos": 0,
+      "unverified": 4,
+      "min_saved_usd": 37,
+      "max_saved_usd": 85,
+      "conclusion": "retry_less"
+    },
+    {
+      "verified_plans": 0,
+      "verified_photos": 7,
+      "unverified": 3,
+      "min_saved_usd": -35,
+      "max_saved_usd": 1,
+      "conclusion": "check_more"
+    },
+    {
+      "verified_plans": 1,
+      "verified_photos": 6,
+      "unverified": 3,
+      "min_saved_usd": -23,
+      "max_saved_usd": 13,
+      "conclusion": "check_more"
+    },
+    {
+      "verified_plans": 2,
+      "verified_photos": 5,
+      "unverified": 3,
+      "min_saved_usd": -11,
+      "max_saved_usd": 25,
+      "conclusion": "check_more"
+    },
+    {
+      "verified_plans": 3,
+      "verified_photos": 4,
+      "unverified": 3,
+      "min_saved_usd": 1,
+      "max_saved_usd": 37,
+      "conclusion": "retry_less"
+    },
+    {
+      "verified_plans": 4,
+      "verified_photos": 3,
+      "unverified": 3,
+      "min_saved_usd": 13,
+      "max_saved_usd": 49,
+      "conclusion": "retry_less"
+    },
+    {
+      "verified_plans": 5,
+      "verified_photos": 2,
+      "unverified": 3,
+      "min_saved_usd": 25,
+      "max_saved_usd": 61,
+      "conclusion": "retry_less"
+    },
+    {
+      "verified_plans": 6,
+      "verified_photos": 1,
+      "unverified": 3,
+      "min_saved_usd": 37,
+      "max_saved_usd": 73,
+      "conclusion": "retry_less"
+    },
+    {
+      "verified_plans": 7,
+      "verified_photos": 0,
+      "unverified": 3,
+      "min_saved_usd": 49,
+      "max_saved_usd": 85,
+      "conclusion": "retry_less"
+    },
+    {
+      "verified_plans": 0,
+      "verified_photos": 8,
+      "unverified": 2,
+      "min_saved_usd": -35,
+      "max_saved_usd": -11,
+      "conclusion": "people_less"
+    },
+    {
+      "verified_plans": 1,
+      "verified_photos": 7,
+      "unverified": 2,
+      "min_saved_usd": -23,
+      "max_saved_usd": 1,
+      "conclusion": "check_more"
+    },
+    {
+      "verified_plans": 2,
+      "verified_photos": 6,
+      "unverified": 2,
+      "min_saved_usd": -11,
+      "max_saved_usd": 13,
+      "conclusion": "check_more"
+    },
+    {
+      "verified_plans": 3,
+      "verified_photos": 5,
+      "unverified": 2,
+      "min_saved_usd": 1,
+      "max_saved_usd": 25,
+      "conclusion": "retry_less"
+    },
+    {
+      "verified_plans": 4,
+      "verified_photos": 4,
+      "unverified": 2,
+      "min_saved_usd": 13,
+      "max_saved_usd": 37,
+      "conclusion": "retry_less"
+    },
+    {
+      "verified_plans": 5,
+      "verified_photos": 3,
+      "unverified": 2,
+      "min_saved_usd": 25,
+      "max_saved_usd": 49,
+      "conclusion": "retry_less"
+    },
+    {
+      "verified_plans": 6,
+      "verified_photos": 2,
+      "unverified": 2,
+      "min_saved_usd": 37,
+      "max_saved_usd": 61,
+      "conclusion": "retry_less"
+    },
+    {
+      "verified_plans": 7,
+      "verified_photos": 1,
+      "unverified": 2,
+      "min_saved_usd": 49,
+      "max_saved_usd": 73,
+      "conclusion": "retry_less"
+    },
+    {
+      "verified_plans": 8,
+      "verified_photos": 0,
+      "unverified": 2,
+      "min_saved_usd": 61,
+      "max_saved_usd": 85,
+      "conclusion": "retry_less"
+    },
+    {
+      "verified_plans": 0,
+      "verified_photos": 9,
+      "unverified": 1,
+      "min_saved_usd": -35,
+      "max_saved_usd": -23,
+      "conclusion": "people_less"
+    },
+    {
+      "verified_plans": 1,
+      "verified_photos": 8,
+      "unverified": 1,
+      "min_saved_usd": -23,
+      "max_saved_usd": -11,
+      "conclusion": "people_less"
+    },
+    {
+      "verified_plans": 2,
+      "verified_photos": 7,
+      "unverified": 1,
+      "min_saved_usd": -11,
+      "max_saved_usd": 1,
+      "conclusion": "check_more"
+    },
+    {
+      "verified_plans": 3,
+      "verified_photos": 6,
+      "unverified": 1,
+      "min_saved_usd": 1,
+      "max_saved_usd": 13,
+      "conclusion": "retry_less"
+    },
+    {
+      "verified_plans": 4,
+      "verified_photos": 5,
+      "unverified": 1,
+      "min_saved_usd": 13,
+      "max_saved_usd": 25,
+      "conclusion": "retry_less"
+    },
+    {
+      "verified_plans": 5,
+      "verified_photos": 4,
+      "unverified": 1,
+      "min_saved_usd": 25,
+      "max_saved_usd": 37,
+      "conclusion": "retry_less"
+    },
+    {
+      "verified_plans": 6,
+      "verified_photos": 3,
+      "unverified": 1,
+      "min_saved_usd": 37,
+      "max_saved_usd": 49,
+      "conclusion": "retry_less"
+    },
+    {
+      "verified_plans": 7,
+      "verified_photos": 2,
+      "unverified": 1,
+      "min_saved_usd": 49,
+      "max_saved_usd": 61,
+      "conclusion": "retry_less"
+    },
+    {
+      "verified_plans": 8,
+      "verified_photos": 1,
+      "unverified": 1,
+      "min_saved_usd": 61,
+      "max_saved_usd": 73,
+      "conclusion": "retry_less"
+    },
+    {
+      "verified_plans": 9,
+      "verified_photos": 0,
+      "unverified": 1,
+      "min_saved_usd": 73,
+      "max_saved_usd": 85,
+      "conclusion": "retry_less"
+    },
+    {
+      "verified_plans": 0,
+      "verified_photos": 10,
+      "unverified": 0,
+      "min_saved_usd": -35,
+      "max_saved_usd": -35,
+      "conclusion": "people_less"
+    },
+    {
+      "verified_plans": 1,
+      "verified_photos": 9,
+      "unverified": 0,
+      "min_saved_usd": -23,
+      "max_saved_usd": -23,
+      "conclusion": "people_less"
+    },
+    {
+      "verified_plans": 2,
+      "verified_photos": 8,
+      "unverified": 0,
+      "min_saved_usd": -11,
+      "max_saved_usd": -11,
+      "conclusion": "people_less"
+    },
+    {
+      "verified_plans": 3,
+      "verified_photos": 7,
+      "unverified": 0,
+      "min_saved_usd": 1,
+      "max_saved_usd": 1,
+      "conclusion": "retry_less"
+    },
+    {
+      "verified_plans": 4,
+      "verified_photos": 6,
+      "unverified": 0,
+      "min_saved_usd": 13,
+      "max_saved_usd": 13,
+      "conclusion": "retry_less"
+    },
+    {
+      "verified_plans": 5,
+      "verified_photos": 5,
+      "unverified": 0,
+      "min_saved_usd": 25,
+      "max_saved_usd": 25,
+      "conclusion": "retry_less"
+    },
+    {
+      "verified_plans": 6,
+      "verified_photos": 4,
+      "unverified": 0,
+      "min_saved_usd": 37,
+      "max_saved_usd": 37,
+      "conclusion": "retry_less"
+    },
+    {
+      "verified_plans": 7,
+      "verified_photos": 3,
+      "unverified": 0,
+      "min_saved_usd": 49,
+      "max_saved_usd": 49,
+      "conclusion": "retry_less"
+    },
+    {
+      "verified_plans": 8,
+      "verified_photos": 2,
+      "unverified": 0,
+      "min_saved_usd": 61,
+      "max_saved_usd": 61,
+      "conclusion": "retry_less"
+    },
+    {
+      "verified_plans": 9,
+      "verified_photos": 1,
+      "unverified": 0,
+      "min_saved_usd": 73,
+      "max_saved_usd": 73,
+      "conclusion": "retry_less"
+    },
+    {
+      "verified_plans": 10,
+      "verified_photos": 0,
+      "unverified": 0,
+      "min_saved_usd": 85,
+      "max_saved_usd": 85,
+      "conclusion": "retry_less"
+    }
+  ]
+}

@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/ai-retry-cost/"
 language: "ar"
 title: "تكلفة إعادة المحاولة أم الإحالة إلى موظف | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/ai-retry-cost/#page", "datePublished": "2026-12-29T04:00:30+03:30", "dateModified": "2026-12-30T01:51:11+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/ai-retry-cost/#page", "datePublished": "2026-12-29T04:00:30+03:30", "dateModified": "2026-12-30T11:41:47+03:30"}]
 ---
 
 الدعم بالذكاء الاصطناعي · مثال افتراضي
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-retry-cost/#page", "dateP
 
 نجح وكيل الذكاء الاصطناعي في المحاولة الثانية في حلّ ١٠ طلبات من أصل ٧٥ أخفق فيها. هل انخفضت التكلفة؟ في هذا المثال يتحقق الوفر إذا كان الموظف سيتقاضى ١٦ دولارًا لكل طلب من ثلاثة طلبات على الأقل من العشرة.
 
-[تتبّع الفاتورة](https://a-samadi.com/ar/studies/ai-retry-cost/#results) [احسب وقت المراجعة](https://a-samadi.com/ar/studies/ai-retry-cost/#review) [اختيار الطلبات](https://a-samadi.com/ar/studies/ai-retry-cost/#routing) [جرّب أسعارك](https://a-samadi.com/ar/studies/ai-retry-cost/#next) [الاستشهاد بالمثال](https://a-samadi.com/ar/studies/ai-retry-cost/#cite)
+[تتبّع الفاتورة](https://a-samadi.com/ar/studies/ai-retry-cost/#results) [احسب وقت المراجعة](https://a-samadi.com/ar/studies/ai-retry-cost/#review) [اختيار الطلبات](https://a-samadi.com/ar/studies/ai-retry-cost/#routing) [تحقّق من الطلبات العشرة](https://a-samadi.com/ar/studies/ai-retry-cost/#verified) [جرّب أسعارك](https://a-samadi.com/ar/studies/ai-retry-cost/#next) [الاستشهاد بالمثال](https://a-samadi.com/ar/studies/ai-retry-cost/#cite)
 
 [أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · تحليل وكتابة بمساعدة الذكاء الاصطناعي
 
@@ -92,6 +92,38 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-retry-cost/#page", "dateP
 [تنزيل الحاسبة للعمل دون اتصال (ZIP)](https://raw.githubusercontent.com/ahmadreza-smdi/ai-workflow-cost/ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/Samadi-Retry-Routing-1.0.zip) · [جدول الحالات الـ١٬٠٨٩ (CSV)](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/routing.csv) · [طريقة الحساب والكود](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/README.ar.md)
 
 للتحقق من تكلفة كل نتيجة مقبولة وهي ٧٫٥٠ دولارات، أدخل في خانة العرض الحالي ٧٥ محاولة بسعر ٠٫٨٠ دولار للمحاولة و٣٠ دقيقة مراجعة بأجر ٣٠ دولارًا في الساعة و١٠ نتائج مقبولة. [حساب التكلفة لكل نتيجة مقبولة](https://a-samadi.com/ar/tools/compare-ai-offers/)
+
+## كم حالة من أصل عشر حالات ناجحة يجب أن أراجع؟
+
+في مثال أحمدرضا صمدي الافتراضي، يكفي تأكيد إصلاح ٣ مخططات لإثبات التوفير. أما تأكيد إصلاح ٨ صور فيثبت أن إعادة المحاولة أغلى. يشترط أن تكون الطلبات العشرة مختلفة وأن تبقى التكلفة الإجمالية لإعادة المحاولة ٧٥ دولارًا.
+
+افتح كل حالة لترى هل تغيّر مراجعة طلب آخر القرار.
+
+تأكدت من إصلاح ثلاثة مخططات. ماذا لو كانت الحالات السبع الأخرى صورًا؟
+
+تتجنب عملًا بشريًا قيمته ٧٦ دولارًا على الأقل. بعد دفع ٧٥ دولارًا، توفّر دولارًا واحدًا على الأقل.
+
+تأكدت من إصلاح ثماني صور. ماذا لو كانت الحالتان المتبقيتان مخططين؟
+
+تتجنب عملًا بشريًا لا تتجاوز قيمته ٦٤ دولارًا. تدفع مقابل إعادة المحاولة ١١ دولارًا إضافيًا على الأقل.
+
+تأكدت من إصلاح مخططين وسبع صور. هل يمكنك الحسم؟
+
+راجع الطلب الأخير. إن كان صورة تدفع ١١ دولارًا إضافيًا، وإن كان مخططًا توفّر دولارًا واحدًا. طابق المعرّف مع الطلب الأصلي قبل احتساب النجاح.
+
+تحدد المقارنة الخيار الأقل تكلفة فقط. طابق جميع الرسوم قبل الدفع. لا يشمل المثال تكلفة أي تدقيق إضافي.
+
+[جرّب أسعارك دون اتصال (ZIP + CSV)](https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Review-Limits-1.0.zip) · [جميع التركيبات الممكنة وعددها ٦٦ (JSON)](https://a-samadi.com/studies/ai-retry-cost/verified-retries.json)
+
+فكّ الضغط وافتح Retry.html. أدخل تكلفة كل نوع من العمل والتكلفة الكاملة لإعادة المحاولة بما فيها المحاولات الفاشلة ووقت المراجعة.
+
+### هل يمكن أن يصحّ المجموع وتُنسب المحاولة إلى الطلب الخطأ؟
+
+في اختبار منفصل أجراه أحمدرضا صمدي على ملف إكسل افتراضي، نُقلت رسوم محاولة قيمتها ٦٫١٠ دولارات إلى طلب آخر. بقيت التكلفة الإجمالية للذكاء الاصطناعي ١٨٫٤٠ دولارًا وتكلفة كل نتيجة مقبولة ٩٫٢٠ دولارات. وارتفعت حصة الطلب المرفوض من ٢٫١٠ إلى ٨٫٢٠ دولارات.
+
+عند إعادة الحساب باستخدام Artifact Tool، كشف الملف الأصلي ١٢ تغييرًا من أصل ١٤. أظهرت المطابقة مع نسخة محفوظة من السجل الأصلي جميع الفروق وعددها ١٤. عند التطبيق الفعلي احصل على السجل من مصدر منفصل. لم نختبر النتيجة في إكسل أو جداول بيانات غوغل.
+
+[طابق معرّفات الطلبات](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-reconciliation-v1.0.0/examples/retry-reconciliation/README.ar.md) · [نتائج الاختبارات وعددها ١٤ (CSV)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/observations.csv) · [ملف إكسل وأداة بايثون (ZIP)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/Samadi-Retry-Reconciliation-1.0.zip)
 
 ## كم يمكن أن يوفّر فريقك؟
 

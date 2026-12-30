@@ -58,9 +58,9 @@
     "reason": "Revised the visible explanation or reading links using the existing page and its sources."
   },
   "press.html": {
-    "dateModified": "2026-12-30T04:17:43+03:30",
-    "sourceCommit": "e505eb97ede6a1a0489b73e4ae1adda0c60723a8",
-    "reason": "Show which support tickets leave human review in the two queues and provide the relevant study alongside the claim."
+    "dateModified": "2026-12-30T11:41:47+03:30",
+    "sourceCommit": "26fb7bd05ebd6e9e26775b8bbf135f574a918ea2",
+    "reason": "Show how to match the retry charge to its order."
   },
   "fa/press.html": {
     "dateModified": "2026-10-28T21:13:31+03:30",
@@ -599,19 +599,19 @@
     "reason": "Linked the comparison of reported AI use among all firms and among firms using AI in 27 EU countries."
   },
   "studies/ai-retry-cost/index.html": {
-    "dateModified": "2026-12-30T01:51:11+03:30",
-    "sourceCommit": "e480dd0c780f030ae19bd3eb5d91632850e5938e",
-    "reason": "Compare retrying one group with retrying both or neither under different splits of human review time."
+    "dateModified": "2026-12-30T11:41:47+03:30",
+    "sourceCommit": "26fb7bd05ebd6e9e26775b8bbf135f574a918ea2",
+    "reason": "Show how verified fixes bound retry costs, with a calculator and a separate order ID check."
   },
   "fa/studies/ai-retry-cost/index.html": {
-    "dateModified": "2026-12-30T01:51:11+03:30",
-    "sourceCommit": "e480dd0c780f030ae19bd3eb5d91632850e5938e",
-    "reason": "Compare retrying one group with retrying both or neither under different splits of human review time."
+    "dateModified": "2026-12-30T11:41:47+03:30",
+    "sourceCommit": "26fb7bd05ebd6e9e26775b8bbf135f574a918ea2",
+    "reason": "Show how verified fixes bound retry costs, with a calculator and a separate order ID check."
   },
   "ar/studies/ai-retry-cost/index.html": {
-    "dateModified": "2026-12-30T01:51:11+03:30",
-    "sourceCommit": "e480dd0c780f030ae19bd3eb5d91632850e5938e",
-    "reason": "Compare retrying one group with retrying both or neither under different splits of human review time."
+    "dateModified": "2026-12-30T11:41:47+03:30",
+    "sourceCommit": "26fb7bd05ebd6e9e26775b8bbf135f574a918ea2",
+    "reason": "Show how verified fixes bound retry costs, with a calculator and a separate order ID check."
   },
   "tools/ai-document-sample/index.html": {
     "dateModified": "2026-12-29T15:25:15+03:30",

@@ -23,7 +23,7 @@
       "author": {
         "@id": "https://a-samadi.com/#person"
       },
-      "dateModified": "2026-12-30T01:51:11+03:30",
+      "dateModified": "2026-12-30T11:41:47+03:30",
       "isAccessibleForFree": true,
       "breadcrumb": {
         "@id": "https://a-samadi.com/studies/ai-retry-cost/#breadcrumbs"
@@ -80,6 +80,18 @@
           "@type": "DataDownload",
           "name": "Download the offline review cost calculator in three languages",
           "contentUrl": "https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Review-1.0.zip",
+          "encodingFormat": "application/zip"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "Savings bounds for all 66 verified counts",
+          "contentUrl": "https://a-samadi.com/studies/ai-retry-cost/verified-retries.json",
+          "encodingFormat": "application/json"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "Try your prices offline (ZIP, CSV)",
+          "contentUrl": "https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Review-Limits-1.0.zip",
           "encodingFormat": "application/zip"
         }
       ],
@@ -187,7 +199,7 @@
 <div><div class="eyebrow">AI support · Fictional example</div>
 <h1>When do AI retries cost less than a human handoff?</h1>
 <p class="intro">An AI agent fixes 10 of 75 failed requests on its second try. Did that save money? In this example, only if at least three of the ten would have cost $16 each to finish by hand.</p>
-<div class="actions"><a href="#results">Follow the bill</a> <a href="#review">Include review time</a> <a href="#routing">Which tasks to retry</a> <a href="#next">Try your costs</a> <a href="#cite">Cite this example</a></div>
+<div class="actions"><a href="#results">Follow the bill</a> <a href="#review">Include review time</a> <a href="#routing">Which tasks to retry</a> <a href="#verified">Check the ten fixes</a> <a href="#next">Try your costs</a> <a href="#cite">Cite this example</a></div>
 <p class="by"><a href="https://a-samadi.com/about.html">Ahmadreza Samadi</a> · AI-assisted analysis and writing</p></div>
 <figure><table data-markdown-table><caption>Ten fixes in every row, amounts in US dollars</caption><thead><tr><th scope="col">$16 fixes</th><th scope="col">Total bill</th><th scope="col">Change</th></tr></thead><tbody><tr><th scope="row">0</th><td>635</td><td>35 more</td></tr>
 <tr><th scope="row">2</th><td>611</td><td>11 more</td></tr>
@@ -223,6 +235,23 @@
 <p>Record review time separately for each group, including failures. This comparison assumes you know the group before a retry and that its results and review time stay the same when tested alone.</p>
 <p><a href="https://raw.githubusercontent.com/ahmadreza-smdi/ai-workflow-cost/ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/Samadi-Retry-Routing-1.0.zip">Download the offline calculator (ZIP)</a> · <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/routing.csv">All 1,089 cases (CSV)</a> · <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/README.md">Method and code</a></p>
 <p>To check the $7.50 per recovered request separately, enter 75 attempts at $0.80, 30 minutes at $30 an hour and 10 accepted results. <a href="https://a-samadi.com/tools/ai-agent-cost-calculator/">Check the cost per accepted result</a></p></section>
+<section class="narrow" id="verified"><h2>How many of the ten fixes do I need to verify?</h2>
+<p>In Ahmadreza Samadi’s fictional example, 3 verified floor plans prove the retries saved money. Alternatively, 8 verified photos prove the retries cost more. The ten fixes must be distinct and the retry bill must stay at $75.</p>
+<p>Try each set of records. Would another check change which option costs less?</p>
+<details><summary>You verified three floor plans. What if all seven remaining fixes are photos?</summary>
+<p>The work avoided is worth at least $76. After the $75 bill, you save at least $1.</p></details>
+<details><summary>You verified eight photos. What if both remaining fixes are floor plans?</summary>
+<p>The work avoided is worth at most $64. Retrying costs at least $11 extra.</p></details>
+<details><summary>You verified two floor plans and seven photos. Can you decide?</summary>
+<p>Look up the last request. A photo means an extra $11. A floor plan means a $1 saving. Check the original request ID before counting the fix.</p></details>
+<p>This settles the cost comparison only. Reconcile every charge before payment. The calculation excludes additional audit costs.</p>
+<p><a href="https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Review-Limits-1.0.zip">Try your prices offline (ZIP, CSV)</a> · <a href="https://a-samadi.com/studies/ai-retry-cost/verified-retries.json">All 66 possible counts (JSON)</a></p>
+<p>Extract the ZIP and open Retry.html. Enter the costs of both kinds of work and the full retry bill, including failures and review time.</p>
+<h3 id="order">Can the total be right when a retry is on the wrong order?</h3>
+<p>In a separate fictional workbook test by Ahmadreza Samadi, moving a $6.10 retry left the AI total at $18.40 and the cost per accepted result at $9.20. The cost attributed to the rejected order rose from $2.10 to $8.20.</p>
+<p>The original workbook flagged 12 of 14 changes in an Artifact Tool recalculation. A check against a saved copy of the original attempt log found all 14. In practice, get the log from a separate source. Native Excel and Google Sheets were not tested.</p>
+<p><a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-reconciliation-v1.0.0/examples/retry-reconciliation/README.md">Check the order IDs</a> · <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/observations.csv">View the 14 tests (CSV)</a> · <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/Samadi-Retry-Reconciliation-1.0.zip">Workbook and Python checker (ZIP)</a></p>
+</section>
 <section class="narrow" id="next"><h2>How much could your own team save?</h2>
 <p>Enter the number of failures in each price group, what a person would charge, the full retry cost per request and how many retries succeeded. Leave the last count blank to see the range. Enter the number of higher-cost fixes when you know it.</p>
 <p>Count only work you can safely skip. Include mandatory checks in the retry fee. If staff costs stay fixed, you may free time without reducing the bill.</p>

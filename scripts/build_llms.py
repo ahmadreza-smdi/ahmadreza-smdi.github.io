@@ -392,7 +392,8 @@ STUDY_FILES = {
     'studies/ai-document-accuracy/': ('pass-rates.csv', 'same-average.csv', 'Samadi-Document-Pass-Rates-1.0.zip', 'samadi-ai-document-accuracy-en.ris',
         'schema-results.csv', 'Samadi-JSON-Schema-1.0.zip',
         'field-agreement.csv', 'Samadi-Field-Agreement-1.0.zip'),
-    'studies/ai-retry-cost/': ('handoffs.csv', 'Samadi-Retry-Handoffs-1.0.zip', 'review-minutes.csv', 'Samadi-Retry-Review-1.0.zip', 'samadi-ai-retry-cost-en.ris'),
+    'studies/ai-retry-cost/': ('handoffs.csv', 'Samadi-Retry-Handoffs-1.0.zip', 'review-minutes.csv', 'Samadi-Retry-Review-1.0.zip',
+                               'verified-retries.json', 'Samadi-Retry-Review-Limits-1.0.zip', 'samadi-ai-retry-cost-en.ris'),
     'studies/ai-cost-per-resolution/': ('tickets.csv', 'Samadi-Ticket-Cost-1.0.zip', 'samadi-ai-cost-per-resolution-en.ris',
         'seven-quotes.csv', 'Samadi-Finish-Tickets-1.0.zip'),
     'studies/ai-time-savings/': ('schedules.csv', 'Samadi-AI-Invoices-1.0.zip', 'samadi-ai-time-savings-en.ris'),
@@ -725,6 +726,17 @@ def source_details(url, text, *, full=False):
             lines.append(f'{notes[0]} · {notes[1]}. ' + ' '.join(notes[2:]))
         else:
             lines.append(' '.join(notes))
+    if path == 'studies/ai-retry-cost/':
+        section = [p for p in doc.tags('p') if eligible(p) and p.within(
+            lambda node: node.tag == 'section' and node.get('id') == 'verified')]
+        for key in ('In Ahmadreza Samadi’s fictional example', 'This settles the cost comparison only.',
+                    'In a separate fictional workbook test by Ahmadreza Samadi', 'The original workbook flagged'):
+            passage, = [p.text() for p in section if p.text().startswith(key)]
+            lines.append(passage)
+        sources = [a for a in doc.tags('a') if eligible(a) and a.get('href') in ORDER_AUDIT_SOURCES]
+        if [a.get('href') for a in sources] != list(ORDER_AUDIT_SOURCES):
+            raise ValueError('Check the three workbook sources')
+        lines.append(' · '.join(f'[{a.text()}]({a.get("href")})' for a in sources))
     if path in REVIEW_STUDIES:
         lines.append(review_summary(doc, path, eligible))
     if path == 'writing/property-data-enrichment.html':
@@ -833,8 +845,18 @@ ORDER_REVIEW_SOURCES = (
 TOOL_RATE_SOURCES = (BASE + 'tools/ai-tool-error-rate/#example', BASE + 'studies/ai-time-savings/#tool-errors')
 
 
+ORDER_AUDIT_SOURCES = (
+    'https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-reconciliation-v1.0.0/examples/retry-reconciliation/README.md',
+    'https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/observations.csv',
+    'https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/Samadi-Retry-Reconciliation-1.0.zip',
+)
+
+
 def passage_link(match, path):
     route = path.removesuffix('index.html')
+    if route in ('studies/ai-retry-cost/', 'press.html') and any(
+            match.group(0) == f'[{match.group(1)}]({url})' for url in ORDER_AUDIT_SOURCES):
+        return match.group(0)
     if route in REVIEW_STUDIES and any(match.group(0) == f'[{match.group(1)}]({url})'
                                        for url in review_sources(route)):
         return match.group(0)

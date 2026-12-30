@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/press.html"
 language: "en"
 title: "Ahmadreza Samadi press kit, biography and founder roles"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-30T04:17:43+03:30"}]
+dates: [{"entity": "https://a-samadi.com/press.html#press", "dateModified": "2026-12-30T11:41:47+03:30"}]
 ---
 
 Ahmadreza Samadi
@@ -243,6 +243,10 @@ AI workflow cost ledger and experiment workbook
 Record retries, failed attempts, costs and caller-defined accepted results. The workbook pairs manual and AI workflows using fictional teaching data; acceptance labels do not independently verify output quality. Before using the workbook, match every retry to an exact result ID, even if the status says “Ready”. The last rows counted are 16 on Results and 36 on Attempts.
 
 [Code and instructions](https://github.com/ahmadreza-smdi/ai-workflow-cost) · [Check retries and missing charges offline (ZIP)](https://a-samadi.com/assets/resources/Samadi-Retry-Check-1.0.zip) · [Download English workbook (XLSX)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/v0.1.1/AI-Workflow-Experiment.xlsx) · [Project licence](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/v0.1.1/LICENSE)
+
+Can the total be right when a retry went to the wrong order? In Ahmadreza Samadi’s fictional workbook test, moving a $6.10 charge left the AI total at $18.40. The cost assigned to the rejected order went from $2.10 to $8.20. The example uses simulated records and was recalculated in Artifact Tool.
+
+[Check the calculation and its limits](https://a-samadi.com/studies/ai-retry-cost/#order) · [Review all 14 substitutions (CSV)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/observations.csv) · [Match a workbook to an attempt log (ZIP, Python 3.10+)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/Samadi-Retry-Reconciliation-1.0.zip)
 
 Video publication-date linter
 

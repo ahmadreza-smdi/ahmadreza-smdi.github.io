@@ -24,7 +24,7 @@
       "author": {
         "@id": "https://a-samadi.com/#person"
       },
-      "dateModified": "2026-12-30T01:51:11+03:30",
+      "dateModified": "2026-12-30T11:41:47+03:30",
       "isAccessibleForFree": true,
       "breadcrumb": {
         "@id": "https://a-samadi.com/ar/studies/ai-retry-cost/#breadcrumbs"
@@ -127,6 +127,18 @@
           "name": "تنزيل حاسبة تكلفة المراجعة بثلاث لغات دون اتصال",
           "contentUrl": "https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Review-1.0.zip",
           "encodingFormat": "application/zip"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "حدود التوفير لجميع التركيبات البالغ عددها ٦٦",
+          "contentUrl": "https://a-samadi.com/studies/ai-retry-cost/verified-retries.json",
+          "encodingFormat": "application/json"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "جرّب أسعارك دون اتصال (ZIP + CSV)",
+          "contentUrl": "https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Review-Limits-1.0.zip",
+          "encodingFormat": "application/zip"
         }
       ],
       "version": "1.0",
@@ -180,7 +192,7 @@
 <div><div class="eyebrow">الدعم بالذكاء الاصطناعي · مثال افتراضي</div>
 <h1>متى تكون إعادة المحاولة بالذكاء الاصطناعي أوفر من إحالة العمل إلى موظف؟</h1>
 <p class="intro">نجح وكيل الذكاء الاصطناعي في المحاولة الثانية في حلّ ١٠ طلبات من أصل ٧٥ أخفق فيها. هل انخفضت التكلفة؟ في هذا المثال يتحقق الوفر إذا كان الموظف سيتقاضى ١٦ دولارًا لكل طلب من ثلاثة طلبات على الأقل من العشرة.</p>
-<div class="actions"><a href="#results">تتبّع الفاتورة</a> <a href="#review">احسب وقت المراجعة</a> <a href="#routing">اختيار الطلبات</a> <a href="#next">جرّب أسعارك</a> <a href="#cite">الاستشهاد بالمثال</a></div>
+<div class="actions"><a href="#results">تتبّع الفاتورة</a> <a href="#review">احسب وقت المراجعة</a> <a href="#routing">اختيار الطلبات</a> <a href="#verified">تحقّق من الطلبات العشرة</a> <a href="#next">جرّب أسعارك</a> <a href="#cite">الاستشهاد بالمثال</a></div>
 <p class="by"><a href="https://a-samadi.com/ar/about.html">أحمدرضا صمدي</a> · تحليل وكتابة بمساعدة الذكاء الاصطناعي</p></div>
 <figure><table data-markdown-table><caption>عشرة طلبات حُلّت في كل صف والمبالغ بالدولار الأمريكي</caption><thead><tr><th scope="col">حلول من فئة ١٦</th><th scope="col">الفاتورة</th><th scope="col">التغيّر</th></tr></thead><tbody><tr><th scope="row">٠</th><td>٦٣٥</td><td>زيادة ٣٥</td></tr>
 <tr><th scope="row">٢</th><td>٦١١</td><td>زيادة ١١</td></tr>
@@ -216,6 +228,23 @@
 <p>سجّل وقت المراجعة لكل فئة على حدة، بما في ذلك المحاولات الفاشلة. تفترض المقارنة أنك تعرف فئة الطلب قبل إعادته وأن نتائج الفئة ووقت مراجعتها لا يتغيران إذا أعدتها وحدها.</p>
 <p><a href="https://raw.githubusercontent.com/ahmadreza-smdi/ai-workflow-cost/ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/Samadi-Retry-Routing-1.0.zip">تنزيل الحاسبة للعمل دون اتصال (ZIP)</a> · <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/routing.csv">جدول الحالات الـ١٬٠٨٩ (CSV)</a> · <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ceb675ba7c8a39012dd74d7ae68f6cf199bb875b/examples/retry-routing/README.ar.md">طريقة الحساب والكود</a></p>
 <p>للتحقق من تكلفة كل نتيجة مقبولة وهي ٧٫٥٠ دولارات، أدخل في خانة العرض الحالي ٧٥ محاولة بسعر ٠٫٨٠ دولار للمحاولة و٣٠ دقيقة مراجعة بأجر ٣٠ دولارًا في الساعة و١٠ نتائج مقبولة. <a href="https://a-samadi.com/ar/tools/compare-ai-offers/">حساب التكلفة لكل نتيجة مقبولة</a></p></section>
+<section class="narrow" id="verified"><h2>كم حالة من أصل عشر حالات ناجحة يجب أن أراجع؟</h2>
+<p>في مثال أحمدرضا صمدي الافتراضي، يكفي تأكيد إصلاح ٣ مخططات لإثبات التوفير. أما تأكيد إصلاح ٨ صور فيثبت أن إعادة المحاولة أغلى. يشترط أن تكون الطلبات العشرة مختلفة وأن تبقى التكلفة الإجمالية لإعادة المحاولة ٧٥ دولارًا.</p>
+<p>افتح كل حالة لترى هل تغيّر مراجعة طلب آخر القرار.</p>
+<details><summary>تأكدت من إصلاح ثلاثة مخططات. ماذا لو كانت الحالات السبع الأخرى صورًا؟</summary>
+<p>تتجنب عملًا بشريًا قيمته ٧٦ دولارًا على الأقل. بعد دفع ٧٥ دولارًا، توفّر دولارًا واحدًا على الأقل.</p></details>
+<details><summary>تأكدت من إصلاح ثماني صور. ماذا لو كانت الحالتان المتبقيتان مخططين؟</summary>
+<p>تتجنب عملًا بشريًا لا تتجاوز قيمته ٦٤ دولارًا. تدفع مقابل إعادة المحاولة ١١ دولارًا إضافيًا على الأقل.</p></details>
+<details><summary>تأكدت من إصلاح مخططين وسبع صور. هل يمكنك الحسم؟</summary>
+<p>راجع الطلب الأخير. إن كان صورة تدفع ١١ دولارًا إضافيًا، وإن كان مخططًا توفّر دولارًا واحدًا. طابق المعرّف مع الطلب الأصلي قبل احتساب النجاح.</p></details>
+<p>تحدد المقارنة الخيار الأقل تكلفة فقط. طابق جميع الرسوم قبل الدفع. لا يشمل المثال تكلفة أي تدقيق إضافي.</p>
+<p><a href="https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Review-Limits-1.0.zip">جرّب أسعارك دون اتصال (ZIP + CSV)</a> · <a href="https://a-samadi.com/studies/ai-retry-cost/verified-retries.json">جميع التركيبات الممكنة وعددها ٦٦ (JSON)</a></p>
+<p>فكّ الضغط وافتح Retry.html. أدخل تكلفة كل نوع من العمل والتكلفة الكاملة لإعادة المحاولة بما فيها المحاولات الفاشلة ووقت المراجعة.</p>
+<h3 id="order">هل يمكن أن يصحّ المجموع وتُنسب المحاولة إلى الطلب الخطأ؟</h3>
+<p>في اختبار منفصل أجراه أحمدرضا صمدي على ملف إكسل افتراضي، نُقلت رسوم محاولة قيمتها ٦٫١٠ دولارات إلى طلب آخر. بقيت التكلفة الإجمالية للذكاء الاصطناعي ١٨٫٤٠ دولارًا وتكلفة كل نتيجة مقبولة ٩٫٢٠ دولارات. وارتفعت حصة الطلب المرفوض من ٢٫١٠ إلى ٨٫٢٠ دولارات.</p>
+<p>عند إعادة الحساب باستخدام Artifact Tool، كشف الملف الأصلي ١٢ تغييرًا من أصل ١٤. أظهرت المطابقة مع نسخة محفوظة من السجل الأصلي جميع الفروق وعددها ١٤. عند التطبيق الفعلي احصل على السجل من مصدر منفصل. لم نختبر النتيجة في إكسل أو جداول بيانات غوغل.</p>
+<p><a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-reconciliation-v1.0.0/examples/retry-reconciliation/README.ar.md">طابق معرّفات الطلبات</a> · <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/observations.csv">نتائج الاختبارات وعددها ١٤ (CSV)</a> · <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/Samadi-Retry-Reconciliation-1.0.zip">ملف إكسل وأداة بايثون (ZIP)</a></p>
+</section>
 <section class="narrow" id="next"><h2>كم يمكن أن يوفّر فريقك؟</h2>
 <p>أدخل عدد المهام التي أخفقت في كل فئة وسعر إنجاز الموظف وتكلفة كل محاولة ثانية وعدد النجاحات. اترك الحقل الأخير فارغًا لرؤية النطاق، أو أدخل عدد النجاحات في الفئة الأعلى تكلفة إذا عرفته.</p>
 <p>احسب فقط العمل الذي يمكن الاستغناء عنه بأمان. أدرج المراجعة الإلزامية في تكلفة الإعادة. إذا كانت أجور الفريق ثابتة، فقد تكسب وقتًا دون أن ينخفض المبلغ المدفوع.</p>
