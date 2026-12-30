@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/writing/property-data-enrichment.html"
 language: "en"
 title: "How does property data enrichment connect the right records?"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/writing/property-data-enrichment.html#article", "datePublished": "2026-10-10T20:30:06+03:30", "dateModified": "2026-12-30T03:08:00+03:30"}, {"entity": "https://a-samadi.com/writing/property-data-enrichment.html", "dateModified": "2026-12-30T03:08:00+03:30"}]
+dates: [{"entity": "https://a-samadi.com/writing/property-data-enrichment.html#article", "datePublished": "2026-10-10T20:30:06+03:30", "dateModified": "2026-12-30T04:43:55+03:30"}, {"entity": "https://a-samadi.com/writing/property-data-enrichment.html", "dateModified": "2026-12-30T04:43:55+03:30"}]
 ---
 
 Practical guide · Property data
@@ -121,6 +121,12 @@ Before scoring, match each reply to its question ID. In the same fictional examp
 Which photo did the listing show first? In a separate fictional delivery, both listings need the same lobby photo as their cover. Swap the kitchen and balcony and both covers still look right. [Check all 12 photo arrangements and test your own list](https://a-samadi.com/studies/ai-property-id-search/#covers).
 
 What happens before the photo reaches a reviewer? In my Arabic text test, the right listing fell from first to 762nd when I changed 357 to ٣٥٧. [Try the same number in three formats](https://a-samadi.com/studies/ai-property-id-search/)
+
+### Do matching coordinates mean the same sale?
+
+Two units can share a map pin. Before merging their records, compare the unit, transaction ID and date. Using [historical sales from Taiwan in the UCI archive](https://doi.org/10.24432/C5J30W), I took the median unit price of the five nearest sales from earlier periods. In 111 of 157 tests, at least two shared coordinates. In 26, all five did.
+
+Keeping the latest earlier sale at each of the five nearest locations reduced absolute error in 28 tests, increased it in 52 and left it unchanged in 77. You can [see which sales entered each estimate](https://github.com/ahmadreza-smdi/ai-decision-check/blob/comparable-sales-v1.0.0/property/comparables/README.md). This comparison uses distance alone. It cannot establish duplicate sales or estimate current prices.
 
 ### How can a false match survive a property data check?
 

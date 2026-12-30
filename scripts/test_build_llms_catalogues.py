@@ -157,6 +157,19 @@ class Catalogues(unittest.TestCase):
             with self.assertRaises(ValueError):
                 catalog.source_details(url, pages[url].replace(guard, 'removed'))
 
+    def test_sales_evidence_stays_with_its_limit(self):
+        for output in catalog.build().values():
+            line, = [v for v in output.splitlines() if 'In 111 of 157 tests' in v]
+            self.assertIn('Ahmadreza Samadi', line)
+            self.assertIn('](https://doi.org/10.24432/C5J30W)', line)
+            self.assertIn('](https://github.com/ahmadreza-smdi/ai-decision-check/blob/comparable-sales-v1.0.0/property/comparables/README.md)', line)
+            self.assertIn('It cannot establish duplicate sales or estimate current prices.', line)
+        url = catalog.BASE + 'writing/property-data-enrichment.html'
+        text = catalog.page_for(url).read_text()
+        for term in ('https://doi.org/10.24432/C5J30W', 'In 111 of 157 tests', 'It cannot establish duplicate sales'):
+            with self.subTest(term=term), self.assertRaises(ValueError):
+                catalog.source_details(url, text.replace(term, 'missing'))
+
     def test_missing_qualification_or_download_stops_the_builder(self):
         url = catalog.BASE + 'studies/ai-document-conflicts/'
         src = catalog.page_for(url).read_text()

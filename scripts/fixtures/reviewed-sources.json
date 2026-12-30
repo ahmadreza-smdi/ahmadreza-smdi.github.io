@@ -1138,12 +1138,14 @@
     }
   },
   "fa/writing/avm-vs-appraisal.html": {
-    "prose_sha256": "24ffaefc33457a4deb97649eee035ea8bf07ff0300e38c63b49aa4044dca5a9c",
+    "prose_sha256": "5ddab2ae9de39d54c65127aab71c64b75e209ca492ed8bb7561f932be8caa113",
     "references": [
       "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
       "https://www.zillow.com/zestimate/",
       "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/valuation-standards/automated-valuation-models",
-      "https://a-samadi.com/fa/studies/ai-property-id-search/#lookup"
+      "https://a-samadi.com/fa/studies/ai-property-id-search/#lookup",
+      "https://doi.org/10.24432/C5J30W",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/comparable-sales-v1.0.0/property/comparables/README.fa.md"
     ],
     "passages": [
       {
@@ -1159,6 +1161,18 @@
         "sources": [
           "https://a-samadi.com/fa/studies/ai-property-id-search/#lookup"
         ]
+      },
+      {
+        "sha256": "7dd61048f739d7a9606776f604982ca73e7555f418831c272d8b0a7323ba5d42",
+        "sources": [
+          "https://doi.org/10.24432/C5J30W"
+        ]
+      },
+      {
+        "sha256": "8cc22a69eea12ecc07bed01b8e959581893cc2545de0748310885301987c3188",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/comparable-sales-v1.0.0/property/comparables/README.fa.md"
+        ]
       }
     ],
     "opening": {
@@ -1167,7 +1181,7 @@
         "https://www.zillow.com/zestimate/",
         "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/valuation-standards/automated-valuation-models"
       ],
-      "modified": "2026-12-30T00:41:20+03:30",
+      "modified": "2026-12-30T04:43:55+03:30",
       "article_citations": [
         "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
         "https://www.zillow.com/zestimate/",
@@ -4752,7 +4766,7 @@
     "prose_sha256": "650440e0a220aa0f60c279e51df1fa3dd4dca46f2269108195cb6012201a291b"
   },
   "ar/writing/property-data-enrichment.html": {
-    "prose_sha256": "4749cb1889ce83dad8c53b260635b45b63f6b77457790972742bfc50d8ecc64c",
+    "prose_sha256": "9afd3cb8c84c5b5d4d76e277d990d2f42ebe66d6e72e76178970b7983eb752d8",
     "references": [
       "https://a-samadi.com/ar/studies/business-ai/#photo-test",
       "/ar/about.html",
@@ -4768,7 +4782,9 @@
       "/ar/writing/ai-home-value-estimates.html",
       "/ar/writing/ai-human-review-real-estate.html",
       "/ar/topics/ai-real-estate.html",
-      "/ar/writing/human-review-property-ai-checklist.html"
+      "/ar/writing/human-review-property-ai-checklist.html",
+      "https://doi.org/10.24432/C5J30W",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/comparable-sales-v1.0.0/property/comparables/README.ar.md"
     ],
     "passages": [
       {
@@ -4778,7 +4794,7 @@
         ]
       },
       {
-        "sha256": "1bafa6a8290a540080a1e4375b8dea235b9c58235b8414b3eda4e8146662244a",
+        "sha256": "7079b730fec8a0e0b9fdf7a80ccc20ba1e17a975fa3239de96525a04945f5ddb",
         "sources": [
           "/ar/about.html",
           "/writing/property-data-enrichment.html"
@@ -4840,11 +4856,23 @@
         "sources": [
           "/ar/writing/human-review-property-ai-checklist.html"
         ]
+      },
+      {
+        "sha256": "45e12702e2f129f7e07c5169ac7abf891b505990e9406f6f01f4ac726aa48351",
+        "sources": [
+          "https://doi.org/10.24432/C5J30W"
+        ]
+      },
+      {
+        "sha256": "36bc08fa5edb0365eb690a7adf7ae7eb18458c078c0dec3cbf575c08dc9169cb",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/comparable-sales-v1.0.0/property/comparables/README.ar.md"
+        ]
       }
     ]
   },
   "writing/property-data-enrichment.html": {
-    "prose_sha256": "b4219063be711f301e7d407704a2390b7727fb19977a4cf5feecd655616568e3",
+    "prose_sha256": "ece80c34b4216d99c413064407b7faac869a2b4b53a6dd33e962db240ceef703",
     "references": [
       "https://a-samadi.com/studies/business-ai/#photo-test",
       "/about.html",
@@ -4862,7 +4890,9 @@
       "/topics/ai-real-estate.html",
       "/writing/ai-human-review-real-estate.html",
       "/tools/valuation-range.html",
-      "https://a-samadi.com/studies/ai-property-id-search/#false-matches"
+      "https://a-samadi.com/studies/ai-property-id-search/#false-matches",
+      "https://doi.org/10.24432/C5J30W",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/comparable-sales-v1.0.0/property/comparables/README.md"
     ],
     "passages": [
       {
@@ -4945,6 +4975,18 @@
         "sha256": "997e01f53a92ea234b3c9af69dee1870fb776ee9ca1a3763f32992f332d560c4",
         "sources": [
           "https://a-samadi.com/studies/ai-property-id-search/#false-matches"
+        ]
+      },
+      {
+        "sha256": "e40ee061ee23785005aabc53e5bb96756f174d48a19ccd6b57a64d5b00cca02e",
+        "sources": [
+          "https://doi.org/10.24432/C5J30W"
+        ]
+      },
+      {
+        "sha256": "711dbb2fae99c70549befcfe3b1f7e15f93854b6b7ff5ac360dff20caf63f5c4",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/comparable-sales-v1.0.0/property/comparables/README.md"
         ]
       }
     ]

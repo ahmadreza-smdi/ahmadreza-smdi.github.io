@@ -631,6 +631,26 @@ def source_details(url, text, *, full=False):
             lines.append(f'{notes[0]} · {notes[1]}. ' + ' '.join(notes[2:]))
         else:
             lines.append(' '.join(notes))
+    if path == 'writing/property-data-enrichment.html':
+        # The location comparison uses historical sales. Keep it separate from
+        # the fictional photo assignment exercise on the same page.
+        byline, = [p for p in doc.tags('p') if p.get('class') == 'byline' and eligible(p)]
+        if 'By Ahmadreza Samadi' not in byline.text():
+            raise ValueError('Check the author of the comparable sales analysis')
+        sources = (
+            ('https://doi.org/10.24432/C5J30W', 'In 111 of 157 tests, at least two shared coordinates. In 26, all five did.'),
+            ('https://github.com/ahmadreza-smdi/ai-decision-check/blob/comparable-sales-v1.0.0/property/comparables/README.md',
+             'This comparison uses distance alone. It cannot establish duplicate sales or estimate current prices.'),
+        )
+        parts = []
+        for url0, required in sources:
+            ref, = [a for a in doc.tags('a') if eligible(a) and a.get('href') == url0 and a.text()]
+            para, = [p for p in doc.tags('p') if ref.within(lambda parent: parent is p)]
+            if required not in para.text() or para.text().count(ref.text()) != 1:
+                raise ValueError('Check comparable sales results and limitations')
+            link = f'[{ref.text()}]({url0})'
+            parts.append(para.text().replace(ref.text(), link))
+        lines.append('Ahmadreza Samadi · Historical sales. ' + ' '.join(parts))
     if files:
         links = []
         for name in files:
