@@ -1,0 +1,433 @@
+edit,qid,language,query,target,title,before,after,visibility
+2442,q001,ar,كيف أُخفي الترجمة النصية؟,8B,إيقاف الترجمة النصية أثناء العرض,1,1,kept
+2442,q002,fa,نقطهٔ پایان سفرم روی نقشه اشتباهه,5B,تغییر مقصد سفر,1,1,kept
+2442,q003,en,The ATM took the bills back in,1B,Cash retained by an ATM,1,1,kept
+2442,q004,fa,توی آگهی هنوز آشپزخونه‌ای رو می‌بینم که تابستون قبلی عوض کردیم,2B,عکس‌های آگهی قدیمی است,1,1,kept
+2442,q005,en,The parcel has the lamp but the shade is torn,6B,Order arrived with a damaged item,1,1,kept
+2442,q006,ar,سحب الجهاز نقودي ولم يعدها,1B,احتجاز النقود في الصراف الآلي,7,1,gained
+2442,q007,en,I want to cancel the apartment visit,4A,Cancel a property viewing,1,1,kept
+2442,q008,fa,توی تماس تصویری صدای من به بقیه نمی‌رسه,7A,اشکال میکروفون در جلسه,11,11,outside
+2442,q009,fa,می‌خوام حرف‌ها رو پایین ویدیو به شکل نوشته ببینم,8A,فعال کردن زیرنویس هنگام پخش,1,1,kept
+2442,q010,en,I can hear everyone but they can't hear me,7A,Microphone problems during a meeting,1,1,kept
+2442,q011,ar,هل أقدر أغيّر المكان اللي توديني له سيارة الأجرة؟,5B,تغيير وجهة الرحلة,1,1,kept
+2442,q012,en,I left the cashpoint without my bank card because it wouldn't come out,1A,Card retained by an ATM,1,1,kept
+2442,q013,fa,لطفاً برای بازدید ویلا یه وقت دیرتر بدین,4B,تغییر زمان بازدید از ملک,2,2,kept
+2442,q014,fa,این سوئیت ۴۰ متره ولی توی صفحه نوشته ۶۰ متر,3A,اصلاح متراژ ملک در آگهی,2,2,kept
+2442,q015,ar,الجميع يسمعونني لكنني لا أسمعهم,7B,مشكلة في مكبر الصوت أثناء الاجتماع,1,1,kept
+2442,q016,en,Where do I update which floor my apartment is on?,3B,Correcting the floor number in a property listing,2,2,kept
+2442,q017,en,The parcel has the lamp but no shade,6A,Order arrived with a missing item,1,1,kept
+2442,q018,fa,عکس‌ها یه آپارتمان دیگه رو نشون می‌دن,2A,عکس‌های آگهی مربوط به ملک دیگری است,1,1,kept
+2442,q019,en,Please fix the storey in my ad,3B,Correcting the floor number in a property listing,2,2,kept
+2442,q020,en,Can we see that house on Saturday instead of Sunday?,4B,Reschedule a property viewing,1,1,kept
+2442,q021,ar,أبيع الوحدة ٧ لكنكم عرضتم صور الوحدة ٩,2A,صور الإعلان تخص عقارًا آخر,1,1,kept
+2442,q022,ar,الصراف ما رجّع لي بطاقة البنك,1A,احتجاز البطاقة في الصراف الآلي,1,1,kept
+2442,q023,fa,از کجا متن پایین فیلم رو فعال کنم؟,8A,فعال کردن زیرنویس هنگام پخش,1,1,kept
+2442,q024,ar,الصور تعرض شقة مختلفة,2A,صور الإعلان تخص عقارًا آخر,1,1,kept
+2442,q025,fa,توی جلسه حرف می‌زنم ولی نشانگر صدای ورودی تکون نمی‌خوره,7A,اشکال میکروفون در جلسه,2,2,kept
+2442,q026,ar,أريد تأجيل زيارة الشقة,4B,تغيير موعد معاينة العقار,2,2,kept
+2442,q027,ar,ما زال الإعلان يُظهر المطبخ القديم الذي استبدلناه الصيف الماضي,2B,صور الإعلان قديمة,1,1,kept
+2442,q028,fa,از کجا متن پایین فیلم رو غیرفعال کنم؟,8B,غیرفعال کردن زیرنویس هنگام پخش,1,1,kept
+2442,q029,ar,صححوا الطابق في إعلاني لو سمحتم,3B,تصحيح رقم الطابق في إعلان العقار,1,1,kept
+2442,q030,en,I ordered two plates and only one was delivered,6A,Order arrived with a missing item,1,1,kept
+2442,q031,en,Please fix the square footage in my ad,3A,Correcting the floor area in a property listing,2,2,kept
+2442,q032,en,I'll be waiting at the west gate instead of the east one for my ride,5A,Change the pickup location for a ride,2,2,kept
+2442,q033,fa,نقطهٔ شروع سفرم روی نقشه اشتباهه,5A,تغییر مبدأ سفر,2,2,kept
+2442,q034,fa,بسته رسید، پایهٔ آباژور هست ولی کلاهکش نیست,6A,کسری کالا در سفارش تحویل‌شده,1,1,kept
+2442,q035,fa,می‌خوام بازدید آپارتمان رو عقب بندازم,4B,تغییر زمان بازدید از ملک,1,1,kept
+2442,q036,fa,می‌تونم جایی رو که تاکسی دنبالم میاد عوض کنم؟,5A,تغییر مبدأ سفر,2,2,kept
+2442,q037,ar,أتكلم في الاجتماع لكن مؤشر الصوت الوارد من الميكروفون لا يتحرك,7A,مشكلة في الميكروفون أثناء الاجتماع,1,1,kept
+2442,q038,fa,خودپرداز کارت بانکیمو پس نداد,1A,ضبط کارت در خودپرداز,2,2,kept
+2442,q039,fa,می‌خوام بازدید آپارتمان رو لغو کنم,4A,لغو بازدید از ملک,3,3,kept
+2442,q040,en,Everyone can hear me but I can't hear them,7B,Speaker problems during a meeting,2,2,kept
+2442,q041,ar,أين أعدّل رقم الطابق الذي تقع فيه شقتي؟,3B,تصحيح رقم الطابق في إعلان العقار,1,1,kept
+2442,q042,fa,خودپرداز اسکناس‌ها رو کشید داخل,1B,ضبط وجه نقد در خودپرداز,1,1,kept
+2442,q043,ar,طلبت صحنين ووصل أحدهما قطعًا,6B,منتج تالف في الطلب المستلم,3,4,lost
+2442,q044,ar,أعطوني موعدًا متأخرًا لمعاينة الفيلا من فضلكم,4B,تغيير موعد معاينة العقار,2,2,kept
+2442,q045,en,I want to postpone the apartment visit,4B,Reschedule a property viewing,1,1,kept
+2442,q046,en,The ATM never gave my debit card back,1A,Card retained by an ATM,1,1,kept
+2442,q047,fa,بسته رسید، پایهٔ آباژور هست ولی کلاهکش پاره شده,6B,آسیب‌دیدگی کالا در سفارش تحویل‌شده,1,1,kept
+2442,q048,ar,المبنى الظاهر في صور إعلاني يخص الجيران,2A,صور الإعلان تخص عقارًا آخر,1,1,kept
+2442,q049,fa,دو تا بشقاب سفارش دادم یکی تیکه‌تیکه رسید,6B,آسیب‌دیدگی کالا در سفارش تحویل‌شده,2,3,kept
+2442,q050,ar,علامة بداية الرحلة على الخريطة في المكان الخطأ,5A,تغيير نقطة انطلاق الرحلة,1,1,kept
+2442,q051,en,I'd like to get rid of the dialogue written under the video,8B,Disable subtitles during playback,1,1,kept
+2442,q052,en,Where do I update how big my apartment is on the site?,3A,Correcting the floor area in a property listing,2,2,kept
+2442,q053,ar,الصور تعرض الشقة قبل التجديد,2B,صور الإعلان قديمة,1,1,kept
+2442,q054,ar,مساحة الاستوديو ٤٠ مترًا مربعًا والموقع يقول ٦٠,3A,تصحيح مساحة العقار في الإعلان,4,4,outside
+2442,q055,fa,دو تا بشقاب سفارش دادم فقط یکی رسید,6A,کسری کالا در سفارش تحویل‌شده,1,1,kept
+2442,q056,ar,أين أعدّل مساحة شقتي على الموقع؟,3A,تصحيح مساحة العقار في الإعلان,7,7,outside
+2442,q057,en,The machine swallowed my card,1A,Card retained by an ATM,1,2,kept
+2442,q058,ar,هذا بيتنا فعلًا لكن الصور عمرها عشر سنوات,2B,صور الإعلان قديمة,1,1,kept
+2442,q059,en,The machine swallowed my money,1B,Cash retained by an ATM,2,1,kept
+2442,q060,fa,توی تماس تصویری صدای بقیه به من نمی‌رسه,7B,اشکال بلندگو در جلسه,2,3,kept
+2442,q061,en,My voice doesn't reach the other people in the video chat,7A,Microphone problems during a meeting,1,1,kept
+2442,q062,ar,يتحدث الآخرون في الاجتماع لكن لا يخرج صوت من السماعات عندي,7B,مشكلة في مكبر الصوت أثناء الاجتماع,1,1,kept
+2442,q063,en,This studio is 40 square metres and the page says 60,3A,Correcting the floor area in a property listing,2,2,kept
+2442,q064,ar,وصل طلبي لكن الفنجان ما كان فيه,6A,منتج ناقص في الطلب المستلم,3,3,kept
+2442,q065,ar,أعاد الصراف سحب الأوراق النقدية قبل أن آخذها,1B,احتجاز النقود في الصراف الآلي,1,1,kept
+2442,q066,ar,من أين أفعّل النص أسفل الفيلم؟,8A,تشغيل الترجمة النصية أثناء العرض,1,1,kept
+2442,q067,ar,احذفوا حجز معاينة الفيلا من فضلكم,4A,إلغاء موعد معاينة العقار,1,1,kept
+2442,q068,fa,سفارشم اومد ولی فنجون توش نبود,6A,کسری کالا در سفارش تحویل‌شده,1,1,kept
+2442,q069,fa,کجای سایت می‌تونم شماره طبقهٔ آپارتمانمو تغییر بدم؟,3B,اصلاح شمارهٔ طبقه در آگهی ملک,4,4,outside
+2442,q070,fa,می‌تونم جایی رو که تاکسی منو می‌بره عوض کنم؟,5B,تغییر مقصد سفر,1,1,kept
+2442,q071,en,Can I change where my taxi takes me?,5B,Change the drop-off location for a ride,2,2,kept
+2442,q072,ar,صححوا عدد الأمتار المربعة في إعلاني لو سمحتم,3A,تصحيح مساحة العقار في الإعلان,3,3,kept
+2442,q073,fa,دیگه نمی‌خوام اون خونه رو ببینم، اسممو از فهرست بازدید بردارید,4A,لغو بازدید از ملک,3,3,kept
+2442,q074,fa,می‌خوام آخر سفر به جای در شرقی دم در غربی پیاده شم,5B,تغییر مقصد سفر,1,1,kept
+2442,q075,en,I'm no longer interested in seeing that house so take me off the list,4A,Cancel a property viewing,1,1,kept
+2442,q076,ar,أريد إزالة الحوار المكتوب أسفل الفيديو,8B,إيقاف الترجمة النصية أثناء العرض,1,1,kept
+2442,q077,ar,طلبت صحنين لكن وصلني واحد فقط,6A,منتج ناقص في الطلب المستلم,5,6,outside
+2442,q078,en,This studio is on level four and the page says six,3B,Correcting the floor number in a property listing,1,1,kept
+2442,q079,fa,برای سوار شدن به ماشین به جای در شرقی دم در غربی منتظرم,5A,تغییر مبدأ سفر,5,5,outside
+2442,q080,fa,کجای سایت می‌تونم مساحت آپارتمانمو تغییر بدم؟,3A,اصلاح متراژ ملک در آگهی,6,6,outside
+2442,q081,en,The notes went back inside before I could take them,1B,Cash retained by an ATM,4,1,gained
+2442,q082,en,How do I show subtitles?,8A,Enable subtitles during playback,1,1,kept
+2442,q083,en,The pictures show a different apartment,2A,Listing photos show the wrong property,1,1,kept
+2442,q084,en,How do I hide subtitles?,8B,Disable subtitles during playback,1,1,kept
+2442,q085,fa,اونجا خونهٔ ماست ولی عکس‌ها مال ده سال پیشه,2B,عکس‌های آگهی قدیمی است,1,1,kept
+2442,q086,fa,تا خواستم اسکناس‌ها رو بردارم دوباره رفتن توی عابربانک,1B,ضبط وجه نقد در خودپرداز,11,2,gained
+2442,q087,fa,می‌شه اون خونه رو به جای یکشنبه شنبه ببینیم؟,4B,تغییر زمان بازدید از ملک,1,1,kept
+2442,q088,en,When others talk in a meeting nothing comes out of my speakers,7B,Speaker problems during a meeting,1,1,kept
+2442,q089,en,The building in my ad belongs to the neighbours,2A,Listing photos show the wrong property,3,3,kept
+2442,q090,en,Please remove my booking to view the villa,4A,Cancel a property viewing,2,2,kept
+2442,q091,ar,من أين أعطّل النص أسفل الفيلم؟,8B,إيقاف الترجمة النصية أثناء العرض,5,5,outside
+2442,q092,fa,لطفاً طبقهٔ آگهی منو درست کنید,3B,اصلاح شمارهٔ طبقه در آگهی ملک,1,1,kept
+2442,q093,ar,أصوات الآخرين لا تصلني في مكالمة الفيديو,7B,مشكلة في مكبر الصوت أثناء الاجتماع,1,1,kept
+2442,q094,en,The end pin on my trip is wrong,5B,Change the drop-off location for a ride,4,4,outside
+2442,q095,fa,سفارشم اومد ولی فنجون ترک خورده بود,6B,آسیب‌دیدگی کالا در سفارش تحویل‌شده,2,2,kept
+2442,q096,fa,دستگاه پولم رو قورت داد,1B,ضبط وجه نقد در خودپرداز,6,1,gained
+2442,q097,en,Other people's voices don't reach me in the video chat,7B,Speaker problems during a meeting,2,2,kept
+2442,q098,en,Our listing still shows the old kitchen we replaced last summer,2B,Listing photos are out of date,1,1,kept
+2442,q099,en,When I talk in a meeting my input meter stays flat,7A,Microphone problems during a meeting,2,2,kept
+2442,q100,ar,سحب الجهاز بطاقتي ولم يعدها,1A,احتجاز البطاقة في الصراف الآلي,1,1,kept
+2442,q101,fa,چطوری زیرنویس رو مخفی کنم؟,8B,غیرفعال کردن زیرنویس هنگام پخش,1,1,kept
+2442,q102,ar,علامة نهاية الرحلة على الخريطة في المكان الخطأ,5B,تغيير وجهة الرحلة,2,2,kept
+2442,q103,ar,هل أقدر أغيّر المكان اللي تاخذني منه سيارة الأجرة؟,5A,تغيير نقطة انطلاق الرحلة,3,3,kept
+2442,q104,fa,می‌خوام نوشته‌های دیالوگ پایین ویدیو رو بردارم,8B,غیرفعال کردن زیرنویس هنگام پخش,2,2,kept
+2442,q105,en,Please give me a later slot to view the villa,4B,Reschedule a property viewing,2,2,kept
+2442,q106,ar,وصل طلبي لكن الفنجان فيه شرخ,6B,منتج تالف في الطلب المستلم,4,5,outside
+2442,q107,en,My order came but the cup was cracked,6B,Order arrived with a damaged item,1,1,kept
+2442,q108,fa,کارتم توی عابربانک موند و بیرون نیومد,1A,ضبط کارت در خودپرداز,3,4,lost
+2442,q109,fa,من صدای همه رو دارم ولی اونا صدای منو ندارن,7A,اشکال میکروفون در جلسه,2,2,kept
+2442,q110,en,The start pin on my trip is wrong,5A,Change the pickup location for a ride,6,6,outside
+2442,q111,ar,أسمع الجميع لكنهم لا يسمعونني,7A,مشكلة في الميكروفون أثناء الاجتماع,2,2,kept
+2442,q112,fa,ساختمونی که تو عکس آگهی منه مال همسایه‌هاست,2A,عکس‌های آگهی مربوط به ملک دیگری است,2,2,kept
+2442,q113,ar,غادرت الصراف وبطاقتي ما زالت عالقة فيه,1A,احتجاز البطاقة في الصراف الآلي,1,1,kept
+2442,q114,ar,لم أعد أرغب في رؤية المنزل فاحذفوا اسمي من قائمة الزيارات,4A,إلغاء موعد معاينة العقار,1,1,kept
+2442,q115,ar,كيف أُظهر الترجمة النصية؟,8A,تشغيل الترجمة النصية أثناء العرض,1,1,kept
+2442,q116,ar,وصلت قاعدة المصباح في الطرد من دون الغطاء,6A,منتج ناقص في الطلب المستلم,1,1,kept
+2442,q117,ar,سأنتظر السيارة عند البوابة الغربية بدل الشرقية,5A,تغيير نقطة انطلاق الرحلة,2,2,kept
+2442,q118,en,The pictures show the apartment before the renovation,2B,Listing photos are out of date,2,2,kept
+2442,q119,ar,صوتي لا يصل للآخرين في مكالمة الفيديو,7A,مشكلة في الميكروفون أثناء الاجتماع,2,2,kept
+2442,q120,en,I ordered two plates and one arrived in pieces,6B,Order arrived with a damaged item,2,2,kept
+2442,q121,en,Where do I switch off the text at the bottom of a film?,8B,Disable subtitles during playback,1,1,kept
+2442,q122,ar,هل نقدر نشوف البيت يوم السبت بدل الأحد؟,4B,تغيير موعد معاينة العقار,1,1,kept
+2442,q123,ar,أريد أن تنتهي الرحلة عند البوابة الغربية بدل الشرقية,5B,تغيير وجهة الرحلة,2,2,kept
+2442,q124,en,I'd like to see the dialogue written under the video,8A,Enable subtitles during playback,1,1,kept
+2442,q125,ar,الصراف رجع وسحب الفلوس لجوا,1B,احتجاز النقود في الصراف الآلي,12,1,gained
+2442,q126,en,Where do I switch on the text at the bottom of a film?,8A,Enable subtitles during playback,1,1,kept
+2442,q127,ar,أريد إلغاء زيارة الشقة,4A,إلغاء موعد معاينة العقار,1,1,kept
+2442,q128,fa,همه صدای منو دارن ولی من صدای اونا رو ندارم,7B,اشکال بلندگو در جلسه,2,2,kept
+2442,q129,en,I need the ride to end at the west gate instead of the east one,5B,Change the drop-off location for a ride,1,1,kept
+2442,q130,fa,این سوئیت طبقهٔ چهارمه ولی توی صفحه نوشته ششم,3B,اصلاح شمارهٔ طبقه در آگهی ملک,5,5,outside
+2442,q131,fa,من واحد ۷ رو برای فروش گذاشتم ولی عکس واحد ۹ رو زدید,2A,عکس‌های آگهی مربوط به ملک دیگری است,7,8,outside
+2442,q132,fa,عکس‌ها آپارتمان رو قبل از بازسازی نشون می‌دن,2B,عکس‌های آگهی قدیمی است,2,2,kept
+2442,q133,en,That's our place but the photos are ten years old,2B,Listing photos are out of date,1,1,kept
+2442,q134,fa,لطفاً وقت بازدید ویلا رو حذف کنید,4A,لغو بازدید از ملک,1,1,kept
+2442,q135,fa,دستگاه کارتم رو قورت داد,1A,ضبط کارت در خودپرداز,1,2,kept
+2442,q136,ar,الاستوديو في الطابق الرابع والموقع يقول السادس,3B,تصحيح رقم الطابق في إعلان العقار,1,1,kept
+2442,q137,en,I'm selling unit 7 but you've put up images of unit 9,2A,Listing photos show the wrong property,1,1,kept
+2442,q138,fa,چطوری زیرنویس رو نشون بدم؟,8A,فعال کردن زیرنویس هنگام پخش,1,1,kept
+2442,q139,en,Can I change where my taxi collects me?,5A,Change the pickup location for a ride,1,1,kept
+2442,q140,ar,أريد أن يظهر الحوار مكتوبًا أسفل الفيديو,8A,تشغيل الترجمة النصية أثناء العرض,2,2,kept
+2442,q141,fa,لطفاً متراژ آگهی منو درست کنید,3A,اصلاح متراژ ملک در آگهی,2,2,kept
+2442,q142,en,My order came but the cup wasn't there,6A,Order arrived with a missing item,1,1,kept
+2442,q143,ar,وصلت قاعدة المصباح في الطرد لكن الغطاء ممزق,6B,منتج تالف في الطلب المستلم,1,1,kept
+2442,q144,fa,توی جلسه بقیه حرف می‌زنن ولی از بلندگوهای من صدایی درنمیاد,7B,اشکال بلندگو در جلسه,1,1,kept
+65,q001,ar,كيف أُخفي الترجمة النصية؟,8B,إيقاف الترجمة النصية أثناء العرض,1,1,kept
+65,q002,fa,نقطهٔ پایان سفرم روی نقشه اشتباهه,5B,تغییر مقصد سفر,1,1,kept
+65,q003,en,The ATM took the bills back in,1B,Cash retained by an ATM,1,1,kept
+65,q004,fa,توی آگهی هنوز آشپزخونه‌ای رو می‌بینم که تابستون قبلی عوض کردیم,2B,عکس‌های آگهی قدیمی است,1,1,kept
+65,q005,en,The parcel has the lamp but the shade is torn,6B,Order arrived with a damaged item,1,1,kept
+65,q006,ar,سحب الجهاز نقودي ولم يعدها,1B,احتجاز النقود في الصراف الآلي,1,1,kept
+65,q007,en,I want to cancel the apartment visit,4A,Cancel a property viewing,1,1,kept
+65,q008,fa,توی تماس تصویری صدای من به بقیه نمی‌رسه,7A,اشکال میکروفون در جلسه,9,10,outside
+65,q009,fa,می‌خوام حرف‌ها رو پایین ویدیو به شکل نوشته ببینم,8A,فعال کردن زیرنویس هنگام پخش,1,1,kept
+65,q010,en,I can hear everyone but they can't hear me,7A,Microphone problems during a meeting,1,1,kept
+65,q011,ar,هل أقدر أغيّر المكان اللي توديني له سيارة الأجرة؟,5B,تغيير وجهة الرحلة,1,1,kept
+65,q012,en,I left the cashpoint without my bank card because it wouldn't come out,1A,Card retained by an ATM,1,1,kept
+65,q013,fa,لطفاً برای بازدید ویلا یه وقت دیرتر بدین,4B,تغییر زمان بازدید از ملک,2,2,kept
+65,q014,fa,این سوئیت ۴۰ متره ولی توی صفحه نوشته ۶۰ متر,3A,اصلاح متراژ ملک در آگهی,2,2,kept
+65,q015,ar,الجميع يسمعونني لكنني لا أسمعهم,7B,مشكلة في مكبر الصوت أثناء الاجتماع,1,1,kept
+65,q016,en,Where do I update which floor my apartment is on?,3B,Correcting the floor number in a property listing,2,2,kept
+65,q017,en,The parcel has the lamp but no shade,6A,Order arrived with a missing item,1,1,kept
+65,q018,fa,عکس‌ها یه آپارتمان دیگه رو نشون می‌دن,2A,عکس‌های آگهی مربوط به ملک دیگری است,1,1,kept
+65,q019,en,Please fix the storey in my ad,3B,Correcting the floor number in a property listing,2,2,kept
+65,q020,en,Can we see that house on Saturday instead of Sunday?,4B,Reschedule a property viewing,1,1,kept
+65,q021,ar,أبيع الوحدة ٧ لكنكم عرضتم صور الوحدة ٩,2A,صور الإعلان تخص عقارًا آخر,1,1,kept
+65,q022,ar,الصراف ما رجّع لي بطاقة البنك,1A,احتجاز البطاقة في الصراف الآلي,1,1,kept
+65,q023,fa,از کجا متن پایین فیلم رو فعال کنم؟,8A,فعال کردن زیرنویس هنگام پخش,1,1,kept
+65,q024,ar,الصور تعرض شقة مختلفة,2A,صور الإعلان تخص عقارًا آخر,1,1,kept
+65,q025,fa,توی جلسه حرف می‌زنم ولی نشانگر صدای ورودی تکون نمی‌خوره,7A,اشکال میکروفون در جلسه,2,2,kept
+65,q026,ar,أريد تأجيل زيارة الشقة,4B,تغيير موعد معاينة العقار,2,2,kept
+65,q027,ar,ما زال الإعلان يُظهر المطبخ القديم الذي استبدلناه الصيف الماضي,2B,صور الإعلان قديمة,1,1,kept
+65,q028,fa,از کجا متن پایین فیلم رو غیرفعال کنم؟,8B,غیرفعال کردن زیرنویس هنگام پخش,1,1,kept
+65,q029,ar,صححوا الطابق في إعلاني لو سمحتم,3B,تصحيح رقم الطابق في إعلان العقار,1,1,kept
+65,q030,en,I ordered two plates and only one was delivered,6A,Order arrived with a missing item,1,1,kept
+65,q031,en,Please fix the square footage in my ad,3A,Correcting the floor area in a property listing,2,2,kept
+65,q032,en,I'll be waiting at the west gate instead of the east one for my ride,5A,Change the pickup location for a ride,2,2,kept
+65,q033,fa,نقطهٔ شروع سفرم روی نقشه اشتباهه,5A,تغییر مبدأ سفر,2,2,kept
+65,q034,fa,بسته رسید، پایهٔ آباژور هست ولی کلاهکش نیست,6A,کسری کالا در سفارش تحویل‌شده,7,8,outside
+65,q035,fa,می‌خوام بازدید آپارتمان رو عقب بندازم,4B,تغییر زمان بازدید از ملک,1,1,kept
+65,q036,fa,می‌تونم جایی رو که تاکسی دنبالم میاد عوض کنم؟,5A,تغییر مبدأ سفر,2,2,kept
+65,q037,ar,أتكلم في الاجتماع لكن مؤشر الصوت الوارد من الميكروفون لا يتحرك,7A,مشكلة في الميكروفون أثناء الاجتماع,1,1,kept
+65,q038,fa,خودپرداز کارت بانکیمو پس نداد,1A,ضبط کارت در خودپرداز,1,1,kept
+65,q039,fa,می‌خوام بازدید آپارتمان رو لغو کنم,4A,لغو بازدید از ملک,3,3,kept
+65,q040,en,Everyone can hear me but I can't hear them,7B,Speaker problems during a meeting,2,2,kept
+65,q041,ar,أين أعدّل رقم الطابق الذي تقع فيه شقتي؟,3B,تصحيح رقم الطابق في إعلان العقار,1,1,kept
+65,q042,fa,خودپرداز اسکناس‌ها رو کشید داخل,1B,ضبط وجه نقد در خودپرداز,1,1,kept
+65,q043,ar,طلبت صحنين ووصل أحدهما قطعًا,6B,منتج تالف في الطلب المستلم,10,11,outside
+65,q044,ar,أعطوني موعدًا متأخرًا لمعاينة الفيلا من فضلكم,4B,تغيير موعد معاينة العقار,2,2,kept
+65,q045,en,I want to postpone the apartment visit,4B,Reschedule a property viewing,1,1,kept
+65,q046,en,The ATM never gave my debit card back,1A,Card retained by an ATM,1,1,kept
+65,q047,fa,بسته رسید، پایهٔ آباژور هست ولی کلاهکش پاره شده,6B,آسیب‌دیدگی کالا در سفارش تحویل‌شده,2,3,kept
+65,q048,ar,المبنى الظاهر في صور إعلاني يخص الجيران,2A,صور الإعلان تخص عقارًا آخر,1,1,kept
+65,q049,fa,دو تا بشقاب سفارش دادم یکی تیکه‌تیکه رسید,6B,آسیب‌دیدگی کالا در سفارش تحویل‌شده,3,3,kept
+65,q050,ar,علامة بداية الرحلة على الخريطة في المكان الخطأ,5A,تغيير نقطة انطلاق الرحلة,1,1,kept
+65,q051,en,I'd like to get rid of the dialogue written under the video,8B,Disable subtitles during playback,1,1,kept
+65,q052,en,Where do I update how big my apartment is on the site?,3A,Correcting the floor area in a property listing,2,2,kept
+65,q053,ar,الصور تعرض الشقة قبل التجديد,2B,صور الإعلان قديمة,1,1,kept
+65,q054,ar,مساحة الاستوديو ٤٠ مترًا مربعًا والموقع يقول ٦٠,3A,تصحيح مساحة العقار في الإعلان,4,2,gained
+65,q055,fa,دو تا بشقاب سفارش دادم فقط یکی رسید,6A,کسری کالا در سفارش تحویل‌شده,1,1,kept
+65,q056,ar,أين أعدّل مساحة شقتي على الموقع؟,3A,تصحيح مساحة العقار في الإعلان,6,1,gained
+65,q057,en,The machine swallowed my card,1A,Card retained by an ATM,1,1,kept
+65,q058,ar,هذا بيتنا فعلًا لكن الصور عمرها عشر سنوات,2B,صور الإعلان قديمة,1,1,kept
+65,q059,en,The machine swallowed my money,1B,Cash retained by an ATM,1,1,kept
+65,q060,fa,توی تماس تصویری صدای بقیه به من نمی‌رسه,7B,اشکال بلندگو در جلسه,2,2,kept
+65,q061,en,My voice doesn't reach the other people in the video chat,7A,Microphone problems during a meeting,1,1,kept
+65,q062,ar,يتحدث الآخرون في الاجتماع لكن لا يخرج صوت من السماعات عندي,7B,مشكلة في مكبر الصوت أثناء الاجتماع,1,1,kept
+65,q063,en,This studio is 40 square metres and the page says 60,3A,Correcting the floor area in a property listing,2,2,kept
+65,q064,ar,وصل طلبي لكن الفنجان ما كان فيه,6A,منتج ناقص في الطلب المستلم,9,10,outside
+65,q065,ar,أعاد الصراف سحب الأوراق النقدية قبل أن آخذها,1B,احتجاز النقود في الصراف الآلي,1,1,kept
+65,q066,ar,من أين أفعّل النص أسفل الفيلم؟,8A,تشغيل الترجمة النصية أثناء العرض,1,1,kept
+65,q067,ar,احذفوا حجز معاينة الفيلا من فضلكم,4A,إلغاء موعد معاينة العقار,1,1,kept
+65,q068,fa,سفارشم اومد ولی فنجون توش نبود,6A,کسری کالا در سفارش تحویل‌شده,1,1,kept
+65,q069,fa,کجای سایت می‌تونم شماره طبقهٔ آپارتمانمو تغییر بدم؟,3B,اصلاح شمارهٔ طبقه در آگهی ملک,4,5,outside
+65,q070,fa,می‌تونم جایی رو که تاکسی منو می‌بره عوض کنم؟,5B,تغییر مقصد سفر,1,1,kept
+65,q071,en,Can I change where my taxi takes me?,5B,Change the drop-off location for a ride,2,2,kept
+65,q072,ar,صححوا عدد الأمتار المربعة في إعلاني لو سمحتم,3A,تصحيح مساحة العقار في الإعلان,3,3,kept
+65,q073,fa,دیگه نمی‌خوام اون خونه رو ببینم، اسممو از فهرست بازدید بردارید,4A,لغو بازدید از ملک,3,4,lost
+65,q074,fa,می‌خوام آخر سفر به جای در شرقی دم در غربی پیاده شم,5B,تغییر مقصد سفر,1,1,kept
+65,q075,en,I'm no longer interested in seeing that house so take me off the list,4A,Cancel a property viewing,1,1,kept
+65,q076,ar,أريد إزالة الحوار المكتوب أسفل الفيديو,8B,إيقاف الترجمة النصية أثناء العرض,1,1,kept
+65,q077,ar,طلبت صحنين لكن وصلني واحد فقط,6A,منتج ناقص في الطلب المستلم,10,11,outside
+65,q078,en,This studio is on level four and the page says six,3B,Correcting the floor number in a property listing,1,1,kept
+65,q079,fa,برای سوار شدن به ماشین به جای در شرقی دم در غربی منتظرم,5A,تغییر مبدأ سفر,5,5,outside
+65,q080,fa,کجای سایت می‌تونم مساحت آپارتمانمو تغییر بدم؟,3A,اصلاح متراژ ملک در آگهی,6,4,outside
+65,q081,en,The notes went back inside before I could take them,1B,Cash retained by an ATM,1,1,kept
+65,q082,en,How do I show subtitles?,8A,Enable subtitles during playback,1,1,kept
+65,q083,en,The pictures show a different apartment,2A,Listing photos show the wrong property,1,1,kept
+65,q084,en,How do I hide subtitles?,8B,Disable subtitles during playback,1,1,kept
+65,q085,fa,اونجا خونهٔ ماست ولی عکس‌ها مال ده سال پیشه,2B,عکس‌های آگهی قدیمی است,1,1,kept
+65,q086,fa,تا خواستم اسکناس‌ها رو بردارم دوباره رفتن توی عابربانک,1B,ضبط وجه نقد در خودپرداز,2,2,kept
+65,q087,fa,می‌شه اون خونه رو به جای یکشنبه شنبه ببینیم؟,4B,تغییر زمان بازدید از ملک,1,1,kept
+65,q088,en,When others talk in a meeting nothing comes out of my speakers,7B,Speaker problems during a meeting,1,1,kept
+65,q089,en,The building in my ad belongs to the neighbours,2A,Listing photos show the wrong property,3,3,kept
+65,q090,en,Please remove my booking to view the villa,4A,Cancel a property viewing,2,2,kept
+65,q091,ar,من أين أعطّل النص أسفل الفيلم؟,8B,إيقاف الترجمة النصية أثناء العرض,4,4,outside
+65,q092,fa,لطفاً طبقهٔ آگهی منو درست کنید,3B,اصلاح شمارهٔ طبقه در آگهی ملک,1,1,kept
+65,q093,ar,أصوات الآخرين لا تصلني في مكالمة الفيديو,7B,مشكلة في مكبر الصوت أثناء الاجتماع,1,1,kept
+65,q094,en,The end pin on my trip is wrong,5B,Change the drop-off location for a ride,2,2,kept
+65,q095,fa,سفارشم اومد ولی فنجون ترک خورده بود,6B,آسیب‌دیدگی کالا در سفارش تحویل‌شده,5,5,outside
+65,q096,fa,دستگاه پولم رو قورت داد,1B,ضبط وجه نقد در خودپرداز,1,1,kept
+65,q097,en,Other people's voices don't reach me in the video chat,7B,Speaker problems during a meeting,2,2,kept
+65,q098,en,Our listing still shows the old kitchen we replaced last summer,2B,Listing photos are out of date,1,1,kept
+65,q099,en,When I talk in a meeting my input meter stays flat,7A,Microphone problems during a meeting,2,2,kept
+65,q100,ar,سحب الجهاز بطاقتي ولم يعدها,1A,احتجاز البطاقة في الصراف الآلي,1,1,kept
+65,q101,fa,چطوری زیرنویس رو مخفی کنم؟,8B,غیرفعال کردن زیرنویس هنگام پخش,1,1,kept
+65,q102,ar,علامة نهاية الرحلة على الخريطة في المكان الخطأ,5B,تغيير وجهة الرحلة,2,2,kept
+65,q103,ar,هل أقدر أغيّر المكان اللي تاخذني منه سيارة الأجرة؟,5A,تغيير نقطة انطلاق الرحلة,3,3,kept
+65,q104,fa,می‌خوام نوشته‌های دیالوگ پایین ویدیو رو بردارم,8B,غیرفعال کردن زیرنویس هنگام پخش,2,2,kept
+65,q105,en,Please give me a later slot to view the villa,4B,Reschedule a property viewing,2,2,kept
+65,q106,ar,وصل طلبي لكن الفنجان فيه شرخ,6B,منتج تالف في الطلب المستلم,12,13,outside
+65,q107,en,My order came but the cup was cracked,6B,Order arrived with a damaged item,2,2,kept
+65,q108,fa,کارتم توی عابربانک موند و بیرون نیومد,1A,ضبط کارت در خودپرداز,2,3,kept
+65,q109,fa,من صدای همه رو دارم ولی اونا صدای منو ندارن,7A,اشکال میکروفون در جلسه,2,2,kept
+65,q110,en,The start pin on my trip is wrong,5A,Change the pickup location for a ride,6,6,outside
+65,q111,ar,أسمع الجميع لكنهم لا يسمعونني,7A,مشكلة في الميكروفون أثناء الاجتماع,2,2,kept
+65,q112,fa,ساختمونی که تو عکس آگهی منه مال همسایه‌هاست,2A,عکس‌های آگهی مربوط به ملک دیگری است,2,2,kept
+65,q113,ar,غادرت الصراف وبطاقتي ما زالت عالقة فيه,1A,احتجاز البطاقة في الصراف الآلي,1,1,kept
+65,q114,ar,لم أعد أرغب في رؤية المنزل فاحذفوا اسمي من قائمة الزيارات,4A,إلغاء موعد معاينة العقار,1,1,kept
+65,q115,ar,كيف أُظهر الترجمة النصية؟,8A,تشغيل الترجمة النصية أثناء العرض,1,1,kept
+65,q116,ar,وصلت قاعدة المصباح في الطرد من دون الغطاء,6A,منتج ناقص في الطلب المستلم,9,10,outside
+65,q117,ar,سأنتظر السيارة عند البوابة الغربية بدل الشرقية,5A,تغيير نقطة انطلاق الرحلة,2,2,kept
+65,q118,en,The pictures show the apartment before the renovation,2B,Listing photos are out of date,2,2,kept
+65,q119,ar,صوتي لا يصل للآخرين في مكالمة الفيديو,7A,مشكلة في الميكروفون أثناء الاجتماع,2,2,kept
+65,q120,en,I ordered two plates and one arrived in pieces,6B,Order arrived with a damaged item,2,2,kept
+65,q121,en,Where do I switch off the text at the bottom of a film?,8B,Disable subtitles during playback,1,1,kept
+65,q122,ar,هل نقدر نشوف البيت يوم السبت بدل الأحد؟,4B,تغيير موعد معاينة العقار,1,1,kept
+65,q123,ar,أريد أن تنتهي الرحلة عند البوابة الغربية بدل الشرقية,5B,تغيير وجهة الرحلة,2,2,kept
+65,q124,en,I'd like to see the dialogue written under the video,8A,Enable subtitles during playback,1,1,kept
+65,q125,ar,الصراف رجع وسحب الفلوس لجوا,1B,احتجاز النقود في الصراف الآلي,1,1,kept
+65,q126,en,Where do I switch on the text at the bottom of a film?,8A,Enable subtitles during playback,1,1,kept
+65,q127,ar,أريد إلغاء زيارة الشقة,4A,إلغاء موعد معاينة العقار,1,1,kept
+65,q128,fa,همه صدای منو دارن ولی من صدای اونا رو ندارم,7B,اشکال بلندگو در جلسه,2,2,kept
+65,q129,en,I need the ride to end at the west gate instead of the east one,5B,Change the drop-off location for a ride,1,1,kept
+65,q130,fa,این سوئیت طبقهٔ چهارمه ولی توی صفحه نوشته ششم,3B,اصلاح شمارهٔ طبقه در آگهی ملک,5,6,outside
+65,q131,fa,من واحد ۷ رو برای فروش گذاشتم ولی عکس واحد ۹ رو زدید,2A,عکس‌های آگهی مربوط به ملک دیگری است,8,9,outside
+65,q132,fa,عکس‌ها آپارتمان رو قبل از بازسازی نشون می‌دن,2B,عکس‌های آگهی قدیمی است,2,2,kept
+65,q133,en,That's our place but the photos are ten years old,2B,Listing photos are out of date,1,1,kept
+65,q134,fa,لطفاً وقت بازدید ویلا رو حذف کنید,4A,لغو بازدید از ملک,1,1,kept
+65,q135,fa,دستگاه کارتم رو قورت داد,1A,ضبط کارت در خودپرداز,1,1,kept
+65,q136,ar,الاستوديو في الطابق الرابع والموقع يقول السادس,3B,تصحيح رقم الطابق في إعلان العقار,1,1,kept
+65,q137,en,I'm selling unit 7 but you've put up images of unit 9,2A,Listing photos show the wrong property,1,1,kept
+65,q138,fa,چطوری زیرنویس رو نشون بدم؟,8A,فعال کردن زیرنویس هنگام پخش,1,1,kept
+65,q139,en,Can I change where my taxi collects me?,5A,Change the pickup location for a ride,1,1,kept
+65,q140,ar,أريد أن يظهر الحوار مكتوبًا أسفل الفيديو,8A,تشغيل الترجمة النصية أثناء العرض,2,2,kept
+65,q141,fa,لطفاً متراژ آگهی منو درست کنید,3A,اصلاح متراژ ملک در آگهی,2,2,kept
+65,q142,en,My order came but the cup wasn't there,6A,Order arrived with a missing item,1,1,kept
+65,q143,ar,وصلت قاعدة المصباح في الطرد لكن الغطاء ممزق,6B,منتج تالف في الطلب المستلم,15,15,outside
+65,q144,fa,توی جلسه بقیه حرف می‌زنن ولی از بلندگوهای من صدایی درنمیاد,7B,اشکال بلندگو در جلسه,1,1,kept
+71,q001,ar,كيف أُخفي الترجمة النصية؟,8B,إيقاف الترجمة النصية أثناء العرض,1,1,kept
+71,q002,fa,نقطهٔ پایان سفرم روی نقشه اشتباهه,5B,تغییر مقصد سفر,1,1,kept
+71,q003,en,The ATM took the bills back in,1B,Cash retained by an ATM,1,1,kept
+71,q004,fa,توی آگهی هنوز آشپزخونه‌ای رو می‌بینم که تابستون قبلی عوض کردیم,2B,عکس‌های آگهی قدیمی است,1,1,kept
+71,q005,en,The parcel has the lamp but the shade is torn,6B,Order arrived with a damaged item,1,1,kept
+71,q006,ar,سحب الجهاز نقودي ولم يعدها,1B,احتجاز النقود في الصراف الآلي,1,1,kept
+71,q007,en,I want to cancel the apartment visit,4A,Cancel a property viewing,1,1,kept
+71,q008,fa,توی تماس تصویری صدای من به بقیه نمی‌رسه,7A,اشکال میکروفون در جلسه,9,1,gained
+71,q009,fa,می‌خوام حرف‌ها رو پایین ویدیو به شکل نوشته ببینم,8A,فعال کردن زیرنویس هنگام پخش,1,1,kept
+71,q010,en,I can hear everyone but they can't hear me,7A,Microphone problems during a meeting,1,1,kept
+71,q011,ar,هل أقدر أغيّر المكان اللي توديني له سيارة الأجرة؟,5B,تغيير وجهة الرحلة,1,1,kept
+71,q012,en,I left the cashpoint without my bank card because it wouldn't come out,1A,Card retained by an ATM,1,1,kept
+71,q013,fa,لطفاً برای بازدید ویلا یه وقت دیرتر بدین,4B,تغییر زمان بازدید از ملک,2,2,kept
+71,q014,fa,این سوئیت ۴۰ متره ولی توی صفحه نوشته ۶۰ متر,3A,اصلاح متراژ ملک در آگهی,2,2,kept
+71,q015,ar,الجميع يسمعونني لكنني لا أسمعهم,7B,مشكلة في مكبر الصوت أثناء الاجتماع,1,2,kept
+71,q016,en,Where do I update which floor my apartment is on?,3B,Correcting the floor number in a property listing,2,2,kept
+71,q017,en,The parcel has the lamp but no shade,6A,Order arrived with a missing item,1,1,kept
+71,q018,fa,عکس‌ها یه آپارتمان دیگه رو نشون می‌دن,2A,عکس‌های آگهی مربوط به ملک دیگری است,1,1,kept
+71,q019,en,Please fix the storey in my ad,3B,Correcting the floor number in a property listing,2,2,kept
+71,q020,en,Can we see that house on Saturday instead of Sunday?,4B,Reschedule a property viewing,1,1,kept
+71,q021,ar,أبيع الوحدة ٧ لكنكم عرضتم صور الوحدة ٩,2A,صور الإعلان تخص عقارًا آخر,1,1,kept
+71,q022,ar,الصراف ما رجّع لي بطاقة البنك,1A,احتجاز البطاقة في الصراف الآلي,1,1,kept
+71,q023,fa,از کجا متن پایین فیلم رو فعال کنم؟,8A,فعال کردن زیرنویس هنگام پخش,1,1,kept
+71,q024,ar,الصور تعرض شقة مختلفة,2A,صور الإعلان تخص عقارًا آخر,1,1,kept
+71,q025,fa,توی جلسه حرف می‌زنم ولی نشانگر صدای ورودی تکون نمی‌خوره,7A,اشکال میکروفون در جلسه,2,2,kept
+71,q026,ar,أريد تأجيل زيارة الشقة,4B,تغيير موعد معاينة العقار,2,2,kept
+71,q027,ar,ما زال الإعلان يُظهر المطبخ القديم الذي استبدلناه الصيف الماضي,2B,صور الإعلان قديمة,1,1,kept
+71,q028,fa,از کجا متن پایین فیلم رو غیرفعال کنم؟,8B,غیرفعال کردن زیرنویس هنگام پخش,1,1,kept
+71,q029,ar,صححوا الطابق في إعلاني لو سمحتم,3B,تصحيح رقم الطابق في إعلان العقار,1,1,kept
+71,q030,en,I ordered two plates and only one was delivered,6A,Order arrived with a missing item,1,1,kept
+71,q031,en,Please fix the square footage in my ad,3A,Correcting the floor area in a property listing,2,2,kept
+71,q032,en,I'll be waiting at the west gate instead of the east one for my ride,5A,Change the pickup location for a ride,2,2,kept
+71,q033,fa,نقطهٔ شروع سفرم روی نقشه اشتباهه,5A,تغییر مبدأ سفر,2,2,kept
+71,q034,fa,بسته رسید، پایهٔ آباژور هست ولی کلاهکش نیست,6A,کسری کالا در سفارش تحویل‌شده,7,7,outside
+71,q035,fa,می‌خوام بازدید آپارتمان رو عقب بندازم,4B,تغییر زمان بازدید از ملک,1,1,kept
+71,q036,fa,می‌تونم جایی رو که تاکسی دنبالم میاد عوض کنم؟,5A,تغییر مبدأ سفر,2,2,kept
+71,q037,ar,أتكلم في الاجتماع لكن مؤشر الصوت الوارد من الميكروفون لا يتحرك,7A,مشكلة في الميكروفون أثناء الاجتماع,1,1,kept
+71,q038,fa,خودپرداز کارت بانکیمو پس نداد,1A,ضبط کارت در خودپرداز,1,1,kept
+71,q039,fa,می‌خوام بازدید آپارتمان رو لغو کنم,4A,لغو بازدید از ملک,3,3,kept
+71,q040,en,Everyone can hear me but I can't hear them,7B,Speaker problems during a meeting,2,2,kept
+71,q041,ar,أين أعدّل رقم الطابق الذي تقع فيه شقتي؟,3B,تصحيح رقم الطابق في إعلان العقار,1,1,kept
+71,q042,fa,خودپرداز اسکناس‌ها رو کشید داخل,1B,ضبط وجه نقد در خودپرداز,1,1,kept
+71,q043,ar,طلبت صحنين ووصل أحدهما قطعًا,6B,منتج تالف في الطلب المستلم,10,10,outside
+71,q044,ar,أعطوني موعدًا متأخرًا لمعاينة الفيلا من فضلكم,4B,تغيير موعد معاينة العقار,2,2,kept
+71,q045,en,I want to postpone the apartment visit,4B,Reschedule a property viewing,1,1,kept
+71,q046,en,The ATM never gave my debit card back,1A,Card retained by an ATM,1,1,kept
+71,q047,fa,بسته رسید، پایهٔ آباژور هست ولی کلاهکش پاره شده,6B,آسیب‌دیدگی کالا در سفارش تحویل‌شده,2,2,kept
+71,q048,ar,المبنى الظاهر في صور إعلاني يخص الجيران,2A,صور الإعلان تخص عقارًا آخر,1,1,kept
+71,q049,fa,دو تا بشقاب سفارش دادم یکی تیکه‌تیکه رسید,6B,آسیب‌دیدگی کالا در سفارش تحویل‌شده,3,3,kept
+71,q050,ar,علامة بداية الرحلة على الخريطة في المكان الخطأ,5A,تغيير نقطة انطلاق الرحلة,1,1,kept
+71,q051,en,I'd like to get rid of the dialogue written under the video,8B,Disable subtitles during playback,1,1,kept
+71,q052,en,Where do I update how big my apartment is on the site?,3A,Correcting the floor area in a property listing,2,2,kept
+71,q053,ar,الصور تعرض الشقة قبل التجديد,2B,صور الإعلان قديمة,1,1,kept
+71,q054,ar,مساحة الاستوديو ٤٠ مترًا مربعًا والموقع يقول ٦٠,3A,تصحيح مساحة العقار في الإعلان,4,4,outside
+71,q055,fa,دو تا بشقاب سفارش دادم فقط یکی رسید,6A,کسری کالا در سفارش تحویل‌شده,1,1,kept
+71,q056,ar,أين أعدّل مساحة شقتي على الموقع؟,3A,تصحيح مساحة العقار في الإعلان,6,6,outside
+71,q057,en,The machine swallowed my card,1A,Card retained by an ATM,1,1,kept
+71,q058,ar,هذا بيتنا فعلًا لكن الصور عمرها عشر سنوات,2B,صور الإعلان قديمة,1,1,kept
+71,q059,en,The machine swallowed my money,1B,Cash retained by an ATM,1,1,kept
+71,q060,fa,توی تماس تصویری صدای بقیه به من نمی‌رسه,7B,اشکال بلندگو در جلسه,2,3,kept
+71,q061,en,My voice doesn't reach the other people in the video chat,7A,Microphone problems during a meeting,1,1,kept
+71,q062,ar,يتحدث الآخرون في الاجتماع لكن لا يخرج صوت من السماعات عندي,7B,مشكلة في مكبر الصوت أثناء الاجتماع,1,1,kept
+71,q063,en,This studio is 40 square metres and the page says 60,3A,Correcting the floor area in a property listing,2,2,kept
+71,q064,ar,وصل طلبي لكن الفنجان ما كان فيه,6A,منتج ناقص في الطلب المستلم,9,9,outside
+71,q065,ar,أعاد الصراف سحب الأوراق النقدية قبل أن آخذها,1B,احتجاز النقود في الصراف الآلي,1,1,kept
+71,q066,ar,من أين أفعّل النص أسفل الفيلم؟,8A,تشغيل الترجمة النصية أثناء العرض,1,1,kept
+71,q067,ar,احذفوا حجز معاينة الفيلا من فضلكم,4A,إلغاء موعد معاينة العقار,1,1,kept
+71,q068,fa,سفارشم اومد ولی فنجون توش نبود,6A,کسری کالا در سفارش تحویل‌شده,1,1,kept
+71,q069,fa,کجای سایت می‌تونم شماره طبقهٔ آپارتمانمو تغییر بدم؟,3B,اصلاح شمارهٔ طبقه در آگهی ملک,4,4,outside
+71,q070,fa,می‌تونم جایی رو که تاکسی منو می‌بره عوض کنم؟,5B,تغییر مقصد سفر,1,1,kept
+71,q071,en,Can I change where my taxi takes me?,5B,Change the drop-off location for a ride,2,2,kept
+71,q072,ar,صححوا عدد الأمتار المربعة في إعلاني لو سمحتم,3A,تصحيح مساحة العقار في الإعلان,3,3,kept
+71,q073,fa,دیگه نمی‌خوام اون خونه رو ببینم، اسممو از فهرست بازدید بردارید,4A,لغو بازدید از ملک,3,3,kept
+71,q074,fa,می‌خوام آخر سفر به جای در شرقی دم در غربی پیاده شم,5B,تغییر مقصد سفر,1,1,kept
+71,q075,en,I'm no longer interested in seeing that house so take me off the list,4A,Cancel a property viewing,1,1,kept
+71,q076,ar,أريد إزالة الحوار المكتوب أسفل الفيديو,8B,إيقاف الترجمة النصية أثناء العرض,1,1,kept
+71,q077,ar,طلبت صحنين لكن وصلني واحد فقط,6A,منتج ناقص في الطلب المستلم,10,10,outside
+71,q078,en,This studio is on level four and the page says six,3B,Correcting the floor number in a property listing,1,1,kept
+71,q079,fa,برای سوار شدن به ماشین به جای در شرقی دم در غربی منتظرم,5A,تغییر مبدأ سفر,5,5,outside
+71,q080,fa,کجای سایت می‌تونم مساحت آپارتمانمو تغییر بدم؟,3A,اصلاح متراژ ملک در آگهی,6,6,outside
+71,q081,en,The notes went back inside before I could take them,1B,Cash retained by an ATM,1,1,kept
+71,q082,en,How do I show subtitles?,8A,Enable subtitles during playback,1,1,kept
+71,q083,en,The pictures show a different apartment,2A,Listing photos show the wrong property,1,1,kept
+71,q084,en,How do I hide subtitles?,8B,Disable subtitles during playback,1,1,kept
+71,q085,fa,اونجا خونهٔ ماست ولی عکس‌ها مال ده سال پیشه,2B,عکس‌های آگهی قدیمی است,1,1,kept
+71,q086,fa,تا خواستم اسکناس‌ها رو بردارم دوباره رفتن توی عابربانک,1B,ضبط وجه نقد در خودپرداز,2,2,kept
+71,q087,fa,می‌شه اون خونه رو به جای یکشنبه شنبه ببینیم؟,4B,تغییر زمان بازدید از ملک,1,1,kept
+71,q088,en,When others talk in a meeting nothing comes out of my speakers,7B,Speaker problems during a meeting,1,1,kept
+71,q089,en,The building in my ad belongs to the neighbours,2A,Listing photos show the wrong property,3,3,kept
+71,q090,en,Please remove my booking to view the villa,4A,Cancel a property viewing,2,2,kept
+71,q091,ar,من أين أعطّل النص أسفل الفيلم؟,8B,إيقاف الترجمة النصية أثناء العرض,4,4,outside
+71,q092,fa,لطفاً طبقهٔ آگهی منو درست کنید,3B,اصلاح شمارهٔ طبقه در آگهی ملک,1,1,kept
+71,q093,ar,أصوات الآخرين لا تصلني في مكالمة الفيديو,7B,مشكلة في مكبر الصوت أثناء الاجتماع,1,2,kept
+71,q094,en,The end pin on my trip is wrong,5B,Change the drop-off location for a ride,2,2,kept
+71,q095,fa,سفارشم اومد ولی فنجون ترک خورده بود,6B,آسیب‌دیدگی کالا در سفارش تحویل‌شده,5,5,outside
+71,q096,fa,دستگاه پولم رو قورت داد,1B,ضبط وجه نقد در خودپرداز,1,1,kept
+71,q097,en,Other people's voices don't reach me in the video chat,7B,Speaker problems during a meeting,2,2,kept
+71,q098,en,Our listing still shows the old kitchen we replaced last summer,2B,Listing photos are out of date,1,1,kept
+71,q099,en,When I talk in a meeting my input meter stays flat,7A,Microphone problems during a meeting,2,2,kept
+71,q100,ar,سحب الجهاز بطاقتي ولم يعدها,1A,احتجاز البطاقة في الصراف الآلي,1,1,kept
+71,q101,fa,چطوری زیرنویس رو مخفی کنم؟,8B,غیرفعال کردن زیرنویس هنگام پخش,1,1,kept
+71,q102,ar,علامة نهاية الرحلة على الخريطة في المكان الخطأ,5B,تغيير وجهة الرحلة,2,2,kept
+71,q103,ar,هل أقدر أغيّر المكان اللي تاخذني منه سيارة الأجرة؟,5A,تغيير نقطة انطلاق الرحلة,3,3,kept
+71,q104,fa,می‌خوام نوشته‌های دیالوگ پایین ویدیو رو بردارم,8B,غیرفعال کردن زیرنویس هنگام پخش,2,2,kept
+71,q105,en,Please give me a later slot to view the villa,4B,Reschedule a property viewing,2,2,kept
+71,q106,ar,وصل طلبي لكن الفنجان فيه شرخ,6B,منتج تالف في الطلب المستلم,12,12,outside
+71,q107,en,My order came but the cup was cracked,6B,Order arrived with a damaged item,2,2,kept
+71,q108,fa,کارتم توی عابربانک موند و بیرون نیومد,1A,ضبط کارت در خودپرداز,2,2,kept
+71,q109,fa,من صدای همه رو دارم ولی اونا صدای منو ندارن,7A,اشکال میکروفون در جلسه,2,1,kept
+71,q110,en,The start pin on my trip is wrong,5A,Change the pickup location for a ride,6,6,outside
+71,q111,ar,أسمع الجميع لكنهم لا يسمعونني,7A,مشكلة في الميكروفون أثناء الاجتماع,2,1,kept
+71,q112,fa,ساختمونی که تو عکس آگهی منه مال همسایه‌هاست,2A,عکس‌های آگهی مربوط به ملک دیگری است,2,2,kept
+71,q113,ar,غادرت الصراف وبطاقتي ما زالت عالقة فيه,1A,احتجاز البطاقة في الصراف الآلي,1,1,kept
+71,q114,ar,لم أعد أرغب في رؤية المنزل فاحذفوا اسمي من قائمة الزيارات,4A,إلغاء موعد معاينة العقار,1,1,kept
+71,q115,ar,كيف أُظهر الترجمة النصية؟,8A,تشغيل الترجمة النصية أثناء العرض,1,1,kept
+71,q116,ar,وصلت قاعدة المصباح في الطرد من دون الغطاء,6A,منتج ناقص في الطلب المستلم,9,9,outside
+71,q117,ar,سأنتظر السيارة عند البوابة الغربية بدل الشرقية,5A,تغيير نقطة انطلاق الرحلة,2,2,kept
+71,q118,en,The pictures show the apartment before the renovation,2B,Listing photos are out of date,2,2,kept
+71,q119,ar,صوتي لا يصل للآخرين في مكالمة الفيديو,7A,مشكلة في الميكروفون أثناء الاجتماع,2,2,kept
+71,q120,en,I ordered two plates and one arrived in pieces,6B,Order arrived with a damaged item,2,2,kept
+71,q121,en,Where do I switch off the text at the bottom of a film?,8B,Disable subtitles during playback,1,1,kept
+71,q122,ar,هل نقدر نشوف البيت يوم السبت بدل الأحد؟,4B,تغيير موعد معاينة العقار,1,1,kept
+71,q123,ar,أريد أن تنتهي الرحلة عند البوابة الغربية بدل الشرقية,5B,تغيير وجهة الرحلة,2,2,kept
+71,q124,en,I'd like to see the dialogue written under the video,8A,Enable subtitles during playback,1,1,kept
+71,q125,ar,الصراف رجع وسحب الفلوس لجوا,1B,احتجاز النقود في الصراف الآلي,1,1,kept
+71,q126,en,Where do I switch on the text at the bottom of a film?,8A,Enable subtitles during playback,1,1,kept
+71,q127,ar,أريد إلغاء زيارة الشقة,4A,إلغاء موعد معاينة العقار,1,1,kept
+71,q128,fa,همه صدای منو دارن ولی من صدای اونا رو ندارم,7B,اشکال بلندگو در جلسه,2,2,kept
+71,q129,en,I need the ride to end at the west gate instead of the east one,5B,Change the drop-off location for a ride,1,1,kept
+71,q130,fa,این سوئیت طبقهٔ چهارمه ولی توی صفحه نوشته ششم,3B,اصلاح شمارهٔ طبقه در آگهی ملک,5,5,outside
+71,q131,fa,من واحد ۷ رو برای فروش گذاشتم ولی عکس واحد ۹ رو زدید,2A,عکس‌های آگهی مربوط به ملک دیگری است,8,8,outside
+71,q132,fa,عکس‌ها آپارتمان رو قبل از بازسازی نشون می‌دن,2B,عکس‌های آگهی قدیمی است,2,2,kept
+71,q133,en,That's our place but the photos are ten years old,2B,Listing photos are out of date,1,1,kept
+71,q134,fa,لطفاً وقت بازدید ویلا رو حذف کنید,4A,لغو بازدید از ملک,1,1,kept
+71,q135,fa,دستگاه کارتم رو قورت داد,1A,ضبط کارت در خودپرداز,1,1,kept
+71,q136,ar,الاستوديو في الطابق الرابع والموقع يقول السادس,3B,تصحيح رقم الطابق في إعلان العقار,1,1,kept
+71,q137,en,I'm selling unit 7 but you've put up images of unit 9,2A,Listing photos show the wrong property,1,1,kept
+71,q138,fa,چطوری زیرنویس رو نشون بدم؟,8A,فعال کردن زیرنویس هنگام پخش,1,1,kept
+71,q139,en,Can I change where my taxi collects me?,5A,Change the pickup location for a ride,1,1,kept
+71,q140,ar,أريد أن يظهر الحوار مكتوبًا أسفل الفيديو,8A,تشغيل الترجمة النصية أثناء العرض,2,2,kept
+71,q141,fa,لطفاً متراژ آگهی منو درست کنید,3A,اصلاح متراژ ملک در آگهی,2,2,kept
+71,q142,en,My order came but the cup wasn't there,6A,Order arrived with a missing item,1,1,kept
+71,q143,ar,وصلت قاعدة المصباح في الطرد لكن الغطاء ممزق,6B,منتج تالف في الطلب المستلم,15,15,outside
+71,q144,fa,توی جلسه بقیه حرف می‌زنن ولی از بلندگوهای من صدایی درنمیاد,7B,اشکال بلندگو در جلسه,1,1,kept

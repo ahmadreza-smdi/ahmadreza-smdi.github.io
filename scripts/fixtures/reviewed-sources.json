@@ -7596,7 +7596,7 @@
     ]
   },
   "ar/studies/ai-multilingual-search-evaluation/index.html": {
-    "prose_sha256": "6383476f323cbb9d7b4057d5a79f60f3145b8d8b8e0c85cf8ab846c597bab058",
+    "prose_sha256": "031db5aebdc16574c5103545df2ecf7c491e837fa3c7b6940b12022a779ae138",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv",
@@ -7620,7 +7620,8 @@
       "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/samadi-ai-multilingual-search-evaluation-ar.ris",
       "https://a-samadi.com/ar/studies/ai-property-id-search/#comparison",
       "https://a-samadi.com/ar/studies/ai-vendor-scorecard/",
-      "https://a-samadi.com/ar/studies/business-ai/"
+      "https://a-samadi.com/ar/studies/business-ai/",
+      "https://a-samadi.com/ar/tools/mrr-calculator/"
     ],
     "passages": [
       {
@@ -7715,11 +7716,17 @@
           "https://a-samadi.com/ar/studies/ai-vendor-scorecard/",
           "https://a-samadi.com/ar/studies/business-ai/"
         ]
+      },
+      {
+        "sha256": "8169795f9fdbb58f20fae97c26e847738f8c07394c6f4bbd719c5a293dd728d4",
+        "sources": [
+          "https://a-samadi.com/ar/tools/mrr-calculator/"
+        ]
       }
     ]
   },
   "fa/studies/ai-multilingual-search-evaluation/index.html": {
-    "prose_sha256": "a10931deb1eb505fbf0bd305ffbc5186088b68492413e1e966a561cda3941517",
+    "prose_sha256": "8ed0f45c5ad11b6d94b4121b80d39f7f0d00c46fec7a17bce0980e83cf867c03",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv",
@@ -7743,7 +7750,8 @@
       "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/samadi-ai-multilingual-search-evaluation-fa.ris",
       "https://a-samadi.com/fa/studies/ai-property-id-search/#comparison",
       "https://a-samadi.com/fa/studies/ai-vendor-scorecard/",
-      "https://a-samadi.com/fa/studies/business-ai/"
+      "https://a-samadi.com/fa/studies/business-ai/",
+      "https://a-samadi.com/fa/tools/mrr-calculator/"
     ],
     "passages": [
       {
@@ -7838,11 +7846,17 @@
           "https://a-samadi.com/fa/studies/ai-vendor-scorecard/",
           "https://a-samadi.com/fa/studies/business-ai/"
         ]
+      },
+      {
+        "sha256": "fff56707000c5a74fc26af88fb594444fabb1f464e1490909a1562476a46b38e",
+        "sources": [
+          "https://a-samadi.com/fa/tools/mrr-calculator/"
+        ]
       }
     ]
   },
   "studies/ai-multilingual-search-evaluation/index.html": {
-    "prose_sha256": "cfa0654510960033a7c5ff033ed06329fea01f008fe60232ad00de979ad55126",
+    "prose_sha256": "d5242baee0327cee5380e89de16bc555f0c30a790e4cd04da257ded000dc4ec0",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/studies/ai-multilingual-search-evaluation/same-total.csv",
@@ -7866,7 +7880,8 @@
       "https://a-samadi.com/studies/ai-multilingual-search-evaluation/samadi-ai-multilingual-search-evaluation-en.ris",
       "https://a-samadi.com/studies/ai-property-id-search/#comparison",
       "https://a-samadi.com/studies/ai-vendor-scorecard/",
-      "https://a-samadi.com/studies/business-ai/"
+      "https://a-samadi.com/studies/business-ai/",
+      "https://a-samadi.com/tools/mrr-calculator/"
     ],
     "passages": [
       {
@@ -7960,6 +7975,12 @@
           "https://a-samadi.com/studies/ai-property-id-search/#comparison",
           "https://a-samadi.com/studies/ai-vendor-scorecard/",
           "https://a-samadi.com/studies/business-ai/"
+        ]
+      },
+      {
+        "sha256": "41310a377f51052026780de1cf471c840d4955a20386d12ca0aca591db4bc749",
+        "sources": [
+          "https://a-samadi.com/tools/mrr-calculator/"
         ]
       }
     ]
@@ -13904,7 +13925,7 @@
     ]
   },
   "tools/index.html": {
-    "prose_sha256": "fc0d664f84a75f357da19f43c39031633653c87c16421a607dd4c1c85aa32b74",
+    "prose_sha256": "6ef2801559abad35b5b1806a35d36ed0fbef9c6fc23269e913ea27a2752f21ef",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/tools/ai-agent-cost-calculator/",
@@ -13923,6 +13944,7 @@
       "https://a-samadi.com/tools/ai-document-sample/",
       "https://a-samadi.com/tools/rag-hit-rate/",
       "https://a-samadi.com/studies/ai-document-accuracy/",
+      "https://a-samadi.com/tools/mrr-calculator/",
       "https://a-samadi.com/tools/compare-ai-models/",
       "https://a-samadi.com/tools/compare-review-queues/",
       "https://a-samadi.com/tools/ai-pilot-checklist/",
@@ -14029,6 +14051,12 @@
         ]
       },
       {
+        "sha256": "4fef434bdabdebbf077ecf46002aa7bf76c45da9b9db88768f5ab15a032c8794",
+        "sources": [
+          "https://a-samadi.com/tools/mrr-calculator/"
+        ]
+      },
+      {
         "sha256": "5529700dbb6e68c74346977cb2af8311d714a7662cb8fa2b72802d8b39972dcb",
         "sources": [
           "https://a-samadi.com/tools/compare-ai-models/"
@@ -14067,7 +14095,7 @@
     ]
   },
   "fa/tools/index.html": {
-    "prose_sha256": "77d50af2b59d5d577f4b0f88f261d01fd08205f7923fa1a2b3d17b226be77d08",
+    "prose_sha256": "b9a1464619d2dcf83405499c354c74fa3df3f8298ed0ad42844bab9dda83639f",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/fa/tools/ai-agent-cost-calculator/",
@@ -14086,6 +14114,7 @@
       "https://a-samadi.com/fa/tools/ai-document-sample/",
       "https://a-samadi.com/fa/tools/rag-hit-rate/",
       "https://a-samadi.com/fa/studies/ai-document-accuracy/",
+      "https://a-samadi.com/fa/tools/mrr-calculator/",
       "https://a-samadi.com/fa/tools/compare-ai-models/",
       "https://a-samadi.com/fa/tools/compare-review-queues/",
       "https://a-samadi.com/fa/tools/ai-pilot-checklist/",
@@ -14192,6 +14221,12 @@
         ]
       },
       {
+        "sha256": "f20cc07ce77fefe126f18b395c5b29b87d566a966070045ab7d17f78d503c5c0",
+        "sources": [
+          "https://a-samadi.com/fa/tools/mrr-calculator/"
+        ]
+      },
+      {
         "sha256": "3e61fedcbeeda1cb951467bfa7b1975e93326cf25e73e37f0eac0caa978f89b1",
         "sources": [
           "https://a-samadi.com/fa/tools/compare-ai-models/"
@@ -14230,7 +14265,7 @@
     ]
   },
   "ar/tools/index.html": {
-    "prose_sha256": "af0f730b314269368db84b55de41e4c912ff30c9ff4f44f46177b8220c8e71db",
+    "prose_sha256": "6beeda89db2a01f1de653ab10aca12894b9cace4959540a872f360068ab3e803",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/ar/tools/compare-ai-offers/",
@@ -14249,6 +14284,7 @@
       "https://a-samadi.com/ar/tools/ai-document-sample/",
       "https://a-samadi.com/ar/tools/rag-hit-rate/",
       "https://a-samadi.com/ar/studies/ai-document-accuracy/",
+      "https://a-samadi.com/ar/tools/mrr-calculator/",
       "https://a-samadi.com/ar/tools/compare-ai-models/",
       "https://a-samadi.com/ar/tools/compare-review-queues/",
       "https://a-samadi.com/ar/tools/ai-pilot-checklist/",
@@ -14352,6 +14388,12 @@
         "sha256": "c6a88d690f85e80091c5fa877de369966f1e5ccaa1d745257860ce98590718f6",
         "sources": [
           "https://a-samadi.com/ar/studies/ai-document-accuracy/"
+        ]
+      },
+      {
+        "sha256": "21db91ffe4f021dc8291ed96b1fb3729157731dec0290f18f85b0919c0b3588c",
+        "sources": [
+          "https://a-samadi.com/ar/tools/mrr-calculator/"
         ]
       },
       {
@@ -15545,6 +15587,243 @@
         "sha256": "f8ab6d3a822d1f575dc8b968f58d078be422528bee2b67dd8eea989c970ef14b",
         "sources": [
           "https://a-samadi.com/ar/tools/ai-review-capacity/#example",
+          "https://a-samadi.com/ar/tools/"
+        ]
+      }
+    ]
+  },
+  "tools/mrr-calculator/index.html": {
+    "prose_sha256": "ab79fed64a37d38680dec5c5bbf3d53d005532cf10ae478b30b3a3c768d783be",
+    "references": [
+      "https://a-samadi.com/about.html",
+      "https://a-samadi.com/tools/mrr-calculator/Samadi-Search-Ranks-1.0.zip",
+      "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/3eb3bf33e6e857f6be59b43fe55ab9963c18315d/metrics/results/questions.csv",
+      "https://a-samadi.com/tools/mrr-calculator/depths.csv",
+      "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/search-metrics-v1.0.0/Samadi-Search-Scores-en.html",
+      "https://a-samadi.com/tools/mrr-calculator/Samadi-Search-Ranks-1.0.zip",
+      "https://a-samadi.com/tools/mrr-calculator/example.csv",
+      "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/3eb3bf33e6e857f6be59b43fe55ab9963c18315d/metrics/METHOD.md",
+      "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/3eb3bf33e6e857f6be59b43fe55ab9963c18315d/metrics/README.md",
+      "https://a-samadi.com/studies/ai-multilingual-search-evaluation/#results",
+      "https://a-samadi.com/tools/"
+    ],
+    "passages": [
+      {
+        "sha256": "1940d71d9d252a6f4702f059c591fda42253e45688da5b2deadb2a85087e4dce",
+        "sources": [
+          "https://a-samadi.com/about.html"
+        ]
+      },
+      {
+        "sha256": "73ad77389a98b54df79bebed871a498a83e678ed221d82bad331d27850e71442",
+        "sources": [
+          "https://a-samadi.com/tools/mrr-calculator/Samadi-Search-Ranks-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "1653d0be4742a9356a44fc3c856ac33ef2523ed080d0d36e7374d4c1e5061c07",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/3eb3bf33e6e857f6be59b43fe55ab9963c18315d/metrics/results/questions.csv"
+        ]
+      },
+      {
+        "sha256": "7f43a3063be8307f0b4b4c419051101dbbf43508a3b981a544dff10e922a2ddc",
+        "sources": [
+          "https://a-samadi.com/tools/mrr-calculator/depths.csv"
+        ]
+      },
+      {
+        "sha256": "3575b96fa5054b0878e6183a0821f1894b537415f0abc519584208ab5b821e90",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/search-metrics-v1.0.0/Samadi-Search-Scores-en.html"
+        ]
+      },
+      {
+        "sha256": "b88069b683d85553b9edc0b137609d9525d241510cc952bee2c4a9b76e5a8a21",
+        "sources": [
+          "https://a-samadi.com/tools/mrr-calculator/Samadi-Search-Ranks-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "78e7fc2b35ab1222b96c485f993607238d52fff527b720d3da9dd5ac1eec7296",
+        "sources": [
+          "https://a-samadi.com/tools/mrr-calculator/example.csv"
+        ]
+      },
+      {
+        "sha256": "f7423693c1f95394ac5b7b04c9d4ea6bcc91367f1371a3277cea627e7de4cdab",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/3eb3bf33e6e857f6be59b43fe55ab9963c18315d/metrics/METHOD.md"
+        ]
+      },
+      {
+        "sha256": "6af0e3f07e13c49c330b92177d71caa4a911f3b63e963eea9ab90807c8ec6faf",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/3eb3bf33e6e857f6be59b43fe55ab9963c18315d/metrics/README.md"
+        ]
+      },
+      {
+        "sha256": "7f2137bf1b9be8df4d6ea057bc8cf6dd9e8aac26e4488934250dae69c5b4d086",
+        "sources": [
+          "https://a-samadi.com/studies/ai-multilingual-search-evaluation/#results",
+          "https://a-samadi.com/tools/"
+        ]
+      }
+    ]
+  },
+  "fa/tools/mrr-calculator/index.html": {
+    "prose_sha256": "5d1efb5919e0d2da4280cf2355a20dbebaaa3f264eac130597b2df7310b6a9b6",
+    "references": [
+      "https://a-samadi.com/fa/about.html",
+      "https://a-samadi.com/tools/mrr-calculator/Samadi-Search-Ranks-1.0.zip",
+      "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/3eb3bf33e6e857f6be59b43fe55ab9963c18315d/metrics/results/questions.csv",
+      "https://a-samadi.com/tools/mrr-calculator/depths.csv",
+      "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/search-metrics-v1.0.0/Samadi-Search-Scores-fa.html",
+      "https://a-samadi.com/tools/mrr-calculator/Samadi-Search-Ranks-1.0.zip",
+      "https://a-samadi.com/tools/mrr-calculator/example.csv",
+      "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/3eb3bf33e6e857f6be59b43fe55ab9963c18315d/metrics/METHOD.md",
+      "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/3eb3bf33e6e857f6be59b43fe55ab9963c18315d/metrics/fa.md",
+      "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#results",
+      "https://a-samadi.com/fa/tools/"
+    ],
+    "passages": [
+      {
+        "sha256": "b508c70fcad53474d7c80a70fca8c778ecd04678b89e4bb9f1c2e33f6cd0056e",
+        "sources": [
+          "https://a-samadi.com/fa/about.html"
+        ]
+      },
+      {
+        "sha256": "dbe8631e5ec8a128bfb3724d64d789fdaf279885e5c7f59b21e3348d8156cc30",
+        "sources": [
+          "https://a-samadi.com/tools/mrr-calculator/Samadi-Search-Ranks-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "d35c13ac5e8cfde2792bca8db1db73fc1931132316650bdbf5d852b7aed40f1e",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/3eb3bf33e6e857f6be59b43fe55ab9963c18315d/metrics/results/questions.csv"
+        ]
+      },
+      {
+        "sha256": "7abe525ecacf2d2f5665180696f18821670a98b5b17f786cc823a7cfbce76551",
+        "sources": [
+          "https://a-samadi.com/tools/mrr-calculator/depths.csv"
+        ]
+      },
+      {
+        "sha256": "88f41a678d8facc8944c48c7a506ad2345fc2a3250e60a90b5468b98b733049c",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/search-metrics-v1.0.0/Samadi-Search-Scores-fa.html"
+        ]
+      },
+      {
+        "sha256": "e4e4f03afb80bd28975f5e4e9c18b8b4712b61962d915433720e6474fc98eb13",
+        "sources": [
+          "https://a-samadi.com/tools/mrr-calculator/Samadi-Search-Ranks-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "976fbf38e6b77e4c80f65296b8f19e903a0b3e4434f4656a2be2dab31c3ed74b",
+        "sources": [
+          "https://a-samadi.com/tools/mrr-calculator/example.csv"
+        ]
+      },
+      {
+        "sha256": "ce8f8e65ec351fae0e11c24278b7532a62bf76fd3ade6951157401da0507a9d3",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/3eb3bf33e6e857f6be59b43fe55ab9963c18315d/metrics/METHOD.md"
+        ]
+      },
+      {
+        "sha256": "c3dd6bde19d8125baeb4436ce60b329fa16aa93a099182432476ca7aab6171a2",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/3eb3bf33e6e857f6be59b43fe55ab9963c18315d/metrics/fa.md"
+        ]
+      },
+      {
+        "sha256": "774113779e7a6ec3830958651f8cfaf58695e660bf51efb1167bd190760c34ce",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#results",
+          "https://a-samadi.com/fa/tools/"
+        ]
+      }
+    ]
+  },
+  "ar/tools/mrr-calculator/index.html": {
+    "prose_sha256": "d0c820f1919369bc4317fefb36b8593100ead297b4421d743508be6b2249fb04",
+    "references": [
+      "https://a-samadi.com/ar/about.html",
+      "https://a-samadi.com/tools/mrr-calculator/Samadi-Search-Ranks-1.0.zip",
+      "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/3eb3bf33e6e857f6be59b43fe55ab9963c18315d/metrics/results/questions.csv",
+      "https://a-samadi.com/tools/mrr-calculator/depths.csv",
+      "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/search-metrics-v1.0.0/Samadi-Search-Scores-ar.html",
+      "https://a-samadi.com/tools/mrr-calculator/Samadi-Search-Ranks-1.0.zip",
+      "https://a-samadi.com/tools/mrr-calculator/example.csv",
+      "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/3eb3bf33e6e857f6be59b43fe55ab9963c18315d/metrics/METHOD.md",
+      "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/3eb3bf33e6e857f6be59b43fe55ab9963c18315d/metrics/ar.md",
+      "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#results",
+      "https://a-samadi.com/ar/tools/"
+    ],
+    "passages": [
+      {
+        "sha256": "ef648a7490e170fd88efe856e2a76fb9d95533089fcf5baf1dfee28f099ffd1f",
+        "sources": [
+          "https://a-samadi.com/ar/about.html"
+        ]
+      },
+      {
+        "sha256": "59675592ccdb3a124c9dae28ec8c9c36509fc304669ba56411003d77e95ce274",
+        "sources": [
+          "https://a-samadi.com/tools/mrr-calculator/Samadi-Search-Ranks-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "c96c2a16d87d18e43330f4dd3e6769fbe078ac7f932ef56d56f3b684d4348091",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/3eb3bf33e6e857f6be59b43fe55ab9963c18315d/metrics/results/questions.csv"
+        ]
+      },
+      {
+        "sha256": "65fa11b0730626c1429826575e5d1777e139dd43de5b33f07ccd769bbd0e26a6",
+        "sources": [
+          "https://a-samadi.com/tools/mrr-calculator/depths.csv"
+        ]
+      },
+      {
+        "sha256": "4c881f28f2856f956c8a5759b6290229aa7258b55aabefd6be35b5a7b4a2e9a7",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/search-metrics-v1.0.0/Samadi-Search-Scores-ar.html"
+        ]
+      },
+      {
+        "sha256": "24ccc28ea9c6dde1912777bef2161efa05bc193dc6643021b67d160e205bc702",
+        "sources": [
+          "https://a-samadi.com/tools/mrr-calculator/Samadi-Search-Ranks-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "cf721ccab28aeb75c34f8b8331618f6817c7de9b1a23226574d296b2cc90ffe0",
+        "sources": [
+          "https://a-samadi.com/tools/mrr-calculator/example.csv"
+        ]
+      },
+      {
+        "sha256": "00be6e9c1e409721ebe626019340d31fda34610652463b70ad08e57507b4da85",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/3eb3bf33e6e857f6be59b43fe55ab9963c18315d/metrics/METHOD.md"
+        ]
+      },
+      {
+        "sha256": "943dde5a2242d3e6dc5f7a963da6720ae7ab4f6717d581e029df46fb2b775db1",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/3eb3bf33e6e857f6be59b43fe55ab9963c18315d/metrics/ar.md"
+        ]
+      },
+      {
+        "sha256": "43206954b9b2222935f49cfeab2a3f9b08c615c90daf1ca5b337df25df1de51c",
+        "sources": [
+          "https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#results",
           "https://a-samadi.com/ar/tools/"
         ]
       }

@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/tools/"
 language: "en"
 title: "AI evaluation tools for business | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T08:22:49+03:30"}]
+dates: [{"entity": "https://a-samadi.com/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T09:05:05+03:30"}]
 ---
 
 # AI evaluation tools for business
@@ -83,6 +83,8 @@ Extract the files and open English.html. Compare 75 and 74 shared results, or le
 [Check retrieval coverage](https://a-samadi.com/tools/rag-hit-rate/) · You know where the first relevant source ranked. Check whether the results also include the document that could change the answer.
 
 [Document pass rate study](https://a-samadi.com/studies/ai-document-accuracy/) · You have a score for every file. Count how many clear your threshold before relying on an average.
+
+[MRR and Recall calculator](https://a-samadi.com/tools/mrr-calculator/) · Compare two search rankings. See which answers leave the first results even when both scores improve.
 
 ## Supplier claims and data
 

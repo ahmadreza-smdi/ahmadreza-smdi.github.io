@@ -1,0 +1,28 @@
+#ranks{box-sizing:border-box;display:block;width:100%;resize:vertical;min-height:8rem;background:#f5fbfb;color:#0c3038;padding:.6rem .8rem;border:1px solid #577b7f;border-radius:.56rem;font:1rem/1.5 ui-monospace,monospace;text-align:start}
+#ranks[aria-invalid=true]{border:2px solid #942a19}
+.options{display:grid;grid-template-columns:2fr 1fr;gap:.75rem;align-items:end;margin-top:1rem}
+.options label{display:block;font-weight:650;margin-bottom:.3rem}
+.buttons{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:.85rem}
+button{border:1px solid #0b5056;color:#0b5056;background:white;padding:.5rem .95rem;border-radius:.65rem;min-height:46px;font:inherit;font-weight:650;cursor:pointer}
+#compare{background:#0b5056;color:white}
+button:hover{box-shadow:inset 0 0 0 2px currentColor}
+.summary button{background:#b4fae0;border-color:transparent;color:#0b3d42;max-width:100%;white-space:normal;margin-top:.85rem}
+.summary button:focus-visible{outline-color:#b4fae0}
+.summary button:disabled{background:#cee1e0;cursor:default}
+.summary button:disabled:hover{box-shadow:none}
+.scoregrid{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(2,minmax(0,1fr));gap:.5rem;align-items:center;font-size:.95rem;line-height:1.55;border-bottom:1px solid #50777a;padding:.7rem 0}
+.scoregrid bdi{direction:ltr;font-family:var(--head);font-size:clamp(.93rem,2.4vw,1.22rem);font-weight:620;font-variant-numeric:tabular-nums}
+.scoregrid small{font-size:.84rem;display:block;color:#c3dfdf}
+.scoregrid .current{color:#97f2cc}
+#status{font-size:1.01rem;font-weight:600}
+.instances{margin-top:1rem}
+.instances strong{font-family:var(--head);color:#bfdeff}
+.identifiers{display:block;text-align:start;max-height:6rem;overflow:auto;line-height:1.75;font:1rem/1.75 ui-monospace,monospace}
+#interactive .note{font-size:.88rem}
+#interactive :is(input,textarea,select){min-width:0;width:100%}
+.options>div{min-width:0}
+#ranks::placeholder{color:#33535b}
+#calculator{scroll-margin-block-start:1rem}
+code{font-size:1rem;unicode-bidi:isolate;direction:ltr}
+@media(max-width:450px){.options{grid-template-columns:minmax(0,1fr)}.scoregrid{gap:.32rem;font-size:.89rem}.scoregrid bdi{font-size:.94rem}}
+@media print{.buttons,#export{display:none}.identifiers{max-height:none;overflow:visible}}
