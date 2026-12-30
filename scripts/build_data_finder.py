@@ -18,9 +18,9 @@ ROOT = Path(__file__).resolve().parents[1]
 LANG = {'en': '', 'fa': 'fa/', 'ar': 'ar/'}
 ROUTE = 'tools/business-ai-data/'
 START = 'tools/ai-pilot-checklist/'
-KIT = 'Samadi-Data-Finder-1.1.zip'
+KIT = 'Samadi-Data-Finder-1.2.zip'
 RATES = 'confirmation-rates.csv'
-SOURCE = 'datapackage.json'
+SOURCE = 'datapackage-1.2.json'
 GUIDE = 'https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/92818bc648714029ba2f477e48a63fadef9b1105/docs/reading/business-ai/data/'
 PLAN = 'studies/ai-booking-confirmations/'
 RULES = ('first', 'again', 'unique', 'receipt')
@@ -28,7 +28,7 @@ SECTIONS = (
     ('decisions', (11, 12, 18, 19, 20, 8, 9, 10)),
     ('documents', (4, 5, 7, 28, 29, 30, 31)),
     ('search', (13, 14, 15, 16, 17, 37, 38, 40, 21, 22, 23, 24)),
-    ('costs', (25, 26, 27, 41, 32, 33)),
+    ('costs', (25, 26, 42, 27, 41, 32, 33)),
     ('adoption', (0, 1, 2, 3, 6, 34, 35, 36, 39)),
 )
 
@@ -49,8 +49,8 @@ def local(root, url):
 
 def catalogue(root):
     blob = (root / ROUTE / SOURCE).read_bytes()
-    require(sha256(blob).hexdigest() == '05e26017b466a6b3d70f6b1ac3512babec8812f42c28754e28f0abfcbad84f63',
-            'Check the catalogue revision, language labels, group order and GitHub source')
+    require(sha256(blob).hexdigest() == 'f33d7f1f2ea350dd985293a982ee7a6e4d5f8b71f9a85a10f4f4f08ea80ba9a8',
+            'Check the catalogue revision, language labels, group order and study sources')
     items = json.loads(blob)['resources']
     require(sorted(i for _, group in SECTIONS for i in group) == list(range(len(items))), 'Review grouping')
     editions = set()
@@ -273,7 +273,7 @@ def render(root, config, items, results, lang):
         directory.append('</section>')
     tool.update(name=d['title'], description=d['desc'], dateCreated=config['created'],
                 dateModified=config['modified'], citation=list(citations), downloadUrl=SITE + ROUTE + KIT,
-                softwareVersion='1.1')
+                softwareVersion='1.2')
     graph = json.dumps(meta, indent=2, ensure_ascii=False)
     byline = f'<a href="{here}about.html">{escape(author)}</a> · {e("credit")}'
     entries = []
@@ -295,6 +295,7 @@ def render(root, config, items, results, lang):
 <p>{e('open')}</p>
 <p><a href="{SITE+ROUTE+KIT}" download>{e('download')}</a></p>
 <p>{e('local')}</p>
+<p><a href="{SITE+ROUTE}Samadi-Data-Finder-1.1.zip">{e('olderFinder')}</a> · <a href="{SITE+ROUTE}datapackage.json">{e('olderData')}</a></p>
 <p><a href="{SITE+ROUTE}Samadi-Data-Finder-1.0.zip">{e('archive')}</a></p></section></div>
 <div class="explain">
 <section id="rates"><h2>{e('question')}</h2>
@@ -352,7 +353,7 @@ def outputs(root):
         for lang, prefix in LANG.items():
             raw, desk = render(root, config, items, results, lang)
             result[prefix + ROUTE + 'index.html'] = raw.encode()
-            entry = ZipInfo('Finder-' + lang + '.html', (2026, 12, 29, 0, 0, 0))
+            entry = ZipInfo('Finder-' + lang + '.html', (2026, 12, 30, 0, 0, 0))
             entry.create_system = 3
             entry.external_attr = 0o100644 << 16
             archive.writestr(entry, desk.encode())
@@ -373,4 +374,4 @@ if __name__ == '__main__':
             target.write_bytes(blob)
         elif not target.is_file() or target.read_bytes() != blob:
             raise SystemExit('Rebuild after reviewing ' + name)
-    print('Checked three data finders, 42 CSVs and four booking rules.')
+    print('Checked three data finders, 43 CSVs and four booking rules.')

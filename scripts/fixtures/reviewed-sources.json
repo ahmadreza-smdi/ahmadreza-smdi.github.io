@@ -8291,7 +8291,7 @@
     ]
   },
   "ar/studies/ai-time-savings/index.html": {
-    "prose_sha256": "1d99cc3681723ab477eab9372f7beeca27671a2bdd7c85712a9de01303960328",
+    "prose_sha256": "910571cbf31d014c3318bb4a8af3d0c4b0bff0dbe668b7848728ad74cb2ac836",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/studies/ai-time-savings/Samadi-AI-Invoices-1.0.zip",
@@ -8308,7 +8308,9 @@
       "https://a-samadi.com/ar/studies/ai-time-savings/samadi-ai-time-savings-ar.ris",
       "https://a-samadi.com/ar/studies/ai-cost-per-resolution/#finish",
       "https://a-samadi.com/ar/tools/compare-ai-offers/",
-      "https://a-samadi.com/ar/studies/business-ai/"
+      "https://a-samadi.com/ar/studies/business-ai/",
+      "https://a-samadi.com/studies/ai-time-savings/overtime.csv",
+      "https://a-samadi.com/studies/ai-time-savings/Samadi-AI-Overtime-1.0.zip"
     ],
     "passages": [
       {
@@ -8386,11 +8388,18 @@
           "https://a-samadi.com/ar/tools/compare-ai-offers/",
           "https://a-samadi.com/ar/studies/business-ai/"
         ]
+      },
+      {
+        "sha256": "2569dd7754fd194d600eb94479fb6383530aa72348e41d65acbab7d3056ec5ba",
+        "sources": [
+          "https://a-samadi.com/studies/ai-time-savings/overtime.csv",
+          "https://a-samadi.com/studies/ai-time-savings/Samadi-AI-Overtime-1.0.zip"
+        ]
       }
     ]
   },
   "fa/studies/ai-time-savings/index.html": {
-    "prose_sha256": "917ab9d7b3ec685a5d47a88837a5372c9d058857562d5b1cb969e600f03bc62f",
+    "prose_sha256": "371578bc048bd1e05fc20ad62441faeac1c0a3a8a5362ad7926863a93f65d9cc",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/studies/ai-time-savings/Samadi-AI-Invoices-1.0.zip",
@@ -8407,7 +8416,9 @@
       "https://a-samadi.com/fa/studies/ai-time-savings/samadi-ai-time-savings-fa.ris",
       "https://a-samadi.com/fa/studies/ai-cost-per-resolution/#finish",
       "https://a-samadi.com/fa/tools/ai-agent-cost-calculator/",
-      "https://a-samadi.com/fa/studies/business-ai/"
+      "https://a-samadi.com/fa/studies/business-ai/",
+      "https://a-samadi.com/studies/ai-time-savings/overtime.csv",
+      "https://a-samadi.com/studies/ai-time-savings/Samadi-AI-Overtime-1.0.zip"
     ],
     "passages": [
       {
@@ -8485,11 +8496,18 @@
           "https://a-samadi.com/fa/tools/ai-agent-cost-calculator/",
           "https://a-samadi.com/fa/studies/business-ai/"
         ]
+      },
+      {
+        "sha256": "50f1521115c067f2908e136cfcc2de7895f81684d4611e9ab2207eb78b9e9d7a",
+        "sources": [
+          "https://a-samadi.com/studies/ai-time-savings/overtime.csv",
+          "https://a-samadi.com/studies/ai-time-savings/Samadi-AI-Overtime-1.0.zip"
+        ]
       }
     ]
   },
   "studies/ai-time-savings/index.html": {
-    "prose_sha256": "42eb8dce20c8cd06ac45dcac890111637abc9724cf22aee5c3112952a92c9f43",
+    "prose_sha256": "1cb0a21e23c53a17a89f5f9a2259dc9dfe05c676240e51d77cdbbaca53a321e8",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/studies/ai-time-savings/Samadi-AI-Invoices-1.0.zip",
@@ -8506,7 +8524,9 @@
       "https://a-samadi.com/studies/ai-time-savings/samadi-ai-time-savings-en.ris",
       "https://a-samadi.com/studies/ai-cost-per-resolution/#finish",
       "https://a-samadi.com/tools/ai-agent-cost-calculator/",
-      "https://a-samadi.com/studies/business-ai/"
+      "https://a-samadi.com/studies/business-ai/",
+      "https://a-samadi.com/studies/ai-time-savings/overtime.csv",
+      "https://a-samadi.com/studies/ai-time-savings/Samadi-AI-Overtime-1.0.zip"
     ],
     "passages": [
       {
@@ -8583,6 +8603,13 @@
         "sources": [
           "https://a-samadi.com/tools/ai-agent-cost-calculator/",
           "https://a-samadi.com/studies/business-ai/"
+        ]
+      },
+      {
+        "sha256": "64283b368d7c980d51601dc3b15be1cf671f606873fb48665c730af44ee58c06",
+        "sources": [
+          "https://a-samadi.com/studies/ai-time-savings/overtime.csv",
+          "https://a-samadi.com/studies/ai-time-savings/Samadi-AI-Overtime-1.0.zip"
         ]
       }
     ]
@@ -10424,19 +10451,21 @@
     ]
   },
   "tools/business-ai-data/index.html": {
-    "prose_sha256": "b2afbeacbc96e42dfb8de4bcadbf9fbaa7828dd9f1a9aab32a22db173205725a",
+    "prose_sha256": "03ff16a2a2f7f0c76a17fd3ed850cf852f56415dac27c890654c4e9babc1662a",
     "references": [
       "https://a-samadi.com/about.html",
       "#rates",
       "https://a-samadi.com/tools/",
+      "https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.2.zip",
       "https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.1.zip",
+      "https://a-samadi.com/tools/business-ai-data/datapackage.json",
       "https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.0.zip",
       "https://a-samadi.com/tools/business-ai-data/confirmation-rates.csv",
       "https://a-samadi.com/studies/ai-booking-confirmations/",
       "https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/92818bc648714029ba2f477e48a63fadef9b1105/docs/reading/business-ai/data/README.md",
       "#ai-property-id-search-review-lookup",
       "#ai-retry-cost-review-minutes",
-      "https://a-samadi.com/tools/business-ai-data/datapackage.json",
+      "https://a-samadi.com/tools/business-ai-data/datapackage-1.2.json",
       "https://a-samadi.com/tools/ai-pilot-checklist/",
       "https://a-samadi.com/studies/ai-booking-confirmations/outcomes.csv",
       "https://a-samadi.com/studies/ai-booking-confirmations/",
@@ -10498,6 +10527,8 @@
       "https://a-samadi.com/studies/ai-repeat-purchase/",
       "https://a-samadi.com/studies/ai-time-savings/schedules.csv",
       "https://a-samadi.com/studies/ai-time-savings/",
+      "https://a-samadi.com/studies/ai-time-savings/overtime.csv",
+      "https://a-samadi.com/studies/ai-time-savings/",
       "https://a-samadi.com/studies/ai-retry-cost/handoffs.csv",
       "https://a-samadi.com/studies/ai-retry-cost/",
       "https://a-samadi.com/studies/ai-retry-cost/review-minutes.csv",
@@ -10550,7 +10581,14 @@
       {
         "sha256": "25087934d9ac127fe940b02ced4ef4b14c0f7d6cf92b6f4bc13bef0107ea41eb",
         "sources": [
-          "https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.1.zip"
+          "https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.2.zip"
+        ]
+      },
+      {
+        "sha256": "86d4108276398a43e4e56c418925383c984db50386e42e67904103474559f5b4",
+        "sources": [
+          "https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.1.zip",
+          "https://a-samadi.com/tools/business-ai-data/datapackage.json"
         ]
       },
       {
@@ -10577,7 +10615,7 @@
       {
         "sha256": "540d65addbe77dfb114c1edb363f26544241a236858c49cebd6a5fbb985fa703",
         "sources": [
-          "https://a-samadi.com/tools/business-ai-data/datapackage.json",
+          "https://a-samadi.com/tools/business-ai-data/datapackage-1.2.json",
           "https://a-samadi.com/tools/ai-pilot-checklist/"
         ]
       },
@@ -10797,6 +10835,13 @@
         ]
       },
       {
+        "sha256": "f291ecfdbf985bc7ab4d92bd34d82bb5a766f544f7e2c7fed17ed0e08b1ebcc4",
+        "sources": [
+          "https://a-samadi.com/studies/ai-time-savings/overtime.csv",
+          "https://a-samadi.com/studies/ai-time-savings/"
+        ]
+      },
+      {
         "sha256": "1fbcd73986b7107489c29ecb7a65af29c01944308a7e25f1b0e52e5a1825aacf",
         "sources": [
           "https://a-samadi.com/studies/ai-retry-cost/handoffs.csv",
@@ -10898,19 +10943,21 @@
     ]
   },
   "fa/tools/business-ai-data/index.html": {
-    "prose_sha256": "b52042e81347960c085ec40cab907a13394957c11321b18ece1d7119480b5a88",
+    "prose_sha256": "7c6621c728bf8a4f3446c8ca112d99ec7fd1e9bd2582dfae111a727ebe12203d",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "#rates",
       "https://a-samadi.com/fa/tools/",
+      "https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.2.zip",
       "https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.1.zip",
+      "https://a-samadi.com/tools/business-ai-data/datapackage.json",
       "https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.0.zip",
       "https://a-samadi.com/tools/business-ai-data/confirmation-rates.csv",
       "https://a-samadi.com/fa/studies/ai-booking-confirmations/",
       "https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/92818bc648714029ba2f477e48a63fadef9b1105/docs/reading/business-ai/data/README.fa.md",
       "#ai-property-id-search-review-lookup",
       "#ai-retry-cost-review-minutes",
-      "https://a-samadi.com/tools/business-ai-data/datapackage.json",
+      "https://a-samadi.com/tools/business-ai-data/datapackage-1.2.json",
       "https://a-samadi.com/fa/tools/ai-pilot-checklist/",
       "https://a-samadi.com/studies/ai-booking-confirmations/outcomes.csv",
       "https://a-samadi.com/fa/studies/ai-booking-confirmations/",
@@ -10972,6 +11019,8 @@
       "https://a-samadi.com/fa/studies/ai-repeat-purchase/",
       "https://a-samadi.com/studies/ai-time-savings/schedules.csv",
       "https://a-samadi.com/fa/studies/ai-time-savings/",
+      "https://a-samadi.com/studies/ai-time-savings/overtime.csv",
+      "https://a-samadi.com/fa/studies/ai-time-savings/",
       "https://a-samadi.com/studies/ai-retry-cost/handoffs.csv",
       "https://a-samadi.com/fa/studies/ai-retry-cost/",
       "https://a-samadi.com/studies/ai-retry-cost/review-minutes.csv",
@@ -11024,7 +11073,14 @@
       {
         "sha256": "d9d75afb0401ea8bfc94157d27176bc03542682f6199f6c6fedb97cfdd7b426c",
         "sources": [
-          "https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.1.zip"
+          "https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.2.zip"
+        ]
+      },
+      {
+        "sha256": "6273c1f03b27fd7c48261276fb06e86cbb9bb64fb5509786a339e8869b2635af",
+        "sources": [
+          "https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.1.zip",
+          "https://a-samadi.com/tools/business-ai-data/datapackage.json"
         ]
       },
       {
@@ -11051,7 +11107,7 @@
       {
         "sha256": "fe58a51e3506b6fb4664e0161b4b77b12e53535990a2d724ac2901d6ef633346",
         "sources": [
-          "https://a-samadi.com/tools/business-ai-data/datapackage.json",
+          "https://a-samadi.com/tools/business-ai-data/datapackage-1.2.json",
           "https://a-samadi.com/fa/tools/ai-pilot-checklist/"
         ]
       },
@@ -11271,6 +11327,13 @@
         ]
       },
       {
+        "sha256": "e7d36291fc6657a461b9a0441f3445fa503d6745e76d1bc47b878326a3a65df2",
+        "sources": [
+          "https://a-samadi.com/studies/ai-time-savings/overtime.csv",
+          "https://a-samadi.com/fa/studies/ai-time-savings/"
+        ]
+      },
+      {
         "sha256": "9ff2ef39092a238220bb04f06b4a8c4119caf34d3016aa46155a2287be7fd3f0",
         "sources": [
           "https://a-samadi.com/studies/ai-retry-cost/handoffs.csv",
@@ -11372,19 +11435,21 @@
     ]
   },
   "ar/tools/business-ai-data/index.html": {
-    "prose_sha256": "bc688bd79772c499be124ea4da45b355c5603f52493306c6b7958cbf89343bad",
+    "prose_sha256": "068df75ba2ca01bc3d8326d8af714bdaac508dbeb00719b5c5d3bad5fece3f33",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "#rates",
       "https://a-samadi.com/ar/tools/",
+      "https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.2.zip",
       "https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.1.zip",
+      "https://a-samadi.com/tools/business-ai-data/datapackage.json",
       "https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.0.zip",
       "https://a-samadi.com/tools/business-ai-data/confirmation-rates.csv",
       "https://a-samadi.com/ar/studies/ai-booking-confirmations/",
       "https://github.com/ahmadreza-smdi/ahmadreza-smdi/blob/92818bc648714029ba2f477e48a63fadef9b1105/docs/reading/business-ai/data/README.ar.md",
       "#ai-property-id-search-review-lookup",
       "#ai-retry-cost-review-minutes",
-      "https://a-samadi.com/tools/business-ai-data/datapackage.json",
+      "https://a-samadi.com/tools/business-ai-data/datapackage-1.2.json",
       "https://a-samadi.com/ar/tools/ai-pilot-checklist/",
       "https://a-samadi.com/studies/ai-booking-confirmations/outcomes.csv",
       "https://a-samadi.com/ar/studies/ai-booking-confirmations/",
@@ -11446,6 +11511,8 @@
       "https://a-samadi.com/ar/studies/ai-repeat-purchase/",
       "https://a-samadi.com/studies/ai-time-savings/schedules.csv",
       "https://a-samadi.com/ar/studies/ai-time-savings/",
+      "https://a-samadi.com/studies/ai-time-savings/overtime.csv",
+      "https://a-samadi.com/ar/studies/ai-time-savings/",
       "https://a-samadi.com/studies/ai-retry-cost/handoffs.csv",
       "https://a-samadi.com/ar/studies/ai-retry-cost/",
       "https://a-samadi.com/studies/ai-retry-cost/review-minutes.csv",
@@ -11498,7 +11565,14 @@
       {
         "sha256": "33d3924c84143d1cf9c32a3eefa053bd79099804ebed7fc2404af93f5582e5c8",
         "sources": [
-          "https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.1.zip"
+          "https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.2.zip"
+        ]
+      },
+      {
+        "sha256": "991a797dde491c9c9cb673995517337aca536c6a8b59e27961fb25e3db64e280",
+        "sources": [
+          "https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.1.zip",
+          "https://a-samadi.com/tools/business-ai-data/datapackage.json"
         ]
       },
       {
@@ -11525,7 +11599,7 @@
       {
         "sha256": "eab47cce182956593f37a07e1dc6a7021bd6f9cfc2734b4c49c8dcf6585edd09",
         "sources": [
-          "https://a-samadi.com/tools/business-ai-data/datapackage.json",
+          "https://a-samadi.com/tools/business-ai-data/datapackage-1.2.json",
           "https://a-samadi.com/ar/tools/ai-pilot-checklist/"
         ]
       },
@@ -11741,6 +11815,13 @@
         "sha256": "41f951ef915b803af9b11604b4fdc2f997d072a0404ec5e715ab2fe0f13700ce",
         "sources": [
           "https://a-samadi.com/studies/ai-time-savings/schedules.csv",
+          "https://a-samadi.com/ar/studies/ai-time-savings/"
+        ]
+      },
+      {
+        "sha256": "9e21a1320b608383fa243350393dc9cf04eb6c37ffd6741f63811d946e1427fc",
+        "sources": [
+          "https://a-samadi.com/studies/ai-time-savings/overtime.csv",
           "https://a-samadi.com/ar/studies/ai-time-savings/"
         ]
       },
@@ -14281,7 +14362,7 @@
     ]
   },
   "tools/index.html": {
-    "prose_sha256": "4e3006cf8f25f3786ebb1243e87d8b08b1eaf884cc032ddb2cd1aa10d2333238",
+    "prose_sha256": "5652dd60a5c9fbe0ab600a9dc1b4aa4db4d485709fe690bfc4afb52bf03fb3fd",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/tools/ai-agent-cost-calculator/",
@@ -14317,7 +14398,8 @@
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-evidence-v1.0.0/references/patterns.csv",
       "https://arxiv.org/abs/2506.07982",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/cost-sources-v1.0.0/guide/README.md",
-      "https://a-samadi.com/studies/business-ai/#cost"
+      "https://a-samadi.com/studies/business-ai/#cost",
+      "https://a-samadi.com/studies/ai-time-savings/#overtime"
     ],
     "passages": [
       {
@@ -14499,11 +14581,17 @@
           "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/cost-sources-v1.0.0/guide/README.md",
           "https://a-samadi.com/studies/business-ai/#cost"
         ]
+      },
+      {
+        "sha256": "fbe12b2f00d44e1df738d34e529a5a12110d5881f4464c8a53cee7c4f260cb69",
+        "sources": [
+          "https://a-samadi.com/studies/ai-time-savings/#overtime"
+        ]
       }
     ]
   },
   "fa/tools/index.html": {
-    "prose_sha256": "d2a7637cf2b840f21ba94ad1a1a44cba2ec853b500124ca437562a8f14d54a86",
+    "prose_sha256": "d908c1bcae53afb7839b4622c554de70ed7a2a6ca1fa9d6033a8518787c2a5d8",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/fa/tools/ai-agent-cost-calculator/",
@@ -14539,7 +14627,8 @@
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-evidence-v1.0.0/references/patterns.csv",
       "https://arxiv.org/abs/2506.07982",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/cost-sources-v1.0.0/guide/README.fa.md",
-      "https://a-samadi.com/fa/studies/business-ai/#cost"
+      "https://a-samadi.com/fa/studies/business-ai/#cost",
+      "https://a-samadi.com/fa/studies/ai-time-savings/#overtime"
     ],
     "passages": [
       {
@@ -14721,11 +14810,17 @@
           "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/cost-sources-v1.0.0/guide/README.fa.md",
           "https://a-samadi.com/fa/studies/business-ai/#cost"
         ]
+      },
+      {
+        "sha256": "40d632e27f64df41ebe554bbb7545c18aaa053390e79108df22549cd575df470",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-time-savings/#overtime"
+        ]
       }
     ]
   },
   "ar/tools/index.html": {
-    "prose_sha256": "4d845cc3d3d4df1db1c343cb9e676d99a79905475ecaa320041ccebddc2faa89",
+    "prose_sha256": "73996ccd639ae9007e1f1a3ff753fdbea219d933d878e8ecf65c2ed275ca4405",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/ar/tools/compare-ai-offers/",
@@ -14761,7 +14856,8 @@
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-evidence-v1.0.0/references/patterns.csv",
       "https://arxiv.org/abs/2506.07982",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/cost-sources-v1.0.0/guide/README.ar.md",
-      "https://a-samadi.com/ar/studies/business-ai/#cost"
+      "https://a-samadi.com/ar/studies/business-ai/#cost",
+      "https://a-samadi.com/ar/studies/ai-time-savings/#overtime"
     ],
     "passages": [
       {
@@ -14942,6 +15038,12 @@
         "sources": [
           "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/cost-sources-v1.0.0/guide/README.ar.md",
           "https://a-samadi.com/ar/studies/business-ai/#cost"
+        ]
+      },
+      {
+        "sha256": "436e02dacf73de72bed88c0cdecb3b7d2d5a1f957c9e0a0c57c5ae6b59a32e90",
+        "sources": [
+          "https://a-samadi.com/ar/studies/ai-time-savings/#overtime"
         ]
       }
     ]

@@ -23,7 +23,7 @@
       "author": {
         "@id": "https://a-samadi.com/#person"
       },
-      "dateModified": "2026-12-29T21:36:05+03:30",
+      "dateModified": "2026-12-30T16:02:13+03:30",
       "isAccessibleForFree": true,
       "breadcrumb": {
         "@id": "https://a-samadi.com/studies/ai-time-savings/#breadcrumbs"
@@ -174,7 +174,7 @@
 <div><div class="eyebrow">AI costs · Worked example</div>
 <h1>If AI saves 26 minutes a day, will you spend less?</h1>
 <p class="intro">Check where the clock stops. When a supplier bills each started half hour, cutting a task from 86 minutes to 60 saves one charge. Cutting it from 87 to 61 saves nothing on that bill.</p>
-<div class="actions"><a href="#results">Compare the bills</a> <a href="#next">Try your hours</a> <a href="#cite">Cite this example</a></div>
+<div class="actions"><a href="#results">Compare the bills</a> <a href="#next">Try your hours</a> <a href="#cite">Cite this example</a> <a href="#overtime">Why overtime can rise</a></div>
 <p class="by"><a href="https://a-samadi.com/about.html">Ahmadreza Samadi</a> · AI-assisted analysis and writing</p></div>
 <figure><table data-markdown-table><caption>Monthly cost in dollars, including AI</caption><thead><tr><th scope="col">Daily billing</th><th scope="col">Before</th><th scope="col">After</th></tr></thead><tbody><tr><th scope="row">Team A</th><td>900</td><td>750</td></tr>
 <tr><th scope="row">Team B</th><td>900</td><td>1035</td></tr></tbody></table>
@@ -202,6 +202,18 @@
 <p>A fixed salary can stay the same even if you free up hours. This calculation assumes a single rate with no minimum bill or included hours.</p>
 <p><a href="https://a-samadi.com/studies/ai-time-savings/Samadi-AI-Invoices-1.0.zip">Download the offline calculator, code and tests · ZIP</a></p>
 <p>Extract the ZIP and open English.html. Enter the number of days, then minutes before and after per day. Use a new line for each pattern. The calculator works offline.</p></section>
+<section class="narrow" id="overtime"><h2>Can AI save time and still increase overtime costs?</h2>
+<p>Yes. In Ahmadreza Samadi’s fictional example, AI cuts work from 18 to 16 hours, yet paid overtime rises from 2 to 3 hours. The team finishes early on the first day and works late on the second. Its deadlines prevent moving work between days.</p>
+<p>Suppose the team has 8 hours available each day at the same fixed salary. Each extra hour costs $40. Before AI the team works 9 hours on each day and spends $80 on overtime. The AI fee is $30 for both days together. The work and quality standard stay the same. Hours include checking and correcting the results.</p>
+<table data-markdown-table><caption>Cost for two days, excluding unchanged salaries</caption><thead><tr><th scope="col">Day 1 (h)</th><th scope="col">Day 2 (h)</th><th scope="col">Extra hours</th><th scope="col">Total ($)</th></tr></thead><tbody><tr><th scope="row">5</th><td>11</td><td>3</td><td>150</td></tr>
+<tr><th scope="row">6</th><td>10</td><td>2</td><td>110</td></tr>
+<tr><th scope="row">7</th><td>9</td><td>1</td><td>70</td></tr>
+<tr><th scope="row">8</th><td>8</td><td>0</td><td>30</td></tr></tbody></table>
+<p>With 5 hours on day one and 11 on day two, overtime costs $120. Including AI, the team spends $150, up $70. Split the same 16 hours evenly and it spends only $30, down $50. Reversing the days gives the same cost in each case.</p>
+<p>For a salaried team, first check which paid hours actually disappear. For each day, count only the hours above that day’s capacity. Multiply the reduction in those extra hours by the extra hourly cost and subtract the tool fee. If overtime stays the same, two hours saved still leave the team paying $30 more.</p>
+<p>These seven whole-hour splits each total 16 hours, with 5 to 11 hours on either day. They illustrate a cost assumption. Use actual paid hours if pay rules differ.</p>
+<p><a href="https://a-samadi.com/studies/ai-time-savings/overtime.csv">Compare the seven schedules (CSV)</a> · <a href="https://a-samadi.com/studies/ai-time-savings/Samadi-AI-Overtime-1.0.zip">Try the offline overtime calculator (ZIP)</a></p>
+<p>Extract the ZIP and open Samadi-AI-Overtime.html. Change the hours or the price. All calculations stay on your device.</p></section>
 <section class="narrow" id="review-time"><h2>Would two hours cover the reviews?</h2>
 <p>In a separate analysis, Ahmadreza Samadi counted change requests in 16 batches of 114 simulated retail conversations. At one minute per check, every batch fits a two-hour budget if a reviewer checks each conversation with changes once. None fits if the reviewer checks every request.</p>
 <table data-markdown-table><caption>Review time per batch at one minute per check</caption><thead><tr><th scope="col">What gets a check</th><th scope="col">Minutes</th><th scope="col">Batches within two hours</th></tr></thead><tbody><tr><th scope="row">Conversation with changes</th><td>95–106</td><td>16</td></tr>

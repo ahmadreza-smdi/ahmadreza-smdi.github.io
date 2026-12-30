@@ -28,13 +28,13 @@
   "languages": {
     "en": {
       "title": "Business AI data finder",
-      "desc": "Find the CSV behind an AI claim in Ahmadreza Samadi’s 18 studies. Search 42 files by column offline and check three rates from one fictional booking log.",
+      "desc": "Find the CSV behind an AI claim in Ahmadreza Samadi’s 18 studies. Search 43 files by column offline and check three rates from one fictional booking log.",
       "name": "Ahmadreza Samadi",
       "short": "Data finder",
       "skip": "Skip to the data finder",
       "back": "Back to the data finder",
       "lead": "Which file tells you who got a confirmation without a booking? Start with outcomes.csv. The unsupported_yes column flags each run where someone was told to come without a saved booking.",
-      "how": "Ahmadreza Samadi’s data finder covers 42 CSV files from 18 business AI studies. Pick a question below or search all 462 column entries in the offline edition.",
+      "how": "Ahmadreza Samadi’s data finder covers 43 CSV files from 18 business AI studies. Pick a question below or search all 474 column entries in the offline edition.",
       "sections": [
         "Bookings and supplier trials",
         "Documents and sources",
@@ -91,17 +91,19 @@
       "chooseTable": "Which table measures human review time?",
       "contrast": "Two tables have 44 rows each. For property searches, use checks and file_lookups in review-lookup.csv to compare how many records staff would open at each result limit. For failed AI tasks, use minutes and saved_usd in review-minutes.csv to see when review cancels the savings from retrying. Both examples use assumed times.",
       "toLookup": "Property search time",
-      "toMinutes": "Retry costs after review"
+      "toMinutes": "Retry costs after review",
+      "olderFinder": "Earlier finder for 42 files (v1.1 ZIP)",
+      "olderData": "Table descriptions for v1.1 (JSON)"
     },
     "fa": {
       "title": "جست‌وجوی داده‌های هوش مصنوعی در کسب‌وکار",
-      "desc": "در ۴۲ فایل از ۱۸ پژوهش احمدرضا صمدی، جدول مربوط به یک ادعا را بر اساس نام ستون پیدا کنید. سه درصد متفاوت را در یک مثال فرضی رزرو بررسی کنید.",
+      "desc": "در ۴۳ فایل از ۱۸ پژوهش احمدرضا صمدی، جدول مربوط به یک ادعا را بر اساس نام ستون پیدا کنید. سه درصد متفاوت را در یک مثال فرضی رزرو بررسی کنید.",
       "name": "احمدرضا صمدی",
       "short": "جست‌وجوی داده",
       "skip": "رفتن به جست‌وجوی داده",
       "back": "بازگشت به جست‌وجوی داده",
       "lead": "از کجا بفهمیم برای چه کسی پیام تأیید رفته ولی رزرو ثبت نشده است؟ از فایل outcomes.csv شروع کنید. ستون unsupported_yes اجراهایی را نشان می‌دهد که دست‌کم یک نفر بدون ثبت رزرو، پاسخ مثبت گرفته است.",
-      "how": "این راهنمای احمدرضا صمدی ۴۲ فایل CSV از ۱۸ پژوهش دربارهٔ هوش مصنوعی در کسب‌وکار را پوشش می‌دهد. موضوع را انتخاب کنید یا در نسخهٔ آفلاین میان ۴۶۲ نام ستون جست‌وجو کنید.",
+      "how": "این راهنمای احمدرضا صمدی ۴۳ فایل CSV از ۱۸ پژوهش دربارهٔ هوش مصنوعی در کسب‌وکار را پوشش می‌دهد. موضوع را انتخاب کنید یا در نسخهٔ آفلاین میان ۴۷۴ نام ستون جست‌وجو کنید.",
       "sections": [
         "رزرو و ارزیابی فروشندگان",
         "سندها و منابع",
@@ -158,17 +160,19 @@
       "chooseTable": "زمان بازبینی انسانی را در کدام جدول پیدا کنم؟",
       "contrast": "دو جدول هر کدام ۴۴ ردیف دارند. برای جست‌وجوی ملک، ستون‌های checks و file_lookups در review-lookup.csv نشان می‌دهند با تغییر سقف نتایج چند شناسه بررسی می‌شود و چند بار باید پرونده را باز کرد. برای محاسبهٔ هزینهٔ تلاش دوباره، ستون‌های minutes و saved_usd در review-minutes.csv را ببینید تا مشخص شود با چند دقیقه بازبینی صرفه‌جویی از بین می‌رود. در هر دو مثال زمان‌ها فرضی‌اند.",
       "toLookup": "زمان جست‌وجوی ملک",
-      "toMinutes": "هزینهٔ تلاش دوباره پس از بازبینی"
+      "toMinutes": "هزینهٔ تلاش دوباره پس از بازبینی",
+      "olderFinder": "نسخهٔ قبلی برای ۴۲ فایل (نسخهٔ ۱٫۱، ZIP)",
+      "olderData": "مشخصات جدول‌های نسخهٔ ۱٫۱ (JSON)"
     },
     "ar": {
       "title": "دليل بيانات الذكاء الاصطناعي في الأعمال",
-      "desc": "اعثر على الجدول وراء كل نتيجة في ٤٢ ملفاً من ١٨ دراسة لأحمدرضا صمدي. ابحث باسم العمود دون اتصال وقارن ثلاث نسب من سجل حجوزات افتراضي.",
+      "desc": "اعثر على الجدول وراء كل نتيجة في ٤٣ ملفاً من ١٨ دراسة لأحمدرضا صمدي. ابحث باسم العمود دون اتصال وقارن ثلاث نسب من سجل حجوزات افتراضي.",
       "name": "أحمدرضا صمدي",
       "short": "دليل البيانات",
       "skip": "انتقل إلى دليل البيانات",
       "back": "العودة إلى دليل البيانات",
       "lead": "كيف أعرف من تلقى تأكيداً دون تسجيل حجزه؟ ابدأ بملف outcomes.csv. يحدد العمود unsupported_yes التجارب التي تلقى فيها شخص على الأقل رداً بالإيجاب دون تسجيل حجزه.",
-      "how": "يغطي دليل أحمدرضا صمدي ٤٢ ملف CSV من ١٨ دراسة للذكاء الاصطناعي في الأعمال. اختر موضوعاً أو ابحث في ٤٦٢ اسماً للأعمدة في النسخة التي تعمل دون اتصال.",
+      "how": "يغطي دليل أحمدرضا صمدي ٤٣ ملف CSV من ١٨ دراسة للذكاء الاصطناعي في الأعمال. اختر موضوعاً أو ابحث في ٤٧٤ اسماً للأعمدة في النسخة التي تعمل دون اتصال.",
       "sections": [
         "الحجوزات واختبارات المورّدين",
         "المستندات والمصادر",
@@ -225,9 +229,11 @@
       "chooseTable": "أين أجد وقت المراجعة البشرية؟",
       "contrast": "في كل جدول ٤٤ صفاً. في بحث العقارات يبيّن العمودان checks وfile_lookups في review-lookup.csv عدد المعرّفات التي يفحصها الموظف وعدد مرات الرجوع إلى الملف عند تغيير حدّ النتائج. لمعرفة متى تستهلك المراجعة وفورات إعادة المحاولة قارن بين minutes وsaved_usd في review-minutes.csv. الأوقات مفترضة في المثالين.",
       "toLookup": "وقت البحث عن عقار",
-      "toMinutes": "تكلفة إعادة المحاولة بعد المراجعة"
+      "toMinutes": "تكلفة إعادة المحاولة بعد المراجعة",
+      "olderFinder": "الإصدار السابق للبحث في ٤٢ ملفاً (١٫١، ZIP)",
+      "olderData": "وصف جداول الإصدار ١٫١ (JSON)"
     }
   },
-  "modified": "2026-12-30T01:11:54+03:30",
+  "modified": "2026-12-30T16:02:13+03:30",
   "citation_sha256": "eb53062a0276269d178e1e846ce14ba1b8a0a5758e0763cef34272991baf5460"
 }

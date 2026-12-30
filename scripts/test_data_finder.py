@@ -81,12 +81,24 @@ class FinderTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'study CSV coverage'):
             finder.verify_coverage(finder.ROOT, tables[:-1] + [changed], editions)
 
+    def test_overtime_edition(self):
+        path = finder.ROOT / finder.ROUTE
+        earlier = json.loads((path / 'datapackage.json').read_bytes())['resources']
+        tables = finder.catalogue(finder.ROOT)
+        self.assertEqual(tables[:-1], earlier)
+        added = tables[-1]
+        self.assertEqual(added['path'], SITE + 'studies/ai-time-savings/overtime.csv')
+        self.assertEqual(added['recordCount'], 7)
+        self.assertEqual(len(added['schema']['fields']), 12)
+        self.assertEqual(len(added['sources']), 3)
+        self.assertEqual(set(added['rowMeaning']), set(finder.LANG))
+
     def test_web_and_local_edition(self):
         files = finder.outputs(finder.ROOT)
         tables = json.loads((finder.ROOT / finder.ROUTE / finder.SOURCE).read_bytes())['resources']
         addresses = [r['path'] for r in tables]
-        self.assertEqual(len(set(addresses)), 42)
-        self.assertEqual(sum(len(r['schema']['fields']) for r in tables), 462)
+        self.assertEqual(len(set(addresses)), 43)
+        self.assertEqual(sum(len(r['schema']['fields']) for r in tables), 474)
         with ZipFile(BytesIO(files[finder.ROUTE + finder.KIT])) as z:
             self.assertEqual(len(z.namelist()), 3)
             for lang, prefix in finder.LANG.items():

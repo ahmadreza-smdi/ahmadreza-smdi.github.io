@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/tools/"
 language: "fa"
 title: "ابزارهای ارزیابی هوش مصنوعی در کسب‌وکار | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T15:29:03+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T16:02:13+03:30"}]
 ---
 
 # ابزارهای ارزیابی هوش مصنوعی در کسب‌وکار
@@ -67,6 +67,8 @@ dates: [{"entity": "https://a-samadi.com/fa/tools/#page", "datePublished": "2026
 [بازبینی انسانی به تفکیک کار](https://a-samadi.com/fa/tools/ai-agent-review-budget/) · در یک مثال، ظرفیت ۹۷ بررسی برای تیم مشترک کافی است. با سهم جداگانه، همان کارها به ۱۰۱ بررسی نیاز دارند. اثر گروه‌بندی کارهای خودتان را بسنجید.
 
 هزینهٔ همهٔ تلاش‌ها و بازبینی انسانی را با هم جمع کنید و بر تعداد نتایج پذیرفته‌شدهٔ یکتا تقسیم کنید. برای هر دو گزینه نوع کار و معیار پذیرش را ثابت نگه دارید. اگر هیچ نتیجه‌ای پذیرفته نشد، هزینهٔ واحد قابل محاسبه نیست.
+
+تیم با هوش مصنوعی دو ساعت وقت آزاد کرد. چرا هزینه ۷۰ دلار بیشتر شد؟ در این مثال فرضی، کار بیشتری به روز شلوغ‌تر افتاد. [مقایسهٔ هزینهٔ اضافه‌کاری برای تیمی با حقوق ثابت](https://a-samadi.com/fa/studies/ai-time-savings/#overtime)
 
 ## وقتی یک آزمون چهار بار اجرا می‌شود، هزینهٔ هر کار انجام‌شده چقدر است؟
 

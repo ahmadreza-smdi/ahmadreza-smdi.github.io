@@ -1,9 +1,11 @@
 {
   "published": "2026-12-29T01:04:09+03:30",
-  "modified": "2026-12-29T21:36:05+03:30",
+  "modified": "2026-12-30T16:02:13+03:30",
   "hashes": {
     "schedules.csv": "a9654a4afdef19f207d342069eafa765507957f2d435879209ce6f5eea79c19b",
-    "Samadi-AI-Invoices-1.0.zip": "a19c9ef5cde0d33148f999ecf47ad3d24ce93d0bbcaddcb7b905c4cfcad4a5e5"
+    "Samadi-AI-Invoices-1.0.zip": "a19c9ef5cde0d33148f999ecf47ad3d24ce93d0bbcaddcb7b905c4cfcad4a5e5",
+    "overtime.csv": "e4b99d335e4c7a5a029735f768fa7d7e2434ed52460552425667683cc29b211d",
+    "Samadi-AI-Overtime-1.0.zip": "7e6effb08c69b67ef87b033d9f32b6119d0eeb6a75c4ea040b1dfaf5bee8a9b1"
   },
   "digits": {
     "en": "0123456789",
@@ -101,6 +103,20 @@
         "guide": "Compare two passing runs",
         "source": "Download data and the offline reader",
         "rates": "Calculate error rates by tool call and by run"
+      },
+      "overtime": {
+        "jump": "Why overtime can rise",
+        "question": "Can AI save time and still increase overtime costs?",
+        "answer": "Yes. In Ahmadreza Samadi’s fictional example, AI cuts work from 18 to 16 hours, yet paid overtime rises from 2 to 3 hours. The team finishes early on the first day and works late on the second. Its deadlines prevent moving work between days.",
+        "terms": "Suppose the team has 8 hours available each day at the same fixed salary. Each extra hour costs $40. Before AI the team works 9 hours on each day and spends $80 on overtime. The AI fee is $30 for both days together. The work and quality standard stay the same. Hours include checking and correcting the results.",
+        "caption": "Cost for two days, excluding unchanged salaries",
+        "columns": "Day 1 (h)~Day 2 (h)~Extra hours~Total ($)",
+        "compare": "With 5 hours on day one and 11 on day two, overtime costs $120. Including AI, the team spends $150, up $70. Split the same 16 hours evenly and it spends only $30, down $50. Reversing the days gives the same cost in each case.",
+        "rule": "For a salaried team, first check which paid hours actually disappear. For each day, count only the hours above that day’s capacity. Multiply the reduction in those extra hours by the extra hourly cost and subtract the tool fee. If overtime stays the same, two hours saved still leave the team paying $30 more.",
+        "limit": "These seven whole-hour splits each total 16 hours, with 5 to 11 hours on either day. They illustrate a cost assumption. Use actual paid hours if pay rules differ.",
+        "data": "Compare the seven schedules (CSV)",
+        "kit": "Try the offline overtime calculator (ZIP)",
+        "open": "Extract the ZIP and open Samadi-AI-Overtime.html. Change the hours or the price. All calculations stay on your device."
       }
     },
     "fa": {
@@ -193,6 +209,20 @@
         "guide": "مقایسهٔ دو اجرای قبول‌شده",
         "source": "دریافت داده‌ها و نمایشگر آفلاین",
         "rates": "محاسبهٔ نرخ خطا به‌ازای هر فراخوانی ابزار و هر اجرا"
+      },
+      "overtime": {
+        "jump": "چرا اضافه‌کاری بیشتر می‌شود؟",
+        "question": "چرا با وجود صرفه‌جویی در زمان با هوش مصنوعی، هزینهٔ اضافه‌کاری بیشتر می‌شود؟",
+        "answer": "در مثال فرضی احمدرضا صمدی، هوش مصنوعی زمان کار را از ۱۸ به ۱۶ ساعت کاهش می‌دهد، اما اضافه‌کاری از ۲ به ۳ ساعت می‌رسد. تیم روز اول زودتر تمام می‌کند و روز دوم بیشتر می‌ماند. مهلت تحویل اجازه نمی‌دهد کار را بین دو روز جابه‌جا کنیم.",
+        "terms": "فرض کنید با حقوق ثابت، هر روز ۸ ساعت برای این کار وقت داریم. هر ساعت اضافه‌کاری ۴۰ دلار هزینه دارد. پیش از استفاده از هوش مصنوعی، تیم هر روز ۹ ساعت کار می‌کند و جمع هزینهٔ اضافه‌کاری ۸۰ دلار است. هزینهٔ ابزار برای هر دو روز روی هم ۳۰ دلار است. حجم کار و معیار کیفیت ثابت است و زمان بررسی و اصلاح را هم شمرده‌ایم.",
+        "caption": "هزینهٔ دو روز بدون حقوق ثابت که تغییری نکرده است",
+        "columns": "روز اول (ساعت)~روز دوم (ساعت)~اضافه‌کاری (ساعت)~جمع (دلار)",
+        "compare": "با ۵ ساعت کار در روز اول و ۱۱ ساعت در روز دوم، اضافه‌کاری ۱۲۰ دلار هزینه دارد. با احتساب ابزار، جمع هزینه ۱۵۰ دلار می‌شود، یعنی ۷۰ دلار بیشتر از قبل. اگر همان ۱۶ ساعت به‌طور مساوی تقسیم شود، فقط ۳۰ دلار می‌پردازیم، یعنی ۵۰ دلار کمتر از قبل. با جابه‌جایی دو روز هزینهٔ هر حالت ثابت می‌ماند.",
+        "rule": "برای تیمی با حقوق ثابت، اول ببینید هزینهٔ کدام ساعت‌ها واقعاً حذف می‌شود. در هر روز فقط ساعت‌های بیشتر از ظرفیت همان روز را بشمارید. کاهش مجموع اضافه‌کاری را در هزینهٔ هر ساعت اضافه ضرب کنید و هزینهٔ ابزار را کم کنید. اگر اضافه‌کاری ثابت بماند، با دو ساعت صرفه‌جویی در زمان هنوز ۳۰ دلار بیشتر می‌پردازید.",
+        "limit": "در این هفت حالت، کار هر روز بین ۵ تا ۱۱ ساعت کامل است و مجموع دو روز ۱۶ ساعت می‌شود. این روش پرداخت فرضی است. اگر شیوهٔ پرداخت شما فرق دارد، از اضافه‌کاری پرداخت‌شدهٔ واقعی استفاده کنید.",
+        "data": "مقایسهٔ هفت برنامهٔ کاری (CSV)",
+        "kit": "محاسبهٔ آفلاین هزینهٔ اضافه‌کاری (ZIP)",
+        "open": "فایل فشرده را استخراج کنید. فایل Samadi-AI-Overtime.html را باز کنید و فارسی را انتخاب کنید. ساعت‌ها یا قیمت را تغییر دهید. محاسبه روی دستگاه شما انجام می‌شود."
       }
     },
     "ar": {
@@ -285,6 +315,20 @@
         "guide": "قارن محاولتين ناجحتين",
         "source": "تنزيل البيانات والعارض للعمل دون اتصال",
         "rates": "احسب معدل الخطأ لكل استدعاء أداة ولكل تجربة"
+      },
+      "overtime": {
+        "jump": "لماذا قد تزيد ساعات العمل الإضافي؟",
+        "question": "هل يمكن أن يوفر الذكاء الاصطناعي الوقت ويزيد تكلفة العمل الإضافي؟",
+        "answer": "نعم. في مثال أحمدرضا صمدي الافتراضي، يقلل الذكاء الاصطناعي وقت العمل من ١٨ إلى ١٦ ساعة، لكن ساعات العمل الإضافي المدفوعة ترتفع من ساعتين إلى ٣ ساعات. ينتهي الفريق مبكرا في اليوم الأول ويعمل وقتا أطول في الثاني. لا تسمح مواعيد التسليم بنقل العمل بين اليومين.",
+        "terms": "نفترض أن الراتب الثابت يغطي ٨ ساعات متاحة يوميا لهذا العمل، وأن كل ساعة إضافية تكلف ٤٠ دولارا. قبل استخدام الأداة يعمل الفريق ٩ ساعات كل يوم ويدفع ٨٠ دولارا للعمل الإضافي خلال اليومين. تكلفة الأداة ٣٠ دولارا لليومين معا. حجم العمل ومعيار الجودة ثابتان والساعات تشمل المراجعة والتصحيح.",
+        "caption": "تكلفة اليومين باستثناء الرواتب الثابتة التي لم تتغير",
+        "columns": "اليوم الأول (ساعة)~اليوم الثاني (ساعة)~الساعات الإضافية~المجموع (دولار)",
+        "compare": "عند العمل ٥ ساعات في اليوم الأول و١١ ساعة في الثاني، تبلغ تكلفة العمل الإضافي ١٢٠ دولارا. مع الأداة يصبح المجموع ١٥٠ دولارا، بزيادة ٧٠ دولارا. إذا توزعت الساعات الـ١٦ بالتساوي تصبح التكلفة ٣٠ دولارا فقط، بتوفير ٥٠ دولارا. عكس ترتيب اليومين لا يغير تكلفة أي حالة.",
+        "rule": "للفريق الذي يتقاضى رواتب ثابتة، تحقق أولا من الساعات التي لم تعد تدفع مقابلها. احسب لكل يوم الساعات التي تتجاوز طاقته فقط. اضرب الانخفاض في مجموع الساعات الإضافية في تكلفة الساعة الإضافية واطرح رسوم الأداة. إذا لم تتغير الساعات الإضافية فستدفع ٣٠ دولارا أكثر رغم توفير ساعتين.",
+        "limit": "في هذه الحالات السبع يتراوح العمل بين ٥ و١١ ساعة كاملة في اليوم بمجموع ١٦ ساعة. طريقة الدفع مفترضة. إذا اختلف نظامكم فاستخدموا ساعات العمل الإضافي المدفوعة فعليا.",
+        "data": "مقارنة الجداول السبعة (CSV)",
+        "kit": "حاسبة تكلفة العمل الإضافي دون اتصال (ZIP)",
+        "open": "فك ضغط الملف وافتح Samadi-AI-Overtime.html واختر العربية. غيّر الساعات أو السعر. تجري الحسابات على جهازك."
       }
     }
   },

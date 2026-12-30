@@ -194,6 +194,10 @@
         "credit": "Barres et al. · original benchmark",
         "guide": "Which studies share test data?",
         "review": "Include human review in the bill"
+      },
+      "overtime": {
+        "teaser": "Your team saved two hours with AI. Why did the bill go up by $70? In a fictional two-day trial, the work moved to the busier day.",
+        "link": "Compare overtime costs for a salaried team"
       }
     },
     "fa": {
@@ -333,6 +337,10 @@
         "credit": "آزمون اصلی از Barres و همکاران",
         "guide": "کدام تحلیل‌ها دادهٔ آزمون مشترک دارند؟",
         "review": "محاسبه با احتساب زمان بازبینی انسانی"
+      },
+      "overtime": {
+        "teaser": "تیم با هوش مصنوعی دو ساعت وقت آزاد کرد. چرا هزینه ۷۰ دلار بیشتر شد؟ در این مثال فرضی، کار بیشتری به روز شلوغ‌تر افتاد.",
+        "link": "مقایسهٔ هزینهٔ اضافه‌کاری برای تیمی با حقوق ثابت"
       }
     },
     "ar": {
@@ -472,10 +480,14 @@
         "credit": "الاختبار الأصلي من Barres وزملائه",
         "guide": "أي التحليلات تستخدم بيانات الاختبار نفسها؟",
         "review": "أضف تكلفة المراجعة البشرية"
+      },
+      "overtime": {
+        "teaser": "وفّر الفريق ساعتين بالذكاء الاصطناعي. لماذا زادت التكلفة ٧٠ دولارا؟ في هذا المثال الافتراضي تركز مزيد من العمل في اليوم الأكثر ازدحاما.",
+        "link": "مقارنة تكلفة العمل الإضافي لفريق برواتب ثابتة"
       }
     }
   },
-  "modified": "2026-12-30T15:29:03+03:30",
+  "modified": "2026-12-30T16:02:13+03:30",
   "finish": {
     "floorCents": 500,
     "ceilingCents": 600,

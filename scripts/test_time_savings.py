@@ -12,6 +12,26 @@ class WorkloadTests(unittest.TestCase):
     def setUp(self):
         self.meta = json.loads((study.ROOT / 'locales/time-savings.json').read_bytes())
 
+    def test_overtime(self):
+        rows = study.overtime_rows(study.ROOT, self.meta)
+        self.assertEqual([x[-1] for x in rows], [150, 110, 70, 30, 70, 110, 150])
+        for lang, prefix in study.LOCALES.items():
+            body = study.overtime_example(study.ROOT, self.meta, lang)
+            self.assertEqual(body.count('scope="row"'), 4)
+            self.assertEqual(body.count('href='), 2)
+            page = study.ROOT / prefix / study.ROUTE / 'index.html'
+            self.assertIn(body, page.read_text(encoding='utf-8'))
+            link = study.HOST + prefix + study.ROUTE + '#overtime'
+            self.assertIn(link, (study.ROOT / prefix / 'tools/index.html').read_text(encoding='utf-8'))
+
+    def test_overtime_file_change(self):
+        with tempfile.TemporaryDirectory() as td:
+            out = Path(td) / study.ROUTE / 'overtime.csv'
+            out.parent.mkdir(parents=True)
+            out.write_text('other', encoding='utf-8')
+            with self.assertRaisesRegex(ValueError, 'overtime package'):
+                study.overtime_rows(Path(td), self.meta)
+
     def test_outcomes(self):
         self.assertEqual(study.review_batches(study.ROOT, self.meta),
                          [(95, 106, 16), (136, 159, 0), (152, 190, 0), (104, 139, 8)])

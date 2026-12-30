@@ -298,6 +298,9 @@ def render(root, config, lang):
                          f'<a href="{checklist}#teams">{escape(checks["queues"])}</a></p>')
         if key == 'cost':
             parts.append(f'<p class="note">{e("method")}</p>')
+            overtime = d['overtime']
+            parts.append(f'<p>{escape(overtime["teaser"])} '
+                         f'<a href="{here}studies/ai-time-savings/#overtime">{escape(overtime["link"])}</a></p>')
         sections.append('\n'.join(parts) + '</section>\n')
         if key == 'cost':
             sections.append(repeat_section(root, config, lang))

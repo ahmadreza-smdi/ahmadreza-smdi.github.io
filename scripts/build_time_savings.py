@@ -178,6 +178,50 @@ def error_example(root, meta, lang):
             f'<p><a href="{rates}">{text("rates")}</a></p></section>')
 
 
+def overtime_rows(root, meta):
+    """Compare equal amounts of work with separate deadlines and unchanged salaries."""
+    from io import StringIO
+    from zipfile import ZipFile
+
+    source = root / ROUTE / 'overtime.csv'
+    archive = root / ROUTE / 'Samadi-AI-Overtime-1.0.zip'
+    for f in (source, archive):
+        require(hashlib.sha256(f.read_bytes()).hexdigest() == meta['hashes'][f.name],
+                'Recheck the overtime package')
+    with ZipFile(archive) as kit:
+        require(sorted(kit.namelist()) == ['Samadi-AI-Overtime.html', source.name]
+                and kit.testzip() is None and kit.read(source.name) == source.read_bytes(),
+                'Check the bundled overtime example')
+    rows = list(csv.DictReader(StringIO(source.read_text(encoding='utf-8'))))
+    require(len(rows) == 7, 'Expected seven two-day examples')
+    result = []
+    for first, row in enumerate(rows, 5):
+        second = 16 - first
+        hours = sum(max(0, day - 8) for day in (first, second))
+        total = hours * 40 + 30
+        expected = dict(day_1_hours=first, day_2_hours=second, covered_hours_per_day=8,
+                        before_day_1_hours=9, before_day_2_hours=9, extra_hour_usd=40,
+                        ai_fee_usd=30, overtime_hours_before=2, overtime_hours_after=hours,
+                        cost_before_usd=80, cost_after_usd=total, saved_usd=80 - total)
+        require(row == {k: str(v) for k, v in expected.items()}, 'Check overtime arithmetic')
+        result.append((first, second, hours, total))
+    return result
+
+
+def overtime_example(root, meta, lang):
+    d = meta['languages'][lang]['overtime']
+    e = lambda k: escape(d[k], quote=False)
+    digits = str.maketrans('0123456789', meta['digits'][lang])
+    data = [(str(i).translate(digits) for i in row) for row in overtime_rows(root, meta)[:4]]
+    grid = table(d['caption'], d['columns'].split('~'), data)
+    return (f'<section class="narrow" id="overtime"><h2>{e("question")}</h2>\n'
+            f'<p>{e("answer")}</p>\n<p>{e("terms")}</p>\n{grid}\n'
+            f'<p>{e("compare")}</p>\n<p>{e("rule")}</p>\n<p>{e("limit")}</p>\n'
+            f'<p><a href="{HOST + ROUTE}overtime.csv">{e("data")}</a> · '
+            f'<a href="{HOST + ROUTE}Samadi-AI-Overtime-1.0.zip">{e("kit")}</a></p>\n'
+            f'<p>{e("open")}</p></section>')
+
+
 def render(root, meta, lang, rows):
     here = HOST + LOCALES[lang]
     url = here + ROUTE
@@ -225,6 +269,7 @@ def render(root, meta, lang, rows):
     anchors = ' '.join(link('#' + target, label) for target, label in
                        [('results', 'cta'), ('next', 'try'), ('cite', 'cite')])
 
+    anchors += ' <a href="#overtime">' + escape(d['overtime']['jump']) + '</a>'
     pair = [rows[-1], rows[0]]
     def money(amount):
         require(int(amount) % 100 == 0, 'Review whole dollar display')
@@ -273,6 +318,7 @@ def render(root, meta, lang, rows):
 <p>{e('limit')}</p>
 <p>{link(HOST+ROUTE+'Samadi-AI-Invoices-1.0.zip','rebuild')}</p>
 <p>{e('unzip')}</p></section>
+{overtime_example(root, meta, lang)}
 {review_example(root, meta, lang)}
 {error_example(root, meta, lang)}
 <section class="narrow" id="method"><h2>{e('method')}</h2>
