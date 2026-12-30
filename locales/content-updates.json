@@ -554,19 +554,19 @@
     "reason": "Linked the check for duplicate model costs in a supplier report."
   },
   "tools/ai-pilot-checklist/index.html": {
-    "dateModified": "2026-12-30T11:04:29+03:30",
-    "sourceCommit": "c4e1f2ea0e591ea038855a0fa7192b384e855223",
-    "reason": "Compare a larger batch that fits with a smaller one that exceeds a review team’s capacity."
+    "dateModified": "2026-12-30T12:03:26+03:30",
+    "sourceCommit": "873ee4014425256ad5a6a119e83ceb91d1e0832d",
+    "reason": "Check whether repeated request IDs change the cost of a pilot."
   },
   "fa/tools/ai-pilot-checklist/index.html": {
-    "dateModified": "2026-12-30T11:04:29+03:30",
-    "sourceCommit": "c4e1f2ea0e591ea038855a0fa7192b384e855223",
-    "reason": "Compare a larger batch that fits with a smaller one that exceeds a review team’s capacity."
+    "dateModified": "2026-12-30T12:03:26+03:30",
+    "sourceCommit": "873ee4014425256ad5a6a119e83ceb91d1e0832d",
+    "reason": "Check whether repeated request IDs change the cost of a pilot."
   },
   "ar/tools/ai-pilot-checklist/index.html": {
-    "dateModified": "2026-12-30T11:04:29+03:30",
-    "sourceCommit": "c4e1f2ea0e591ea038855a0fa7192b384e855223",
-    "reason": "Compare a larger batch that fits with a smaller one that exceeds a review team’s capacity."
+    "dateModified": "2026-12-30T12:03:26+03:30",
+    "sourceCommit": "873ee4014425256ad5a6a119e83ceb91d1e0832d",
+    "reason": "Check whether repeated request IDs change the cost of a pilot."
   },
   "tools/business-ai-data/index.html": {
     "dateModified": "2026-12-30T01:11:54+03:30",
