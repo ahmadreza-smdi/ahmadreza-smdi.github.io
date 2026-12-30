@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/tools/"
 language: "fa"
 title: "ابزارهای ارزیابی هوش مصنوعی در کسب‌وکار | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T11:04:29+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T12:52:13+03:30"}]
 ---
 
 # ابزارهای ارزیابی هوش مصنوعی در کسب‌وکار
@@ -73,6 +73,8 @@ dates: [{"entity": "https://a-samadi.com/fa/tools/#page", "datePublished": "2026
 [نرخ خطای ابزار](https://a-samadi.com/fa/tools/ai-tool-error-rate/) · پاسخ‌های ابزار و شناسهٔ گفت‌وگوها را دارید. درصد فراخوانی‌های خطادار را با درصد گفت‌وگوهایی مقایسه کنید که دست‌کم یک خطا داشته‌اند.
 
 [تکرار آزمون دستیار پشتیبانی](https://a-samadi.com/fa/tools/ai-support-retest/) · هر کار را چهار بار آزموده‌اید. ببینید در چند مورد دستیار پس از دو موفقیت، در یکی از دو آزمون بعدی شکست خورده است.
+
+[پس از سه موفقیت، آزمون چهارم چه خطاهایی را آشکار کرد؟](https://a-samadi.com/fa/studies/ai-vendor-scorecard/#fourth-check)
 
 [بررسی موجودی برای دو سفارش](https://a-samadi.com/fa/tools/ai-inventory-check/) · موجودی برای هر سفارش به‌تنهایی کافی است. مقدار رزروشده را کم کنید و ببینید می‌توانید تحویل هر دو سفارش را هم‌زمان تأیید کنید یا نه.
 

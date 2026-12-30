@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/tools/"
 language: "en"
 title: "AI evaluation tools for business | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T11:04:29+03:30"}]
+dates: [{"entity": "https://a-samadi.com/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T12:52:13+03:30"}]
 ---
 
 # AI evaluation tools for business
@@ -73,6 +73,8 @@ Extract the files and open English.html. Compare 75 and 74 shared results, or le
 [Tool error rate](https://a-samadi.com/tools/ai-tool-error-rate/) · You have tool replies and conversation IDs. Compare the share of calls with an error to the share of conversations affected.
 
 [Retest a support agent](https://a-samadi.com/tools/ai-support-retest/) · You ran each task four times. Check how often an agent that passed twice failed on a later run.
+
+[What did the fourth test catch after three passes?](https://a-samadi.com/studies/ai-vendor-scorecard/#fourth-check)
 
 [Check a stock promise](https://a-samadi.com/tools/ai-inventory-check/) · Two orders fit separately. Subtract existing reservations and test whether you can promise both orders at once.
 

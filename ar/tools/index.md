@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/tools/"
 language: "ar"
 title: "أدوات تقييم الذكاء الاصطناعي للأعمال | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T11:04:29+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T12:52:13+03:30"}]
 ---
 
 # أدوات تقييم الذكاء الاصطناعي للأعمال
@@ -73,6 +73,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/#page", "datePublished": "2026
 [معدل أخطاء الأدوات](https://a-samadi.com/ar/tools/ai-tool-error-rate/) · لديك ردود الأدوات ومعرّفات المحادثات. قارن نسبة الاستدعاءات التي أعادت خطأ بنسبة المحادثات التي ظهر فيها خطأ واحد على الأقل.
 
 [إعادة اختبار وكيل الدعم](https://a-samadi.com/ar/tools/ai-support-retest/) · جرّبت كل مهمة أربع مرات. افحص عدد المهام التي نجح فيها الوكيل مرتين ثم أخفق في إحدى المحاولتين التاليتين.
+
+[بعد ثلاثة نجاحات، ما الأخطاء التي كشفها الاختبار الرابع؟](https://a-samadi.com/ar/studies/ai-vendor-scorecard/#fourth-check)
 
 [التحقق من الكمية المتاحة لطلبين](https://a-samadi.com/ar/tools/ai-inventory-check/) · تكفي الكمية لكل طلب على حدة. اطرح الكمية المحجوزة وتحقّق من إمكان تأكيد الطلبين معًا.
 

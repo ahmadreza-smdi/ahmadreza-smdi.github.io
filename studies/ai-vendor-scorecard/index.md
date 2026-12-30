@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-vendor-scorecard/"
 language: "en"
 title: "AI vendor scorecard for tied results | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-30T04:00:10+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-30T12:52:13+03:30"}]
 ---
 
 AI vendor scorecard · Fictional trial
@@ -180,6 +180,18 @@ Passes in four runs of each task
 Read a row as one possible report. In the first row, every task fails once. In the last, the fee is wrong three times. If the assistant can charge a customer, ask to see the fee checks even when the overall scores match.
 
 Ask for the task ID, run number and result. To try the last row, enter two tasks with four passes, one with a single pass and zero in the other fields. [Try the support retest calculator](https://a-samadi.com/tools/ai-support-retest/)
+
+## Can an AI support agent pass three tests and fail the fourth?
+
+Yes. In Ahmadreza Samadi’s analysis of a τ²-bench telecom simulation, GPT-4.1 passed the first three tests on 26 of 114 tasks. On the fourth test it failed 4 of those 26.
+
+Start with the 30 tasks that passed twice. The third test caught 4 failures. Stopping there would have left 4 more failures unseen. Reverse the last two tests and 3 of 25 tasks fail only at the end. The same 22 tasks pass all four tests.
+
+Ask for the task IDs and every run. Decide in advance which run to reserve. These results reuse the same simulated tasks and cannot predict how often a customer will receive a wrong answer.
+
+[Swap the tests or use your own scores offline (ZIP)](https://a-samadi.com/studies/ai-vendor-scorecard/Samadi-Fourth-Run-1.0.zip) · [Compare 48 test orders (CSV)](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/c096ee099f8fc2f37ebefce9fd5d54820fe1773e/examples/fourth-run/fourth-run.csv)
+
+Open Fourth.html after extracting the ZIP. This exploratory analysis uses archived scores and has no independent review. [Check the original counts](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/657ab1e62a5e04168c88f495a1d2d6c5c6566cb5/references/patterns.csv) · [Read the benchmark paper](https://arxiv.org/abs/2506.07982)
 
 If one lost answer matters more than four fixes, which file do you open first? In a fictional help centre, one question about a cracked cup can settle the choice. [Try two review orders on the same six questions](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#review-order)
 

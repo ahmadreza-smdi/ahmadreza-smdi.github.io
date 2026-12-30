@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/studies/ai-vendor-scorecard/"
 language: "ar"
 title: "مقارنة مورّدي الذكاء الاصطناعي عند التعادل | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-30T04:00:10+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-30T12:52:13+03:30"}]
 ---
 
 بطاقة تقييم مورّدي الذكاء الاصطناعي · اختبار افتراضي
@@ -180,6 +180,18 @@ dates: [{"entity": "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#page", 
 يمثّل كل صف تقريرًا محتملًا. في الصف الأول يخطئ المساعد مرة في كل مهمة. وفي الصف الأخير يخطئ في الرسوم ثلاث مرات. إذا كان المساعد يستطيع تحصيل المال من العميل، فاطلب نتائج التحقق من الرسوم حتى لو تساوت الدرجات الإجمالية.
 
 اطلب معرّف المهمة ورقم المحاولة والنتيجة. لتجربة الصف الأخير، أدخل مهمتين نجحتا أربع مرات ومهمة نجحت مرة واحدة، وضع صفرًا في بقية الخانات. [جرّب حاسبة إعادة اختبار مساعد الدعم](https://a-samadi.com/ar/tools/ai-support-retest/)
+
+## هل يمكن أن ينجح مساعد خدمة العملاء بالذكاء الاصطناعي ثلاث مرات ويخفق في الرابعة؟
+
+نعم. حلّل أحمدرضا صمدي نتائج محاكاة لدعم عملاء الاتصالات في τ²-bench. اجتاز نموذج GPT-4.1 الاختبارات الثلاثة الأولى في ٢٦ مهمة من أصل ١١٤. وفي الاختبار الرابع أخفق في ٤ من تلك المهام البالغ عددها ٢٦.
+
+ابدأ بالمهام التي نجح فيها المساعد مرتين وعددها ٣٠. كشف الاختبار الثالث ٤ أخطاء. ولو توقفنا عنده لما اكتشفنا ٤ أخطاء أخرى. وعند تبديل ترتيب الاختبارين الأخيرين، ظهر الإخفاق في الاختبار الأخير وحده في ٣ مهام من أصل ٢٥. وفي الحالتين نجح المساعد في المهام نفسها وعددها ٢٢ في الاختبارات الأربعة.
+
+اطلب من المورّد معرّف كل مهمة ونتائج جميع المحاولات. حدّد مسبقًا أيّ محاولة ستحتفظ بها للفحص الأخير. هذه قياسات متكررة للمهام نفسها في محاكاة ولا تتنبأ بمعدل الخطأ في الرد على العملاء الفعليين.
+
+[بدّل الترتيب أو اختبر بياناتك دون اتصال (ZIP)](https://a-samadi.com/studies/ai-vendor-scorecard/Samadi-Fourth-Run-1.0.zip) · [قارن ٤٨ حالة (CSV)](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/c096ee099f8fc2f37ebefce9fd5d54820fe1773e/examples/fourth-run/fourth-run.csv)
+
+بعد فكّ الضغط افتح Fourth.html واختر العربية. يستند هذا التحليل الاستكشافي إلى نتائج مؤرشفة ولم يخضع لمراجعة مستقلة. [الأعداد الأصلية](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/657ab1e62a5e04168c88f495a1d2d6c5c6566cb5/references/patterns.csv) · [ورقة الاختبار المرجعي](https://arxiv.org/abs/2506.07982)
 
 إذا كان فقدان إجابة أهم من تصحيح أربعة أخطاء، فأي ملف تفتح أولًا؟ في مركز مساعدة افتراضي قد يكفي سؤال عن فنجان مشروخ لحسم القرار. [جرّب ترتيبين لمراجعة الأسئلة الستة نفسها](https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/#review-order)
 
