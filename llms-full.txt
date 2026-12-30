@@ -78,6 +78,9 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 - [How much human review do AI agents need?](https://a-samadi.com/tools/ai-agent-review-budget/): Estimate how many checks to reserve for AI order changes. Compare a shared team with fixed task allowances across four trials and test your own counts offline.
   For 68 simulated retail tasks that passed four times, a shared team needed capacity for 97 checks per trial. With a fixed allowance for each task, the team needed room for 101. Both plans cover exactly the same order change requests. In the Claude 3.7 Sonnet retail simulation, 68 tasks passed all four times. Each trial had 97 requests to change orders across those tasks. Allow one check per request, including retries. Choose the rule that fits your team. Keep the same model and include all 114 tasks. The busiest trial had 185 requests. Reserving each task’s own peak required 201 slots per trial. Use the complete workload when you plan a pilot. I compared 1,824 simulated retail runs from the June 2025 τ²-bench archive. Each of four configurations faced the same 114 tasks four times. The data files show all tasks and the subset that passed every time for each configuration. These are hypothetical checks on attempted changes. No reviewer was timed. The comparison assumes equal effort per check and cannot predict staffing needs, future peaks or required approvals.
   [Counts by task (CSV)](https://a-samadi.com/tools/ai-agent-review-budget/groups.csv) · [Compare the budgets (CSV)](https://a-samadi.com/tools/ai-agent-review-budget/budgets.csv) · [Download the offline worksheet and data (ZIP)](https://a-samadi.com/tools/ai-agent-review-budget/Samadi-AI-Review-Budget-1.0.zip)
+- [MRR and Recall@k calculator](https://a-samadi.com/tools/mrr-calculator/): Check an article’s rank before and after a search update. Compare MRR and Recall, then find lost answers with Ahmadreza Samadi’s offline calculator.
+  Did a search update bury an answer? Compare the rank of one correct article per question. Find out which queries lost that article from the first k results. Ahmadreza Samadi compared two search edits using the same 144 fictional questions. When the screen shows one result, only edit 65 keeps every earlier hit. When it shows three, only edit 71 does. Both edits score the same on MRR and Recall at each of those limits. Check the question IDs and article titles In Ahmadreza Samadi’s fictional help centre test, edit 2442 raised Recall@3 from 126/144 to 129/144. Mean reciprocal rank at three rose from 0.7060 to 0.7269. Five questions gained an answer and two lost it. The Persian card request q108 and the Arabic broken plate request q043 both went from third to fourth. Switch the display limit to four to see them again. At four, both are visible but a new question loses its answer. The Arabic request about a cracked cup, q106, drops from fourth to fifth. Download the 144 input rows for edit 2442 (CSV) MRR is mean reciprocal rank. At three, award 1 for first place, ½ for second, ⅓ for third and 0 for anything lower. Divide the sum by the number of questions, including misses. With one correct article per question, Recall@k is the share that find it in the first k results. For ranks 1, 2 and 4 at k = 3, MRR is 0.5000 and Recall is 0.6667. Start with the same questions and decide how many results users see. If the first choice is used automatically, check the top result even when a longer list is available. Compare all 48 combinations of edit and display limit (CSV)
+  [Download the 144 input rows for edit 2442 (CSV)](https://a-samadi.com/tools/mrr-calculator/example.csv) · [Compare all 48 combinations of edit and display limit (CSV)](https://a-samadi.com/tools/mrr-calculator/depths.csv) · [Download the MRR calculator in three languages (ZIP)](https://a-samadi.com/tools/mrr-calculator/Samadi-Search-Ranks-1.0.zip)
 - [Compare review queues with missing labels](https://a-samadi.com/tools/compare-review-queues/): Compare two AI review queues with missing labels. Ahmadreza Samadi shows which files to check first and when the remaining cases cannot change the winner.
   With 29 places, the distance rule selected 13 large errors and the price range rule selected 9. Expanding both lists by 16 places brought in 2 more large errors by distance and 6 by price range. Only one sale appeared in both groups of additional files. Which files entered each list? In Ahmadreza Samadi’s test on 157 historical sales in Taiwan, 29 files were already chosen by distance. For the next 16 places, continuing by distance selected 2 more large errors. Switching to price range selected 5. The earlier result of 6 starts with a different list. Keeping the same 29 files gives both options the same 13 initial errors. With 45 places, the totals are 15 and 18. A large error here means a gap of at least 20% of the recorded unit price. The test counts selections. It cannot tell us what a reviewer would correct. To find which rule sends more errors to a person, check the cases that change lists. In my property test, I knew the outcomes on the current list. It took 25 more checks to establish a tie. The 87 files outside both lists could not change it. I used 157 historical sales in Taiwan. Each unit price estimate was the median of the five nearest earlier sales. A large error was a gap of at least 20% of the recorded unit price. Both rules selected 45 estimates across four periods. A ranked files by distance to the fifth nearest sale, farthest first. B ranked them by price range, widest first. The lists shared 20 files with 7 large errors. The files unique to A contained 8 large errors. For B to win, its 25 new files must contain at least 9 errors. A wins as soon as 18 of those files are confirmed free of large errors. The new files actually had 8 large errors and 17 other estimates. Each list selected 15 large errors. With even one new label missing, the tie was still uncertain. Checking outside both lists revealed 14 more large errors that neither rule selected.
   [48 worked comparisons (CSV)](https://a-samadi.com/tools/compare-review-queues/examples.csv) · [Download all 351 combinations of checks and errors (CSV)](https://a-samadi.com/tools/compare-review-queues/remaining.csv) · [All 157 sales and both rankings (CSV)](https://a-samadi.com/tools/compare-review-queues/review-capacity.csv) · [Two studies and the dataset (RIS)](https://a-samadi.com/tools/compare-review-queues/property-sources.ris) · [Cite this analysis and the data (RIS)](https://a-samadi.com/tools/compare-review-queues/next-reviews.ris) · [Download the offline worksheet (ZIP)](https://a-samadi.com/tools/compare-review-queues/Samadi-Next-Reviews-1.0.zip)
@@ -346,6 +349,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [حاسبة تكلفة وكيل الذكاء الاصطناعي (Arabic)](https://a-samadi.com/ar/tools/compare-ai-offers/) · [Markdown](https://a-samadi.com/ar/tools/compare-ai-offers/index.md)
 * [Compare review queues with missing labels (Arabic)](https://a-samadi.com/ar/tools/compare-review-queues/) · [Markdown](https://a-samadi.com/ar/tools/compare-review-queues/index.md)
 * [AI evaluation tools for business (Arabic)](https://a-samadi.com/ar/tools/) · [Markdown](https://a-samadi.com/ar/tools/index.md)
+* [MRR and Recall@k calculator (Arabic)](https://a-samadi.com/ar/tools/mrr-calculator/) · [Markdown](https://a-samadi.com/ar/tools/mrr-calculator/index.md)
 * [What does RAG hit rate miss? (Arabic)](https://a-samadi.com/ar/tools/rag-hit-rate/) · [Markdown](https://a-samadi.com/ar/tools/rag-hit-rate/index.md)
 * [AI in real estate (Arabic)](https://a-samadi.com/ar/topics/ai-real-estate.html) · [Markdown](https://a-samadi.com/ar/topics/ai-real-estate.md)
 * [AI and business systems (Arabic)](https://a-samadi.com/ar/topics/business-systems-dubai.html) · [Markdown](https://a-samadi.com/ar/topics/business-systems-dubai.md)
@@ -482,6 +486,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Compare two AI models for support tickets (Persian)](https://a-samadi.com/fa/tools/compare-ai-models/) · [Markdown](https://a-samadi.com/fa/tools/compare-ai-models/index.md)
 * [Compare review queues with missing labels (Persian)](https://a-samadi.com/fa/tools/compare-review-queues/) · [Markdown](https://a-samadi.com/fa/tools/compare-review-queues/index.md)
 * [AI evaluation tools for business (Persian)](https://a-samadi.com/fa/tools/) · [Markdown](https://a-samadi.com/fa/tools/index.md)
+* [MRR and Recall@k calculator (Persian)](https://a-samadi.com/fa/tools/mrr-calculator/) · [Markdown](https://a-samadi.com/fa/tools/mrr-calculator/index.md)
 * [What does RAG hit rate miss? (Persian)](https://a-samadi.com/fa/tools/rag-hit-rate/) · [Markdown](https://a-samadi.com/fa/tools/rag-hit-rate/index.md)
 * [AI in real estate (Persian)](https://a-samadi.com/fa/topics/ai-real-estate.html) · [Markdown](https://a-samadi.com/fa/topics/ai-real-estate.md)
 * [AI and business systems (Persian)](https://a-samadi.com/fa/topics/business-systems-dubai.html) · [Markdown](https://a-samadi.com/fa/topics/business-systems-dubai.md)
@@ -617,6 +622,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Dubai purchase-cost calculator:what cash does the purchase require? · Markdown](https://a-samadi.com/tools/dubai-purchase-cost.md)
 * [Dubai rental yield:what remains after costs? · Markdown](https://a-samadi.com/tools/dubai-rental-yield.md)
 * [AI evaluation tools for business · Markdown](https://a-samadi.com/tools/index.md)
+* [MRR and Recall@k calculator · Markdown](https://a-samadi.com/tools/mrr-calculator/index.md)
 * [What does RAG hit rate miss? · Markdown](https://a-samadi.com/tools/rag-hit-rate/index.md)
 * [Rent is income.Cash flow is what remains. · Markdown](https://a-samadi.com/tools/rental-cash-flow.md)
 * [Can you spot a bad AI answer? · Markdown](https://a-samadi.com/tools/review-ai-answers/index.md)
@@ -3727,6 +3733,8 @@ Check retrieval coverage · You know where the first relevant source ranked. Che
 
 Document pass rate study · You have a score for every file. Count how many clear your threshold before relying on an average.
 
+MRR and Recall calculator · Compare two search rankings. See which answers leave the first results even when both scores improve.
+
 ## Supplier claims and data
 
 Compare two AI models · Do your test results hold when one kind of support request is more common? Enter both scores and your expected volumes to find where the models tie.
@@ -4116,6 +4124,64 @@ Ahmadreza Samadi calculated the budgets with AI assistance. No independent revie
 Measure how long each kind of review takes. Multiply each count by its own time and add the results. Test the busiest period against the minutes the team actually has before its deadline.
 
 Calculate review time by shift · All business AI tools
+
+# MRR and Recall@k calculator
+
+Did a search update bury an answer? Compare the rank of one correct article per question. Find out which queries lost that article from the first k results.
+
+Ahmadreza Samadi · Offline calculator with three search updates and a five-question example. The comparison below works on this page.
+
+Download the MRR calculator in three languages (ZIP)
+
+## Which update keeps every earlier answer?
+
+Ahmadreza Samadi compared two search edits using the same 144 fictional questions. When the screen shows one result, only edit 65 keeps every earlier hit. When it shows three, only edit 71 does. Both edits score the same on MRR and Recall at each of those limits. Check the question IDs and article titles
+
+## One result
+
+81 of 144 became 82 of 144. MRR rose from 0.5625 to 0.5694.
+
+Show the lost answers at one
+
+Edit 65 lost none. Edit 71 moved the answer to two Arabic questions about hearing other people on a call from first to second. Their IDs are q015 and q093.
+
+## Three results
+
+126 of 144 became 127 of 144. MRR rose from 0.7118 to 0.7176.
+
+Show the lost answer at three
+
+Edit 71 lost none. Edit 65 moved the Persian viewing cancellation guide from third to fourth for q073. In a separate check at two places, neither edit kept every hit.
+
+## Which update would you approve?
+
+Start with the same questions and decide how many results users see. If the first choice is used automatically, check the top result even when a longer list is available. Compare all 48 combinations of edit and display limit (CSV)
+
+Both edits 65 and 71 reached 127 of 144 questions at three results and the same MRR of 0.7176. Edit 65 lost the cancellation guide for q073. Edit 71 kept every earlier hit. Check the lost IDs before approving a change. Try both updates offline
+
+## Compare two rankings
+
+Extract the ZIP and open Ranks-en.html. Try edits 65 and 71 with the same display limit. Or enter a query ID and its old and new ranks per line, then save the changes as CSV. Download the MRR calculator in three languages (ZIP)
+
+Use anonymous codes. This page does not send or store your entries. Use one line per question, such as Q1 3 4
+
+Use spaces, tabs or commas. Enter 0 only for a known miss through k. Use complete lists for both searches. The same article must be the target each time.
+
+## Can both scores rise while an answer disappears?
+
+In Ahmadreza Samadi’s fictional help centre test, edit 2442 raised Recall@3 from 126/144 to 129/144. Mean reciprocal rank at three rose from 0.7060 to 0.7269. Five questions gained an answer and two lost it. The Persian card request q108 and the Arabic broken plate request q043 both went from third to fourth. Switch the display limit to four to see them again. At four, both are visible but a new question loses its answer. The Arabic request about a cracked cup, q106, drops from fourth to fifth. Download the 144 input rows for edit 2442 (CSV)
+
+## How do you calculate MRR and Recall?
+
+MRR is mean reciprocal rank. At three, award 1 for first place, ½ for second, ⅓ for third and 0 for anything lower. Divide the sum by the number of questions, including misses.
+
+With one correct article per question, Recall@k is the share that find it in the first k results. For ranks 1, 2 and 4 at k = 3, MRR is 0.5000 and Recall is 0.6667.
+
+If more than one article is relevant, use the full list of judgments. The Python checker can distinguish a partial loss from losing every answer. Compare multiple correct articles in Python
+
+One text model ranked articles for fictional questions in English, Persian and Arabic. I chose these examples after seeing the results. AI helped with the code, analysis and translations. No independent review. Ahmadreza Samadi · 2026
+
+What if reviewers disagree about the right answer? · All business AI evaluation tools
 
 # Compare review queues with missing labels
 
@@ -5660,6 +5726,8 @@ All 64 combinations improve the total. In 32, a previous success disappears. Cou
 Ask whether the cash article is useful for the cracked cup. It is the only open decision that can reveal a loss. If your rule requires an improvement without losing a single answer, this one check settles it here. Check the other five to report exact totals.
 
 One useful result can leave a file incomplete. Compare three results with five on a separate set of business questions.
+
+A second experiment kept the answer key fixed. Two changes reached 127 of 144 questions with identical mean reciprocal rank. Only one lost a previous hit. Compare MRR and Recall for both changes
 
 ## Which search result should you check first?
 

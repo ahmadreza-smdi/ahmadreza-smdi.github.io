@@ -3,7 +3,7 @@
   <id>https://a-samadi.com/ar/studies/business-ai/feed.xml</id>
   <title>أبحاث الذكاء الاصطناعي في الأعمال · أحمدرضا صمدي</title>
   <subtitle>دراسات واختبارات ودليل شراء للفرق التي تستخدم الذكاء الاصطناعي في العمل.</subtitle>
-  <updated>2026-12-30T00:30:10Z</updated>
+  <updated>2026-12-30T05:35:05Z</updated>
   <link href="https://a-samadi.com/ar/studies/business-ai/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://a-samadi.com/ar/studies/business-ai/" rel="alternate" type="text/html" />
   <link href="https://a-samadi.com/studies/business-ai/references-ar.ris" rel="related" type="application/x-research-info-systems" hreflang="ar" title="مراجع الذكاء الاصطناعي للأعمال بالعربية (RIS)" />
@@ -11,6 +11,18 @@
     <name>أحمدرضا صمدي</name>
     <uri>https://a-samadi.com/ar/about.html</uri>
   </author>
+  <entry>
+    <id>https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/</id>
+    <title>تحسّن البحث. أيّ سؤال فقد إجابته؟</title>
+    <updated>2026-12-30T05:35:05Z</updated>
+    <link href="https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/" rel="alternate" type="text/html" hreflang="ar" />
+    <author>
+      <name>أحمدرضا صمدي</name>
+      <uri>https://a-samadi.com/ar/about.html</uri>
+    </author>
+    <link href="https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/samadi-ai-multilingual-search-evaluation-ar.ris" rel="related" hreflang="ar" title="مرجع هذه الدراسة (RIS)" />
+    <summary>يختبر أحمدرضا صمدي ١٤٤ سؤالًا افتراضيًا بالعربية والفارسية والإنجليزية. اكتشف الإجابات المفقودة وعدد نتائج البحث اللازمة لفحص تعادل الدرجات.</summary>
+  </entry>
   <entry>
     <id>https://a-samadi.com/ar/studies/ai-vendor-scorecard/</id>
     <title>تعادل نظامان. أي ملفين تراجع؟</title>
@@ -82,18 +94,6 @@
     </author>
     <link href="https://a-samadi.com/ar/studies/ai-document-accuracy/samadi-ai-document-accuracy-ar.ris" rel="related" hreflang="ar" title="مرجع هذه الدراسة (RIS)" />
     <summary>يفحص أحمدرضا صمدي درجات ٧٢ مستندًا. بلغ أعلى متوسط ٩٧٫٠٢٪، لكن ٦٢ مستندًا فقط حصلت على ٩٥٪ على الأقل. جرّب الحاسبة دون اتصال باستخدام أعدادك.</summary>
-  </entry>
-  <entry>
-    <id>https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/</id>
-    <title>تحسّن البحث. أيّ سؤال فقد إجابته؟</title>
-    <updated>2026-12-29T11:55:15Z</updated>
-    <link href="https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/" rel="alternate" type="text/html" hreflang="ar" />
-    <author>
-      <name>أحمدرضا صمدي</name>
-      <uri>https://a-samadi.com/ar/about.html</uri>
-    </author>
-    <link href="https://a-samadi.com/ar/studies/ai-multilingual-search-evaluation/samadi-ai-multilingual-search-evaluation-ar.ris" rel="related" hreflang="ar" title="مرجع هذه الدراسة (RIS)" />
-    <summary>يختبر أحمدرضا صمدي ١٤٤ سؤالًا افتراضيًا بالعربية والفارسية والإنجليزية. اكتشف الإجابات المفقودة وعدد نتائج البحث اللازمة لفحص تعادل الدرجات.</summary>
   </entry>
   <entry>
     <id>https://a-samadi.com/ar/studies/ai-repeat-purchase/</id>

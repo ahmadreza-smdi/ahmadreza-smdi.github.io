@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/tools/"
 language: "ar"
 title: "أدوات تقييم الذكاء الاصطناعي للأعمال | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T08:22:49+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T09:05:05+03:30"}]
 ---
 
 # أدوات تقييم الذكاء الاصطناعي للأعمال
@@ -83,6 +83,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/#page", "datePublished": "2026
 [اكتمال نتائج البحث](https://a-samadi.com/ar/tools/rag-hit-rate/) · تعرف ترتيب أول مصدر ذي صلة. تحقّق من ظهور المستند الذي قد يغيّر الإجابة ضمن النتائج أيضًا.
 
 [دراسة نسبة اجتياز المستندات](https://a-samadi.com/ar/studies/ai-document-accuracy/) · لديك درجة لكل ملف. احسب عدد الملفات التي بلغت الحد المطلوب قبل الاعتماد على المتوسط.
+
+[حاسبة MRR وRecall](https://a-samadi.com/ar/tools/mrr-calculator/) · قارن ترتيبين لنتائج البحث واكتشف الإجابات التي خرجت من النتائج الأولى حتى عندما يتحسن المقياسان.
 
 ## ادعاءات المورّد والبيانات
 

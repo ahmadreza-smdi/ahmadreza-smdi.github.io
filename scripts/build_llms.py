@@ -70,6 +70,7 @@ BUSINESS_PATHS = (
     'tools/ai-pilot-checklist/',
     'tools/business-ai-data/',
     'tools/ai-agent-review-budget/',
+    'tools/mrr-calculator/',
     'tools/compare-review-queues/',
     'tools/compare-ai-models/',
     'tools/ai-use-by-technology/',
@@ -94,6 +95,14 @@ BUSINESS_PATHS = (
 # Keep findings, scope and caveats together. Check every sentence against visible
 # source copy. A missing qualification needs review, never silent removal.
 SOURCE_NOTES = {
+    'tools/mrr-calculator/': (
+        'Did a search update bury an answer? Compare the rank of one correct article per question. Find out which queries lost that article from the first k results.',
+        'Ahmadreza Samadi compared two search edits using the same 144 fictional questions. When the screen shows one result, only edit 65 keeps every earlier hit. When it shows three, only edit 71 does. Both edits score the same on MRR and Recall at each of those limits. Check the question IDs and article titles',
+        'In Ahmadreza Samadi’s fictional help centre test, edit 2442 raised Recall@3 from 126/144 to 129/144. Mean reciprocal rank at three rose from 0.7060 to 0.7269. Five questions gained an answer and two lost it. The Persian card request q108 and the Arabic broken plate request q043 both went from third to fourth. Switch the display limit to four to see them again. At four, both are visible but a new question loses its answer. The Arabic request about a cracked cup, q106, drops from fourth to fifth. Download the 144 input rows for edit 2442 (CSV)',
+        'MRR is mean reciprocal rank. At three, award 1 for first place, ½ for second, ⅓ for third and 0 for anything lower. Divide the sum by the number of questions, including misses.',
+        'With one correct article per question, Recall@k is the share that find it in the first k results. For ranks 1, 2 and 4 at k = 3, MRR is 0.5000 and Recall is 0.6667.',
+        'Start with the same questions and decide how many results users see. If the first choice is used automatically, check the top result even when a longer list is available. Compare all 48 combinations of edit and display limit (CSV)',
+    ),
     'tools/ai-agent-review-budget/': (
         'For 68 simulated retail tasks that passed four times, a shared team needed capacity for 97 checks per trial. With a fixed allowance for each task, the team needed room for 101. Both plans cover exactly the same order change requests.',
         'In the Claude 3.7 Sonnet retail simulation, 68 tasks passed all four times. Each trial had 97 requests to change orders across those tasks. Allow one check per request, including retries. Choose the rule that fits your team.',
@@ -365,6 +374,7 @@ SOURCE_NOTES = {
     ),
 }
 STUDY_FILES = {
+    'tools/mrr-calculator/': ('example.csv', 'depths.csv', 'Samadi-Search-Ranks-1.0.zip'),
     'tools/ai-agent-review-budget/': ('groups.csv', 'budgets.csv', 'Samadi-AI-Review-Budget-1.0.zip'),
     'tools/compare-review-queues/': ('examples.csv', 'remaining.csv', 'review-capacity.csv', 'property-sources.ris', 'next-reviews.ris', 'Samadi-Next-Reviews-1.0.zip'),
     'tools/compare-ai-models/': ('example.csv', 'weights.csv', 'directions.csv', 'shop.csv'),
