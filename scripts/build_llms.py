@@ -659,6 +659,24 @@ def source_details(url, text, *, full=False):
             link = f'[{ref.text()}]({url0})'
             parts.append(para.text().replace(ref.text(), link))
         lines.append('Ahmadreza Samadi · Historical sales. ' + ' '.join(parts))
+        # Keep the error threshold, review capacity and missed files together.
+        checks = (
+            ('https://github.com/ahmadreza-smdi/ai-decision-check/blob/valuation-review-v1.0.0/property/review/README.md',
+             ('157 historical sales in Taiwan', '37 estimates missed the recorded unit price by at least 20%',
+              '29 files selected across four periods included 13 large errors and left 24 out.')),
+            ('https://github.com/ahmadreza-smdi/ai-decision-check/blob/valuation-review-v1.0.0/property/review/results.csv',
+             ('put 9 large errors on the list', 'The two lists shared just 8 files.',
+              'Selection does not show how many errors a reviewer would correct.')),
+        )
+        review_parts = []
+        for source, expected in checks:
+            link, = [a for a in doc.tags('a') if eligible(a) and a.get('href') == source and a.text()]
+            paragraph, = [p for p in doc.tags('p') if link.within(lambda parent: parent is p)]
+            text = paragraph.text()
+            if any(fragment not in text for fragment in expected) or text.count(link.text()) != 1:
+                raise ValueError('Check the valuation review results and scope')
+            review_parts.append(text.replace(link.text(), f'[{link.text()}]({source})'))
+        lines.append('Ahmadreza Samadi · Property valuation review. ' + ' '.join(review_parts))
     if files:
         links = []
         for name in files:
