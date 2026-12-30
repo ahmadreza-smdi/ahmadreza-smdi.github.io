@@ -75,6 +75,9 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 - [Business AI data finder](https://a-samadi.com/tools/business-ai-data/): Find the CSV behind an AI claim in Ahmadreza Samadi’s 18 studies. Search 42 files by column offline and check three rates from one fictional booking log.
   Ahmadreza Samadi’s data finder covers 42 CSV files from 18 business AI studies. Pick a question below or search all 462 column entries in the offline edition. In Ahmadreza Samadi’s fictional test of the one-slot rule, 36 of 106 positive replies promised a booking the calendar had not saved. That is 34.0% of confirmations. Each of the 70 runs had two visitors. This is a simulation of four rules. No supplier or model took part. The event orders need not be equally common in practice. Would both AI answers meet a three-source rule? In Ahmadreza Samadi’s test with one assistant, both replies passed for 18 of 24 questions when repeated citations counted, 10 when each URL counted once and 5 when each host counted once. Different hosts can publish the same report.
   [Download the data finder in three languages (ZIP)](https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.1.zip) · [Rates for all four rules (CSV)](https://a-samadi.com/tools/business-ai-data/confirmation-rates.csv) · [Download the data package description (JSON)](https://a-samadi.com/tools/business-ai-data/datapackage.json)
+- [Compare review queues with missing labels](https://a-samadi.com/tools/compare-review-queues/): Compare two AI review queues with missing labels. Ahmadreza Samadi shows which files to check first and when the remaining cases cannot change the winner.
+  To find which rule sends more errors to a person, check the cases that change lists. In my property test, I knew the outcomes on the current list. It took 25 more checks to establish a tie. The 87 files outside both lists could not change it. I used 157 historical sales in Taiwan. Each unit price estimate was the median of the five nearest earlier sales. A large error was a gap of at least 20% of the recorded unit price. Both rules selected 45 estimates across four periods. A ranked files by distance to the fifth nearest sale, farthest first. B ranked them by price range, widest first. The lists shared 20 files with 7 large errors. The files unique to A contained 8 large errors. For B to win, its 25 new files must contain at least 9 errors. A wins as soon as 18 of those files are confirmed free of large errors. The new files actually had 8 large errors and 17 other estimates. Each list selected 15 large errors. With even one new label missing, the tie was still uncertain. Checking outside both lists revealed 14 more large errors that neither rule selected.
+  [48 worked comparisons (CSV)](https://a-samadi.com/tools/compare-review-queues/examples.csv) · [Download all 351 combinations of checks and errors (CSV)](https://a-samadi.com/tools/compare-review-queues/remaining.csv)
 - [Compare two AI models for support tickets](https://a-samadi.com/tools/compare-ai-models/): How do you compare two AI models for support tickets? Ahmadreza Samadi shows how a change in delivery and return volumes reverses a test result.
   Test both models on the same requests. For each type, multiply the share each model gets right by the number of requests you expect. Add the two results for each model. The shop tests each model on 100 delivery questions and 100 returns. Model A gets 95 deliveries and 70 returns right. Model B gets 85 deliveries and 90 returns right. B leads by 10 correct answers on the test. The shop expects 800 delivery questions and 200 returns. Model A would get about 900 right and B about 860. The advantage on deliveries now matters more. At 400 deliveries and 200 returns, each model scores 520 out of 600. Two delivery questions offset one return. Above that ratio, A leads. Below it, B leads.
   [Two-row example](https://a-samadi.com/tools/compare-ai-models/example.csv) · [Counts for all 77 topics](https://a-samadi.com/tools/compare-ai-models/weights.csv) · [All margins](https://a-samadi.com/tools/compare-ai-models/directions.csv) · [Download all 13 cases](https://a-samadi.com/tools/compare-ai-models/shop.csv)
@@ -337,6 +340,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Business AI data finder (Arabic)](https://a-samadi.com/ar/tools/business-ai-data/) · [Markdown](https://a-samadi.com/ar/tools/business-ai-data/index.md)
 * [Compare two AI models for support tickets (Arabic)](https://a-samadi.com/ar/tools/compare-ai-models/) · [Markdown](https://a-samadi.com/ar/tools/compare-ai-models/index.md)
 * [حاسبة تكلفة وكيل الذكاء الاصطناعي (Arabic)](https://a-samadi.com/ar/tools/compare-ai-offers/) · [Markdown](https://a-samadi.com/ar/tools/compare-ai-offers/index.md)
+* [Compare review queues with missing labels (Arabic)](https://a-samadi.com/ar/tools/compare-review-queues/) · [Markdown](https://a-samadi.com/ar/tools/compare-review-queues/index.md)
 * [AI evaluation tools for business (Arabic)](https://a-samadi.com/ar/tools/) · [Markdown](https://a-samadi.com/ar/tools/index.md)
 * [What does RAG hit rate miss? (Arabic)](https://a-samadi.com/ar/tools/rag-hit-rate/) · [Markdown](https://a-samadi.com/ar/tools/rag-hit-rate/index.md)
 * [AI in real estate (Arabic)](https://a-samadi.com/ar/topics/ai-real-estate.html) · [Markdown](https://a-samadi.com/ar/topics/ai-real-estate.md)
@@ -471,6 +475,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Before youbuild the AI. (Persian)](https://a-samadi.com/fa/tools/before-you-build-ai.html) · [Markdown](https://a-samadi.com/fa/tools/before-you-build-ai.md)
 * [Business AI data finder (Persian)](https://a-samadi.com/fa/tools/business-ai-data/) · [Markdown](https://a-samadi.com/fa/tools/business-ai-data/index.md)
 * [Compare two AI models for support tickets (Persian)](https://a-samadi.com/fa/tools/compare-ai-models/) · [Markdown](https://a-samadi.com/fa/tools/compare-ai-models/index.md)
+* [Compare review queues with missing labels (Persian)](https://a-samadi.com/fa/tools/compare-review-queues/) · [Markdown](https://a-samadi.com/fa/tools/compare-review-queues/index.md)
 * [AI evaluation tools for business (Persian)](https://a-samadi.com/fa/tools/) · [Markdown](https://a-samadi.com/fa/tools/index.md)
 * [What does RAG hit rate miss? (Persian)](https://a-samadi.com/fa/tools/rag-hit-rate/) · [Markdown](https://a-samadi.com/fa/tools/rag-hit-rate/index.md)
 * [AI in real estate (Persian)](https://a-samadi.com/fa/topics/ai-real-estate.html) · [Markdown](https://a-samadi.com/fa/topics/ai-real-estate.md)
@@ -602,6 +607,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Before youbuild the AI. · Markdown](https://a-samadi.com/tools/before-you-build-ai.md)
 * [Business AI data finder · Markdown](https://a-samadi.com/tools/business-ai-data/index.md)
 * [Compare two AI models for support tickets · Markdown](https://a-samadi.com/tools/compare-ai-models/index.md)
+* [Compare review queues with missing labels · Markdown](https://a-samadi.com/tools/compare-review-queues/index.md)
 * [Dubai purchase-cost calculator:what cash does the purchase require? · Markdown](https://a-samadi.com/tools/dubai-purchase-cost.md)
 * [Dubai rental yield:what remains after costs? · Markdown](https://a-samadi.com/tools/dubai-rental-yield.md)
 * [AI evaluation tools for business · Markdown](https://a-samadi.com/tools/index.md)
@@ -3717,6 +3723,8 @@ Document pass rate study · You have a score for every file. Count how many clea
 
 Compare two AI models · Do your test results hold when one kind of support request is more common? Enter both scores and your expected volumes to find where the models tie.
 
+Compare human review queues · Which cases should you label next? Learn when you can tell which rule flags more errors, even if some files are still unchecked.
+
 AI pilot checklist · You have a supplier report. Match its results to your original case IDs and record the evidence you still need.
 
 Find a research data file · You want to reproduce a result. Choose the business question and see what one row in the source file represents.
@@ -4038,6 +4046,66 @@ Open the AI pilot checklist
 Give the supplier only orders.csv and a copy of blank.csv with the priority rule. Ask for 1 to accept or 0 to defer each request. Require the system to use stock records, not the case ID. Run the included checker on a copy of the answers. Use fresh private cases for a buying decision because this answer key is public.
 
 Get the offline calculator, supplier files and Python checker (ZIP) · Inspect the 279 decisions and stock balances (CSV)
+
+# Compare review queues with missing labels
+
+To find which rule sends more errors to a person, check the cases that change lists. In my property test, I knew the outcomes on the current list. It took 25 more checks to establish a tie. The 87 files outside both lists could not change it.
+
+Ahmadreza Samadi · Human review of automated decisions
+
+Try three outcomes · Check the calculation · Support example
+
+## Can you stop after checking 20 of 25 files?
+
+The current list A contains 15 large errors. List B shares 7 of them and adds 25 files. A label tells us whether an estimate has a large error. Try three hypothetical results from the first 20 checks. Each leaves 5 files unchecked.
+
+2 large errors in the first 20 checks
+
+B contains between 9 and 14 large errors. A stays ahead even if all 5 remaining files contain errors.
+
+5 large errors in the first 20 checks
+
+B contains between 12 and 17 large errors. Keep checking. A can win, B can win or the lists can tie.
+
+9 large errors in the first 20 checks
+
+B contains between 16 and 21 large errors. B is already ahead, even if the remaining 5 estimates are all correct.
+
+Start with the 7 shared errors. Add the errors found in the new files to get B’s minimum. Add the 5 unchecked files to get its maximum. Download all 351 combinations of checks and errors (CSV)
+
+## Compare your own lists
+
+Match the same case IDs. Count cases in both lists, only A, only B and neither. For each group, enter the total, confirmed errors and unknowns. Keep unchecked cases in the unknown count. The calculator needs no customer records.
+
+If both lists still contain unchecked cases, the calculator accounts for missing labels on either side. Download the offline calculator
+
+## Why did the tie require all 25 checks?
+
+I used 157 historical sales in Taiwan. Each unit price estimate was the median of the five nearest earlier sales. A large error was a gap of at least 20% of the recorded unit price. Both rules selected 45 estimates across four periods.
+
+A ranked files by distance to the fifth nearest sale, farthest first. B ranked them by price range, widest first. The lists shared 20 files with 7 large errors. The files unique to A contained 8 large errors. For B to win, its 25 new files must contain at least 9 errors. A wins as soon as 18 of those files are confirmed free of large errors.
+
+The new files actually had 8 large errors and 17 other estimates. Each list selected 15 large errors. With even one new label missing, the tie was still uncertain. Checking outside both lists revealed 14 more large errors that neither rule selected.
+
+Stop early only if the question is which list contains more errors. To learn what both lists miss, also check cases outside them.
+
+## When can a support team stop earlier?
+
+I kept a word classifier fixed on 3,080 English BANKING77 requests. A selected disagreements with a second classifier. B selected small gaps between the top two scores. Each queue had 351 requests. An error here means a mismatch with the supplied category.
+
+Of 172 requests unique to B, 103 had mismatches. A alone had 98. Once the team finds the 99th mismatch among B’s new requests, B must lead. Checking them all gives the exact difference of 5. The order of checks determines when that threshold is reached.
+
+Study and source code · 48 worked comparisons (CSV)
+
+These examples use previously known outcomes. The partial checks are simulated. The counts cannot establish how many errors a person would correct, what a mistake costs or how either rule performs on future cases.
+
+Analysis by Ahmadreza Samadi with AI assistance, without independent review. Data adapted from I-Cheng Yeh and Casanueva et al. UCI sale data · BANKING77 paper · CC BY 4.0
+
+## What must stay fixed?
+
+Use one set of decisions and one definition of error before any correction. Only the rule for selecting cases can change. If a new model also changes the answers, compare the models on the same test cases instead.
+
+All business AI tools · Compare two models on your workload
 
 # Compare two AI models for support tickets
 

@@ -524,14 +524,14 @@
     "reason": "Show what repeated coordinates can and cannot tell a reviewer about historical sales. Include the dataset and reproducible analysis."
   },
   "writing/property-data-enrichment.html": {
-    "dateModified": "2026-12-30T06:04:13+03:30",
-    "sourceCommit": "5678a0fd8254ae33b271d23664f96549c2b17491",
-    "reason": "Explain which large valuation errors a limited review queue misses and link to the historical comparison and its data."
+    "dateModified": "2026-12-30T06:29:54+03:30",
+    "sourceCommit": "196497b930a0a5838fb46fb6a4a04dd5a5f5409d",
+    "reason": "Link the comparison of human review queues with partial labels and the worked stopping conditions."
   },
   "ar/writing/ai-human-review-real-estate.html": {
-    "dateModified": "2026-12-30T06:04:13+03:30",
-    "sourceCommit": "5678a0fd8254ae33b271d23664f96549c2b17491",
-    "reason": "Explain which large valuation errors a limited review queue misses and link to the historical comparison and its data."
+    "dateModified": "2026-12-30T06:29:54+03:30",
+    "sourceCommit": "196497b930a0a5838fb46fb6a4a04dd5a5f5409d",
+    "reason": "Link the comparison of human review queues with partial labels and the worked stopping conditions."
   },
   "now.html": {
     "dateModified": "2026-12-30T04:17:43+03:30",
@@ -634,19 +634,19 @@
     "reason": "Showed a supplier comparison and linked its question-level evidence and pilot checklist."
   },
   "tools/index.html": {
-    "dateModified": "2026-12-30T05:26:16+03:30",
-    "sourceCommit": "9ef4a509a01956c56e15f3f6e473637331d0eb34",
-    "reason": "Link the comparison of two AI models on different support ticket volumes."
+    "dateModified": "2026-12-30T06:29:54+03:30",
+    "sourceCommit": "196497b930a0a5838fb46fb6a4a04dd5a5f5409d",
+    "reason": "Link the comparison of human review queues with partial labels and the worked stopping conditions."
   },
   "fa/tools/index.html": {
-    "dateModified": "2026-12-30T05:26:16+03:30",
-    "sourceCommit": "9ef4a509a01956c56e15f3f6e473637331d0eb34",
-    "reason": "Link the comparison of two AI models on different support ticket volumes."
+    "dateModified": "2026-12-30T06:29:54+03:30",
+    "sourceCommit": "196497b930a0a5838fb46fb6a4a04dd5a5f5409d",
+    "reason": "Link the comparison of human review queues with partial labels and the worked stopping conditions."
   },
   "ar/tools/index.html": {
-    "dateModified": "2026-12-30T05:26:16+03:30",
-    "sourceCommit": "9ef4a509a01956c56e15f3f6e473637331d0eb34",
-    "reason": "Link the comparison of two AI models on different support ticket volumes."
+    "dateModified": "2026-12-30T06:29:54+03:30",
+    "sourceCommit": "196497b930a0a5838fb46fb6a4a04dd5a5f5409d",
+    "reason": "Link the comparison of human review queues with partial labels and the worked stopping conditions."
   },
   "tools/ai-duplicate-charges/index.html": {
     "dateModified": "2026-12-29T23:32:21+03:30",
@@ -679,9 +679,9 @@
     "reason": "Compare both spending rules for one month of API credit rollover with the lower annual cost without rollover."
   },
   "fa/writing/avm-vs-appraisal.html": {
-    "dateModified": "2026-12-30T06:04:13+03:30",
-    "sourceCommit": "5678a0fd8254ae33b271d23664f96549c2b17491",
-    "reason": "Explain which large valuation errors a limited review queue misses and link to the historical comparison and its data."
+    "dateModified": "2026-12-30T06:29:54+03:30",
+    "sourceCommit": "196497b930a0a5838fb46fb6a4a04dd5a5f5409d",
+    "reason": "Link the comparison of human review queues with partial labels and the worked stopping conditions."
   },
   "writing/small-ai-models-task-routing-explained.html": {
     "dateModified": "2026-12-30T02:32:43+03:30",

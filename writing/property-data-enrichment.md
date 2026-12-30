@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/writing/property-data-enrichment.html"
 language: "en"
 title: "How does property data enrichment connect the right records?"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/writing/property-data-enrichment.html#article", "datePublished": "2026-10-10T20:30:06+03:30", "dateModified": "2026-12-30T06:04:13+03:30"}, {"entity": "https://a-samadi.com/writing/property-data-enrichment.html", "dateModified": "2026-12-30T06:04:13+03:30"}]
+dates: [{"entity": "https://a-samadi.com/writing/property-data-enrichment.html#article", "datePublished": "2026-10-10T20:30:06+03:30", "dateModified": "2026-12-30T06:29:54+03:30"}, {"entity": "https://a-samadi.com/writing/property-data-enrichment.html", "dateModified": "2026-12-30T06:29:54+03:30"}]
 ---
 
 Practical guide · Property data
@@ -133,6 +133,8 @@ Keeping the latest earlier sale at each of the five nearest locations reduced ab
 In my [review test on 157 historical sales in Taiwan](https://github.com/ahmadreza-smdi/ai-decision-check/blob/valuation-review-v1.0.0/property/review/README.md), 37 estimates missed the recorded unit price by at least 20%. I ranked files by distance to the fifth nearest earlier sale, farthest first. The 29 files selected across four periods included 13 large errors and left 24 out.
 
 Ranking by the price range of the five sales instead [put 9 large errors on the list](https://github.com/ahmadreza-smdi/ai-decision-check/blob/valuation-review-v1.0.0/property/review/results.csv). The two lists shared just 8 files. Check a sample of the excluded files before relying on either rule. Selection does not show how many errors a reviewer would correct.
+
+With 45 places, both lists contain 15 large errors. [How many more files do you need to check to establish the tie?](https://a-samadi.com/tools/compare-review-queues/)
 
 ### How can a false match survive a property data check?
 

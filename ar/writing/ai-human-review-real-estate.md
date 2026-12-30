@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/writing/ai-human-review-real-estate.html"
 language: "ar"
 title: "الذكاء الاصطناعي في قرارات العقار: متى يتوقف؟"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/writing/ai-human-review-real-estate.html#article", "datePublished": "2026-10-03", "dateModified": "2026-12-30T06:04:13+03:30"}, {"entity": "https://a-samadi.com/ar/writing/ai-human-review-real-estate.html", "dateModified": "2026-12-30T06:04:13+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/writing/ai-human-review-real-estate.html#article", "datePublished": "2026-10-03", "dateModified": "2026-12-30T06:29:54+03:30"}, {"entity": "https://a-samadi.com/ar/writing/ai-human-review-real-estate.html", "dateModified": "2026-12-30T06:29:54+03:30"}]
 ---
 
 تقنيات العقارات · مراجعة بشرية
@@ -69,6 +69,8 @@ dates: [{"entity": "https://a-samadi.com/ar/writing/ai-human-review-real-estate.
 في [تجربة لترتيب أولوية المراجعة](https://github.com/ahmadreza-smdi/ai-decision-check/blob/valuation-review-v1.0.0/property/review/README.ar.md) استخدمتُ وسيط أسعار أقرب خمس صفقات سابقة لتقدير سعر وحدة المساحة في ١٥٧ صفقة تاريخية في تايوان. اختلف ٣٧ تقديرًا عن سعر البيع المسجّل بنسبة ٢٠٪ على الأقل. عندما بدأتُ بالملفات ذات المسافة الأكبر إلى خامس أقرب صفقة، شملت قائمة المراجعة ١٣ خطأً كبيرًا وبقي ٢٤ خارجها.
 
 عند إعطاء الأولوية لأكبر فرق بين أعلى سعر وأدناه في الصفقات الخمس، [شملت القائمة ٩ أخطاء كبيرة](https://github.com/ahmadreza-smdi/ai-decision-check/blob/valuation-review-v1.0.0/property/review/results.csv). ولم تشترك القائمتان إلا في ٨ ملفات. افحص عيّنة من الملفات المستبعدة أيضًا، فاختيار الملف لا يضمن تصحيح الخطأ.
+
+عندما تتّسع كل قائمة لـ٤٥ ملفًا، تضمّ كلّ منهما ١٥ خطأً كبيرًا. [كم ملفًا إضافيًا يلزم فحصه لإثبات التعادل؟](https://a-samadi.com/ar/tools/compare-review-queues/)
 
 ### كم يستغرق العثور على ملف الإعلان الصحيح؟
 
