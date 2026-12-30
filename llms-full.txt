@@ -105,6 +105,11 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
   [48 worked comparisons (CSV)](https://a-samadi.com/tools/compare-review-queues/examples.csv) · [Download all 351 combinations of checks and errors (CSV)](https://a-samadi.com/tools/compare-review-queues/remaining.csv) · [All 157 sales and both rankings (CSV)](https://a-samadi.com/tools/compare-review-queues/review-capacity.csv) · [Two studies and the dataset (RIS)](https://a-samadi.com/tools/compare-review-queues/property-sources.ris) · [Cite this analysis and the data (RIS)](https://a-samadi.com/tools/compare-review-queues/next-reviews.ris) · [Download the offline worksheet (ZIP)](https://a-samadi.com/tools/compare-review-queues/Samadi-Next-Reviews-1.0.zip)
 - [Compare two AI models for support tickets](https://a-samadi.com/tools/compare-ai-models/): How do you compare two AI models for support tickets? Ahmadreza Samadi shows how a change in delivery and return volumes reverses a test result.
   Test both models on the same requests. For each type, multiply the share each model gets right by the number of requests you expect. Add the two results for each model. The shop tests each model on 100 delivery questions and 100 returns. Model A gets 95 deliveries and 70 returns right. Model B gets 85 deliveries and 90 returns right. B leads by 10 correct answers on the test. The shop expects 800 delivery questions and 200 returns. Model A would get about 900 right and B about 860. The advantage on deliveries now matters more. At 400 deliveries and 200 returns, each model scores 520 out of 600. Two delivery questions offset one return. Above that ratio, A leads. Below it, B leads.
+  It depends on who fixes a misrouted ticket. In Ahmadreza Samadi’s test on 3,080 English BANKING77 requests, A made 619 errors and B made 634. A made 15 fewer mistakes. In a hypothetical pricing example, B was cheaper when an automatic top-up specialist had to handle tickets sent there by mistake.
+  Suppose a mistake costs one unit, or five if it sends an automatic top-up request to the wrong team. Both models missed 6 such requests. A costs 643 units and B costs 658.
+  Now charge five units only for unrelated requests sent to the top-up team. A sent 8 there and B sent 4. Add four extra units per case. A costs 651 and B costs 650. At 4.75 times the normal price they tie at 649 units.
+  At five times the normal price, switching the rule changed the cheaper model for 10 of 77 topics tested one at a time. These prices are hypothetical. Before choosing a model, time both teams on the same mistakes.
+  [Study and method](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/misroutes-v1.0.0/examples/misroutes/README.md) · [All comparisons (CSV)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.csv) · [Download the offline error cost calculator](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.html)
   [Two-row example](https://a-samadi.com/tools/compare-ai-models/example.csv) · [Counts for all 77 topics](https://a-samadi.com/tools/compare-ai-models/weights.csv) · [All margins](https://a-samadi.com/tools/compare-ai-models/directions.csv) · [Download all 13 cases](https://a-samadi.com/tools/compare-ai-models/shop.csv)
 - [AI use by technology in 27 EU countries](https://a-samadi.com/tools/ai-use-by-technology/): Compare AI use in 27 EU countries in 2026. Ahmadreza Samadi shows why Romania moves from 7.4% to 61.3% when a survey counts only firms already using AI.
   In 2026, 15.2% of EU firms in the Eurostat survey reported using at least three AI technologies. Among firms that used any AI, the share was 46.8%. The same activity appears in both figures. The group being counted changes. In Ahmadreza Samadi’s comparison of 27 EU countries, the order reversed in 134 of 351 country pairs when the base changed. It stayed the same in 213 pairs. There was a tie on at least one measure in 4 pairs. Of those reversals, 109 had gaps larger than one percentage point on both measures. This cutoff is illustrative. The comparisons share countries and do not test statistical significance. The survey covers selected industries and firms with at least 10 employees or self-employed people. These percentages measure reported use. They say nothing about how many products a company bought, the quality of its work or the return on its spending.
@@ -4337,7 +4342,7 @@ Test both models on the same requests. For each type, multiply the share each mo
 
 Ahmadreza Samadi · Support ticket classification
 
-Try three cases · Check the calculation · See the study
+Try three cases · Check the calculation · See the study · Compare error costs
 
 ## Which model would you pick for 1,200 requests?
 
@@ -4384,6 +4389,18 @@ Study and seven cases · Counts for all 77 topics · All margins
 These are counts of a specific change, not the odds of a model winning at work. The original messages are in English. Some are repeated. The study measures agreement with labels, and these two classifiers do not generate answers.
 
 I grouped and reweighted the published BANKING77 labels from Casanueva and colleagues (2020). The shop example is fictional. I used AI assistance to prepare the analysis. It has no independent review. Original data paper · CC BY 4.0
+
+## When can a more accurate AI model cost more to correct?
+
+It depends on who fixes a misrouted ticket. In Ahmadreza Samadi’s test on 3,080 English BANKING77 requests, A made 619 errors and B made 634. A made 15 fewer mistakes. In a hypothetical pricing example, B was cheaper when an automatic top-up specialist had to handle tickets sent there by mistake.
+
+Suppose a mistake costs one unit, or five if it sends an automatic top-up request to the wrong team. Both models missed 6 such requests. A costs 643 units and B costs 658.
+
+Now charge five units only for unrelated requests sent to the top-up team. A sent 8 there and B sent 4. Add four extra units per case. A costs 651 and B costs 650. At 4.75 times the normal price they tie at 649 units.
+
+At five times the normal price, switching the rule changed the cheaper model for 10 of 77 topics tested one at a time. These prices are hypothetical. Before choosing a model, time both teams on the same mistakes.
+
+Study and method · All comparisons (CSV) · Download the offline error cost calculator
 
 ## What to check before switching
 

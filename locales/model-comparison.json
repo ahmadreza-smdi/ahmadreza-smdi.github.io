@@ -47,7 +47,19 @@
       "same": "Tie",
       "unit": "Use your numbers",
       "usage": "For other volumes, save the calculator and open it locally. Enter both models’ correct counts on the same samples and the expected volume of each topic. It needs no ticket text.",
-      "rows": "Download all 13 cases"
+      "rows": "Download all 13 cases",
+      "errorJump": "Compare error costs",
+      "errorHeading": "When can a more accurate AI model cost more to correct?",
+      "errorAnswer": "It depends on who fixes a misrouted ticket. In Ahmadreza Samadi’s test on {size} English BANKING77 requests, A made {errorsA} errors and B made {errorsB}. A made {difference} fewer mistakes. In a hypothetical pricing example, B was cheaper when an automatic top-up specialist had to handle tickets sent there by mistake.",
+      "errorReference": "Suppose a mistake costs one unit, or five if it sends an automatic top-up request to the wrong team. Both models missed {common} such requests. A costs {refA} units and B costs {refB}.",
+      "errorDest": "Now charge five units only for unrelated requests sent to the top-up team. A sent {wrongA} there and B sent {wrongB}. Add four extra units per case. A costs {destA} and B costs {destB}. At 4.75 times the normal price they tie at {atTie} units.",
+      "errorLimit": "At five times the normal price, switching the rule changed the cheaper model for {changes} of {topicCount} topics tested one at a time. These prices are hypothetical. Before choosing a model, time both teams on the same mistakes.",
+      "errorStudy": "Study and method",
+      "errorData": "All comparisons (CSV)",
+      "errorReader": "Download the offline error cost calculator",
+      "errorSource": "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/misroutes-v1.0.0/examples/misroutes/README.md",
+      "errorCases": "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.csv",
+      "errorCalculator": "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.html"
     },
     "fa": {
       "name": "احمدرضا صمدی",
@@ -90,7 +102,19 @@
       "same": "مساوی",
       "unit": "محاسبه با عددهای خودتان",
       "usage": "برای تعدادهای دیگر، ماشین‌حساب را ذخیره کنید و روی دستگاه خودتان باز کنید. تعداد پاسخ درست هر دو مدل را روی نمونه‌های یکسان و تعداد مورد انتظار هر موضوع را وارد کنید. نیازی به متن درخواست‌ها نیست.",
-      "rows": "دانلود هر ۱۳ حالت"
+      "rows": "دانلود هر ۱۳ حالت",
+      "errorJump": "هزینهٔ اصلاح خطا",
+      "errorHeading": "چه وقت مدل دقیق‌تر هزینهٔ اصلاح بیشتری دارد؟",
+      "errorAnswer": "بستگی دارد کدام تیم اشتباه را اصلاح کند. در آزمون احمدرضا صمدی روی {size} درخواست انگلیسی از مجموعهٔ BANKING77، مدل A در {errorsA} مورد و مدل B در {errorsB} مورد اشتباه کرد. مدل A با وجود {difference} خطای کمتر، در یک مثال با هزینه‌های فرضی گران‌تر تمام شد.",
+      "errorReference": "فرض کنید هزینهٔ هر خطا یک واحد است. اگر درخواست شارژ خودکار به تیم دیگری برود، هزینه را پنج واحد بگیرید. هر دو مدل {common} بار چنین اشتباهی کردند. هزینهٔ کل برای A به {refA} و برای B به {refB} واحد می‌رسد.",
+      "errorDest": "حالا فقط وقتی پنج واحد حساب کنید که درخواست نامرتبط به تیم شارژ خودکار برسد. مدل A به‌اشتباه {wrongA} درخواست به این تیم فرستاد و مدل B هم {wrongB} درخواست. با افزودن چهار واحد برای هر مورد، هزینهٔ A به {destA} و هزینهٔ B به {destB} می‌رسد. اگر هزینهٔ این خطا ۴٫۷۵ برابر هزینهٔ معمول باشد، هر دو به {atTie} واحد می‌رسند.",
+      "errorLimit": "با فرض هزینهٔ پنج‌برابری، در {changes} موضوع از {topicCount} موضوع انتخاب مدل ارزان‌تر با تغییر روش محاسبه عوض شد. هر بار فقط یک موضوع را بررسی کردیم. هزینه‌ها فرضی‌اند. پیش از انتخاب مدل، زمانی را که هر تیم برای اصلاح همان خطاها صرف می‌کند اندازه بگیرید.",
+      "errorStudy": "مطالعه و روش محاسبه",
+      "errorData": "همهٔ مقایسه‌ها (CSV)",
+      "errorReader": "دانلود ماشین‌حساب آفلاین هزینهٔ خطا",
+      "errorSource": "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/misroutes-v1.0.0/examples/misroutes/README.fa.md",
+      "errorCases": "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.csv",
+      "errorCalculator": "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.html"
     },
     "ar": {
       "name": "أحمدرضا صمدي",
@@ -133,12 +157,335 @@
       "same": "تعادل",
       "unit": "احسب بأعدادك",
       "usage": "لأعداد مختلفة احفظ الحاسبة وافتحها على جهازك. أدخل عدد الإجابات الصحيحة لكل نموذج على الحالات نفسها والحجم المتوقع لكل فئة. لا حاجة إلى نصوص التذاكر.",
-      "rows": "نزّل الحالات الـ١٣"
+      "rows": "نزّل الحالات الـ١٣",
+      "errorJump": "تكلفة تصحيح الأخطاء",
+      "errorHeading": "متى تكون تكلفة تصحيح أخطاء النموذج الأدقّ أعلى؟",
+      "errorAnswer": "يتوقف ذلك على الفريق الذي يصحح الخطأ. في اختبار أجراه أحمدرضا صمدي على {size} طلبًا بالإنجليزية من مجموعة BANKING77، أخطأ النموذج A في {errorsA} حالة والنموذج B في {errorsB} حالة. ارتكب A أخطاء أقل بفارق {difference}، ومع ذلك ارتفعت تكلفة تصحيح أخطائه في مثال بتكاليف افتراضية.",
+      "errorReference": "لنفترض أن تكلفة الخطأ وحدة واحدة، وترتفع إلى خمس وحدات عند إرسال طلب شحن تلقائي إلى فريق آخر. أخطأ كل نموذج في توجيه {common} طلبات من هذا النوع. بلغت التكلفة الإجمالية {refA} وحدة للنموذج A و{refB} للنموذج B.",
+      "errorDest": "لنحسب خمس وحدات فقط عندما يستلم فريق الشحن التلقائي طلبًا لا يخصّه. أرسل A إلى هذا الفريق {wrongA} طلبات بالخطأ وأرسل B إليه {wrongB} طلبات. بإضافة أربع وحدات لكل حالة، تصبح تكلفة A مقدارها {destA} وحدة وتكلفة B مقدارها {destB} وحدة. عندما تبلغ تكلفة هذا الخطأ ٤٫٧٥ أضعاف التكلفة العادية، يتساويان عند {atTie} وحدة.",
+      "errorLimit": "عند افتراض خمسة أضعاف التكلفة، تغيّر اختيار النموذج الأرخص بتغيير قاعدة الحساب في {changes} مواضيع من أصل {topicCount} موضوعًا. درسنا موضوعًا واحدًا في كل مرة. الأسعار افتراضية. قبل اختيار النموذج، قِس الوقت الذي يقضيه كل فريق في تصحيح الأخطاء نفسها.",
+      "errorStudy": "الدراسة وطريقة الحساب",
+      "errorData": "جميع المقارنات (CSV)",
+      "errorReader": "نزّل حاسبة تكلفة الأخطاء للاستخدام دون اتصال",
+      "errorSource": "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/misroutes-v1.0.0/examples/misroutes/README.ar.md",
+      "errorCases": "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.csv",
+      "errorCalculator": "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.html"
     }
   },
   "sources": {
     "example.csv": "6218028d7569ee29b61a1f88b3b5e2d941d683f170bbdc581a2fe813c3c8ed96",
     "directions.csv": "5744f15175d7a6b96f951e854fcb14e32764620aee3cc92d4af75f2142c885ca",
     "weights.csv": "88deeaa2cec754f2e21122c3e745b4a219b7fdd5a4d7ad2a9b8b9e2e11aad166"
+  },
+  "modified": "2026-12-30T14:27:46+03:30",
+  "incoming": {
+    "Refund_not_showing_up": [
+      6,
+      5
+    ],
+    "activate_my_card": [
+      15,
+      15
+    ],
+    "age_limit": [
+      1,
+      0
+    ],
+    "apple_pay_or_google_pay": [
+      5,
+      9
+    ],
+    "atm_support": [
+      3,
+      6
+    ],
+    "automatic_top_up": [
+      8,
+      4
+    ],
+    "balance_not_updated_after_bank_transfer": [
+      12,
+      15
+    ],
+    "balance_not_updated_after_cheque_or_cash_deposit": [
+      10,
+      15
+    ],
+    "beneficiary_not_allowed": [
+      11,
+      9
+    ],
+    "cancel_transfer": [
+      7,
+      5
+    ],
+    "card_about_to_expire": [
+      11,
+      13
+    ],
+    "card_acceptance": [
+      0,
+      0
+    ],
+    "card_arrival": [
+      9,
+      13
+    ],
+    "card_delivery_estimate": [
+      3,
+      3
+    ],
+    "card_linking": [
+      22,
+      32
+    ],
+    "card_not_working": [
+      27,
+      12
+    ],
+    "card_payment_fee_charged": [
+      19,
+      19
+    ],
+    "card_payment_not_recognised": [
+      14,
+      14
+    ],
+    "card_payment_wrong_exchange_rate": [
+      10,
+      9
+    ],
+    "card_swallowed": [
+      0,
+      0
+    ],
+    "cash_withdrawal_charge": [
+      6,
+      6
+    ],
+    "cash_withdrawal_not_recognised": [
+      19,
+      23
+    ],
+    "change_pin": [
+      6,
+      7
+    ],
+    "compromised_card": [
+      6,
+      2
+    ],
+    "contactless_not_working": [
+      0,
+      0
+    ],
+    "country_support": [
+      5,
+      5
+    ],
+    "declined_card_payment": [
+      28,
+      26
+    ],
+    "declined_cash_withdrawal": [
+      31,
+      43
+    ],
+    "declined_transfer": [
+      1,
+      2
+    ],
+    "direct_debit_payment_not_recognised": [
+      10,
+      15
+    ],
+    "disposable_card_limits": [
+      11,
+      10
+    ],
+    "edit_personal_details": [
+      0,
+      0
+    ],
+    "exchange_charge": [
+      3,
+      2
+    ],
+    "exchange_rate": [
+      3,
+      3
+    ],
+    "exchange_via_app": [
+      6,
+      6
+    ],
+    "extra_charge_on_statement": [
+      7,
+      5
+    ],
+    "failed_transfer": [
+      11,
+      9
+    ],
+    "fiat_currency_support": [
+      3,
+      1
+    ],
+    "get_disposable_virtual_card": [
+      15,
+      9
+    ],
+    "get_physical_card": [
+      5,
+      3
+    ],
+    "getting_spare_card": [
+      3,
+      6
+    ],
+    "getting_virtual_card": [
+      5,
+      7
+    ],
+    "lost_or_stolen_card": [
+      1,
+      0
+    ],
+    "lost_or_stolen_phone": [
+      7,
+      5
+    ],
+    "order_physical_card": [
+      2,
+      3
+    ],
+    "passcode_forgotten": [
+      0,
+      0
+    ],
+    "pending_card_payment": [
+      12,
+      13
+    ],
+    "pending_cash_withdrawal": [
+      3,
+      3
+    ],
+    "pending_top_up": [
+      3,
+      3
+    ],
+    "pending_transfer": [
+      5,
+      5
+    ],
+    "pin_blocked": [
+      4,
+      0
+    ],
+    "receiving_money": [
+      2,
+      0
+    ],
+    "request_refund": [
+      5,
+      7
+    ],
+    "reverted_card_payment?": [
+      8,
+      6
+    ],
+    "supported_cards_and_currencies": [
+      16,
+      11
+    ],
+    "terminate_account": [
+      1,
+      1
+    ],
+    "top_up_by_bank_transfer_charge": [
+      2,
+      1
+    ],
+    "top_up_by_card_charge": [
+      8,
+      10
+    ],
+    "top_up_by_cash_or_cheque": [
+      3,
+      4
+    ],
+    "top_up_failed": [
+      21,
+      30
+    ],
+    "top_up_limits": [
+      1,
+      1
+    ],
+    "top_up_reverted": [
+      13,
+      11
+    ],
+    "topping_up_by_card": [
+      2,
+      4
+    ],
+    "transaction_charged_twice": [
+      7,
+      8
+    ],
+    "transfer_fee_charged": [
+      5,
+      11
+    ],
+    "transfer_into_account": [
+      13,
+      16
+    ],
+    "transfer_not_received_by_recipient": [
+      9,
+      14
+    ],
+    "transfer_timing": [
+      27,
+      22
+    ],
+    "unable_to_verify_identity": [
+      4,
+      3
+    ],
+    "verify_my_identity": [
+      12,
+      7
+    ],
+    "verify_source_of_funds": [
+      4,
+      3
+    ],
+    "verify_top_up": [
+      4,
+      4
+    ],
+    "virtual_card_not_working": [
+      0,
+      0
+    ],
+    "visa_or_mastercard": [
+      1,
+      1
+    ],
+    "why_verify_identity": [
+      10,
+      9
+    ],
+    "wrong_amount_of_cash_received": [
+      15,
+      16
+    ],
+    "wrong_exchange_rate_for_cash_withdrawal": [
+      12,
+      14
+    ]
   }
 }

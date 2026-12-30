@@ -77,8 +77,46 @@ def facts(root, config):
     require(counts[20] == 1 and counts[19] == 6 and
             sum(x for x in sorted(delta.values())[:-2] if x == 4) == 0,
             'Verify both identity categories in every reversal')
-    return dict(result, tested=40, move=32, size=len(weights)*40, aok=aok, bok=bok,
+    return dict(result, **routing_costs(weights, config['incoming']), tested=40, move=32, size=len(weights)*40, aok=aok, bok=bok,
                 wins=wins, choices=sum(counts.values()))
+
+
+def routing_costs(weights, incoming):
+    """Price the same errors by the reference queue or the predicted queue."""
+    missed = {r['category']: (int(r['tested']) - int(r['old_correct']),
+                              int(r['tested']) - int(r['new_correct'])) for r in weights}
+    require(len(weights) == len(missed) == len(incoming) and set(missed) == set(incoming),
+            'Match each incoming error count to one reference topic')
+    totals = tuple(map(sum, zip(*missed.values())))
+    require(all(len(row) == 2 and all(type(n) is int and 0 <= n <= totals[i] - missed[topic][i]
+                                     for i, n in enumerate(row)) for topic, row in incoming.items()),
+            'Only errors on other topics can arrive here')
+    require(tuple(map(sum, zip(*incoming.values()))) == totals, 'Account for every error once')
+
+    def bill(row, price):
+        return tuple(total + (price - 1) * count for total, count in zip(totals, row))
+
+    def winners(price):
+        for topic in sorted(missed):
+            a, b = bill(missed[topic], price)
+            c, d = bill(incoming[topic], price)
+            if (a - b) * (c - d) < 0:
+                yield topic
+
+    flips = list(winners(5))
+    require(not list(winners(2)) and flips and flips[0] == 'automatic_top_up', 'Review first reversal')
+    first = flips[0]
+    x, y = missed[first]
+    u, v = incoming[first]
+    a, b = totals
+    require(x == y and u > v and a < b, 'Review explanation of costs')
+    point = 1 + Fraction(b - a, u - v)
+    require(point == Fraction(19, 4), 'Review break-even price')
+    ra, rb = bill((x, y), 5)
+    da, db = bill((u, v), 5)
+    return dict(errorsA=a, errorsB=b, difference=b-a, common=x, wrongA=u, wrongB=v,
+                refA=ra, refB=rb, destA=da, destB=db, changes=len(flips), topicCount=len(missed),
+                atTie=int(bill((u, v), point)[0]))
 
 
 def render(root, config, results, grid, lang):
@@ -113,8 +151,8 @@ def render(root, config, results, grid, lang):
     tool = {k: tool[k] for k in ('url', 'author', 'inLanguage', 'isPartOf', 'isAccessibleForFree')}
     tool.update({'@type': 'WebPage', '@id': page + '#page', 'name': d['title'],
                  'description': d['desc'], 'datePublished': config['created'],
-                 'dateModified': config['created'], 'breadcrumb': {'@id': crumb['@id']},
-                 'citation': [study, PAPER]})
+                 'dateModified': config['modified'], 'breadcrumb': {'@id': crumb['@id']},
+                 'citation': [study, PAPER, d['errorSource']]})
     if lang == 'en':
         tool['workTranslation'] = [{'@id': SITE + p + ROUTE + '#page'} for p in LANG.values() if p]
     else:
@@ -122,7 +160,7 @@ def render(root, config, results, grid, lang):
     meta['@graph'][0] = tool
     graph = json.dumps(meta, indent=2, ensure_ascii=False)
     menu = ' · '.join(f'<a href="{page}#{section}">{e(label)}</a>' for section, label in [
-        ('cases', 'jump'), ('example', 'walk'), ('research', 'proof')])
+        ('cases', 'jump'), ('example', 'walk'), ('research', 'proof'), ('error-cost', 'errorJump')])
     nice = lambda v: num(f'{v:,}').replace(',', ',' if lang == 'en' else '٬')
     values = {k: nice(v) for k, v in results.items()}
     text = lambda k: e(k).format(**values)
@@ -155,6 +193,12 @@ def render(root, config, results, grid, lang):
 <p><a href="{study}">{e('evidence')}</a> · <a href="{SITE+ROUTE}weights.csv">{e('data')}</a> · <a href="{SITE+ROUTE}directions.csv">{e('counts')}</a></p>
 <p>{e('limit')}</p>
 <p class="note">{e('creditLine')} <a href="{PAPER}">{e('original')}</a> · <a href="https://creativecommons.org/licenses/by/4.0/" dir="ltr">CC BY 4.0</a></p></section>
+<section id="error-cost"><h2>{e('errorHeading')}</h2>
+<p>{text('errorAnswer')}</p>
+<p>{text('errorReference')}</p>
+<p>{text('errorDest')}</p>
+<p>{text('errorLimit')}</p>
+<p><a href="{e('errorSource')}">{e('errorStudy')}</a> · <a href="{e('errorCases')}">{e('errorData')}</a> · <a href="{e('errorCalculator')}">{e('errorReader')}</a></p></section>
 <section id="decision"><h2>{e('decide')}</h2>
 <p>{e('next')}</p>
 <p><a href="{here}tools/">{e('guide')}</a> · <a href="{here}tools/ai-review-capacity/">{e('more')}</a></p></section></div>

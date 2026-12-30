@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/tools/compare-ai-models/"
 language: "fa"
 title: "مقایسه دو مدل هوش مصنوعی برای پشتیبانی مشتری | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/tools/compare-ai-models/#page", "datePublished": "2026-12-30T05:26:16+03:30", "dateModified": "2026-12-30T05:26:16+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/tools/compare-ai-models/#page", "datePublished": "2026-12-30T05:26:16+03:30", "dateModified": "2026-12-30T14:27:46+03:30"}]
 ---
 
 # مقایسه دو مدل هوش مصنوعی برای پشتیبانی مشتری
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/fa/tools/compare-ai-models/#page", "dat
 
 [احمدرضا صمدی](https://a-samadi.com/fa/about.html) · دسته‌بندی درخواست‌های پشتیبانی
 
-[سه حالت را امتحان کنید](https://a-samadi.com/fa/tools/compare-ai-models/#cases) · [روش محاسبه](https://a-samadi.com/fa/tools/compare-ai-models/#example) · [مشاهدهٔ پژوهش](https://a-samadi.com/fa/tools/compare-ai-models/#research)
+[سه حالت را امتحان کنید](https://a-samadi.com/fa/tools/compare-ai-models/#cases) · [روش محاسبه](https://a-samadi.com/fa/tools/compare-ai-models/#example) · [مشاهدهٔ پژوهش](https://a-samadi.com/fa/tools/compare-ai-models/#research) · [هزینهٔ اصلاح خطا](https://a-samadi.com/fa/tools/compare-ai-models/#error-cost)
 
 ## برای ۱٬۲۰۰ درخواست کدام مدل را انتخاب می‌کنید؟
 
@@ -59,6 +59,18 @@ dates: [{"entity": "https://a-samadi.com/fa/tools/compare-ai-models/#page", "dat
 این شمارش فقط برای همین شکل از جابه‌جایی است و احتمال موفقیت یک مدل در شرکت شما را نشان نمی‌دهد. درخواست‌ها انگلیسی هستند و چند مورد تکراری دارند. هر دو مدل فقط موضوع درخواست را تشخیص می‌دهند. در این آزمایش کیفیت پاسخ تولیدشده را نسنجیده‌ام.
 
 برچسب‌های مجموعهٔ BANKING77 از کاسانوا و همکاران (۲۰۲۰) را گروه‌بندی کردم و به هر دسته وزن تازه دادم. مثال فروشگاه فرضی است. در تحلیل از هوش مصنوعی کمک گرفتم و بازبینی مستقل انجام نشده است. [مقالهٔ منبع داده](https://aclanthology.org/2020.nlp4convai-1.5/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+## چه وقت مدل دقیق‌تر هزینهٔ اصلاح بیشتری دارد؟
+
+بستگی دارد کدام تیم اشتباه را اصلاح کند. در آزمون احمدرضا صمدی روی ۳٬۰۸۰ درخواست انگلیسی از مجموعهٔ BANKING77، مدل A در ۶۱۹ مورد و مدل B در ۶۳۴ مورد اشتباه کرد. مدل A با وجود ۱۵ خطای کمتر، در یک مثال با هزینه‌های فرضی گران‌تر تمام شد.
+
+فرض کنید هزینهٔ هر خطا یک واحد است. اگر درخواست شارژ خودکار به تیم دیگری برود، هزینه را پنج واحد بگیرید. هر دو مدل ۶ بار چنین اشتباهی کردند. هزینهٔ کل برای A به ۶۴۳ و برای B به ۶۵۸ واحد می‌رسد.
+
+حالا فقط وقتی پنج واحد حساب کنید که درخواست نامرتبط به تیم شارژ خودکار برسد. مدل A به‌اشتباه ۸ درخواست به این تیم فرستاد و مدل B هم ۴ درخواست. با افزودن چهار واحد برای هر مورد، هزینهٔ A به ۶۵۱ و هزینهٔ B به ۶۵۰ می‌رسد. اگر هزینهٔ این خطا ۴٫۷۵ برابر هزینهٔ معمول باشد، هر دو به ۶۴۹ واحد می‌رسند.
+
+با فرض هزینهٔ پنج‌برابری، در ۱۰ موضوع از ۷۷ موضوع انتخاب مدل ارزان‌تر با تغییر روش محاسبه عوض شد. هر بار فقط یک موضوع را بررسی کردیم. هزینه‌ها فرضی‌اند. پیش از انتخاب مدل، زمانی را که هر تیم برای اصلاح همان خطاها صرف می‌کند اندازه بگیرید.
+
+[مطالعه و روش محاسبه](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/misroutes-v1.0.0/examples/misroutes/README.fa.md) · [همهٔ مقایسه‌ها (CSV)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.csv) · [دانلود ماشین‌حساب آفلاین هزینهٔ خطا](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.html)
 
 ## قبل از تغییر مدل چه چیزی را بررسی کنیم؟
 

@@ -702,5 +702,20 @@
     "dateModified": "2026-12-30T08:22:49+03:30",
     "sourceCommit": "dac9aafedb3eb727c4a8d180a7484ce131968d00",
     "reason": "Compare two rankings after fixing the earlier choices and offer an offline worksheet for the next files."
+  },
+  "tools/compare-ai-models/index.html": {
+    "dateModified": "2026-12-30T14:27:46+03:30",
+    "sourceCommit": "80e21b8ccf2381e4635f37e6c9c85e669f64bde9",
+    "reason": "Added two ways of pricing support ticket routing errors, with a reproducible study and offline calculator."
+  },
+  "fa/tools/compare-ai-models/index.html": {
+    "dateModified": "2026-12-30T14:27:46+03:30",
+    "sourceCommit": "80e21b8ccf2381e4635f37e6c9c85e669f64bde9",
+    "reason": "Added two ways of pricing support ticket routing errors, with a reproducible study and offline calculator."
+  },
+  "ar/tools/compare-ai-models/index.html": {
+    "dateModified": "2026-12-30T14:27:46+03:30",
+    "sourceCommit": "80e21b8ccf2381e4635f37e6c9c85e669f64bde9",
+    "reason": "Added two ways of pricing support ticket routing errors, with a reproducible study and offline calculator."
   }
 }

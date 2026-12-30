@@ -15285,7 +15285,7 @@
     ]
   },
   "tools/compare-ai-models/index.html": {
-    "prose_sha256": "717f666ffba0d66118489986b548acd05694f0e78823ac1f8257a2183be1ffbf",
+    "prose_sha256": "a3e5928694c819c429f6dfa608fb196648cfc97e03ac9e19401733f128a0b39c",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/tools/compare-ai-models/#cases",
@@ -15300,7 +15300,11 @@
       "https://aclanthology.org/2020.nlp4convai-1.5/",
       "https://creativecommons.org/licenses/by/4.0/",
       "https://a-samadi.com/tools/",
-      "https://a-samadi.com/tools/ai-review-capacity/"
+      "https://a-samadi.com/tools/ai-review-capacity/",
+      "https://a-samadi.com/tools/compare-ai-models/#error-cost",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/misroutes-v1.0.0/examples/misroutes/README.md",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.csv",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.html"
     ],
     "passages": [
       {
@@ -15310,11 +15314,12 @@
         ]
       },
       {
-        "sha256": "08a7f5344484fb75699d666fcf7176028c432ca35f590637b9dbb09b594b8bec",
+        "sha256": "1a4d04c79dbcc25c417c748581bc1da084f6ab494ca8edbeb6dcbcbf753f60be",
         "sources": [
           "https://a-samadi.com/tools/compare-ai-models/#cases",
           "https://a-samadi.com/tools/compare-ai-models/#example",
-          "https://a-samadi.com/tools/compare-ai-models/#research"
+          "https://a-samadi.com/tools/compare-ai-models/#research",
+          "https://a-samadi.com/tools/compare-ai-models/#error-cost"
         ]
       },
       {
@@ -15356,11 +15361,19 @@
           "https://a-samadi.com/tools/",
           "https://a-samadi.com/tools/ai-review-capacity/"
         ]
+      },
+      {
+        "sha256": "1b39cebba5efdc1a93b2e43e0a0bb0542790b62539ae6268ad68755bfcf1ca1f",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/misroutes-v1.0.0/examples/misroutes/README.md",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.csv",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.html"
+        ]
       }
     ]
   },
   "fa/tools/compare-ai-models/index.html": {
-    "prose_sha256": "3eb016f95694708652f95025daa7e9af55c85d19c64a5dcdaf1af95dd9fc0231",
+    "prose_sha256": "2a24cda4313997c08ea0b1d4421f34d8f056b3d8106885863aff38a4ddec50c6",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/fa/tools/compare-ai-models/#cases",
@@ -15375,7 +15388,11 @@
       "https://aclanthology.org/2020.nlp4convai-1.5/",
       "https://creativecommons.org/licenses/by/4.0/",
       "https://a-samadi.com/fa/tools/",
-      "https://a-samadi.com/fa/tools/ai-review-capacity/"
+      "https://a-samadi.com/fa/tools/ai-review-capacity/",
+      "https://a-samadi.com/fa/tools/compare-ai-models/#error-cost",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/misroutes-v1.0.0/examples/misroutes/README.fa.md",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.csv",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.html"
     ],
     "passages": [
       {
@@ -15385,11 +15402,12 @@
         ]
       },
       {
-        "sha256": "22dee340f80e04f39bbfbe6360369e11f5c6682d5b3ec09f032d143aa0155d33",
+        "sha256": "3e7662a62778567a4fc24247d1f1d50c3d8279ef45b8a5e24f23ee5996e568f3",
         "sources": [
           "https://a-samadi.com/fa/tools/compare-ai-models/#cases",
           "https://a-samadi.com/fa/tools/compare-ai-models/#example",
-          "https://a-samadi.com/fa/tools/compare-ai-models/#research"
+          "https://a-samadi.com/fa/tools/compare-ai-models/#research",
+          "https://a-samadi.com/fa/tools/compare-ai-models/#error-cost"
         ]
       },
       {
@@ -15431,11 +15449,19 @@
           "https://a-samadi.com/fa/tools/",
           "https://a-samadi.com/fa/tools/ai-review-capacity/"
         ]
+      },
+      {
+        "sha256": "d50eca03be37edb1eff084a399e77baff02397994316e8d71bbbddb7e1403d6e",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/misroutes-v1.0.0/examples/misroutes/README.fa.md",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.csv",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.html"
+        ]
       }
     ]
   },
   "ar/tools/compare-ai-models/index.html": {
-    "prose_sha256": "ee6a70c3d0a66eabf0f020682da9554fdc9f03b69e6330ad4d74316bc736c550",
+    "prose_sha256": "524a8d061307612382cf083f6a585122f6082f80d25e6aea56671a6951389eb1",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/ar/tools/compare-ai-models/#cases",
@@ -15450,7 +15476,11 @@
       "https://aclanthology.org/2020.nlp4convai-1.5/",
       "https://creativecommons.org/licenses/by/4.0/",
       "https://a-samadi.com/ar/tools/",
-      "https://a-samadi.com/ar/tools/ai-review-capacity/"
+      "https://a-samadi.com/ar/tools/ai-review-capacity/",
+      "https://a-samadi.com/ar/tools/compare-ai-models/#error-cost",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/misroutes-v1.0.0/examples/misroutes/README.ar.md",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.csv",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.html"
     ],
     "passages": [
       {
@@ -15460,11 +15490,12 @@
         ]
       },
       {
-        "sha256": "65865090dc81937d8bd7ad1d67e79386f7f7539d27c58a5276272369366b734c",
+        "sha256": "a0f649d11dcc6dc48d541efe81864f5287fb360d8e1a313d437f280ce4916120",
         "sources": [
           "https://a-samadi.com/ar/tools/compare-ai-models/#cases",
           "https://a-samadi.com/ar/tools/compare-ai-models/#example",
-          "https://a-samadi.com/ar/tools/compare-ai-models/#research"
+          "https://a-samadi.com/ar/tools/compare-ai-models/#research",
+          "https://a-samadi.com/ar/tools/compare-ai-models/#error-cost"
         ]
       },
       {
@@ -15505,6 +15536,14 @@
         "sources": [
           "https://a-samadi.com/ar/tools/",
           "https://a-samadi.com/ar/tools/ai-review-capacity/"
+        ]
+      },
+      {
+        "sha256": "332c02b93c7c1ef386967ca013f2763437d5f0189558288d276b2242cfb16a34",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/misroutes-v1.0.0/examples/misroutes/README.ar.md",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.csv",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.html"
         ]
       }
     ]

@@ -51,6 +51,25 @@ class ToolGuide(unittest.TestCase):
             self.assertIn('same-score-cases.csv', section)
             self.assertIn('Find.html', section)
 
+    def test_error_cost_by_team(self):
+        import csv
+        import build_model_comparison as models
+        config = json.loads((models.ROOT / 'locales/model-comparison.json').read_text(encoding='utf-8'))
+        with (models.ROOT / models.ROUTE / 'weights.csv').open(encoding='utf-8', newline='') as f:
+            weights = list(csv.DictReader(f))
+        incoming = config['incoming']
+        result = models.routing_costs(weights, incoming)
+        self.assertEqual((result['refA'], result['refB'], result['destA'], result['destB']),
+                         (643, 658, 651, 650))
+        self.assertEqual((result['atTie'], result['changes'], result['topicCount']), (649, 10, 77))
+        for bad in ([True, 4], [9, 4], [-1, 4], [8, 4, 0]):
+            with self.assertRaises(ValueError):
+                models.routing_costs(weights, dict(incoming, automatic_top_up=bad))
+        with self.assertRaises(ValueError):
+            models.routing_costs(weights, {})
+        for name, blob in models.outputs(models.ROOT).items():
+            self.assertEqual((models.ROOT / name).read_bytes(), blob)
+
     def test_languages(self):
         for lang, prefix in guide.LANG.items():
             url = SITE + prefix + 'tools/'

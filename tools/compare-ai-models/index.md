@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/tools/compare-ai-models/"
 language: "en"
 title: "Compare two AI models for support tickets | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/tools/compare-ai-models/#page", "datePublished": "2026-12-30T05:26:16+03:30", "dateModified": "2026-12-30T05:26:16+03:30"}]
+dates: [{"entity": "https://a-samadi.com/tools/compare-ai-models/#page", "datePublished": "2026-12-30T05:26:16+03:30", "dateModified": "2026-12-30T14:27:46+03:30"}]
 ---
 
 # Compare two AI models for support tickets
@@ -12,7 +12,7 @@ Test both models on the same requests. For each type, multiply the share each mo
 
 [Ahmadreza Samadi](https://a-samadi.com/about.html) · Support ticket classification
 
-[Try three cases](https://a-samadi.com/tools/compare-ai-models/#cases) · [Check the calculation](https://a-samadi.com/tools/compare-ai-models/#example) · [See the study](https://a-samadi.com/tools/compare-ai-models/#research)
+[Try three cases](https://a-samadi.com/tools/compare-ai-models/#cases) · [Check the calculation](https://a-samadi.com/tools/compare-ai-models/#example) · [See the study](https://a-samadi.com/tools/compare-ai-models/#research) · [Compare error costs](https://a-samadi.com/tools/compare-ai-models/#error-cost)
 
 ## Which model would you pick for 1,200 requests?
 
@@ -59,6 +59,18 @@ I chose four categories after seeing the results. Moving 32 units of weight from
 These are counts of a specific change, not the odds of a model winning at work. The original messages are in English. Some are repeated. The study measures agreement with labels, and these two classifiers do not generate answers.
 
 I grouped and reweighted the published BANKING77 labels from Casanueva and colleagues (2020). The shop example is fictional. I used AI assistance to prepare the analysis. It has no independent review. [Original data paper](https://aclanthology.org/2020.nlp4convai-1.5/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+## When can a more accurate AI model cost more to correct?
+
+It depends on who fixes a misrouted ticket. In Ahmadreza Samadi’s test on 3,080 English BANKING77 requests, A made 619 errors and B made 634. A made 15 fewer mistakes. In a hypothetical pricing example, B was cheaper when an automatic top-up specialist had to handle tickets sent there by mistake.
+
+Suppose a mistake costs one unit, or five if it sends an automatic top-up request to the wrong team. Both models missed 6 such requests. A costs 643 units and B costs 658.
+
+Now charge five units only for unrelated requests sent to the top-up team. A sent 8 there and B sent 4. Add four extra units per case. A costs 651 and B costs 650. At 4.75 times the normal price they tie at 649 units.
+
+At five times the normal price, switching the rule changed the cheaper model for 10 of 77 topics tested one at a time. These prices are hypothetical. Before choosing a model, time both teams on the same mistakes.
+
+[Study and method](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/misroutes-v1.0.0/examples/misroutes/README.md) · [All comparisons (CSV)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.csv) · [Download the offline error cost calculator](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.html)
 
 ## What to check before switching
 
