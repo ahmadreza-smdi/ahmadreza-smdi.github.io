@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/tools/"
 language: "en"
 title: "AI evaluation tools for business | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T04:58:15+03:30"}]
+dates: [{"entity": "https://a-samadi.com/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T05:26:16+03:30"}]
 ---
 
 # AI evaluation tools for business
@@ -83,6 +83,8 @@ Extract the files and open English.html. Compare 75 and 74 shared results, or le
 [Document pass rate study](https://a-samadi.com/studies/ai-document-accuracy/) · You have a score for every file. Count how many clear your threshold before relying on an average.
 
 ## Supplier claims and data
+
+[Compare two AI models](https://a-samadi.com/tools/compare-ai-models/) · Do your test results hold when one kind of support request is more common? Enter both scores and your expected volumes to find where the models tie.
 
 [AI pilot checklist](https://a-samadi.com/tools/ai-pilot-checklist/) · You have a supplier report. Match its results to your original case IDs and record the evidence you still need.
 

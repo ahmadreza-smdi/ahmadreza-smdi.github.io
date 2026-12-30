@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/tools/"
 language: "fa"
 title: "ابزارهای ارزیابی هوش مصنوعی در کسب‌وکار | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T04:58:15+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T05:26:16+03:30"}]
 ---
 
 # ابزارهای ارزیابی هوش مصنوعی در کسب‌وکار
@@ -83,6 +83,8 @@ dates: [{"entity": "https://a-samadi.com/fa/tools/#page", "datePublished": "2026
 [بررسی نرخ قبولی اسناد](https://a-samadi.com/fa/studies/ai-document-accuracy/) · امتیاز هر فایل را دارید. پیش از اتکا به میانگین، تعداد فایل‌هایی را بشمارید که حداقل امتیاز لازم را گرفته‌اند.
 
 ## ادعاهای فروشنده و داده‌ها
+
+[مقایسهٔ دو مدل هوش مصنوعی](https://a-samadi.com/fa/tools/compare-ai-models/) · اگر سهم یک نوع درخواست بیشتر شود، باز هم همان مدل جلو می‌افتد؟ تعداد پاسخ‌های درست و حجم مورد انتظار هر دسته را وارد کنید تا نقطهٔ تساوی را ببینید.
 
 [چک‌لیست آزمون اولیهٔ هوش مصنوعی](https://a-samadi.com/fa/tools/ai-pilot-checklist/) · گزارش فروشنده را دارید. نتیجه‌ها را با شناسهٔ موارد اولیه تطبیق دهید و مدارکی را که هنوز لازم دارید یادداشت کنید.
 

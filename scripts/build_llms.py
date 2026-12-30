@@ -69,6 +69,7 @@ BUSINESS_PATHS = (
     'tools/ai-support-retest/',
     'tools/ai-pilot-checklist/',
     'tools/business-ai-data/',
+    'tools/compare-ai-models/',
     'tools/ai-use-by-technology/',
     'tools/ai-use-by-firm-size/',
     'tools/ai-inventory-check/',
@@ -91,6 +92,12 @@ BUSINESS_PATHS = (
 # Keep findings, scope and caveats together. Check every sentence against visible
 # source copy. A missing qualification needs review, never silent removal.
 SOURCE_NOTES = {
+    'tools/compare-ai-models/': (
+        'Test both models on the same requests. For each type, multiply the share each model gets right by the number of requests you expect. Add the two results for each model.',
+        'The shop tests each model on 100 delivery questions and 100 returns. Model A gets 95 deliveries and 70 returns right. Model B gets 85 deliveries and 90 returns right. B leads by 10 correct answers on the test.',
+        'The shop expects 800 delivery questions and 200 returns. Model A would get about 900 right and B about 860. The advantage on deliveries now matters more.',
+        'At 400 deliveries and 200 returns, each model scores 520 out of 600. Two delivery questions offset one return. Above that ratio, A leads. Below it, B leads.',
+    ),
     'tools/ai-api-cost-calculator/': (
         'What monthly fee would you accept for 12,000 AI requests a year? Without rollover, this fictional quote has a limit of $200 with steady demand and $125 with six busy months. The annual volume is the same.',
         'This fictional subscription costs $150 a month. It includes 1,000 requests each month. Each extra request costs $0.30. Unused units expire. Paying $0.20 per request without a subscription costs $2,400 for 12,000 requests.',
@@ -340,6 +347,7 @@ SOURCE_NOTES = {
     ),
 }
 STUDY_FILES = {
+    'tools/compare-ai-models/': ('example.csv', 'weights.csv', 'directions.csv', 'shop.csv'),
     'tools/ai-api-cost-calculator/': ('fee-limits.csv', 'rollover-fees.csv'),
     'tools/ai-use-by-technology/': ('Samadi-EU-AI-Technology-2026.zip', 'technology-use.csv', 'country-pairs.csv', 'samadi-ai-use-en.ris'),
     'tools/ai-tool-error-rate/': ('Samadi-Tool-Rates-1.0.zip', 'rates.csv'),
