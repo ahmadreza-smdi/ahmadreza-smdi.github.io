@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/tools/"
 language: "fa"
 title: "ابزارهای ارزیابی هوش مصنوعی در کسب‌وکار | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T16:02:13+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T18:07:34+03:30"}]
 ---
 
 # ابزارهای ارزیابی هوش مصنوعی در کسب‌وکار
@@ -131,6 +131,8 @@ dates: [{"entity": "https://a-samadi.com/fa/tools/#page", "datePublished": "2026
 [چک‌لیست آزمون اولیهٔ هوش مصنوعی](https://a-samadi.com/fa/tools/ai-pilot-checklist/) · گزارش فروشنده را دارید. نتیجه‌ها را با شناسهٔ موارد اولیه تطبیق دهید و مدارکی را که هنوز لازم دارید یادداشت کنید.
 
 [پیدا کردن فایل داده‌های پژوهش](https://a-samadi.com/fa/tools/business-ai-data/) · می‌خواهید محاسبه را تکرار کنید. سؤال خود را انتخاب کنید و ببینید هر ردیف از فایل اصلی چه چیزی را نشان می‌دهد.
+
+[بررسی گزارش SQL هوش مصنوعی](https://a-samadi.com/fa/tools/ai-sql-join-check/) · آیا ممکن است جمع درست باشد و ردیف‌ها اشتباه باشند؟
 
 [مقایسهٔ استفاده از هوش مصنوعی بر اساس اندازهٔ شرکت](https://a-samadi.com/fa/tools/ai-use-by-firm-size/) · نرخ استفاده در کل کشور را دارید. پیش از انتخاب مبنا، شرکت‌های هم‌اندازه را در کشورهای اتحادیهٔ اروپا مقایسه کنید.
 

@@ -67,6 +67,7 @@ BUSINESS_PATHS = (
     'studies/ai-document-conflicts/',
     'tools/ai-document-test/',
     'tools/ai-support-retest/',
+    'tools/ai-sql-join-check/',
     'tools/ai-pilot-checklist/',
     'tools/business-ai-data/',
     'tools/ai-agent-review-budget/',
@@ -95,6 +96,12 @@ BUSINESS_PATHS = (
 # Keep findings, scope and caveats together. Check every sentence against visible
 # source copy. A missing qualification needs review, never silent removal.
 SOURCE_NOTES = {
+    'tools/ai-sql-join-check/': (
+        'Ask for one row per eligible ID. Compare the IDs with the source, then check the amount beside each one. Even a correct total and a correct row count can hide two errors.',
+        'Ahmadreza Samadi tested all 74,305 possible pairs of 386 metro codes. Swapping the two amounts gave two wrong rows in 74,304 pairs. Every swap preserved the total of 38,677,565 and all 386 IDs.',
+        'The swaps were deliberate. This exercise measures what a check can catch. It gives no estimate of how often an AI system makes mistakes.',
+        'If the second table only determines eligibility, use EXISTS to test for a match. First confirm that the source has one row per metro. Check for missing and extra IDs before comparing amounts.',
+    ),
     'tools/valuation-range.html': (
         'Yes. In Ahmadreza Samadi’s fictional example, three estimates of the same home are AED 950,000, AED 1,000,000 and AED 1,050,000. The median is AED 1,000,000. Both outer estimates are 5% from it. Neither triggers the checker’s review flag.',
         'Now two sites republish the low estimate. With five entries the median falls to AED 950,000. The high estimate is now 10.53% above it and gets flagged. No new valuation was made.',
@@ -388,6 +395,7 @@ SOURCE_NOTES = {
     ),
 }
 STUDY_FILES = {
+    'tools/ai-sql-join-check/': ('metro-swaps.csv', 'Samadi-SQL-Join-Check-1.0.zip'),
     'tools/valuation-range.html': ('valuation-repeats.csv',),
     'tools/mrr-calculator/': ('example.csv', 'depths.csv', 'Samadi-Search-Ranks-1.0.zip'),
     'tools/ai-agent-review-budget/': ('groups.csv', 'budgets.csv', 'Samadi-AI-Review-Budget-1.0.zip'),

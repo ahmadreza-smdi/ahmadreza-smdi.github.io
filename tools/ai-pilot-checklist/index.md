@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/tools/ai-pilot-checklist/"
 language: "en"
 title: "AI pilot checklist for buyers | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/tools/ai-pilot-checklist/#tool", "dateModified": "2026-12-30T12:03:26+03:30"}]
+dates: [{"entity": "https://a-samadi.com/tools/ai-pilot-checklist/#tool", "dateModified": "2026-12-30T18:07:34+03:30"}]
 ---
 
 # AI pilot checklist for buyers
@@ -53,6 +53,8 @@ In a fictional bakery trial, each supplier graded 5 of 6 orders. Only 4 had a gr
 Which missing grade should you request first? In a fictional bakery trial, two suppliers finish on five passes each. Only one failed the mandatory pickup test. [See four possible decisions at the same score](https://a-samadi.com/studies/ai-vendor-scorecard/#missing-results) · [Check missing grades offline (HTML)](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/pilot-evidence-v1.0.0/Samadi-Pilot-Evidence.html)
 
 [A supplier quotes a national AI adoption rate. Did the survey count all firms or just AI users?](https://a-samadi.com/tools/ai-use-by-technology/)
+
+[Check a SQL report whose total is right but two rows are wrong](https://a-samadi.com/tools/ai-sql-join-check/)
 
 ## How many files passed?
 

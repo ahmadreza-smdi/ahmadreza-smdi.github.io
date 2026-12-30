@@ -377,6 +377,8 @@ def online(page, lang, config, example, handoff, teams, distinct):
             f'<a href="{pilot.CHECKER}">{escape(d["checker"])}</a></p>\n')
     market = SITE + LANG[lang] + 'tools/ai-use-by-technology/'
     more += f'<p><a href="{market}">{escape(d["technology"])}</a></p>\n'
+    join_check = SITE + LANG[lang] + 'tools/ai-sql-join-check/'
+    more += f'<p><a href="{join_check}">{escape(d["sqlCheck"])}</a></p>\n'
     items = items.replace('</section>', more + '</section>', 1)
     file_start = items.index('<section class="question" id="files"')
     file_end = items.index('</section>', file_start)

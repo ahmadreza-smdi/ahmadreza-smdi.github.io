@@ -125,7 +125,8 @@
         "rule": "Match each row to the original request. Count it once only if it replaces one task. If the same ID appears in both categories, check the source before pricing it.",
         "link": "How many distinct fixes must you verify?",
         "kit": "Try a repeated ID offline (ZIP, 46 cases)"
-      }
+      },
+      "sqlCheck": "Check a SQL report whose total is right but two rows are wrong"
     },
     "fa": {
       "title": "چک‌لیست ارزیابی آزمایشی هوش مصنوعی",
@@ -237,7 +238,8 @@
         "rule": "هر ردیف را با درخواست اصلی تطبیق دهید. اگر دو ردیف فقط یک کار را حذف کرده‌اند، آن را یک بار حساب کنید. اگر یک شناسه در هر دو گروه آمده، قبل از محاسبه منبع را بررسی کنید.",
         "link": "بررسی چند درخواست مجزا کافی است؟",
         "kit": "آزمون آفلاین شناسهٔ تکراری (ZIP، ۴۶ حالت)"
-      }
+      },
+      "sqlCheck": "گزارش SQL با جمع درست و دو ردیف غلط را بررسی کنید"
     },
     "ar": {
       "title": "قائمة تحقق لتجربة الذكاء الاصطناعي قبل الشراء",
@@ -349,10 +351,11 @@
         "rule": "طابق كل صف مع الطلب الأصلي. إذا كان صفّان يغنيان عن مهمة واحدة فاحسبها مرة واحدة. إذا ظهر المعرّف في الفئتين فراجع المصدر قبل حساب التكلفة.",
         "link": "كم طلبًا مختلفًا يجب التحقّق منه؟",
         "kit": "اختبر تكرار المعرّفات دون اتصال (ZIP، ٤٦ حالة)"
-      }
+      },
+      "sqlCheck": "راجع تقرير SQL مجموعه صحيح وفيه صفّان خاطئان"
     }
   },
-  "modified": "2026-12-30T12:03:26+03:30",
+  "modified": "2026-12-30T18:07:34+03:30",
   "sample_sha256": "7ed4844f2fcd8c9fe65481fb3c22e83bd68413a8a564a4b7f7993fc9ae443744",
   "handoff_sha256": "61c4b259ee0896a37ccdf47e07a051043fc140109bb36f6ef382c692665731a7",
   "teamsInput": "e59520cfd602bdc6e814aaa4240ebaf2365671ef77e4be25abf8963d4ddc65bb",
