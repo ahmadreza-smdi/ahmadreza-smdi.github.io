@@ -1,0 +1,7 @@
+language,first_pair,files,pair_retained,four_retained,common,pair_only,four_only,added_correct,added_wrong,four_wrong,wrong_if_both_required
+en,balcony+bathroom,900,15,9,8,7,1,1,0,0,0
+en,roof+kitchen,900,24,9,9,15,0,0,0,0,0
+fa,balcony+bathroom,900,51,33,27,24,6,5,1,2,1
+fa,roof+kitchen,900,51,33,27,24,6,6,0,2,2
+ar,balcony+bathroom,900,92,78,72,20,6,6,0,0,0
+ar,roof+kitchen,900,104,78,68,36,10,10,0,0,0

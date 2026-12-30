@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/topics/ai-real-estate.html"
 language: "en"
 title: "AI in real estate, property checks and rental yield"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/topics/ai-real-estate.html#page", "dateModified": "2026-12-25T17:12:29+03:30"}]
+dates: [{"entity": "https://a-samadi.com/topics/ai-real-estate.html#page", "dateModified": "2026-12-30T20:53:24+03:30"}]
 ---
 
 Reading path · AI and property research
@@ -17,6 +17,16 @@ By [Ahmadreza Samadi](https://a-samadi.com/about.html)
 ## Will the reviewer see the right listing?
 
 One text model searched 900 fictional listings. In Arabic, changing 357 to ٣٥٧ moved the correct listing from first to 762nd. Few fell that far. Across all 900 searches, 399 correct listings dropped out of the top ten and none entered. The model saw no photos. [See Ahmadreza Samadi’s property search test](https://a-samadi.com/studies/ai-property-id-search/)
+
+## When should a person check an AI property match?
+
+If each listing should receive one file, flag every file that claims the same listing. Keep that warning even if a later check leaves just one candidate. Use a verified property ID directly when you have one.
+
+In a test with one text model and fictional listings, four searches per file picked listing 507 for files 507, 508 and 509. Holding shared matches left just 9 of 900 English files accepted and 891 for review. The model saw no photos. [See Ahmadreza Samadi’s listing agreement test.](https://github.com/ahmadreza-smdi/ai-decision-check/blob/listing-agreement-v1.0.0/property/agreement/README.md)
+
+A later check can hide a mistake. In Persian, the balcony and bathroom searches picked listing 612 for both 602 and 612. Adding roof and kitchen removed the correct file because its kitchen search picked 525. The wrong file, 602, now passed alone. [Inspect the changed matches offline (ZIP).](https://a-samadi.com/assets/resources/Samadi-Listing-Review-1.0.zip)
+
+The four searches let 2 wrong matches through among 33 accepted files. Keeping the earlier warning would catch one of them and send 6 more files to review, including 5 correct matches. This follow-up uses the same rankings and has no independent review. [Compare both starting pairs in three languages (CSV).](https://a-samadi.com/assets/resources/samadi-listing-review-v1.csv)
 
 ## From an image to a research workflow
 

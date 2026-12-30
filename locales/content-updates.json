@@ -752,5 +752,10 @@
     "dateModified": "2026-12-30T20:08:42+03:30",
     "sourceCommit": "5456d035cdbf2a228d028b331e8dfbe057ee32a5",
     "reason": "Added an example acceptance rule and supplier request for the completed decision brief."
+  },
+  "topics/ai-real-estate.html": {
+    "dateModified": "2026-12-30T20:53:24+03:30",
+    "sourceCommit": "a02e45ffa66576d1aa5f821f95e39ec4276d31d8",
+    "reason": "Added a worked comparison of property matching rules, the original study and downloadable results."
   }
 }

@@ -17222,5 +17222,33 @@
         ]
       }
     ]
+  },
+  "topics/ai-real-estate.html": {
+    "prose_sha256": "06c12c711330baf6ef034836e1a44715d684494d1ed3521595da2a41df7c4925",
+    "references": [
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/listing-agreement-v1.0.0/property/agreement/README.md",
+      "/assets/resources/Samadi-Listing-Review-1.0.zip",
+      "/assets/resources/samadi-listing-review-v1.csv"
+    ],
+    "passages": [
+      {
+        "sha256": "4481a1ed39b236d1ab0b4e418bcb2e539cfcac68a5e6d453c6b47d1493348f8a",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/listing-agreement-v1.0.0/property/agreement/README.md"
+        ]
+      },
+      {
+        "sha256": "135504650ce15de5940f729221655e5fcd0e929de22acf30164813cdffc8250d",
+        "sources": [
+          "/assets/resources/Samadi-Listing-Review-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "53cae07a862c922e8f5aa4e4b2486c792f4f4cf13f12e2e196654d27695b4f1a",
+        "sources": [
+          "/assets/resources/samadi-listing-review-v1.csv"
+        ]
+      }
+    ]
   }
 }
