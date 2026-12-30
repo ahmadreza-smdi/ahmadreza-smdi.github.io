@@ -4,6 +4,7 @@ import csv
 import hashlib
 import io
 from zipfile import ZipFile
+from xml.etree import ElementTree
 from html import escape
 import json
 from pathlib import Path
@@ -34,7 +35,10 @@ def offer(record, per_minute, requests):
 
 def entries(root, config, lang):
     rows = []
-    items = iter(config['languages'][lang]['items'])
+    labels = config['languages'][lang]['items']
+    expected = sum(map(len, config['groups'].values()))
+    require(len(labels) == expected, 'Provide one label and question per destination')
+    items = iter(labels)
     for area, names in config['groups'].items():
         for key in names:
             parent = 'studies/' if key == 'ai-document-accuracy' else 'tools/'
@@ -48,7 +52,7 @@ def entries(root, config, lang):
             require(links == [url] and doc.tags('html')[0].get('lang') == lang, url)
             label, hint = next(items)
             rows.append((area, url, label, hint))
-    require(len(rows) == len({row[1] for row in rows}) == 13 and next(items, None) is None,
+    require(len(rows) == len({row[1] for row in rows}) == expected,
             'Each question needs a distinct destination')
     return rows
 
@@ -186,8 +190,35 @@ def render(root, config, lang):
 """ + mark + tail
 
 
+def check_coverage(root, config):
+    """Check shared public tool directories without linking drafts or guessing translations."""
+    sitemap = ElementTree.parse(root / 'sitemap.xml')
+    published = {entry.text for entry in sitemap.findall('{*}url/{*}loc') if entry.text}
+    coverage = []
+    for lang, prefix in LANG.items():
+        localized = config['exceptions'].get(lang, {})
+        mapping = {alias: key for key, alias in localized.items()}
+        require(len(mapping) == len(localized), 'Ambiguous translated tool slug')
+        start = SITE + prefix + 'tools/'
+        available = set()
+        for path in published:
+            if not path.startswith(start) or not path.endswith('/'):
+                continue
+            slug = path[len(start):-1]
+            if not slug or '/' in slug:
+                continue
+            available.add(mapping.get(slug, slug))
+        require(available, 'Missing tool routes for ' + lang)
+        coverage.append(available)
+    common = set.intersection(*coverage)
+    listed = {key for group in config['groups'].values() for key in group}
+    missing = common - listed
+    require(not missing, 'Review unlisted shared tools: ' + ', '.join(sorted(missing)))
+
+
 def outputs(root):
     config = json.loads((root / 'locales/evaluation-tools.json').read_text(encoding='utf-8'))
+    check_coverage(root, config)
     return {p + ROUTE + 'index.html': render(root, config, lang) for lang, p in LANG.items()}
 
 
@@ -197,9 +228,13 @@ if __name__ == '__main__':
     mode.add_argument('--write', action='store_true')
     mode.add_argument('--check', action='store_true')
     args = parser.parse_args()
-    for path, content in outputs(ROOT).items():
+    guides = outputs(ROOT)
+    count = 0
+    for path, content in guides.items():
+        page = json.loads(Document(content).tags('script')[0].content())['@graph'][0]
+        count += page['mainEntity']['numberOfItems']
         if args.write:
             (ROOT / path).write_text(content, encoding='utf-8')
         else:
             require((ROOT / path).read_bytes() == content.encode(), 'Stale guide ' + path)
-    print('Checked 39 localized destinations, three cost comparisons and three guides.')
+    print(f'Checked {count} localized destinations across {len(guides)} guides.')

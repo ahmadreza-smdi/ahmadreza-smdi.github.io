@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/tools/"
 language: "en"
 title: "AI evaluation tools for business | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T02:32:43+03:30"}]
+dates: [{"entity": "https://a-samadi.com/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T04:58:15+03:30"}]
 ---
 
 # AI evaluation tools for business
@@ -89,3 +89,5 @@ Extract the files and open English.html. Compare 75 and 74 shared results, or le
 [Find a research data file](https://a-samadi.com/tools/business-ai-data/) · You want to reproduce a result. Choose the business question and see what one row in the source file represents.
 
 [Compare AI use by firm size](https://a-samadi.com/tools/ai-use-by-firm-size/) · You have a national adoption rate. Compare similar firms across EU countries before using it as a benchmark.
+
+[Compare AI use by technology](https://a-samadi.com/tools/ai-use-by-technology/) · What share of EU firms use at least three AI technologies? See how the answer changes when you count only firms already using AI.

@@ -42,9 +42,12 @@ class ToolGuide(unittest.TestCase):
             self.assertEqual(graph['@type'], 'CollectionPage')
             menu = graph['mainEntity']['itemListElement']
             visible = [(a.text(), a.get('href')) for a in page.tags('a') if a.within(lambda p: p.tag == 'strong')]
-            self.assertEqual(len(set(visible)), 13)
+            self.assertEqual(len(set(visible)), 14)
             self.assertEqual(menu[1]['url'], url + 'ai-api-cost-calculator/')
-            self.assertEqual(graph['mainEntity']['numberOfItems'], 13)
+            self.assertEqual(graph['mainEntity']['numberOfItems'], 14)
+            self.assertEqual(menu[-2]['url'], url + 'ai-use-by-firm-size/')
+            self.assertEqual(menu[-1]['url'], url + 'ai-use-by-technology/')
+            self.assertEqual([x['position'] for x in menu], list(range(1, 15)))
             self.assertEqual(graph['dateModified'], self.config['modified'])
             self.assertEqual(visible, [(v['name'], v['url']) for v in menu])
             self.assertEqual(menu[0]['url'], url + ('compare-ai-offers/' if lang == 'ar' else 'ai-agent-cost-calculator/'))
@@ -79,6 +82,24 @@ class ToolGuide(unittest.TestCase):
         self.config['finish']['floorCents'] += 1
         with self.assertRaises(ValueError):
             guide.completion(guide.ROOT, self.config, 'en')
+
+    def test_shared_tool_missing_from_all_three_guides(self):
+        guide.check_coverage(guide.ROOT, self.config)
+        self.config['groups']['trial'].remove('ai-use-by-technology')
+        for d in self.config['languages'].values():
+            d['items'].pop()
+        with self.assertRaisesRegex(ValueError, 'ai-use-by-technology'):
+            guide.check_coverage(guide.ROOT, self.config)
+
+    def test_shared_tool_with_translated_slug(self):
+        self.config['groups']['cost'].remove('ai-agent-cost-calculator')
+        with self.assertRaisesRegex(ValueError, 'ai-agent-cost-calculator'):
+            guide.check_coverage(guide.ROOT, self.config)
+
+    def test_missing_localized_question(self):
+        self.config['languages']['fa']['items'].pop()
+        with self.assertRaisesRegex(ValueError, 'one label and question'):
+            guide.entries(guide.ROOT, self.config, 'fa')
 
     def test_duplicate_destination(self):
         self.config['groups']['files'][1] = 'ai-document-sample'
