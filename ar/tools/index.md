@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/tools/"
 language: "ar"
 title: "أدوات تقييم الذكاء الاصطناعي للأعمال | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T02:32:43+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T04:58:15+03:30"}]
 ---
 
 # أدوات تقييم الذكاء الاصطناعي للأعمال
@@ -89,3 +89,5 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/#page", "datePublished": "2026
 [العثور على ملف بيانات الدراسة](https://a-samadi.com/ar/tools/business-ai-data/) · تريد إعادة حساب نتيجة. اختر السؤال الذي يهمك وتعرّف على ما يمثله كل صف في الملف الأصلي.
 
 [مقارنة استخدام الذكاء الاصطناعي حسب حجم الشركة](https://a-samadi.com/ar/tools/ai-use-by-firm-size/) · لديك نسبة وطنية للاستخدام. قارن شركات متقاربة الحجم في دول الاتحاد الأوروبي قبل اختيار معيار للمقارنة.
+
+[مقارنة استخدام الذكاء الاصطناعي حسب التقنية](https://a-samadi.com/ar/tools/ai-use-by-technology/) · ما نسبة شركات الاتحاد الأوروبي التي تستخدم ثلاث تقنيات ذكاء اصطناعي على الأقل؟ قارن النسبة بين جميع الشركات المشمولة بالنسبة بين الشركات التي تستخدم الذكاء الاصطناعي فقط.
