@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/tools/"
 language: "fa"
 title: "ابزارهای ارزیابی هوش مصنوعی در کسب‌وکار | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T12:52:13+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T14:03:41+03:30"}]
 ---
 
 # ابزارهای ارزیابی هوش مصنوعی در کسب‌وکار
@@ -22,6 +22,8 @@ dates: [{"entity": "https://a-samadi.com/fa/tools/#page", "datePublished": "2026
 
 - [ادعاهای فروشنده و داده‌ها](https://a-samadi.com/fa/tools/#trial)
 
+- [مقایسهٔ دو مدل با دقت برابر](https://a-samadi.com/fa/tools/#same-score)
+
 [هزینه‌های خودتان را مقایسه کنید](https://a-samadi.com/fa/tools/ai-agent-cost-calculator/)
 
 ## وقتی هر تلاش ارزان‌تر است اما نتیجه گران‌تر تمام می‌شود
@@ -35,6 +37,20 @@ dates: [{"entity": "https://a-samadi.com/fa/tools/#page", "datePublished": "2026
 هر نتیجهٔ پذیرفته‌شده در گزینهٔ الف ۳۰ سنت و در گزینهٔ ب ۲۴ سنت تمام می‌شود. در گزینهٔ ب یک نتیجهٔ کمتر می‌گیرید. این اختلاف برای شما چقدر مهم است؟
 
 [مقایسهٔ هزینهٔ تکمیل هر ۱۰۰ درخواست](https://a-samadi.com/fa/tools/#finish)
+
+## آیا هزینهٔ خطاهای دو مدل هوش مصنوعی با دقت یکسان فرق می‌کند؟
+
+بله. در مثال فرضی احمدرضا صمدی، هر دو مدل از ۱۲ پرونده، ۹ مورد را درست بررسی می‌کنند و دقت هر دو ۷۵ درصد است. اصلاح خطاهای مدل اول ۱۶ دلار و مدل جایگزین ۹۰ دلار هزینه دارد.
+
+مدل اول در پرونده‌های ۱، ۲ و ۳ خطا دارد. مدل جایگزین مشکل ۱ و ۲ را حل می‌کند و برای هر کدام ۳ دلار صرفه‌جویی می‌شود. در عوض در پرونده‌های ۴ و ۵ خطا می‌کند که اصلاح هر کدام ۴۰ دلار هزینه دارد. خطای پروندهٔ ۳ برای هر دو مدل ۱۰ دلار خرج دارد. در مجموع با تغییر مدل ۷۴ دلار بیشتر می‌پردازیم.
+
+مدل اول را ثابت نگه داریم و برای مدل جایگزین هر سه پرونده‌ای را که ممکن است در آن‌ها خطا کند انتخاب کنیم. از ۲۲۰ حالت ممکن، هزینهٔ اصلاح در ۸۴ حالت کمتر، در ۳۶ حالت برابر و در ۱۰۰ حالت بیشتر است. از این شمارش نمی‌توان احتمال هر حالت را به دست آورد.
+
+پرونده‌ها را با شناسه تطبیق دهید و هزینهٔ خطاهای رفع‌شده و تازه را بسنجید. در این مثال هزینهٔ اصلاح هر پرونده برای دو مدل یکسان فرض شده و هزینهٔ استفاده از مدل‌ها در محاسبه نیامده است.
+
+[بررسی ۱۲ پرونده (CSV)](https://a-samadi.com/tools/same-score-cases.csv) · [مقایسهٔ عرضه‌کنندگان](https://a-samadi.com/fa/studies/ai-vendor-scorecard/#score-changes)
+
+[جست‌وجوی آفلاین در ۵۱۸ تیتر (ZIP)](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/questions/Samadi-Question-Finder-1.1.zip) · فایل فشرده را استخراج کنید. در Find.html زبان فارسی را انتخاب و «هزینه» را جست‌وجو کنید. برای باز کردن منبع به اینترنت نیاز دارید.
 
 ## هزینه و زمان بازبینی
 

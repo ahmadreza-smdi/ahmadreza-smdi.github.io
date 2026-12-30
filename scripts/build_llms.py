@@ -730,6 +730,16 @@ def source_details(url, text, *, full=False):
             lines.append(f'{notes[0]} · {notes[1]}. ' + ' '.join(notes[2:]))
         else:
             lines.append(' '.join(notes))
+    if path == 'tools/':
+        def here(node):
+            return eligible(node) and node.within(lambda p: p.tag == 'section' and p.get('id') == 'same-score')
+
+        costs = [p.text() for p in doc.tags('p') if here(p)]
+        trial = [a for a in doc.tags('a') if here(a)]
+        if len(costs) != 6 or tuple(a.get('href') for a in trial) != ('https://a-samadi.com/tools/same-score-cases.csv', 'https://a-samadi.com/studies/ai-vendor-scorecard/#score-changes', 'https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/questions/Samadi-Question-Finder-1.1.zip'):
+            raise ValueError('Review the equal accuracy example and evidence')
+        lines.extend(costs[:4])
+        lines.append(' · '.join(f'[{a.text()}]({a.get("href")})' for a in trial))
     if path == 'studies/ai-vendor-scorecard/':
         links = [a for a in doc.tags('a') if eligible(a) and a.within(
             lambda node: node.tag == 'section' and node.get('id') == 'fourth-check')]

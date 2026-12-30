@@ -27,7 +27,7 @@
       "name": "AI evaluation tools for business",
       "description": "Choose a business AI calculator by the records you have. Compare cost per accepted task, plan human review or check agent errors with Ahmadreza Samadi.",
       "datePublished": "2026-12-29T22:11:46+03:30",
-      "dateModified": "2026-12-30T12:52:13+03:30",
+      "dateModified": "2026-12-30T14:03:41+03:30",
       "breadcrumb": {
         "@id": "https://a-samadi.com/tools/#breadcrumbs"
       },
@@ -245,7 +245,7 @@
 </div>
 <div class="pair">
 <section class="sheet"><h2>What do you need to check?</h2>
-<ol><li><a href="#cost">Cost and review time</a></li><li><a href="#agents">Agent errors and repeat tests</a></li><li><a href="#files">Documents and search</a></li><li><a href="#trial">Supplier claims and data</a></li></ol>
+<ol><li><a href="#cost">Cost and review time</a></li><li><a href="#agents">Agent errors and repeat tests</a></li><li><a href="#files">Documents and search</a></li><li><a href="#trial">Supplier claims and data</a></li><li><a href="#same-score">Compare models with equal accuracy</a></li></ol>
 <p><a href="https://a-samadi.com/tools/ai-agent-cost-calculator/">Compare your own costs</a></p></section>
 <section class="summary" id="example"><h2>The cheaper attempt costs more</h2>
 <p>In this fictional pilot, two agents handle the same 100 requests. I count retries in the bill and each accepted result once. Review costs 50 cents a minute.</p>
@@ -254,6 +254,13 @@
 <p>A costs 30 cents per accepted result. B costs 24 cents and delivers one fewer accepted result. Would you make that trade?</p>
 <p><a href="#finish">Compare the cost to finish all 100 requests</a></p></section></div>
 <div class="explain">
+<section id="same-score"><h2>Can two AI models have the same accuracy but different costs?</h2>
+<p>Yes. In Ahmadreza Samadi’s fictional example, each model gets 9 of 12 cases right (75%). Correcting the first model’s mistakes costs $16. Correcting the replacement’s mistakes costs $90.</p>
+<p>The first model misses cases 1, 2 and 3. The replacement fixes 1 and 2, worth $3 each, but misses 4 and 5, which cost $40 each to fix. Both miss case 3, a $10 correction. That leaves $74 more to pay.</p>
+<p>Keep the first model fixed and choose any three mistakes for the replacement. Of 220 possible sets, 84 cost less to correct, 36 cost the same and 100 cost more. The counts say nothing about how likely each set is.</p>
+<p>Match the case IDs and price the fixes you gain and lose. This example assumes the same correction cost for a given case under either model. It excludes model fees.</p>
+<p><a href="https://a-samadi.com/tools/same-score-cases.csv">Check the 12 cases (CSV)</a> · <a href="https://a-samadi.com/studies/ai-vendor-scorecard/#score-changes">Compare your suppliers</a></p>
+<p class="note"><a href="https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/questions/Samadi-Question-Finder-1.1.zip">Search 518 headings offline (ZIP)</a> · Extract the ZIP, open Find.html and search for “same”. Opening a source requires an internet connection.</p></section>
 <section id="cost"><h2>Cost and review time</h2>
 <p><strong><a href="https://a-samadi.com/tools/ai-agent-cost-calculator/">AI agent cost calculator</a></strong> · You have a bill and a list of accepted tasks. Include retries and review time to find the cost of one usable result.</p>
 <p><strong><a href="https://a-samadi.com/tools/ai-api-cost-calculator/">AI API subscription calculator</a></strong> · You have a year of request counts. Find the monthly fee where a plan with expiring units costs the same as paying per request.</p>
