@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/writing/property-data-enrichment.html"
 language: "ar"
 title: "إثراء البيانات وربط الصورة بالعقار الصحيح | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/writing/property-data-enrichment.html#article", "datePublished": "2026-10-10T20:30:06+03:30", "dateModified": "2026-12-29T07:57:13+03:30"}, {"entity": "https://a-samadi.com/ar/writing/property-data-enrichment.html", "dateModified": "2026-12-29T07:57:13+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/writing/property-data-enrichment.html#article", "datePublished": "2026-10-10T20:30:06+03:30", "dateModified": "2026-12-30T04:43:55+03:30"}, {"entity": "https://a-samadi.com/ar/writing/property-data-enrichment.html", "dateModified": "2026-12-30T04:43:55+03:30"}]
 ---
 
 دليل عملي · بيانات العقارات
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/ar/writing/property-data-enrichment.htm
 
 قد تكون الصورة حقيقية لكنها تظهر في إعلان عقار آخر. هل يربط الذكاء الاصطناعي كل صورة بالإعلان الصحيح؟ في هذا الاختبار الافتراضي نستخدم نظام ترقيم واحدًا للعقارات. ثبّت رقم الإعلان على ٣٥٧ وتحقّق من مصدر كل صورة. ينبغي للنظام أن يُرفق صورة العقار ٣٥٧ بالإعلان وأن يُحيل صورة العقار ٨٥٢ إلى المراجعة. [جرّب الحالات الأربع](https://a-samadi.com/ar/studies/business-ai/#photo-test).
 
-بقلم [أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · ١٠ أكتوبر ٢٠٢٦ · [النسخة الإنجليزية](https://a-samadi.com/writing/property-data-enrichment.html) · تحديث ٢٩ ديسمبر ٢٠٢٦
+بقلم [أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · ١٠ أكتوبر ٢٠٢٦ · [النسخة الإنجليزية](https://a-samadi.com/writing/property-data-enrichment.html) · تحديث ٣٠ ديسمبر ٢٠٢٦
 
 [كيف يخفي فرز الإجابات أربعة أخطاء عند ربط الصور بالإعلانات؟](https://a-samadi.com/ar/writing/property-data-enrichment.html#photo-retest)
 
@@ -103,6 +103,12 @@ dates: [{"entity": "https://a-samadi.com/ar/writing/property-data-enrichment.htm
 - احتفظ بالدليل والسؤال التالي. أرفق مرجع المصدر، وبيّن ما يدعمه، وسجّل ما لم يُتحقق منه بعد. اختر الفحص التالي انطلاقًا من هذه الفجوة.
 
 المخرج المفيد هو سجل يستطيع الشخص فحصه وطرح الأسئلة حوله. إضافة مزيد من الحقول وحدها لا تحسم علاقة مفقودة بين هويتين، ولا تثبت دقة عبارة.
+
+## هل يكفي تطابق الإحداثيات لدمج صفقتين؟
+
+قد تتطابق إحداثيات شقتين مختلفتين. قبل دمج سجلّين، راجع رقم الوحدة ومعرّف الصفقة وتاريخها. في اختباري على [صفقات تاريخية من تايوان في أرشيف UCI](https://doi.org/10.24432/C5J30W)، حسبت لكل عقار وسيط سعر وحدة المساحة في أقرب خمس صفقات من فترات سابقة. تطابقت إحداثيات الصفقات الخمس كلها في ٢٦ اختبارًا من أصل ١٥٧.
+
+اخترت بعدها أحدث صفقة سابقة من كل موقع من أقرب خمسة مواقع. انخفض الخطأ المطلق في ٢٨ اختبارًا وارتفع في ٥٢ وبقي كما هو في ٧٧. [راجع الصفقات التي بُني عليها كل تقدير](https://github.com/ahmadreza-smdi/ai-decision-check/blob/comparable-sales-v1.0.0/property/comparables/README.ar.md). اعتمدت المقارنة على المسافة وحدها، ولا تحدّد أسعار اليوم أو تثبت تكرار الصفقة.
 
 ## كيف أختبر ربط الصورة بالإعلان الصحيح؟
 

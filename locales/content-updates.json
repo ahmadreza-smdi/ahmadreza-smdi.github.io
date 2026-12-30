@@ -519,14 +519,14 @@
     "reason": "Linked the final tied place to a method for checking a truncated ranking."
   },
   "ar/writing/property-data-enrichment.html": {
-    "dateModified": "2026-12-29T07:57:13+03:30",
-    "sourceCommit": "f0b83feaabf47a7cac47582f52aa91427883a840",
-    "reason": "Linked the photo assignment test to a separate comparison of listing covers."
+    "dateModified": "2026-12-30T04:43:55+03:30",
+    "sourceCommit": "f722a5f033e0f824fa9c20a1b684198c0ccf931e",
+    "reason": "Show what repeated coordinates can and cannot tell a reviewer about historical sales. Include the dataset and reproducible analysis."
   },
   "writing/property-data-enrichment.html": {
-    "dateModified": "2026-12-30T03:08:00+03:30",
-    "sourceCommit": "a780a8510dfda83719a4942f6c0b16af6e62776a",
-    "reason": "Show how changing batch membership can change false property matches without changing the review count. Include the fictional example and reproducible comparison."
+    "dateModified": "2026-12-30T04:43:55+03:30",
+    "sourceCommit": "f722a5f033e0f824fa9c20a1b684198c0ccf931e",
+    "reason": "Show what repeated coordinates can and cannot tell a reviewer about historical sales. Include the dataset and reproducible analysis."
   },
   "ar/writing/ai-human-review-real-estate.html": {
     "dateModified": "2026-12-30T02:32:43+03:30",
@@ -679,9 +679,9 @@
     "reason": "Compare both spending rules for one month of API credit rollover with the lower annual cost without rollover."
   },
   "fa/writing/avm-vs-appraisal.html": {
-    "dateModified": "2026-12-30T00:41:20+03:30",
-    "sourceCommit": "5554075e20bbecdb466270058a320dbdf354894d",
-    "reason": "Compare stopping after a short list with opening the original property file, using fictional rankings and explicit timing assumptions."
+    "dateModified": "2026-12-30T04:43:55+03:30",
+    "sourceCommit": "f722a5f033e0f824fa9c20a1b684198c0ccf931e",
+    "reason": "Show what repeated coordinates can and cannot tell a reviewer about historical sales. Include the dataset and reproducible analysis."
   },
   "writing/small-ai-models-task-routing-explained.html": {
     "dateModified": "2026-12-30T02:32:43+03:30",
