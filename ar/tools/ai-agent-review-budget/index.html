@@ -29,14 +29,16 @@
       "name": "كم مراجعة بشرية يحتاج وكيل الذكاء الاصطناعي؟",
       "description": "كيف تحدد عدد المراجعات اللازمة لتغييرات طلبات الشراء التي يقترحها وكيل ذكاء اصطناعي؟ قارن بين حصص المهام وفريق مشترك وجرّب أرقامك دون اتصال.",
       "datePublished": "2026-12-30T07:28:48+03:30",
-      "dateModified": "2026-12-30T07:28:48+03:30",
+      "dateModified": "2026-12-30T10:27:06+03:30",
       "breadcrumb": {
         "@id": "https://a-samadi.com/ar/tools/ai-agent-review-budget/#breadcrumbs"
       },
       "citation": [
         "https://github.com/ahmadreza-smdi/ai-decision-check/blob/936f1843cecc2bed57eb940ef0ff346cdce7acc3/approvals/repeats/README.ar.md",
         "https://github.com/sierra-research/tau2-bench/tree/9daa383b5fe51615248e320759c86a9e100ba5fa/data/tau2/results/final",
-        "https://arxiv.org/abs/2506.07982"
+        "https://arxiv.org/abs/2506.07982",
+        "https://github.com/ahmadreza-smdi/ai-decision-check/blob/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/README.ar.md",
+        "https://github.com/ahmadreza-smdi/ai-decision-check/blob/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/METHOD.md"
       ],
       "translationOfWork": {
         "@id": "https://a-samadi.com/tools/ai-agent-review-budget/#page"
@@ -131,7 +133,7 @@
 <h1>كم مراجعة بشرية يحتاج وكيل الذكاء الاصطناعي؟</h1>
 <p>في محاكاة للبيع بالتجزئة نجح الوكيل في ٦٨ مهمة أربع مرات لكل منها. احتاج الفريق المشترك إلى سعة ٩٧ مراجعة في كل تجربة لتغطية طلبات التغيير لهذه المهام. وعند تخصيص حصة ثابتة لكل مهمة ارتفعت السعة اللازمة إلى ١٠١ مراجعة.</p>
 <p class="note"><a href="https://a-samadi.com/ar/about.html">أحمدرضا صمدي</a> · تقييم وكلاء الذكاء الاصطناعي في البيع بالتجزئة</p>
-<p><a href="https://a-samadi.com/ar/tools/ai-agent-review-budget/#cases">قارن ثلاث خطط</a> · <a href="https://a-samadi.com/ar/tools/ai-agent-review-budget/#example">تتبّع مهمتين</a> · <a href="https://a-samadi.com/ar/tools/ai-agent-review-budget/#research">نزّل البيانات</a></p></div>
+<p><a href="https://a-samadi.com/ar/tools/ai-agent-review-budget/#cases">قارن ثلاث خطط</a> · <a href="https://a-samadi.com/ar/tools/ai-agent-review-budget/#example">تتبّع مهمتين</a> · <a href="https://a-samadi.com/ar/tools/ai-agent-review-budget/#research">نزّل البيانات</a> · <a href="https://a-samadi.com/ar/tools/ai-agent-review-budget/#stress">جرّب سعة ١٨٠ مراجعة</a></p></div>
 <div class="pair">
 <section class="sheet" id="cases"><h2>من يستطيع مراجعة الطلب التالي؟</h2>
 <p>في محاكاة للبيع بالتجزئة نجح نموذج Claude 3.7 Sonnet في ٦٨ مهمة في التجارب الأربع كلها. بلغ مجموع طلبات تغيير أوامر الشراء لهذه المهام ٩٧ في كل تجربة. خصص مراجعة لكل طلب بما في ذلك المحاولات المتكررة ثم اختر القاعدة المناسبة لفريقك.</p>
@@ -151,6 +153,17 @@
 <p><a href="https://a-samadi.com/tools/ai-agent-review-budget/groups.csv">الأعداد حسب المهمة (CSV)</a> · <a href="https://a-samadi.com/tools/ai-agent-review-budget/budgets.csv">مقارنة السعات (CSV)</a></p>
 <p>المراجعات افتراضية وقد لا يُنفّذ التغيير المطلوب. لم نقس وقت أي موظف. نفترض أن كل مراجعة تتطلب الجهد نفسه. لا تتنبأ الأرقام بعدد الموظفين أو ذروة الطلبات المقبلة أو الموافقات المطلوبة.</p>
 <p class="note">حسب أحمدرضا صمدي السعات بمساعدة الذكاء الاصطناعي. لم تُجرَ مراجعة مستقلة. <a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/936f1843cecc2bed57eb940ef0ff346cdce7acc3/approvals/repeats/README.ar.md">دراسة التجارب المتكررة</a> · <a href="https://arxiv.org/abs/2506.07982">ورقة الاختبار الأصلية</a> · <a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/936f1843cecc2bed57eb940ef0ff346cdce7acc3/approvals/Sierra-LICENSE.txt" lang="en" dir="ltr">Sierra Research MIT</a></p></section>
+<section id="stress" aria-labelledby="stress-title">
+<h2 id="stress-title">هل تكفي سعة ١٨٠ مراجعة إذا كان أعلى عدد مسجّل ١٧٩ طلبًا؟</h2>
+<p>كفت السعة للتجارب الأربع المسجّلة. في اختبار أحمدرضا صمدي لبيانات محاكاة متجر باستخدام GPT-4.1، يرفع تبديل عددين في مهمة واحدة الذروة من ١٧٩ إلى ١٨٢ مراجعة. يبقى المجموع ٦٩٦ طلبًا في التجارب الأربع.</p>
+<p>احسب مراجعة لكل طلب تعديل، بما في ذلك المحاولات المتكررة. سجّلت التجارب الأربع للمهام الـ١١٤ أعدادًا بلغت ١٧١ و١٧٩ و١٧٥ و١٧١ طلبًا على الترتيب. يمكن تبديل عددين مرة واحدة في كل مهمة. اختر السعة لمعرفة أقل عدد من المهام التي يلزم تغييرها لتجاوزها.</p>
+<details><summary><strong>١٨٠ مراجعة</strong></summary><p>تكفي مهمة واحدة. في المهمة T096 لم يُسجَّل أي طلب في التجربة الثانية وسُجّلت ٣ طلبات في الرابعة. بتبديل العددين يصل المجموع في التجربة الثانية إلى ١٨٢ طلبًا، أي أكثر من السعة بطلبين. وينخفض في التجربة الرابعة إلى ١٦٨.</p></details>
+<details><summary><strong>١٨٢ مراجعة</strong></summary><p>يلزم تغيير مهمتين على الأقل. لا تتجاوز ١٨٢ مراجعة السعة بعد. كرّر التبديل نفسه للمهمة T020 بعد T096. كان لهذه المهمة طلب واحد في التجربة الثانية وثلاثة في الرابعة. تحتاج التجربة الثانية الآن إلى ١٨٤ مراجعة.</p></details>
+<details><summary><strong>٢٠٧ مراجعات</strong></summary><p>لا يمكن لأي تبديل أن يتجاوز ٢٠٧ مراجعات بهذه الأعداد. نحصل على هذا الحد بجمع أعلى عدد لكل مهمة. قد تتجاوزه مهام جديدة أو أعداد مختلفة في المستقبل.</p></details>
+<p>النتائج بعد التبديل افتراضية. قد يغيّر التبديل الترابط الفعلي بين المهام. لا يحدّد هذا الحساب احتمال تجاوز السعة أو زمن المراجعة.</p>
+<p><a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/README.ar.md">اقرأ الدراسة</a> · <a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/METHOD.md">الطريقة بالإنجليزية</a> · <a href="https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/limits.csv">جميع حدود السعة (CSV)</a></p>
+<p><a href="https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/Samadi-Review-Stress-1.0.zip">جرّب الحاسبة دون اتصال بأربعة أعداد لكل مهمة (ZIP)</a> · <a href="https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/references/by-result/stress.ris">استشهد بالاختبار وبحث τ²-bench ‏(RIS)</a></p>
+</section>
 <section id="decision"><h2>كيف أحوّل عدد المراجعات إلى وقت؟</h2>
 <p>قِس مدة كل نوع من المراجعة. اضرب العدد في مدته واجمع النتائج. قارن الوقت اللازم في أكثر الفترات ازدحامًا بالدقائق المتاحة للفريق قبل الموعد النهائي.</p>
 <p><a href="https://a-samadi.com/ar/tools/ai-review-capacity/#example">احسب وقت المراجعة لكل وردية</a> · <a href="https://a-samadi.com/ar/tools/">جميع أدوات الذكاء الاصطناعي للأعمال</a></p></section></div>

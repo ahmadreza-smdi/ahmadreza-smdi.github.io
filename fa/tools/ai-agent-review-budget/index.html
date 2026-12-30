@@ -28,14 +28,16 @@
       "name": "دستیار هوش مصنوعی به چند بازبینی نیاز دارد؟",
       "description": "برای بررسی درخواست‌های تغییر سفارش دستیار هوش مصنوعی چقدر ظرفیت لازم است؟ سهم ثابت هر کار و ظرفیت مشترک را در چهار اجرا با داده‌های خودتان مقایسه کنید.",
       "datePublished": "2026-12-30T07:28:48+03:30",
-      "dateModified": "2026-12-30T07:28:48+03:30",
+      "dateModified": "2026-12-30T10:27:06+03:30",
       "breadcrumb": {
         "@id": "https://a-samadi.com/fa/tools/ai-agent-review-budget/#breadcrumbs"
       },
       "citation": [
         "https://github.com/ahmadreza-smdi/ai-decision-check/blob/936f1843cecc2bed57eb940ef0ff346cdce7acc3/approvals/repeats/README.fa.md",
         "https://github.com/sierra-research/tau2-bench/tree/9daa383b5fe51615248e320759c86a9e100ba5fa/data/tau2/results/final",
-        "https://arxiv.org/abs/2506.07982"
+        "https://arxiv.org/abs/2506.07982",
+        "https://github.com/ahmadreza-smdi/ai-decision-check/blob/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/README.fa.md",
+        "https://github.com/ahmadreza-smdi/ai-decision-check/blob/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/METHOD.md"
       ],
       "translationOfWork": {
         "@id": "https://a-samadi.com/tools/ai-agent-review-budget/#page"
@@ -130,7 +132,7 @@
 <h1>دستیار هوش مصنوعی به چند بازبینی نیاز دارد؟</h1>
 <p>در شبیه‌سازی فروشگاهی، دستیار در ۶۸ کار هر چهار بار قبول شد. برای بررسی درخواست‌های تغییر سفارش همین کارها، ظرفیت ۹۷ بازبینی در هر اجرا برای تیم مشترک کافی بود. وقتی برای هر کار سهم ثابتی کنار گذاشتیم، ظرفیت لازم به ۱۰۱ بررسی رسید.</p>
 <p class="note"><a href="https://a-samadi.com/fa/about.html">احمدرضا صمدی</a> · ارزیابی دستیار هوش مصنوعی در فروشگاه</p>
-<p><a href="https://a-samadi.com/fa/tools/ai-agent-review-budget/#cases">مقایسهٔ سه روش</a> · <a href="https://a-samadi.com/fa/tools/ai-agent-review-budget/#example">مثال دو کار</a> · <a href="https://a-samadi.com/fa/tools/ai-agent-review-budget/#research">دریافت داده‌ها</a></p></div>
+<p><a href="https://a-samadi.com/fa/tools/ai-agent-review-budget/#cases">مقایسهٔ سه روش</a> · <a href="https://a-samadi.com/fa/tools/ai-agent-review-budget/#example">مثال دو کار</a> · <a href="https://a-samadi.com/fa/tools/ai-agent-review-budget/#research">دریافت داده‌ها</a> · <a href="https://a-samadi.com/fa/tools/ai-agent-review-budget/#stress">آزمون ظرفیت ۱۸۰ بازبینی</a></p></div>
 <div class="pair">
 <section class="sheet" id="cases"><h2>درخواست بعدی را چه کسی می‌تواند بررسی کند؟</h2>
 <p>مدل Claude 3.7 Sonnet در هر اجرا برای همین ۶۸ کار در مجموع ۹۷ درخواست تغییر سفارش ثبت کرد. برای هر درخواست، حتی تلاش تکراری، یک بررسی در نظر بگیرید. روش مناسب تیم خود را انتخاب کنید.</p>
@@ -150,6 +152,17 @@
 <p><a href="https://a-samadi.com/tools/ai-agent-review-budget/groups.csv">تعداد درخواست به تفکیک کار (CSV)</a> · <a href="https://a-samadi.com/tools/ai-agent-review-budget/budgets.csv">مقایسهٔ ظرفیت‌ها (CSV)</a></p>
 <p>بررسی‌ها فرضی‌اند و درخواست تغییر ممکن است انجام نشود. زمان کار کسی اندازه‌گیری نشده است. محاسبه برابری زمان هر بررسی را فرض می‌کند و تعداد کارکنان، اوج آینده یا تأییدهای الزامی را پیش‌بینی نمی‌کند.</p>
 <p class="note">احمدرضا صمدی ظرفیت‌ها را با کمک هوش مصنوعی محاسبه کرده است. بازبینی مستقل انجام نشده است. <a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/936f1843cecc2bed57eb940ef0ff346cdce7acc3/approvals/repeats/README.fa.md">مطالعهٔ اجرای تکراری</a> · <a href="https://arxiv.org/abs/2506.07982">مقالهٔ آزمون اصلی</a> · <a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/936f1843cecc2bed57eb940ef0ff346cdce7acc3/approvals/Sierra-LICENSE.txt" lang="en" dir="ltr">Sierra Research MIT</a></p></section>
+<section id="stress" aria-labelledby="stress-title">
+<h2 id="stress-title">اگر در شلوغ‌ترین نوبت ۱۷۹ درخواست داشتیم، ظرفیت ۱۸۰ بازبینی کافی است؟</h2>
+<p>برای هر چهار نوبت ثبت‌شده کافی بود. در آزمون احمدرضا صمدی روی داده‌های شبیه‌سازی فروشگاه با GPT-4.1، جابه‌جایی دو عدد در یک کار، بیشترین تعداد بازبینی را از ۱۷۹ به ۱۸۲ می‌رساند. مجموع چهار نوبت همچنان ۶۹۶ درخواست است.</p>
+<p>هر درخواست تغییر سفارش، حتی تلاش دوباره، یک بازبینی می‌خواهد. در چهار نوبت اجرای ۱۱۴ کار، به‌ترتیب ۱۷۱، ۱۷۹، ۱۷۵ و ۱۷۱ درخواست ثبت شد. در هر کار فقط یک بار می‌توان جای تعداد درخواست‌های دو نوبت را عوض کرد. یک ظرفیت را انتخاب کنید تا ببینید برای عبور از آن حداقل چند کار باید تغییر کند.</p>
+<details><summary><strong>۱۸۰ بازبینی</strong></summary><p>یک کار کافی است. در کار T096، نوبت دوم هیچ درخواستی نداشت و نوبت چهارم ۳ درخواست داشت. با جابه‌جایی این دو عدد، تعداد درخواست‌های نوبت دوم به ۱۸۲ می‌رسد، یعنی ۲ درخواست بیش از ظرفیت. تعداد نوبت چهارم به ۱۶۸ می‌رسد.</p></details>
+<details><summary><strong>۱۸۲ بازبینی</strong></summary><p>حداقل دو کار باید تغییر کند. با ۱۸۲ درخواست هنوز از ظرفیت عبور نکرده‌ایم. بعد از T096، همین جابه‌جایی را برای T020 انجام دهید. این کار در نوبت دوم یک درخواست و در نوبت چهارم سه درخواست داشت. حالا نوبت دوم به ۱۸۴ بازبینی نیاز دارد.</p></details>
+<details><summary><strong>۲۰۷ بازبینی</strong></summary><p>با این داده‌ها هیچ جابه‌جایی از ۲۰۷ فراتر نمی‌رود. این عدد از جمع بیشترین تعداد درخواست هر کار به دست می‌آید. در آینده با کارهای تازه یا تعداد درخواست‌های متفاوت ممکن است از این سقف عبور کنید.</p></details>
+<p>نتیجهٔ جابه‌جایی‌ها فرضی است. جابه‌جایی می‌تواند وابستگی میان کارها را از بین ببرد. از این محاسبه نمی‌توان احتمال کمبود ظرفیت یا زمان بازبینی را به دست آورد.</p>
+<p><a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/README.fa.md">متن پژوهش</a> · <a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/METHOD.md">روش محاسبه به انگلیسی</a> · <a href="https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/limits.csv">همهٔ ظرفیت‌ها (CSV)</a></p>
+<p><a href="https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/Samadi-Review-Stress-1.0.zip">آزمون آفلاین با چهار عدد برای هر کار (ZIP)</a> · <a href="https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/references/by-result/stress.ris">ارجاع به آزمون و τ²-bench (RIS)</a></p>
+</section>
 <section id="decision"><h2>چطور تعداد بررسی را به زمان تبدیل کنم؟</h2>
 <p>زمان لازم برای هر نوع بازبینی را اندازه بگیرید. تعداد هر نوع را در زمان خودش ضرب کنید و حاصل‌ها را جمع بزنید. در شلوغ‌ترین نوبت، نتیجه را با دقایقی که تیم تا موعد تحویل دارد مقایسه کنید.</p>
 <p><a href="https://a-samadi.com/fa/tools/ai-review-capacity/#example">محاسبهٔ زمان بازبینی هر نوبت</a> · <a href="https://a-samadi.com/fa/tools/">همهٔ ابزارهای هوش مصنوعی کسب‌وکار</a></p></section></div>

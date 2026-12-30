@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/tools/ai-agent-review-budget/"
 language: "fa"
 title: "دستیار هوش مصنوعی به چند بازبینی نیاز دارد؟ | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/tools/ai-agent-review-budget/#page", "datePublished": "2026-12-30T07:28:48+03:30", "dateModified": "2026-12-30T07:28:48+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/tools/ai-agent-review-budget/#page", "datePublished": "2026-12-30T07:28:48+03:30", "dateModified": "2026-12-30T10:27:06+03:30"}]
 ---
 
 # دستیار هوش مصنوعی به چند بازبینی نیاز دارد؟
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/fa/tools/ai-agent-review-budget/#page",
 
 [احمدرضا صمدی](https://a-samadi.com/fa/about.html) · ارزیابی دستیار هوش مصنوعی در فروشگاه
 
-[مقایسهٔ سه روش](https://a-samadi.com/fa/tools/ai-agent-review-budget/#cases) · [مثال دو کار](https://a-samadi.com/fa/tools/ai-agent-review-budget/#example) · [دریافت داده‌ها](https://a-samadi.com/fa/tools/ai-agent-review-budget/#research)
+[مقایسهٔ سه روش](https://a-samadi.com/fa/tools/ai-agent-review-budget/#cases) · [مثال دو کار](https://a-samadi.com/fa/tools/ai-agent-review-budget/#example) · [دریافت داده‌ها](https://a-samadi.com/fa/tools/ai-agent-review-budget/#research) · [آزمون ظرفیت ۱۸۰ بازبینی](https://a-samadi.com/fa/tools/ai-agent-review-budget/#stress)
 
 ## درخواست بعدی را چه کسی می‌تواند بررسی کند؟
 
@@ -61,6 +61,30 @@ dates: [{"entity": "https://a-samadi.com/fa/tools/ai-agent-review-budget/#page",
 بررسی‌ها فرضی‌اند و درخواست تغییر ممکن است انجام نشود. زمان کار کسی اندازه‌گیری نشده است. محاسبه برابری زمان هر بررسی را فرض می‌کند و تعداد کارکنان، اوج آینده یا تأییدهای الزامی را پیش‌بینی نمی‌کند.
 
 احمدرضا صمدی ظرفیت‌ها را با کمک هوش مصنوعی محاسبه کرده است. بازبینی مستقل انجام نشده است. [مطالعهٔ اجرای تکراری](https://github.com/ahmadreza-smdi/ai-decision-check/blob/936f1843cecc2bed57eb940ef0ff346cdce7acc3/approvals/repeats/README.fa.md) · [مقالهٔ آزمون اصلی](https://arxiv.org/abs/2506.07982) · [Sierra Research MIT](https://github.com/ahmadreza-smdi/ai-decision-check/blob/936f1843cecc2bed57eb940ef0ff346cdce7acc3/approvals/Sierra-LICENSE.txt)
+
+## اگر در شلوغ‌ترین نوبت ۱۷۹ درخواست داشتیم، ظرفیت ۱۸۰ بازبینی کافی است؟
+
+برای هر چهار نوبت ثبت‌شده کافی بود. در آزمون احمدرضا صمدی روی داده‌های شبیه‌سازی فروشگاه با GPT-4.1، جابه‌جایی دو عدد در یک کار، بیشترین تعداد بازبینی را از ۱۷۹ به ۱۸۲ می‌رساند. مجموع چهار نوبت همچنان ۶۹۶ درخواست است.
+
+هر درخواست تغییر سفارش، حتی تلاش دوباره، یک بازبینی می‌خواهد. در چهار نوبت اجرای ۱۱۴ کار، به‌ترتیب ۱۷۱، ۱۷۹، ۱۷۵ و ۱۷۱ درخواست ثبت شد. در هر کار فقط یک بار می‌توان جای تعداد درخواست‌های دو نوبت را عوض کرد. یک ظرفیت را انتخاب کنید تا ببینید برای عبور از آن حداقل چند کار باید تغییر کند.
+
+۱۸۰ بازبینی
+
+یک کار کافی است. در کار T096، نوبت دوم هیچ درخواستی نداشت و نوبت چهارم ۳ درخواست داشت. با جابه‌جایی این دو عدد، تعداد درخواست‌های نوبت دوم به ۱۸۲ می‌رسد، یعنی ۲ درخواست بیش از ظرفیت. تعداد نوبت چهارم به ۱۶۸ می‌رسد.
+
+۱۸۲ بازبینی
+
+حداقل دو کار باید تغییر کند. با ۱۸۲ درخواست هنوز از ظرفیت عبور نکرده‌ایم. بعد از T096، همین جابه‌جایی را برای T020 انجام دهید. این کار در نوبت دوم یک درخواست و در نوبت چهارم سه درخواست داشت. حالا نوبت دوم به ۱۸۴ بازبینی نیاز دارد.
+
+۲۰۷ بازبینی
+
+با این داده‌ها هیچ جابه‌جایی از ۲۰۷ فراتر نمی‌رود. این عدد از جمع بیشترین تعداد درخواست هر کار به دست می‌آید. در آینده با کارهای تازه یا تعداد درخواست‌های متفاوت ممکن است از این سقف عبور کنید.
+
+نتیجهٔ جابه‌جایی‌ها فرضی است. جابه‌جایی می‌تواند وابستگی میان کارها را از بین ببرد. از این محاسبه نمی‌توان احتمال کمبود ظرفیت یا زمان بازبینی را به دست آورد.
+
+[متن پژوهش](https://github.com/ahmadreza-smdi/ai-decision-check/blob/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/README.fa.md) · [روش محاسبه به انگلیسی](https://github.com/ahmadreza-smdi/ai-decision-check/blob/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/METHOD.md) · [همهٔ ظرفیت‌ها (CSV)](https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/limits.csv)
+
+[آزمون آفلاین با چهار عدد برای هر کار (ZIP)](https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/Samadi-Review-Stress-1.0.zip) · [ارجاع به آزمون و τ²-bench (RIS)](https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/references/by-result/stress.ris)
 
 ## چطور تعداد بررسی را به زمان تبدیل کنم؟
 
