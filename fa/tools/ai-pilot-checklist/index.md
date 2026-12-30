@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/tools/ai-pilot-checklist/"
 language: "fa"
 title: "چک‌لیست ارزیابی آزمایشی هوش مصنوعی | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/tools/ai-pilot-checklist/#tool", "dateModified": "2026-12-30T12:03:26+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/tools/ai-pilot-checklist/#tool", "dateModified": "2026-12-30T18:07:34+03:30"}]
 ---
 
 # چک‌لیست ارزیابی آزمایشی هوش مصنوعی
@@ -53,6 +53,8 @@ dates: [{"entity": "https://a-samadi.com/fa/tools/ai-pilot-checklist/#tool", "da
 اول کدام نتیجهٔ غایب را بخواهید؟ در آزمون فرضی نانوایی هر دو فروشنده پنج قبولی دارند، ولی فقط یکی در آزمون الزامی تحویل رد شده است. [چهار نتیجهٔ ممکن با امتیاز یکسان را ببینید](https://a-samadi.com/fa/studies/ai-vendor-scorecard/#missing-results) · [بررسی آفلاین نتایج غایب (HTML)](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/pilot-evidence-v1.0.0/Samadi-Pilot-Evidence.html)
 
 [فروشنده نرخ استفاده از هوش مصنوعی در یک کشور را نقل می‌کند. مبنای این عدد همهٔ شرکت‌ها بوده‌اند یا فقط کاربران هوش مصنوعی؟](https://a-samadi.com/fa/tools/ai-use-by-technology/)
+
+[گزارش SQL با جمع درست و دو ردیف غلط را بررسی کنید](https://a-samadi.com/fa/tools/ai-sql-join-check/)
 
 ## چند پرونده قبول شدند؟
 

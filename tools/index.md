@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/tools/"
 language: "en"
 title: "AI evaluation tools for business | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T16:02:13+03:30"}]
+dates: [{"entity": "https://a-samadi.com/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T18:07:34+03:30"}]
 ---
 
 # AI evaluation tools for business
@@ -131,6 +131,8 @@ Extract the files and open English.html. Compare 75 and 74 shared results, or le
 [AI pilot checklist](https://a-samadi.com/tools/ai-pilot-checklist/) · You have a supplier report. Match its results to your original case IDs and record the evidence you still need.
 
 [Find a research data file](https://a-samadi.com/tools/business-ai-data/) · You want to reproduce a result. Choose the business question and see what one row in the source file represents.
+
+[Check AI-generated SQL](https://a-samadi.com/tools/ai-sql-join-check/) · Can the total be right while individual rows are wrong?
 
 [Compare AI use by firm size](https://a-samadi.com/tools/ai-use-by-firm-size/) · You have a national adoption rate. Compare similar firms across EU countries before using it as a benchmark.
 

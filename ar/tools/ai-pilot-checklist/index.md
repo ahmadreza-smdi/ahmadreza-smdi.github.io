@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/tools/ai-pilot-checklist/"
 language: "ar"
 title: "قائمة تحقق لتجربة الذكاء الاصطناعي قبل الشراء | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/tools/ai-pilot-checklist/#tool", "dateModified": "2026-12-30T12:03:26+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/tools/ai-pilot-checklist/#tool", "dateModified": "2026-12-30T18:07:34+03:30"}]
 ---
 
 # قائمة تحقق لتجربة الذكاء الاصطناعي قبل الشراء
@@ -53,6 +53,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/ai-pilot-checklist/#tool", "da
 أي نتيجة غائبة تطلب أولا؟ في تجربة مخبز افتراضية حقق كل مورّد خمسة نجاحات. أخفق واحد فقط في اختبار الاستلام الإلزامي. [قارن أربعة قرارات ممكنة عند تساوي الدرجات](https://a-samadi.com/ar/studies/ai-vendor-scorecard/#missing-results) · [افحص النتائج الغائبة دون اتصال (HTML)](https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/pilot-evidence-v1.0.0/Samadi-Pilot-Evidence.html)
 
 [يستشهد المورّد بنسبة استخدام الذكاء الاصطناعي في بلدك. هل تخص جميع الشركات أم تقتصر على مستخدمي الذكاء الاصطناعي؟](https://a-samadi.com/ar/tools/ai-use-by-technology/)
+
+[راجع تقرير SQL مجموعه صحيح وفيه صفّان خاطئان](https://a-samadi.com/ar/tools/ai-sql-join-check/)
 
 ## كم ملفا اجتاز الاختبار؟
 

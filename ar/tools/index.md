@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/tools/"
 language: "ar"
 title: "أدوات تقييم الذكاء الاصطناعي للأعمال | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T16:02:13+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T18:07:34+03:30"}]
 ---
 
 # أدوات تقييم الذكاء الاصطناعي للأعمال
@@ -131,6 +131,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/#page", "datePublished": "2026
 [قائمة التحقق من التجربة الأولية](https://a-samadi.com/ar/tools/ai-pilot-checklist/) · لديك تقرير من المورّد. طابق النتائج مع معرّفات الحالات الأصلية وسجّل الأدلة التي ما زلت بحاجة إليها.
 
 [العثور على ملف بيانات الدراسة](https://a-samadi.com/ar/tools/business-ai-data/) · تريد إعادة حساب نتيجة. اختر السؤال الذي يهمك وتعرّف على ما يمثله كل صف في الملف الأصلي.
+
+[مراجعة SQL من الذكاء الاصطناعي](https://a-samadi.com/ar/tools/ai-sql-join-check/) · هل يمكن أن يصحّ المجموع وتخطئ الصفوف؟
 
 [مقارنة استخدام الذكاء الاصطناعي حسب حجم الشركة](https://a-samadi.com/ar/tools/ai-use-by-firm-size/) · لديك نسبة وطنية للاستخدام. قارن شركات متقاربة الحجم في دول الاتحاد الأوروبي قبل اختيار معيار للمقارنة.
 

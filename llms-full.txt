@@ -81,6 +81,9 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
   [Download the blank offline worksheet · ZIP](https://a-samadi.com/studies/ai-document-conflicts/blank-check.zip) · [10 packs · ZIP](https://a-samadi.com/studies/ai-document-conflicts/individual-packs.zip) · [PDF](https://a-samadi.com/studies/ai-document-conflicts/ten-packs.pdf) · [Text](https://a-samadi.com/studies/ai-document-conflicts/ten-packs.txt)
 - [AI support agent retest calculator](https://a-samadi.com/tools/ai-support-retest/): Ahmadreza Samadi’s calculator compares one pass with two for an AI support agent. Use four trials to see which failures a retest catches and how much work it adds.
   In one split of a GPT-4.1 simulation, 30 tasks passed twice. Eight of those failed at least one of the two remaining checks. These figures cannot predict customer incidents or rank today’s products. The benchmark team supplied the simulated conversations and scores. Ahmadreza Samadi compared the two decision rules. This analysis has no independent review or endorsement.
+- [How to check AI-generated SQL totals](https://a-samadi.com/tools/ai-sql-join-check/): Ahmadreza Samadi shows how a SQL report can have the right total and the wrong rows. Spot a swap in three cities and check 386 metro codes offline.
+  Ask for one row per eligible ID. Compare the IDs with the source, then check the amount beside each one. Even a correct total and a correct row count can hide two errors. Ahmadreza Samadi tested all 74,305 possible pairs of 386 metro codes. Swapping the two amounts gave two wrong rows in 74,304 pairs. Every swap preserved the total of 38,677,565 and all 386 IDs. The swaps were deliberate. This exercise measures what a check can catch. It gives no estimate of how often an AI system makes mistakes. If the second table only determines eligibility, use EXISTS to test for a match. First confirm that the source has one row per metro. Check for missing and extra IDs before comparing amounts.
+  [Swap results by metro (CSV)](https://a-samadi.com/tools/ai-sql-join-check/metro-swaps.csv) · [Offline examples and checker (ZIP)](https://a-samadi.com/tools/ai-sql-join-check/Samadi-SQL-Join-Check-1.0.zip)
 - [AI pilot checklist for buyers](https://a-samadi.com/tools/ai-pilot-checklist/): Use Ahmadreza Samadi’s AI pilot checklist to test seven supplier claims. Ask for the missing records, check the calculations and print a meeting agenda.
   Review seven claims before buying an AI system. For each one, choose whether you need evidence, have checked it or can leave it out of this pilot. Examples use fictional scenarios, DocuBench document scores and historical UCI Online Retail records. They come from separate tests. This checklist organizes questions. It cannot certify a supplier or predict savings. Which missing grade should you request first? In a fictional bakery trial, two suppliers finish on five passes each. Only one failed the mandatory pickup test. Ask for the IDs of the cases each system sent to a person. In a simulation with 3080 support requests, A referred 843 and B referred 857. Both referred 626 of the same requests. Suppose one reviewer makes 15 mistakes and gets the rest right. If all the mistakes fall on shared cases, A finishes with 14 more correct answers. Move the mistakes to cases only A referred and B wins by one. Ask which cases the supplier left out. Three models gave 108 replies about conflicting fictional records in English. One model picked a side without flagging the conflict in 13 replies. Testing only two-document cases would have missed 9 of those replies.
   In Ahmadreza Samadi’s fictional pilot, ten rows show a $1 saving. If one photo appears twice, the same $75 retry bill costs $3 more than handing the work to people. If one floor plan appears twice instead, it costs $15 more.
@@ -375,6 +378,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Can an AI assistant oversell stock? (Arabic)](https://a-samadi.com/ar/tools/ai-inventory-check/) · [Markdown](https://a-samadi.com/ar/tools/ai-inventory-check/index.md)
 * [AI pilot checklist for buyers (Arabic)](https://a-samadi.com/ar/tools/ai-pilot-checklist/) · [Markdown](https://a-samadi.com/ar/tools/ai-pilot-checklist/index.md)
 * [Human review calculator for AI agents (Arabic)](https://a-samadi.com/ar/tools/ai-review-capacity/) · [Markdown](https://a-samadi.com/ar/tools/ai-review-capacity/index.md)
+* [How to check AI-generated SQL totals (Arabic)](https://a-samadi.com/ar/tools/ai-sql-join-check/) · [Markdown](https://a-samadi.com/ar/tools/ai-sql-join-check/index.md)
 * [AI support agent retest calculator (Arabic)](https://a-samadi.com/ar/tools/ai-support-retest/) · [Markdown](https://a-samadi.com/ar/tools/ai-support-retest/index.md)
 * [AI agent tool error rate calculator (Arabic)](https://a-samadi.com/ar/tools/ai-tool-error-rate/) · [Markdown](https://a-samadi.com/ar/tools/ai-tool-error-rate/index.md)
 * [AI use by firm size in 27 EU countries (Arabic)](https://a-samadi.com/ar/tools/ai-use-by-firm-size/) · [Markdown](https://a-samadi.com/ar/tools/ai-use-by-firm-size/index.md)
@@ -513,6 +517,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Can an AI assistant oversell stock? (Persian)](https://a-samadi.com/fa/tools/ai-inventory-check/) · [Markdown](https://a-samadi.com/fa/tools/ai-inventory-check/index.md)
 * [AI pilot checklist for buyers (Persian)](https://a-samadi.com/fa/tools/ai-pilot-checklist/) · [Markdown](https://a-samadi.com/fa/tools/ai-pilot-checklist/index.md)
 * [Human review calculator for AI agents (Persian)](https://a-samadi.com/fa/tools/ai-review-capacity/) · [Markdown](https://a-samadi.com/fa/tools/ai-review-capacity/index.md)
+* [How to check AI-generated SQL totals (Persian)](https://a-samadi.com/fa/tools/ai-sql-join-check/) · [Markdown](https://a-samadi.com/fa/tools/ai-sql-join-check/index.md)
 * [AI support agent retest calculator (Persian)](https://a-samadi.com/fa/tools/ai-support-retest/) · [Markdown](https://a-samadi.com/fa/tools/ai-support-retest/index.md)
 * [AI agent tool error rate calculator (Persian)](https://a-samadi.com/fa/tools/ai-tool-error-rate/) · [Markdown](https://a-samadi.com/fa/tools/ai-tool-error-rate/index.md)
 * [AI use by firm size in 27 EU countries (Persian)](https://a-samadi.com/fa/tools/ai-use-by-firm-size/) · [Markdown](https://a-samadi.com/fa/tools/ai-use-by-firm-size/index.md)
@@ -647,6 +652,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Can an AI assistant oversell stock? · Markdown](https://a-samadi.com/tools/ai-inventory-check/index.md)
 * [AI pilot checklist for buyers · Markdown](https://a-samadi.com/tools/ai-pilot-checklist/index.md)
 * [Human review calculator for AI agents · Markdown](https://a-samadi.com/tools/ai-review-capacity/index.md)
+* [How to check AI-generated SQL totals · Markdown](https://a-samadi.com/tools/ai-sql-join-check/index.md)
 * [AI support agent retest calculator · Markdown](https://a-samadi.com/tools/ai-support-retest/index.md)
 * [AI agent tool error rate calculator · Markdown](https://a-samadi.com/tools/ai-tool-error-rate/index.md)
 * [AI use by firm size in 27 EU countries · Markdown](https://a-samadi.com/tools/ai-use-by-firm-size/index.md)
@@ -3821,6 +3827,8 @@ AI pilot checklist · You have a supplier report. Match its results to your orig
 
 Find a research data file · You want to reproduce a result. Choose the business question and see what one row in the source file represents.
 
+Check AI-generated SQL · Can the total be right while individual rows are wrong?
+
 Compare AI use by firm size · You have a national adoption rate. Compare similar firms across EU countries before using it as a benchmark.
 
 Compare AI use by technology · What share of EU firms use at least three AI technologies? See how the answer changes when you count only firms already using AI.
@@ -5449,6 +5457,70 @@ Transport and storage comparison, one survey value · 6 data rows · figures.csv
 
 One industry or comparison group and purpose · 6 data rows · eu-ai-share-checks.csv · Study 1 · Study 2 · Study 3
 
+# How to check AI-generated SQL totals
+
+Ask for one row per eligible ID. Compare the IDs with the source, then check the amount beside each one. Even a correct total and a correct row count can hide two errors.
+
+Ahmadreza Samadi · SQL review exercise
+
+## Which two rows are wrong?
+
+Each row gives a US metro code and an estimated number of renter-occupied homes for which rent as a share of income could be calculated in the 2024 American Community Survey.
+
+## Source estimates
+
+Amarillo (11100) · 37,915
+
+Kankakee (28100) · 10,645
+
+Kokomo (29020) · 10,645
+
+Total · 59,205
+
+## Report to check
+
+Amarillo (11100) · 10,645
+
+Kankakee (28100) · 37,915
+
+Kokomo (29020) · 10,645
+
+Total · 59,205
+
+Show the two differences
+
+Amarillo is short by 27,270 homes. Kankakee is high by 27,270. The errors cancel, so both totals are 59,205. Kokomo is correct even though it shares a value with Kankakee in the source.
+
+## What does the total miss across 386 metros?
+
+Ahmadreza Samadi tested all 74,305 possible pairs of 386 metro codes. Swapping the two amounts gave two wrong rows in 74,304 pairs. Every swap preserved the total of 38,677,565 and all 386 IDs.
+
+Only Kankakee and Kokomo had equal values, 10,645 each. Even a difference of one home mattered for Jonesboro (18,544) and Yuba City (18,543).
+
+The swaps were deliberate. This exercise measures what a check can catch. It gives no estimate of how often an AI system makes mistakes.
+
+Swap results by metro (CSV) · Reproduce the swaps in Python
+
+Read the CSV from left to right. Each row gives the metro ID, estimated homes, matching area count, possible partners, partners that change the amount and the largest absolute change for that metro. Each pair appears on both sides, so divide the summed partner counts by two.
+
+## Why can a SQL join change the total?
+
+Amarillo matches two area codes. Joining on the metro code counts its 37,915 homes twice. For these three metros that gives 97,120. SUM(DISTINCT units) gives 48,560 because it counts the shared 10,645 only once.
+
+If the second table only determines eligibility, use EXISTS to test for a match. First confirm that the source has one row per metro. Check for missing and extra IDs before comparing amounts.
+
+Four SQL queries · SQLite aggregate functions
+
+## Check your own result offline
+
+Unzip the files and open Samadi-SQL-Join-Check.html to try the join examples. The guide explains how to compare a CSV export with the expected rows using Python.
+
+Offline examples and checker (ZIP) · Instructions and data sources
+
+The second table supplies FY 2027 HUD area codes only. Matching codes do not establish identical boundaries. The total is for checking the query, not a national estimate.
+
+Census table B25070 · Plan an AI pilot · More evaluation tools
+
 # AI pilot checklist for buyers
 
 A supplier says every order passed. Did they test every order you sent? Start with your own list of cases and match each one to a result.
@@ -5496,6 +5568,8 @@ In a fictional bakery trial, each supplier graded 5 of 6 orders. Only 4 had a gr
 Which missing grade should you request first? In a fictional bakery trial, two suppliers finish on five passes each. Only one failed the mandatory pickup test. See four possible decisions at the same score · Check missing grades offline (HTML)
 
 A supplier quotes a national AI adoption rate. Did the survey count all firms or just AI users?
+
+Check a SQL report whose total is right but two rows are wrong
 
 ## How many files passed?
 
