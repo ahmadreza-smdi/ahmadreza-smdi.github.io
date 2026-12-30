@@ -45,9 +45,11 @@
         "https://a-samadi.com/studies/ai-cost-per-resolution/#decision",
         "https://a-samadi.com/studies/ai-retry-cost/#results",
         "https://a-samadi.com/studies/ai-time-savings/#results",
-        "https://a-samadi.com/studies/ai-repeat-purchase/#capacity"
+        "https://a-samadi.com/studies/ai-repeat-purchase/#capacity",
+        "https://github.com/ahmadreza-smdi/ai-decision-check/blob/436158909519560b79a4357596d560c01565b854/approvals/teams/README.md",
+        "https://github.com/ahmadreza-smdi/ai-decision-check/blob/436158909519560b79a4357596d560c01565b854/approvals/teams/review-capacity.ipynb"
       ],
-      "dateModified": "2026-12-30T07:28:48+03:30",
+      "dateModified": "2026-12-30T11:04:29+03:30",
       "downloadUrl": "https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip",
       "softwareVersion": "1.0"
     },
@@ -141,7 +143,8 @@
 <p class="note"><a href="https://a-samadi.com/about.html">Ahmadreza Samadi</a> · Prepared with AI assistance.</p>
 </div>
 <div class="pair">
-<div class="sheet"><h2>Pilot checklist</h2><ol><li><a href="#orders">Did every case get a result?</a></li><li><a href="#files">How many files passed?</a></li><li><a href="#search">Which answers disappeared?</a></li><li><a href="#fixes">Did the fix last?</a></li><li><a href="#retries">What work did a retry replace?</a></li><li><a href="#invoice">Would the invoice fall?</a></li><li><a href="#capacity">Does the model win at our review capacity?</a></li></ol></div>
+<div class="sheet"><h2>Pilot checklist</h2><ol><li><a href="#orders">Did every case get a result?</a></li><li><a href="#files">How many files passed?</a></li><li><a href="#search">Which answers disappeared?</a></li><li><a href="#fixes">Did the fix last?</a></li><li><a href="#retries">What work did a retry replace?</a></li><li><a href="#invoice">Would the invoice fall?</a></li><li><a href="#capacity">Does the model win at our review capacity?</a></li></ol>
+<p><a href="#teams">Can the smaller batch leave more work waiting?</a></p></div>
 <section class="summary"><h2>Your meeting agenda</h2>
 <p>To print only the questions that still need evidence, extract the ZIP and open Checklist-en.html. Mark your choices there and select Print agenda.</p><p><a href="https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip" download>Download the three editions (ZIP)</a></p>
 <p><a href="https://a-samadi.com/tools/business-ai-data/">Find the source tables for a pilot report</a></p>
@@ -193,6 +196,18 @@
 <p><a href="https://a-samadi.com/tools/ai-review-capacity/#example">Ask for counts by shift. Test the busiest shift in the AI review calculator</a></p>
 <p>A spare slot helps only if another task can use it in time. <a href="https://a-samadi.com/tools/ai-agent-review-budget/">Compare shared and separate review budgets for 68 tasks.</a></p>
 <p><a href="https://a-samadi.com/tools/ai-tool-error-rate/">How many runs need review if the tool returns 280 errors?</a></p>
+<section id="teams" aria-labelledby="team-question">
+<h3 id="team-question">Why did 190 requests fit while 184 left 8 waiting?</h3>
+<p>In Ahmadreza Samadi’s test on simulated retail orders, four review teams had 193 slots. One batch of 190 requests fit. In a separate test batch of 184, one team received 72 requests for 64 slots. The other teams could not take the extra 8. <a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/436158909519560b79a4357596d560c01565b854/approvals/teams/README.md">See the fixed review plan</a></p>
+<p>I used 15 simulated batches to set the limits. The second GPT-4.1 mini batch was one of them. It had 45 exchanges and 18 address changes. That team had 64 slots for 63 requests. <a href="https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/batches.csv">Six action counts per batch (CSV)</a></p>
+<p>I kept the third GPT-4.1 mini batch out of planning. Its 50 exchanges and 22 address changes needed 72 slots. The other three teams had 17 unused slots between them. <a href="https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/omissions.csv">Check every omitted batch (CSV)</a></p>
+<details><summary><strong>Where were the 17 unused slots?</strong></summary>
+<p>Cancellations and changes to items before dispatch used 67 of 76 slots. The larger batch used 74.</p>
+<p>Returns used 44 of 51 slots. The larger batch used 51.</p>
+<p>Payment changes used 1 of 2 slots. The larger batch used 2.</p></details>
+<p>Ask the supplier for counts by team and test a batch they left out of planning. This replay of τ²-bench assumes one check per attempted change, including retries. It cannot predict staffing needs or waiting times.</p>
+<p><a href="https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/Samadi-Review-Teams-1.0.zip">Try your counts offline (ZIP)</a> · <a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/436158909519560b79a4357596d560c01565b854/approvals/teams/review-capacity.ipynb">Run the notebook</a> · <a href="https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/references/by-result/teams.ris">Cite the analysis and data (RIS)</a></p>
+</section>
 </section>
 </div>
 <div class="limits"><p>Examples use fictional scenarios, DocuBench document scores and historical UCI Online Retail records. They come from separate tests.</p><p>This checklist organizes questions. It cannot certify a supplier or predict savings.</p></div>

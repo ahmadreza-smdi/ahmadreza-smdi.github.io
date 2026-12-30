@@ -163,7 +163,12 @@
       "download": "Download Ahmadreza Samadi’s AI completion cost calculator (ZIP)",
       "unpack": "Extract the files and open English.html. Compare 75 and 74 shared results, or leave the shared count blank. The 25 possible overlaps are in overlap.csv. Differences are in cents.",
       "route": "Which tasks justify another attempt?",
-      "caseLink": "When can a $7.50 result cost more than an $8 manual job?"
+      "caseLink": "When can a $7.50 result cost more than an $8 manual job?",
+      "teams": {
+        "route": "Check two claims in a supplier report",
+        "missing": "Did every case get a grade?",
+        "queues": "Can the right team review every request?"
+      }
     },
     "fa": {
       "title": "ابزارهای ارزیابی هوش مصنوعی در کسب‌وکار",
@@ -271,7 +276,12 @@
       "download": "دانلود ماشین‌حساب احمدرضا صمدی برای هزینهٔ تکمیل کار با هوش مصنوعی (ZIP)",
       "unpack": "فایل‌ها را از حالت فشرده خارج کنید و فارسی.html را باز کنید. ۷۵ و ۷۴ نتیجهٔ مشترک را مقایسه کنید یا تعداد مشترک را خالی بگذارید. فایل overlap.csv هر ۲۵ حالت ممکن را نشان می‌دهد. اختلاف مبلغ‌ها به سنت است.",
       "route": "کدام درخواست‌ها ارزش تلاش دوباره دارند؟",
-      "caseLink": "چطور ممکن است نتیجهٔ ۷٫۵۰ دلاری از کار دستی ۸ دلاری گران‌تر شود؟"
+      "caseLink": "چطور ممکن است نتیجهٔ ۷٫۵۰ دلاری از کار دستی ۸ دلاری گران‌تر شود؟",
+      "teams": {
+        "route": "دو ادعای فروشنده را بررسی کنید",
+        "missing": "آیا هر مورد آزمایشی امتیاز گرفته است؟",
+        "queues": "آیا تیم مربوط به هر درخواست فرصت بازبینی آن را دارد؟"
+      }
     },
     "ar": {
       "title": "أدوات تقييم الذكاء الاصطناعي للأعمال",
@@ -379,10 +389,15 @@
       "download": "تنزيل حاسبة أحمدرضا صمدي لتكلفة إتمام العمل بالذكاء الاصطناعي (ZIP)",
       "unpack": "فك ضغط الملفات وافتح العربية.html. قارن بين ٧٥ و٧٤ نتيجة مشتركة أو اترك عدد النتائج المشتركة فارغًا. يعرض ملف overlap.csv الحالات الـ٢٥ الممكنة والفروق بالسنت.",
       "route": "أي طلبات تستحق إعادة المحاولة؟",
-      "caseLink": "كيف تصبح نتيجة بتكلفة ٧٫٥٠ دولارات أغلى من إنجاز يدوي بثمانية دولارات؟"
+      "caseLink": "كيف تصبح نتيجة بتكلفة ٧٫٥٠ دولارات أغلى من إنجاز يدوي بثمانية دولارات؟",
+      "teams": {
+        "route": "تحقّق من ادعاءين في تقرير المورّد",
+        "missing": "هل حصلت كل حالة اختبار على درجة؟",
+        "queues": "هل لدى الفريق المختص سعة لمراجعة كل طلب؟"
+      }
     }
   },
-  "modified": "2026-12-30T09:05:05+03:30",
+  "modified": "2026-12-30T11:04:29+03:30",
   "finish": {
     "floorCents": 500,
     "ceilingCents": 600,

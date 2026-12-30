@@ -168,6 +168,12 @@ def render(root, config, lang):
         for area, href, name, hint in rows:
             if area == key:
                 parts.append(f'<p><strong><a href="{href}">{escape(name)}</a></strong> · {escape(hint)}</p>')
+        if key == 'trial':
+            checks = d['teams']
+            checklist = here + 'tools/ai-pilot-checklist/'
+            parts.append(f'<p>{escape(checks["route"])} · '
+                         f'<a href="{checklist}#orders">{escape(checks["missing"])}</a> · '
+                         f'<a href="{checklist}#teams">{escape(checks["queues"])}</a></p>')
         if key == 'cost':
             parts.append(f'<p class="note">{e("method")}</p>')
         sections.append('\n'.join(parts) + '</section>\n')

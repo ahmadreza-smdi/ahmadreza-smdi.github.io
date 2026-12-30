@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/tools/ai-pilot-checklist/"
 language: "en"
 title: "AI pilot checklist for buyers | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/tools/ai-pilot-checklist/#tool", "dateModified": "2026-12-30T07:28:48+03:30"}]
+dates: [{"entity": "https://a-samadi.com/tools/ai-pilot-checklist/#tool", "dateModified": "2026-12-30T11:04:29+03:30"}]
 ---
 
 # AI pilot checklist for buyers
@@ -29,6 +29,8 @@ Review seven claims before buying an AI system. For each one, choose whether you
 - [Would the invoice fall?](https://a-samadi.com/tools/ai-pilot-checklist/#invoice)
 
 - [Does the model win at our review capacity?](https://a-samadi.com/tools/ai-pilot-checklist/#capacity)
+
+[Can the smaller batch leave more work waiting?](https://a-samadi.com/tools/ai-pilot-checklist/#teams)
 
 ## Your meeting agenda
 
@@ -101,6 +103,26 @@ Ask for the IDs of the cases each system sent to a person. In a simulation with 
 A spare slot helps only if another task can use it in time. [Compare shared and separate review budgets for 68 tasks.](https://a-samadi.com/tools/ai-agent-review-budget/)
 
 [How many runs need review if the tool returns 280 errors?](https://a-samadi.com/tools/ai-tool-error-rate/)
+
+### Why did 190 requests fit while 184 left 8 waiting?
+
+In Ahmadreza Samadi’s test on simulated retail orders, four review teams had 193 slots. One batch of 190 requests fit. In a separate test batch of 184, one team received 72 requests for 64 slots. The other teams could not take the extra 8. [See the fixed review plan](https://github.com/ahmadreza-smdi/ai-decision-check/blob/436158909519560b79a4357596d560c01565b854/approvals/teams/README.md)
+
+I used 15 simulated batches to set the limits. The second GPT-4.1 mini batch was one of them. It had 45 exchanges and 18 address changes. That team had 64 slots for 63 requests. [Six action counts per batch (CSV)](https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/batches.csv)
+
+I kept the third GPT-4.1 mini batch out of planning. Its 50 exchanges and 22 address changes needed 72 slots. The other three teams had 17 unused slots between them. [Check every omitted batch (CSV)](https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/omissions.csv)
+
+Where were the 17 unused slots?
+
+Cancellations and changes to items before dispatch used 67 of 76 slots. The larger batch used 74.
+
+Returns used 44 of 51 slots. The larger batch used 51.
+
+Payment changes used 1 of 2 slots. The larger batch used 2.
+
+Ask the supplier for counts by team and test a batch they left out of planning. This replay of τ²-bench assumes one check per attempted change, including retries. It cannot predict staffing needs or waiting times.
+
+[Try your counts offline (ZIP)](https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/Samadi-Review-Teams-1.0.zip) · [Run the notebook](https://github.com/ahmadreza-smdi/ai-decision-check/blob/436158909519560b79a4357596d560c01565b854/approvals/teams/review-capacity.ipynb) · [Cite the analysis and data (RIS)](https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/references/by-result/teams.ris)
 
 Examples use fictional scenarios, DocuBench document scores and historical UCI Online Retail records. They come from separate tests.
 

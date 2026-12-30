@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/tools/"
 language: "en"
 title: "AI evaluation tools for business | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T09:05:05+03:30"}]
+dates: [{"entity": "https://a-samadi.com/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T11:04:29+03:30"}]
 ---
 
 # AI evaluation tools for business
@@ -99,3 +99,5 @@ Extract the files and open English.html. Compare 75 and 74 shared results, or le
 [Compare AI use by firm size](https://a-samadi.com/tools/ai-use-by-firm-size/) · You have a national adoption rate. Compare similar firms across EU countries before using it as a benchmark.
 
 [Compare AI use by technology](https://a-samadi.com/tools/ai-use-by-technology/) · What share of EU firms use at least three AI technologies? See how the answer changes when you count only firms already using AI.
+
+Check two claims in a supplier report · [Did every case get a grade?](https://a-samadi.com/tools/ai-pilot-checklist/#orders) · [Can the right team review every request?](https://a-samadi.com/tools/ai-pilot-checklist/#teams)

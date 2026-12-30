@@ -41,9 +41,11 @@
         "https://a-samadi.com/fa/studies/ai-cost-per-resolution/#decision",
         "https://a-samadi.com/fa/studies/ai-retry-cost/#results",
         "https://a-samadi.com/fa/studies/ai-time-savings/#results",
-        "https://a-samadi.com/fa/studies/ai-repeat-purchase/#capacity"
+        "https://a-samadi.com/fa/studies/ai-repeat-purchase/#capacity",
+        "https://github.com/ahmadreza-smdi/ai-decision-check/blob/436158909519560b79a4357596d560c01565b854/approvals/teams/README.fa.md",
+        "https://github.com/ahmadreza-smdi/ai-decision-check/blob/436158909519560b79a4357596d560c01565b854/approvals/teams/review-capacity.ipynb"
       ],
-      "dateModified": "2026-12-30T07:28:48+03:30",
+      "dateModified": "2026-12-30T11:04:29+03:30",
       "downloadUrl": "https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip",
       "softwareVersion": "1.0"
     },
@@ -137,7 +139,8 @@
 <p class="note"><a href="https://a-samadi.com/fa/about.html">احمدرضا صمدی</a> · تهیه‌شده با کمک هوش مصنوعی.</p>
 </div>
 <div class="pair">
-<div class="sheet"><h2>چک‌لیست آزمایش</h2><ol><li><a href="#orders">آیا هر مورد نتیجه دارد؟</a></li><li><a href="#files">چند پرونده قبول شدند؟</a></li><li><a href="#search">کدام پاسخ‌ها از دست رفتند؟</a></li><li><a href="#fixes">آیا مشکل دوباره پیش آمد؟</a></li><li><a href="#retries">تلاش دوباره جای کدام کار را گرفت؟</a></li><li><a href="#invoice">آیا مبلغ صورت‌حساب کم می‌شود؟</a></li><li><a href="#capacity">با ظرفیت بررسی ما هم مدل برنده است؟</a></li></ol></div>
+<div class="sheet"><h2>چک‌لیست آزمایش</h2><ol><li><a href="#orders">آیا هر مورد نتیجه دارد؟</a></li><li><a href="#files">چند پرونده قبول شدند؟</a></li><li><a href="#search">کدام پاسخ‌ها از دست رفتند؟</a></li><li><a href="#fixes">آیا مشکل دوباره پیش آمد؟</a></li><li><a href="#retries">تلاش دوباره جای کدام کار را گرفت؟</a></li><li><a href="#invoice">آیا مبلغ صورت‌حساب کم می‌شود؟</a></li><li><a href="#capacity">با ظرفیت بررسی ما هم مدل برنده است؟</a></li></ol>
+<p><a href="#teams">چرا در نوبت خلوت‌تر، درخواست بیشتری در صف ماند؟</a></p></div>
 <section class="summary"><h2>دستور جلسهٔ شما</h2>
 <p>برای چاپ پرسش‌هایی که هنوز مدرک لازم دارند، فایل فشرده را استخراج کنید. فایل Checklist-fa.html را باز کنید، گزینه‌ها را انتخاب کنید و دستور جلسه را چاپ کنید.</p><p><a href="https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip" download>دریافت هر سه نسخه (ZIP)</a></p>
 <p><a href="https://a-samadi.com/fa/tools/business-ai-data/">جدول‌های منبع گزارش آزمایشی را پیدا کنید</a></p>
@@ -189,6 +192,18 @@
 <p><a href="https://a-samadi.com/fa/tools/ai-review-capacity/#example">تعداد درخواست‌های هر نوبت را از تأمین‌کننده بخواهید و زمان بازبینی شلوغ‌ترین نوبت را حساب کنید</a></p>
 <p>اگر دو کار برای بازبینی به مجوزهای متفاوتی نیاز داشته باشند، شاید نتوان ظرفیت خالی را به کار دیگر اختصاص داد. <a href="https://a-samadi.com/fa/tools/ai-agent-review-budget/">سهم مشترک و جداگانه را برای ۶۸ کار در چهار اجرا مقایسه کنید</a></p>
 <p><a href="https://a-samadi.com/fa/tools/ai-tool-error-rate/">اگر ابزار ۲۸۰ بار خطا برگرداند، چند اجرا به بازبینی نیاز دارند؟</a></p>
+<section id="teams" aria-labelledby="team-question">
+<h3 id="team-question">چرا ظرفیت برای ۱۹۰ درخواست کافی بود ولی از ۱۸۴ درخواست، ۸ مورد در صف ماند؟</h3>
+<p>در تحلیل احمدرضا صمدی از شبیه‌سازی فروشگاه، چهار تیم روی هم ۱۹۳ جای بازبینی داشتند. در یک نوبت برای هر ۱۹۰ درخواست ظرفیت کافی بود. در نوبت آزمون با ۱۸۴ درخواست، تیمی که فقط ۶۴ جا داشت، ۷۲ درخواست دریافت کرد. سه تیم دیگر اجازه نداشتند ۸ درخواست اضافه را بررسی کنند. <a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/436158909519560b79a4357596d560c01565b854/approvals/teams/README.fa.md">تقسیم کار ثابت تیم‌ها</a></p>
+<p>ظرفیت تیم‌ها را با ۱۵ نوبت شبیه‌سازی تعیین کردم. نوبت دوم GPT-4.1 mini یکی از آن‌ها بود. با ۴۵ درخواست تعویض کالا و ۱۸ درخواست تغییر نشانی، این تیم برای ۶۳ درخواست ۶۴ جا داشت. <a href="https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/batches.csv">تعداد شش نوع درخواست در هر نوبت (CSV)</a></p>
+<p>نوبت سوم GPT-4.1 mini را برای آزمون کنار گذاشتم. با ۵۰ درخواست تعویض کالا و ۲۲ درخواست تغییر نشانی، همین تیم به ۷۲ جا نیاز داشت. سه تیم دیگر روی هم ۱۷ جای خالی داشتند. <a href="https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/omissions.csv">نتیجهٔ کنار گذاشتن هر نوبت (CSV)</a></p>
+<details><summary><strong>آن ۱۷ جای خالی کجا بود؟</strong></summary>
+<p>تیم لغو سفارش و تغییر کالا پیش از ارسال ظرفیت بررسی ۷۶ درخواست را داشت. در نوبت آزمون ۶۷ درخواست و در نوبت بزرگ‌تر ۷۴ درخواست به این تیم رسید.</p>
+<p>در صف مرجوعی، ۴۴ جا از ۵۱ جا پر شد. در نوبت بزرگ‌تر ۵۱ جا پر شده بود.</p>
+<p>در صف تغییر روش پرداخت، ۱ جا از ۲ جا پر شد. در نوبت بزرگ‌تر ۲ جا پر شده بود.</p></details>
+<p>از فروشنده تعداد درخواست‌های هر تیم را بخواهید. برنامه را با نوبتی بیازمایید که در تعیین ظرفیت نقشی نداشته است. در بازپخش شبیه‌سازی τ²-bench فرض کردیم هر بار تلاش برای تغییر سفارش، حتی تلاش تکراری، به یک بازبینی نیاز دارد. از این اعداد نمی‌توان تعداد کارکنان لازم یا زمان انتظار را پیش‌بینی کرد.</p>
+<p><a href="https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/Samadi-Review-Teams-1.0.zip">عددهای خودتان را آفلاین بیازمایید (ZIP)</a> · <a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/436158909519560b79a4357596d560c01565b854/approvals/teams/review-capacity.ipynb">دفترچهٔ محاسبات</a> · <a href="https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/references/by-result/teams.ris">ارجاع به تحلیل و داده‌ها (RIS)</a></p>
+</section>
 </section>
 </div>
 <div class="limits"><p>مثال‌ها از سناریوهای فرضی، امتیاز اسناد در داکیوبنچ و داده‌های تاریخی خرده‌فروشی آنلاین دانشگاه کالیفرنیا در ارواین می‌آیند. هر آزمایش جداگانه است.</p><p>این فهرست به پرسش‌ها نظم می‌دهد. صلاحیت فروشنده را تأیید نمی‌کند و میزان صرفه‌جویی را پیش‌بینی نمی‌کند.</p></div>

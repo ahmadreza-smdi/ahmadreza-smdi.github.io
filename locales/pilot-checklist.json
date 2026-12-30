@@ -97,7 +97,25 @@
       "technology": "A supplier quotes a national AI adoption rate. Did the survey count all firms or just AI users?",
       "monthlyFee": "If unused requests expire each month, what is the most you should pay for an AI API subscription?",
       "budgetIntro": "A spare slot helps only if another task can use it in time.",
-      "taskBudget": "Compare shared and separate review budgets for 68 tasks."
+      "taskBudget": "Compare shared and separate review budgets for 68 tasks.",
+      "teams": {
+        "question": "Why did {big} requests fit while {small} left {gap} waiting?",
+        "answer": "In Ahmadreza Samadi’s test on simulated retail orders, four review teams had {total} slots. One batch of {big} requests fit. In a separate test batch of {small}, one team received {test1} requests for {slots1} slots. The other teams could not take the extra {gap}.",
+        "study": "See the fixed review plan",
+        "fit": "I used {training} simulated batches to set the limits. The second GPT-4.1 mini batch was one of them. It had {bigSwap} exchanges and {bigAddr} address changes. That team had {slots1} slots for {large1} requests.",
+        "counts": "Six action counts per batch (CSV)",
+        "miss": "I kept the third GPT-4.1 mini batch out of planning. Its {smallSwap} exchanges and {smallAddr} address changes needed {test1} slots. The other three teams had {spare} unused slots between them.",
+        "audit": "Check every omitted batch (CSV)",
+        "compare": "Where were the {spare} unused slots?",
+        "first": "Cancellations and changes to items before dispatch used {test0} of {slots0} slots. The larger batch used {large0}.",
+        "second": "Returns used {test2} of {slots2} slots. The larger batch used {large2}.",
+        "last": "Payment changes used {test3} of {slots3} slots. The larger batch used {large3}.",
+        "limit": "Ask the supplier for counts by team and test a batch they left out of planning. This replay of τ²-bench assumes one check per attempted change, including retries. It cannot predict staffing needs or waiting times.",
+        "zip": "Try your counts offline (ZIP)",
+        "book": "Run the notebook",
+        "cite": "Cite the analysis and data (RIS)",
+        "jump": "Can the smaller batch leave more work waiting?"
+      }
     },
     "fa": {
       "title": "چک‌لیست ارزیابی آزمایشی هوش مصنوعی",
@@ -181,7 +199,25 @@
       "technology": "فروشنده نرخ استفاده از هوش مصنوعی در یک کشور را نقل می‌کند. مبنای این عدد همهٔ شرکت‌ها بوده‌اند یا فقط کاربران هوش مصنوعی؟",
       "monthlyFee": "اگر سهمیهٔ استفاده‌نشده در پایان هر ماه از بین برود، حداکثر چقدر برای اشتراک API هوش مصنوعی بپردازیم؟",
       "budgetIntro": "اگر دو کار برای بازبینی به مجوزهای متفاوتی نیاز داشته باشند، شاید نتوان ظرفیت خالی را به کار دیگر اختصاص داد.",
-      "taskBudget": "سهم مشترک و جداگانه را برای ۶۸ کار در چهار اجرا مقایسه کنید"
+      "taskBudget": "سهم مشترک و جداگانه را برای ۶۸ کار در چهار اجرا مقایسه کنید",
+      "teams": {
+        "question": "چرا ظرفیت برای {big} درخواست کافی بود ولی از {small} درخواست، {gap} مورد در صف ماند؟",
+        "answer": "در تحلیل احمدرضا صمدی از شبیه‌سازی فروشگاه، چهار تیم روی هم {total} جای بازبینی داشتند. در یک نوبت برای هر {big} درخواست ظرفیت کافی بود. در نوبت آزمون با {small} درخواست، تیمی که فقط {slots1} جا داشت، {test1} درخواست دریافت کرد. سه تیم دیگر اجازه نداشتند {gap} درخواست اضافه را بررسی کنند.",
+        "study": "تقسیم کار ثابت تیم‌ها",
+        "fit": "ظرفیت تیم‌ها را با {training} نوبت شبیه‌سازی تعیین کردم. نوبت دوم GPT-4.1 mini یکی از آن‌ها بود. با {bigSwap} درخواست تعویض کالا و {bigAddr} درخواست تغییر نشانی، این تیم برای {large1} درخواست {slots1} جا داشت.",
+        "counts": "تعداد شش نوع درخواست در هر نوبت (CSV)",
+        "miss": "نوبت سوم GPT-4.1 mini را برای آزمون کنار گذاشتم. با {smallSwap} درخواست تعویض کالا و {smallAddr} درخواست تغییر نشانی، همین تیم به {test1} جا نیاز داشت. سه تیم دیگر روی هم {spare} جای خالی داشتند.",
+        "audit": "نتیجهٔ کنار گذاشتن هر نوبت (CSV)",
+        "compare": "آن {spare} جای خالی کجا بود؟",
+        "first": "تیم لغو سفارش و تغییر کالا پیش از ارسال ظرفیت بررسی {slots0} درخواست را داشت. در نوبت آزمون {test0} درخواست و در نوبت بزرگ‌تر {large0} درخواست به این تیم رسید.",
+        "second": "در صف مرجوعی، {test2} جا از {slots2} جا پر شد. در نوبت بزرگ‌تر {large2} جا پر شده بود.",
+        "last": "در صف تغییر روش پرداخت، {test3} جا از {slots3} جا پر شد. در نوبت بزرگ‌تر {large3} جا پر شده بود.",
+        "limit": "از فروشنده تعداد درخواست‌های هر تیم را بخواهید. برنامه را با نوبتی بیازمایید که در تعیین ظرفیت نقشی نداشته است. در بازپخش شبیه‌سازی τ²-bench فرض کردیم هر بار تلاش برای تغییر سفارش، حتی تلاش تکراری، به یک بازبینی نیاز دارد. از این اعداد نمی‌توان تعداد کارکنان لازم یا زمان انتظار را پیش‌بینی کرد.",
+        "zip": "عددهای خودتان را آفلاین بیازمایید (ZIP)",
+        "book": "دفترچهٔ محاسبات",
+        "cite": "ارجاع به تحلیل و داده‌ها (RIS)",
+        "jump": "چرا در نوبت خلوت‌تر، درخواست بیشتری در صف ماند؟"
+      }
     },
     "ar": {
       "title": "قائمة تحقق لتجربة الذكاء الاصطناعي قبل الشراء",
@@ -265,10 +301,29 @@
       "technology": "يستشهد المورّد بنسبة استخدام الذكاء الاصطناعي في بلدك. هل تخص جميع الشركات أم تقتصر على مستخدمي الذكاء الاصطناعي؟",
       "monthlyFee": "إذا انتهت صلاحية الطلبات غير المستخدمة كل شهر، فما أعلى رسم شهري مناسب لاشتراك واجهة الذكاء الاصطناعي؟",
       "budgetIntro": "قد يتعذّر نقل حصة مراجعة فائضة إذا اختلفت الصلاحيات المطلوبة.",
-      "taskBudget": "قارن الحصص المشتركة والمنفصلة للمهام الـ٦٨ في أربع تجارب."
+      "taskBudget": "قارن الحصص المشتركة والمنفصلة للمهام الـ٦٨ في أربع تجارب.",
+      "teams": {
+        "question": "كيف تكفي السعة لمراجعة {big} طلبًا ويبقى {gap} من أصل {small} في الانتظار؟",
+        "answer": "في تحليل أحمدرضا صمدي لمحاكاة متجر، توفّر لأربعة فرق {total} مكانًا للمراجعة. اتّسعت قوائم الفرق لكل الطلبات في جولة شملت {big} طلبًا. في جولة اختبار شملت {small} طلبًا، تلقّى فريق لديه {slots1} مكانًا فقط ما مجموعه {test1} طلبًا. ولم تستطع الفرق الأخرى تولّي الطلبات الثمانية الإضافية.",
+        "study": "توزيع العمل الثابت بين الفرق",
+        "fit": "حدّدت سعة كل فريق باستخدام {training} جولة من المحاكاة. من بينها الجولة الثانية من GPT-4.1 mini. ضمّت {bigSwap} طلب استبدال و{bigAddr} طلب تغيير عنوان. توفّر للفريق {slots1} مكانًا لمراجعة {large1} طلبًا.",
+        "counts": "أعداد الطلبات من الأنواع الستة في كل جولة (CSV)",
+        "miss": "استبعدت الجولة الثالثة من GPT-4.1 mini من التخطيط لاختبار الخطة عليها. مع {smallSwap} طلب استبدال و{smallAddr} طلب تغيير عنوان احتاج الفريق إلى {test1} مكانًا. بقي لدى الفرق الثلاثة الأخرى {spare} مكانًا شاغرًا.",
+        "audit": "نتائج استبعاد كل جولة (CSV)",
+        "compare": "أين بقيت الأماكن الشاغرة وعددها {spare}؟",
+        "first": "شغلت طلبات الإلغاء وتغيير المنتجات قبل الشحن {test0} مكانًا من أصل {slots0}. وشغلت {large0} في الجولة الأكبر.",
+        "second": "شغلت طلبات الإرجاع {test2} مكانًا من أصل {slots2}. وشغلت {large2} في الجولة الأكبر.",
+        "last": "شغلت طلبات تغيير وسيلة الدفع مكانًا واحدًا من أصل {slots3}. وفي الجولة الأكبر شغلت المكانين.",
+        "limit": "اطلب من المورّد عدد الطلبات لكل فريق واختبر الخطة على جولة لم تدخل في حساب السعة. في محاكاة τ²-bench افترضنا مراجعة لكل محاولة لتعديل طلب حتى عند تكرارها. لا تحدّد الأعداد عدد الموظفين المطلوب أو أوقات الانتظار.",
+        "zip": "جرّب أرقامك دون اتصال (ZIP)",
+        "book": "دفتر الحسابات",
+        "cite": "مرجع التحليل والبيانات (RIS)",
+        "jump": "كيف يزداد العجز مع انخفاض عدد الطلبات؟"
+      }
     }
   },
-  "modified": "2026-12-30T07:28:48+03:30",
+  "modified": "2026-12-30T11:04:29+03:30",
   "sample_sha256": "7ed4844f2fcd8c9fe65481fb3c22e83bd68413a8a564a4b7f7993fc9ae443744",
-  "handoff_sha256": "61c4b259ee0896a37ccdf47e07a051043fc140109bb36f6ef382c692665731a7"
+  "handoff_sha256": "61c4b259ee0896a37ccdf47e07a051043fc140109bb36f6ef382c692665731a7",
+  "teamsInput": "e59520cfd602bdc6e814aaa4240ebaf2365671ef77e4be25abf8963d4ddc65bb"
 }

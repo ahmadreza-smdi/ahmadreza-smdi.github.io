@@ -9623,7 +9623,7 @@
     "prose_sha256": "71dd5b52213b1846aee94bad547baa49ff0bd909d68718d780ef2e1b68ff2840"
   },
   "tools/ai-pilot-checklist/index.html": {
-    "prose_sha256": "9c4b44feb7def509bc07f052f2ef809f4e7c78ae3d171e1c1289372f2660059d",
+    "prose_sha256": "9159c9373eda688dba0c16a679efdbd5a9fd9e380f7dd1ce44dd806f7bdf838f",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip",
@@ -9646,7 +9646,14 @@
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/handoff-audit-v1.0.0/examples/handoffs/README.md",
       "https://a-samadi.com/tools/ai-review-capacity/#example",
       "https://a-samadi.com/tools/ai-tool-error-rate/",
-      "https://a-samadi.com/tools/ai-agent-review-budget/"
+      "https://a-samadi.com/tools/ai-agent-review-budget/",
+      "#teams",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/436158909519560b79a4357596d560c01565b854/approvals/teams/README.md",
+      "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/batches.csv",
+      "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/omissions.csv",
+      "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/Samadi-Review-Teams-1.0.zip",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/436158909519560b79a4357596d560c01565b854/approvals/teams/review-capacity.ipynb",
+      "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/references/by-result/teams.ris"
     ],
     "passages": [
       {
@@ -9775,11 +9782,43 @@
         "sources": [
           "https://a-samadi.com/tools/ai-agent-review-budget/"
         ]
+      },
+      {
+        "sha256": "c5f8d5ca17930f8563b5679dcd1aeffa3219cc5d302f09d02f6ace756d0b696f",
+        "sources": [
+          "#teams"
+        ]
+      },
+      {
+        "sha256": "77e38657c7c92acabc80489aa248b7c5422f4365ae54dc99ae41f4d669471185",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/436158909519560b79a4357596d560c01565b854/approvals/teams/README.md"
+        ]
+      },
+      {
+        "sha256": "5405f80d3e496ff6aea07cbf10a24b1d0e621c2df0acaf7b2e646d4a655f9184",
+        "sources": [
+          "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/batches.csv"
+        ]
+      },
+      {
+        "sha256": "130cd876c7a366eff033556a11dea9bd321b42b229adc91d1bfa17113d7a931a",
+        "sources": [
+          "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/omissions.csv"
+        ]
+      },
+      {
+        "sha256": "535f85eb149ad92c36e71cb8573780c36e85f8f4b34c1a51029d4b81b69c84b6",
+        "sources": [
+          "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/Samadi-Review-Teams-1.0.zip",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/436158909519560b79a4357596d560c01565b854/approvals/teams/review-capacity.ipynb",
+          "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/references/by-result/teams.ris"
+        ]
       }
     ]
   },
   "fa/tools/ai-pilot-checklist/index.html": {
-    "prose_sha256": "ba91792ed942e3cc157bcd7bbbd30547c7caa0a39c12a17e03fc41317aaba5db",
+    "prose_sha256": "4518c5d65ff5b55ff7ccbf53c72657b7bf38f9fc512e91ed82056c503936c92b",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip",
@@ -9802,7 +9841,14 @@
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/handoff-audit-v1.0.0/examples/handoffs/README.fa.md",
       "https://a-samadi.com/fa/tools/ai-review-capacity/#example",
       "https://a-samadi.com/fa/tools/ai-tool-error-rate/",
-      "https://a-samadi.com/fa/tools/ai-agent-review-budget/"
+      "https://a-samadi.com/fa/tools/ai-agent-review-budget/",
+      "#teams",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/436158909519560b79a4357596d560c01565b854/approvals/teams/README.fa.md",
+      "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/batches.csv",
+      "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/omissions.csv",
+      "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/Samadi-Review-Teams-1.0.zip",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/436158909519560b79a4357596d560c01565b854/approvals/teams/review-capacity.ipynb",
+      "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/references/by-result/teams.ris"
     ],
     "passages": [
       {
@@ -9931,11 +9977,43 @@
         "sources": [
           "https://a-samadi.com/fa/tools/ai-agent-review-budget/"
         ]
+      },
+      {
+        "sha256": "31a84d4f776912406853eb75ebb7fb4c2009c7b4f152dee1267f5e34cbbedf9f",
+        "sources": [
+          "#teams"
+        ]
+      },
+      {
+        "sha256": "53be623d0d0628cd145da30303b85a6311187ad5fc948df1ab0684728915a72c",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/436158909519560b79a4357596d560c01565b854/approvals/teams/README.fa.md"
+        ]
+      },
+      {
+        "sha256": "8a011a0442eb13103812b7d8c4f66af025e208ec5291926c8b1a970d76f73682",
+        "sources": [
+          "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/batches.csv"
+        ]
+      },
+      {
+        "sha256": "d1a628d66753a7b019fee23ff3802cc4a439fe7b117be7647355ebb9d4218a2a",
+        "sources": [
+          "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/omissions.csv"
+        ]
+      },
+      {
+        "sha256": "e8232d27c84d8366068994107ba1c7b20b03bb36a609b000d91dfea20c94b332",
+        "sources": [
+          "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/Samadi-Review-Teams-1.0.zip",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/436158909519560b79a4357596d560c01565b854/approvals/teams/review-capacity.ipynb",
+          "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/references/by-result/teams.ris"
+        ]
       }
     ]
   },
   "ar/tools/ai-pilot-checklist/index.html": {
-    "prose_sha256": "e4bbedf70f6ac46a3d21c495e17c9f83f48e0fa8440c87ad538a549eb3173b04",
+    "prose_sha256": "361702130819c429599a5e197eb6898b1bd6b43a5ff8580ddadcd9ac5ed86fc2",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip",
@@ -9958,7 +10036,14 @@
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/handoff-audit-v1.0.0/examples/handoffs/README.ar.md",
       "https://a-samadi.com/ar/tools/ai-review-capacity/#example",
       "https://a-samadi.com/ar/tools/ai-tool-error-rate/",
-      "https://a-samadi.com/ar/tools/ai-agent-review-budget/"
+      "https://a-samadi.com/ar/tools/ai-agent-review-budget/",
+      "#teams",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/436158909519560b79a4357596d560c01565b854/approvals/teams/README.ar.md",
+      "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/batches.csv",
+      "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/omissions.csv",
+      "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/Samadi-Review-Teams-1.0.zip",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/436158909519560b79a4357596d560c01565b854/approvals/teams/review-capacity.ipynb",
+      "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/references/by-result/teams.ris"
     ],
     "passages": [
       {
@@ -10086,6 +10171,38 @@
         "sha256": "58eea96dbace222e8be55baea5ce92470a1e024ee1d2968dfb5be25469cbd060",
         "sources": [
           "https://a-samadi.com/ar/tools/ai-agent-review-budget/"
+        ]
+      },
+      {
+        "sha256": "cdc6bd032bae0ab3d40b0cad1a5d27ffd9ec799b938a1d8aa7958f1568a52052",
+        "sources": [
+          "#teams"
+        ]
+      },
+      {
+        "sha256": "34b8badf40115ceecb29bf62b57e454f11079cff0f14bf5ea7eb51953ff29edb",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/436158909519560b79a4357596d560c01565b854/approvals/teams/README.ar.md"
+        ]
+      },
+      {
+        "sha256": "c7cf307618c0ac5c32a2a83820c1fdb9a356b0aa98b0804f8a17cfe973b4b634",
+        "sources": [
+          "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/batches.csv"
+        ]
+      },
+      {
+        "sha256": "c7eaac449f91c9b720233ead81514e4545706337f853f14577b39924a8afc810",
+        "sources": [
+          "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/omissions.csv"
+        ]
+      },
+      {
+        "sha256": "ef5720d5d21dc18d9265574c68a5ca85267a7351fcfbfaa5e2a449a72c6c6f60",
+        "sources": [
+          "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/Samadi-Review-Teams-1.0.zip",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/436158909519560b79a4357596d560c01565b854/approvals/teams/review-capacity.ipynb",
+          "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/references/by-result/teams.ris"
         ]
       }
     ]
@@ -13948,7 +14065,7 @@
     ]
   },
   "tools/index.html": {
-    "prose_sha256": "6ef2801559abad35b5b1806a35d36ed0fbef9c6fc23269e913ea27a2752f21ef",
+    "prose_sha256": "915554e87bb95adb9a31155e6a2d825e6774b9132074c225ce001b7092c384d4",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/tools/ai-agent-cost-calculator/",
@@ -13973,7 +14090,9 @@
       "https://a-samadi.com/tools/ai-pilot-checklist/",
       "https://a-samadi.com/tools/business-ai-data/",
       "https://a-samadi.com/tools/ai-use-by-firm-size/",
-      "https://a-samadi.com/tools/ai-use-by-technology/"
+      "https://a-samadi.com/tools/ai-use-by-technology/",
+      "https://a-samadi.com/tools/ai-pilot-checklist/#orders",
+      "https://a-samadi.com/tools/ai-pilot-checklist/#teams"
     ],
     "passages": [
       {
@@ -14114,11 +14233,18 @@
         "sources": [
           "https://a-samadi.com/tools/ai-use-by-technology/"
         ]
+      },
+      {
+        "sha256": "da704f4a446d0544d3a19075eaaef588416d8ae1991743992fefc2ed50352489",
+        "sources": [
+          "https://a-samadi.com/tools/ai-pilot-checklist/#orders",
+          "https://a-samadi.com/tools/ai-pilot-checklist/#teams"
+        ]
       }
     ]
   },
   "fa/tools/index.html": {
-    "prose_sha256": "b9a1464619d2dcf83405499c354c74fa3df3f8298ed0ad42844bab9dda83639f",
+    "prose_sha256": "04ad89c1062c4da57ac960e5e16515cf993d5b39a8afa14aff10d83cbefea740",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/fa/tools/ai-agent-cost-calculator/",
@@ -14143,7 +14269,9 @@
       "https://a-samadi.com/fa/tools/ai-pilot-checklist/",
       "https://a-samadi.com/fa/tools/business-ai-data/",
       "https://a-samadi.com/fa/tools/ai-use-by-firm-size/",
-      "https://a-samadi.com/fa/tools/ai-use-by-technology/"
+      "https://a-samadi.com/fa/tools/ai-use-by-technology/",
+      "https://a-samadi.com/fa/tools/ai-pilot-checklist/#orders",
+      "https://a-samadi.com/fa/tools/ai-pilot-checklist/#teams"
     ],
     "passages": [
       {
@@ -14284,11 +14412,18 @@
         "sources": [
           "https://a-samadi.com/fa/tools/ai-use-by-technology/"
         ]
+      },
+      {
+        "sha256": "ff5857dfdba88bf50fcebb74ff1e97ccbafec8483d30c74bf95a4de505b7dd68",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-pilot-checklist/#orders",
+          "https://a-samadi.com/fa/tools/ai-pilot-checklist/#teams"
+        ]
       }
     ]
   },
   "ar/tools/index.html": {
-    "prose_sha256": "6beeda89db2a01f1de653ab10aca12894b9cace4959540a872f360068ab3e803",
+    "prose_sha256": "c1385773c55217a81fe46afb65ac6da572ce6bf5e159f2f34be55f1176b3209d",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/ar/tools/compare-ai-offers/",
@@ -14313,7 +14448,9 @@
       "https://a-samadi.com/ar/tools/ai-pilot-checklist/",
       "https://a-samadi.com/ar/tools/business-ai-data/",
       "https://a-samadi.com/ar/tools/ai-use-by-firm-size/",
-      "https://a-samadi.com/ar/tools/ai-use-by-technology/"
+      "https://a-samadi.com/ar/tools/ai-use-by-technology/",
+      "https://a-samadi.com/ar/tools/ai-pilot-checklist/#orders",
+      "https://a-samadi.com/ar/tools/ai-pilot-checklist/#teams"
     ],
     "passages": [
       {
@@ -14453,6 +14590,13 @@
         "sha256": "5502a4850eb677f5e3b04315c09b7d49c6c514464597a093560f44df211eed45",
         "sources": [
           "https://a-samadi.com/ar/tools/ai-use-by-technology/"
+        ]
+      },
+      {
+        "sha256": "a7567ceeae7a6f0afcb0ace7efeef62971b728afa8b1d284c1951c92391bd244",
+        "sources": [
+          "https://a-samadi.com/ar/tools/ai-pilot-checklist/#orders",
+          "https://a-samadi.com/ar/tools/ai-pilot-checklist/#teams"
         ]
       }
     ]

@@ -42,6 +42,40 @@ class PilotChecklistTest(unittest.TestCase):
                 self.assertEqual(len(samples(web)), 7)
                 self.assertEqual(samples(web), samples(desk))
 
+    def test_one_queue_can_fail_in_a_smaller_batch(self):
+        config = json.loads((pilot.ROOT / 'locales/pilot-checklist.json').read_text(encoding='utf-8'))
+        case = pilot.team_example(pilot.ROOT, config)
+        self.assertEqual((case['training'], case['total'], case['big'], case['small']), (15, 193, 190, 184))
+        self.assertEqual((case['gap'], case['net'], case['spare']), (8, 9, 17))
+        self.assertEqual([case[f'test{i}'] for i in range(4)], [67, 72, 44, 1])
+        self.assertEqual([case[f'large{i}'] for i in range(4)], [74, 63, 51, 2])
+        self.assertEqual(case['bigSwap'] + case['bigAddr'], case['large1'])
+        self.assertEqual(case['smallSwap'] + case['smallAddr'], case['test1'])
+        with self.assertRaises(ValueError):
+            pilot.team_example(pilot.ROOT, dict(config, teamsInput='0' * 64))
+
+    def test_team_links_and_credit(self):
+        import build_llms as catalog
+        files = pilot.outputs(pilot.ROOT)
+        for lang, prefix in pilot.LANG.items():
+            raw = files[prefix + pilot.ROUTE + 'index.html'].decode()
+            page = Document(raw)
+            self.assertEqual(len([s for s in page.tags('section') if s.get('id') == 'teams']), 1)
+            self.assertEqual(raw.count('href="#teams"'), 1)
+            self.assertIn(pilot.TEAMS_STUDY + pilot.TEAMS_FILES[lang], raw)
+            self.assertIn('references/by-result/teams.ris', raw)
+            directory = (pilot.ROOT / prefix / 'tools/index.html').read_text(encoding='utf-8')
+            for fragment in ('orders', 'teams'):
+                self.assertIn('href="' + SITE + prefix + pilot.ROUTE + '#' + fragment + '"', directory)
+        for path, (key, _, guards, _) in catalog.REVIEW_STUDIES.items():
+            source = (pilot.ROOT / path / 'index.html').read_text(encoding='utf-8')
+            links = catalog.review_sources(path)
+            line = catalog.source_details(SITE + path, source)
+            self.assertTrue(all(x in line for x in [*guards, *links, 'Ahmadreza Samadi']))
+            for item in [*guards, *links]:
+                with self.assertRaises(ValueError):
+                    catalog.source_details(SITE + path, source.replace(item, 'changed'))
+
     def test_document_example(self):
         config = json.loads((pilot.ROOT / 'locales/pilot-checklist.json').read_text(encoding='utf-8'))
         sample = 'tools/ai-document-sample/'

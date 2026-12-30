@@ -1,4 +1,4 @@
-"""Generate three editions of the buyer's meeting checklist from seven study tables."""
+"""Generate three editions of the buyer's meeting checklist with the seven checks and a review queue comparison."""
 import argparse
 import base64
 import csv
@@ -128,7 +128,8 @@ def render(root, config, lang, values):
     old = crumb['itemListElement'][-1]['name']
     crumb['itemListElement'][-1]['name'] = d['short']
     tool.update(name=d['title'], description=d['description'], dateCreated=config['created'],
-                dateModified=config['modified'], citation=references,
+                dateModified=config['modified'],
+                citation=references + [TEAMS_STUDY + TEAMS_FILES[lang], TEAMS_STUDY + 'review-capacity.ipynb'],
                 downloadUrl=SITE + ROUTE + PACKAGE, softwareVersion='1.0')
     extra = extra.replace(escape(old), e('short'))
     extra = re.sub(r'(<a class="skip" href="#main">)[^<]+', lambda m: m[1]+e('skip'), extra)
@@ -225,7 +226,75 @@ def handoff_example(root, config, lang):
     return f'<p id="human-review">{escape(text)} <a href="{url}">{escape(d["handoffGuide"])}</a></p>\n'
 
 
-def online(page, lang, config, example, handoff):
+TEAMS_REV = '436158909519560b79a4357596d560c01565b854'
+TEAMS_REPO = 'ahmadreza-smdi/ai-decision-check/'
+TEAMS_STUDY = 'https://github.com/' + TEAMS_REPO + 'blob/' + TEAMS_REV + '/approvals/teams/'
+TEAMS_RAW = 'https://raw.githubusercontent.com/' + TEAMS_REPO + TEAMS_REV + '/'
+TEAMS_FILES = {'en': 'README.md', 'fa': 'README.fa.md', 'ar': 'README.ar.md'}
+
+
+def team_example(root, config):
+    """Fit the four fixed queues without the third mini trial, then replay it."""
+    raw = (root / 'scripts/fixtures/order-review-summary.csv').read_bytes()
+    require(sha256(raw).hexdigest() == config['teamsInput'], 'Check the source of the team counts')
+    rows = csv.DictReader(io.StringIO(raw.decode('utf-8')))
+    data = {}
+    actions = ('cancel', 'exchange', 'return', 'address', 'items', 'payment')
+    for row in rows:
+        if row['trial'] == 'all' or row['result'] != 'all':
+            continue
+        key = (row['agent'], int(row['trial']))
+        counts = {k: int(row[k]) for k in actions}
+        require(key not in data and row['runs'] == '114' and min(counts.values()) >= 0
+                and sum(counts.values()) == int(row['requests']), 'Check the six change types')
+        data[key] = counts
+    require(len(data) == 16 and sum(sum(x.values()) for x in data.values()) == 2757,
+            'Check the 16 simulated batches')
+    mini = 'gpt-4.1-mini-2025-04-14'
+    held = (mini, 3)
+    groups = (('cancel', 'items'), ('exchange', 'address'), ('return',), ('payment',))
+    loads = {k: [sum(r[t] for t in queue) for queue in groups] for k, r in data.items()}
+    plan = [max(values) for values in zip(*(v for k, v in loads.items() if k != held))]
+    large = loads[mini, 2]
+    small = loads[held]
+    require((plan, large, small) == ([76, 64, 51, 2], [74, 63, 51, 2], [67, 72, 44, 1]),
+            'Review both queues against the fixed plan')
+    require(all(v <= c for v, c in zip(large, plan))
+            and [i for i, (v, c) in enumerate(zip(small, plan)) if v > c] == [1],
+            'Review which team ran short')
+    result = dict(training=len(loads) - 1, total=sum(plan), big=sum(large), small=sum(small),
+                  bigSwap=data[mini, 2]['exchange'], bigAddr=data[mini, 2]['address'],
+                  smallSwap=data[held]['exchange'], smallAddr=data[held]['address'],
+                  gap=small[1] - plan[1], net=sum(plan) - sum(small),
+                  spare=sum(max(c - v, 0) for c, v in zip(plan, small)))
+    for i, (c, a, b) in enumerate(zip(plan, large, small)):
+        result.update({f'slots{i}': c, f'large{i}': a, f'test{i}': b})
+    return result
+
+
+def team_section(config, lang, result):
+    d = config['languages'][lang]['teams']
+    digits = str.maketrans('0123456789', config['digits'][lang])
+    values = {k: str(v).translate(digits) for k, v in result.items()}
+    text = lambda key: escape(d[key].format(**values), quote=False)
+    guide = TEAMS_STUDY + TEAMS_FILES[lang]
+    files = TEAMS_RAW + 'approvals/teams/'
+    return f"""<section id="teams" aria-labelledby="team-question">
+<h3 id="team-question">{text('question')}</h3>
+<p>{text('answer')} <a href="{guide}">{text('study')}</a></p>
+<p>{text('fit')} <a href="{files}batches.csv">{text('counts')}</a></p>
+<p>{text('miss')} <a href="{files}omissions.csv">{text('audit')}</a></p>
+<details><summary><strong>{text('compare')}</strong></summary>
+<p>{text('first')}</p>
+<p>{text('second')}</p>
+<p>{text('last')}</p></details>
+<p>{text('limit')}</p>
+<p><a href="{files}Samadi-Review-Teams-1.0.zip">{text('zip')}</a> · <a href="{TEAMS_STUDY}review-capacity.ipynb">{text('book')}</a> · <a href="{TEAMS_RAW}references/by-result/teams.ris">{text('cite')}</a></p>
+</section>
+"""
+
+
+def online(page, lang, config, example, handoff, teams):
     d = config['languages'][lang]
     path = SITE + ROUTE + PACKAGE
     download = f'<a href="{path}" download>{escape(d["download"])}</a>'
@@ -254,7 +323,7 @@ def online(page, lang, config, example, handoff):
     handoff += f'<p>{escape(d["budgetIntro"])} <a href="{budget}">{escape(d["taskBudget"])}</a></p>\n'
     rates_url = SITE + LANG[lang] + 'tools/ai-tool-error-rate/'
     handoff += f'<p><a href="{rates_url}">{escape(d["toolRates"])}</a></p>\n'
-    items = items[:pos] + handoff + items[pos:]
+    items = items[:pos] + handoff + team_section(config, lang, teams) + items[pos:]
     invoice = items.index('<section class="question" id="invoice"')
     pos = items.index('</section>', invoice)
     calculator = SITE + LANG[lang] + 'tools/ai-api-cost-calculator/'
@@ -267,7 +336,8 @@ def online(page, lang, config, example, handoff):
                    for n, (key, _, _, _) in enumerate(CHECKS))
     require('screen.js' not in start and '<select' not in items, 'Review static checklist')
     return start + f"""<div class="pair">
-<div class="sheet"><h2>{escape(d['short'])}</h2><ol>{menu}</ol></div>
+<div class="sheet"><h2>{escape(d['short'])}</h2><ol>{menu}</ol>
+<p><a href="#teams">{escape(d['teams']['jump'])}</a></p></div>
 <section class="summary"><h2>{escape(d['meeting'])}</h2>
 <p>{escape(d['instructions'])}</p><p>{download}</p>\n<p><a href="{SITE + LANG[lang] + 'tools/business-ai-data/'}">{escape(d['finder'])}</a></p>
 <p><a href="{SITE + LANG[lang] + 'tools/'}">{escape(d['toolsLink'])}</a></p>\n<p><a href="{SITE + LANG[lang] + 'tools/ai-inventory-check/'}">{escape(d['stock'])}</a></p></section>
@@ -279,6 +349,7 @@ def online(page, lang, config, example, handoff):
 def outputs(root):
     config = json.loads((root / 'locales/pilot-checklist.json').read_text(encoding='utf-8'))
     values = facts(root, config)
+    teams = team_example(root, config)
     assets = root / 'scripts/pilot'
     css = (assets / 'agenda.css').read_text(encoding='utf-8')
     js = (assets / 'agenda.js').read_text(encoding='utf-8')
@@ -292,7 +363,7 @@ def outputs(root):
             item.external_attr = 0o100644 << 16
             archive.writestr(item, offline(raw, css, js).encode('utf-8'))
             result[prefix + ROUTE + 'index.html'] = online(
-                raw, lang, config, document_example(root, config, lang), handoff_example(root, config, lang)
+                raw, lang, config, document_example(root, config, lang), handoff_example(root, config, lang), teams
             ).encode('utf-8')
     result[ROUTE + PACKAGE] = memory.getvalue()
     return result
@@ -312,4 +383,4 @@ if __name__ == '__main__':
             dest.write_bytes(content)
         else:
             require(dest.read_bytes() == content, 'Stale pilot checklist ' + path)
-    print('Checked three pilot checklists and seven study tables.')
+    print('Checked three pilot checklists, seven study tables and the review team comparison.')

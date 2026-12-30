@@ -2037,5 +2037,17 @@
       "fa/tools/ai-agent-review-budget/index.html",
       "ar/tools/ai-agent-review-budget/index.html"
     ]
+  },
+  {
+    "source_base": "c4e1f2ea0e591ea038855a0fa7192b384e855223",
+    "modified": "2026-12-30T11:04:29+03:30",
+    "paths": [
+      "tools/ai-pilot-checklist/index.html",
+      "fa/tools/ai-pilot-checklist/index.html",
+      "ar/tools/ai-pilot-checklist/index.html",
+      "tools/index.html",
+      "fa/tools/index.html",
+      "ar/tools/index.html"
+    ]
   }
 ]
