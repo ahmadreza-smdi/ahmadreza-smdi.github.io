@@ -27,13 +27,14 @@
       "name": "Compare two AI models for support tickets",
       "description": "How do you compare two AI models for support tickets? Ahmadreza Samadi shows how a change in delivery and return volumes reverses a test result.",
       "datePublished": "2026-12-30T05:26:16+03:30",
-      "dateModified": "2026-12-30T05:26:16+03:30",
+      "dateModified": "2026-12-30T14:27:46+03:30",
       "breadcrumb": {
         "@id": "https://a-samadi.com/tools/compare-ai-models/#breadcrumbs"
       },
       "citation": [
         "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/routing-mix-v1.0.0/examples/mix/README.md",
-        "https://aclanthology.org/2020.nlp4convai-1.5/"
+        "https://aclanthology.org/2020.nlp4convai-1.5/",
+        "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/misroutes-v1.0.0/examples/misroutes/README.md"
       ],
       "workTranslation": [
         {
@@ -133,7 +134,7 @@
 <h1>Compare two AI models for support tickets</h1>
 <p>Test both models on the same requests. For each type, multiply the share each model gets right by the number of requests you expect. Add the two results for each model.</p>
 <p class="note"><a href="https://a-samadi.com/about.html">Ahmadreza Samadi</a> · Support ticket classification</p>
-<p><a href="https://a-samadi.com/tools/compare-ai-models/#cases">Try three cases</a> · <a href="https://a-samadi.com/tools/compare-ai-models/#example">Check the calculation</a> · <a href="https://a-samadi.com/tools/compare-ai-models/#research">See the study</a></p></div>
+<p><a href="https://a-samadi.com/tools/compare-ai-models/#cases">Try three cases</a> · <a href="https://a-samadi.com/tools/compare-ai-models/#example">Check the calculation</a> · <a href="https://a-samadi.com/tools/compare-ai-models/#research">See the study</a> · <a href="https://a-samadi.com/tools/compare-ai-models/#error-cost">Compare error costs</a></p></div>
 <div class="pair">
 <section class="sheet" id="cases"><h2>Which model would you pick for 1,200 requests?</h2>
 <p>Open a case to reveal the score. Only the mix of delivery and return requests changes. The counts below are estimates for a fictional shop.</p>
@@ -152,6 +153,12 @@
 <p><a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/routing-mix-v1.0.0/examples/mix/README.md">Study and seven cases</a> · <a href="https://a-samadi.com/tools/compare-ai-models/weights.csv">Counts for all 77 topics</a> · <a href="https://a-samadi.com/tools/compare-ai-models/directions.csv">All margins</a></p>
 <p>These are counts of a specific change, not the odds of a model winning at work. The original messages are in English. Some are repeated. The study measures agreement with labels, and these two classifiers do not generate answers.</p>
 <p class="note">I grouped and reweighted the published BANKING77 labels from Casanueva and colleagues (2020). The shop example is fictional. I used AI assistance to prepare the analysis. It has no independent review. <a href="https://aclanthology.org/2020.nlp4convai-1.5/">Original data paper</a> · <a href="https://creativecommons.org/licenses/by/4.0/" dir="ltr">CC BY 4.0</a></p></section>
+<section id="error-cost"><h2>When can a more accurate AI model cost more to correct?</h2>
+<p>It depends on who fixes a misrouted ticket. In Ahmadreza Samadi’s test on 3,080 English BANKING77 requests, A made 619 errors and B made 634. A made 15 fewer mistakes. In a hypothetical pricing example, B was cheaper when an automatic top-up specialist had to handle tickets sent there by mistake.</p>
+<p>Suppose a mistake costs one unit, or five if it sends an automatic top-up request to the wrong team. Both models missed 6 such requests. A costs 643 units and B costs 658.</p>
+<p>Now charge five units only for unrelated requests sent to the top-up team. A sent 8 there and B sent 4. Add four extra units per case. A costs 651 and B costs 650. At 4.75 times the normal price they tie at 649 units.</p>
+<p>At five times the normal price, switching the rule changed the cheaper model for 10 of 77 topics tested one at a time. These prices are hypothetical. Before choosing a model, time both teams on the same mistakes.</p>
+<p><a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/misroutes-v1.0.0/examples/misroutes/README.md">Study and method</a> · <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.csv">All comparisons (CSV)</a> · <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.html">Download the offline error cost calculator</a></p></section>
 <section id="decision"><h2>What to check before switching</h2>
 <p>A rare mistake can cost more than many routine corrections. Check serious errors separately. Repeat the test on fresh requests if the difference is small or the mix changes. This calculation assumes each topic keeps its measured accuracy.</p>
 <p><a href="https://a-samadi.com/tools/">All business AI tools</a> · <a href="https://a-samadi.com/tools/ai-review-capacity/">Estimate human review time</a></p></section></div>

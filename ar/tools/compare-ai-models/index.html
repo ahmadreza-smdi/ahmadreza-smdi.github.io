@@ -29,13 +29,14 @@
       "name": "مقارنة نموذجين للذكاء الاصطناعي في الدعم",
       "description": "كيف تقارن أداء نموذجين للذكاء الاصطناعي في تصنيف تذاكر الدعم؟ يوضح أحمدرضا صمدي بمثال عن التوصيل والإرجاع متى يتغير ترتيب النموذجين.",
       "datePublished": "2026-12-30T05:26:16+03:30",
-      "dateModified": "2026-12-30T05:26:16+03:30",
+      "dateModified": "2026-12-30T14:27:46+03:30",
       "breadcrumb": {
         "@id": "https://a-samadi.com/ar/tools/compare-ai-models/#breadcrumbs"
       },
       "citation": [
         "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/routing-mix-v1.0.0/examples/mix/README.ar.md",
-        "https://aclanthology.org/2020.nlp4convai-1.5/"
+        "https://aclanthology.org/2020.nlp4convai-1.5/",
+        "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/misroutes-v1.0.0/examples/misroutes/README.ar.md"
       ],
       "translationOfWork": {
         "@id": "https://a-samadi.com/tools/compare-ai-models/#page"
@@ -130,7 +131,7 @@
 <h1>مقارنة نموذجين للذكاء الاصطناعي في الدعم</h1>
 <p>اختبر النموذجين على التذاكر نفسها. لكل نوع اضرب نسبة الإجابات الصحيحة لكل نموذج في عدد الطلبات المتوقع. اجمع نتيجتي النوعين لكل نموذج.</p>
 <p class="note"><a href="https://a-samadi.com/ar/about.html">أحمدرضا صمدي</a> · تصنيف تذاكر الدعم</p>
-<p><a href="https://a-samadi.com/ar/tools/compare-ai-models/#cases">جرّب ثلاث حالات</a> · <a href="https://a-samadi.com/ar/tools/compare-ai-models/#example">طريقة الحساب</a> · <a href="https://a-samadi.com/ar/tools/compare-ai-models/#research">اقرأ الدراسة</a></p></div>
+<p><a href="https://a-samadi.com/ar/tools/compare-ai-models/#cases">جرّب ثلاث حالات</a> · <a href="https://a-samadi.com/ar/tools/compare-ai-models/#example">طريقة الحساب</a> · <a href="https://a-samadi.com/ar/tools/compare-ai-models/#research">اقرأ الدراسة</a> · <a href="https://a-samadi.com/ar/tools/compare-ai-models/#error-cost">تكلفة تصحيح الأخطاء</a></p></div>
 <div class="pair">
 <section class="sheet" id="cases"><h2>أيّ نموذج تختار لتصنيف ١٬٢٠٠ طلب؟</h2>
 <p>افتح كل حالة لرؤية النتيجة. يتغيّر فقط توزيع الطلبات بين التوصيل والإرجاع. الأعداد تقديرات لمتجر افتراضي.</p>
@@ -149,6 +150,12 @@
 <p><a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/routing-mix-v1.0.0/examples/mix/README.ar.md">الدراسة والحالات السبع</a> · <a href="https://a-samadi.com/tools/compare-ai-models/weights.csv">أعداد الفئات الـ٧٧</a> · <a href="https://a-samadi.com/tools/compare-ai-models/directions.csv">جدول الفروق</a></p>
 <p>هذا العدد يصف نمطًا محددًا من التغيير ولا يُقدّر احتمال نجاح النموذج في شركتك. الطلبات بالإنجليزية وبعضها مكرر. يقيس الاختبار التطابق مع التصنيف المرجعي. لا يولّد هذان النموذجان إجابات للنصوص.</p>
 <p class="note">جمعت التصنيفات المنشورة في BANKING77 لكاسانويفا وزملائه (٢٠٢٠) وأعدت ترجيحها. مثال المتجر افتراضي. أعددت التحليل بمساعدة الذكاء الاصطناعي ولم يخضع لمراجعة مستقلة. <a href="https://aclanthology.org/2020.nlp4convai-1.5/">ورقة البيانات الأصلية</a> · <a href="https://creativecommons.org/licenses/by/4.0/" dir="ltr">CC BY 4.0</a></p></section>
+<section id="error-cost"><h2>متى تكون تكلفة تصحيح أخطاء النموذج الأدقّ أعلى؟</h2>
+<p>يتوقف ذلك على الفريق الذي يصحح الخطأ. في اختبار أجراه أحمدرضا صمدي على ٣٬٠٨٠ طلبًا بالإنجليزية من مجموعة BANKING77، أخطأ النموذج A في ٦١٩ حالة والنموذج B في ٦٣٤ حالة. ارتكب A أخطاء أقل بفارق ١٥، ومع ذلك ارتفعت تكلفة تصحيح أخطائه في مثال بتكاليف افتراضية.</p>
+<p>لنفترض أن تكلفة الخطأ وحدة واحدة، وترتفع إلى خمس وحدات عند إرسال طلب شحن تلقائي إلى فريق آخر. أخطأ كل نموذج في توجيه ٦ طلبات من هذا النوع. بلغت التكلفة الإجمالية ٦٤٣ وحدة للنموذج A و٦٥٨ للنموذج B.</p>
+<p>لنحسب خمس وحدات فقط عندما يستلم فريق الشحن التلقائي طلبًا لا يخصّه. أرسل A إلى هذا الفريق ٨ طلبات بالخطأ وأرسل B إليه ٤ طلبات. بإضافة أربع وحدات لكل حالة، تصبح تكلفة A مقدارها ٦٥١ وحدة وتكلفة B مقدارها ٦٥٠ وحدة. عندما تبلغ تكلفة هذا الخطأ ٤٫٧٥ أضعاف التكلفة العادية، يتساويان عند ٦٤٩ وحدة.</p>
+<p>عند افتراض خمسة أضعاف التكلفة، تغيّر اختيار النموذج الأرخص بتغيير قاعدة الحساب في ١٠ مواضيع من أصل ٧٧ موضوعًا. درسنا موضوعًا واحدًا في كل مرة. الأسعار افتراضية. قبل اختيار النموذج، قِس الوقت الذي يقضيه كل فريق في تصحيح الأخطاء نفسها.</p>
+<p><a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/misroutes-v1.0.0/examples/misroutes/README.ar.md">الدراسة وطريقة الحساب</a> · <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.csv">جميع المقارنات (CSV)</a> · <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.html">نزّل حاسبة تكلفة الأخطاء للاستخدام دون اتصال</a></p></section>
 <section id="decision"><h2>ما الذي يستحق المراجعة قبل تغيير النموذج؟</h2>
 <p>قد تتجاوز تكلفة خطأ نادر تكلفة تصحيح أخطاء عادية كثيرة. افحص الأخطاء المهمة على حدة. إذا كان الفارق صغيرًا أو تغيّر توزيع الطلبات، أعد الاختبار على طلبات جديدة. تفترض الحاسبة ثبات الدقة داخل كل فئة.</p>
 <p><a href="https://a-samadi.com/ar/tools/">جميع أدوات الذكاء الاصطناعي للأعمال</a> · <a href="https://a-samadi.com/ar/tools/ai-review-capacity/">تقدير وقت المراجعة البشرية</a></p></section></div>

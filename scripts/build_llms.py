@@ -730,6 +730,16 @@ def source_details(url, text, *, full=False):
             lines.append(f'{notes[0]} · {notes[1]}. ' + ' '.join(notes[2:]))
         else:
             lines.append(' '.join(notes))
+    if path == 'tools/compare-ai-models/':
+        def here(node):
+            return eligible(node) and node.within(lambda p: p.tag == 'section' and p.get('id') == 'error-cost')
+
+        costs = [p.text() for p in doc.tags('p') if here(p)]
+        trial = [a for a in doc.tags('a') if here(a)]
+        if len(costs) != 5 or tuple(a.get('href') for a in trial) != ('https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/misroutes-v1.0.0/examples/misroutes/README.md', 'https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.csv', 'https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.html'):
+            raise ValueError('Review the error cost example and evidence')
+        lines.extend(costs[:4])
+        lines.append(' · '.join(f'[{a.text()}]({a.get("href")})' for a in trial))
     if path == 'tools/':
         def here(node):
             return eligible(node) and node.within(lambda p: p.tag == 'section' and p.get('id') == 'same-score')
