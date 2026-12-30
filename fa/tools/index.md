@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/tools/"
 language: "fa"
 title: "ابزارهای ارزیابی هوش مصنوعی در کسب‌وکار | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T18:07:34+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T18:35:36+03:30"}]
 ---
 
 # ابزارهای ارزیابی هوش مصنوعی در کسب‌وکار
@@ -121,6 +121,8 @@ dates: [{"entity": "https://a-samadi.com/fa/tools/#page", "datePublished": "2026
 [بررسی نرخ قبولی اسناد](https://a-samadi.com/fa/studies/ai-document-accuracy/) · امتیاز هر فایل را دارید. پیش از اتکا به میانگین، تعداد فایل‌هایی را بشمارید که حداقل امتیاز لازم را گرفته‌اند.
 
 [ماشین‌حساب MRR و Recall](https://a-samadi.com/fa/tools/mrr-calculator/) · دو رتبه‌بندی جست‌وجو را مقایسه کنید و ببینید با وجود بهتر شدن هر دو امتیاز، کدام پاسخ‌ها از نتایج اول خارج شده‌اند.
+
+[ادامهٔ کار در چت جدید](https://a-samadi.com/fa/tools/ai-chat-handoff/) · چطور آخرین تصمیم را منتقل کنیم تا تصمیم لغوشده دوباره اجرا نشود؟
 
 ## ادعاهای فروشنده و داده‌ها
 

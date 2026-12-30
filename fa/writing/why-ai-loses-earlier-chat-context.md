@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/writing/why-ai-loses-earlier-chat-context.ht
 language: "fa"
 title: "چرا هوش مصنوعی در گفت‌وگوی طولانی پیام قبلی را گم می‌کند؟"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/writing/why-ai-loses-earlier-chat-context.html#article", "datePublished": "2026-10-10T12:00:13+03:30", "dateModified": "2026-12-30T09:44:25+03:30"}, {"entity": "https://a-samadi.com/fa/writing/why-ai-loses-earlier-chat-context.html", "dateModified": "2026-12-30T09:44:25+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/writing/why-ai-loses-earlier-chat-context.html#article", "datePublished": "2026-10-10T12:00:13+03:30", "dateModified": "2026-12-30T18:35:36+03:30"}, {"entity": "https://a-samadi.com/fa/writing/why-ai-loses-earlier-chat-context.html", "dateModified": "2026-12-30T18:35:36+03:30"}]
 ---
 
 فناوری روزمره به زبان ساده
@@ -71,6 +71,8 @@ dates: [{"entity": "https://a-samadi.com/fa/writing/why-ai-loses-earlier-chat-co
 ## یک خلاصه به‌روز از کار نگه دارید
 
 برای کار طولانی، هدف، محدودیت‌های قطعی و آخرین تصمیم‌ها را یکجا دوباره بنویسید. پیش از پاسخ از دستیار بخواهید محدودیت‌ها را فهرست کند و بعد نتیجه را با آن‌ها مقایسه کنید. این کار ورودی را بهتر می‌کند، اما درستی را تضمین نمی‌کند. نام، تاریخ و عدد مهم را در خروجی نهایی بررسی کنید.
+
+برای ادامهٔ کار در چت جدید، شمارهٔ سفارش، آخرین تصمیم و پیام پشتیبانش را کنار هم بنویسید. [دو متن آماده و ابزار آفلاین انتقال کار به چت جدید](https://a-samadi.com/fa/tools/ai-chat-handoff/)
 
 [آیا آخرین دستور به دستیار رسید؟ سه نسخه از یک گفت‌وگو را مقایسه کنید.](https://a-samadi.com/fa/studies/ai-instruction-test/)
 

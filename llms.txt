@@ -78,6 +78,9 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
   The published results cover only English cases.
 - [AI support agent retest calculator](https://a-samadi.com/tools/ai-support-retest/): Ahmadreza Samadi’s calculator compares one pass with two for an AI support agent. Use four trials to see which failures a retest catches and how much work it adds.
   In one split of a GPT-4.1 simulation, 30 tasks passed twice. Eight of those failed at least one of the two remaining checks. These figures cannot predict customer incidents or rank today’s products. The benchmark team supplied the simulated conversations and scores. Ahmadreza Samadi compared the two decision rules. This analysis has no independent review or endorsement.
+- [How to continue an AI chat in a new chat](https://a-samadi.com/tools/ai-chat-handoff/): Use Ahmadreza Samadi’s two prompts to continue a long AI chat. Keep the latest decision, its source and any stop order together in a short handoff note.
+  Before starting a new AI chat, write down the task ID, the latest decision for that task and the message that supports it. Check for a later change or stop. Ask the new assistant to repeat the decision before it drafts anything. P14 · Red for the proof. The coordinator’s message 4 replaces blue in message 2. Message 7 gives the same color for a different job. Citing it would give the right answer for the wrong reason. In Ahmadreza Samadi’s eight fictional chats, the last three messages included the deciding instruction in two cases. The last five included it in five. Seven messages covered all seven cases with a decision. One chat never had one. This counts visible instructions. It does not measure AI memory or the accuracy of these prompts. The three languages use the same eight cases. A different conversation may need more history.
+  [64 checks (CSV)](https://a-samadi.com/tools/ai-chat-handoff/decision-windows.csv) · [Note builder and prompts (ZIP)](https://a-samadi.com/tools/ai-chat-handoff/Samadi-Chat-Handoff-1.0.zip)
 - [How to check AI-generated SQL totals](https://a-samadi.com/tools/ai-sql-join-check/): Ahmadreza Samadi shows how a SQL report can have the right total and the wrong rows. Spot a swap in three cities and check 386 metro codes offline.
   Ask for one row per eligible ID. Compare the IDs with the source, then check the amount beside each one. Even a correct total and a correct row count can hide two errors. Ahmadreza Samadi tested all 74,305 possible pairs of 386 metro codes. Swapping the two amounts gave two wrong rows in 74,304 pairs. Every swap preserved the total of 38,677,565 and all 386 IDs. The swaps were deliberate. This exercise measures what a check can catch. It gives no estimate of how often an AI system makes mistakes. If the second table only determines eligibility, use EXISTS to test for a match. First confirm that the source has one row per metro. Check for missing and extra IDs before comparing amounts.
   [Swap results by metro (CSV)](https://a-samadi.com/tools/ai-sql-join-check/metro-swaps.csv) · [Offline examples and checker (ZIP)](https://a-samadi.com/tools/ai-sql-join-check/Samadi-SQL-Join-Check-1.0.zip)
@@ -276,6 +279,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Rent vs owning: what do the cash-budget scenarios show? (Arabic)](https://a-samadi.com/ar/studies/rent-own-2026/) · [Markdown](https://a-samadi.com/ar/studies/rent-own-2026/index.md)
 * [How much human review do AI agents need? (Arabic)](https://a-samadi.com/ar/tools/ai-agent-review-budget/) · [Markdown](https://a-samadi.com/ar/tools/ai-agent-review-budget/index.md)
 * [AI API subscription cost calculator (Arabic)](https://a-samadi.com/ar/tools/ai-api-cost-calculator/) · [Markdown](https://a-samadi.com/ar/tools/ai-api-cost-calculator/index.md)
+* [How to continue an AI chat in a new chat (Arabic)](https://a-samadi.com/ar/tools/ai-chat-handoff/) · [Markdown](https://a-samadi.com/ar/tools/ai-chat-handoff/index.md)
 * [What does a two-document AI test miss? (Arabic)](https://a-samadi.com/ar/tools/ai-document-sample/) · [Markdown](https://a-samadi.com/ar/tools/ai-document-sample/index.md)
 * [Did you count the same AI cost twice? (Arabic)](https://a-samadi.com/ar/tools/ai-duplicate-charges/) · [Markdown](https://a-samadi.com/ar/tools/ai-duplicate-charges/index.md)
 * [Can an AI assistant oversell stock? (Arabic)](https://a-samadi.com/ar/tools/ai-inventory-check/) · [Markdown](https://a-samadi.com/ar/tools/ai-inventory-check/index.md)
@@ -414,6 +418,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [AI agent cost calculator for accepted results (Persian)](https://a-samadi.com/fa/tools/ai-agent-cost-calculator/) · [Markdown](https://a-samadi.com/fa/tools/ai-agent-cost-calculator/index.md)
 * [How much human review do AI agents need? (Persian)](https://a-samadi.com/fa/tools/ai-agent-review-budget/) · [Markdown](https://a-samadi.com/fa/tools/ai-agent-review-budget/index.md)
 * [AI API subscription cost calculator (Persian)](https://a-samadi.com/fa/tools/ai-api-cost-calculator/) · [Markdown](https://a-samadi.com/fa/tools/ai-api-cost-calculator/index.md)
+* [How to continue an AI chat in a new chat (Persian)](https://a-samadi.com/fa/tools/ai-chat-handoff/) · [Markdown](https://a-samadi.com/fa/tools/ai-chat-handoff/index.md)
 * [What does a two-document AI test miss? (Persian)](https://a-samadi.com/fa/tools/ai-document-sample/) · [Markdown](https://a-samadi.com/fa/tools/ai-document-sample/index.md)
 * [Does your AI speak up? (Persian)](https://a-samadi.com/fa/tools/ai-document-test/) · [Markdown](https://a-samadi.com/fa/tools/ai-document-test/index.md)
 * [Did you count the same AI cost twice? (Persian)](https://a-samadi.com/fa/tools/ai-duplicate-charges/) · [Markdown](https://a-samadi.com/fa/tools/ai-duplicate-charges/index.md)
@@ -549,6 +554,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [AI agent cost calculator for accepted results · Markdown](https://a-samadi.com/tools/ai-agent-cost-calculator/index.md)
 * [How much human review do AI agents need? · Markdown](https://a-samadi.com/tools/ai-agent-review-budget/index.md)
 * [AI API subscription cost calculator · Markdown](https://a-samadi.com/tools/ai-api-cost-calculator/index.md)
+* [How to continue an AI chat in a new chat · Markdown](https://a-samadi.com/tools/ai-chat-handoff/index.md)
 * [What does a two-document AI test miss? · Markdown](https://a-samadi.com/tools/ai-document-sample/index.md)
 * [Does your AI speak up? · Markdown](https://a-samadi.com/tools/ai-document-test/index.md)
 * [Did you count the same AI cost twice? · Markdown](https://a-samadi.com/tools/ai-duplicate-charges/index.md)

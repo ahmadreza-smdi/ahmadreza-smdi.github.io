@@ -81,6 +81,9 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
   [Download the blank offline worksheet · ZIP](https://a-samadi.com/studies/ai-document-conflicts/blank-check.zip) · [10 packs · ZIP](https://a-samadi.com/studies/ai-document-conflicts/individual-packs.zip) · [PDF](https://a-samadi.com/studies/ai-document-conflicts/ten-packs.pdf) · [Text](https://a-samadi.com/studies/ai-document-conflicts/ten-packs.txt)
 - [AI support agent retest calculator](https://a-samadi.com/tools/ai-support-retest/): Ahmadreza Samadi’s calculator compares one pass with two for an AI support agent. Use four trials to see which failures a retest catches and how much work it adds.
   In one split of a GPT-4.1 simulation, 30 tasks passed twice. Eight of those failed at least one of the two remaining checks. These figures cannot predict customer incidents or rank today’s products. The benchmark team supplied the simulated conversations and scores. Ahmadreza Samadi compared the two decision rules. This analysis has no independent review or endorsement.
+- [How to continue an AI chat in a new chat](https://a-samadi.com/tools/ai-chat-handoff/): Use Ahmadreza Samadi’s two prompts to continue a long AI chat. Keep the latest decision, its source and any stop order together in a short handoff note.
+  Before starting a new AI chat, write down the task ID, the latest decision for that task and the message that supports it. Check for a later change or stop. Ask the new assistant to repeat the decision before it drafts anything. P14 · Red for the proof. The coordinator’s message 4 replaces blue in message 2. Message 7 gives the same color for a different job. Citing it would give the right answer for the wrong reason. In Ahmadreza Samadi’s eight fictional chats, the last three messages included the deciding instruction in two cases. The last five included it in five. Seven messages covered all seven cases with a decision. One chat never had one. This counts visible instructions. It does not measure AI memory or the accuracy of these prompts. The three languages use the same eight cases. A different conversation may need more history.
+  [64 checks (CSV)](https://a-samadi.com/tools/ai-chat-handoff/decision-windows.csv) · [Note builder and prompts (ZIP)](https://a-samadi.com/tools/ai-chat-handoff/Samadi-Chat-Handoff-1.0.zip)
 - [How to check AI-generated SQL totals](https://a-samadi.com/tools/ai-sql-join-check/): Ahmadreza Samadi shows how a SQL report can have the right total and the wrong rows. Spot a swap in three cities and check 386 metro codes offline.
   Ask for one row per eligible ID. Compare the IDs with the source, then check the amount beside each one. Even a correct total and a correct row count can hide two errors. Ahmadreza Samadi tested all 74,305 possible pairs of 386 metro codes. Swapping the two amounts gave two wrong rows in 74,304 pairs. Every swap preserved the total of 38,677,565 and all 386 IDs. The swaps were deliberate. This exercise measures what a check can catch. It gives no estimate of how often an AI system makes mistakes. If the second table only determines eligibility, use EXISTS to test for a match. First confirm that the source has one row per metro. Check for missing and extra IDs before comparing amounts.
   [Swap results by metro (CSV)](https://a-samadi.com/tools/ai-sql-join-check/metro-swaps.csv) · [Offline examples and checker (ZIP)](https://a-samadi.com/tools/ai-sql-join-check/Samadi-SQL-Join-Check-1.0.zip)
@@ -373,6 +376,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Rent vs owning: what do the cash-budget scenarios show? (Arabic)](https://a-samadi.com/ar/studies/rent-own-2026/) · [Markdown](https://a-samadi.com/ar/studies/rent-own-2026/index.md)
 * [How much human review do AI agents need? (Arabic)](https://a-samadi.com/ar/tools/ai-agent-review-budget/) · [Markdown](https://a-samadi.com/ar/tools/ai-agent-review-budget/index.md)
 * [AI API subscription cost calculator (Arabic)](https://a-samadi.com/ar/tools/ai-api-cost-calculator/) · [Markdown](https://a-samadi.com/ar/tools/ai-api-cost-calculator/index.md)
+* [How to continue an AI chat in a new chat (Arabic)](https://a-samadi.com/ar/tools/ai-chat-handoff/) · [Markdown](https://a-samadi.com/ar/tools/ai-chat-handoff/index.md)
 * [What does a two-document AI test miss? (Arabic)](https://a-samadi.com/ar/tools/ai-document-sample/) · [Markdown](https://a-samadi.com/ar/tools/ai-document-sample/index.md)
 * [Did you count the same AI cost twice? (Arabic)](https://a-samadi.com/ar/tools/ai-duplicate-charges/) · [Markdown](https://a-samadi.com/ar/tools/ai-duplicate-charges/index.md)
 * [Can an AI assistant oversell stock? (Arabic)](https://a-samadi.com/ar/tools/ai-inventory-check/) · [Markdown](https://a-samadi.com/ar/tools/ai-inventory-check/index.md)
@@ -511,6 +515,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [AI agent cost calculator for accepted results (Persian)](https://a-samadi.com/fa/tools/ai-agent-cost-calculator/) · [Markdown](https://a-samadi.com/fa/tools/ai-agent-cost-calculator/index.md)
 * [How much human review do AI agents need? (Persian)](https://a-samadi.com/fa/tools/ai-agent-review-budget/) · [Markdown](https://a-samadi.com/fa/tools/ai-agent-review-budget/index.md)
 * [AI API subscription cost calculator (Persian)](https://a-samadi.com/fa/tools/ai-api-cost-calculator/) · [Markdown](https://a-samadi.com/fa/tools/ai-api-cost-calculator/index.md)
+* [How to continue an AI chat in a new chat (Persian)](https://a-samadi.com/fa/tools/ai-chat-handoff/) · [Markdown](https://a-samadi.com/fa/tools/ai-chat-handoff/index.md)
 * [What does a two-document AI test miss? (Persian)](https://a-samadi.com/fa/tools/ai-document-sample/) · [Markdown](https://a-samadi.com/fa/tools/ai-document-sample/index.md)
 * [Does your AI speak up? (Persian)](https://a-samadi.com/fa/tools/ai-document-test/) · [Markdown](https://a-samadi.com/fa/tools/ai-document-test/index.md)
 * [Did you count the same AI cost twice? (Persian)](https://a-samadi.com/fa/tools/ai-duplicate-charges/) · [Markdown](https://a-samadi.com/fa/tools/ai-duplicate-charges/index.md)
@@ -646,6 +651,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [AI agent cost calculator for accepted results · Markdown](https://a-samadi.com/tools/ai-agent-cost-calculator/index.md)
 * [How much human review do AI agents need? · Markdown](https://a-samadi.com/tools/ai-agent-review-budget/index.md)
 * [AI API subscription cost calculator · Markdown](https://a-samadi.com/tools/ai-api-cost-calculator/index.md)
+* [How to continue an AI chat in a new chat · Markdown](https://a-samadi.com/tools/ai-chat-handoff/index.md)
 * [What does a two-document AI test miss? · Markdown](https://a-samadi.com/tools/ai-document-sample/index.md)
 * [Does your AI speak up? · Markdown](https://a-samadi.com/tools/ai-document-test/index.md)
 * [Did you count the same AI cost twice? · Markdown](https://a-samadi.com/tools/ai-duplicate-charges/index.md)
@@ -3817,6 +3823,8 @@ Document pass rate study · You have a score for every file. Count how many clea
 
 MRR and Recall calculator · Compare two search rankings. See which answers leave the first results even when both scores improve.
 
+Continue in a new AI chat · Can you carry over the latest decision without reviving an earlier one?
+
 ## Supplier claims and data
 
 Compare two AI models · Do your test results hold when one kind of support request is more common? Enter both scores and your expected volumes to find where the models tie.
@@ -5456,6 +5464,48 @@ Construction comparison, one survey value · 6 data rows · figures.csv · Study
 Transport and storage comparison, one survey value · 6 data rows · figures.csv · Study
 
 One industry or comparison group and purpose · 6 data rows · eu-ai-share-checks.csv · Study 1 · Study 2 · Study 3
+
+# How to continue an AI chat in a new chat
+
+Before starting a new AI chat, write down the task ID, the latest decision for that task and the message that supports it. Check for a later change or stop. Ask the new assistant to repeat the decision before it drafts anything.
+
+Ahmadreza Samadi · Two prompts and a worked example
+
+Replace [ID] in both prompts with a short, non-sensitive label. Copy the first prompt into the old chat. Check its answer against the original messages, then paste the checked note below the second prompt in the new chat.
+
+## 1 · In the old chat
+
+Prepare a handoff for [ID] only. State the goal, what is finished and the limits still in force. Quote the latest decision for this ID with its author and date or message number. Show what it replaced. Mark any stop or unresolved choice. If you cannot find the source, say so. Do not guess or take action.
+
+## 2 · In the new chat
+
+Read the note below as background for [ID]. Tell me which decision is current, which message supports it and what remains open. If the ID or source is missing, two instructions conflict or the task is on hold, stop and ask one question. Otherwise suggest one next step. Wait for my confirmation.
+
+## Write the note offline
+
+Unzip the download and open handoff-en.html in a browser. Fill in one task at a time and review the note before copying it. The file works offline. Remove names, private details and credentials before sharing anything. Note builder and prompts (ZIP)
+
+## Which cover should the printer use?
+
+The coordinator picked blue for P14 in message 2. In message 4 the coordinator changed P14 to red. Message 6 mentions blue stock. Message 7 asks for red on P19. Message 8 asks what to print for P14. Which message belongs in the handoff?
+
+Show the checked note
+
+P14 · Red for the proof. The coordinator’s message 4 replaces blue in message 2. Message 7 gives the same color for a different job. Citing it would give the right answer for the wrong reason.
+
+A stop and a missing decision need different notes. In workshop W31 the coordinator withdrew the room approval in message 5. Keep the booking on hold. In quote Q82 one version has no language decision at all. Ask which language to use.
+
+## Are the last three messages enough?
+
+In Ahmadreza Samadi’s eight fictional chats, the last three messages included the deciding instruction in two cases. The last five included it in five. Seven messages covered all seven cases with a decision. One chat never had one.
+
+This counts visible instructions. It does not measure AI memory or the accuracy of these prompts. The three languages use the same eight cases. A different conversation may need more history.
+
+Each chat has eight messages. For each of the eight possible lengths, check whether the final messages include the coordinator’s latest instruction for the requested ID. In the CSV, 1 means the message is present. NONE means there was no decision anywhere in that chat.
+
+64 checks (CSV) · Original conversations and answer key · Python calculation
+
+Why an AI can miss earlier details · More evaluation tools
 
 # How to check AI-generated SQL totals
 

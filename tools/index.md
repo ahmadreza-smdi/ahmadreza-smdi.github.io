@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/tools/"
 language: "en"
 title: "AI evaluation tools for business | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T18:07:34+03:30"}]
+dates: [{"entity": "https://a-samadi.com/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T18:35:36+03:30"}]
 ---
 
 # AI evaluation tools for business
@@ -121,6 +121,8 @@ Extract the files and open English.html. Compare 75 and 74 shared results, or le
 [Document pass rate study](https://a-samadi.com/studies/ai-document-accuracy/) · You have a score for every file. Count how many clear your threshold before relying on an average.
 
 [MRR and Recall calculator](https://a-samadi.com/tools/mrr-calculator/) · Compare two search rankings. See which answers leave the first results even when both scores improve.
+
+[Continue in a new AI chat](https://a-samadi.com/tools/ai-chat-handoff/) · Can you carry over the latest decision without reviving an earlier one?
 
 ## Supplier claims and data
 

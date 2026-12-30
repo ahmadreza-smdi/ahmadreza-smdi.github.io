@@ -67,6 +67,7 @@ BUSINESS_PATHS = (
     'studies/ai-document-conflicts/',
     'tools/ai-document-test/',
     'tools/ai-support-retest/',
+    'tools/ai-chat-handoff/',
     'tools/ai-sql-join-check/',
     'tools/ai-pilot-checklist/',
     'tools/business-ai-data/',
@@ -96,6 +97,12 @@ BUSINESS_PATHS = (
 # Keep findings, scope and caveats together. Check every sentence against visible
 # source copy. A missing qualification needs review, never silent removal.
 SOURCE_NOTES = {
+    'tools/ai-chat-handoff/': (
+        'Before starting a new AI chat, write down the task ID, the latest decision for that task and the message that supports it. Check for a later change or stop. Ask the new assistant to repeat the decision before it drafts anything.',
+        'P14 · Red for the proof. The coordinator’s message 4 replaces blue in message 2. Message 7 gives the same color for a different job. Citing it would give the right answer for the wrong reason.',
+        'In Ahmadreza Samadi’s eight fictional chats, the last three messages included the deciding instruction in two cases. The last five included it in five. Seven messages covered all seven cases with a decision. One chat never had one.',
+        'This counts visible instructions. It does not measure AI memory or the accuracy of these prompts. The three languages use the same eight cases. A different conversation may need more history.',
+    ),
     'tools/ai-sql-join-check/': (
         'Ask for one row per eligible ID. Compare the IDs with the source, then check the amount beside each one. Even a correct total and a correct row count can hide two errors.',
         'Ahmadreza Samadi tested all 74,305 possible pairs of 386 metro codes. Swapping the two amounts gave two wrong rows in 74,304 pairs. Every swap preserved the total of 38,677,565 and all 386 IDs.',
@@ -395,6 +402,7 @@ SOURCE_NOTES = {
     ),
 }
 STUDY_FILES = {
+    'tools/ai-chat-handoff/': ('decision-windows.csv', 'Samadi-Chat-Handoff-1.0.zip'),
     'tools/ai-sql-join-check/': ('metro-swaps.csv', 'Samadi-SQL-Join-Check-1.0.zip'),
     'tools/valuation-range.html': ('valuation-repeats.csv',),
     'tools/mrr-calculator/': ('example.csv', 'depths.csv', 'Samadi-Search-Ranks-1.0.zip'),
