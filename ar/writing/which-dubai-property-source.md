@@ -92,6 +92,8 @@ dates: [{"entity": "https://a-samadi.com/ar/writing/which-dubai-property-source.
 
 مراجعة المصادر: 20 أكتوبر 2026. هذا دليل تعليمي لاختيار المصادر؛ وليس تقريرا راهنا عن سوق دبي أو قرارا في نزاع إيجاري أو تقييما عقاريا أو توصية استثمارية. ساعد الذكاء الاصطناعي في الصياغة ومقارنة المصادر. لا يدعي النص معاملة شخصية أو نتيجة لشركة أو مراجعة مستقلة.
 
+[تكلفة شراء عقار في دبي، بندًا بندًا](https://a-samadi.com/ar/writing/dubai-property-buying-costs.html)
+
 ## المصادر وتاريخ المراجعة
 
 فُتحت المصادر في 20 أكتوبر 2026. حُفظ تاريخ نشر كل مصدر وفترة الرصد بصورة منفصلة.
@@ -109,5 +111,3 @@ dates: [{"entity": "https://a-samadi.com/ar/writing/which-dubai-property-source.
 - [DLD: Mortgage registration](https://dubailand.gov.ae/en/eservices/request-for-mortgage-registration/) — تاريخ النشر غير مذكور.
 
 أُعدّت الترجمة بمساعدة الذكاء الاصطناعي ورُوجع معناها بالترجمة العكسية؛ لا يُدّعى اعتماد مترجم بشري أو متحدث أصلي.
-
-[تكلفة شراء عقار في دبي، بندًا بندًا](https://a-samadi.com/ar/writing/dubai-property-buying-costs.html)
