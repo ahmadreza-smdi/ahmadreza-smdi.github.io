@@ -123,6 +123,54 @@ def completion(root, config, lang):
 <p>{link('route', retry)} · {link('caseLink', spec['guides'][lang])}</p></section>'''
 
 
+def same_score(rows):
+    """Enumerate all possible sets of replacement misses with the same score."""
+    from itertools import combinations
+    require(len(rows) == 12 and [r[0] for r in rows] == list(range(1, 13)), 'Expected 12 unique case IDs in order')
+    require(all(all(type(v) is int for v in row) and len(row) == 4 and
+                row[1] in (0, 1) and row[2] in (0, 1) and row[3] >= 0 for row in rows), 'Invalid example')
+    first = {n for n, a, b, cost in rows if not a}
+    second = {n for n, a, b, cost in rows if not b}
+    require(len(first) == len(second) == 3, 'Use two models with three errors each')
+    prices = {n: cost for n, a, b, cost in rows}
+
+    def bill(missed):
+        return sum(prices[n] for n in missed)
+
+    a, b = bill(first), bill(second)
+    outcomes = [bill(ids) for ids in combinations(prices, len(second))]
+    return dict(correct=len(rows) - len(first), total=len(rows), accuracy=100 * (len(rows) - len(first)) // len(rows),
+                fixed=len(first - second), lost=len(second - first), first=a, second=b, extra=b - a,
+                possibilities=len(outcomes), cheaper=sum(v < a for v in outcomes), tied=outcomes.count(a),
+                dearer=sum(v > a for v in outcomes))
+
+
+def score_section(root, config, lang):
+    spec = config['sameScore']
+    path = root / ROUTE / spec['cases']
+    require(path.resolve().parent == root / ROUTE and hashlib.sha256(path.read_bytes()).hexdigest() == spec['digest'],
+            'Review the case costs before publishing')
+    data = csv.reader(io.StringIO(path.read_text(encoding='utf-8')))
+    require(next(data) == ['case_id', 'first_correct', 'replacement_correct', 'correction_usd'], 'Review case columns')
+    values = same_score([list(map(int, row)) for row in data])
+    require(values == dict(correct=9, total=12, accuracy=75, fixed=2, lost=2, first=16, second=90, extra=74,
+                           possibilities=220, cheaper=84, tied=36, dearer=100), 'Check the tied-score example')
+    copy = config['languages'][lang]['sameScore']
+    digits = str.maketrans('0123456789', config['digits'][lang])
+
+    def line(key):
+        return escape(copy[key].format(**values).translate(digits), quote=False)
+
+    targets = [SITE + ROUTE + spec['cases'], SITE + LANG[lang] + 'studies/ai-vendor-scorecard/#score-changes',
+               spec['download']]
+    links = [f'<a href="{escape(url)}">{line(label)}</a>' for url, label in
+             zip(targets, ['data', 'trial', 'finder'], strict=True)]
+    return (f'<section id="same-score"><h2>{line("title")}</h2>\n'
+            f'<p>{line("answer")}</p>\n<p>{line("cases")}</p>\n<p>{line("counts")}</p>\n'
+            f'<p>{line("action")}</p>\n<p>{links[0]} · {links[1]}</p>\n'
+            f'<p class="note">{links[2]} · {line("use")}</p></section>\n')
+
+
 def render(root, config, lang):
     here = SITE + LANG[lang]
     url = here + ROUTE
@@ -182,6 +230,8 @@ def render(root, config, lang):
         sections.append('\n'.join(parts) + '</section>\n')
         if key == 'cost':
             sections.append(completion(root, config, lang))
+    menu.append(f'<li><a href="#same-score">{escape(d["sameScore"]["jump"])}</a></li>')
+    sections.insert(0, score_section(root, config, lang))
     return pre + script + graph + end + extra + f"""<div class="intro">
 <h1>{e('title')}</h1>
 <p>{e('intro')}</p>

@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/tools/"
 language: "ar"
 title: "أدوات تقييم الذكاء الاصطناعي للأعمال | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T12:52:13+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T14:03:41+03:30"}]
 ---
 
 # أدوات تقييم الذكاء الاصطناعي للأعمال
@@ -22,6 +22,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/#page", "datePublished": "2026
 
 - [ادعاءات المورّد والبيانات](https://a-samadi.com/ar/tools/#trial)
 
+- [مقارنة نموذجين بالدقة نفسها](https://a-samadi.com/ar/tools/#same-score)
+
 [قارن تكلفة العرضين بأرقامك](https://a-samadi.com/ar/tools/compare-ai-offers/)
 
 ## حين تكون المحاولة أرخص والنتيجة أغلى
@@ -35,6 +37,20 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/#page", "datePublished": "2026
 تبلغ تكلفة النتيجة المقبولة ٣٠ سنتًا في الخيار أ و٢٤ سنتًا في الخيار ب. يعطيك الخيار ب نتيجة مقبولة أقل بواحدة. هل يستحق التوفير هذا الفرق؟
 
 [قارن تكلفة إتمام الطلبات المئة كلها](https://a-samadi.com/ar/tools/#finish)
+
+## هل تختلف تكلفة الأخطاء بين نموذجين للذكاء الاصطناعي لهما الدقة نفسها؟
+
+نعم. في مثال افتراضي لأحمدرضا صمدي، أصاب كل نموذج في ٩ حالات من أصل ١٢، أي بدقة ٧٥٪. يكلف تصحيح أخطاء النموذج الأول ١٦ دولارًا وتصحيح أخطاء البديل ٩٠ دولارًا.
+
+أخطأ النموذج الأول في الحالات ١ و٢ و٣. أصاب البديل في الحالتين ١ و٢ فوفّر ٣ دولارات لكل منهما، لكنه أخطأ في الحالتين ٤ و٥ وتكلفة تصحيح كل منهما ٤٠ دولارًا. أخطأ الاثنان في الحالة ٣ وتكلفة تصحيحها ١٠ دولارات. بذلك تزيد التكلفة بمقدار ٧٤ دولارًا عند التبديل.
+
+ثبّت نتائج النموذج الأول واختر كل مجموعة ممكنة من ثلاثة أخطاء للبديل. من أصل ٢٢٠ مجموعة، كانت تكلفة التصحيح أقل في ٨٤ منها ومساوية في ٣٦ وأعلى في ١٠٠. لا تحدد هذه الأعداد احتمال وقوع كل مجموعة.
+
+طابق معرّفات الحالات واحسب تكلفة الأخطاء التي اختفت وتلك التي ظهرت. نفترض أن تكلفة تصحيح الحالة الواحدة ثابتة مع أيّ من النموذجين. نستبعد رسوم استخدام النماذج.
+
+[راجع الحالات الـ١٢ (CSV)](https://a-samadi.com/tools/same-score-cases.csv) · [قارن بين المورّدين](https://a-samadi.com/ar/studies/ai-vendor-scorecard/#score-changes)
+
+[ابحث دون اتصال في ٥١٨ عنوانًا (ZIP)](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/questions/Samadi-Question-Finder-1.1.zip) · فكّ الضغط وافتح Find.html واختر العربية وابحث عن «تكلفة». يتطلّب فتح المصدر اتصالًا بالإنترنت.
 
 ## التكلفة ووقت المراجعة
 

@@ -169,7 +169,19 @@
         "missing": "Did every case get a grade?",
         "queues": "Can the right team review every request?"
       },
-      "fourthLink": "What did the fourth test catch after three passes?"
+      "fourthLink": "What did the fourth test catch after three passes?",
+      "sameScore": {
+        "jump": "Compare models with equal accuracy",
+        "title": "Can two AI models have the same accuracy but different costs?",
+        "answer": "Yes. In Ahmadreza Samadi’s fictional example, each model gets {correct} of {total} cases right ({accuracy}%). Correcting the first model’s mistakes costs ${first}. Correcting the replacement’s mistakes costs ${second}.",
+        "cases": "The first model misses cases 1, 2 and 3. The replacement fixes 1 and 2, worth $3 each, but misses 4 and 5, which cost $40 each to fix. Both miss case 3, a $10 correction. That leaves ${extra} more to pay.",
+        "counts": "Keep the first model fixed and choose any three mistakes for the replacement. Of {possibilities} possible sets, {cheaper} cost less to correct, {tied} cost the same and {dearer} cost more. The counts say nothing about how likely each set is.",
+        "action": "Match the case IDs and price the fixes you gain and lose. This example assumes the same correction cost for a given case under either model. It excludes model fees.",
+        "data": "Check the {total} cases (CSV)",
+        "trial": "Compare your suppliers",
+        "finder": "Search 518 headings offline (ZIP)",
+        "use": "Extract the ZIP, open Find.html and search for “same”. Opening a source requires an internet connection."
+      }
     },
     "fa": {
       "title": "ابزارهای ارزیابی هوش مصنوعی در کسب‌وکار",
@@ -283,7 +295,19 @@
         "missing": "آیا هر مورد آزمایشی امتیاز گرفته است؟",
         "queues": "آیا تیم مربوط به هر درخواست فرصت بازبینی آن را دارد؟"
       },
-      "fourthLink": "پس از سه موفقیت، آزمون چهارم چه خطاهایی را آشکار کرد؟"
+      "fourthLink": "پس از سه موفقیت، آزمون چهارم چه خطاهایی را آشکار کرد؟",
+      "sameScore": {
+        "jump": "مقایسهٔ دو مدل با دقت برابر",
+        "title": "آیا هزینهٔ خطاهای دو مدل هوش مصنوعی با دقت یکسان فرق می‌کند؟",
+        "answer": "بله. در مثال فرضی احمدرضا صمدی، هر دو مدل از {total} پرونده، {correct} مورد را درست بررسی می‌کنند و دقت هر دو {accuracy} درصد است. اصلاح خطاهای مدل اول {first} دلار و مدل جایگزین {second} دلار هزینه دارد.",
+        "cases": "مدل اول در پرونده‌های 1، 2 و 3 خطا دارد. مدل جایگزین مشکل 1 و 2 را حل می‌کند و برای هر کدام 3 دلار صرفه‌جویی می‌شود. در عوض در پرونده‌های 4 و 5 خطا می‌کند که اصلاح هر کدام 40 دلار هزینه دارد. خطای پروندهٔ 3 برای هر دو مدل 10 دلار خرج دارد. در مجموع با تغییر مدل {extra} دلار بیشتر می‌پردازیم.",
+        "counts": "مدل اول را ثابت نگه داریم و برای مدل جایگزین هر سه پرونده‌ای را که ممکن است در آن‌ها خطا کند انتخاب کنیم. از {possibilities} حالت ممکن، هزینهٔ اصلاح در {cheaper} حالت کمتر، در {tied} حالت برابر و در {dearer} حالت بیشتر است. از این شمارش نمی‌توان احتمال هر حالت را به دست آورد.",
+        "action": "پرونده‌ها را با شناسه تطبیق دهید و هزینهٔ خطاهای رفع‌شده و تازه را بسنجید. در این مثال هزینهٔ اصلاح هر پرونده برای دو مدل یکسان فرض شده و هزینهٔ استفاده از مدل‌ها در محاسبه نیامده است.",
+        "data": "بررسی {total} پرونده (CSV)",
+        "trial": "مقایسهٔ عرضه‌کنندگان",
+        "finder": "جست‌وجوی آفلاین در 518 تیتر (ZIP)",
+        "use": "فایل فشرده را استخراج کنید. در Find.html زبان فارسی را انتخاب و «هزینه» را جست‌وجو کنید. برای باز کردن منبع به اینترنت نیاز دارید."
+      }
     },
     "ar": {
       "title": "أدوات تقييم الذكاء الاصطناعي للأعمال",
@@ -397,10 +421,22 @@
         "missing": "هل حصلت كل حالة اختبار على درجة؟",
         "queues": "هل لدى الفريق المختص سعة لمراجعة كل طلب؟"
       },
-      "fourthLink": "بعد ثلاثة نجاحات، ما الأخطاء التي كشفها الاختبار الرابع؟"
+      "fourthLink": "بعد ثلاثة نجاحات، ما الأخطاء التي كشفها الاختبار الرابع؟",
+      "sameScore": {
+        "jump": "مقارنة نموذجين بالدقة نفسها",
+        "title": "هل تختلف تكلفة الأخطاء بين نموذجين للذكاء الاصطناعي لهما الدقة نفسها؟",
+        "answer": "نعم. في مثال افتراضي لأحمدرضا صمدي، أصاب كل نموذج في {correct} حالات من أصل {total}، أي بدقة {accuracy}٪. يكلف تصحيح أخطاء النموذج الأول {first} دولارًا وتصحيح أخطاء البديل {second} دولارًا.",
+        "cases": "أخطأ النموذج الأول في الحالات 1 و2 و3. أصاب البديل في الحالتين 1 و2 فوفّر 3 دولارات لكل منهما، لكنه أخطأ في الحالتين 4 و5 وتكلفة تصحيح كل منهما 40 دولارًا. أخطأ الاثنان في الحالة 3 وتكلفة تصحيحها 10 دولارات. بذلك تزيد التكلفة بمقدار {extra} دولارًا عند التبديل.",
+        "counts": "ثبّت نتائج النموذج الأول واختر كل مجموعة ممكنة من ثلاثة أخطاء للبديل. من أصل {possibilities} مجموعة، كانت تكلفة التصحيح أقل في {cheaper} منها ومساوية في {tied} وأعلى في {dearer}. لا تحدد هذه الأعداد احتمال وقوع كل مجموعة.",
+        "action": "طابق معرّفات الحالات واحسب تكلفة الأخطاء التي اختفت وتلك التي ظهرت. نفترض أن تكلفة تصحيح الحالة الواحدة ثابتة مع أيّ من النموذجين. نستبعد رسوم استخدام النماذج.",
+        "data": "راجع الحالات الـ{total} (CSV)",
+        "trial": "قارن بين المورّدين",
+        "finder": "ابحث دون اتصال في 518 عنوانًا (ZIP)",
+        "use": "فكّ الضغط وافتح Find.html واختر العربية وابحث عن «تكلفة». يتطلّب فتح المصدر اتصالًا بالإنترنت."
+      }
     }
   },
-  "modified": "2026-12-30T12:52:13+03:30",
+  "modified": "2026-12-30T14:03:41+03:30",
   "finish": {
     "floorCents": 500,
     "ceilingCents": 600,
@@ -411,5 +447,10 @@
       "fa": "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ea647825762ff72ab5d286582028193e78c92d0e/docs/unit-cost/README.fa.md",
       "ar": "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ea647825762ff72ab5d286582028193e78c92d0e/docs/unit-cost/README.ar.md"
     }
+  },
+  "sameScore": {
+    "cases": "same-score-cases.csv",
+    "digest": "c5343961bdff038a4561415ce66b54d6db4e8371964f61d52298ba5d922f8788",
+    "download": "https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/questions/Samadi-Question-Finder-1.1.zip"
   }
 }

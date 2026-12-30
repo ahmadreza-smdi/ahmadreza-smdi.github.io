@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/tools/"
 language: "en"
 title: "AI evaluation tools for business | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T12:52:13+03:30"}]
+dates: [{"entity": "https://a-samadi.com/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T14:03:41+03:30"}]
 ---
 
 # AI evaluation tools for business
@@ -22,6 +22,8 @@ Which AI agent costs less per completed task? Start with the bill, the minutes s
 
 - [Supplier claims and data](https://a-samadi.com/tools/#trial)
 
+- [Compare models with equal accuracy](https://a-samadi.com/tools/#same-score)
+
 [Compare your own costs](https://a-samadi.com/tools/ai-agent-cost-calculator/)
 
 ## The cheaper attempt costs more
@@ -35,6 +37,20 @@ B · 100 attempts at 6 cents each, 24 minutes of review and 75 accepted results.
 A costs 30 cents per accepted result. B costs 24 cents and delivers one fewer accepted result. Would you make that trade?
 
 [Compare the cost to finish all 100 requests](https://a-samadi.com/tools/#finish)
+
+## Can two AI models have the same accuracy but different costs?
+
+Yes. In Ahmadreza Samadi’s fictional example, each model gets 9 of 12 cases right (75%). Correcting the first model’s mistakes costs $16. Correcting the replacement’s mistakes costs $90.
+
+The first model misses cases 1, 2 and 3. The replacement fixes 1 and 2, worth $3 each, but misses 4 and 5, which cost $40 each to fix. Both miss case 3, a $10 correction. That leaves $74 more to pay.
+
+Keep the first model fixed and choose any three mistakes for the replacement. Of 220 possible sets, 84 cost less to correct, 36 cost the same and 100 cost more. The counts say nothing about how likely each set is.
+
+Match the case IDs and price the fixes you gain and lose. This example assumes the same correction cost for a given case under either model. It excludes model fees.
+
+[Check the 12 cases (CSV)](https://a-samadi.com/tools/same-score-cases.csv) · [Compare your suppliers](https://a-samadi.com/studies/ai-vendor-scorecard/#score-changes)
+
+[Search 518 headings offline (ZIP)](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/questions/Samadi-Question-Finder-1.1.zip) · Extract the ZIP, open Find.html and search for “same”. Opening a source requires an internet connection.
 
 ## Cost and review time
 

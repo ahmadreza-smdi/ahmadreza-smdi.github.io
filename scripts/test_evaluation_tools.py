@@ -29,6 +29,28 @@ class ToolGuide(unittest.TestCase):
         with self.assertRaises(ValueError):
             guide.example(changed, 'en')
 
+    def test_equal_scores(self):
+        rows = [[n, int(n > 3), int(n not in (3, 4, 5)), {3: 10, 4: 40, 5: 40}.get(n, 3)]
+                for n in range(1, 13)]
+        outcome = guide.same_score(rows)
+        self.assertEqual((outcome['first'], outcome['second'], outcome['extra']), (16, 90, 74))
+        self.assertEqual((outcome['cheaper'], outcome['tied'], outcome['dearer']), (84, 36, 100))
+        self.assertEqual((outcome['fixed'], outcome['lost'], outcome['accuracy']), (2, 2, 75))
+        swap = guide.same_score([[n, b, a, price] for n, a, b, price in rows])
+        self.assertEqual(swap['extra'], -74)
+        equal = guide.same_score([[n, a, b, 5] for n, a, b, price in rows])
+        self.assertEqual(equal['tied'], 220)
+        for pos, bad in [(0, 2), (1, 1), (2, 2), (3, -1), (3, True)]:
+            changed = copy.deepcopy(rows)
+            changed[0][pos] = bad
+            with self.assertRaises(ValueError):
+                guide.same_score(changed)
+        for lang in guide.LANG:
+            section = guide.score_section(guide.ROOT, self.config, lang)
+            self.assertEqual(section.count('<a href='), 3)
+            self.assertIn('same-score-cases.csv', section)
+            self.assertIn('Find.html', section)
+
     def test_languages(self):
         for lang, prefix in guide.LANG.items():
             url = SITE + prefix + 'tools/'

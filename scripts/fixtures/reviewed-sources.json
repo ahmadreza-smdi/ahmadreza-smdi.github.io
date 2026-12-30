@@ -14256,7 +14256,7 @@
     ]
   },
   "tools/index.html": {
-    "prose_sha256": "bec8793e207a125f5019dac86aa0fc0f459a62279c21743f342bf5784cc3e3c6",
+    "prose_sha256": "f67d0fb565d1594b48ece5ecf28e7d3f92551303a3f534a82c7026d52a81b371",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/tools/ai-agent-cost-calculator/",
@@ -14284,7 +14284,10 @@
       "https://a-samadi.com/tools/ai-use-by-technology/",
       "https://a-samadi.com/tools/ai-pilot-checklist/#orders",
       "https://a-samadi.com/tools/ai-pilot-checklist/#teams",
-      "https://a-samadi.com/studies/ai-vendor-scorecard/#fourth-check"
+      "https://a-samadi.com/studies/ai-vendor-scorecard/#fourth-check",
+      "https://a-samadi.com/tools/same-score-cases.csv",
+      "https://a-samadi.com/studies/ai-vendor-scorecard/#score-changes",
+      "https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/questions/Samadi-Question-Finder-1.1.zip"
     ],
     "passages": [
       {
@@ -14438,11 +14441,24 @@
         "sources": [
           "https://a-samadi.com/studies/ai-vendor-scorecard/#fourth-check"
         ]
+      },
+      {
+        "sha256": "1bb856a9a6331f42823bfde61ec769d8f7dc47335f854286d66b24abd42b4263",
+        "sources": [
+          "https://a-samadi.com/tools/same-score-cases.csv",
+          "https://a-samadi.com/studies/ai-vendor-scorecard/#score-changes"
+        ]
+      },
+      {
+        "sha256": "2dca2efa29191a56f918780b6c10686199ac99e78fea8a291fb5fb8b3b1b5aa3",
+        "sources": [
+          "https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/questions/Samadi-Question-Finder-1.1.zip"
+        ]
       }
     ]
   },
   "fa/tools/index.html": {
-    "prose_sha256": "3e245ac414eb8b0b76dda36475a999cacc846c2ee491854877d5b3c319d9f450",
+    "prose_sha256": "4811deb3b2cc1562bbdb2b48c1a68f8ff8fbbfb4e5bc39fa7c7118bca737226a",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/fa/tools/ai-agent-cost-calculator/",
@@ -14470,7 +14486,10 @@
       "https://a-samadi.com/fa/tools/ai-use-by-technology/",
       "https://a-samadi.com/fa/tools/ai-pilot-checklist/#orders",
       "https://a-samadi.com/fa/tools/ai-pilot-checklist/#teams",
-      "https://a-samadi.com/fa/studies/ai-vendor-scorecard/#fourth-check"
+      "https://a-samadi.com/fa/studies/ai-vendor-scorecard/#fourth-check",
+      "https://a-samadi.com/tools/same-score-cases.csv",
+      "https://a-samadi.com/fa/studies/ai-vendor-scorecard/#score-changes",
+      "https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/questions/Samadi-Question-Finder-1.1.zip"
     ],
     "passages": [
       {
@@ -14624,11 +14643,24 @@
         "sources": [
           "https://a-samadi.com/fa/studies/ai-vendor-scorecard/#fourth-check"
         ]
+      },
+      {
+        "sha256": "1218295bff64ee3a1535314e22538872242e3193bd448ea1942a676640abfb13",
+        "sources": [
+          "https://a-samadi.com/tools/same-score-cases.csv",
+          "https://a-samadi.com/fa/studies/ai-vendor-scorecard/#score-changes"
+        ]
+      },
+      {
+        "sha256": "ef547468de31323fb50a1b3fccf4f2ffb51513f2b7fc90c4ec6692761e41206e",
+        "sources": [
+          "https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/questions/Samadi-Question-Finder-1.1.zip"
+        ]
       }
     ]
   },
   "ar/tools/index.html": {
-    "prose_sha256": "027d19f3e0742217cf74a4c0e242129341c39b5adfc044e747f15be7b2c2f304",
+    "prose_sha256": "ece8e62491292f0f80e8ffcf07986df13593d943773d7d85ebbfed3fc36892da",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/ar/tools/compare-ai-offers/",
@@ -14656,7 +14688,10 @@
       "https://a-samadi.com/ar/tools/ai-use-by-technology/",
       "https://a-samadi.com/ar/tools/ai-pilot-checklist/#orders",
       "https://a-samadi.com/ar/tools/ai-pilot-checklist/#teams",
-      "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#fourth-check"
+      "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#fourth-check",
+      "https://a-samadi.com/tools/same-score-cases.csv",
+      "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#score-changes",
+      "https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/questions/Samadi-Question-Finder-1.1.zip"
     ],
     "passages": [
       {
@@ -14809,6 +14844,19 @@
         "sha256": "4305ff570b49ef5cf448a9098d07e2b04802ecc0e66e7f575e50c5418f4ebe75",
         "sources": [
           "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#fourth-check"
+        ]
+      },
+      {
+        "sha256": "31ca814253a32f1c783966628c18ffe6186c0cda9678e14d386155fc499fd7c3",
+        "sources": [
+          "https://a-samadi.com/tools/same-score-cases.csv",
+          "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#score-changes"
+        ]
+      },
+      {
+        "sha256": "54e7071e31ac480138c265305241f3f73250bdccaea64228fa06a921f13eda87",
+        "sources": [
+          "https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/questions/Samadi-Question-Finder-1.1.zip"
         ]
       }
     ]
