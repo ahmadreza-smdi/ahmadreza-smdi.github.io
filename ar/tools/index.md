@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/tools/"
 language: "ar"
 title: "أدوات تقييم الذكاء الاصطناعي للأعمال | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T14:03:41+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T15:29:03+03:30"}]
 ---
 
 # أدوات تقييم الذكاء الاصطناعي للأعمال
@@ -23,6 +23,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/#page", "datePublished": "2026
 - [ادعاءات المورّد والبيانات](https://a-samadi.com/ar/tools/#trial)
 
 - [مقارنة نموذجين بالدقة نفسها](https://a-samadi.com/ar/tools/#same-score)
+
+- [عدّ المهام الناجحة دون تكرار](https://a-samadi.com/ar/tools/#cost-per-task)
 
 [قارن تكلفة العرضين بأرقامك](https://a-samadi.com/ar/tools/compare-ai-offers/)
 
@@ -65,6 +67,20 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/#page", "datePublished": "2026
 [المراجعة البشرية لكل مهمة](https://a-samadi.com/ar/tools/ai-agent-review-budget/) · في هذا المثال تكفي ٩٧ مراجعة لفريق مشترك وترتفع السعة اللازمة إلى ١٠١ مع الحصص المنفصلة. اختبر أثر تجميع مهامك.
 
 اجمع تكلفة المحاولات كلها وتكلفة المراجعة البشرية ثم اقسم المجموع على عدد النتائج المقبولة دون تكرار. ثبّت المهمة ومعيار القبول عند مقارنة العرضين. إذا لم تُقبل أي نتيجة فلا يمكن حساب تكلفة النتيجة الواحدة.
+
+## ما تكلفة المهمة المنجزة عند تكرار اختبار الذكاء الاصطناعي أربع مرات؟
+
+اقسم الفاتورة كاملة على عدد المهام المختلفة التي نجحت مرة واحدة على الأقل. في إعادة تحليل أحمدرضا صمدي لمحاكاة الاتصالات في τ²-bench، نجح GPT-4.1 في ١٥٦ محاولة من ٤٥٦. شملت النجاحات ٥٧ مهمة فقط من أصل ١١٤.
+
+لنفترض أن كل محاولة تكلّف دولارًا واحدًا. تبلغ فاتورة الجولات الأربع لكل المهام ٤٥٦ دولارًا. تعادل ٢٫٩٢ دولار لكل محاولة ناجحة و٨٫٠٠ دولارات لكل مهمة مختلفة أُنجزت. بقيت ٥٧ مهمة دون إنجاز.
+
+لنفترض أننا نتحقق من النتيجة فورًا ونتوقف عند أول نجاح. حسب الترتيب المسجّل احتجنا إلى ٣١١ محاولة، أي ٥٫٤٦ دولارات لكل مهمة من المهام الـ٥٧ نفسها. تراوح العدد بين ٣١٠ و٣٢١ محاولة مدفوعة عبر الترتيبات الـ٢٤ الممكنة.
+
+يستخدم المثال نتائج مسجّلة ويفترض أن نجاحًا واحدًا يكفي. لا تشمل التكلفة التحقق أو إتمام المهام التي أخفقت. احتفظ بكل الجولات عند قياس ثبات الأداء.
+
+[راجع المقارنات الـ٩٦ كلها (CSV)](https://a-samadi.com/tools/ai-repeat-cost.csv) · [أنماط النجاح المسجّلة](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-evidence-v1.0.0/references/patterns.csv) · [الاختبار الأصلي من Barres وزملائه](https://arxiv.org/abs/2506.07982)
+
+[أي التحليلات تستخدم بيانات الاختبار نفسها؟](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/cost-sources-v1.0.0/guide/README.ar.md) · [أضف تكلفة المراجعة البشرية](https://a-samadi.com/ar/studies/business-ai/#cost)
 
 ## أي وكيل ذكاء اصطناعي أوفر بعد إتمام العمل المتبقي يدويًا؟
 

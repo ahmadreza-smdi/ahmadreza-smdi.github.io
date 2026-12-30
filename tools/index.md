@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/tools/"
 language: "en"
 title: "AI evaluation tools for business | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T14:03:41+03:30"}]
+dates: [{"entity": "https://a-samadi.com/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T15:29:03+03:30"}]
 ---
 
 # AI evaluation tools for business
@@ -23,6 +23,8 @@ Which AI agent costs less per completed task? Start with the bill, the minutes s
 - [Supplier claims and data](https://a-samadi.com/tools/#trial)
 
 - [Compare models with equal accuracy](https://a-samadi.com/tools/#same-score)
+
+- [Count successful tasks once](https://a-samadi.com/tools/#cost-per-task)
 
 [Compare your own costs](https://a-samadi.com/tools/ai-agent-cost-calculator/)
 
@@ -65,6 +67,20 @@ Match the case IDs and price the fixes you gain and lose. This example assumes t
 [Human review per AI task](https://a-samadi.com/tools/ai-agent-review-budget/) · One team can cover 97 checks, but fixed allowances for the same tasks require 101. Test which reviewers can share work.
 
 Add the cost of all attempts and human review. Divide by the number of distinct accepted results. Use the same task and acceptance rule for both offers. If none pass, the unit cost is undefined.
+
+## How much does one completed AI task cost when a test runs four times?
+
+Divide the full bill by the number of different tasks that passed at least once. In Ahmadreza Samadi’s replay of the τ²-bench telecom simulation, GPT-4.1 passed 156 times in 456 runs. Those passes covered only 57 of the 114 tasks.
+
+Assume $1 per run. Paying for all four runs of every task costs $456. That is $2.92 per successful run and $8.00 per distinct task completed. The other 57 tasks still need work.
+
+Suppose you can verify success immediately and stop at the first pass. In recorded order that takes 311 runs, or $5.46 for each of the same 57 tasks. Reordering the four runs in all 24 ways gives 310 to 321 billable runs.
+
+This example reuses recorded scores and assumes one passing result is enough. It excludes the cost of checking and finishing failed tasks. Keep the repeated runs when measuring consistency.
+
+[Check all 96 comparisons (CSV)](https://a-samadi.com/tools/ai-repeat-cost.csv) · [Recorded pass patterns](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-evidence-v1.0.0/references/patterns.csv) · [Barres et al. · original benchmark](https://arxiv.org/abs/2506.07982)
+
+[Which studies share test data?](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/cost-sources-v1.0.0/guide/README.md) · [Include human review in the bill](https://a-samadi.com/studies/business-ai/#cost)
 
 ## Which AI agent costs less after people finish the remaining tasks?
 

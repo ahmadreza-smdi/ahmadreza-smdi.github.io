@@ -133,6 +133,11 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
   Keep the first model fixed and choose any three mistakes for the replacement. Of 220 possible sets, 84 cost less to correct, 36 cost the same and 100 cost more. The counts say nothing about how likely each set is.
   Match the case IDs and price the fixes you gain and lose. This example assumes the same correction cost for a given case under either model. It excludes model fees.
   [Check the 12 cases (CSV)](https://a-samadi.com/tools/same-score-cases.csv) · [Compare your suppliers](https://a-samadi.com/studies/ai-vendor-scorecard/#score-changes) · [Search 518 headings offline (ZIP)](https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/questions/Samadi-Question-Finder-1.1.zip)
+  Divide the full bill by the number of different tasks that passed at least once. In Ahmadreza Samadi’s replay of the τ²-bench telecom simulation, GPT-4.1 passed 156 times in 456 runs. Those passes covered only 57 of the 114 tasks.
+  Assume $1 per run. Paying for all four runs of every task costs $456. That is $2.92 per successful run and $8.00 per distinct task completed. The other 57 tasks still need work.
+  Suppose you can verify success immediately and stop at the first pass. In recorded order that takes 311 runs, or $5.46 for each of the same 57 tasks. Reordering the four runs in all 24 ways gives 310 to 321 billable runs.
+  This example reuses recorded scores and assumes one passing result is enough. It excludes the cost of checking and finishing failed tasks. Keep the repeated runs when measuring consistency.
+  [Check all 96 comparisons (CSV)](https://a-samadi.com/tools/ai-repeat-cost.csv) · [Recorded pass patterns](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-evidence-v1.0.0/references/patterns.csv) · [Barres et al. · original benchmark](https://arxiv.org/abs/2506.07982) · [Which studies share test data?](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/cost-sources-v1.0.0/guide/README.md) · [Include human review in the bill](https://a-samadi.com/studies/business-ai/#cost)
   [Download Ahmadreza Samadi’s AI completion cost calculator (ZIP)](https://a-samadi.com/tools/Samadi-Completion-Range-1.0.zip)
 - [AI agent tool error rate calculator](https://a-samadi.com/tools/ai-tool-error-rate/): Compare errors per tool call with the share of AI agent runs affected. Explore six order changes in a retail simulation or enter your own counts.
   In 1,824 simulated retail runs, 280 of 2,757 order change calls returned an error (10.2%). Of the 1,607 runs that requested a change, 236 had at least one such reply (14.7%). Seven runs had errors on two different kinds of change. Count each of those runs once across all six kinds and the total falls from 243 to 236. The June 2025 τ²-bench retail archive repeats 114 simulated tasks four times for each of four configurations. The calculation covers six order changes. Of the 236 flagged runs, 131 passed the task. This test does not measure customer harm or production reliability.
@@ -3708,6 +3713,8 @@ Ahmadreza Samadi · Prepared with AI assistance. No independent review.
 
 • Compare models with equal accuracy
 
+• Count successful tasks once
+
 Compare your own costs
 
 ## The cheaper attempt costs more
@@ -3749,6 +3756,20 @@ Human review capacity · You know when each batch is due. See which deadlines yo
 Human review per AI task · One team can cover 97 checks, but fixed allowances for the same tasks require 101. Test which reviewers can share work.
 
 Add the cost of all attempts and human review. Divide by the number of distinct accepted results. Use the same task and acceptance rule for both offers. If none pass, the unit cost is undefined.
+
+## How much does one completed AI task cost when a test runs four times?
+
+Divide the full bill by the number of different tasks that passed at least once. In Ahmadreza Samadi’s replay of the τ²-bench telecom simulation, GPT-4.1 passed 156 times in 456 runs. Those passes covered only 57 of the 114 tasks.
+
+Assume $1 per run. Paying for all four runs of every task costs $456. That is $2.92 per successful run and $8.00 per distinct task completed. The other 57 tasks still need work.
+
+Suppose you can verify success immediately and stop at the first pass. In recorded order that takes 311 runs, or $5.46 for each of the same 57 tasks. Reordering the four runs in all 24 ways gives 310 to 321 billable runs.
+
+This example reuses recorded scores and assumes one passing result is enough. It excludes the cost of checking and finishing failed tasks. Keep the repeated runs when measuring consistency.
+
+Check all 96 comparisons (CSV) · Recorded pass patterns · Barres et al. · original benchmark
+
+Which studies share test data? · Include human review in the bill
 
 ## Which AI agent costs less after people finish the remaining tasks?
 

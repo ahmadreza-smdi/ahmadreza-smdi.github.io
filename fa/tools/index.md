@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/tools/"
 language: "fa"
 title: "ابزارهای ارزیابی هوش مصنوعی در کسب‌وکار | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T14:03:41+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T15:29:03+03:30"}]
 ---
 
 # ابزارهای ارزیابی هوش مصنوعی در کسب‌وکار
@@ -23,6 +23,8 @@ dates: [{"entity": "https://a-samadi.com/fa/tools/#page", "datePublished": "2026
 - [ادعاهای فروشنده و داده‌ها](https://a-samadi.com/fa/tools/#trial)
 
 - [مقایسهٔ دو مدل با دقت برابر](https://a-samadi.com/fa/tools/#same-score)
+
+- [شمارش کارهای موفق بدون تکرار](https://a-samadi.com/fa/tools/#cost-per-task)
 
 [هزینه‌های خودتان را مقایسه کنید](https://a-samadi.com/fa/tools/ai-agent-cost-calculator/)
 
@@ -65,6 +67,20 @@ dates: [{"entity": "https://a-samadi.com/fa/tools/#page", "datePublished": "2026
 [بازبینی انسانی به تفکیک کار](https://a-samadi.com/fa/tools/ai-agent-review-budget/) · در یک مثال، ظرفیت ۹۷ بررسی برای تیم مشترک کافی است. با سهم جداگانه، همان کارها به ۱۰۱ بررسی نیاز دارند. اثر گروه‌بندی کارهای خودتان را بسنجید.
 
 هزینهٔ همهٔ تلاش‌ها و بازبینی انسانی را با هم جمع کنید و بر تعداد نتایج پذیرفته‌شدهٔ یکتا تقسیم کنید. برای هر دو گزینه نوع کار و معیار پذیرش را ثابت نگه دارید. اگر هیچ نتیجه‌ای پذیرفته نشد، هزینهٔ واحد قابل محاسبه نیست.
+
+## وقتی یک آزمون چهار بار اجرا می‌شود، هزینهٔ هر کار انجام‌شده چقدر است؟
+
+کل هزینه را بر تعداد کارهای متفاوتی تقسیم کنید که دست‌کم یک بار موفق بوده‌اند. در بازپخش احمدرضا صمدی از شبیه‌سازی مخابراتی τ²-bench، مدل GPT-4.1 در ۴۵۶ اجرا، ۱۵۶ بار موفق شد. این موفقیت‌ها فقط به ۵۷ کار از ۱۱۴ کار مربوط بودند.
+
+اگر هر اجرا یک دلار هزینه داشته باشد، چهار اجرای هر کار در مجموع ۴۵۶ دلار هزینه دارد. سهم هر اجرای موفق ۲٫۹۲ دلار و سهم هر کار انجام‌شده بدون احتساب تکرار ۸٫۰۰ دلار است. ۵۷ کار دیگر هنوز انجام نشده‌اند.
+
+فرض کنید موفقیت را همان لحظه تشخیص می‌دهید و کار را بعد از اولین موفقیت تکرار نمی‌کنید. با ترتیب ثبت‌شده، حل همان ۵۷ کار با ۳۱۱ اجرا ممکن بود، یعنی ۵٫۴۶ دلار برای هر کار انجام‌شده. در ۲۴ ترتیب ممکن، تعداد اجراهای قابل‌پرداخت بین ۳۱۰ و ۳۲۱ بود.
+
+در این مثال از امتیازهای ثبت‌شده استفاده کرده‌ام و یک موفقیت را کافی گرفته‌ام. هزینهٔ بازبینی و تکمیل کارهای ناموفق در محاسبه نیامده است. برای سنجش ثبات عملکرد، نتیجهٔ همهٔ اجراها را نگه دارید.
+
+[بررسی هر ۹۶ مقایسه (CSV)](https://a-samadi.com/tools/ai-repeat-cost.csv) · [الگوهای ثبت‌شدهٔ موفقیت](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-evidence-v1.0.0/references/patterns.csv) · [آزمون اصلی از Barres و همکاران](https://arxiv.org/abs/2506.07982)
+
+[کدام تحلیل‌ها دادهٔ آزمون مشترک دارند؟](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/cost-sources-v1.0.0/guide/README.fa.md) · [محاسبه با احتساب زمان بازبینی انسانی](https://a-samadi.com/fa/studies/business-ai/#cost)
 
 ## با احتساب کار باقی‌مانده، کدام عامل هوش مصنوعی ارزان‌تر است؟
 

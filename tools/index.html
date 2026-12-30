@@ -27,7 +27,7 @@
       "name": "AI evaluation tools for business",
       "description": "Choose a business AI calculator by the records you have. Compare cost per accepted task, plan human review or check agent errors with Ahmadreza Samadi.",
       "datePublished": "2026-12-29T22:11:46+03:30",
-      "dateModified": "2026-12-30T14:03:41+03:30",
+      "dateModified": "2026-12-30T15:29:03+03:30",
       "breadcrumb": {
         "@id": "https://a-samadi.com/tools/#breadcrumbs"
       },
@@ -245,7 +245,7 @@
 </div>
 <div class="pair">
 <section class="sheet"><h2>What do you need to check?</h2>
-<ol><li><a href="#cost">Cost and review time</a></li><li><a href="#agents">Agent errors and repeat tests</a></li><li><a href="#files">Documents and search</a></li><li><a href="#trial">Supplier claims and data</a></li><li><a href="#same-score">Compare models with equal accuracy</a></li></ol>
+<ol><li><a href="#cost">Cost and review time</a></li><li><a href="#agents">Agent errors and repeat tests</a></li><li><a href="#files">Documents and search</a></li><li><a href="#trial">Supplier claims and data</a></li><li><a href="#same-score">Compare models with equal accuracy</a></li><li><a href="#cost-per-task">Count successful tasks once</a></li></ol>
 <p><a href="https://a-samadi.com/tools/ai-agent-cost-calculator/">Compare your own costs</a></p></section>
 <section class="summary" id="example"><h2>The cheaper attempt costs more</h2>
 <p>In this fictional pilot, two agents handle the same 100 requests. I count retries in the bill and each accepted result once. Review costs 50 cents a minute.</p>
@@ -268,6 +268,13 @@
 <p><strong><a href="https://a-samadi.com/tools/ai-review-capacity/">Human review capacity</a></strong> · You know when each batch is due. See which deadlines you would miss even if the total hours look sufficient.</p>
 <p><strong><a href="https://a-samadi.com/tools/ai-agent-review-budget/">Human review per AI task</a></strong> · One team can cover 97 checks, but fixed allowances for the same tasks require 101. Test which reviewers can share work.</p>
 <p class="note">Add the cost of all attempts and human review. Divide by the number of distinct accepted results. Use the same task and acceptance rule for both offers. If none pass, the unit cost is undefined.</p></section>
+<section id="cost-per-task"><h2>How much does one completed AI task cost when a test runs four times?</h2>
+<p>Divide the full bill by the number of different tasks that passed at least once. In Ahmadreza Samadi’s replay of the τ²-bench telecom simulation, GPT-4.1 passed 156 times in 456 runs. Those passes covered only 57 of the 114 tasks.</p>
+<p>Assume $1 per run. Paying for all four runs of every task costs $456. That is $2.92 per successful run and $8.00 per distinct task completed. The other 57 tasks still need work.</p>
+<p>Suppose you can verify success immediately and stop at the first pass. In recorded order that takes 311 runs, or $5.46 for each of the same 57 tasks. Reordering the four runs in all 24 ways gives 310 to 321 billable runs.</p>
+<p>This example reuses recorded scores and assumes one passing result is enough. It excludes the cost of checking and finishing failed tasks. Keep the repeated runs when measuring consistency.</p>
+<p><a href="https://a-samadi.com/tools/ai-repeat-cost.csv">Check all 96 comparisons (CSV)</a> · <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-evidence-v1.0.0/references/patterns.csv">Recorded pass patterns</a> · <a href="https://arxiv.org/abs/2506.07982">Barres et al. · original benchmark</a></p>
+<p><a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/cost-sources-v1.0.0/guide/README.md">Which studies share test data?</a> · <a href="https://a-samadi.com/studies/business-ai/#cost">Include human review in the bill</a></p></section>
 <section id="finish"><h2>Which AI agent costs less after people finish the remaining tasks?</h2>
 <p>In this fictional pilot, A costs $22.80 for 76 accepted requests. B costs $18 for 75. If every unfinished job costs the same to complete, A needs to save more than $4.80 on that extra job to win.</p>
 <p>Suppose each remaining job costs $5 to $6. If both agents passed the same 75 requests and A passed one more, A saves $0.20 to $1.20 across the batch.</p>
