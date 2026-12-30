@@ -69,6 +69,7 @@ BUSINESS_PATHS = (
     'tools/ai-support-retest/',
     'tools/ai-pilot-checklist/',
     'tools/business-ai-data/',
+    'tools/ai-agent-review-budget/',
     'tools/compare-review-queues/',
     'tools/compare-ai-models/',
     'tools/ai-use-by-technology/',
@@ -93,6 +94,13 @@ BUSINESS_PATHS = (
 # Keep findings, scope and caveats together. Check every sentence against visible
 # source copy. A missing qualification needs review, never silent removal.
 SOURCE_NOTES = {
+    'tools/ai-agent-review-budget/': (
+        'For 68 simulated retail tasks that passed four times, a shared team needed capacity for 97 checks per trial. With a fixed allowance for each task, the team needed room for 101. Both plans cover exactly the same order change requests.',
+        'In the Claude 3.7 Sonnet retail simulation, 68 tasks passed all four times. Each trial had 97 requests to change orders across those tasks. Allow one check per request, including retries. Choose the rule that fits your team.',
+        'Keep the same model and include all 114 tasks. The busiest trial had 185 requests. Reserving each task’s own peak required 201 slots per trial. Use the complete workload when you plan a pilot.',
+        'I compared 1,824 simulated retail runs from the June 2025 τ²-bench archive. Each of four configurations faced the same 114 tasks four times. The data files show all tasks and the subset that passed every time for each configuration.',
+        'These are hypothetical checks on attempted changes. No reviewer was timed. The comparison assumes equal effort per check and cannot predict staffing needs, future peaks or required approvals.',
+    ),
     'tools/compare-review-queues/': (
         'To find which rule sends more errors to a person, check the cases that change lists. In my property test, I knew the outcomes on the current list. It took 25 more checks to establish a tie. The 87 files outside both lists could not change it.',
         'I used 157 historical sales in Taiwan. Each unit price estimate was the median of the five nearest earlier sales. A large error was a gap of at least 20% of the recorded unit price. Both rules selected 45 estimates across four periods.',
@@ -354,6 +362,7 @@ SOURCE_NOTES = {
     ),
 }
 STUDY_FILES = {
+    'tools/ai-agent-review-budget/': ('groups.csv', 'budgets.csv', 'Samadi-AI-Review-Budget-1.0.zip'),
     'tools/compare-review-queues/': ('examples.csv', 'remaining.csv'),
     'tools/compare-ai-models/': ('example.csv', 'weights.csv', 'directions.csv', 'shop.csv'),
     'tools/ai-api-cost-calculator/': ('fee-limits.csv', 'rollover-fees.csv'),

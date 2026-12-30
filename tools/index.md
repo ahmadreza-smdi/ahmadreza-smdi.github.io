@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/tools/"
 language: "en"
 title: "AI evaluation tools for business | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T06:29:54+03:30"}]
+dates: [{"entity": "https://a-samadi.com/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T07:28:48+03:30"}]
 ---
 
 # AI evaluation tools for business
@@ -45,6 +45,8 @@ A costs 30 cents per accepted result. B costs 24 cents and delivers one fewer ac
 [Check for duplicate charges](https://a-samadi.com/tools/ai-duplicate-charges/) · A summary and its line items both appear on the bill. Find which repeated entries could change the cheaper offer.
 
 [Human review capacity](https://a-samadi.com/tools/ai-review-capacity/) · You know when each batch is due. See which deadlines you would miss even if the total hours look sufficient.
+
+[Human review per AI task](https://a-samadi.com/tools/ai-agent-review-budget/) · One team can cover 97 checks, but fixed allowances for the same tasks require 101. Test which reviewers can share work.
 
 Add the cost of all attempts and human review. Divide by the number of distinct accepted results. Use the same task and acceptance rule for both offers. If none pass, the unit cost is undefined.
 

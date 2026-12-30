@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/tools/ai-pilot-checklist/"
 language: "en"
 title: "AI pilot checklist for buyers | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/tools/ai-pilot-checklist/#tool", "dateModified": "2026-12-29T23:32:21+03:30"}]
+dates: [{"entity": "https://a-samadi.com/tools/ai-pilot-checklist/#tool", "dateModified": "2026-12-30T07:28:48+03:30"}]
 ---
 
 # AI pilot checklist for buyers
@@ -97,6 +97,8 @@ Across four historical retail lists, adding spending history identified 6 more r
 Ask for the IDs of the cases each system sent to a person. In a simulation with 3080 support requests, A referred 843 and B referred 857. Both referred 626 of the same requests. Suppose one reviewer makes 15 mistakes and gets the rest right. If all the mistakes fall on shared cases, A finishes with 14 more correct answers. Move the mistakes to cases only A referred and B wins by one. [Check the handoff calculation for split 4 at 90%](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/handoff-audit-v1.0.0/examples/handoffs/README.md)
 
 [Ask for counts by shift. Test the busiest shift in the AI review calculator](https://a-samadi.com/tools/ai-review-capacity/#example)
+
+A spare slot helps only if another task can use it in time. [Compare shared and separate review budgets for 68 tasks.](https://a-samadi.com/tools/ai-agent-review-budget/)
 
 [How many runs need review if the tool returns 280 errors?](https://a-samadi.com/tools/ai-tool-error-rate/)
 
