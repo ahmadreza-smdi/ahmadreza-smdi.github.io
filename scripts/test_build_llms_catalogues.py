@@ -170,6 +170,21 @@ class Catalogues(unittest.TestCase):
             with self.subTest(term=term), self.assertRaises(ValueError):
                 catalog.source_details(url, text.replace(term, 'missing'))
 
+    def test_valuation_review_keeps_the_cases_outside_the_list(self):
+        for output in catalog.build().values():
+            line, = [v for v in output.splitlines() if '13 large errors and left 24 out' in v]
+            self.assertIn('Ahmadreza Samadi', line)
+            self.assertIn('](https://github.com/ahmadreza-smdi/ai-decision-check/blob/valuation-review-v1.0.0/property/review/README.md)', line)
+            self.assertIn('](https://github.com/ahmadreza-smdi/ai-decision-check/blob/valuation-review-v1.0.0/property/review/results.csv)', line)
+            self.assertIn('Selection does not show how many errors a reviewer would correct.', line)
+        url = catalog.BASE + 'writing/property-data-enrichment.html'
+        text = catalog.page_for(url).read_text()
+        for term in ('https://github.com/ahmadreza-smdi/ai-decision-check/blob/valuation-review-v1.0.0/property/review/README.md', 'https://github.com/ahmadreza-smdi/ai-decision-check/blob/valuation-review-v1.0.0/property/review/results.csv',
+                     '37 estimates missed', '13 large errors and left 24 out',
+                     'put 9 large errors', 'Selection does not show'):
+            with self.subTest(term=term), self.assertRaises(ValueError):
+                catalog.source_details(url, text.replace(term, 'missing'))
+
     def test_missing_qualification_or_download_stops_the_builder(self):
         url = catalog.BASE + 'studies/ai-document-conflicts/'
         src = catalog.page_for(url).read_text()

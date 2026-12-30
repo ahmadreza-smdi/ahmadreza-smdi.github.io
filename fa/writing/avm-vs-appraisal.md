@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/writing/avm-vs-appraisal.html"
 language: "fa"
 title: "تفاوت مدل ارزش‌گذاری خودکار ملک و ارزیابی کارشناس چیست؟"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/writing/avm-vs-appraisal.html#article", "datePublished": "2026-10-20T18:56:08+03:30", "dateModified": "2026-12-30T04:43:55+03:30"}, {"entity": "https://a-samadi.com/fa/writing/avm-vs-appraisal.html", "dateModified": "2026-12-30T04:43:55+03:30"}, {"entity": "https://a-samadi.com/fa/writing/avm-vs-appraisal.html", "dateModified": "2026-12-30T04:43:55+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/writing/avm-vs-appraisal.html#article", "datePublished": "2026-10-20T18:56:08+03:30", "dateModified": "2026-12-30T06:04:13+03:30"}, {"entity": "https://a-samadi.com/fa/writing/avm-vs-appraisal.html", "dateModified": "2026-12-30T06:04:13+03:30"}, {"entity": "https://a-samadi.com/fa/writing/avm-vs-appraisal.html", "dateModified": "2026-12-30T06:04:13+03:30"}]
 ---
 
 داده برای تصمیم‌های ملکی
@@ -79,6 +79,12 @@ RICS طیفی از دخالت خودکار و انسانی را در ارزیا�
 برای این آزمایش از [داده‌های تاریخی تایوان در آرشیو UCI](https://doi.org/10.24432/C5J30W) استفاده کردم. مبنای هر برآورد، میانهٔ قیمت هر واحد مساحت در پنج معاملهٔ نزدیک از دوره‌های پیشین بود. در ۱۱۱ مورد از ۱۵۷ آزمون، دست‌کم دو معامله مختصات یکسان داشتند. در ۲۶ آزمون، مختصات هر پنج معامله یکی بود.
 
 وقتی از هر یک از پنج موقعیت نزدیک فقط آخرین معاملهٔ پیشین را برداشتم، قدر مطلق خطا در ۲۸ آزمون کمتر و در ۵۲ آزمون بیشتر شد. در ۷۷ آزمون تغییری نکرد. [معامله‌های مبنای هر برآورد را ببینید](https://github.com/ahmadreza-smdi/ai-decision-check/blob/comparable-sales-v1.0.0/property/comparables/README.fa.md). پیش از حذف یک رکورد، شناسه و تاریخ معامله را بررسی کنید. مختصات مشترک برای تشخیص تکراری بودن معامله کافی نیست. این آزمایش فقط فاصله را در نظر می‌گیرد و قیمت روز ملک را تعیین نمی‌کند.
+
+### اگر فقط برای بازبینی ۲۹ برآورد قیمت ملک وقت داشته باشیم، کدام را بررسی کنیم؟
+
+در [آزمایش اولویت بازبینی](https://github.com/ahmadreza-smdi/ai-decision-check/blob/valuation-review-v1.0.0/property/review/README.fa.md) با ۱۵۷ معاملهٔ تاریخی تایوان، ۳۷ برآورد دست‌کم ۲۰٪ با قیمت ثبت‌شده اختلاف داشتند. وقتی پرونده‌ها را بر اساس فاصله تا پنجمین معاملهٔ نزدیک، از دور به نزدیک مرتب کردم، ۱۳ خطای بزرگ به فهرست ۲۹تایی رسید و ۲۴ خطا بیرون ماند.
+
+اگر به‌جای فاصله، اختلاف بیشترین و کمترین قیمت پنج معامله را ملاک بگیریم، [تعداد خطاهای بزرگ در فهرست به ۹ می‌رسد](https://github.com/ahmadreza-smdi/ai-decision-check/blob/valuation-review-v1.0.0/property/review/results.csv). دو فهرست فقط ۸ پروندهٔ مشترک داشتند. برای سنجش کیفیت برآورد، نمونه‌ای از پرونده‌های کنارگذاشته‌شده را هم بررسی کنید. این آزمایش نشان نمی‌دهد کارشناس چند خطا را اصلاح می‌کند.
 
 ### پیش از مقایسهٔ قیمت‌ها، چطور پروندهٔ درست را پیدا کنیم؟
 
