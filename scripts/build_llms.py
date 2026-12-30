@@ -140,6 +140,11 @@ SOURCE_NOTES = {
         'The new files actually had 8 large errors and 17 other estimates. Each list selected 15 large errors. With even one new label missing, the tie was still uncertain. Checking outside both lists revealed 14 more large errors that neither rule selected.',
     ),
     'tools/compare-ai-models/': (
+        'Ask for the old and new predictions on the same case IDs. Choose a case that must pass before you see the scores. If its result is missing, leave the decision open.',
+        'Please return one row per case with its ID, expected team, current team and proposed team. Include failed and unanswered cases. Flag any previously correct case that now goes to the wrong team. Show the result for the stop-shipment request separately.',
+        'In Ahmadreza Samadi’s fictional shop test, 12 of 243 possible routing lists matched the same report. Only 6 sent X1 to the order desk.',
+        'The report says three correct, four changes and one change between two wrong teams. The original model got two right. Each ticket has one correct team and three possible destinations. These counts describe possible lists, not the odds of a failure.',
+        'I checked the same question on two simple classifiers using 3080 English BANKING77 requests. Switching from B to A added 15 correct routes overall, with 125 fixes and 110 previously correct routes lost. The counts cannot tell you how serious each mistake was.',
         'Test both models on the same requests. For each type, multiply the share each model gets right by the number of requests you expect. Add the two results for each model.',
         'The shop tests each model on 100 delivery questions and 100 returns. Model A gets 95 deliveries and 70 returns right. Model B gets 85 deliveries and 90 returns right. B leads by 10 correct answers on the test.',
         'The shop expects 800 delivery questions and 200 returns. Model A would get about 900 right and B about 860. The advantage on deliveries now matters more.',
@@ -215,6 +220,7 @@ SOURCE_NOTES = {
         'Would both AI answers meet a three-source rule? In Ahmadreza Samadi’s test with one assistant, both replies passed for 18 of 24 questions when repeated citations counted, 10 when each URL counted once and 5 when each host counted once. Different hosts can publish the same report.',
     ),
     'tools/ai-pilot-checklist/': (
+        'An AI upgrade fixes two mistakes and introduces one. Which customer loses the right answer? Ask for the case ID before accepting the score.',
         'Review seven claims before buying an AI system. For each one, choose whether you need evidence, have checked it or can leave it out of this pilot.',
         'Examples use fictional scenarios, DocuBench document scores and historical UCI Online Retail records. They come from separate tests.',
         'This checklist organizes questions. It cannot certify a supplier or predict savings.',
@@ -408,7 +414,7 @@ STUDY_FILES = {
     'tools/mrr-calculator/': ('example.csv', 'depths.csv', 'Samadi-Search-Ranks-1.0.zip'),
     'tools/ai-agent-review-budget/': ('groups.csv', 'budgets.csv', 'Samadi-AI-Review-Budget-1.0.zip'),
     'tools/compare-review-queues/': ('examples.csv', 'remaining.csv', 'review-capacity.csv', 'property-sources.ris', 'next-reviews.ris', 'Samadi-Next-Reviews-1.0.zip'),
-    'tools/compare-ai-models/': ('example.csv', 'weights.csv', 'directions.csv', 'shop.csv'),
+    'tools/compare-ai-models/': ('example.csv', 'weights.csv', 'directions.csv', 'shop.csv', 'supplier-cases.csv', 'Samadi-AI-Vendor-Questions-1.0.zip'),
     'tools/ai-api-cost-calculator/': ('fee-limits.csv', 'rollover-fees.csv'),
     'tools/ai-use-by-technology/': ('Samadi-EU-AI-Technology-2026.zip', 'technology-use.csv', 'country-pairs.csv', 'samadi-ai-use-en.ris'),
     'tools/ai-tool-error-rate/': ('Samadi-Tool-Rates-1.0.zip', 'rates.csv'),

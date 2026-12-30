@@ -28,14 +28,15 @@
       "name": "مقایسه دو مدل هوش مصنوعی برای پشتیبانی مشتری",
       "description": "چطور دو مدل هوش مصنوعی را برای پشتیبانی مشتری مقایسه کنیم؟ احمدرضا صمدی با مثال ارسال و مرجوعی کالا نشان می‌دهد چه زمانی نتیجهٔ آزمون عوض می‌شود.",
       "datePublished": "2026-12-30T05:26:16+03:30",
-      "dateModified": "2026-12-30T14:27:46+03:30",
+      "dateModified": "2026-12-30T19:24:45+03:30",
       "breadcrumb": {
         "@id": "https://a-samadi.com/fa/tools/compare-ai-models/#breadcrumbs"
       },
       "citation": [
         "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/routing-mix-v1.0.0/examples/mix/README.fa.md",
         "https://aclanthology.org/2020.nlp4convai-1.5/",
-        "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/misroutes-v1.0.0/examples/misroutes/README.fa.md"
+        "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/misroutes-v1.0.0/examples/misroutes/README.fa.md",
+        "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/negative-flips-v1.0.0/examples/negative-flips/README.fa.md"
       ],
       "translationOfWork": {
         "@id": "https://a-samadi.com/tools/compare-ai-models/#page"
@@ -130,7 +131,7 @@
 <h1>مقایسه دو مدل هوش مصنوعی برای پشتیبانی مشتری</h1>
 <p>هر دو مدل را روی درخواست‌های یکسان امتحان کنید. در هر دسته، نسبت پاسخ درست هر مدل را در تعداد درخواست‌های مورد انتظار ضرب کنید. برای هر مدل حاصل دو دسته را با هم جمع کنید.</p>
 <p class="note"><a href="https://a-samadi.com/fa/about.html">احمدرضا صمدی</a> · دسته‌بندی درخواست‌های پشتیبانی</p>
-<p><a href="https://a-samadi.com/fa/tools/compare-ai-models/#cases">سه حالت را امتحان کنید</a> · <a href="https://a-samadi.com/fa/tools/compare-ai-models/#example">روش محاسبه</a> · <a href="https://a-samadi.com/fa/tools/compare-ai-models/#research">مشاهدهٔ پژوهش</a> · <a href="https://a-samadi.com/fa/tools/compare-ai-models/#error-cost">هزینهٔ اصلاح خطا</a></p></div>
+<p><a href="https://a-samadi.com/fa/tools/compare-ai-models/#cases">سه حالت را امتحان کنید</a> · <a href="https://a-samadi.com/fa/tools/compare-ai-models/#example">روش محاسبه</a> · <a href="https://a-samadi.com/fa/tools/compare-ai-models/#research">مشاهدهٔ پژوهش</a> · <a href="https://a-samadi.com/fa/tools/compare-ai-models/#error-cost">هزینهٔ اصلاح خطا</a> · <a href="https://a-samadi.com/fa/tools/compare-ai-models/#supplier">مدرک لازم پیش از تغییر مدل</a></p></div>
 <div class="pair">
 <section class="sheet" id="cases"><h2>برای ۱٬۲۰۰ درخواست کدام مدل را انتخاب می‌کنید؟</h2>
 <p>هر حالت را باز کنید تا نتیجه را ببینید. فقط سهم دو موضوع ارسال و مرجوعی تغییر می‌کند. تعداد پاسخ‌های درست برای یک فروشگاه فرضی برآورد شده است.</p>
@@ -155,6 +156,19 @@
 <p>حالا فقط وقتی پنج واحد حساب کنید که درخواست نامرتبط به تیم شارژ خودکار برسد. مدل A به‌اشتباه ۸ درخواست به این تیم فرستاد و مدل B هم ۴ درخواست. با افزودن چهار واحد برای هر مورد، هزینهٔ A به ۶۵۱ و هزینهٔ B به ۶۵۰ می‌رسد. اگر هزینهٔ این خطا ۴٫۷۵ برابر هزینهٔ معمول باشد، هر دو به ۶۴۹ واحد می‌رسند.</p>
 <p>با فرض هزینهٔ پنج‌برابری، در ۱۰ موضوع از ۷۷ موضوع انتخاب مدل ارزان‌تر با تغییر روش محاسبه عوض شد. هر بار فقط یک موضوع را بررسی کردیم. هزینه‌ها فرضی‌اند. پیش از انتخاب مدل، زمانی را که هر تیم برای اصلاح همان خطاها صرف می‌کند اندازه بگیرید.</p>
 <p><a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/misroutes-v1.0.0/examples/misroutes/README.fa.md">مطالعه و روش محاسبه</a> · <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.csv">همهٔ مقایسه‌ها (CSV)</a> · <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.html">دانلود ماشین‌حساب آفلاین هزینهٔ خطا</a></p></section>
+<section id="supplier">
+<h2>پیش از تغییر مدل از فروشندهٔ هوش مصنوعی چه بخواهم؟</h2>
+<p>پیش‌بینی مدل فعلی و مدل جدید را برای همان شناسه‌ها بخواهید. قبل از دیدن امتیازها یک مورد را انتخاب کنید که پاسخ آن حتماً باید درست باشد. اگر نتیجهٔ آن را ندادند، تصمیم را باز بگذارید.</p>
+<p><strong>متن آماده برای فروشنده</strong></p>
+<p>لطفاً برای هر درخواست یک ردیف با شناسه، تیم مورد انتظار، تیم منتخب مدل فعلی و تیم منتخب مدل جدید بدهید. موارد ناموفق و بی‌پاسخ را هم بیاورید. هر موردی را که قبلاً درست بود و حالا به تیم اشتباه می‌رود مشخص کنید. نتیجهٔ درخواست توقف ارسال را جداگانه نشان دهید.</p>
+<p><a href="https://a-samadi.com/tools/compare-ai-models/Samadi-AI-Vendor-Questions-1.0.zip" download>متن درخواست از فروشنده، پنج پرونده و کاربرگ چاپی (ZIP)</a></p>
+<p>در یک فروشگاه فرضی، دست‌کم سه درخواست از پنج درخواست باید به تیم درست برسد. درخواست توقف ارسال با شناسهٔ X1 هم حتماً باید به تیم سفارش‌ها برسد. هر دو مدل پیشنهادی سه پاسخ درست دارند، دو اشتباه را اصلاح می‌کنند و یک پاسخ درست قبلی را از دست می‌دهند. کدام مدل هر دو شرط را دارد؟</p>
+<p>گزینهٔ اول X1 را به تیم ارسال می‌فرستد و پرسش تاریخ تحویل X5 را نزد همان تیم نگه می‌دارد. گزینهٔ دوم هر دو را به تیم سفارش‌ها می‌فرستد.</p>
+<details><summary><strong>بررسی دو درخواست</strong></summary><p>فقط گزینهٔ دوم هر دو شرط را دارد. در این گزینه X5 به تیم اشتباه می‌رسد، اما X1 به تیمی می‌رسد که هنوز می‌تواند سفارش را متوقف کند. از امتیاز کلی نمی‌توان فهمید کدام درخواست از دست رفته است.</p></details>
+<p>در آزمون فروشگاه فرضی احمدرضا صمدی، از ۲۴۳ فهرست ممکن، ۱۲ فهرست با یک گزارش واحد سازگار بود. فقط ۶ فهرست، درخواست X1 را به تیم سفارش‌ها می‌فرستاد. <a href="https://a-samadi.com/tools/compare-ai-models/supplier-cases.csv">همهٔ فهرست‌ها (CSV)</a></p>
+<p>گزارش از سه پاسخ درست، چهار تغییر و یک جابه‌جایی بین دو تیم اشتباه خبر می‌دهد. مدل اولیه دو پاسخ درست داشت. برای هر درخواست از سه تیم فقط یکی درست است. این شمارش احتمال خطا را نشان نمی‌دهد.</p>
+<p>همین پرسش را روی دو مدل سادهٔ دسته‌بندی با ۳۰۸۰ درخواست انگلیسی مجموعهٔ BANKING77 بررسی کردم. با تغییر از مدل B به A، تعداد کل پاسخ‌های درست ۱۵ مورد بیشتر شد. مدل جایگزین ۱۲۵ اشتباه را اصلاح کرد و ۱۱۰ پاسخ درست قبلی را از دست داد. این اعداد شدت هر اشتباه را نشان نمی‌دهند. <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/negative-flips-v1.0.0/examples/negative-flips/README.fa.md">بررسی نتایج تطبیق‌یافته</a> · <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/negative-flips-v1.0.0/Samadi-Negative-Flips.html">محاسبهٔ آفلاین پاسخ‌های ازدست‌رفته</a></p>
+</section>
 <section id="decision"><h2>قبل از تغییر مدل چه چیزی را بررسی کنیم؟</h2>
 <p>گاهی هزینهٔ یک اشتباه نادر از اصلاح چندین خطای عادی بیشتر است. خطاهای مهم را جدا بررسی کنید. اگر اختلاف کم است یا ترکیب کار تغییر کرده، آزمون را روی درخواست‌های تازه تکرار کنید. در این محاسبه فرض کرده‌ایم دقت هر دسته ثابت می‌ماند.</p>
 <p><a href="https://a-samadi.com/fa/tools/">همهٔ ابزارهای هوش مصنوعی کسب‌وکار</a> · <a href="https://a-samadi.com/fa/tools/ai-review-capacity/">برآورد زمان بازبینی انسانی</a></p></section></div>
