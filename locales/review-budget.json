@@ -76,6 +76,24 @@
         "source": "Matched trial study",
         "bad": "Check the five numbers on line",
         "empty": "Use between 1 and 1000 lines."
+      },
+      "stress": {
+        "jump": "Try a limit of 180",
+        "question": "Can a team handle 180 reviews if the busiest trial needed 179?",
+        "finding": "All four recorded trials fit. In Ahmadreza Samadi’s stress test of the GPT-4.1 retail simulation, swapping two counts for a single task raises the peak from {observed} to {one} checks. The four trials still total {total} requests.",
+        "setup": "Count every request to change an order, including retries. The {tasks} tasks produced {start}, {observed}, {third} and {fourth} requests across four trials. You can swap two trial counts once per task. Choose a limit to see the fewest tasks needed to exceed it.",
+        "one": "{cap} checks",
+        "oneAnswer": "One task is enough. T096 had no requests in trial 2 and {gain} in trial 4. Exchange those counts and the second trial has {one} requests, {gap} over the limit. Trial 4 drops to {shifted}.",
+        "two": "{one} checks",
+        "twoAnswer": "Two tasks are needed. A peak of {one} still fits. After T096, make the same swap for T020, which had one request in trial 2 and three in trial 4. The second trial now needs {two} checks.",
+        "ceiling": "{ceiling} checks",
+        "ceilingAnswer": "No swap can take these counts above {ceiling}. That is the sum of each task’s highest count. A future task or a new request count can exceed this bound.",
+        "limits": "The rearranged peaks are hypothetical. The swaps may break real dependencies between tasks. They cannot tell you how likely an overload is or how long reviews take.",
+        "source": "Read the study",
+        "how": "Method",
+        "csv": "All limits (CSV)",
+        "test": "Try your own four counts per task offline (ZIP)",
+        "cite": "Cite the test and τ²-bench (RIS)"
       }
     },
     "fa": {
@@ -148,6 +166,24 @@
         "source": "مطالعهٔ اجرای تکراری",
         "bad": "پنج عدد این سطر را بررسی کنید",
         "empty": "۱ تا ۱۰۰۰ سطر وارد کنید."
+      },
+      "stress": {
+        "jump": "آزمون ظرفیت ۱۸۰ بازبینی",
+        "question": "اگر در شلوغ‌ترین نوبت ۱۷۹ درخواست داشتیم، ظرفیت ۱۸۰ بازبینی کافی است؟",
+        "finding": "برای هر چهار نوبت ثبت‌شده کافی بود. در آزمون احمدرضا صمدی روی داده‌های شبیه‌سازی فروشگاه با GPT-4.1، جابه‌جایی دو عدد در یک کار، بیشترین تعداد بازبینی را از {observed} به {one} می‌رساند. مجموع چهار نوبت همچنان {total} درخواست است.",
+        "setup": "هر درخواست تغییر سفارش، حتی تلاش دوباره، یک بازبینی می‌خواهد. در چهار نوبت اجرای {tasks} کار، به‌ترتیب {start}، {observed}، {third} و {fourth} درخواست ثبت شد. در هر کار فقط یک بار می‌توان جای تعداد درخواست‌های دو نوبت را عوض کرد. یک ظرفیت را انتخاب کنید تا ببینید برای عبور از آن حداقل چند کار باید تغییر کند.",
+        "one": "{cap} بازبینی",
+        "oneAnswer": "یک کار کافی است. در کار T096، نوبت دوم هیچ درخواستی نداشت و نوبت چهارم {gain} درخواست داشت. با جابه‌جایی این دو عدد، تعداد درخواست‌های نوبت دوم به {one} می‌رسد، یعنی {gap} درخواست بیش از ظرفیت. تعداد نوبت چهارم به {shifted} می‌رسد.",
+        "two": "{one} بازبینی",
+        "twoAnswer": "حداقل دو کار باید تغییر کند. با {one} درخواست هنوز از ظرفیت عبور نکرده‌ایم. بعد از T096، همین جابه‌جایی را برای T020 انجام دهید. این کار در نوبت دوم یک درخواست و در نوبت چهارم سه درخواست داشت. حالا نوبت دوم به {two} بازبینی نیاز دارد.",
+        "ceiling": "{ceiling} بازبینی",
+        "ceilingAnswer": "با این داده‌ها هیچ جابه‌جایی از {ceiling} فراتر نمی‌رود. این عدد از جمع بیشترین تعداد درخواست هر کار به دست می‌آید. در آینده با کارهای تازه یا تعداد درخواست‌های متفاوت ممکن است از این سقف عبور کنید.",
+        "limits": "نتیجهٔ جابه‌جایی‌ها فرضی است. جابه‌جایی می‌تواند وابستگی میان کارها را از بین ببرد. از این محاسبه نمی‌توان احتمال کمبود ظرفیت یا زمان بازبینی را به دست آورد.",
+        "source": "متن پژوهش",
+        "how": "روش محاسبه به انگلیسی",
+        "csv": "همهٔ ظرفیت‌ها (CSV)",
+        "test": "آزمون آفلاین با چهار عدد برای هر کار (ZIP)",
+        "cite": "ارجاع به آزمون و τ²-bench (RIS)"
       }
     },
     "ar": {
@@ -220,10 +256,29 @@
         "source": "دراسة التجارب المتكررة",
         "bad": "تحقق من الأعداد الخمسة في السطر",
         "empty": "أدخل من سطر واحد إلى ١٠٠٠ سطر."
+      },
+      "stress": {
+        "jump": "جرّب سعة ١٨٠ مراجعة",
+        "question": "هل تكفي سعة ١٨٠ مراجعة إذا كان أعلى عدد مسجّل ١٧٩ طلبًا؟",
+        "finding": "كفت السعة للتجارب الأربع المسجّلة. في اختبار أحمدرضا صمدي لبيانات محاكاة متجر باستخدام GPT-4.1، يرفع تبديل عددين في مهمة واحدة الذروة من {observed} إلى {one} مراجعة. يبقى المجموع {total} طلبًا في التجارب الأربع.",
+        "setup": "احسب مراجعة لكل طلب تعديل، بما في ذلك المحاولات المتكررة. سجّلت التجارب الأربع للمهام الـ{tasks} أعدادًا بلغت {start} و{observed} و{third} و{fourth} طلبًا على الترتيب. يمكن تبديل عددين مرة واحدة في كل مهمة. اختر السعة لمعرفة أقل عدد من المهام التي يلزم تغييرها لتجاوزها.",
+        "one": "{cap} مراجعة",
+        "oneAnswer": "تكفي مهمة واحدة. في المهمة T096 لم يُسجَّل أي طلب في التجربة الثانية وسُجّلت {gain} طلبات في الرابعة. بتبديل العددين يصل المجموع في التجربة الثانية إلى {one} طلبًا، أي أكثر من السعة بطلبين. وينخفض في التجربة الرابعة إلى {shifted}.",
+        "two": "{one} مراجعة",
+        "twoAnswer": "يلزم تغيير مهمتين على الأقل. لا تتجاوز {one} مراجعة السعة بعد. كرّر التبديل نفسه للمهمة T020 بعد T096. كان لهذه المهمة طلب واحد في التجربة الثانية وثلاثة في الرابعة. تحتاج التجربة الثانية الآن إلى {two} مراجعة.",
+        "ceiling": "{ceiling} مراجعات",
+        "ceilingAnswer": "لا يمكن لأي تبديل أن يتجاوز {ceiling} مراجعات بهذه الأعداد. نحصل على هذا الحد بجمع أعلى عدد لكل مهمة. قد تتجاوزه مهام جديدة أو أعداد مختلفة في المستقبل.",
+        "limits": "النتائج بعد التبديل افتراضية. قد يغيّر التبديل الترابط الفعلي بين المهام. لا يحدّد هذا الحساب احتمال تجاوز السعة أو زمن المراجعة.",
+        "source": "اقرأ الدراسة",
+        "how": "الطريقة بالإنجليزية",
+        "csv": "جميع حدود السعة (CSV)",
+        "test": "جرّب الحاسبة دون اتصال بأربعة أعداد لكل مهمة (ZIP)",
+        "cite": "استشهد بالاختبار وبحث τ²-bench ‏(RIS)"
       }
     }
   },
   "sources": {
     "groups.csv": "5af32c7cb911c0e3a2e99152a252abc1bf63d4d4c3bbdfb73e1869b657d48bd5"
-  }
+  },
+  "modified": "2026-12-30T10:27:06+03:30"
 }

@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/tools/ai-agent-review-budget/"
 language: "ar"
 title: "كم مراجعة بشرية يحتاج وكيل الذكاء الاصطناعي؟ | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/tools/ai-agent-review-budget/#page", "datePublished": "2026-12-30T07:28:48+03:30", "dateModified": "2026-12-30T07:28:48+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/tools/ai-agent-review-budget/#page", "datePublished": "2026-12-30T07:28:48+03:30", "dateModified": "2026-12-30T10:27:06+03:30"}]
 ---
 
 # كم مراجعة بشرية يحتاج وكيل الذكاء الاصطناعي؟
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/ai-agent-review-budget/#page",
 
 [أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · تقييم وكلاء الذكاء الاصطناعي في البيع بالتجزئة
 
-[قارن ثلاث خطط](https://a-samadi.com/ar/tools/ai-agent-review-budget/#cases) · [تتبّع مهمتين](https://a-samadi.com/ar/tools/ai-agent-review-budget/#example) · [نزّل البيانات](https://a-samadi.com/ar/tools/ai-agent-review-budget/#research)
+[قارن ثلاث خطط](https://a-samadi.com/ar/tools/ai-agent-review-budget/#cases) · [تتبّع مهمتين](https://a-samadi.com/ar/tools/ai-agent-review-budget/#example) · [نزّل البيانات](https://a-samadi.com/ar/tools/ai-agent-review-budget/#research) · [جرّب سعة ١٨٠ مراجعة](https://a-samadi.com/ar/tools/ai-agent-review-budget/#stress)
 
 ## من يستطيع مراجعة الطلب التالي؟
 
@@ -61,6 +61,30 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/ai-agent-review-budget/#page",
 المراجعات افتراضية وقد لا يُنفّذ التغيير المطلوب. لم نقس وقت أي موظف. نفترض أن كل مراجعة تتطلب الجهد نفسه. لا تتنبأ الأرقام بعدد الموظفين أو ذروة الطلبات المقبلة أو الموافقات المطلوبة.
 
 حسب أحمدرضا صمدي السعات بمساعدة الذكاء الاصطناعي. لم تُجرَ مراجعة مستقلة. [دراسة التجارب المتكررة](https://github.com/ahmadreza-smdi/ai-decision-check/blob/936f1843cecc2bed57eb940ef0ff346cdce7acc3/approvals/repeats/README.ar.md) · [ورقة الاختبار الأصلية](https://arxiv.org/abs/2506.07982) · [Sierra Research MIT](https://github.com/ahmadreza-smdi/ai-decision-check/blob/936f1843cecc2bed57eb940ef0ff346cdce7acc3/approvals/Sierra-LICENSE.txt)
+
+## هل تكفي سعة ١٨٠ مراجعة إذا كان أعلى عدد مسجّل ١٧٩ طلبًا؟
+
+كفت السعة للتجارب الأربع المسجّلة. في اختبار أحمدرضا صمدي لبيانات محاكاة متجر باستخدام GPT-4.1، يرفع تبديل عددين في مهمة واحدة الذروة من ١٧٩ إلى ١٨٢ مراجعة. يبقى المجموع ٦٩٦ طلبًا في التجارب الأربع.
+
+احسب مراجعة لكل طلب تعديل، بما في ذلك المحاولات المتكررة. سجّلت التجارب الأربع للمهام الـ١١٤ أعدادًا بلغت ١٧١ و١٧٩ و١٧٥ و١٧١ طلبًا على الترتيب. يمكن تبديل عددين مرة واحدة في كل مهمة. اختر السعة لمعرفة أقل عدد من المهام التي يلزم تغييرها لتجاوزها.
+
+١٨٠ مراجعة
+
+تكفي مهمة واحدة. في المهمة T096 لم يُسجَّل أي طلب في التجربة الثانية وسُجّلت ٣ طلبات في الرابعة. بتبديل العددين يصل المجموع في التجربة الثانية إلى ١٨٢ طلبًا، أي أكثر من السعة بطلبين. وينخفض في التجربة الرابعة إلى ١٦٨.
+
+١٨٢ مراجعة
+
+يلزم تغيير مهمتين على الأقل. لا تتجاوز ١٨٢ مراجعة السعة بعد. كرّر التبديل نفسه للمهمة T020 بعد T096. كان لهذه المهمة طلب واحد في التجربة الثانية وثلاثة في الرابعة. تحتاج التجربة الثانية الآن إلى ١٨٤ مراجعة.
+
+٢٠٧ مراجعات
+
+لا يمكن لأي تبديل أن يتجاوز ٢٠٧ مراجعات بهذه الأعداد. نحصل على هذا الحد بجمع أعلى عدد لكل مهمة. قد تتجاوزه مهام جديدة أو أعداد مختلفة في المستقبل.
+
+النتائج بعد التبديل افتراضية. قد يغيّر التبديل الترابط الفعلي بين المهام. لا يحدّد هذا الحساب احتمال تجاوز السعة أو زمن المراجعة.
+
+[اقرأ الدراسة](https://github.com/ahmadreza-smdi/ai-decision-check/blob/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/README.ar.md) · [الطريقة بالإنجليزية](https://github.com/ahmadreza-smdi/ai-decision-check/blob/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/METHOD.md) · [جميع حدود السعة (CSV)](https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/limits.csv)
+
+[جرّب الحاسبة دون اتصال بأربعة أعداد لكل مهمة (ZIP)](https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/Samadi-Review-Stress-1.0.zip) · [استشهد بالاختبار وبحث τ²-bench ‏(RIS)](https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/references/by-result/stress.ris)
 
 ## كيف أحوّل عدد المراجعات إلى وقت؟
 

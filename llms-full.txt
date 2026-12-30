@@ -4069,7 +4069,7 @@ For 68 simulated retail tasks that passed four times, a shared team needed capac
 
 Ahmadreza Samadi · AI agent evaluation for retail teams
 
-Compare three plans · Check two tasks · Get the data
+Compare three plans · Check two tasks · Get the data · Try a limit of 180
 
 ## Who can take the next request?
 
@@ -4118,6 +4118,30 @@ Counts by task (CSV) · Compare the budgets (CSV)
 These are hypothetical checks on attempted changes. No reviewer was timed. The comparison assumes equal effort per check and cannot predict staffing needs, future peaks or required approvals.
 
 Ahmadreza Samadi calculated the budgets with AI assistance. No independent review. Matched trial study · Benchmark paper · Sierra Research MIT
+
+## Can a team handle 180 reviews if the busiest trial needed 179?
+
+All four recorded trials fit. In Ahmadreza Samadi’s stress test of the GPT-4.1 retail simulation, swapping two counts for a single task raises the peak from 179 to 182 checks. The four trials still total 696 requests.
+
+Count every request to change an order, including retries. The 114 tasks produced 171, 179, 175 and 171 requests across four trials. You can swap two trial counts once per task. Choose a limit to see the fewest tasks needed to exceed it.
+
+180 checks
+
+One task is enough. T096 had no requests in trial 2 and 3 in trial 4. Exchange those counts and the second trial has 182 requests, 2 over the limit. Trial 4 drops to 168.
+
+182 checks
+
+Two tasks are needed. A peak of 182 still fits. After T096, make the same swap for T020, which had one request in trial 2 and three in trial 4. The second trial now needs 184 checks.
+
+207 checks
+
+No swap can take these counts above 207. That is the sum of each task’s highest count. A future task or a new request count can exceed this bound.
+
+The rearranged peaks are hypothetical. The swaps may break real dependencies between tasks. They cannot tell you how likely an overload is or how long reviews take.
+
+Read the study · Method · All limits (CSV)
+
+Try your own four counts per task offline (ZIP) · Cite the test and τ²-bench (RIS)
 
 ## How do I convert checks into time?
 

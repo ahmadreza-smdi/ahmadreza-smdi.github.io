@@ -36,6 +36,39 @@ class ReviewBudgetTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 budget.reserve(sample)
 
+    def test_capacity_boundary(self):
+        # Independent check of every two-row binary case by direct swaps.
+        def variants(values):
+            yield values
+            for i in range(4):
+                for j in range(i):
+                    row = list(values)
+                    row[i], row[j] = row[j], row[i]
+                    yield tuple(row)
+        for v in product(range(2), repeat=8):
+            a, b = v[:4], v[4:]
+            trials = [(int(x != a)+int(y != b), max(i+j for i, j in zip(x, y)))
+                      for x in variants(a) for y in variants(b)]
+            expected = [max(total for used, total in trials if used <= limit)
+                        for limit in range(3)]
+            self.assertEqual(budget.stress_peaks({'a': a, 'b': b}), expected)
+        for cases in ({}, {'a': [0, 0, 0]}, {'a': [1, 2, 3, -1]}, {'a': [True]*4}):
+            with self.assertRaises(ValueError):
+                budget.stress_peaks(cases)
+
+    def test_stress_links(self):
+        output = budget.outputs(budget.ROOT)
+        for lang, prefix in budget.LANG.items():
+            text = output[prefix+budget.ROUTE+'index.html'].decode()
+            section = text.split('<section id="stress"')[1].split('</section>')[0]
+            self.assertEqual(section.count('<details>'), 3)
+            self.assertIn(budget.stress_url(lang), section)
+            self.assertIn('references/by-result/stress.ris', section)
+            self.assertIn('T096', section)
+            self.assertIn('T020', section)
+            self.assertIn("script-src 'none'", text)
+            self.assertNotIn('<script src=', text)
+
     def test_kit(self):
         files = budget.outputs(budget.ROOT)
         with ZipFile(BytesIO(files[budget.ROUTE+budget.KIT])) as z:

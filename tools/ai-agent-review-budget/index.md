@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/tools/ai-agent-review-budget/"
 language: "en"
 title: "How much human review do AI agents need? | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/tools/ai-agent-review-budget/#page", "datePublished": "2026-12-30T07:28:48+03:30", "dateModified": "2026-12-30T07:28:48+03:30"}]
+dates: [{"entity": "https://a-samadi.com/tools/ai-agent-review-budget/#page", "datePublished": "2026-12-30T07:28:48+03:30", "dateModified": "2026-12-30T10:27:06+03:30"}]
 ---
 
 # How much human review do AI agents need?
@@ -12,7 +12,7 @@ For 68 simulated retail tasks that passed four times, a shared team needed capac
 
 [Ahmadreza Samadi](https://a-samadi.com/about.html) · AI agent evaluation for retail teams
 
-[Compare three plans](https://a-samadi.com/tools/ai-agent-review-budget/#cases) · [Check two tasks](https://a-samadi.com/tools/ai-agent-review-budget/#example) · [Get the data](https://a-samadi.com/tools/ai-agent-review-budget/#research)
+[Compare three plans](https://a-samadi.com/tools/ai-agent-review-budget/#cases) · [Check two tasks](https://a-samadi.com/tools/ai-agent-review-budget/#example) · [Get the data](https://a-samadi.com/tools/ai-agent-review-budget/#research) · [Try a limit of 180](https://a-samadi.com/tools/ai-agent-review-budget/#stress)
 
 ## Who can take the next request?
 
@@ -61,6 +61,30 @@ I compared 1,824 simulated retail runs from the June 2025 τ²-bench archive. Ea
 These are hypothetical checks on attempted changes. No reviewer was timed. The comparison assumes equal effort per check and cannot predict staffing needs, future peaks or required approvals.
 
 Ahmadreza Samadi calculated the budgets with AI assistance. No independent review. [Matched trial study](https://github.com/ahmadreza-smdi/ai-decision-check/blob/936f1843cecc2bed57eb940ef0ff346cdce7acc3/approvals/repeats/README.md) · [Benchmark paper](https://arxiv.org/abs/2506.07982) · [Sierra Research MIT](https://github.com/ahmadreza-smdi/ai-decision-check/blob/936f1843cecc2bed57eb940ef0ff346cdce7acc3/approvals/Sierra-LICENSE.txt)
+
+## Can a team handle 180 reviews if the busiest trial needed 179?
+
+All four recorded trials fit. In Ahmadreza Samadi’s stress test of the GPT-4.1 retail simulation, swapping two counts for a single task raises the peak from 179 to 182 checks. The four trials still total 696 requests.
+
+Count every request to change an order, including retries. The 114 tasks produced 171, 179, 175 and 171 requests across four trials. You can swap two trial counts once per task. Choose a limit to see the fewest tasks needed to exceed it.
+
+180 checks
+
+One task is enough. T096 had no requests in trial 2 and 3 in trial 4. Exchange those counts and the second trial has 182 requests, 2 over the limit. Trial 4 drops to 168.
+
+182 checks
+
+Two tasks are needed. A peak of 182 still fits. After T096, make the same swap for T020, which had one request in trial 2 and three in trial 4. The second trial now needs 184 checks.
+
+207 checks
+
+No swap can take these counts above 207. That is the sum of each task’s highest count. A future task or a new request count can exceed this bound.
+
+The rearranged peaks are hypothetical. The swaps may break real dependencies between tasks. They cannot tell you how likely an overload is or how long reviews take.
+
+[Read the study](https://github.com/ahmadreza-smdi/ai-decision-check/blob/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/README.md) · [Method](https://github.com/ahmadreza-smdi/ai-decision-check/blob/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/METHOD.md) · [All limits (CSV)](https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/limits.csv)
+
+[Try your own four counts per task offline (ZIP)](https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/Samadi-Review-Stress-1.0.zip) · [Cite the test and τ²-bench (RIS)](https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/references/by-result/stress.ris)
 
 ## How do I convert checks into time?
 

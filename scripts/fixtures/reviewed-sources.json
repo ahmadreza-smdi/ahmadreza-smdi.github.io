@@ -15433,7 +15433,7 @@
     ]
   },
   "tools/ai-agent-review-budget/index.html": {
-    "prose_sha256": "68f7cf93f4553f213c050f13982920f0aa74f96b4b44644550ab594435cae3d6",
+    "prose_sha256": "155e6ccf3a713eeaa557c6bd4c2697dc36514cada0ddd2434cac6f8798953425",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/tools/ai-agent-review-budget/#cases",
@@ -15446,7 +15446,13 @@
       "https://arxiv.org/abs/2506.07982",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/936f1843cecc2bed57eb940ef0ff346cdce7acc3/approvals/Sierra-LICENSE.txt",
       "https://a-samadi.com/tools/ai-review-capacity/#example",
-      "https://a-samadi.com/tools/"
+      "https://a-samadi.com/tools/",
+      "https://a-samadi.com/tools/ai-agent-review-budget/#stress",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/README.md",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/METHOD.md",
+      "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/limits.csv",
+      "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/Samadi-Review-Stress-1.0.zip",
+      "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/references/by-result/stress.ris"
     ],
     "passages": [
       {
@@ -15456,11 +15462,12 @@
         ]
       },
       {
-        "sha256": "e41b4321b54be37bb7183b5fc781ef60ff445faa9f69128018933d76093c16cb",
+        "sha256": "fd394ce8c91523ff73270cea7076fd1daf4f3fd837faab31a99ada023b7f9938",
         "sources": [
           "https://a-samadi.com/tools/ai-agent-review-budget/#cases",
           "https://a-samadi.com/tools/ai-agent-review-budget/#example",
-          "https://a-samadi.com/tools/ai-agent-review-budget/#research"
+          "https://a-samadi.com/tools/ai-agent-review-budget/#research",
+          "https://a-samadi.com/tools/ai-agent-review-budget/#stress"
         ]
       },
       {
@@ -15490,11 +15497,26 @@
           "https://a-samadi.com/tools/ai-review-capacity/#example",
           "https://a-samadi.com/tools/"
         ]
+      },
+      {
+        "sha256": "162aa084c68900fe2a3cea03a059ebd5b081b5679327d024261d2664b4e16602",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/README.md",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/METHOD.md",
+          "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/limits.csv"
+        ]
+      },
+      {
+        "sha256": "29bddc649336e066b1f2fb0a347f356dff857060bb34b06c15ecd59eba8d3b5b",
+        "sources": [
+          "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/Samadi-Review-Stress-1.0.zip",
+          "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/references/by-result/stress.ris"
+        ]
       }
     ]
   },
   "fa/tools/ai-agent-review-budget/index.html": {
-    "prose_sha256": "c6dbf52d4673ae2687f5b582b2142fa90a6cf64542fb9a42343165fa0d658314",
+    "prose_sha256": "42a86500853c262445eb9d648ec71c5a7772c70ff64fe2c4996e6ab92005c9ba",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/fa/tools/ai-agent-review-budget/#cases",
@@ -15507,7 +15529,13 @@
       "https://arxiv.org/abs/2506.07982",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/936f1843cecc2bed57eb940ef0ff346cdce7acc3/approvals/Sierra-LICENSE.txt",
       "https://a-samadi.com/fa/tools/ai-review-capacity/#example",
-      "https://a-samadi.com/fa/tools/"
+      "https://a-samadi.com/fa/tools/",
+      "https://a-samadi.com/fa/tools/ai-agent-review-budget/#stress",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/README.fa.md",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/METHOD.md",
+      "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/limits.csv",
+      "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/Samadi-Review-Stress-1.0.zip",
+      "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/references/by-result/stress.ris"
     ],
     "passages": [
       {
@@ -15517,11 +15545,12 @@
         ]
       },
       {
-        "sha256": "4dbfd1cb1e69005d23a4997c1cf1b5958d6802ece63bfbab96c66102f7c616c8",
+        "sha256": "4b5836302961704e2375b5f227fd4690a1f5db4efc41d1fafa8765a062ea8447",
         "sources": [
           "https://a-samadi.com/fa/tools/ai-agent-review-budget/#cases",
           "https://a-samadi.com/fa/tools/ai-agent-review-budget/#example",
-          "https://a-samadi.com/fa/tools/ai-agent-review-budget/#research"
+          "https://a-samadi.com/fa/tools/ai-agent-review-budget/#research",
+          "https://a-samadi.com/fa/tools/ai-agent-review-budget/#stress"
         ]
       },
       {
@@ -15551,11 +15580,26 @@
           "https://a-samadi.com/fa/tools/ai-review-capacity/#example",
           "https://a-samadi.com/fa/tools/"
         ]
+      },
+      {
+        "sha256": "4e903c9e03a4afe33f4e732cef50d4a788c69e0507d6b04e7551b9cb8a4d2016",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/README.fa.md",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/METHOD.md",
+          "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/limits.csv"
+        ]
+      },
+      {
+        "sha256": "901ad17412da8a73a30d46943f64dd8a2bcbb39e450bcfb70575742aaac49e76",
+        "sources": [
+          "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/Samadi-Review-Stress-1.0.zip",
+          "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/references/by-result/stress.ris"
+        ]
       }
     ]
   },
   "ar/tools/ai-agent-review-budget/index.html": {
-    "prose_sha256": "76a8bd12714c38fb9e56a3688f0ba621cf53bf8b2e1349bd8300bb9704b0b29a",
+    "prose_sha256": "4d7d9083ce24c4676dd88be931c2e93d6eadc1ecb1c17aa0ac1da1ce2964c5ab",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/ar/tools/ai-agent-review-budget/#cases",
@@ -15568,7 +15612,13 @@
       "https://arxiv.org/abs/2506.07982",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/936f1843cecc2bed57eb940ef0ff346cdce7acc3/approvals/Sierra-LICENSE.txt",
       "https://a-samadi.com/ar/tools/ai-review-capacity/#example",
-      "https://a-samadi.com/ar/tools/"
+      "https://a-samadi.com/ar/tools/",
+      "https://a-samadi.com/ar/tools/ai-agent-review-budget/#stress",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/README.ar.md",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/METHOD.md",
+      "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/limits.csv",
+      "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/Samadi-Review-Stress-1.0.zip",
+      "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/references/by-result/stress.ris"
     ],
     "passages": [
       {
@@ -15578,11 +15628,12 @@
         ]
       },
       {
-        "sha256": "ad6e154bc5777a63d32c537720efc43842f3e5b63a216bc8747c9d66a3ca2a7f",
+        "sha256": "40da359254d577cbdb49e920a8fe17e2f9983030520dd65f09d4eee463cee030",
         "sources": [
           "https://a-samadi.com/ar/tools/ai-agent-review-budget/#cases",
           "https://a-samadi.com/ar/tools/ai-agent-review-budget/#example",
-          "https://a-samadi.com/ar/tools/ai-agent-review-budget/#research"
+          "https://a-samadi.com/ar/tools/ai-agent-review-budget/#research",
+          "https://a-samadi.com/ar/tools/ai-agent-review-budget/#stress"
         ]
       },
       {
@@ -15611,6 +15662,21 @@
         "sources": [
           "https://a-samadi.com/ar/tools/ai-review-capacity/#example",
           "https://a-samadi.com/ar/tools/"
+        ]
+      },
+      {
+        "sha256": "029c757f435fab8cebe02f327761525921191fc3504374eea9d6ee0052cb4eab",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/README.ar.md",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/METHOD.md",
+          "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/limits.csv"
+        ]
+      },
+      {
+        "sha256": "247e1780ee8cc69bc85fc0398c750a58f9c0d79e196663de55b0ca1a70f2f67f",
+        "sources": [
+          "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/Samadi-Review-Stress-1.0.zip",
+          "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/references/by-result/stress.ris"
         ]
       }
     ]

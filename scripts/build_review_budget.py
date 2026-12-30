@@ -31,6 +31,70 @@ def require(ok, message):
         raise ValueError(message)
 
 
+STRESS_VERSION = '6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92'
+STRESS = 'https://github.com/ahmadreza-smdi/ai-decision-check/blob/' + STRESS_VERSION + '/approvals/stress/'
+RAW = 'https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/' + STRESS_VERSION + '/'
+STRESS_DATA = RAW + 'approvals/stress/'
+
+
+def stress_peaks(cases):
+    """For each swap allowance, maximize one trial total over all four targets."""
+    require(cases and all(len(row) == 4 and all(type(n) is int and n >= 0 for n in row)
+                          for row in cases.values()), 'Use four nonnegative counts per task')
+    best = [0] * (len(cases) + 1)
+    for i in range(4):
+        total = sum(v[i] for v in cases.values())
+        gains = sorted((max(v) - v[i] for v in cases.values()), reverse=True)
+        for k, gain in enumerate([0] + gains):
+            total += gain
+            best[k] = max(best[k], total)
+    return best
+
+
+def stress_values(data):
+    cases = {task: counts for (agent, task), (_, counts) in data.items() if agent == AGENTS[1]}
+    peaks = stress_peaks(cases)
+    totals = [sum(column) for column in zip(*cases.values())]
+    require(len(cases) == 114 and totals == [171, 179, 175, 171]
+            and cases['T096'] == [2, 0, 2, 3] and cases['T020'] == [1, 1, 1, 3],
+            'Recheck the GPT-4.1 simulation before changing the example')
+    first = totals[:]
+    for k, task in enumerate(('T096', 'T020'), 1):
+        gain = cases[task][3] - cases[task][1]
+        first[1] += gain
+        first[3] -= gain
+        if k == 1:
+            shifted = first[3]
+        require(max(first) == peaks[k] and sum(first) == sum(totals), 'Check the swap')
+    require(peaks[:3] == [179, 182, 184] and peaks[-1] == 207
+            and first == [171, 184, 175, 166], 'Recheck the three capacity answers')
+    return dict(observed=peaks[0], total=sum(totals), one=peaks[1], two=peaks[2],
+                ceiling=peaks[-1], cap=180, gain=peaks[1]-peaks[0], gap=peaks[1]-180,
+                start=totals[0], third=totals[2], fourth=totals[3], shifted=shifted)
+
+
+def stress_url(lang):
+    return STRESS + ('README.md' if lang == 'en' else 'README.' + lang + '.md')
+
+
+def stress_section(lang, d, values):
+    words = d['stress']
+    def line(key):
+        return escape(words[key].format(**values), quote=False)
+    options = '\n'.join(
+        f'<details><summary><strong>{line(key)}</strong></summary><p>{line(key+"Answer")}</p></details>'
+        for key in ('one', 'two', 'ceiling'))
+    return f"""<section id="stress" aria-labelledby="stress-title">
+<h2 id="stress-title">{line("question")}</h2>
+<p>{line("finding")}</p>
+<p>{line("setup")}</p>
+{options}
+<p>{line("limits")}</p>
+<p><a href="{stress_url(lang)}">{line("source")}</a> · <a href="{STRESS}METHOD.md">{line("how")}</a> · <a href="{STRESS_DATA}limits.csv">{line("csv")}</a></p>
+<p><a href="{STRESS_DATA}Samadi-Review-Stress-1.0.zip">{line("test")}</a> · <a href="{RAW}references/by-result/stress.ris">{line("cite")}</a></p>
+</section>"""
+
+
 def reserve(cases):
     """Minimum constant check allowance per trial to cover the four observed trials."""
     pools = {}
@@ -91,6 +155,7 @@ def results(root, config):
                   left=sample['tasks']-pair['tasks'], remainder=sample['separate']-pair['separate'],
                   together=pair['all_share'], apart=pair['separate'], tasks=full['tasks'],
                   peak=full['all_share'], separate=full['separate'], runs=4*len(source))
+    values.update(stress_values(data))
     return rows, values, sets
 
 
@@ -172,8 +237,8 @@ def render(root, config, results, lang):
     tool = {k: tool[k] for k in ('url', 'author', 'inLanguage', 'isPartOf', 'isAccessibleForFree')}
     tool.update({'@type': 'WebPage', '@id': page + '#page', 'name': d['title'],
                  'description': d['desc'], 'datePublished': config['created'],
-                 'dateModified': config['created'], 'breadcrumb': {'@id': crumb['@id']},
-                 'citation': [study, ARCHIVE, PAPER]})
+                 'dateModified': config['modified'], 'breadcrumb': {'@id': crumb['@id']},
+                 'citation': [study, ARCHIVE, PAPER, stress_url(lang), STRESS + 'METHOD.md']})
     if lang == 'en':
         tool['workTranslation'] = [{'@id': SITE + p + ROUTE + '#page'} for p in LANG.values() if p]
     else:
@@ -182,6 +247,7 @@ def render(root, config, results, lang):
     graph = json.dumps(meta, indent=2, ensure_ascii=False)
     menu = ' · '.join(f'<a href="{page}#{section}">{e(label)}</a>' for section, label in [
         ('cases', 'jump'), ('example', 'walk'), ('research', 'proof')])
+    menu += f' · <a href="{page}#stress">{escape(d["stress"]["jump"])}</a>'
     nice = lambda v: num(f'{v:,}').replace(',', ',' if lang == 'en' else '٬')
     values = {k: nice(v) for k, v in results.items()}
     text = lambda k: e(k).format(**values)
@@ -212,6 +278,7 @@ def render(root, config, results, lang):
 <p><a href="{SITE+ROUTE}groups.csv">{e('data')}</a> · <a href="{SITE+ROUTE}budgets.csv">{e('rows')}</a></p>
 <p>{e('limit')}</p>
 <p class="note">{e('creditLine')} <a href="{study}">{e('evidence')}</a> · <a href="{PAPER}">{e('original')}</a> · <a href="{LICENSE}" lang="en" dir="ltr">Sierra Research MIT</a></p></section>
+{stress_section(lang, d, values)}
 <section id="decision"><h2>{e('decide')}</h2>
 <p>{e('next')}</p>
 <p><a href="{here+CAPACITY}#example">{e('more')}</a> · <a href="{here}tools/">{e('guide')}</a></p></section></div>

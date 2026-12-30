@@ -27,14 +27,16 @@
       "name": "How much human review do AI agents need?",
       "description": "Estimate how many checks to reserve for AI order changes. Compare a shared team with fixed task allowances across four trials and test your own counts offline.",
       "datePublished": "2026-12-30T07:28:48+03:30",
-      "dateModified": "2026-12-30T07:28:48+03:30",
+      "dateModified": "2026-12-30T10:27:06+03:30",
       "breadcrumb": {
         "@id": "https://a-samadi.com/tools/ai-agent-review-budget/#breadcrumbs"
       },
       "citation": [
         "https://github.com/ahmadreza-smdi/ai-decision-check/blob/936f1843cecc2bed57eb940ef0ff346cdce7acc3/approvals/repeats/README.md",
         "https://github.com/sierra-research/tau2-bench/tree/9daa383b5fe51615248e320759c86a9e100ba5fa/data/tau2/results/final",
-        "https://arxiv.org/abs/2506.07982"
+        "https://arxiv.org/abs/2506.07982",
+        "https://github.com/ahmadreza-smdi/ai-decision-check/blob/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/README.md",
+        "https://github.com/ahmadreza-smdi/ai-decision-check/blob/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/METHOD.md"
       ],
       "workTranslation": [
         {
@@ -134,7 +136,7 @@
 <h1>How much human review do AI agents need?</h1>
 <p>For 68 simulated retail tasks that passed four times, a shared team needed capacity for 97 checks per trial. With a fixed allowance for each task, the team needed room for 101. Both plans cover exactly the same order change requests.</p>
 <p class="note"><a href="https://a-samadi.com/about.html">Ahmadreza Samadi</a> · AI agent evaluation for retail teams</p>
-<p><a href="https://a-samadi.com/tools/ai-agent-review-budget/#cases">Compare three plans</a> · <a href="https://a-samadi.com/tools/ai-agent-review-budget/#example">Check two tasks</a> · <a href="https://a-samadi.com/tools/ai-agent-review-budget/#research">Get the data</a></p></div>
+<p><a href="https://a-samadi.com/tools/ai-agent-review-budget/#cases">Compare three plans</a> · <a href="https://a-samadi.com/tools/ai-agent-review-budget/#example">Check two tasks</a> · <a href="https://a-samadi.com/tools/ai-agent-review-budget/#research">Get the data</a> · <a href="https://a-samadi.com/tools/ai-agent-review-budget/#stress">Try a limit of 180</a></p></div>
 <div class="pair">
 <section class="sheet" id="cases"><h2>Who can take the next request?</h2>
 <p>In the Claude 3.7 Sonnet retail simulation, 68 tasks passed all four times. Each trial had 97 requests to change orders across those tasks. Allow one check per request, including retries. Choose the rule that fits your team.</p>
@@ -154,6 +156,17 @@
 <p><a href="https://a-samadi.com/tools/ai-agent-review-budget/groups.csv">Counts by task (CSV)</a> · <a href="https://a-samadi.com/tools/ai-agent-review-budget/budgets.csv">Compare the budgets (CSV)</a></p>
 <p>These are hypothetical checks on attempted changes. No reviewer was timed. The comparison assumes equal effort per check and cannot predict staffing needs, future peaks or required approvals.</p>
 <p class="note">Ahmadreza Samadi calculated the budgets with AI assistance. No independent review. <a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/936f1843cecc2bed57eb940ef0ff346cdce7acc3/approvals/repeats/README.md">Matched trial study</a> · <a href="https://arxiv.org/abs/2506.07982">Benchmark paper</a> · <a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/936f1843cecc2bed57eb940ef0ff346cdce7acc3/approvals/Sierra-LICENSE.txt" lang="en" dir="ltr">Sierra Research MIT</a></p></section>
+<section id="stress" aria-labelledby="stress-title">
+<h2 id="stress-title">Can a team handle 180 reviews if the busiest trial needed 179?</h2>
+<p>All four recorded trials fit. In Ahmadreza Samadi’s stress test of the GPT-4.1 retail simulation, swapping two counts for a single task raises the peak from 179 to 182 checks. The four trials still total 696 requests.</p>
+<p>Count every request to change an order, including retries. The 114 tasks produced 171, 179, 175 and 171 requests across four trials. You can swap two trial counts once per task. Choose a limit to see the fewest tasks needed to exceed it.</p>
+<details><summary><strong>180 checks</strong></summary><p>One task is enough. T096 had no requests in trial 2 and 3 in trial 4. Exchange those counts and the second trial has 182 requests, 2 over the limit. Trial 4 drops to 168.</p></details>
+<details><summary><strong>182 checks</strong></summary><p>Two tasks are needed. A peak of 182 still fits. After T096, make the same swap for T020, which had one request in trial 2 and three in trial 4. The second trial now needs 184 checks.</p></details>
+<details><summary><strong>207 checks</strong></summary><p>No swap can take these counts above 207. That is the sum of each task’s highest count. A future task or a new request count can exceed this bound.</p></details>
+<p>The rearranged peaks are hypothetical. The swaps may break real dependencies between tasks. They cannot tell you how likely an overload is or how long reviews take.</p>
+<p><a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/README.md">Read the study</a> · <a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/METHOD.md">Method</a> · <a href="https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/limits.csv">All limits (CSV)</a></p>
+<p><a href="https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/Samadi-Review-Stress-1.0.zip">Try your own four counts per task offline (ZIP)</a> · <a href="https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/references/by-result/stress.ris">Cite the test and τ²-bench (RIS)</a></p>
+</section>
 <section id="decision"><h2>How do I convert checks into time?</h2>
 <p>Measure how long each kind of review takes. Multiply each count by its own time and add the results. Test the busiest period against the minutes the team actually has before its deadline.</p>
 <p><a href="https://a-samadi.com/tools/ai-review-capacity/#example">Calculate review time by shift</a> · <a href="https://a-samadi.com/tools/">All business AI tools</a></p></section></div>
