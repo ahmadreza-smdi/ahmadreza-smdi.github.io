@@ -181,6 +181,19 @@
         "trial": "Compare your suppliers",
         "finder": "Search 518 headings offline (ZIP)",
         "use": "Extract the ZIP, open Find.html and search for “same”. Opening a source requires an internet connection."
+      },
+      "repeatCost": {
+        "jump": "Count successful tasks once",
+        "title": "How much does one completed AI task cost when a test runs four times?",
+        "answer": "Divide the full bill by the number of different tasks that passed at least once. In Ahmadreza Samadi’s replay of the τ²-bench telecom simulation, GPT-4.1 passed {passes} times in {runs} runs. Those passes covered only {tasks} of the 114 tasks.",
+        "example": "Assume $1 per run. Paying for all four runs of every task costs ${runs}. That is ${perRun} per successful run and ${perTask} per distinct task completed. The other {missed} tasks still need work.",
+        "stop": "Suppose you can verify success immediately and stop at the first pass. In recorded order that takes {paid} runs, or ${perStop} for each of the same {tasks} tasks. Reordering the four runs in all {orders} ways gives {low} to {high} billable runs.",
+        "limit": "This example reuses recorded scores and assumes one passing result is enough. It excludes the cost of checking and finishing failed tasks. Keep the repeated runs when measuring consistency.",
+        "data": "Check all {attempts} comparisons (CSV)",
+        "source": "Recorded pass patterns",
+        "credit": "Barres et al. · original benchmark",
+        "guide": "Which studies share test data?",
+        "review": "Include human review in the bill"
       }
     },
     "fa": {
@@ -307,6 +320,19 @@
         "trial": "مقایسهٔ عرضه‌کنندگان",
         "finder": "جست‌وجوی آفلاین در 518 تیتر (ZIP)",
         "use": "فایل فشرده را استخراج کنید. در Find.html زبان فارسی را انتخاب و «هزینه» را جست‌وجو کنید. برای باز کردن منبع به اینترنت نیاز دارید."
+      },
+      "repeatCost": {
+        "jump": "شمارش کارهای موفق بدون تکرار",
+        "title": "وقتی یک آزمون چهار بار اجرا می‌شود، هزینهٔ هر کار انجام‌شده چقدر است؟",
+        "answer": "کل هزینه را بر تعداد کارهای متفاوتی تقسیم کنید که دست‌کم یک بار موفق بوده‌اند. در بازپخش احمدرضا صمدی از شبیه‌سازی مخابراتی τ²-bench، مدل GPT-4.1 در {runs} اجرا، {passes} بار موفق شد. این موفقیت‌ها فقط به {tasks} کار از ۱۱۴ کار مربوط بودند.",
+        "example": "اگر هر اجرا یک دلار هزینه داشته باشد، چهار اجرای هر کار در مجموع {runs} دلار هزینه دارد. سهم هر اجرای موفق {perRun} دلار و سهم هر کار انجام‌شده بدون احتساب تکرار {perTask} دلار است. {missed} کار دیگر هنوز انجام نشده‌اند.",
+        "stop": "فرض کنید موفقیت را همان لحظه تشخیص می‌دهید و کار را بعد از اولین موفقیت تکرار نمی‌کنید. با ترتیب ثبت‌شده، حل همان {tasks} کار با {paid} اجرا ممکن بود، یعنی {perStop} دلار برای هر کار انجام‌شده. در {orders} ترتیب ممکن، تعداد اجراهای قابل‌پرداخت بین {low} و {high} بود.",
+        "limit": "در این مثال از امتیازهای ثبت‌شده استفاده کرده‌ام و یک موفقیت را کافی گرفته‌ام. هزینهٔ بازبینی و تکمیل کارهای ناموفق در محاسبه نیامده است. برای سنجش ثبات عملکرد، نتیجهٔ همهٔ اجراها را نگه دارید.",
+        "data": "بررسی هر {attempts} مقایسه (CSV)",
+        "source": "الگوهای ثبت‌شدهٔ موفقیت",
+        "credit": "آزمون اصلی از Barres و همکاران",
+        "guide": "کدام تحلیل‌ها دادهٔ آزمون مشترک دارند؟",
+        "review": "محاسبه با احتساب زمان بازبینی انسانی"
       }
     },
     "ar": {
@@ -433,10 +459,23 @@
         "trial": "قارن بين المورّدين",
         "finder": "ابحث دون اتصال في 518 عنوانًا (ZIP)",
         "use": "فكّ الضغط وافتح Find.html واختر العربية وابحث عن «تكلفة». يتطلّب فتح المصدر اتصالًا بالإنترنت."
+      },
+      "repeatCost": {
+        "jump": "عدّ المهام الناجحة دون تكرار",
+        "title": "ما تكلفة المهمة المنجزة عند تكرار اختبار الذكاء الاصطناعي أربع مرات؟",
+        "answer": "اقسم الفاتورة كاملة على عدد المهام المختلفة التي نجحت مرة واحدة على الأقل. في إعادة تحليل أحمدرضا صمدي لمحاكاة الاتصالات في τ²-bench، نجح GPT-4.1 في {passes} محاولة من {runs}. شملت النجاحات {tasks} مهمة فقط من أصل ١١٤.",
+        "example": "لنفترض أن كل محاولة تكلّف دولارًا واحدًا. تبلغ فاتورة الجولات الأربع لكل المهام {runs} دولارًا. تعادل {perRun} دولار لكل محاولة ناجحة و{perTask} دولارات لكل مهمة مختلفة أُنجزت. بقيت {missed} مهمة دون إنجاز.",
+        "stop": "لنفترض أننا نتحقق من النتيجة فورًا ونتوقف عند أول نجاح. حسب الترتيب المسجّل احتجنا إلى {paid} محاولة، أي {perStop} دولارات لكل مهمة من المهام الـ{tasks} نفسها. تراوح العدد بين {low} و{high} محاولة مدفوعة عبر الترتيبات الـ{orders} الممكنة.",
+        "limit": "يستخدم المثال نتائج مسجّلة ويفترض أن نجاحًا واحدًا يكفي. لا تشمل التكلفة التحقق أو إتمام المهام التي أخفقت. احتفظ بكل الجولات عند قياس ثبات الأداء.",
+        "data": "راجع المقارنات الـ{attempts} كلها (CSV)",
+        "source": "أنماط النجاح المسجّلة",
+        "credit": "الاختبار الأصلي من Barres وزملائه",
+        "guide": "أي التحليلات تستخدم بيانات الاختبار نفسها؟",
+        "review": "أضف تكلفة المراجعة البشرية"
       }
     }
   },
-  "modified": "2026-12-30T14:03:41+03:30",
+  "modified": "2026-12-30T15:29:03+03:30",
   "finish": {
     "floorCents": 500,
     "ceilingCents": 600,
@@ -452,5 +491,13 @@
     "cases": "same-score-cases.csv",
     "digest": "c5343961bdff038a4561415ce66b54d6db4e8371964f61d52298ba5d922f8788",
     "download": "https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/questions/Samadi-Question-Finder-1.1.zip"
+  },
+  "repeatCost": {
+    "file": "ai-repeat-cost.csv",
+    "digest": "78d8925cd37a02178f3f72b65f67dba4617808f38178f836ea5a0e09a526e34b",
+    "configuration": "gpt-4.1-2025-04-14",
+    "patterns": "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-evidence-v1.0.0/references/patterns.csv",
+    "paper": "https://arxiv.org/abs/2506.07982",
+    "guide": "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/cost-sources-v1.0.0/guide/"
   }
 }

@@ -757,6 +757,15 @@ def source_details(url, text, *, full=False):
             raise ValueError('Review the equal accuracy example and evidence')
         lines.extend(costs[:4])
         lines.append(' · '.join(f'[{a.text()}]({a.get("href")})' for a in trial))
+        def in_repeat(node):
+            return eligible(node) and node.within(lambda p: p.tag == 'section' and p.get('id') == 'cost-per-task')
+
+        paragraphs = [p.text() for p in doc.tags('p') if in_repeat(p)]
+        sources = [a for a in doc.tags('a') if in_repeat(a)]
+        if len(paragraphs) != 6 or tuple(a.get('href') for a in sources) != ('https://a-samadi.com/tools/ai-repeat-cost.csv', 'https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-evidence-v1.0.0/references/patterns.csv', 'https://arxiv.org/abs/2506.07982', 'https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/cost-sources-v1.0.0/guide/README.md', 'https://a-samadi.com/studies/business-ai/#cost'):
+            raise ValueError('Check the repeated task example and sources')
+        lines.extend(paragraphs[:4])
+        lines.append(' · '.join(f'[{a.text()}]({a.get("href")})' for a in sources))
     if path == 'studies/ai-vendor-scorecard/':
         links = [a for a in doc.tags('a') if eligible(a) and a.within(
             lambda node: node.tag == 'section' and node.get('id') == 'fourth-check')]

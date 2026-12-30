@@ -171,6 +171,77 @@ def score_section(root, config, lang):
             f'<p class="note">{links[2]} · {line("use")}</p></section>\n')
 
 
+def cost_by_task(rows, configuration):
+    """Check all four-run orders, then return the example in its recorded order."""
+    from decimal import Decimal, ROUND_HALF_UP
+    from itertools import permutations
+
+    def unit(n, d):
+        return str((Decimal(n) / d).quantize(Decimal('0.01'), rounding=ROUND_HALF_UP))
+
+    orders = {'-'.join(p) for p in permutations('1234')}
+    groups = {}
+    for row in rows:
+        key, order = row['configuration'], row['run_order']
+        group = groups.setdefault(key, {})
+        require(order in orders and order not in group, 'Unknown or duplicate run order')
+        total, passes, distinct, missed = (int(row[k]) for k in (
+            'tasks', 'successful_runs', 'tasks_ever_passed', 'tasks_never_passed'))
+        steps = [int(row[f'first_pass_step{j}']) for j in range(1, 5)]
+        require(total == 114 and min(steps) >= 0 and 0 < distinct == sum(steps) <= total
+                and missed == total - distinct and distinct <= passes <= distinct * 4,
+                'Review the task and run counts')
+        runs = total * 4
+        stop = sum(i * n for i, n in enumerate(steps, 1)) + 4 * missed
+        require(int(row['all_runs']) == runs and int(row['stop_at_first_pass_runs']) == stop
+                and row['unit_cost_usd'] == '1', 'Count every attempt up to the stopping point')
+        require(row['all_runs_usd_per_successful_run'] == unit(runs, passes)
+                and row['all_runs_usd_per_task_ever_passed'] == unit(runs, distinct)
+                and row['stop_at_first_pass_usd_per_task_ever_passed'] == unit(stop, distinct),
+                'Review the unit prices')
+        group[order] = (passes, distinct, stop)
+    require(len(groups) == 4 and configuration in groups, 'Review configurations')
+    for group in groups.values():
+        require(set(group) == orders and len({v[:2] for v in group.values()}) == 1,
+                'Every order should cover the same tasks and scores')
+    sample = groups[configuration]
+    successes, distinct, paid = sample['1-2-3-4']
+    totals = [v[2] for v in sample.values()]
+    return dict(passes=successes, tasks=distinct, missed=114 - distinct, paid=paid, runs=456, low=min(totals), high=max(totals),
+                perRun=unit(456, successes), perTask=unit(456, distinct), perStop=unit(paid, distinct),
+                orders=len(totals), attempts=len(rows))
+
+
+def repeat_section(root, config, lang):
+    spec = config['repeatCost']
+    path = root / ROUTE / spec['file']
+    require(path.name == 'ai-repeat-cost.csv' and path.resolve().parent == root / ROUTE
+            and hashlib.sha256(path.read_bytes()).hexdigest() == spec['digest'],
+            'Review the replay evidence before publication')
+    with path.open(encoding='utf-8', newline='') as handle:
+        summary = cost_by_task(list(csv.DictReader(handle)), spec['configuration'])
+    require(summary == dict(passes=156, tasks=57, missed=57, paid=311, runs=456, low=310, high=321,
+                            perRun='2.92', perTask='8.00', perStop='5.46', orders=24, attempts=96),
+            'Review the selected configuration and accompanying explanation')
+    copy = config['languages'][lang]['repeatCost']
+    digits = str.maketrans('0123456789.', config['digits'][lang] + ('.' if lang == 'en' else '٫'))
+    values = {k: str(v).translate(digits) for k, v in summary.items()}
+
+    def line(key):
+        return escape(copy[key].format(**values), quote=False)
+
+    targets = [SITE + ROUTE + spec['file'], spec['patterns'], spec['paper'],
+               spec['guide'] + ('README.md' if lang == 'en' else f'README.{lang}.md'),
+               SITE + LANG[lang] + 'studies/business-ai/#cost']
+    links = [f'<a href="{escape(href)}">{line(key)}</a>' for key, href in
+             zip(('data', 'source', 'credit', 'guide', 'review'), targets, strict=True)]
+    return (f'<section id="cost-per-task"><h2>{line("title")}</h2>\n'
+            f'<p>{line("answer")}</p>\n<p>{line("example")}</p>\n'
+            f'<p>{line("stop")}</p>\n<p>{line("limit")}</p>\n'
+            f'<p>{links[0]} · {links[1]} · {links[2]}</p>\n'
+            f'<p>{links[3]} · {links[4]}</p></section>\n')
+
+
 def render(root, config, lang):
     here = SITE + LANG[lang]
     url = here + ROUTE
@@ -229,8 +300,10 @@ def render(root, config, lang):
             parts.append(f'<p class="note">{e("method")}</p>')
         sections.append('\n'.join(parts) + '</section>\n')
         if key == 'cost':
+            sections.append(repeat_section(root, config, lang))
             sections.append(completion(root, config, lang))
     menu.append(f'<li><a href="#same-score">{escape(d["sameScore"]["jump"])}</a></li>')
+    menu.append(f'<li><a href="#cost-per-task">{escape(d["repeatCost"]["jump"])}</a></li>')
     sections.insert(0, score_section(root, config, lang))
     return pre + script + graph + end + extra + f"""<div class="intro">
 <h1>{e('title')}</h1>

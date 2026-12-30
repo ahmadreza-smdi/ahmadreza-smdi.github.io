@@ -70,6 +70,34 @@ class ToolGuide(unittest.TestCase):
         for name, blob in models.outputs(models.ROOT).items():
             self.assertEqual((models.ROOT / name).read_bytes(), blob)
 
+    def test_cost_per_distinct_task(self):
+        import csv
+        with (guide.ROOT / 'tools/ai-repeat-cost.csv').open(encoding='utf-8', newline='') as f:
+            rows = list(csv.DictReader(f))
+        key = self.config['repeatCost']['configuration']
+        value = guide.cost_by_task(rows, key)
+        self.assertEqual(value, dict(passes=156, tasks=57, missed=57, paid=311, runs=456, low=310,
+                                     high=321, perRun='2.92', perTask='8.00', perStop='5.46',
+                                     orders=24, attempts=96))
+        self.assertEqual(value, guide.cost_by_task(rows[::-1], key))
+        for bad in (rows[:-1], rows + rows[:1], rows[1:] + rows[1:2]):
+            with self.assertRaises(ValueError):
+                guide.cost_by_task(bad, key)
+        for k, v in [('unit_cost_usd', '2'), ('tasks', '0'), ('first_pass_step1', '-1'),
+                     ('all_runs_usd_per_successful_run', '8.00'), ('tasks_ever_passed', '0'),
+                     ('stop_at_first_pass_runs', '1'), ('run_order', '1-1-2-3')]:
+            edited = copy.deepcopy(rows)
+            edited[0][k] = v
+            with self.assertRaises(ValueError):
+                guide.cost_by_task(edited, key)
+        for lang, prefix in guide.LANG.items():
+            text = guide.repeat_section(guide.ROOT, self.config, lang)
+            self.assertEqual(text.count('<a href='), 5)
+            self.assertIn(SITE + prefix + 'studies/business-ai/#cost', text)
+            self.assertIn(self.config['languages'][lang]['name'], text)
+            self.assertIn('ai-repeat-cost.csv', text)
+            self.assertIn('τ²-bench', text)
+
     def test_languages(self):
         for lang, prefix in guide.LANG.items():
             url = SITE + prefix + 'tools/'

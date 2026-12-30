@@ -14281,7 +14281,7 @@
     ]
   },
   "tools/index.html": {
-    "prose_sha256": "f67d0fb565d1594b48ece5ecf28e7d3f92551303a3f534a82c7026d52a81b371",
+    "prose_sha256": "4e3006cf8f25f3786ebb1243e87d8b08b1eaf884cc032ddb2cd1aa10d2333238",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/tools/ai-agent-cost-calculator/",
@@ -14312,7 +14312,12 @@
       "https://a-samadi.com/studies/ai-vendor-scorecard/#fourth-check",
       "https://a-samadi.com/tools/same-score-cases.csv",
       "https://a-samadi.com/studies/ai-vendor-scorecard/#score-changes",
-      "https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/questions/Samadi-Question-Finder-1.1.zip"
+      "https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/questions/Samadi-Question-Finder-1.1.zip",
+      "https://a-samadi.com/tools/ai-repeat-cost.csv",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-evidence-v1.0.0/references/patterns.csv",
+      "https://arxiv.org/abs/2506.07982",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/cost-sources-v1.0.0/guide/README.md",
+      "https://a-samadi.com/studies/business-ai/#cost"
     ],
     "passages": [
       {
@@ -14479,11 +14484,26 @@
         "sources": [
           "https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/questions/Samadi-Question-Finder-1.1.zip"
         ]
+      },
+      {
+        "sha256": "4594328d735674fe9583708550c748b4a9df60be4c9fe35587b3c5c1ff7028e9",
+        "sources": [
+          "https://a-samadi.com/tools/ai-repeat-cost.csv",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-evidence-v1.0.0/references/patterns.csv",
+          "https://arxiv.org/abs/2506.07982"
+        ]
+      },
+      {
+        "sha256": "5ff026353e64dd6da30fcda30177f0d1ebc8edae27bf685a0addf75662b0d568",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/cost-sources-v1.0.0/guide/README.md",
+          "https://a-samadi.com/studies/business-ai/#cost"
+        ]
       }
     ]
   },
   "fa/tools/index.html": {
-    "prose_sha256": "4811deb3b2cc1562bbdb2b48c1a68f8ff8fbbfb4e5bc39fa7c7118bca737226a",
+    "prose_sha256": "d2a7637cf2b840f21ba94ad1a1a44cba2ec853b500124ca437562a8f14d54a86",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/fa/tools/ai-agent-cost-calculator/",
@@ -14514,7 +14534,12 @@
       "https://a-samadi.com/fa/studies/ai-vendor-scorecard/#fourth-check",
       "https://a-samadi.com/tools/same-score-cases.csv",
       "https://a-samadi.com/fa/studies/ai-vendor-scorecard/#score-changes",
-      "https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/questions/Samadi-Question-Finder-1.1.zip"
+      "https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/questions/Samadi-Question-Finder-1.1.zip",
+      "https://a-samadi.com/tools/ai-repeat-cost.csv",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-evidence-v1.0.0/references/patterns.csv",
+      "https://arxiv.org/abs/2506.07982",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/cost-sources-v1.0.0/guide/README.fa.md",
+      "https://a-samadi.com/fa/studies/business-ai/#cost"
     ],
     "passages": [
       {
@@ -14681,11 +14706,26 @@
         "sources": [
           "https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/questions/Samadi-Question-Finder-1.1.zip"
         ]
+      },
+      {
+        "sha256": "88222f0b7c83d1b86129e1d7882207c78a6a10345977caffd171cf98acec3e8b",
+        "sources": [
+          "https://a-samadi.com/tools/ai-repeat-cost.csv",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-evidence-v1.0.0/references/patterns.csv",
+          "https://arxiv.org/abs/2506.07982"
+        ]
+      },
+      {
+        "sha256": "1266e92bab731a8e0af12657422a5003a511f9f9b3d44bad8d10f876a1e11953",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/cost-sources-v1.0.0/guide/README.fa.md",
+          "https://a-samadi.com/fa/studies/business-ai/#cost"
+        ]
       }
     ]
   },
   "ar/tools/index.html": {
-    "prose_sha256": "ece8e62491292f0f80e8ffcf07986df13593d943773d7d85ebbfed3fc36892da",
+    "prose_sha256": "4d845cc3d3d4df1db1c343cb9e676d99a79905475ecaa320041ccebddc2faa89",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/ar/tools/compare-ai-offers/",
@@ -14716,7 +14756,12 @@
       "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#fourth-check",
       "https://a-samadi.com/tools/same-score-cases.csv",
       "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#score-changes",
-      "https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/questions/Samadi-Question-Finder-1.1.zip"
+      "https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/questions/Samadi-Question-Finder-1.1.zip",
+      "https://a-samadi.com/tools/ai-repeat-cost.csv",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-evidence-v1.0.0/references/patterns.csv",
+      "https://arxiv.org/abs/2506.07982",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/cost-sources-v1.0.0/guide/README.ar.md",
+      "https://a-samadi.com/ar/studies/business-ai/#cost"
     ],
     "passages": [
       {
@@ -14882,6 +14927,21 @@
         "sha256": "54e7071e31ac480138c265305241f3f73250bdccaea64228fa06a921f13eda87",
         "sources": [
           "https://raw.githubusercontent.com/ahmadreza-smdi/ahmadreza-smdi/main/docs/reading/business-ai/questions/Samadi-Question-Finder-1.1.zip"
+        ]
+      },
+      {
+        "sha256": "2965df36468f4d6de243a77eef819426bb36ad599735c4af0e9af9dcb70ba12d",
+        "sources": [
+          "https://a-samadi.com/tools/ai-repeat-cost.csv",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-evidence-v1.0.0/references/patterns.csv",
+          "https://arxiv.org/abs/2506.07982"
+        ]
+      },
+      {
+        "sha256": "14d8e99e5a1a6b6deee4dea19c4fdfe3420412ad29874b082d0b885074ae01aa",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/cost-sources-v1.0.0/guide/README.ar.md",
+          "https://a-samadi.com/ar/studies/business-ai/#cost"
         ]
       }
     ]
