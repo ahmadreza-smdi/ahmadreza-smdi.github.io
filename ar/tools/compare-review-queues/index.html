@@ -29,14 +29,15 @@
       "name": "كم ملفًا يلزم لمقارنة قاعدتين للمراجعة؟",
       "description": "كم ملفًا تحتاج إلى فحصه لمقارنة طريقتين لمراجعة نتائج الذكاء الاصطناعي؟ يوضح أحمدرضا صمدي الحساب بمثالين من العقارات ودعم العملاء.",
       "datePublished": "2026-12-30T06:29:54+03:30",
-      "dateModified": "2026-12-30T07:53:57+03:30",
+      "dateModified": "2026-12-30T08:22:49+03:30",
       "breadcrumb": {
         "@id": "https://a-samadi.com/ar/tools/compare-review-queues/#breadcrumbs"
       },
       "citation": [
         "https://github.com/ahmadreza-smdi/ai-decision-check/blob/review-switch-v1.0.0/review-switch/README.ar.md",
         "https://doi.org/10.24432/C5J30W",
-        "https://aclanthology.org/2020.nlp4convai-1.5/"
+        "https://aclanthology.org/2020.nlp4convai-1.5/",
+        "https://github.com/ahmadreza-smdi/ai-decision-check/blob/7c6285cb913ab121813df8bb55e24603bd4deab0/property/extra-reviews/README.ar.md"
       ],
       "translationOfWork": {
         "@id": "https://a-samadi.com/tools/compare-review-queues/#page"
@@ -131,7 +132,7 @@
 <h1>كم ملفًا يلزم لمقارنة قاعدتين للمراجعة؟</h1>
 <p>إذا فحصت القائمة الأولى، فابدأ بالملفات التي تختارها الثانية وحدها. في تجربتي على أسعار العقارات، تطلّبت المقارنة فحص ٢٥ ملفًا إضافيًا. لم يكن بوسع الملفات الـ٨٧ خارج القائمتين أن تغيّر أيّهما تضمّ أخطاء أكثر.</p>
 <p class="note"><a href="https://a-samadi.com/ar/about.html">أحمدرضا صمدي</a> · المراجعة البشرية للقرارات الآلية</p>
-<p><a href="https://a-samadi.com/ar/tools/compare-review-queues/#cases">جرّب ثلاث حالات</a> · <a href="https://a-samadi.com/ar/tools/compare-review-queues/#example">طريقة الحساب</a> · <a href="https://a-samadi.com/ar/tools/compare-review-queues/#research">مثال دعم العملاء</a></p></div>
+<p><a href="https://a-samadi.com/ar/tools/compare-review-queues/#cases">جرّب ثلاث حالات</a> · <a href="https://a-samadi.com/ar/tools/compare-review-queues/#example">طريقة الحساب</a> · <a href="https://a-samadi.com/ar/tools/compare-review-queues/#next-reviews">اختيار الملفات التالية</a> · <a href="https://a-samadi.com/ar/tools/compare-review-queues/#research">مثال دعم العملاء</a></p></div>
 <div class="pair">
 <section class="sheet" id="cases"><h2>هل يكفي فحص ٢٠ ملفًا من أصل ٢٥؟</h2>
 <p>القائمة الحالية A تضمّ ١٥ خطأً كبيرًا. تشترك معها القائمة المقترحة B في ٧ أخطاء وتضيف ٢٥ ملفًا. افتح كل حالة لترى نتيجة افتراضية لفحص أول ٢٠ ملفًا. يتبقّى في كل حالة ٥ ملفات.</p>
@@ -146,6 +147,11 @@
 <p><strong>يمكنك التوقف مبكرًا إذا كان سؤالك الوحيد أيّ القائمتين تضمّ أخطاء أكثر. لمعرفة ما فات القاعدتين معًا افحص ملفات خارجهما أيضًا.</strong></p>
 <p id="more-reviews">عند مراجعة ٢٩ ملفًا، ضمّت قائمة المسافة ١٣ خطأً كبيرًا وقائمة نطاق الأسعار ٩ أخطاء كبيرة. ومع زيادة السعة بمقدار ١٦ ملفًا، أضيف خطآن كبيران إلى قائمة المسافة و٦ أخطاء كبيرة إلى قائمة نطاق الأسعار. لم تشترك المجموعتان المضافتان إلا في صفقة واحدة. <a href="https://a-samadi.com/ar/writing/ai-human-review-real-estate.html#more-reviews">ما الملفات التي أضيفت إلى كل قائمة؟</a></p>
 <p><a href="https://a-samadi.com/tools/compare-review-queues/review-capacity.csv" download>ترتيب الصفقات الـ١٥٧ بكلتا الطريقتين (CSV)</a> · <a href="https://a-samadi.com/tools/compare-review-queues/property-sources.ris" download>بيانات الاستشهاد بالدراستين ومجموعة البيانات (RIS)</a></p></section>
+<section id="next-reviews"><h2>ماذا لو تعذّر تغيير أول ٢٩ ملفًا؟</h2>
+<p>في تحليل أحمدرضا صمدي لـ١٥٧ صفقة سابقة في تايوان، اختير أول ٢٩ ملفًا حسب المسافة. للأماكن الـ١٦ الإضافية، أضاف الاستمرار بمعيار المسافة خطأين كبيرين، بينما أضاف الانتقال إلى نطاق الأسعار ٥ أخطاء كبيرة.</p><p>ظهر الرقم ٦ في المثال السابق لأن الاختيار بدأ بنطاق الأسعار. عندما نحتفظ بالملفات الـ٢٩ نفسها، نبدأ في الحالتين بـ١٣ خطأً. من أصل ٤٥ ملفًا تضمّ القائمة الأولى ١٥ خطأً والثانية ١٨ خطأً. الخطأ الكبير فرق يعادل ٢٠٪ على الأقل من السعر المسجّل لوحدة المساحة. لا نعرف كم خطأً كان سيصحّحه الخبير.</p>
+<p>جاءت الصفقة ٢٢١ في المرتبة الرابعة عشرة حسب المسافة والأولى حسب نطاق الأسعار. اختيرت خمسة ملفات في فترتها وتوفّرت ثلاثة أماكن إضافية. لم تدخل الصفقة القائمة إلا بعد تغيير المعيار. <a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/7c6285cb913ab121813df8bb55e24603bd4deab0/property/extra-reviews/README.ar.md">راجع الملفات المختارة والافتراضات</a></p>
+<p><a href="https://a-samadi.com/tools/compare-review-queues/Samadi-Next-Reviews-1.0.zip" download>تنزيل ورقة العمل دون اتصال (ZIP)</a>. فك الضغط وافتح Next-ar.html. أدخل القائمتين كاملتين بحسب الأولوية باستخدام معرّفات مجهولة، ثم المعرّفات المختارة سابقًا وعدد الأماكن الإضافية. توضح ورقة العمل الملفات التي تضيفها طريقة واحدة فقط. يمكنك تجربة الفترات الأربع لصفقات تايوان.</p>
+<p><a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/7c6285cb913ab121813df8bb55e24603bd4deab0/property/extra-reviews/extra-reviews.ipynb">دفتر الحسابات بلغة بايثون</a> · <a href="https://a-samadi.com/tools/compare-review-queues/next-reviews.ris" download>بيانات الاستشهاد بالتحليل والبيانات (RIS)</a></p></section>
 <section id="research"><h2>متى يستطيع فريق الدعم التوقف مبكرًا؟</h2>
 <p>ثبّتُّ تنبؤات مصنّف يعتمد على الكلمات لـ٣٬٠٨٠ طلبًا بالإنجليزية من BANKING77. اختارت A حالات الاختلاف مع مصنّف آخر. واختارت B أصغر الفروق بين أعلى درجتين للمصنّف الأول. شملت كل قائمة ٣٥١ طلبًا. الخطأ هنا اختلاف مع التسمية المرفقة بالبيانات.</p><p>من بين ١٧٢ طلبًا تختارها B وحدها، وجدنا ١٠٣ اختلافات. وفي الطلبات التي تنفرد بها A، وجدنا ٩٨ اختلافًا. ما إن يظهر الاختلاف رقم ٩٩ بين الطلبات الجديدة حتى يتأكد تقدّم B. بفحص الجميع نعرف أن الفارق النهائي ٥ حالات. يعتمد موعد الوصول إلى هذا الحد على ترتيب الفحص.</p>
 <p><a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/review-switch-v1.0.0/review-switch/README.ar.md">الدراسة والشيفرة</a> · <a href="https://a-samadi.com/tools/compare-review-queues/examples.csv">٤٨ مقارنة بصيغة CSV</a></p>

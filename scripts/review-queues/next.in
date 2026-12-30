@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="@@LANG@@" dir="@@DIR@@">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>@@TITLE@@</title>
+<style>
+*{box-sizing:border-box}
+:root{color:#102f37;background:#edf7f6;font:17px/1.6 system-ui,sans-serif;--dark:#103e43;--sea:#006355;--edge:#83aba7}
+[dir=rtl]{font-family:Tahoma,Arial,sans-serif;line-height:1.9}
+[hidden]{display:none!important}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 93% 0%,#b4f7dc,transparent 34rem),linear-gradient(#dfedff,transparent 43rem);overflow-wrap:anywhere}
+header,main,footer{width:min(68rem,100% - 2rem);margin-inline:auto}
+header,.pair,.buttons,.tip,.heading{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.65rem 1rem}
+header{padding:1rem 0;border-bottom:1px solid var(--edge);font-size:.94rem}
+header span{font-size:.84rem;border:1px solid #609690;border-radius:2rem;padding:.24rem .8rem}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.32;margin:1.3rem 0 .45rem;letter-spacing:-.025em}
+[dir=rtl] h1{letter-spacing:normal;line-height:1.62}
+h2{font-size:1.22rem}
+h3{font-size:1rem}
+.lede{max-width:49rem}
+small,footer,.sub{font-size:.9rem;color:#31575f}
+section{margin-top:1.08rem;background:white;border-radius:1.2rem;padding:clamp(.95rem,2.1vw,1.55rem);box-shadow:0 .4rem 1.8rem #103e4310}
+input,textarea,select,button{font:inherit;line-height:1.45;border:1px solid #567d7f;border-radius:.58rem;color:inherit;min-height:46px;padding:.5rem .75rem;min-width:0;max-width:100%}
+input,textarea,select{background:#f5fbfb;width:100%}
+select,button{cursor:pointer}
+textarea,input,.ids{font:1rem/1.52 ui-monospace,Menlo,Consolas,monospace;font-variant-numeric:tabular-nums;direction:ltr;text-align:left}
+textarea{display:block;resize:vertical;margin-top:.38rem}
+textarea[readonly]{background:#f6faf9;color:var(--dark)}
+label{display:block;font-weight:650;font-size:.95rem}
+.grid,.settings,.lists{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.9rem;margin-block:1rem}
+.settings{grid-template-columns:minmax(0,1fr) minmax(0,12rem);align-items:end;margin-top:.3rem}
+.lists{grid-template-columns:repeat(2,minmax(0,1fr))}
+.settings select,.settings input{display:block;margin-top:.34rem}
+button{color:#fff;background:var(--sea);border-color:var(--sea);font-weight:650;padding-inline:1.2rem}
+button.secondary{color:var(--sea);background:white}
+button:hover{background:#10433e;color:white}
+:focus-visible{outline:3px solid #a13200;outline-offset:3px}
+[aria-invalid=true]{border:2px solid #9a2919}
+#message{font-weight:650;color:#802216}
+#message:empty{display:none}
+.buttons{justify-content:flex-start}
+#output{background:var(--dark);color:white;box-shadow:none}
+#output :focus-visible{outline-color:#ffdc81}
+#output .sub{color:#d0f0ea}
+#output h2{color:#acf6d8}
+.metric{font-size:.92rem;padding:.65rem .85rem;border:1px solid #669695;border-radius:.8rem}
+.metric strong{display:block;font-size:1.65rem;line-height:1.3;color:#b6fae2}
+details{margin-top:.7rem;border-top:1px solid #729997;padding-top:.7rem}
+summary{cursor:pointer;min-height:44px;font-weight:650}
+.ids{overflow-wrap:anywhere;color:#f1fff8;padding-bottom:.7rem;max-height:10rem;overflow:auto}
+#hint{margin-top:.5rem}
+#caption{font-size:.95rem;margin-bottom:.6rem}
+footer{padding:1rem 0 2rem}
+@media(max-width:44rem){.grid,.lists,.settings{grid-template-columns:minmax(0,1fr)}.metric{display:flex;justify-content:space-between;align-items:center;gap:.7rem}.metric strong{order:2}textarea{height:7.8rem}body{font-size:1rem}}
+</style>
+</head>
+<body>
+<header><strong data-label="author"></strong><span data-label="local"></span></header>
+<main>
+<h1 data-label="title"></h1>
+<p class="lede" data-label="lead"></p>
+<noscript>@@NOSCRIPT@@</noscript>
+<section aria-labelledby="inputTitle">
+<h2 id="inputTitle" data-label="input"></h2>
+<div class="settings">
+<label><span data-label="scenario"></span><select id="example"></select></label>
+<label><span data-label="places"></span><input id="slots" dir="ltr" type="text" inputmode="numeric" autocomplete="off" aria-describedby="hint message"></label>
+</div>
+<p id="caption"></p>
+<p id="hint" class="sub" data-label="format"></p>
+<div class="grid">
+<label><span data-label="initial"></span><textarea rows="6" id="locked" autocomplete="off" spellcheck="false" dir="ltr" aria-describedby="hint message"></textarea></label>
+<label><span data-label="current"></span><textarea rows="6" id="first" autocomplete="off" spellcheck="false" dir="ltr" aria-describedby="hint message"></textarea></label>
+<label><span data-label="other"></span><textarea rows="6" id="other" autocomplete="off" spellcheck="false" dir="ltr" aria-describedby="hint message"></textarea></label>
+</div>
+<div class="buttons"><button type="button" id="compare" data-label="compare"></button><button type="button" id="empty" class="secondary" data-label="empty"></button></div>
+<p id="message" role="alert"></p>
+</section>
+<div role="status" id="summary" class="sub"></div>
+<section id="output" aria-labelledby="results" hidden>
+<h2 id="results" data-label="result"></h2>
+<div class="grid">
+<div class="metric"><strong id="final"></strong><span data-label="total"></span></div>
+<div class="metric"><strong id="both"></strong><span data-label="shared"></span></div>
+<div class="metric"><strong id="changed"></strong><span data-label="moved"></span></div>
+</div>
+<p id="meaning"></p>
+<div class="lists">
+<label><span data-label="keep"></span><textarea readonly rows="4" dir="ltr" id="left"></textarea></label>
+<label><span data-label="change"></span><textarea readonly rows="4" dir="ltr" id="right"></textarea></label>
+</div>
+<p id="case" class="sub"></p>
+<details id="diff"><summary data-label="inspect"></summary>
+<h3 data-label="leftOnly"></h3><div tabindex="0" dir="ltr" class="ids" id="aonly"></div>
+<h3 data-label="rightOnly"></h3><div tabindex="0" dir="ltr" class="ids" id="bonly"></div>
+<h3 data-label="same"></h3><div tabindex="0" dir="ltr" class="ids" id="overlap"></div>
+</details>
+</section>
+<section aria-labelledby="how"><h2 id="how" data-label="how"></h2>
+<p data-label="next"></p>
+<details><summary data-label="about"></summary><p data-label="method"></p><p data-label="source" class="sub"></p></details>
+</section>
+</main><footer data-label="foot"></footer>
+<script id="data" type="application/json">@@JSON@@</script>
+<script>
+"use strict";
+const node=id=>document.getElementById(id);
+const {words:w,examples,digits}=JSON.parse(node("data").textContent);
+const num=v=>String(v).replace(/[0-9]/g,x=>digits[Number(x)]);
+const normal=s=>s.replace(/[۰-۹٠-٩]/g,x=>String(x.charCodeAt(0)%16));
+const fmt=(s,...xs)=>s.replace(/\{(\d+)\}/g,(_,i)=>num(xs[Number(i)]));
+const say=(key,s)=>{node(key).textContent=s};
+const inputs=["locked","first","other","slots"];
+document.querySelectorAll("[data-label]").forEach(n=>{n.textContent=w[n.dataset.label]});
+for(const title of [w.demo,...examples.slice(1).map((_,i)=>fmt(w.group,i+1)),w.custom]){
+  const o=document.createElement("option");o.textContent=title;node("example").append(o);
+}
+const custom=examples.length;
+function reset(){
+  node("output").hidden=true;node("diff").open=false;
+  for(const k of ["aonly","bonly","overlap","case","meaning","final","both","changed","message","summary"])say(k,"");
+  for(const k of ["left","right"])node(k).value="";
+  for(const k of inputs)node(k).removeAttribute("aria-invalid");
+}
+function invalid(key,s){
+  node(key).setAttribute("aria-invalid","true");say("message",s);node(key).focus();
+}
+function parse(key){
+  const input=node(key).value;
+  if(input.length>50000){invalid(key,w.limit);return null}
+  const keys=normal(input).split(/\r\n?|\n/).map(x=>x.trim()).filter(Boolean);
+  if(keys.length>1000){invalid(key,w.limit);return null}
+  if(!keys.length&&key!=="locked"){invalid(key,w.required);return null}
+  if(keys.some(id=>!/^[A-Za-z0-9][A-Za-z0-9_-]{0,31}$/.test(id))){invalid(key,w.bad);return null}
+  if(new Set(keys).size!==keys.length){invalid(key,w.duplicate);return null}
+  return keys;
+}
+function compare(){
+  reset();
+  const frozen=parse("locked");if(!frozen)return;
+  const a=parse("first");if(!a)return;
+  const b=parse("other");if(!b)return;
+  const pool=new Set(a),seen=new Set(frozen);
+  if(a.length!==b.length||b.some(v=>!pool.has(v)))return invalid("other",w.mismatch);
+  if(frozen.some(v=>!pool.has(v)))return invalid("locked",w.unknown);
+  const x=normal(node("slots").value.trim()),k=Number(x);
+  if(!/^[0-9]{1,6}$/.test(x)||k>a.length-seen.size)return invalid("slots",fmt(w.range,a.length-seen.size));
+  const take=ids=>ids.filter(v=>!seen.has(v)).slice(0,k);
+  const l=take(a),r=take(b),ls=new Set(l),rs=new Set(r);
+  const shared=l.filter(v=>rs.has(v)),left=l.filter(v=>!rs.has(v)),right=r.filter(v=>!ls.has(v));
+  say("final",num(k+seen.size));say("both",num(shared.length));say("changed",num(left.length+right.length));
+  node("left").value=l.join("\n");node("right").value=r.join("\n");
+  for(const [id,v]of [["aonly",left],["bonly",right],["overlap",shared]])say(id,v.join("   ")||"—");
+  const mode=node("example").selectedIndex;
+  const message=!k?w.zero:!left.length?w.identical:fmt(w.unique,left.length);
+  say("meaning",message);
+  say("summary",fmt(w.done,seen.size,k,k+seen.size));
+  if(mode>0&&mode<custom){
+    const labels=new Set(examples[mode].errors);
+    const count=group=>group.filter(v=>labels.has(v)).length;
+    say("case",fmt(w.hits,count(frozen),count(l),count(r)));
+  }else say("case",mode===0?w.toy:w.noLabels);
+  node("output").hidden=false;
+}
+function choose(i){
+  reset();
+  node("example").selectedIndex=i;
+  const v=examples[i];
+  for(const k of inputs)node(k).value=v?(k==="slots"?num(v[k]):v[k].join("\n")):"";
+  say("caption",i===custom?w.own:i===0?w.explain:w.historical);
+  if(v)compare();
+}
+for(const k of inputs)node(k).addEventListener("input",()=>{
+  reset();node("example").selectedIndex=custom;say("caption",w.own);say("summary",w.pending);
+});
+node("compare").addEventListener("click",compare);
+node("empty").addEventListener("click",()=>{choose(custom);node("locked").focus()});
+node("example").addEventListener("change",e=>choose(e.target.selectedIndex));
+choose(0);
+</script>
+</body>
+</html>

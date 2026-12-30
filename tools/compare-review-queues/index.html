@@ -27,14 +27,15 @@
       "name": "Compare review queues with missing labels",
       "description": "Compare two AI review queues with missing labels. Ahmadreza Samadi shows which files to check first and when the remaining cases cannot change the winner.",
       "datePublished": "2026-12-30T06:29:54+03:30",
-      "dateModified": "2026-12-30T07:53:57+03:30",
+      "dateModified": "2026-12-30T08:22:49+03:30",
       "breadcrumb": {
         "@id": "https://a-samadi.com/tools/compare-review-queues/#breadcrumbs"
       },
       "citation": [
         "https://github.com/ahmadreza-smdi/ai-decision-check/blob/review-switch-v1.0.0/review-switch/README.md",
         "https://doi.org/10.24432/C5J30W",
-        "https://aclanthology.org/2020.nlp4convai-1.5/"
+        "https://aclanthology.org/2020.nlp4convai-1.5/",
+        "https://github.com/ahmadreza-smdi/ai-decision-check/blob/7c6285cb913ab121813df8bb55e24603bd4deab0/property/extra-reviews/README.md"
       ],
       "workTranslation": [
         {
@@ -134,7 +135,7 @@
 <h1>Compare review queues with missing labels</h1>
 <p>To find which rule sends more errors to a person, check the cases that change lists. In my property test, I knew the outcomes on the current list. It took 25 more checks to establish a tie. The 87 files outside both lists could not change it.</p>
 <p class="note"><a href="https://a-samadi.com/about.html">Ahmadreza Samadi</a> · Human review of automated decisions</p>
-<p><a href="https://a-samadi.com/tools/compare-review-queues/#cases">Try three outcomes</a> · <a href="https://a-samadi.com/tools/compare-review-queues/#example">Check the calculation</a> · <a href="https://a-samadi.com/tools/compare-review-queues/#research">Support example</a></p></div>
+<p><a href="https://a-samadi.com/tools/compare-review-queues/#cases">Try three outcomes</a> · <a href="https://a-samadi.com/tools/compare-review-queues/#example">Check the calculation</a> · <a href="https://a-samadi.com/tools/compare-review-queues/#next-reviews">Fill the remaining places</a> · <a href="https://a-samadi.com/tools/compare-review-queues/#research">Support example</a></p></div>
 <div class="pair">
 <section class="sheet" id="cases"><h2>Can you stop after checking 20 of 25 files?</h2>
 <p>The current list A contains 15 large errors. List B shares 7 of them and adds 25 files. A label tells us whether an estimate has a large error. Try three hypothetical results from the first 20 checks. Each leaves 5 files unchecked.</p>
@@ -149,6 +150,11 @@
 <p><strong>Stop early only if the question is which list contains more errors. To learn what both lists miss, also check cases outside them.</strong></p>
 <p id="more-reviews">With 29 places, the distance rule selected 13 large errors and the price range rule selected 9. Expanding both lists by 16 places brought in 2 more large errors by distance and 6 by price range. Only one sale appeared in both groups of additional files. <a href="https://a-samadi.com/writing/property-data-enrichment.html#more-reviews">Which files entered each list?</a></p>
 <p><a href="https://a-samadi.com/tools/compare-review-queues/review-capacity.csv" download>All 157 sales and both rankings (CSV)</a> · <a href="https://a-samadi.com/tools/compare-review-queues/property-sources.ris" download>Two studies and the dataset (RIS)</a></p></section>
+<section id="next-reviews"><h2>What if the first 29 review choices are fixed?</h2>
+<p>In Ahmadreza Samadi’s test on 157 historical sales in Taiwan, 29 files were already chosen by distance. For the next 16 places, continuing by distance selected 2 more large errors. Switching to price range selected 5.</p><p>The earlier result of 6 starts with a different list. Keeping the same 29 files gives both options the same 13 initial errors. With 45 places, the totals are 15 and 18. A large error here means a gap of at least 20% of the recorded unit price. The test counts selections. It cannot tell us what a reviewer would correct.</p>
+<p>Sale 221 ranked fourteenth by distance and first by price range. With five places taken and three to add in its period, only the change of rule brings it to review. <a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/7c6285cb913ab121813df8bb55e24603bd4deab0/property/extra-reviews/README.md">Check the selections and assumptions</a></p>
+<p><a href="https://a-samadi.com/tools/compare-review-queues/Samadi-Next-Reviews-1.0.zip" download>Download the offline worksheet (ZIP)</a>. Extract the ZIP and open Next-en.html. Paste two full rankings of anonymous IDs, the files already chosen and the number of new places. The worksheet shows which files only one option adds. It also includes all four periods of the sales example.</p>
+<p><a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/7c6285cb913ab121813df8bb55e24603bd4deab0/property/extra-reviews/extra-reviews.ipynb">Run the Python notebook</a> · <a href="https://a-samadi.com/tools/compare-review-queues/next-reviews.ris" download>Cite this analysis and the data (RIS)</a></p></section>
 <section id="research"><h2>When can a support team stop earlier?</h2>
 <p>I kept a word classifier fixed on 3,080 English BANKING77 requests. A selected disagreements with a second classifier. B selected small gaps between the top two scores. Each queue had 351 requests. An error here means a mismatch with the supplied category.</p><p>Of 172 requests unique to B, 103 had mismatches. A alone had 98. Once the team finds the 99th mismatch among B’s new requests, B must lead. Checking them all gives the exact difference of 5. The order of checks determines when that threshold is reached.</p>
 <p><a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/review-switch-v1.0.0/review-switch/README.md">Study and source code</a> · <a href="https://a-samadi.com/tools/compare-review-queues/examples.csv">48 worked comparisons (CSV)</a></p>

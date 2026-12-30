@@ -1997,5 +1997,17 @@
       "fa/tools/compare-review-queues/index.html",
       "ar/tools/compare-review-queues/index.html"
     ]
+  },
+  {
+    "source_base": "dac9aafedb3eb727c4a8d180a7484ce131968d00",
+    "modified": "2026-12-30T08:22:49+03:30",
+    "paths": [
+      "tools/compare-review-queues/index.html",
+      "fa/tools/compare-review-queues/index.html",
+      "ar/tools/compare-review-queues/index.html",
+      "tools/index.html",
+      "fa/tools/index.html",
+      "ar/tools/index.html"
+    ]
   }
 ]

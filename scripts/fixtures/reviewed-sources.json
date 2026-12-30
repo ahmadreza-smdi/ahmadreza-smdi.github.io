@@ -13904,7 +13904,7 @@
     ]
   },
   "tools/index.html": {
-    "prose_sha256": "44d6430e2053ace1b08ce63fc769b81b45bedcb39c0bcb4acabeac2ed5af7240",
+    "prose_sha256": "fc0d664f84a75f357da19f43c39031633653c87c16421a607dd4c1c85aa32b74",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/tools/ai-agent-cost-calculator/",
@@ -14035,7 +14035,7 @@
         ]
       },
       {
-        "sha256": "e47b3fca46982a415008d0b2c4e7db99bb6bbc97cc2f58b2347ffa3a14fb5c62",
+        "sha256": "6cbe845b63d708e1b9c08b20e36467aa94874aa19ef6786861fd403160de129d",
         "sources": [
           "https://a-samadi.com/tools/compare-review-queues/"
         ]
@@ -14067,7 +14067,7 @@
     ]
   },
   "fa/tools/index.html": {
-    "prose_sha256": "43528d2cb18ae643a643efbf8573bf9a2228d02fd7d2ed42b30504a7e817bf8c",
+    "prose_sha256": "77d50af2b59d5d577f4b0f88f261d01fd08205f7923fa1a2b3d17b226be77d08",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/fa/tools/ai-agent-cost-calculator/",
@@ -14198,7 +14198,7 @@
         ]
       },
       {
-        "sha256": "18dc5f13f052bd88f67c5125acfe6e9c7a304147dd6199644bc1b8f681605602",
+        "sha256": "c097c8776f6d5f95042eb6a00ed855341101ff7a3c0a72ceaf83e21ee8339114",
         "sources": [
           "https://a-samadi.com/fa/tools/compare-review-queues/"
         ]
@@ -14230,7 +14230,7 @@
     ]
   },
   "ar/tools/index.html": {
-    "prose_sha256": "40c0a2089d26447156122800aad2c77c03b1821e8de7b96028f97effda7f1da7",
+    "prose_sha256": "af0f730b314269368db84b55de41e4c912ff30c9ff4f44f46177b8220c8e71db",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/ar/tools/compare-ai-offers/",
@@ -14361,7 +14361,7 @@
         ]
       },
       {
-        "sha256": "f4c2c51971b43ddee92990340f85abf7224e4a1bcccbb993084203cf8a9930d6",
+        "sha256": "ad1b63b6e18b4d53523eb9b65a320c5d4ea354e391b03a6a14d371bfaa1f572a",
         "sources": [
           "https://a-samadi.com/ar/tools/compare-review-queues/"
         ]
@@ -15041,11 +15041,12 @@
     ]
   },
   "tools/compare-review-queues/index.html": {
-    "prose_sha256": "39202a81753ede61ce86f58301fec15261b8cab56108aeb9c919f35df81fe34d",
+    "prose_sha256": "a933e605ea481f0e38f246a5377b8f5ff61e0f2fd4719af1aeb044fbe556a6f6",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/tools/compare-review-queues/#cases",
       "https://a-samadi.com/tools/compare-review-queues/#example",
+      "https://a-samadi.com/tools/compare-review-queues/#next-reviews",
       "https://a-samadi.com/tools/compare-review-queues/#research",
       "https://a-samadi.com/tools/compare-review-queues/remaining.csv",
       "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/review-switch-v1.0.0/Samadi-Review-Switch.html",
@@ -15058,7 +15059,11 @@
       "https://a-samadi.com/tools/compare-ai-models/",
       "https://a-samadi.com/writing/property-data-enrichment.html#more-reviews",
       "https://a-samadi.com/tools/compare-review-queues/review-capacity.csv",
-      "https://a-samadi.com/tools/compare-review-queues/property-sources.ris"
+      "https://a-samadi.com/tools/compare-review-queues/property-sources.ris",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/7c6285cb913ab121813df8bb55e24603bd4deab0/property/extra-reviews/README.md",
+      "https://a-samadi.com/tools/compare-review-queues/Samadi-Next-Reviews-1.0.zip",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/7c6285cb913ab121813df8bb55e24603bd4deab0/property/extra-reviews/extra-reviews.ipynb",
+      "https://a-samadi.com/tools/compare-review-queues/next-reviews.ris"
     ],
     "passages": [
       {
@@ -15068,10 +15073,11 @@
         ]
       },
       {
-        "sha256": "566de5ecec61875c125bf054aa40ab679afcad22b477ac828dea723213ca5bef",
+        "sha256": "3c5a9cbbcf0d741fc03454feb393a6564f413a40901da3b57e0ce8915acfd0f9",
         "sources": [
           "https://a-samadi.com/tools/compare-review-queues/#cases",
           "https://a-samadi.com/tools/compare-review-queues/#example",
+          "https://a-samadi.com/tools/compare-review-queues/#next-reviews",
           "https://a-samadi.com/tools/compare-review-queues/#research"
         ]
       },
@@ -15121,15 +15127,35 @@
           "https://a-samadi.com/tools/compare-review-queues/review-capacity.csv",
           "https://a-samadi.com/tools/compare-review-queues/property-sources.ris"
         ]
+      },
+      {
+        "sha256": "d4e3348f559d1235f92dbfbaa00135d2e43cc0dd5c1d52e3e423c1b9f4e95608",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/7c6285cb913ab121813df8bb55e24603bd4deab0/property/extra-reviews/README.md"
+        ]
+      },
+      {
+        "sha256": "b6545725f221a8bb9ac43150b4ce5facd92c5b7dc9688c617c7d15bac45f7239",
+        "sources": [
+          "https://a-samadi.com/tools/compare-review-queues/Samadi-Next-Reviews-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "945c9a4bf4c16b71da0bdcd7e32739223849486d1c91c9e583c919aee71a42ab",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/7c6285cb913ab121813df8bb55e24603bd4deab0/property/extra-reviews/extra-reviews.ipynb",
+          "https://a-samadi.com/tools/compare-review-queues/next-reviews.ris"
+        ]
       }
     ]
   },
   "fa/tools/compare-review-queues/index.html": {
-    "prose_sha256": "1fe6d4006bb37d7e8c84a8a50714680502a08f5ee5246dcc56d7107b7b51e7ac",
+    "prose_sha256": "2a3fed33f3a75d057d694eb4f20e68bbb93e72f455b8653742b0fb95539c7e7e",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/fa/tools/compare-review-queues/#cases",
       "https://a-samadi.com/fa/tools/compare-review-queues/#example",
+      "https://a-samadi.com/fa/tools/compare-review-queues/#next-reviews",
       "https://a-samadi.com/fa/tools/compare-review-queues/#research",
       "https://a-samadi.com/tools/compare-review-queues/remaining.csv",
       "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/review-switch-v1.0.0/Samadi-Review-Switch.html",
@@ -15142,7 +15168,11 @@
       "https://a-samadi.com/fa/tools/compare-ai-models/",
       "https://a-samadi.com/fa/writing/avm-vs-appraisal.html#more-reviews",
       "https://a-samadi.com/tools/compare-review-queues/review-capacity.csv",
-      "https://a-samadi.com/tools/compare-review-queues/property-sources.ris"
+      "https://a-samadi.com/tools/compare-review-queues/property-sources.ris",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/7c6285cb913ab121813df8bb55e24603bd4deab0/property/extra-reviews/README.fa.md",
+      "https://a-samadi.com/tools/compare-review-queues/Samadi-Next-Reviews-1.0.zip",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/7c6285cb913ab121813df8bb55e24603bd4deab0/property/extra-reviews/extra-reviews.ipynb",
+      "https://a-samadi.com/tools/compare-review-queues/next-reviews.ris"
     ],
     "passages": [
       {
@@ -15152,10 +15182,11 @@
         ]
       },
       {
-        "sha256": "a548a6466c41dc9ee859280815868507717bf6036d5f9108994e8d82ac6ec861",
+        "sha256": "94b30f8e58994288532dce196b2bfaea588e78ec450849fed1e528360a41e738",
         "sources": [
           "https://a-samadi.com/fa/tools/compare-review-queues/#cases",
           "https://a-samadi.com/fa/tools/compare-review-queues/#example",
+          "https://a-samadi.com/fa/tools/compare-review-queues/#next-reviews",
           "https://a-samadi.com/fa/tools/compare-review-queues/#research"
         ]
       },
@@ -15205,15 +15236,35 @@
           "https://a-samadi.com/tools/compare-review-queues/review-capacity.csv",
           "https://a-samadi.com/tools/compare-review-queues/property-sources.ris"
         ]
+      },
+      {
+        "sha256": "9f38ba5b661945ba48ff5fbcccd5ed7554c41716d8291b0856bd7b660a96aa91",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/7c6285cb913ab121813df8bb55e24603bd4deab0/property/extra-reviews/README.fa.md"
+        ]
+      },
+      {
+        "sha256": "e3605049d2b7d3750cd6beddf1d092b50d04d0a6ce57a51a2d1b73c7cf370275",
+        "sources": [
+          "https://a-samadi.com/tools/compare-review-queues/Samadi-Next-Reviews-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "c9c42a922c5c78ee68f9db0f02956908e92424b78dc4669d43d71dc744f3b45b",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/7c6285cb913ab121813df8bb55e24603bd4deab0/property/extra-reviews/extra-reviews.ipynb",
+          "https://a-samadi.com/tools/compare-review-queues/next-reviews.ris"
+        ]
       }
     ]
   },
   "ar/tools/compare-review-queues/index.html": {
-    "prose_sha256": "e9c79f641a48baaa3f0eba612ca21f2cd04714affa6384ae777646afa6344af3",
+    "prose_sha256": "74d19fdc8e4afd17ba98207ead9666db82430f85546a5e1a620c64ac0c5b6926",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/ar/tools/compare-review-queues/#cases",
       "https://a-samadi.com/ar/tools/compare-review-queues/#example",
+      "https://a-samadi.com/ar/tools/compare-review-queues/#next-reviews",
       "https://a-samadi.com/ar/tools/compare-review-queues/#research",
       "https://a-samadi.com/tools/compare-review-queues/remaining.csv",
       "https://github.com/ahmadreza-smdi/ai-decision-check/releases/download/review-switch-v1.0.0/Samadi-Review-Switch.html",
@@ -15226,7 +15277,11 @@
       "https://a-samadi.com/ar/tools/compare-ai-models/",
       "https://a-samadi.com/ar/writing/ai-human-review-real-estate.html#more-reviews",
       "https://a-samadi.com/tools/compare-review-queues/review-capacity.csv",
-      "https://a-samadi.com/tools/compare-review-queues/property-sources.ris"
+      "https://a-samadi.com/tools/compare-review-queues/property-sources.ris",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/7c6285cb913ab121813df8bb55e24603bd4deab0/property/extra-reviews/README.ar.md",
+      "https://a-samadi.com/tools/compare-review-queues/Samadi-Next-Reviews-1.0.zip",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/7c6285cb913ab121813df8bb55e24603bd4deab0/property/extra-reviews/extra-reviews.ipynb",
+      "https://a-samadi.com/tools/compare-review-queues/next-reviews.ris"
     ],
     "passages": [
       {
@@ -15236,10 +15291,11 @@
         ]
       },
       {
-        "sha256": "c51153e300825d8e9a7837efb10246b3da9691279a43cac62ab7c6445f587508",
+        "sha256": "72fe920786787eee66165401151eafc60a49b39645a98fdfc25a4e83ef2fc3f4",
         "sources": [
           "https://a-samadi.com/ar/tools/compare-review-queues/#cases",
           "https://a-samadi.com/ar/tools/compare-review-queues/#example",
+          "https://a-samadi.com/ar/tools/compare-review-queues/#next-reviews",
           "https://a-samadi.com/ar/tools/compare-review-queues/#research"
         ]
       },
@@ -15288,6 +15344,25 @@
         "sources": [
           "https://a-samadi.com/tools/compare-review-queues/review-capacity.csv",
           "https://a-samadi.com/tools/compare-review-queues/property-sources.ris"
+        ]
+      },
+      {
+        "sha256": "3926e316456dfa976006665eaab52deca4519c1d6c3f6f09c6a800d7093de1f2",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/7c6285cb913ab121813df8bb55e24603bd4deab0/property/extra-reviews/README.ar.md"
+        ]
+      },
+      {
+        "sha256": "d2428def9604c4cf74dd7d38c6f612709b4a120420e049e5d6f822dd46018713",
+        "sources": [
+          "https://a-samadi.com/tools/compare-review-queues/Samadi-Next-Reviews-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "eba0e2557ba058e2b68012cc57df2fcc639541ade91059b4e99d07974ab49065",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/7c6285cb913ab121813df8bb55e24603bd4deab0/property/extra-reviews/extra-reviews.ipynb",
+          "https://a-samadi.com/tools/compare-review-queues/next-reviews.ris"
         ]
       }
     ]

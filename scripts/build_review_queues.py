@@ -1,6 +1,8 @@
 """Build the three review queue guides and every feasible partial check."""
 import argparse
 import csv
+import io
+import zipfile
 from hashlib import sha256
 from html import escape
 import json
@@ -129,16 +131,81 @@ def expansion(root, config):
 
 
 
+NEXT = 'Samadi-Next-Reviews-1.0.zip'
+PIN = '7c6285cb913ab121813df8bb55e24603bd4deab0'
+EVIDENCE = 'https://github.com/ahmadreza-smdi/ai-decision-check/blob/' + PIN + '/property/extra-reviews/'
+
+
+def extra_cases(root, config):
+    """Use the verified ranks, keep the same initial IDs and fill only the new places."""
+    with (root / ROUTE / 'review-capacity.csv').open(encoding='utf-8', newline='') as stream:
+        sales = list(csv.DictReader(stream))
+    reference = (root / ROUTE / 'next-reviews.ris').read_bytes()
+    require(sha256(reference).hexdigest() == config['sources']['next-reviews.ris']
+            and PIN.encode() in reference, 'Review the fixed-list citation')
+    data = [dict(locked=['Q1', 'Q2'], first=['Q1', 'Q2', 'Q3', 'Q4', 'Q5', 'Q6'],
+                 other=['Q2', 'Q6', 'Q1', 'Q4', 'Q5', 'Q3'], slots=2)]
+    initial, keep, change, common = set(), set(), set(), set()
+    for period in sorted({s['period'] for s in sales}):
+        rows = [s for s in sales if s['period'] == period]
+        a = [s['id'] for s in sorted(rows, key=lambda x: int(x['distance_rank']))]
+        b = [s['id'] for s in sorted(rows, key=lambda x: int(x['spread_rank']))]
+        held = a[:len(rows) // 5]
+        count = len(rows) * 3 // 10 - len(held)
+        # Compare the same files at the first stage even when the second ranking changes.
+        left = set(a[len(held):len(held) + count])
+        right = set([x for x in b if x not in held][:count])
+        require(len(left) == len(right) == count and not (set(held) & (left | right)), 'Check extra IDs')
+        err = [s['id'] for s in rows if int(s['large_error'])]
+        data.append(dict(locked=held, first=a, other=b, slots=count, errors=err))
+        initial.update(set(held).intersection(err))
+        keep.update(left.intersection(err))
+        change.update(right.intersection(err))
+        common.update(left & right)
+    require([len(v['locked']) for v in data[1:]] == [5, 11, 9, 4]
+            and [v['slots'] for v in data[1:]] == [3, 6, 5, 2], 'Check period capacities')
+    require(len(initial) == 13 and keep == {'216', '313'} and change == {'48', '221', '324', '372', '380'}
+            and common == {'43', '101', '15'}, 'Compare with the published selections')
+    return data, dict(fixed=len(initial), retained=len(keep), switched=len(change), overlap=len(common),
+                      keepTotal=len(initial | keep), changeTotal=len(initial | change))
+
+
+def worksheet(root, config, examples):
+    template = (root / 'scripts/review-queues/next.in').read_text(encoding='utf-8')
+    buffer = io.BytesIO()
+    with zipfile.ZipFile(buffer, 'w') as archive:
+        for lang in LANG:
+            words = config['worksheet'][lang]
+            require(set(words) == set(config['worksheet']['en']) and all(words.values()), 'Complete worksheet labels')
+            data = dict(words=words, examples=examples, digits=config['digits'][lang])
+            text = json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
+            values = dict(LANG=lang, DIR='ltr' if lang == 'en' else 'rtl', JSON=text,
+                          TITLE=escape(words['title'] + ' | ' + words['author']), NOSCRIPT=escape(words['noscript']))
+            page = template
+            for key, value in values.items():
+                marker = '@@' + key + '@@'
+                require(page.count(marker) == 1, 'Check template slot ' + key)
+                page = page.replace(marker, value)
+            require('@@' not in page, 'Unfilled template slot')
+            item = zipfile.ZipInfo('Next-' + lang + '.html', (2026, 12, 30, 0, 0, 0))
+            item.external_attr = 0o100644 << 16
+            archive.writestr(item, page.encode('utf-8'))
+    return buffer.getvalue()
+
+
 def outputs(root):
     config = json.loads((root / 'locales/review-queues.json').read_text(encoding='utf-8'))
     f = results(root, config)
     f.update(expansion(root, config))
+    samples, totals = extra_cases(root, config)
+    f.update(totals)
     grid = list(cases(f))
     require(len(grid) == 351, 'Review the number of cases')
     out = {p + ROUTE + 'index.html': render(root, config, f, grid, k).encode('utf-8')
            for k, p in LANG.items()}
     head = 'checked_B_only,errors_found_B_only,remaining_B_only,A_errors,B_min_errors,B_max_errors,possible_leader\n'
     out[ROUTE + 'remaining.csv'] = (head + ''.join(','.join(map(str, r)) + '\n' for r in grid)).encode('utf-8')
+    out[ROUTE + NEXT] = worksheet(root, config, samples)
     return out
 
 
@@ -170,12 +237,13 @@ def render(root, config, results, grid, lang):
     tail = re.sub(r'(<a href="#main">)[^<]+', lambda m: m[1]+e('back'), tail)
 
     page = here + ROUTE
-    study = SOURCE + ('README.md' if lang == 'en' else 'README.' + lang + '.md')
+    guide = 'README.md' if lang == 'en' else 'README.' + lang + '.md'
+    study = SOURCE + guide
     tool = {k: tool[k] for k in ('url', 'author', 'inLanguage', 'isPartOf', 'isAccessibleForFree')}
     tool.update({'@type': 'WebPage', '@id': page + '#page', 'name': d['title'],
                  'description': d['desc'], 'datePublished': config['created'],
                  'dateModified': config['modified'], 'breadcrumb': {'@id': crumb['@id']},
-                 'citation': [study, UCI, PAPER]})
+                 'citation': [study, UCI, PAPER, EVIDENCE + guide]})
     if lang == 'en':
         tool['workTranslation'] = [{'@id': SITE + p + ROUTE + '#page'} for p in LANG.values() if p]
     else:
@@ -183,7 +251,7 @@ def render(root, config, results, grid, lang):
     meta['@graph'][0] = tool
     graph = json.dumps(meta, indent=2, ensure_ascii=False)
     menu = ' · '.join(f'<a href="{page}#{section}">{e(label)}</a>' for section, label in [
-        ('cases', 'jump'), ('example', 'walk'), ('research', 'proof')])
+        ('cases', 'jump'), ('example', 'walk'), ('next-reviews', 'toc'), ('research', 'proof')])
     nice = lambda v: num(f'{v:,}').replace(',', ',' if lang == 'en' else '٬')
     values = {k: nice(v) for k, v in results.items()}
     text = lambda k: e(k).format(**values)
@@ -214,6 +282,11 @@ def render(root, config, results, grid, lang):
 <p><strong>{e('lesson')}</strong></p>
 <p id="more-reviews">{text('change')} <a href="{SITE}{e('article')}#more-reviews">{e('details')}</a></p>
 <p><a href="{SITE+ROUTE}review-capacity.csv" download>{text('casesFile')}</a> · <a href="{SITE+ROUTE}property-sources.ris" download>{e('referencesFile')}</a></p></section>
+<section id="next-reviews"><h2>{text('heading')}</h2>
+<p>{text('answer')}</p><p>{text('compare')}</p>
+<p>{e('why')} <a href="{EVIDENCE}{guide}">{e('proofNew')}</a></p>
+<p><a href="{SITE+ROUTE}{NEXT}" download>{e('worksheet')}</a>. {e('usageNext')}</p>
+<p><a href="{EVIDENCE}extra-reviews.ipynb">{e('codeLink')}</a> · <a href="{SITE+ROUTE}next-reviews.ris" download>{e('refLabel')}</a></p></section>
 <section id="research"><h2>{e('research')}</h2>
 <p>{text('observed')}</p><p>{text('test')}</p>
 <p><a href="{study}">{e('evidence')}</a> · <a href="{SITE+ROUTE}examples.csv">{e('data')}</a></p>
@@ -239,4 +312,4 @@ if __name__ == '__main__':
             target.write_bytes(blob)
         elif not target.is_file() or target.read_bytes() != blob:
             raise SystemExit('Rebuild after reviewing ' + name)
-    print('Checked 48 partial-label comparisons and all 351 possible file counts for the review example.')
+    print('Checked 48 comparisons, 351 partial counts and four second rounds in all three languages.')

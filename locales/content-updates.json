@@ -634,19 +634,19 @@
     "reason": "Showed a supplier comparison and linked its question-level evidence and pilot checklist."
   },
   "tools/index.html": {
-    "dateModified": "2026-12-30T07:28:48+03:30",
-    "sourceCommit": "52c2a211f53e77beee66df22c04fcc0d50937d30",
-    "reason": "Link the comparison of shared and separate review budgets for repeated AI tasks."
+    "dateModified": "2026-12-30T08:22:49+03:30",
+    "sourceCommit": "dac9aafedb3eb727c4a8d180a7484ce131968d00",
+    "reason": "Compare two rankings after fixing the earlier choices and offer an offline worksheet for the next files."
   },
   "fa/tools/index.html": {
-    "dateModified": "2026-12-30T07:28:48+03:30",
-    "sourceCommit": "52c2a211f53e77beee66df22c04fcc0d50937d30",
-    "reason": "Link the comparison of shared and separate review budgets for repeated AI tasks."
+    "dateModified": "2026-12-30T08:22:49+03:30",
+    "sourceCommit": "dac9aafedb3eb727c4a8d180a7484ce131968d00",
+    "reason": "Compare two rankings after fixing the earlier choices and offer an offline worksheet for the next files."
   },
   "ar/tools/index.html": {
-    "dateModified": "2026-12-30T07:28:48+03:30",
-    "sourceCommit": "52c2a211f53e77beee66df22c04fcc0d50937d30",
-    "reason": "Link the comparison of shared and separate review budgets for repeated AI tasks."
+    "dateModified": "2026-12-30T08:22:49+03:30",
+    "sourceCommit": "dac9aafedb3eb727c4a8d180a7484ce131968d00",
+    "reason": "Compare two rankings after fixing the earlier choices and offer an offline worksheet for the next files."
   },
   "tools/ai-duplicate-charges/index.html": {
     "dateModified": "2026-12-29T23:32:21+03:30",
@@ -689,18 +689,18 @@
     "reason": "Connect the existing case to the matching completion cost comparison."
   },
   "tools/compare-review-queues/index.html": {
-    "dateModified": "2026-12-30T07:53:57+03:30",
-    "sourceCommit": "3e43c84e4f9ed070e76288ead48c21807a1e997e",
-    "reason": "Compare the extra valuation errors selected at two review capacities and link the case rankings and sources."
+    "dateModified": "2026-12-30T08:22:49+03:30",
+    "sourceCommit": "dac9aafedb3eb727c4a8d180a7484ce131968d00",
+    "reason": "Compare two rankings after fixing the earlier choices and offer an offline worksheet for the next files."
   },
   "fa/tools/compare-review-queues/index.html": {
-    "dateModified": "2026-12-30T07:53:57+03:30",
-    "sourceCommit": "3e43c84e4f9ed070e76288ead48c21807a1e997e",
-    "reason": "Compare the extra valuation errors selected at two review capacities and link the case rankings and sources."
+    "dateModified": "2026-12-30T08:22:49+03:30",
+    "sourceCommit": "dac9aafedb3eb727c4a8d180a7484ce131968d00",
+    "reason": "Compare two rankings after fixing the earlier choices and offer an offline worksheet for the next files."
   },
   "ar/tools/compare-review-queues/index.html": {
-    "dateModified": "2026-12-30T07:53:57+03:30",
-    "sourceCommit": "3e43c84e4f9ed070e76288ead48c21807a1e997e",
-    "reason": "Compare the extra valuation errors selected at two review capacities and link the case rankings and sources."
+    "dateModified": "2026-12-30T08:22:49+03:30",
+    "sourceCommit": "dac9aafedb3eb727c4a8d180a7484ce131968d00",
+    "reason": "Compare two rankings after fixing the earlier choices and offer an offline worksheet for the next files."
   }
 }
