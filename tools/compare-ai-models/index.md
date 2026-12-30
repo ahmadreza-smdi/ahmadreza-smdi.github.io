@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/tools/compare-ai-models/"
 language: "en"
 title: "Compare two AI models for support tickets | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/tools/compare-ai-models/#page", "datePublished": "2026-12-30T05:26:16+03:30", "dateModified": "2026-12-30T14:27:46+03:30"}]
+dates: [{"entity": "https://a-samadi.com/tools/compare-ai-models/#page", "datePublished": "2026-12-30T05:26:16+03:30", "dateModified": "2026-12-30T19:24:45+03:30"}]
 ---
 
 # Compare two AI models for support tickets
@@ -12,7 +12,7 @@ Test both models on the same requests. For each type, multiply the share each mo
 
 [Ahmadreza Samadi](https://a-samadi.com/about.html) · Support ticket classification
 
-[Try three cases](https://a-samadi.com/tools/compare-ai-models/#cases) · [Check the calculation](https://a-samadi.com/tools/compare-ai-models/#example) · [See the study](https://a-samadi.com/tools/compare-ai-models/#research) · [Compare error costs](https://a-samadi.com/tools/compare-ai-models/#error-cost)
+[Try three cases](https://a-samadi.com/tools/compare-ai-models/#cases) · [Check the calculation](https://a-samadi.com/tools/compare-ai-models/#example) · [See the study](https://a-samadi.com/tools/compare-ai-models/#research) · [Compare error costs](https://a-samadi.com/tools/compare-ai-models/#error-cost) · [Ask for proof before upgrading](https://a-samadi.com/tools/compare-ai-models/#supplier)
 
 ## Which model would you pick for 1,200 requests?
 
@@ -71,6 +71,30 @@ Now charge five units only for unrelated requests sent to the top-up team. A sen
 At five times the normal price, switching the rule changed the cheaper model for 10 of 77 topics tested one at a time. These prices are hypothetical. Before choosing a model, time both teams on the same mistakes.
 
 [Study and method](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/misroutes-v1.0.0/examples/misroutes/README.md) · [All comparisons (CSV)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.csv) · [Download the offline error cost calculator](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.html)
+
+## What should I ask an AI vendor before I switch?
+
+Ask for the old and new predictions on the same case IDs. Choose a case that must pass before you see the scores. If its result is missing, leave the decision open.
+
+A request you can copy
+
+Please return one row per case with its ID, expected team, current team and proposed team. Include failed and unanswered cases. Flag any previously correct case that now goes to the wrong team. Show the result for the stop-shipment request separately.
+
+[Supplier questions, five tickets and printable worksheet (ZIP)](https://a-samadi.com/tools/compare-ai-models/Samadi-AI-Vendor-Questions-1.0.zip)
+
+A fictional shop needs at least three of five tickets routed correctly. The order desk must receive X1, a request to stop shipment. Both candidates get three right, fix two mistakes and lose one correct answer. Which one meets both rules?
+
+Option 1 sends X1 to delivery and keeps the delivery date question X5 with delivery. Option 2 sends both to the order desk.
+
+Check the two tickets
+
+Only option 2 passes. It misses X5, but X1 reaches the people who can still stop the order. The totals alone cannot tell you which ticket was lost.
+
+In Ahmadreza Samadi’s fictional shop test, 12 of 243 possible routing lists matched the same report. Only 6 sent X1 to the order desk. [All routing lists (CSV)](https://a-samadi.com/tools/compare-ai-models/supplier-cases.csv)
+
+The report says three correct, four changes and one change between two wrong teams. The original model got two right. Each ticket has one correct team and three possible destinations. These counts describe possible lists, not the odds of a failure.
+
+I checked the same question on two simple classifiers using 3080 English BANKING77 requests. Switching from B to A added 15 correct routes overall, with 125 fixes and 110 previously correct routes lost. The counts cannot tell you how serious each mistake was. [Check the matched results](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/negative-flips-v1.0.0/examples/negative-flips/README.md) · [Calculate lost answers offline](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/negative-flips-v1.0.0/Samadi-Negative-Flips.html)
 
 ## What to check before switching
 

@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/tools/compare-ai-models/"
 language: "fa"
 title: "مقایسه دو مدل هوش مصنوعی برای پشتیبانی مشتری | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/tools/compare-ai-models/#page", "datePublished": "2026-12-30T05:26:16+03:30", "dateModified": "2026-12-30T14:27:46+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/tools/compare-ai-models/#page", "datePublished": "2026-12-30T05:26:16+03:30", "dateModified": "2026-12-30T19:24:45+03:30"}]
 ---
 
 # مقایسه دو مدل هوش مصنوعی برای پشتیبانی مشتری
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/fa/tools/compare-ai-models/#page", "dat
 
 [احمدرضا صمدی](https://a-samadi.com/fa/about.html) · دسته‌بندی درخواست‌های پشتیبانی
 
-[سه حالت را امتحان کنید](https://a-samadi.com/fa/tools/compare-ai-models/#cases) · [روش محاسبه](https://a-samadi.com/fa/tools/compare-ai-models/#example) · [مشاهدهٔ پژوهش](https://a-samadi.com/fa/tools/compare-ai-models/#research) · [هزینهٔ اصلاح خطا](https://a-samadi.com/fa/tools/compare-ai-models/#error-cost)
+[سه حالت را امتحان کنید](https://a-samadi.com/fa/tools/compare-ai-models/#cases) · [روش محاسبه](https://a-samadi.com/fa/tools/compare-ai-models/#example) · [مشاهدهٔ پژوهش](https://a-samadi.com/fa/tools/compare-ai-models/#research) · [هزینهٔ اصلاح خطا](https://a-samadi.com/fa/tools/compare-ai-models/#error-cost) · [مدرک لازم پیش از تغییر مدل](https://a-samadi.com/fa/tools/compare-ai-models/#supplier)
 
 ## برای ۱٬۲۰۰ درخواست کدام مدل را انتخاب می‌کنید؟
 
@@ -71,6 +71,30 @@ dates: [{"entity": "https://a-samadi.com/fa/tools/compare-ai-models/#page", "dat
 با فرض هزینهٔ پنج‌برابری، در ۱۰ موضوع از ۷۷ موضوع انتخاب مدل ارزان‌تر با تغییر روش محاسبه عوض شد. هر بار فقط یک موضوع را بررسی کردیم. هزینه‌ها فرضی‌اند. پیش از انتخاب مدل، زمانی را که هر تیم برای اصلاح همان خطاها صرف می‌کند اندازه بگیرید.
 
 [مطالعه و روش محاسبه](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/misroutes-v1.0.0/examples/misroutes/README.fa.md) · [همهٔ مقایسه‌ها (CSV)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.csv) · [دانلود ماشین‌حساب آفلاین هزینهٔ خطا](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.html)
+
+## پیش از تغییر مدل از فروشندهٔ هوش مصنوعی چه بخواهم؟
+
+پیش‌بینی مدل فعلی و مدل جدید را برای همان شناسه‌ها بخواهید. قبل از دیدن امتیازها یک مورد را انتخاب کنید که پاسخ آن حتماً باید درست باشد. اگر نتیجهٔ آن را ندادند، تصمیم را باز بگذارید.
+
+متن آماده برای فروشنده
+
+لطفاً برای هر درخواست یک ردیف با شناسه، تیم مورد انتظار، تیم منتخب مدل فعلی و تیم منتخب مدل جدید بدهید. موارد ناموفق و بی‌پاسخ را هم بیاورید. هر موردی را که قبلاً درست بود و حالا به تیم اشتباه می‌رود مشخص کنید. نتیجهٔ درخواست توقف ارسال را جداگانه نشان دهید.
+
+[متن درخواست از فروشنده، پنج پرونده و کاربرگ چاپی (ZIP)](https://a-samadi.com/tools/compare-ai-models/Samadi-AI-Vendor-Questions-1.0.zip)
+
+در یک فروشگاه فرضی، دست‌کم سه درخواست از پنج درخواست باید به تیم درست برسد. درخواست توقف ارسال با شناسهٔ X1 هم حتماً باید به تیم سفارش‌ها برسد. هر دو مدل پیشنهادی سه پاسخ درست دارند، دو اشتباه را اصلاح می‌کنند و یک پاسخ درست قبلی را از دست می‌دهند. کدام مدل هر دو شرط را دارد؟
+
+گزینهٔ اول X1 را به تیم ارسال می‌فرستد و پرسش تاریخ تحویل X5 را نزد همان تیم نگه می‌دارد. گزینهٔ دوم هر دو را به تیم سفارش‌ها می‌فرستد.
+
+بررسی دو درخواست
+
+فقط گزینهٔ دوم هر دو شرط را دارد. در این گزینه X5 به تیم اشتباه می‌رسد، اما X1 به تیمی می‌رسد که هنوز می‌تواند سفارش را متوقف کند. از امتیاز کلی نمی‌توان فهمید کدام درخواست از دست رفته است.
+
+در آزمون فروشگاه فرضی احمدرضا صمدی، از ۲۴۳ فهرست ممکن، ۱۲ فهرست با یک گزارش واحد سازگار بود. فقط ۶ فهرست، درخواست X1 را به تیم سفارش‌ها می‌فرستاد. [همهٔ فهرست‌ها (CSV)](https://a-samadi.com/tools/compare-ai-models/supplier-cases.csv)
+
+گزارش از سه پاسخ درست، چهار تغییر و یک جابه‌جایی بین دو تیم اشتباه خبر می‌دهد. مدل اولیه دو پاسخ درست داشت. برای هر درخواست از سه تیم فقط یکی درست است. این شمارش احتمال خطا را نشان نمی‌دهد.
+
+همین پرسش را روی دو مدل سادهٔ دسته‌بندی با ۳۰۸۰ درخواست انگلیسی مجموعهٔ BANKING77 بررسی کردم. با تغییر از مدل B به A، تعداد کل پاسخ‌های درست ۱۵ مورد بیشتر شد. مدل جایگزین ۱۲۵ اشتباه را اصلاح کرد و ۱۱۰ پاسخ درست قبلی را از دست داد. این اعداد شدت هر اشتباه را نشان نمی‌دهند. [بررسی نتایج تطبیق‌یافته](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/negative-flips-v1.0.0/examples/negative-flips/README.fa.md) · [محاسبهٔ آفلاین پاسخ‌های ازدست‌رفته](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/negative-flips-v1.0.0/Samadi-Negative-Flips.html)
 
 ## قبل از تغییر مدل چه چیزی را بررسی کنیم؟
 

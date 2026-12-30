@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/tools/ai-pilot-checklist/"
 language: "fa"
 title: "چک‌لیست ارزیابی آزمایشی هوش مصنوعی | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/tools/ai-pilot-checklist/#tool", "dateModified": "2026-12-30T18:07:34+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/tools/ai-pilot-checklist/#tool", "dateModified": "2026-12-30T19:24:45+03:30"}]
 ---
 
 # چک‌لیست ارزیابی آزمایشی هوش مصنوعی
@@ -71,6 +71,8 @@ dates: [{"entity": "https://a-samadi.com/fa/tools/ai-pilot-checklist/#tool", "da
 در آزمایش یک مرکز راهنمای فرضی، پاسخ ۴ پرسش به سه نتیجهٔ اول رسید و پاسخ ۱ پرسش از آن‌ها خارج شد. مشتری برای پیدا کردن راهنمای فنجان شکسته باید پایین‌تر می‌رفت. [پیدا کردن پاسخ مربوط به فنجان](https://a-samadi.com/fa/studies/ai-multilingual-search-evaluation/#question)
 
 [شناسهٔ اسناد را به ترتیب رتبه بخواهید. با دو نتیجهٔ بیشتر کدام اسناد پیدا می‌شوند؟](https://a-samadi.com/fa/tools/rag-hit-rate/#calculator)
+
+مدل جدید دو اشتباه را اصلاح می‌کند و یک خطای تازه دارد. کدام مشتری پاسخ درست قبلی را از دست می‌دهد؟ پیش از پذیرش امتیاز، شناسهٔ آن مورد را بخواهید. [پیش از تغییر مدل از فروشنده چه مدرکی بخواهیم؟](https://a-samadi.com/fa/tools/compare-ai-models/#supplier)
 
 ## آیا مشکل دوباره پیش آمد؟
 

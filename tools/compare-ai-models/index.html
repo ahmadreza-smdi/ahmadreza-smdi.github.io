@@ -27,14 +27,15 @@
       "name": "Compare two AI models for support tickets",
       "description": "How do you compare two AI models for support tickets? Ahmadreza Samadi shows how a change in delivery and return volumes reverses a test result.",
       "datePublished": "2026-12-30T05:26:16+03:30",
-      "dateModified": "2026-12-30T14:27:46+03:30",
+      "dateModified": "2026-12-30T19:24:45+03:30",
       "breadcrumb": {
         "@id": "https://a-samadi.com/tools/compare-ai-models/#breadcrumbs"
       },
       "citation": [
         "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/routing-mix-v1.0.0/examples/mix/README.md",
         "https://aclanthology.org/2020.nlp4convai-1.5/",
-        "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/misroutes-v1.0.0/examples/misroutes/README.md"
+        "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/misroutes-v1.0.0/examples/misroutes/README.md",
+        "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/negative-flips-v1.0.0/examples/negative-flips/README.md"
       ],
       "workTranslation": [
         {
@@ -134,7 +135,7 @@
 <h1>Compare two AI models for support tickets</h1>
 <p>Test both models on the same requests. For each type, multiply the share each model gets right by the number of requests you expect. Add the two results for each model.</p>
 <p class="note"><a href="https://a-samadi.com/about.html">Ahmadreza Samadi</a> · Support ticket classification</p>
-<p><a href="https://a-samadi.com/tools/compare-ai-models/#cases">Try three cases</a> · <a href="https://a-samadi.com/tools/compare-ai-models/#example">Check the calculation</a> · <a href="https://a-samadi.com/tools/compare-ai-models/#research">See the study</a> · <a href="https://a-samadi.com/tools/compare-ai-models/#error-cost">Compare error costs</a></p></div>
+<p><a href="https://a-samadi.com/tools/compare-ai-models/#cases">Try three cases</a> · <a href="https://a-samadi.com/tools/compare-ai-models/#example">Check the calculation</a> · <a href="https://a-samadi.com/tools/compare-ai-models/#research">See the study</a> · <a href="https://a-samadi.com/tools/compare-ai-models/#error-cost">Compare error costs</a> · <a href="https://a-samadi.com/tools/compare-ai-models/#supplier">Ask for proof before upgrading</a></p></div>
 <div class="pair">
 <section class="sheet" id="cases"><h2>Which model would you pick for 1,200 requests?</h2>
 <p>Open a case to reveal the score. Only the mix of delivery and return requests changes. The counts below are estimates for a fictional shop.</p>
@@ -159,6 +160,19 @@
 <p>Now charge five units only for unrelated requests sent to the top-up team. A sent 8 there and B sent 4. Add four extra units per case. A costs 651 and B costs 650. At 4.75 times the normal price they tie at 649 units.</p>
 <p>At five times the normal price, switching the rule changed the cheaper model for 10 of 77 topics tested one at a time. These prices are hypothetical. Before choosing a model, time both teams on the same mistakes.</p>
 <p><a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/misroutes-v1.0.0/examples/misroutes/README.md">Study and method</a> · <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.csv">All comparisons (CSV)</a> · <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.html">Download the offline error cost calculator</a></p></section>
+<section id="supplier">
+<h2>What should I ask an AI vendor before I switch?</h2>
+<p>Ask for the old and new predictions on the same case IDs. Choose a case that must pass before you see the scores. If its result is missing, leave the decision open.</p>
+<p><strong>A request you can copy</strong></p>
+<p>Please return one row per case with its ID, expected team, current team and proposed team. Include failed and unanswered cases. Flag any previously correct case that now goes to the wrong team. Show the result for the stop-shipment request separately.</p>
+<p><a href="https://a-samadi.com/tools/compare-ai-models/Samadi-AI-Vendor-Questions-1.0.zip" download>Supplier questions, five tickets and printable worksheet (ZIP)</a></p>
+<p>A fictional shop needs at least three of five tickets routed correctly. The order desk must receive X1, a request to stop shipment. Both candidates get three right, fix two mistakes and lose one correct answer. Which one meets both rules?</p>
+<p>Option 1 sends X1 to delivery and keeps the delivery date question X5 with delivery. Option 2 sends both to the order desk.</p>
+<details><summary><strong>Check the two tickets</strong></summary><p>Only option 2 passes. It misses X5, but X1 reaches the people who can still stop the order. The totals alone cannot tell you which ticket was lost.</p></details>
+<p>In Ahmadreza Samadi’s fictional shop test, 12 of 243 possible routing lists matched the same report. Only 6 sent X1 to the order desk. <a href="https://a-samadi.com/tools/compare-ai-models/supplier-cases.csv">All routing lists (CSV)</a></p>
+<p>The report says three correct, four changes and one change between two wrong teams. The original model got two right. Each ticket has one correct team and three possible destinations. These counts describe possible lists, not the odds of a failure.</p>
+<p>I checked the same question on two simple classifiers using 3080 English BANKING77 requests. Switching from B to A added 15 correct routes overall, with 125 fixes and 110 previously correct routes lost. The counts cannot tell you how serious each mistake was. <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/negative-flips-v1.0.0/examples/negative-flips/README.md">Check the matched results</a> · <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/negative-flips-v1.0.0/Samadi-Negative-Flips.html">Calculate lost answers offline</a></p>
+</section>
 <section id="decision"><h2>What to check before switching</h2>
 <p>A rare mistake can cost more than many routine corrections. Check serious errors separately. Repeat the test on fresh requests if the difference is small or the mix changes. This calculation assumes each topic keeps its measured accuracy.</p>
 <p><a href="https://a-samadi.com/tools/">All business AI tools</a> · <a href="https://a-samadi.com/tools/ai-review-capacity/">Estimate human review time</a></p></section></div>

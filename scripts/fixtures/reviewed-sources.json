@@ -9846,7 +9846,7 @@
     "prose_sha256": "71dd5b52213b1846aee94bad547baa49ff0bd909d68718d780ef2e1b68ff2840"
   },
   "tools/ai-pilot-checklist/index.html": {
-    "prose_sha256": "ce3f357a63f41dc6c079e1605b479914d3380605576832444f5174a53f6df3ba",
+    "prose_sha256": "87f7dd2370fd721e826756d2070229635b25c4dc0be6d476a5e04e877f411040",
     "references": [
       "https://a-samadi.com/about.html",
       "#teams",
@@ -9879,7 +9879,8 @@
       "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/omissions.csv",
       "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/Samadi-Review-Teams-1.0.zip",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/436158909519560b79a4357596d560c01565b854/approvals/teams/review-capacity.ipynb",
-      "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/references/by-result/teams.ris"
+      "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/references/by-result/teams.ris",
+      "https://a-samadi.com/tools/compare-ai-models/#supplier"
     ],
     "passages": [
       {
@@ -10053,11 +10054,17 @@
           "https://github.com/ahmadreza-smdi/ai-decision-check/blob/436158909519560b79a4357596d560c01565b854/approvals/teams/review-capacity.ipynb",
           "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/references/by-result/teams.ris"
         ]
+      },
+      {
+        "sha256": "bf16d6c4a7c30f9b4dace317679b594320ebea032741762b9a39c0e7d401b082",
+        "sources": [
+          "https://a-samadi.com/tools/compare-ai-models/#supplier"
+        ]
       }
     ]
   },
   "fa/tools/ai-pilot-checklist/index.html": {
-    "prose_sha256": "a2a25ad3469edc11fa70316709440928a8372aa8266db4351e05567d61c3216b",
+    "prose_sha256": "bc3b9ee782a8cc1610c19ad645fb4f67adc009db19f5e4baf732b112546b5f90",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "#teams",
@@ -10090,7 +10097,8 @@
       "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/omissions.csv",
       "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/Samadi-Review-Teams-1.0.zip",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/436158909519560b79a4357596d560c01565b854/approvals/teams/review-capacity.ipynb",
-      "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/references/by-result/teams.ris"
+      "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/references/by-result/teams.ris",
+      "https://a-samadi.com/fa/tools/compare-ai-models/#supplier"
     ],
     "passages": [
       {
@@ -10264,11 +10272,17 @@
           "https://github.com/ahmadreza-smdi/ai-decision-check/blob/436158909519560b79a4357596d560c01565b854/approvals/teams/review-capacity.ipynb",
           "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/references/by-result/teams.ris"
         ]
+      },
+      {
+        "sha256": "fc78c03f8d6d2db9b64ccf1562bcbd455be913ad7ab3ba9d08a1ab7c1bf5fbc5",
+        "sources": [
+          "https://a-samadi.com/fa/tools/compare-ai-models/#supplier"
+        ]
       }
     ]
   },
   "ar/tools/ai-pilot-checklist/index.html": {
-    "prose_sha256": "772d98b7a63dbd697b0f4f782b7b325afa1748d4bd540d0cc9c1468e67deed31",
+    "prose_sha256": "b18eff5c5d0df22c9e00eb089407d77d3ebf8aeba9d60c9a8e000d06049c8eaf",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "#teams",
@@ -10301,7 +10315,8 @@
       "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/omissions.csv",
       "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/Samadi-Review-Teams-1.0.zip",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/436158909519560b79a4357596d560c01565b854/approvals/teams/review-capacity.ipynb",
-      "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/references/by-result/teams.ris"
+      "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/references/by-result/teams.ris",
+      "https://a-samadi.com/ar/tools/compare-ai-models/#supplier"
     ],
     "passages": [
       {
@@ -10474,6 +10489,12 @@
           "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/Samadi-Review-Teams-1.0.zip",
           "https://github.com/ahmadreza-smdi/ai-decision-check/blob/436158909519560b79a4357596d560c01565b854/approvals/teams/review-capacity.ipynb",
           "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/references/by-result/teams.ris"
+        ]
+      },
+      {
+        "sha256": "1c0c97cb72c4ac6e49e393d7358087c6ca89e382fd63a2cb80af0b1c6a8fed1a",
+        "sources": [
+          "https://a-samadi.com/ar/tools/compare-ai-models/#supplier"
         ]
       }
     ]
@@ -15542,7 +15563,7 @@
     ]
   },
   "tools/compare-ai-models/index.html": {
-    "prose_sha256": "a3e5928694c819c429f6dfa608fb196648cfc97e03ac9e19401733f128a0b39c",
+    "prose_sha256": "eaee88e19cd9bfc038204de6748716f676e33f6f6f066607ed8e575720a88ed3",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/tools/compare-ai-models/#cases",
@@ -15561,7 +15582,12 @@
       "https://a-samadi.com/tools/compare-ai-models/#error-cost",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/misroutes-v1.0.0/examples/misroutes/README.md",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.csv",
-      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.html"
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.html",
+      "https://a-samadi.com/tools/compare-ai-models/#supplier",
+      "https://a-samadi.com/tools/compare-ai-models/Samadi-AI-Vendor-Questions-1.0.zip",
+      "https://a-samadi.com/tools/compare-ai-models/supplier-cases.csv",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/negative-flips-v1.0.0/examples/negative-flips/README.md",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/negative-flips-v1.0.0/Samadi-Negative-Flips.html"
     ],
     "passages": [
       {
@@ -15571,12 +15597,13 @@
         ]
       },
       {
-        "sha256": "1a4d04c79dbcc25c417c748581bc1da084f6ab494ca8edbeb6dcbcbf753f60be",
+        "sha256": "274982ea9d057b56498403df2bcc7846923d48999c95bc08dfef98ba30ebd46d",
         "sources": [
           "https://a-samadi.com/tools/compare-ai-models/#cases",
           "https://a-samadi.com/tools/compare-ai-models/#example",
           "https://a-samadi.com/tools/compare-ai-models/#research",
-          "https://a-samadi.com/tools/compare-ai-models/#error-cost"
+          "https://a-samadi.com/tools/compare-ai-models/#error-cost",
+          "https://a-samadi.com/tools/compare-ai-models/#supplier"
         ]
       },
       {
@@ -15626,11 +15653,30 @@
           "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.csv",
           "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.html"
         ]
+      },
+      {
+        "sha256": "0d7e1520b3ec0f710cf3f41a5a59b08af2bcbc2a768f8e9000e5b89a64f9909c",
+        "sources": [
+          "https://a-samadi.com/tools/compare-ai-models/Samadi-AI-Vendor-Questions-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "0cfd75b3e407a19501c0eaf12f46f4a8c7a208ac2d24ce6721dcda5e0249c996",
+        "sources": [
+          "https://a-samadi.com/tools/compare-ai-models/supplier-cases.csv"
+        ]
+      },
+      {
+        "sha256": "622d22d4614ad341911ca881d6eb5cf7e9e64cf3fd67f92a12e9271a6ab57c1a",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/negative-flips-v1.0.0/examples/negative-flips/README.md",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/negative-flips-v1.0.0/Samadi-Negative-Flips.html"
+        ]
       }
     ]
   },
   "fa/tools/compare-ai-models/index.html": {
-    "prose_sha256": "2a24cda4313997c08ea0b1d4421f34d8f056b3d8106885863aff38a4ddec50c6",
+    "prose_sha256": "c491bb175e6bbb5e9c07bf116fc4d219dbcad27db977b94de22cd28d3b1ed025",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/fa/tools/compare-ai-models/#cases",
@@ -15649,7 +15695,12 @@
       "https://a-samadi.com/fa/tools/compare-ai-models/#error-cost",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/misroutes-v1.0.0/examples/misroutes/README.fa.md",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.csv",
-      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.html"
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.html",
+      "https://a-samadi.com/fa/tools/compare-ai-models/#supplier",
+      "https://a-samadi.com/tools/compare-ai-models/Samadi-AI-Vendor-Questions-1.0.zip",
+      "https://a-samadi.com/tools/compare-ai-models/supplier-cases.csv",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/negative-flips-v1.0.0/examples/negative-flips/README.fa.md",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/negative-flips-v1.0.0/Samadi-Negative-Flips.html"
     ],
     "passages": [
       {
@@ -15659,12 +15710,13 @@
         ]
       },
       {
-        "sha256": "3e7662a62778567a4fc24247d1f1d50c3d8279ef45b8a5e24f23ee5996e568f3",
+        "sha256": "528e8f6149b22d71181b725fdc362255ee76e06ec1004c23ccf274984b86a220",
         "sources": [
           "https://a-samadi.com/fa/tools/compare-ai-models/#cases",
           "https://a-samadi.com/fa/tools/compare-ai-models/#example",
           "https://a-samadi.com/fa/tools/compare-ai-models/#research",
-          "https://a-samadi.com/fa/tools/compare-ai-models/#error-cost"
+          "https://a-samadi.com/fa/tools/compare-ai-models/#error-cost",
+          "https://a-samadi.com/fa/tools/compare-ai-models/#supplier"
         ]
       },
       {
@@ -15714,11 +15766,30 @@
           "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.csv",
           "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.html"
         ]
+      },
+      {
+        "sha256": "3a968ce8d64384d29ede72aeeee3218020140293355c951d081299c3fd5b4fb2",
+        "sources": [
+          "https://a-samadi.com/tools/compare-ai-models/Samadi-AI-Vendor-Questions-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "a21cb38306bb318d715f30d2384f391e8b085adf07e5f97247f7c40fc5bbf991",
+        "sources": [
+          "https://a-samadi.com/tools/compare-ai-models/supplier-cases.csv"
+        ]
+      },
+      {
+        "sha256": "31992466f05202c453d778c24e4987dcf612a2dbbb802e55d4841a1076ecb36c",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/negative-flips-v1.0.0/examples/negative-flips/README.fa.md",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/negative-flips-v1.0.0/Samadi-Negative-Flips.html"
+        ]
       }
     ]
   },
   "ar/tools/compare-ai-models/index.html": {
-    "prose_sha256": "524a8d061307612382cf083f6a585122f6082f80d25e6aea56671a6951389eb1",
+    "prose_sha256": "b26005256c05f4cbc0a5d9c59b77988d878acf1b25f209b68913e23c9972717e",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/ar/tools/compare-ai-models/#cases",
@@ -15737,7 +15808,12 @@
       "https://a-samadi.com/ar/tools/compare-ai-models/#error-cost",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/misroutes-v1.0.0/examples/misroutes/README.ar.md",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.csv",
-      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.html"
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.html",
+      "https://a-samadi.com/ar/tools/compare-ai-models/#supplier",
+      "https://a-samadi.com/tools/compare-ai-models/Samadi-AI-Vendor-Questions-1.0.zip",
+      "https://a-samadi.com/tools/compare-ai-models/supplier-cases.csv",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/negative-flips-v1.0.0/examples/negative-flips/README.ar.md",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/negative-flips-v1.0.0/Samadi-Negative-Flips.html"
     ],
     "passages": [
       {
@@ -15747,12 +15823,13 @@
         ]
       },
       {
-        "sha256": "a0f649d11dcc6dc48d541efe81864f5287fb360d8e1a313d437f280ce4916120",
+        "sha256": "7346036124cb09cd583b2225bf081bc64975b8ec871d5a92bfec6cfadd05917a",
         "sources": [
           "https://a-samadi.com/ar/tools/compare-ai-models/#cases",
           "https://a-samadi.com/ar/tools/compare-ai-models/#example",
           "https://a-samadi.com/ar/tools/compare-ai-models/#research",
-          "https://a-samadi.com/ar/tools/compare-ai-models/#error-cost"
+          "https://a-samadi.com/ar/tools/compare-ai-models/#error-cost",
+          "https://a-samadi.com/ar/tools/compare-ai-models/#supplier"
         ]
       },
       {
@@ -15801,6 +15878,25 @@
           "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/misroutes-v1.0.0/examples/misroutes/README.ar.md",
           "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.csv",
           "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.html"
+        ]
+      },
+      {
+        "sha256": "6d280fa37f8ad598b8f1c30acc3eb88dbfcb8f97115b7e22f1f20fd8f4b4407c",
+        "sources": [
+          "https://a-samadi.com/tools/compare-ai-models/Samadi-AI-Vendor-Questions-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "076f5981f202daf5371c14c56d803cbf89eee2d11cba4b8e31374d9fd5262a89",
+        "sources": [
+          "https://a-samadi.com/tools/compare-ai-models/supplier-cases.csv"
+        ]
+      },
+      {
+        "sha256": "5464855673f1daaefb934d89908e7c5f05787367d8c58c4594024ebe5430d54f",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/negative-flips-v1.0.0/examples/negative-flips/README.ar.md",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/negative-flips-v1.0.0/Samadi-Negative-Flips.html"
         ]
       }
     ]

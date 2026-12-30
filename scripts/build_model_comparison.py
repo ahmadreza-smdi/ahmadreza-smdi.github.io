@@ -119,6 +119,84 @@ def routing_costs(weights, incoming):
                 atTie=int(bill((u, v), point)[0]))
 
 
+SUPPLIER_TABLE = 'supplier-cases.csv'
+SUPPLIER_ZIP = 'Samadi-AI-Vendor-Questions-1.0.zip'
+FLIPS = 'https://github.com/ahmadreza-smdi/ai-workflow-cost/'
+FLIP_TAG = 'negative-flips-v1.0.0'
+CALCULATOR = FLIPS + 'releases/download/' + FLIP_TAG + '/Samadi-Negative-Flips.html'
+
+
+def flip_study(lang):
+    guide = 'README.md' if lang == 'en' else 'README.' + lang + '.md'
+    return FLIPS + 'blob/' + FLIP_TAG + '/examples/negative-flips/' + guide
+
+
+def check_lists(rows):
+    """Check all independent assignments to the five fixed IDs, including the mandatory case."""
+    expected = 'abcab'
+    before = 'aaabb'
+    codes = set()
+    matching = {}
+    for row in rows:
+        teams = ''.join(row['X'+str(i)] for i in range(1, 6))
+        require(len(teams) == 5 and set(teams) <= set('abc') and teams not in codes,
+                'Check one distinct complete list per row')
+        codes.add(teams)
+        changes = sum(a != b for a, b in zip(before, teams))
+        correct = sum(t == b for t, b in zip(expected, teams))
+        errors = sum(t == a and b != t for t, a, b in zip(expected, before, teams))
+        gains = correct - 2 + errors
+        other = changes - errors - gains
+        match = (correct, changes, other) == (3, 4, 1)
+        passes = teams[0] == 'a' and correct >= 3
+        fields = ['correct', 'changed', 'changed_both_wrong', 'losses', 'fixes', 'report_match', 'passes_rule']
+        require([int(row[k]) for k in fields] ==
+                [correct, changes, other, errors, gains, int(match), int(passes)],
+                'Check counts and decision for ' + teams)
+        if match:
+            matching[teams] = passes
+    require(len(codes) == 3**5 and len(matching) == 12 and sum(matching.values()) == 6,
+            'Review coverage of supplier claims')
+    require(matching['abbaa'] and not matching['bbbab'], 'Check the two candidates')
+    return dict(total=len(codes), matched=len(matching), passed=sum(matching.values()))
+
+
+def supplier_counts(root, config, results):
+    for name in (SUPPLIER_TABLE, SUPPLIER_ZIP):
+        raw = (root / ROUTE / name).read_bytes()
+        require(sha256(raw).hexdigest() == config['sources'][name], 'Check supplier evidence ' + name)
+    with (root / ROUTE / SUPPLIER_TABLE).open(encoding='ascii', newline='') as f:
+        summary = check_lists(csv.DictReader(f))
+    # The tagged BANKING77 comparison switches from B to A on the same IDs.
+    d = config['changesBA']
+    net = results['aok'] - results['bok']
+    decisive = d['changed'] - d['changedBothWrong']
+    lost = (decisive-net) // 2
+    require(2 * lost + net == decisive and (lost, net, results['size']) == (110, 15, 3080),
+            'Check paired classification counts')
+    return dict(summary, lost=lost, fix=lost+net, net=net, batchSize=results['size'])
+
+
+def supplier_section(config, results, lang):
+    text = config['languages'][lang]['supplier']
+    digits = str.maketrans('0123456789', config['digits'][lang])
+    def line(key):
+        return escape(text[key].format(**{k: str(v).translate(digits) for k, v in results.items()}))
+    return f"""<section id="supplier">
+<h2>{line('question')}</h2>
+<p>{line('lead')}</p>
+<p><strong>{line('ask')}</strong></p>
+<p>{line('request')}</p>
+<p><a href="{SITE+ROUTE+SUPPLIER_ZIP}" download>{line('pack')}</a></p>
+<p>{line('game')}</p>
+<p>{line('first')} {line('second')}</p>
+<details><summary><strong>{line('reveal')}</strong></summary><p>{line('answer')}</p></details>
+<p>{line('finding')} <a href="{SITE+ROUTE+SUPPLIER_TABLE}">{line('csv')}</a></p>
+<p>{line('rule')}</p>
+<p>{line('proof')} <a href="{flip_study(lang)}">{line('study')}</a> · <a href="{CALCULATOR}">{line('calculator')}</a></p>
+</section>"""
+
+
 def render(root, config, results, grid, lang):
     d = config['languages'][lang]
     prefix = LANG[lang]
@@ -152,7 +230,7 @@ def render(root, config, results, grid, lang):
     tool.update({'@type': 'WebPage', '@id': page + '#page', 'name': d['title'],
                  'description': d['desc'], 'datePublished': config['created'],
                  'dateModified': config['modified'], 'breadcrumb': {'@id': crumb['@id']},
-                 'citation': [study, PAPER, d['errorSource']]})
+                 'citation': [study, PAPER, d['errorSource'], flip_study(lang)]})
     if lang == 'en':
         tool['workTranslation'] = [{'@id': SITE + p + ROUTE + '#page'} for p in LANG.values() if p]
     else:
@@ -161,6 +239,7 @@ def render(root, config, results, grid, lang):
     graph = json.dumps(meta, indent=2, ensure_ascii=False)
     menu = ' · '.join(f'<a href="{page}#{section}">{e(label)}</a>' for section, label in [
         ('cases', 'jump'), ('example', 'walk'), ('research', 'proof'), ('error-cost', 'errorJump')])
+    menu += f' · <a href="{page}#supplier">{escape(d["supplier"]["jump"])}</a>'
     nice = lambda v: num(f'{v:,}').replace(',', ',' if lang == 'en' else '٬')
     values = {k: nice(v) for k, v in results.items()}
     text = lambda k: e(k).format(**values)
@@ -199,6 +278,7 @@ def render(root, config, results, grid, lang):
 <p>{text('errorDest')}</p>
 <p>{text('errorLimit')}</p>
 <p><a href="{e('errorSource')}">{e('errorStudy')}</a> · <a href="{e('errorCases')}">{e('errorData')}</a> · <a href="{e('errorCalculator')}">{e('errorReader')}</a></p></section>
+{supplier_section(config, results, lang)}
 <section id="decision"><h2>{e('decide')}</h2>
 <p>{e('next')}</p>
 <p><a href="{here}tools/">{e('guide')}</a> · <a href="{here}tools/ai-review-capacity/">{e('more')}</a></p></section></div>
@@ -224,6 +304,7 @@ def outputs(root):
     config = json.loads((root / 'locales/model-comparison.json').read_text(encoding='utf-8'))
     results = facts(root, config)
     results['batch'] = 1200
+    results.update(supplier_counts(root, config, results))
     grid = cases(results)
     out = {p + ROUTE + 'index.html': render(root, config, results, grid, k).encode('utf-8')
            for k, p in LANG.items()}

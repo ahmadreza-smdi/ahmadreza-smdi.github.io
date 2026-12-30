@@ -126,7 +126,11 @@
         "link": "How many distinct fixes must you verify?",
         "kit": "Try a repeated ID offline (ZIP, 46 cases)"
       },
-      "sqlCheck": "Check a SQL report whose total is right but two rows are wrong"
+      "sqlCheck": "Check a SQL report whose total is right but two rows are wrong",
+      "supplier": {
+        "teaser": "An AI upgrade fixes two mistakes and introduces one. Which customer loses the right answer? Ask for the case ID before accepting the score.",
+        "link": "What to ask an AI vendor before switching models"
+      }
     },
     "fa": {
       "title": "چک‌لیست ارزیابی آزمایشی هوش مصنوعی",
@@ -239,7 +243,11 @@
         "link": "بررسی چند درخواست مجزا کافی است؟",
         "kit": "آزمون آفلاین شناسهٔ تکراری (ZIP، ۴۶ حالت)"
       },
-      "sqlCheck": "گزارش SQL با جمع درست و دو ردیف غلط را بررسی کنید"
+      "sqlCheck": "گزارش SQL با جمع درست و دو ردیف غلط را بررسی کنید",
+      "supplier": {
+        "teaser": "مدل جدید دو اشتباه را اصلاح می‌کند و یک خطای تازه دارد. کدام مشتری پاسخ درست قبلی را از دست می‌دهد؟ پیش از پذیرش امتیاز، شناسهٔ آن مورد را بخواهید.",
+        "link": "پیش از تغییر مدل از فروشنده چه مدرکی بخواهیم؟"
+      }
     },
     "ar": {
       "title": "قائمة تحقق لتجربة الذكاء الاصطناعي قبل الشراء",
@@ -352,10 +360,14 @@
         "link": "كم طلبًا مختلفًا يجب التحقّق منه؟",
         "kit": "اختبر تكرار المعرّفات دون اتصال (ZIP، ٤٦ حالة)"
       },
-      "sqlCheck": "راجع تقرير SQL مجموعه صحيح وفيه صفّان خاطئان"
+      "sqlCheck": "راجع تقرير SQL مجموعه صحيح وفيه صفّان خاطئان",
+      "supplier": {
+        "teaser": "يصحح تحديث النموذج خطأين ويضيف خطأ جديدًا. أي عميل فقد الإجابة الصحيحة؟ اطلب معرّف الحالة قبل اعتماد الدرجة.",
+        "link": "ماذا نطلب من المورّد قبل تغيير النموذج؟"
+      }
     }
   },
-  "modified": "2026-12-30T18:07:34+03:30",
+  "modified": "2026-12-30T19:24:45+03:30",
   "sample_sha256": "7ed4844f2fcd8c9fe65481fb3c22e83bd68413a8a564a4b7f7993fc9ae443744",
   "handoff_sha256": "61c4b259ee0896a37ccdf47e07a051043fc140109bb36f6ef382c692665731a7",
   "teamsInput": "e59520cfd602bdc6e814aaa4240ebaf2365671ef77e4be25abf8963d4ddc65bb",

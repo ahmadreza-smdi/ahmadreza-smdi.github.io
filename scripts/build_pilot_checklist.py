@@ -399,10 +399,14 @@ def online(page, lang, config, example, handoff, teams, distinct):
     pos = items.index('</section>', invoice)
     calculator = SITE + LANG[lang] + 'tools/ai-api-cost-calculator/'
     items = items[:pos] + f'<p><a href="{calculator}">{escape(d["monthlyFee"])}</a></p>\n' + items[pos:]
+    supplier = d['supplier']
+    compare = SITE + LANG[lang] + 'tools/compare-ai-models/#supplier'
+    switch = (f'<p>{escape(supplier["teaser"])} '
+              f'<a href="{compare}">{escape(supplier["link"])}</a></p>')
     search = items.index('<section class="question" id="search"')
     pos = items.index('</section>', search)
     depth = SITE + LANG[lang] + 'tools/rag-hit-rate/#calculator'
-    items = items[:pos] + f'<p><a href="{depth}">{escape(d["ragDepth"])}</a></p>\n' + items[pos:]
+    items = items[:pos] + f'<p><a href="{depth}">{escape(d["ragDepth"])}</a></p>\n{switch}\n' + items[pos:]
     menu = ''.join(f'<li><a href="#{key}">{escape(d["items"][n][0])}</a></li>'
                    for n, (key, _, _, _) in enumerate(CHECKS))
     require('screen.js' not in start and '<select' not in items, 'Review static checklist')

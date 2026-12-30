@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/tools/compare-ai-models/"
 language: "ar"
 title: "مقارنة نموذجين للذكاء الاصطناعي في الدعم | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/tools/compare-ai-models/#page", "datePublished": "2026-12-30T05:26:16+03:30", "dateModified": "2026-12-30T14:27:46+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/tools/compare-ai-models/#page", "datePublished": "2026-12-30T05:26:16+03:30", "dateModified": "2026-12-30T19:24:45+03:30"}]
 ---
 
 # مقارنة نموذجين للذكاء الاصطناعي في الدعم
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/compare-ai-models/#page", "dat
 
 [أحمدرضا صمدي](https://a-samadi.com/ar/about.html) · تصنيف تذاكر الدعم
 
-[جرّب ثلاث حالات](https://a-samadi.com/ar/tools/compare-ai-models/#cases) · [طريقة الحساب](https://a-samadi.com/ar/tools/compare-ai-models/#example) · [اقرأ الدراسة](https://a-samadi.com/ar/tools/compare-ai-models/#research) · [تكلفة تصحيح الأخطاء](https://a-samadi.com/ar/tools/compare-ai-models/#error-cost)
+[جرّب ثلاث حالات](https://a-samadi.com/ar/tools/compare-ai-models/#cases) · [طريقة الحساب](https://a-samadi.com/ar/tools/compare-ai-models/#example) · [اقرأ الدراسة](https://a-samadi.com/ar/tools/compare-ai-models/#research) · [تكلفة تصحيح الأخطاء](https://a-samadi.com/ar/tools/compare-ai-models/#error-cost) · [الدليل المطلوب قبل التحديث](https://a-samadi.com/ar/tools/compare-ai-models/#supplier)
 
 ## أيّ نموذج تختار لتصنيف ١٬٢٠٠ طلب؟
 
@@ -71,6 +71,30 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/compare-ai-models/#page", "dat
 عند افتراض خمسة أضعاف التكلفة، تغيّر اختيار النموذج الأرخص بتغيير قاعدة الحساب في ١٠ مواضيع من أصل ٧٧ موضوعًا. درسنا موضوعًا واحدًا في كل مرة. الأسعار افتراضية. قبل اختيار النموذج، قِس الوقت الذي يقضيه كل فريق في تصحيح الأخطاء نفسها.
 
 [الدراسة وطريقة الحساب](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/misroutes-v1.0.0/examples/misroutes/README.ar.md) · [جميع المقارنات (CSV)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.csv) · [نزّل حاسبة تكلفة الأخطاء للاستخدام دون اتصال](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.html)
+
+## ماذا أطلب من مورّد الذكاء الاصطناعي قبل تغيير النموذج؟
+
+اطلب توقعات النموذج الحالي والجديد لمعرّفات الحالات نفسها. حدّد قبل رؤية الدرجات حالة يجب أن ينجح فيها النموذج. إن غابت نتيجتها، أجّل القرار.
+
+نص يمكنك نسخه للمورّد
+
+يرجى تقديم صف لكل طلب يتضمن المعرّف والفريق المطلوب والفريق الذي اختاره كل من النموذج الحالي والمقترح. أدرجوا حالات الفشل والطلبات بلا إجابة. حدّدوا كل طلب كان يُوجّه بشكل صحيح وأصبح يذهب إلى فريق آخر بالخطأ. اعرضوا نتيجة طلب إيقاف الشحن على حدة.
+
+[أسئلة المورّد والطلبات الخمسة وورقة عمل للطباعة (ZIP)](https://a-samadi.com/tools/compare-ai-models/Samadi-AI-Vendor-Questions-1.0.zip)
+
+في متجر افتراضي يجب توجيه ثلاثة طلبات من خمسة على الأقل بشكل صحيح. ويجب أن يتلقى فريق الطلبات طلب إيقاف الشحن X1. يجيب كل بديل عن ثلاثة طلبات بشكل صحيح ويصحح خطأين ويفقد إجابة صحيحة واحدة. أيهما يحقق الشرطين؟
+
+يرسل الخيار الأول الطلب X1 إلى فريق التوصيل ويُبقي سؤال موعد التسليم X5 لدى ذلك الفريق. يرسل الخيار الثاني الطلبين إلى فريق الطلبات.
+
+راجع الطلبين
+
+الخيار الثاني وحده ينجح. يخطئ في X5 لكن X1 يصل إلى الفريق القادر على إيقاف الطلب. لا تكشف الدرجة الإجمالية أيّ طلب تضرّر.
+
+في اختبار المتجر الافتراضي الذي أعدّه أحمدرضا صمدي، طابقت ١٢ قائمة من أصل ٢٤٣ قائمة توجيه ممكنة التقرير نفسه. أرسلت ٦ قوائم منها فقط الطلب X1 إلى فريق الطلبات. [كل قوائم التوجيه (CSV)](https://a-samadi.com/tools/compare-ai-models/supplier-cases.csv)
+
+يذكر التقرير ثلاث إجابات صحيحة وأربعة تغييرات، بينها انتقال واحد من فريق خاطئ إلى فريق خاطئ آخر. أصاب النموذج الأصلي في حالتين. لكل طلب وجهة صحيحة واحدة من ثلاثة فرق. لا تعبّر هذه الأعداد عن احتمال وقوع الخطأ.
+
+اختبرت السؤال نفسه على نموذجين بسيطين للتصنيف باستخدام ٣٠٨٠ طلبًا بالإنجليزية من BANKING77. زاد عدد التوجيهات الصحيحة بمقدار ١٥ عند الانتقال من B إلى A. صُحّح ١٢٥ خطأ وفُقدت ١١٠ إجابات صحيحة سابقة. هذه الأعداد لا تحدد خطورة كل خطأ. [راجع النتائج المتطابقة](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/negative-flips-v1.0.0/examples/negative-flips/README.ar.md) · [احسب الإجابات المفقودة دون اتصال](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/negative-flips-v1.0.0/Samadi-Negative-Flips.html)
 
 ## ما الذي يستحق المراجعة قبل تغيير النموذج؟
 

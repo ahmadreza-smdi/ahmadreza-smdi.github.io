@@ -59,7 +59,26 @@
       "errorReader": "Download the offline error cost calculator",
       "errorSource": "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/misroutes-v1.0.0/examples/misroutes/README.md",
       "errorCases": "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.csv",
-      "errorCalculator": "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.html"
+      "errorCalculator": "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.html",
+      "supplier": {
+        "jump": "Ask for proof before upgrading",
+        "question": "What should I ask an AI vendor before I switch?",
+        "lead": "Ask for the old and new predictions on the same case IDs. Choose a case that must pass before you see the scores. If its result is missing, leave the decision open.",
+        "request": "Please return one row per case with its ID, expected team, current team and proposed team. Include failed and unanswered cases. Flag any previously correct case that now goes to the wrong team. Show the result for the stop-shipment request separately.",
+        "ask": "A request you can copy",
+        "game": "A fictional shop needs at least three of five tickets routed correctly. The order desk must receive X1, a request to stop shipment. Both candidates get three right, fix two mistakes and lose one correct answer. Which one meets both rules?",
+        "first": "Option 1 sends X1 to delivery and keeps the delivery date question X5 with delivery.",
+        "second": "Option 2 sends both to the order desk.",
+        "reveal": "Check the two tickets",
+        "answer": "Only option 2 passes. It misses X5, but X1 reaches the people who can still stop the order. The totals alone cannot tell you which ticket was lost.",
+        "finding": "In Ahmadreza Samadi’s fictional shop test, {matched} of {total} possible routing lists matched the same report. Only {passed} sent X1 to the order desk.",
+        "rule": "The report says three correct, four changes and one change between two wrong teams. The original model got two right. Each ticket has one correct team and three possible destinations. These counts describe possible lists, not the odds of a failure.",
+        "proof": "I checked the same question on two simple classifiers using {batchSize} English BANKING77 requests. Switching from B to A added {net} correct routes overall, with {fix} fixes and {lost} previously correct routes lost. The counts cannot tell you how serious each mistake was.",
+        "pack": "Supplier questions, five tickets and printable worksheet (ZIP)",
+        "csv": "All routing lists (CSV)",
+        "study": "Check the matched results",
+        "calculator": "Calculate lost answers offline"
+      }
     },
     "fa": {
       "name": "احمدرضا صمدی",
@@ -114,7 +133,26 @@
       "errorReader": "دانلود ماشین‌حساب آفلاین هزینهٔ خطا",
       "errorSource": "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/misroutes-v1.0.0/examples/misroutes/README.fa.md",
       "errorCases": "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.csv",
-      "errorCalculator": "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.html"
+      "errorCalculator": "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.html",
+      "supplier": {
+        "jump": "مدرک لازم پیش از تغییر مدل",
+        "question": "پیش از تغییر مدل از فروشندهٔ هوش مصنوعی چه بخواهم؟",
+        "lead": "پیش‌بینی مدل فعلی و مدل جدید را برای همان شناسه‌ها بخواهید. قبل از دیدن امتیازها یک مورد را انتخاب کنید که پاسخ آن حتماً باید درست باشد. اگر نتیجهٔ آن را ندادند، تصمیم را باز بگذارید.",
+        "request": "لطفاً برای هر درخواست یک ردیف با شناسه، تیم مورد انتظار، تیم منتخب مدل فعلی و تیم منتخب مدل جدید بدهید. موارد ناموفق و بی‌پاسخ را هم بیاورید. هر موردی را که قبلاً درست بود و حالا به تیم اشتباه می‌رود مشخص کنید. نتیجهٔ درخواست توقف ارسال را جداگانه نشان دهید.",
+        "ask": "متن آماده برای فروشنده",
+        "game": "در یک فروشگاه فرضی، دست‌کم سه درخواست از پنج درخواست باید به تیم درست برسد. درخواست توقف ارسال با شناسهٔ X1 هم حتماً باید به تیم سفارش‌ها برسد. هر دو مدل پیشنهادی سه پاسخ درست دارند، دو اشتباه را اصلاح می‌کنند و یک پاسخ درست قبلی را از دست می‌دهند. کدام مدل هر دو شرط را دارد؟",
+        "first": "گزینهٔ اول X1 را به تیم ارسال می‌فرستد و پرسش تاریخ تحویل X5 را نزد همان تیم نگه می‌دارد.",
+        "second": "گزینهٔ دوم هر دو را به تیم سفارش‌ها می‌فرستد.",
+        "reveal": "بررسی دو درخواست",
+        "answer": "فقط گزینهٔ دوم هر دو شرط را دارد. در این گزینه X5 به تیم اشتباه می‌رسد، اما X1 به تیمی می‌رسد که هنوز می‌تواند سفارش را متوقف کند. از امتیاز کلی نمی‌توان فهمید کدام درخواست از دست رفته است.",
+        "finding": "در آزمون فروشگاه فرضی احمدرضا صمدی، از {total} فهرست ممکن، {matched} فهرست با یک گزارش واحد سازگار بود. فقط {passed} فهرست، درخواست X1 را به تیم سفارش‌ها می‌فرستاد.",
+        "rule": "گزارش از سه پاسخ درست، چهار تغییر و یک جابه‌جایی بین دو تیم اشتباه خبر می‌دهد. مدل اولیه دو پاسخ درست داشت. برای هر درخواست از سه تیم فقط یکی درست است. این شمارش احتمال خطا را نشان نمی‌دهد.",
+        "proof": "همین پرسش را روی دو مدل سادهٔ دسته‌بندی با {batchSize} درخواست انگلیسی مجموعهٔ BANKING77 بررسی کردم. با تغییر از مدل B به A، تعداد کل پاسخ‌های درست {net} مورد بیشتر شد. مدل جایگزین {fix} اشتباه را اصلاح کرد و {lost} پاسخ درست قبلی را از دست داد. این اعداد شدت هر اشتباه را نشان نمی‌دهند.",
+        "pack": "متن درخواست از فروشنده، پنج پرونده و کاربرگ چاپی (ZIP)",
+        "csv": "همهٔ فهرست‌ها (CSV)",
+        "study": "بررسی نتایج تطبیق‌یافته",
+        "calculator": "محاسبهٔ آفلاین پاسخ‌های ازدست‌رفته"
+      }
     },
     "ar": {
       "name": "أحمدرضا صمدي",
@@ -169,15 +207,36 @@
       "errorReader": "نزّل حاسبة تكلفة الأخطاء للاستخدام دون اتصال",
       "errorSource": "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/misroutes-v1.0.0/examples/misroutes/README.ar.md",
       "errorCases": "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.csv",
-      "errorCalculator": "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.html"
+      "errorCalculator": "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/misroutes-v1.0.0/Samadi-Routing-Errors.html",
+      "supplier": {
+        "jump": "الدليل المطلوب قبل التحديث",
+        "question": "ماذا أطلب من مورّد الذكاء الاصطناعي قبل تغيير النموذج؟",
+        "lead": "اطلب توقعات النموذج الحالي والجديد لمعرّفات الحالات نفسها. حدّد قبل رؤية الدرجات حالة يجب أن ينجح فيها النموذج. إن غابت نتيجتها، أجّل القرار.",
+        "request": "يرجى تقديم صف لكل طلب يتضمن المعرّف والفريق المطلوب والفريق الذي اختاره كل من النموذج الحالي والمقترح. أدرجوا حالات الفشل والطلبات بلا إجابة. حدّدوا كل طلب كان يُوجّه بشكل صحيح وأصبح يذهب إلى فريق آخر بالخطأ. اعرضوا نتيجة طلب إيقاف الشحن على حدة.",
+        "ask": "نص يمكنك نسخه للمورّد",
+        "game": "في متجر افتراضي يجب توجيه ثلاثة طلبات من خمسة على الأقل بشكل صحيح. ويجب أن يتلقى فريق الطلبات طلب إيقاف الشحن X1. يجيب كل بديل عن ثلاثة طلبات بشكل صحيح ويصحح خطأين ويفقد إجابة صحيحة واحدة. أيهما يحقق الشرطين؟",
+        "first": "يرسل الخيار الأول الطلب X1 إلى فريق التوصيل ويُبقي سؤال موعد التسليم X5 لدى ذلك الفريق.",
+        "second": "يرسل الخيار الثاني الطلبين إلى فريق الطلبات.",
+        "reveal": "راجع الطلبين",
+        "answer": "الخيار الثاني وحده ينجح. يخطئ في X5 لكن X1 يصل إلى الفريق القادر على إيقاف الطلب. لا تكشف الدرجة الإجمالية أيّ طلب تضرّر.",
+        "finding": "في اختبار المتجر الافتراضي الذي أعدّه أحمدرضا صمدي، طابقت {matched} قائمة من أصل {total} قائمة توجيه ممكنة التقرير نفسه. أرسلت {passed} قوائم منها فقط الطلب X1 إلى فريق الطلبات.",
+        "rule": "يذكر التقرير ثلاث إجابات صحيحة وأربعة تغييرات، بينها انتقال واحد من فريق خاطئ إلى فريق خاطئ آخر. أصاب النموذج الأصلي في حالتين. لكل طلب وجهة صحيحة واحدة من ثلاثة فرق. لا تعبّر هذه الأعداد عن احتمال وقوع الخطأ.",
+        "proof": "اختبرت السؤال نفسه على نموذجين بسيطين للتصنيف باستخدام {batchSize} طلبًا بالإنجليزية من BANKING77. زاد عدد التوجيهات الصحيحة بمقدار {net} عند الانتقال من B إلى A. صُحّح {fix} خطأ وفُقدت {lost} إجابات صحيحة سابقة. هذه الأعداد لا تحدد خطورة كل خطأ.",
+        "pack": "أسئلة المورّد والطلبات الخمسة وورقة عمل للطباعة (ZIP)",
+        "csv": "كل قوائم التوجيه (CSV)",
+        "study": "راجع النتائج المتطابقة",
+        "calculator": "احسب الإجابات المفقودة دون اتصال"
+      }
     }
   },
   "sources": {
     "example.csv": "6218028d7569ee29b61a1f88b3b5e2d941d683f170bbdc581a2fe813c3c8ed96",
     "directions.csv": "5744f15175d7a6b96f951e854fcb14e32764620aee3cc92d4af75f2142c885ca",
-    "weights.csv": "88deeaa2cec754f2e21122c3e745b4a219b7fdd5a4d7ad2a9b8b9e2e11aad166"
+    "weights.csv": "88deeaa2cec754f2e21122c3e745b4a219b7fdd5a4d7ad2a9b8b9e2e11aad166",
+    "supplier-cases.csv": "32e276a6ce319b19bc78f7601e1c2a7205a2bc2135ac44721d97b51191d209e7",
+    "Samadi-AI-Vendor-Questions-1.0.zip": "ec70d6f03b4865b9d3c2d7109a94f28d258a9d85dfb5dc968bb95fdfb5a190de"
   },
-  "modified": "2026-12-30T14:27:46+03:30",
+  "modified": "2026-12-30T19:24:45+03:30",
   "incoming": {
     "Refund_not_showing_up": [
       6,
@@ -487,5 +546,9 @@
       12,
       14
     ]
+  },
+  "changesBA": {
+    "changed": 351,
+    "changedBothWrong": 116
   }
 }

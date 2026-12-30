@@ -554,19 +554,19 @@
     "reason": "Linked the check for duplicate model costs in a supplier report."
   },
   "tools/ai-pilot-checklist/index.html": {
-    "dateModified": "2026-12-30T18:07:34+03:30",
-    "sourceCommit": "b6fb1cf921ed762a5601cd5d5854aea8d95598ac",
-    "reason": "Link the SQL example showing a correct total with two incorrect rows."
+    "dateModified": "2026-12-30T19:24:45+03:30",
+    "sourceCommit": "0550670d4f48862f44766396a06b6a11da5d455f",
+    "reason": "Linked the buyer checklist to the case ID test before switching models."
   },
   "fa/tools/ai-pilot-checklist/index.html": {
-    "dateModified": "2026-12-30T18:07:34+03:30",
-    "sourceCommit": "b6fb1cf921ed762a5601cd5d5854aea8d95598ac",
-    "reason": "Link the SQL example showing a correct total with two incorrect rows."
+    "dateModified": "2026-12-30T19:24:45+03:30",
+    "sourceCommit": "0550670d4f48862f44766396a06b6a11da5d455f",
+    "reason": "Linked the buyer checklist to the case ID test before switching models."
   },
   "ar/tools/ai-pilot-checklist/index.html": {
-    "dateModified": "2026-12-30T18:07:34+03:30",
-    "sourceCommit": "b6fb1cf921ed762a5601cd5d5854aea8d95598ac",
-    "reason": "Link the SQL example showing a correct total with two incorrect rows."
+    "dateModified": "2026-12-30T19:24:45+03:30",
+    "sourceCommit": "0550670d4f48862f44766396a06b6a11da5d455f",
+    "reason": "Linked the buyer checklist to the case ID test before switching models."
   },
   "tools/business-ai-data/index.html": {
     "dateModified": "2026-12-30T16:02:13+03:30",
@@ -704,19 +704,19 @@
     "reason": "Compare two rankings after fixing the earlier choices and offer an offline worksheet for the next files."
   },
   "tools/compare-ai-models/index.html": {
-    "dateModified": "2026-12-30T14:27:46+03:30",
-    "sourceCommit": "80e21b8ccf2381e4635f37e6c9c85e669f64bde9",
-    "reason": "Added two ways of pricing support ticket routing errors, with a reproducible study and offline calculator."
+    "dateModified": "2026-12-30T19:24:45+03:30",
+    "sourceCommit": "0550670d4f48862f44766396a06b6a11da5d455f",
+    "reason": "Added the five-ticket supplier check, paired model results and buyer worksheet."
   },
   "fa/tools/compare-ai-models/index.html": {
-    "dateModified": "2026-12-30T14:27:46+03:30",
-    "sourceCommit": "80e21b8ccf2381e4635f37e6c9c85e669f64bde9",
-    "reason": "Added two ways of pricing support ticket routing errors, with a reproducible study and offline calculator."
+    "dateModified": "2026-12-30T19:24:45+03:30",
+    "sourceCommit": "0550670d4f48862f44766396a06b6a11da5d455f",
+    "reason": "Added the five-ticket supplier check, paired model results and buyer worksheet."
   },
   "ar/tools/compare-ai-models/index.html": {
-    "dateModified": "2026-12-30T14:27:46+03:30",
-    "sourceCommit": "80e21b8ccf2381e4635f37e6c9c85e669f64bde9",
-    "reason": "Added two ways of pricing support ticket routing errors, with a reproducible study and offline calculator."
+    "dateModified": "2026-12-30T19:24:45+03:30",
+    "sourceCommit": "0550670d4f48862f44766396a06b6a11da5d455f",
+    "reason": "Added the five-ticket supplier check, paired model results and buyer worksheet."
   },
   "tools/valuation-range.html": {
     "dateModified": "2026-12-30T14:42:54+03:30",
