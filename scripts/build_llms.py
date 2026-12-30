@@ -749,6 +749,20 @@ def source_details(url, text, *, full=False):
         # The download list below already includes the offline file.
         lines.append(f'[{links[0].text()}]({links[0].get("href")})')
     if path == 'studies/ai-retry-cost/':
+        pairs = [p for p in doc.tags('p') if eligible(p) and p.within(
+            lambda node: node.tag == 'section' and node.get('id') == 'pairing')]
+        links = [a for a in doc.tags('a') if eligible(a) and a.within(
+            lambda node: node.tag == 'section' and node.get('id') == 'pairing')]
+        expected = (
+            'https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-pairs-v1.0.0/Samadi-Retry-Pairs.html',
+            'https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-pairs-v1.0.0/Samadi-Retry-Pairs.csv',
+            'https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-pairs-v1.0.0/examples/retry-pairs/README.md',
+            'https://arxiv.org/abs/2506.07982',
+        )
+        if len(pairs) != 4 or tuple(a.get('href') for a in links) != expected:
+            raise ValueError('Check the task ID comparison and sources')
+        lines.extend(p.text() for p in pairs[:3])
+        lines.append(' · '.join(f'[{a.text()}]({a.get("href")})' for a in links))
         section = [p for p in doc.tags('p') if eligible(p) and p.within(
             lambda node: node.tag == 'section' and node.get('id') == 'verified')]
         for key in ('In Ahmadreza Samadi’s fictional example', 'This settles the cost comparison only.',

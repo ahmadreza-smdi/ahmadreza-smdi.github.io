@@ -8854,7 +8854,7 @@
     ]
   },
   "ar/studies/ai-retry-cost/index.html": {
-    "prose_sha256": "2f0e097882c9f7bf7e05cf03685a5d2ab6aa176f038a9b01e52a0d4f38473454",
+    "prose_sha256": "89c1160574d54b8a89188007e06bd501add9b1d02abd79e8f428f1732425dcc4",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Review-1.0.zip",
@@ -8877,7 +8877,11 @@
       "https://a-samadi.com/studies/ai-retry-cost/verified-retries.json",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-reconciliation-v1.0.0/examples/retry-reconciliation/README.ar.md",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/observations.csv",
-      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/Samadi-Retry-Reconciliation-1.0.zip"
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/Samadi-Retry-Reconciliation-1.0.zip",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-pairs-v1.0.0/Samadi-Retry-Pairs.html",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-pairs-v1.0.0/Samadi-Retry-Pairs.csv",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-pairs-v1.0.0/examples/retry-pairs/README.ar.md",
+      "https://arxiv.org/abs/2506.07982"
     ],
     "passages": [
       {
@@ -8971,11 +8975,20 @@
           "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/observations.csv",
           "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/Samadi-Retry-Reconciliation-1.0.zip"
         ]
+      },
+      {
+        "sha256": "678c5c397722c90d6c7d4ce0e24870b73218cf236c69b32f7347eb54edfe4860",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-pairs-v1.0.0/Samadi-Retry-Pairs.html",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-pairs-v1.0.0/Samadi-Retry-Pairs.csv",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-pairs-v1.0.0/examples/retry-pairs/README.ar.md",
+          "https://arxiv.org/abs/2506.07982"
+        ]
       }
     ]
   },
   "fa/studies/ai-retry-cost/index.html": {
-    "prose_sha256": "5eab858aaebe23405fd374201b2e4cbcfdf7a253c916179d9638db8539fbd571",
+    "prose_sha256": "84acd813b9f231241f1c7d0a35923f56c1a56e9722d8bc29a30cca8d0a4d155e",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Review-1.0.zip",
@@ -8998,7 +9011,11 @@
       "https://a-samadi.com/studies/ai-retry-cost/verified-retries.json",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-reconciliation-v1.0.0/examples/retry-reconciliation/README.fa.md",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/observations.csv",
-      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/Samadi-Retry-Reconciliation-1.0.zip"
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/Samadi-Retry-Reconciliation-1.0.zip",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-pairs-v1.0.0/Samadi-Retry-Pairs.html",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-pairs-v1.0.0/Samadi-Retry-Pairs.csv",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-pairs-v1.0.0/examples/retry-pairs/README.fa.md",
+      "https://arxiv.org/abs/2506.07982"
     ],
     "passages": [
       {
@@ -9092,11 +9109,20 @@
           "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/observations.csv",
           "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/Samadi-Retry-Reconciliation-1.0.zip"
         ]
+      },
+      {
+        "sha256": "edc873df3a1bb21d3eece0636517739db1ff4cf93ea2799eb05b96cfe5c9fab4",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-pairs-v1.0.0/Samadi-Retry-Pairs.html",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-pairs-v1.0.0/Samadi-Retry-Pairs.csv",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-pairs-v1.0.0/examples/retry-pairs/README.fa.md",
+          "https://arxiv.org/abs/2506.07982"
+        ]
       }
     ]
   },
   "studies/ai-retry-cost/index.html": {
-    "prose_sha256": "61e109d8cb0fd536f45b08fe30d0de67a82b1d340b6dfb5947b36cb42933d1f7",
+    "prose_sha256": "cd1ed37df555c7f8db282fe84929f5a4a7e7ecc2b889350f76651f60a299e646",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/studies/ai-retry-cost/Samadi-Retry-Review-1.0.zip",
@@ -9119,7 +9145,11 @@
       "https://a-samadi.com/studies/ai-retry-cost/verified-retries.json",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-reconciliation-v1.0.0/examples/retry-reconciliation/README.md",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/observations.csv",
-      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/Samadi-Retry-Reconciliation-1.0.zip"
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/Samadi-Retry-Reconciliation-1.0.zip",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-pairs-v1.0.0/Samadi-Retry-Pairs.html",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-pairs-v1.0.0/Samadi-Retry-Pairs.csv",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-pairs-v1.0.0/examples/retry-pairs/README.md",
+      "https://arxiv.org/abs/2506.07982"
     ],
     "passages": [
       {
@@ -9212,6 +9242,15 @@
           "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-reconciliation-v1.0.0/examples/retry-reconciliation/README.md",
           "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/observations.csv",
           "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/Samadi-Retry-Reconciliation-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "a7a5077584c4921338c732e513b6fa025c4e313f8c87c125fee0891971d46048",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-pairs-v1.0.0/Samadi-Retry-Pairs.html",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-pairs-v1.0.0/Samadi-Retry-Pairs.csv",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-pairs-v1.0.0/examples/retry-pairs/README.md",
+          "https://arxiv.org/abs/2506.07982"
         ]
       }
     ]

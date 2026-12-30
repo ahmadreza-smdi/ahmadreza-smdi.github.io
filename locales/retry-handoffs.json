@@ -1,6 +1,6 @@
 {
   "published": "2026-12-29T04:00:30+03:30",
-  "modified": "2026-12-30T11:41:47+03:30",
+  "modified": "2026-12-30T13:28:35+03:30",
   "hashes": {
     "handoffs.csv": "06bcc92ca84b0ae11858496e271dc9e842709734af1c0263143c5624bb1b1c87",
     "Samadi-Retry-Handoffs-1.0.zip": "61dbbb50b9b0cc23ea818a8849f8aab3f77799b729b65b5b2b1fe49af99d4b68",
@@ -111,7 +111,16 @@
         "idKit": "Workbook and Python checker (ZIP)"
       },
       "verifyJson": "Savings bounds for all 66 verified counts",
-      "verifyZip": "Try your prices offline (ZIP, CSV)"
+      "verifyZip": "Try your prices offline (ZIP, CSV)",
+      "pairJump": "Check task IDs",
+      "pairTitle": "Can matching AI results by row turn a loss into a saving?",
+      "pairAnswer": "Yes. In Ahmadreza Samadi’s replay of two GPT-4.1 telecom trials from τ²-bench, matching by task ID found {fixed} successful retries. Matching by row suggested {wrong}. The same {total} simulated tasks appeared in a different order.",
+      "pairBill": "Of {failed} first failures, sending all to people at ${fee} each would cost ${base}. Retry each once at ${price}, then pay people for the rest. The correct bill is ${bill}, or ${extra} extra. The wrong pairing gives ${bad}, an apparent saving of ${saved}.",
+      "pairAdvice": "Keep a stable ID for each task. Check for duplicates and missing tasks before matching. The prices and retry policy are illustrative. This analysis deliberately introduced the row error. It had no independent review.",
+      "pairTool": "Compare two files offline (HTML)",
+      "pairCSV": "Check {rows} comparisons in cents (CSV)",
+      "pairGuide": "Read the method",
+      "pairPaper": "Original benchmark"
     },
     "fa": {
       "title": "هزینهٔ تلاش دوباره یا واگذاری به کارشناس",
@@ -209,7 +218,16 @@
         "idKit": "فایل اکسل و ابزار پایتون (ZIP)"
       },
       "verifyJson": "بازهٔ صرفه‌جویی برای هر ۶۶ ترکیب",
-      "verifyZip": "آزمون آفلاین با قیمت‌های دلخواه (ZIP + CSV)"
+      "verifyZip": "آزمون آفلاین با قیمت‌های دلخواه (ZIP + CSV)",
+      "pairJump": "بررسی شناسهٔ کار",
+      "pairTitle": "آیا مقایسهٔ ردیفی می‌تواند زیان را به شکل صرفه‌جویی نشان دهد؟",
+      "pairAnswer": "بله. احمدرضا صمدی دو اجرای مدل GPT-4.1 را در شبیه‌سازی مخابراتی τ²-bench بررسی کرد. تطبیق با شناسهٔ کار {fixed} مورد رفع خطا را نشان داد. مقایسهٔ ردیفی این عدد را {wrong} نشان داد. همان {total} کار در دو جدول به ترتیب متفاوتی آمده بودند.",
+      "pairBill": "در اجرای اول {failed} کار ناموفق بود. سپردن همه به انسان با هزینهٔ {fee} دلار برای هر کار، {base} دلار می‌شود. اگر هر کار را یک بار با هزینهٔ {price} دلار تکرار کنیم و انسان بقیه را تمام کند، هزینهٔ کل {bill} دلار است، یعنی {extra} دلار بیشتر. مقایسهٔ اشتباه هزینه را {bad} دلار نشان می‌دهد و ظاهراً {saved} دلار صرفه‌جویی می‌شود.",
+      "pairAdvice": "برای هر کار شناسه‌ای ثابت نگه دارید. قبل از تطبیق، شناسه‌های تکراری یا گمشده را بررسی کنید. قیمت‌ها و تکرار درخواست فرضی‌اند. این خطا را عمداً در محاسبه ایجاد کردیم. تحلیل بازبینی مستقل نشده است.",
+      "pairTool": "مقایسهٔ آفلاین دو فایل (HTML)",
+      "pairCSV": "جدول {rows} مقایسه به سنت (CSV)",
+      "pairGuide": "روش محاسبه",
+      "pairPaper": "پژوهش اصلی"
     },
     "ar": {
       "title": "تكلفة إعادة المحاولة أم الإحالة إلى موظف",
@@ -307,7 +325,16 @@
         "idKit": "ملف إكسل وأداة بايثون (ZIP)"
       },
       "verifyJson": "حدود التوفير لجميع التركيبات البالغ عددها ٦٦",
-      "verifyZip": "جرّب أسعارك دون اتصال (ZIP + CSV)"
+      "verifyZip": "جرّب أسعارك دون اتصال (ZIP + CSV)",
+      "pairJump": "معرّفات المهام",
+      "pairTitle": "هل يمكن أن تُظهر المطابقة حسب الصف الخسارة على أنها توفير؟",
+      "pairAnswer": "نعم. راجع أحمدرضا صمدي تجربتين لنموذج GPT-4.1 في محاكاة الاتصالات ضمن τ²-bench. كشفت المطابقة حسب المعرّف عن {fixed} مهام نجحت عند الإعادة، بينما أوحت المطابقة حسب الصف بنجاح {wrong} مهمة. ظهرت المهام الـ{total} نفسها بترتيب مختلف.",
+      "pairBill": "أخفقت {failed} مهمة أولًا. إسنادها إلى أشخاص بسعر {fee} دولارات للمهمة يكلف {base} دولارًا. إذا أعدنا كل مهمة مقابل دولار واحد وأسندنا الباقي إلى أشخاص تصبح التكلفة {bill} دولارًا، أي {extra} دولارًا إضافية. أعطت المطابقة الخاطئة تكلفة {bad} دولارًا وتوفيرًا ظاهريًا قدره {saved} دولارات.",
+      "pairAdvice": "احتفظ بمعرّف ثابت لكل مهمة وتحقق من المعرّفات المكررة والناقصة قبل المطابقة. الأسعار وسياسة الإعادة افتراضية. أدخلنا الخطأ عمدًا في الحساب ولم يخضع التحليل لمراجعة مستقلة.",
+      "pairTool": "مقارنة ملفين دون اتصال (HTML)",
+      "pairCSV": "جدول يضم {rows} مقارنة بالسنت (CSV)",
+      "pairGuide": "طريقة الحساب",
+      "pairPaper": "البحث الأصلي"
     }
   },
   "orderChecks": [

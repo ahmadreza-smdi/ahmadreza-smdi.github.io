@@ -197,6 +197,40 @@ def verified_section(lang, meta, figures):
 </section>"""
 
 
+def pair_costs(root, number):
+    """Check all reported retry bills and render the first two telecom trials.
+    Source: https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/tag/retry-pairs-v1.0.0
+    """
+    raw = (root / 'scripts/fixtures/retry-pairs.csv').read_bytes()
+    require(hashlib.sha256(raw).hexdigest() == '78c43e015041eb5f10eb1b1d1c819a4b3d3522bd42be549d983b046a2177bfd6',
+            'Check the table against the archived release before changing the comparison')
+    rows = list(csv.DictReader(raw.decode('utf-8').splitlines()))
+    orders = {}
+    for row in rows:
+        k = (row['domain'], row['configuration'], int(row['first']), int(row['second']))
+        r = {name: int(v) for name, v in row.items() if name not in ('domain', 'configuration')}
+        require(k not in orders and k[2] != k[3] and r['tasks'] == 114 and
+                r['retries'] == r['tasks'] - r['first_pass'], 'Check task totals and trials')
+        require(r['direct_cents'] == r['retries'] * r['handoff_cents'], 'Direct bill')
+        for method in ('id', 'row'):
+            fixed = r[method + '_fixed']
+            cost = r['retries'] * r['retry_cents'] + (r['retries'] - fixed) * r['handoff_cents']
+            require(r['first_pass'] + fixed - r[method + '_lost'] == r['second_pass'] and
+                    cost == r[method + '_bill_cents'] and
+                    r[method + '_saving_cents'] == r['direct_cents'] - cost, 'Recalculate savings')
+        orders[k] = r
+    a = orders['telecom', 'gpt-4.1-2025-04-14', 1, 2]
+    require(len(orders) == 96 and a['displaced'] == a['tasks'] and
+            a['id_saving_cents'] < 0 < a['row_saving_cents'] and a['retry_cents'] == 100,
+            'Recheck the comparison and direction of the result')
+    figures = dict(fixed=a['id_fixed'], wrong=a['row_fixed'], total=a['tasks'], failed=a['retries'],
+                   fee=a['handoff_cents'] // 100, base=a['direct_cents'] // 100,
+                   price=a['retry_cents'] // 100, bill=a['id_bill_cents'] // 100,
+                   extra=-a['id_saving_cents'] // 100, bad=a['row_bill_cents'] // 100,
+                   saved=a['row_saving_cents'] // 100, rows=len(orders))
+    return {k: number(v) for k, v in figures.items()}
+
+
 def render(root, meta, lang, rows):
     figures = verified_figures(root, meta, rows)
     here = HOST + LOCALES[lang]
@@ -249,7 +283,7 @@ def render(root, meta, lang, rows):
     d = dict(d, jumpVerified=d['verified']['jump'])
     anchors = ' '.join(link('#' + target, label) for target, label in
                        [('results', 'cta'), ('review', 'cta2'), ('routing', 'jumpRouting'),
-                        ('verified', 'jumpVerified'), ('next', 'try'), ('cite', 'cite')])
+                        ('verified', 'jumpVerified'), ('pairing', 'pairJump'), ('next', 'try'), ('cite', 'cite')])
 
     def change(n):
         return d['less' if n > 0 else 'extra'].format(n=number(abs(n)))
@@ -277,6 +311,8 @@ def render(root, meta, lang, rows):
 
 
     evidence = guide.replace('retry-cost-v1.0.0/examples/retry-cost/', 'retry-evidence-v1.0.0/references/')
+    pair = pair_costs(root, number)
+    pair_guide = 'https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-pairs-v1.0.0/examples/retry-pairs/' + {'en': 'README.md', 'fa': 'README.fa.md', 'ar': 'README.ar.md'}[lang]
     filename = 'samadi-' + SLUG + '-' + lang + '.ris'
     article = f"""<main id="main"><article>
 <div class="hero"><div class="wrap">
@@ -313,6 +349,11 @@ def render(root, meta, lang, rows):
 <p>{link(archive,'toolRouting')} · {link(source+'routing.csv','dataRouting')} · {link(routing_guide,'guideRouting')}</p>
 <p>{e('verifyUnit')} {link(calc,'unitLink')}</p></section>
 {verified_section(lang, meta, figures)}
+<section class="narrow" id="pairing"><h2>{e('pairTitle')}</h2>
+<p>{e('pairAnswer').format(**pair)}</p>
+<p>{e('pairBill').format(**pair)}</p>
+<p>{e('pairAdvice')}</p>
+<p>{link('https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-pairs-v1.0.0/Samadi-Retry-Pairs.html','pairTool')} · {link('https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-pairs-v1.0.0/Samadi-Retry-Pairs.csv','pairCSV').format(**pair)} · {link(pair_guide,'pairGuide')} · {link('https://arxiv.org/abs/2506.07982','pairPaper')}</p></section>
 <section class="narrow" id="next"><h2>{e('decision')}</h2>
 <p>{e('advice')}</p>
 <p>{e('limit')}</p>

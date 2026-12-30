@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-retry-cost/"
 language: "en"
 title: "AI retry cost vs human handoff | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-retry-cost/#page", "datePublished": "2026-12-29T04:00:30+03:30", "dateModified": "2026-12-30T11:41:47+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-retry-cost/#page", "datePublished": "2026-12-29T04:00:30+03:30", "dateModified": "2026-12-30T13:28:35+03:30"}]
 ---
 
 AI support · Fictional example
@@ -12,7 +12,7 @@ AI support · Fictional example
 
 An AI agent fixes 10 of 75 failed requests on its second try. Did that save money? In this example, only if at least three of the ten would have cost $16 each to finish by hand.
 
-[Follow the bill](https://a-samadi.com/studies/ai-retry-cost/#results) [Include review time](https://a-samadi.com/studies/ai-retry-cost/#review) [Which tasks to retry](https://a-samadi.com/studies/ai-retry-cost/#routing) [Check the ten fixes](https://a-samadi.com/studies/ai-retry-cost/#verified) [Try your costs](https://a-samadi.com/studies/ai-retry-cost/#next) [Cite this example](https://a-samadi.com/studies/ai-retry-cost/#cite)
+[Follow the bill](https://a-samadi.com/studies/ai-retry-cost/#results) [Include review time](https://a-samadi.com/studies/ai-retry-cost/#review) [Which tasks to retry](https://a-samadi.com/studies/ai-retry-cost/#routing) [Check the ten fixes](https://a-samadi.com/studies/ai-retry-cost/#verified) [Check task IDs](https://a-samadi.com/studies/ai-retry-cost/#pairing) [Try your costs](https://a-samadi.com/studies/ai-retry-cost/#next) [Cite this example](https://a-samadi.com/studies/ai-retry-cost/#cite)
 
 [Ahmadreza Samadi](https://a-samadi.com/about.html) · AI-assisted analysis and writing
 
@@ -124,6 +124,16 @@ In a separate fictional workbook test by Ahmadreza Samadi, moving a $6.10 retry 
 The original workbook flagged 12 of 14 changes in an Artifact Tool recalculation. A check against a saved copy of the original attempt log found all 14. In practice, get the log from a separate source. Native Excel and Google Sheets were not tested.
 
 [Check the order IDs](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-reconciliation-v1.0.0/examples/retry-reconciliation/README.md) · [View the 14 tests (CSV)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/observations.csv) · [Workbook and Python checker (ZIP)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-reconciliation-v1.0.0/Samadi-Retry-Reconciliation-1.0.zip)
+
+## Can matching AI results by row turn a loss into a saving?
+
+Yes. In Ahmadreza Samadi’s replay of two GPT-4.1 telecom trials from τ²-bench, matching by task ID found 7 successful retries. Matching by row suggested 22. The same 114 simulated tasks appeared in a different order.
+
+Of 72 first failures, sending all to people at $8 each would cost $576. Retry each once at $1, then pay people for the rest. The correct bill is $592, or $16 extra. The wrong pairing gives $472, an apparent saving of $104.
+
+Keep a stable ID for each task. Check for duplicates and missing tasks before matching. The prices and retry policy are illustrative. This analysis deliberately introduced the row error. It had no independent review.
+
+[Compare two files offline (HTML)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-pairs-v1.0.0/Samadi-Retry-Pairs.html) · [Check 96 comparisons in cents (CSV)](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/retry-pairs-v1.0.0/Samadi-Retry-Pairs.csv) · [Read the method](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/retry-pairs-v1.0.0/examples/retry-pairs/README.md) · [Original benchmark](https://arxiv.org/abs/2506.07982)
 
 ## How much could your own team save?
 
