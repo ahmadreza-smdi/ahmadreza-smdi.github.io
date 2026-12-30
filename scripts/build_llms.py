@@ -388,7 +388,7 @@ STUDY_FILES = {
     'tools/ai-use-by-firm-size/': ('Samadi-AI-by-Size-1.0.zip', 'ai-by-size.csv'),
     'tools/ai-document-sample/': ('Samadi-Document-Sample-1.0.zip', 'comparison.csv'),
     'tools/business-ai-data/': ('Samadi-Data-Finder-1.1.zip', 'confirmation-rates.csv', 'datapackage.json'),
-    'tools/ai-pilot-checklist/': ('Samadi-AI-Pilot-Checklist-1.0.zip',),
+    'tools/ai-pilot-checklist/': ('Samadi-AI-Pilot-Checklist-1.0.zip', 'Samadi-Distinct-Requests-1.0.zip'),
     'studies/ai-document-accuracy/': ('pass-rates.csv', 'same-average.csv', 'Samadi-Document-Pass-Rates-1.0.zip', 'samadi-ai-document-accuracy-en.ris',
         'schema-results.csv', 'Samadi-JSON-Schema-1.0.zip',
         'field-agreement.csv', 'Samadi-Field-Agreement-1.0.zip'),
@@ -726,6 +726,18 @@ def source_details(url, text, *, full=False):
             lines.append(f'{notes[0]} · {notes[1]}. ' + ' '.join(notes[2:]))
         else:
             lines.append(' '.join(notes))
+    if path == 'tools/ai-pilot-checklist/':
+        def in_distinct(node):
+            return eligible(node) and node.within(
+                lambda s: s.tag == 'section' and s.get('id') == 'distinct')
+        texts = [p.text() for p in doc.tags('p') if in_distinct(p)]
+        links = [a for a in doc.tags('a') if in_distinct(a)]
+        if (len(texts) != 5 or 'Ahmadreza Samadi' not in texts[0] or 'fictional' not in texts[0]
+                or [a.get('href') for a in links] != list(DISTINCT_SOURCES)):
+            raise ValueError('Check the repeated request and its sources')
+        lines.extend(texts[:4])
+        # The download list below already includes the offline file.
+        lines.append(f'[{links[0].text()}]({links[0].get("href")})')
     if path == 'studies/ai-retry-cost/':
         section = [p for p in doc.tags('p') if eligible(p) and p.within(
             lambda node: node.tag == 'section' and node.get('id') == 'verified')]
@@ -852,8 +864,17 @@ ORDER_AUDIT_SOURCES = (
 )
 
 
+DISTINCT_SOURCES = (
+    BASE + 'studies/ai-retry-cost/#verified',
+    BASE + 'tools/ai-pilot-checklist/Samadi-Distinct-Requests-1.0.zip',
+)
+
+
 def passage_link(match, path):
     route = path.removesuffix('index.html')
+    if route == 'tools/ai-pilot-checklist/' and any(
+            match.group(0) == f'[{match.group(1)}]({url})' for url in DISTINCT_SOURCES):
+        return match.group(0)
     if route in ('studies/ai-retry-cost/', 'press.html') and any(
             match.group(0) == f'[{match.group(1)}]({url})' for url in ORDER_AUDIT_SOURCES):
         return match.group(0)

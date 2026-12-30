@@ -35,7 +35,8 @@ class PilotChecklistTest(unittest.TestCase):
                     self.assertEqual([a.get('href') for a in page.tags('a')
                                       if '/studies/ai-' in a.get('href')],
                                      targets[:1] + [SITE + prefix + cases.ROUTE + '#missing-results'] +
-                                     targets[1:] if page is web else targets)
+                                     targets[1:5] + [SITE + prefix + 'studies/ai-retry-cost/#verified'] +
+                                     targets[5:] if page is web else targets)
                     self.assertEqual(sum(a.get('href') == cases.CHECKER for a in page.tags('a')),
                                      int(page is web))
                 samples = lambda doc: [p.text() for p in doc.tags('p') if p.get('class') == 'sample']
@@ -75,6 +76,40 @@ class PilotChecklistTest(unittest.TestCase):
             for item in [*guards, *links]:
                 with self.assertRaises(ValueError):
                     catalog.source_details(SITE + path, source.replace(item, 'changed'))
+
+    def test_distinct_work(self):
+        config = json.loads((pilot.ROOT / 'locales/pilot-checklist.json').read_bytes())
+        figures = pilot.distinct_figures(pilot.ROOT, config)
+        self.assertEqual(figures, dict(plan=16, photo=4, bill=75, gain=1, value=72, plan_loss=15, photo_loss=3))
+        for lang in pilot.LANG:
+            section = pilot.distinct_section(pilot.ROOT, config, lang, figures)
+            self.assertIn('id="distinct"', section)
+            self.assertIn(pilot.DISTINCT_FILE, section)
+            self.assertIn(SITE + pilot.LANG[lang] + pilot.DISTINCT_SOURCE + '#verified', section)
+        with self.assertRaisesRegex(ValueError, 'request ID archive'):
+            pilot.distinct_figures(pilot.ROOT, dict(config, distinctSha256='stale'))
+
+    def test_unresolved_request_is_not_a_saving(self):
+        config = json.loads((pilot.ROOT / 'locales/pilot-checklist.json').read_bytes())
+        with TemporaryDirectory() as folder:
+            root = Path(folder)
+            out = root / pilot.ROUTE / pilot.DISTINCT_FILE
+            out.parent.mkdir(parents=True)
+            for name in ['verified-retries.json', 'handoffs.csv']:
+                path = root / pilot.DISTINCT_SOURCE / name
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_bytes((pilot.ROOT / pilot.DISTINCT_SOURCE / name).read_bytes())
+            with ZipFile(pilot.ROOT / pilot.ROUTE / pilot.DISTINCT_FILE) as source, ZipFile(out, 'w') as trial:
+                for name in source.namelist():
+                    raw = source.read(name)
+                    if name == 'request-pairs.csv':
+                        changed = raw.replace(b'clarify,,', b'clarify,76,1', 1)
+                        self.assertNotEqual(raw, changed)
+                        raw = changed
+                    trial.writestr(name, raw)
+            config['distinctSha256'] = pilot.sha256(out.read_bytes()).hexdigest()
+            with self.assertRaisesRegex(ValueError, 'conflicting work types'):
+                pilot.distinct_figures(root, config)
 
     def test_document_example(self):
         config = json.loads((pilot.ROOT / 'locales/pilot-checklist.json').read_text(encoding='utf-8'))

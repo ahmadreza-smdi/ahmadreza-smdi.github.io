@@ -115,6 +115,16 @@
         "book": "Run the notebook",
         "cite": "Cite the analysis and data (RIS)",
         "jump": "Can the smaller batch leave more work waiting?"
+      },
+      "distinct": {
+        "heading": "Can one duplicate ticket erase the saving?",
+        "answer": "In Ahmadreza Samadi’s fictional pilot, ten rows show a ${gain} saving. If one photo appears twice, the same ${bill} retry bill costs ${photo_loss} more than handing the work to people. If one floor plan appears twice instead, it costs ${plan_loss} more.",
+        "ask": "The first three rows are floor plans at ${plan} each. The next seven are photos at ${photo} each. What if the fourth and tenth rows are the same photo request?",
+        "reveal": "Count the work avoided",
+        "proof": "Three plans and six different photos replace ${value} of work. Only the success report repeated a row. All retry charges still count.",
+        "rule": "Match each row to the original request. Count it once only if it replaces one task. If the same ID appears in both categories, check the source before pricing it.",
+        "link": "How many distinct fixes must you verify?",
+        "kit": "Try a repeated ID offline (ZIP, 46 cases)"
       }
     },
     "fa": {
@@ -217,6 +227,16 @@
         "book": "دفترچهٔ محاسبات",
         "cite": "ارجاع به تحلیل و داده‌ها (RIS)",
         "jump": "چرا در نوبت خلوت‌تر، درخواست بیشتری در صف ماند؟"
+      },
+      "distinct": {
+        "heading": "آیا یک تیکت تکراری می‌تواند صرفه‌جویی را از بین ببرد؟",
+        "answer": "در آزمایش فرضی احمدرضا صمدی، ده ردیف گزارش از {gain} دلار صرفه‌جویی خبر می‌دهند. اگر یک عکس دو بار ثبت شده باشد، با همان هزینهٔ {bill} دلاری تلاش‌های دوباره، {photo_loss} دلار بیشتر از ارجاع به کارشناس می‌پردازیم. اگر به‌جای عکس یک نقشه تکرار شده باشد، هزینهٔ اضافه به {plan_loss} دلار می‌رسد.",
+        "ask": "سه ردیف اول برای نقشه‌اند، هر کدام {plan} دلار. هفت ردیف بعدی برای عکس‌اند، هر کدام {photo} دلار. اگر ردیف چهارم و دهم به یک درخواست عکس مربوط باشند چه می‌شود؟",
+        "reveal": "هزینهٔ کار حذف‌شده را حساب کنید",
+        "proof": "انجام سه نقشه و شش عکس مجزا برای کارشناس {value} دلار هزینه داشت. فقط گزارش موفقیت یک ردیف تکراری دارد. هزینهٔ همهٔ تلاش‌ها همچنان حساب می‌شود.",
+        "rule": "هر ردیف را با درخواست اصلی تطبیق دهید. اگر دو ردیف فقط یک کار را حذف کرده‌اند، آن را یک بار حساب کنید. اگر یک شناسه در هر دو گروه آمده، قبل از محاسبه منبع را بررسی کنید.",
+        "link": "بررسی چند درخواست مجزا کافی است؟",
+        "kit": "آزمون آفلاین شناسهٔ تکراری (ZIP، ۴۶ حالت)"
       }
     },
     "ar": {
@@ -319,11 +339,23 @@
         "book": "دفتر الحسابات",
         "cite": "مرجع التحليل والبيانات (RIS)",
         "jump": "كيف يزداد العجز مع انخفاض عدد الطلبات؟"
+      },
+      "distinct": {
+        "heading": "هل يمكن لتذكرة مكررة واحدة أن تلغي التوفير؟",
+        "answer": "في تجربة أحمدرضا صمدي الافتراضية، تشير عشرة صفوف إلى توفير {gain} دولار. إذا تكررت صورة واحدة، تصبح إعادة المحاولة أغلى من التحويل إلى الموظف بمقدار {photo_loss} دولارات رغم بقاء الفاتورة عند {bill} دولارًا. وإذا تكرر مخطط بدلًا من الصورة، يصبح الفرق {plan_loss} دولارًا.",
+        "ask": "الصفوف الثلاثة الأولى لمخططات بتكلفة {plan} دولارًا لكل مخطط، والسبعة التالية لصور بتكلفة {photo} دولارات لكل صورة. ماذا لو كان الصفان الرابع والعاشر يشيران إلى طلب الصورة نفسه؟",
+        "reveal": "احسب قيمة العمل الذي لم يعد على الموظف تنفيذه",
+        "proof": "ثلاثة مخططات وست صور مختلفة توفر عملًا قيمته {value} دولارًا. تكرر الصف في تقرير النجاح وحده. تبقى تكاليف المحاولات كلها في الحساب.",
+        "rule": "طابق كل صف مع الطلب الأصلي. إذا كان صفّان يغنيان عن مهمة واحدة فاحسبها مرة واحدة. إذا ظهر المعرّف في الفئتين فراجع المصدر قبل حساب التكلفة.",
+        "link": "كم طلبًا مختلفًا يجب التحقّق منه؟",
+        "kit": "اختبر تكرار المعرّفات دون اتصال (ZIP، ٤٦ حالة)"
       }
     }
   },
-  "modified": "2026-12-30T11:04:29+03:30",
+  "modified": "2026-12-30T12:03:26+03:30",
   "sample_sha256": "7ed4844f2fcd8c9fe65481fb3c22e83bd68413a8a564a4b7f7993fc9ae443744",
   "handoff_sha256": "61c4b259ee0896a37ccdf47e07a051043fc140109bb36f6ef382c692665731a7",
-  "teamsInput": "e59520cfd602bdc6e814aaa4240ebaf2365671ef77e4be25abf8963d4ddc65bb"
+  "teamsInput": "e59520cfd602bdc6e814aaa4240ebaf2365671ef77e4be25abf8963d4ddc65bb",
+  "packageModified": "2026-12-30T11:04:29+03:30",
+  "distinctSha256": "33ad61780033b36ce62bbff4c5df9e89f46e4923d2fc3b053edcfeae1c68221c"
 }

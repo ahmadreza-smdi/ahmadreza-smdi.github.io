@@ -294,7 +294,73 @@ def team_section(config, lang, result):
 """
 
 
-def online(page, lang, config, example, handoff, teams):
+DISTINCT_FILE = 'Samadi-Distinct-Requests-1.0.zip'
+DISTINCT_SOURCE = 'studies/ai-retry-cost/'
+
+
+def distinct_figures(root, config):
+    """Check all ways to repeat one of ten rows. Conflicting work types need a source check."""
+    raw = (root / ROUTE / DISTINCT_FILE).read_bytes()
+    require(sha256(raw).hexdigest() == config['distinctSha256'], 'Review the request ID archive')
+    with ZipFile(io.BytesIO(raw)) as z:
+        require(sorted(z.namelist()) == ['README.txt', 'Requests.html', 'handoffs.csv', 'request-pairs.csv'],
+                'Check the request files')
+        require(z.read('handoffs.csv') == (root / DISTINCT_SOURCE / 'handoffs.csv').read_bytes(),
+                'Check the original handoffs')
+        trials = list(csv.DictReader(io.StringIO(z.read('request-pairs.csv').decode())))
+    fees = json.loads((root / DISTINCT_SOURCE / 'verified-retries.json').read_bytes())['assumptions']
+    require(fees == dict(plan_usd=16, photo_usd=4, retry_fees_usd=75, distinct_fixes=10),
+            'Review the prices')
+    plan, photo, bill = (fees[k] for k in ('plan_usd', 'photo_usd', 'retry_fees_usd'))
+    base = ['R%02d' % i for i in range(1, 11)]
+    pairs = [(None, None)] + [(i, j) for i in range(10) for j in range(i+1, 10)]
+    require(len(trials) == len(pairs), 'Check the report count')
+    for n, (r, (i, j)) in enumerate(zip(trials, pairs)):
+        codes = base.copy()
+        if n:
+            codes[j] = codes[i]
+        require(r['run'] == 'T%02d' % n and r['plan_ids'].split() == codes[:3]
+                and r['photo_ids'].split() == codes[3:] and int(r['fee_usd']) == bill
+                and int(r['submitted']) == 10 and int(r['distinct_codes']) == len(set(codes)),
+                'Check each request in the report')
+        if n and i < 3 <= j:
+            require(r['outcome'] == 'clarify' and r['avoided_usd'] == r['saved_usd'] == '',
+                    'Stop on conflicting work types')
+        else:
+            amount = len(set(codes[:3])) * plan + len(set(codes[3:])) * photo
+            kind = 'all_distinct' if not n else 'repeat_photo' if j >= 3 else 'repeat_plan'
+            require(r['outcome'] == kind and int(r['avoided_usd']) == amount
+                    and int(r['saved_usd']) == amount - bill, 'Recalculate savings')
+    gross = 3*plan + 7*photo
+    return dict(plan=plan, photo=photo, bill=bill, gain=gross-bill, value=gross-photo,
+                plan_loss=bill-gross+plan, photo_loss=bill-gross+photo)
+
+
+def distinct_section(root, config, lang, figures):
+    target = SITE + LANG[lang] + DISTINCT_SOURCE
+    page = Document((root / LANG[lang] / DISTINCT_SOURCE / 'index.html').read_text(encoding='utf-8'))
+    require(len([s for s in page.tags('section') if s.get('id') == 'verified']) == 1
+            and [node.get('href') for node in page.links('canonical')] == [target],
+            'Review the destination for distinct fixes')
+    words = config['languages'][lang]['distinct']
+    digits = str.maketrans('0123456789', config['digits'][lang])
+
+    def text(key):
+        return escape(words[key].format(**figures).translate(digits), quote=False)
+
+    return f"""<section id="distinct" aria-labelledby="distinct-question">
+<h3 id="distinct-question">{text('heading')}</h3>
+<p>{text('answer')}</p>
+<p>{text('ask')}</p>
+<details><summary>{text('reveal')}</summary>
+<p>{text('proof')}</p></details>
+<p>{text('rule')}</p>
+<p><a href="{target}#verified">{text('link')}</a> · <a href="{SITE + ROUTE + DISTINCT_FILE}">{text('kit')}</a></p>
+</section>
+"""
+
+
+def online(page, lang, config, example, handoff, teams, distinct):
     d = config['languages'][lang]
     path = SITE + ROUTE + PACKAGE
     download = f'<a href="{path}" download>{escape(d["download"])}</a>'
@@ -324,6 +390,9 @@ def online(page, lang, config, example, handoff, teams):
     rates_url = SITE + LANG[lang] + 'tools/ai-tool-error-rate/'
     handoff += f'<p><a href="{rates_url}">{escape(d["toolRates"])}</a></p>\n'
     items = items[:pos] + handoff + team_section(config, lang, teams) + items[pos:]
+    retry = items.index('<section class="question" id="retries"')
+    pos = items.index('</section>', retry)
+    items = items[:pos] + distinct + items[pos:]
     invoice = items.index('<section class="question" id="invoice"')
     pos = items.index('</section>', invoice)
     calculator = SITE + LANG[lang] + 'tools/ai-api-cost-calculator/'
@@ -350,6 +419,7 @@ def outputs(root):
     config = json.loads((root / 'locales/pilot-checklist.json').read_text(encoding='utf-8'))
     values = facts(root, config)
     teams = team_example(root, config)
+    figures = distinct_figures(root, config)
     assets = root / 'scripts/pilot'
     css = (assets / 'agenda.css').read_text(encoding='utf-8')
     js = (assets / 'agenda.js').read_text(encoding='utf-8')
@@ -361,9 +431,12 @@ def outputs(root):
             item = ZipInfo('Checklist-' + lang + '.html', (2026, 12, 29, 0, 0, 0))
             item.create_system = 3
             item.external_attr = 0o100644 << 16
-            archive.writestr(item, offline(raw, css, js).encode('utf-8'))
+            # This addition only changes the website. Retain the original offline meeting agenda.
+            agenda = render(root, dict(config, modified=config['packageModified']), lang, values)
+            archive.writestr(item, offline(agenda, css, js).encode('utf-8'))
             result[prefix + ROUTE + 'index.html'] = online(
-                raw, lang, config, document_example(root, config, lang), handoff_example(root, config, lang), teams
+                raw, lang, config, document_example(root, config, lang), handoff_example(root, config, lang), teams,
+                distinct_section(root, config, lang, figures)
             ).encode('utf-8')
     result[ROUTE + PACKAGE] = memory.getvalue()
     return result

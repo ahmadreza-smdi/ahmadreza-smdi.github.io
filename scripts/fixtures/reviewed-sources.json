@@ -9694,7 +9694,7 @@
     "prose_sha256": "71dd5b52213b1846aee94bad547baa49ff0bd909d68718d780ef2e1b68ff2840"
   },
   "tools/ai-pilot-checklist/index.html": {
-    "prose_sha256": "9159c9373eda688dba0c16a679efdbd5a9fd9e380f7dd1ce44dd806f7bdf838f",
+    "prose_sha256": "9122b1d8779ab19f79fff5ce751b90ab3e923a72af4efb366831757194cd68c8",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip",
@@ -9724,7 +9724,9 @@
       "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/omissions.csv",
       "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/Samadi-Review-Teams-1.0.zip",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/436158909519560b79a4357596d560c01565b854/approvals/teams/review-capacity.ipynb",
-      "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/references/by-result/teams.ris"
+      "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/references/by-result/teams.ris",
+      "https://a-samadi.com/studies/ai-retry-cost/#verified",
+      "https://a-samadi.com/tools/ai-pilot-checklist/Samadi-Distinct-Requests-1.0.zip"
     ],
     "passages": [
       {
@@ -9885,11 +9887,18 @@
           "https://github.com/ahmadreza-smdi/ai-decision-check/blob/436158909519560b79a4357596d560c01565b854/approvals/teams/review-capacity.ipynb",
           "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/references/by-result/teams.ris"
         ]
+      },
+      {
+        "sha256": "5b0496c992f4f23e4104c5d7dfb428c5e165ff47794f2eb3c378491c2e5e5bfa",
+        "sources": [
+          "https://a-samadi.com/studies/ai-retry-cost/#verified",
+          "https://a-samadi.com/tools/ai-pilot-checklist/Samadi-Distinct-Requests-1.0.zip"
+        ]
       }
     ]
   },
   "fa/tools/ai-pilot-checklist/index.html": {
-    "prose_sha256": "4518c5d65ff5b55ff7ccbf53c72657b7bf38f9fc512e91ed82056c503936c92b",
+    "prose_sha256": "a93a73f80e5122b1ed26470d3969e50bf8d0b81a8912c740c040ab7ff699974b",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip",
@@ -9919,7 +9928,9 @@
       "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/omissions.csv",
       "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/Samadi-Review-Teams-1.0.zip",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/436158909519560b79a4357596d560c01565b854/approvals/teams/review-capacity.ipynb",
-      "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/references/by-result/teams.ris"
+      "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/references/by-result/teams.ris",
+      "https://a-samadi.com/fa/studies/ai-retry-cost/#verified",
+      "https://a-samadi.com/tools/ai-pilot-checklist/Samadi-Distinct-Requests-1.0.zip"
     ],
     "passages": [
       {
@@ -10080,11 +10091,18 @@
           "https://github.com/ahmadreza-smdi/ai-decision-check/blob/436158909519560b79a4357596d560c01565b854/approvals/teams/review-capacity.ipynb",
           "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/references/by-result/teams.ris"
         ]
+      },
+      {
+        "sha256": "ebea42f9e2d585f031847f8d0fde10b7c295da958280b1824531025478757040",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-retry-cost/#verified",
+          "https://a-samadi.com/tools/ai-pilot-checklist/Samadi-Distinct-Requests-1.0.zip"
+        ]
       }
     ]
   },
   "ar/tools/ai-pilot-checklist/index.html": {
-    "prose_sha256": "361702130819c429599a5e197eb6898b1bd6b43a5ff8580ddadcd9ac5ed86fc2",
+    "prose_sha256": "d53dba4abaf74d5b86254ad761c265921c482315a19489ac4df0d65a934746f4",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip",
@@ -10114,7 +10132,9 @@
       "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/omissions.csv",
       "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/Samadi-Review-Teams-1.0.zip",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/436158909519560b79a4357596d560c01565b854/approvals/teams/review-capacity.ipynb",
-      "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/references/by-result/teams.ris"
+      "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/references/by-result/teams.ris",
+      "https://a-samadi.com/ar/studies/ai-retry-cost/#verified",
+      "https://a-samadi.com/tools/ai-pilot-checklist/Samadi-Distinct-Requests-1.0.zip"
     ],
     "passages": [
       {
@@ -10274,6 +10294,13 @@
           "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/Samadi-Review-Teams-1.0.zip",
           "https://github.com/ahmadreza-smdi/ai-decision-check/blob/436158909519560b79a4357596d560c01565b854/approvals/teams/review-capacity.ipynb",
           "https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/references/by-result/teams.ris"
+        ]
+      },
+      {
+        "sha256": "37470270d885d4fb960c9c7881cdaf8d1ac78bc042b8a187b661ad1c51c389ef",
+        "sources": [
+          "https://a-samadi.com/ar/studies/ai-retry-cost/#verified",
+          "https://a-samadi.com/tools/ai-pilot-checklist/Samadi-Distinct-Requests-1.0.zip"
         ]
       }
     ]

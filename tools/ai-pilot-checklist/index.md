@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/tools/ai-pilot-checklist/"
 language: "en"
 title: "AI pilot checklist for buyers | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/tools/ai-pilot-checklist/#tool", "dateModified": "2026-12-30T11:04:29+03:30"}]
+dates: [{"entity": "https://a-samadi.com/tools/ai-pilot-checklist/#tool", "dateModified": "2026-12-30T12:03:26+03:30"}]
 ---
 
 # AI pilot checklist for buyers
@@ -81,6 +81,20 @@ In a fictional seven-day check, one team fixed 9 issues. Only 6 stayed fixed thr
 Count the fees for all retries. Compare them with the cost of the staff work they avoided.
 
 In this fictional batch the retries cost $75 and recovered ten requests. When two of the ten avoided expensive handoffs, the bill rose by $11. When three did, the bill fell by $1. [Compare photo and floor plan costs](https://a-samadi.com/studies/ai-retry-cost/#results)
+
+### Can one duplicate ticket erase the saving?
+
+In Ahmadreza Samadi’s fictional pilot, ten rows show a $1 saving. If one photo appears twice, the same $75 retry bill costs $3 more than handing the work to people. If one floor plan appears twice instead, it costs $15 more.
+
+The first three rows are floor plans at $16 each. The next seven are photos at $4 each. What if the fourth and tenth rows are the same photo request?
+
+Count the work avoided
+
+Three plans and six different photos replace $72 of work. Only the success report repeated a row. All retry charges still count.
+
+Match each row to the original request. Count it once only if it replaces one task. If the same ID appears in both categories, check the source before pricing it.
+
+[How many distinct fixes must you verify?](https://a-samadi.com/studies/ai-retry-cost/#verified) · [Try a repeated ID offline (ZIP, 46 cases)](https://a-samadi.com/tools/ai-pilot-checklist/Samadi-Distinct-Requests-1.0.zip)
 
 ## Would the invoice fall?
 
