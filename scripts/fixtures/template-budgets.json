@@ -427,7 +427,7 @@
   "calculator": {
     "max_bytes": 278528,
     "max_task_ms": 300,
-    "code_sha256": "54f9427b970429a24ad73f6d2ec1cac06afcfa320a34a0d272cb9c10cdd6dd92",
+    "code_sha256": "47f63e7438d1fc81df69b31043d30b3124627a8886217a2a02f16d486fcb43c0",
     "samples": {
       "tools/dubai-purchase-cost.html": {
         "html_sha256": "08f5f5cd01793da49290f5eb57adfa6a029a87e1d813c606e576dc5d178c1007",
@@ -437,9 +437,7 @@
           0,
           0,
           0
-        ],
-        "measured_html_sha256": "19f4850bd360bb626380993def2ad4115c3ccd6767a3407d3c28361aa34299d5",
-        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
+        ]
       },
       "fa/tools/ai-document-test/index.html": {
         "html_sha256": "51a94f110ce1e6e31d078761772e35071cd18801a1b29cce476f53fa680b7161",
@@ -449,9 +447,7 @@
           0,
           0,
           0
-        ],
-        "measured_html_sha256": "2d2608d295bb2752a18f00717507f878253dc7b3f5ff27efab2a71a1c289d53c",
-        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
+        ]
       },
       "tools/ai-document-test/index.html": {
         "html_sha256": "4c21e01a8fcc654dbd0334aab232044b079e552deb457ebcaa0e698d01f7742e",
@@ -461,9 +457,7 @@
           0,
           0,
           0
-        ],
-        "measured_html_sha256": "fc06d10a2cf1f91e29ff9bb621173414187158a558468d613b43b3a177e73d1c",
-        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
+        ]
       },
       "fa/tools/ai-agent-cost-calculator/index.html": {
         "html_sha256": "404c5c524f38b64f052f3c50a6321ddcbe88236709c522a42d123309ef0f6a35",
@@ -473,9 +467,7 @@
           0,
           0,
           0
-        ],
-        "measured_html_sha256": "c5e5c01d9b3cb4c0533041dd0bbe9290429759e42b043fe8f62474f7dd9bc13f",
-        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
+        ]
       },
       "tools/ai-agent-cost-calculator/index.html": {
         "html_sha256": "2763c2abd8a037469ea753087ffe015b467269805f5d1561f88744f0e9cb1706",
@@ -485,9 +477,7 @@
           0,
           0,
           0
-        ],
-        "measured_html_sha256": "9d64529d547e1ad920ceff89012baf7cc21b9932bf83d0ca81c09aec7700c123",
-        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
+        ]
       },
       "tools/review-ai-answers/index.html": {
         "html_sha256": "2e005f03bfddb0fc63831def84280b4109b07b4851532ba0fd9164433189e4a3",
@@ -497,21 +487,17 @@
           0,
           0,
           0
-        ],
-        "measured_html_sha256": "d685ba1e41e6578a1e34ea3c5c69049119e1aecbf799309f0d6c13b4cbceba50",
-        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
+        ]
       },
       "ar/tools/compare-ai-offers/index.html": {
         "html_sha256": "7ac27bb4b984a89e4fde8077f1747f89777e30e4250ea7162130fd89b75ef944",
         "longest_task_ms": [
-          0,
+          73,
           0,
           0,
           0,
           0
-        ],
-        "measured_html_sha256": "eeba433c20ea4307b66394f9f82910269d20e37f46584ba3c41db230d0856bd7",
-        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
+        ]
       },
       "ar/tools/ai-support-retest/index.html": {
         "html_sha256": "7c131c58fff33887a77f70b2e426cc831e8a7835f916e9babe14178fa8791cf5",
@@ -521,9 +507,7 @@
           0,
           0,
           0
-        ],
-        "measured_html_sha256": "91f4dbbdd5ba1f8b641ea3ffce7f8efeb3822d8c8dfdbe7c56a7f1bf65276bcf",
-        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
+        ]
       },
       "fa/tools/ai-support-retest/index.html": {
         "html_sha256": "d8e65a8d88b350ef1aa953657b4114229fbdc0a291527400b5227a7042299ab0",
@@ -533,9 +517,7 @@
           0,
           0,
           0
-        ],
-        "measured_html_sha256": "171f4b471afa94fbc9c63e23f44748f45ab3b03ce4a4386c56a28dad48f0960f",
-        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
+        ]
       },
       "tools/ai-support-retest/index.html": {
         "html_sha256": "bd660f3cfe0661be52437c256324accfbd41e0acb0a0874f6b6320a463c65600",
@@ -545,9 +527,7 @@
           0,
           0,
           0
-        ],
-        "measured_html_sha256": "423e4355b7922dd40f20f511340ee74d730a4460eb47a3268cbe5280027e8ccd",
-        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
+        ]
       },
       "tools/ai-review-capacity/index.html": {
         "html_sha256": "05c97c7897ef5fd84dd52c1f1bcc809a1898c3328c36af6271ef31469c212fef",
@@ -557,19 +537,17 @@
           0,
           0,
           0
-        ],
-        "review_note": "Five in-app browser loads at 1200 px on 29 December 2026. A local parent recorded long tasks through font readiness, two frames and 300 ms. Zero means no long task was reported."
+        ]
       },
       "fa/tools/ai-review-capacity/index.html": {
         "html_sha256": "b2155662cfcd376ad55efd3b07f96dd9359cc25f46cf852d4353ffff787fbbe0",
         "longest_task_ms": [
           0,
-          0,
+          41,
           0,
           0,
           0
-        ],
-        "review_note": "Five in-app browser loads at 1200 px on 29 December 2026. A local parent recorded long tasks through font readiness, two frames and 300 ms. Zero means no long task was reported."
+        ]
       },
       "ar/tools/ai-review-capacity/index.html": {
         "html_sha256": "7d6acee3999f8b78a86649e0fa374616a4d6e20b6534fdf0cbd27c58193052a3",
@@ -579,8 +557,7 @@
           0,
           0,
           0
-        ],
-        "review_note": "Five in-app browser loads at 1200 px on 29 December 2026. A local parent recorded long tasks through font readiness, two frames and 300 ms. Zero means no long task was reported."
+        ]
       },
       "tools/ai-tool-error-rate/index.html": {
         "html_sha256": "53196d54cc3f889451daf754d730b514d150efd898b08463104c8f6da39169c0",
@@ -590,8 +567,7 @@
           0,
           0,
           0
-        ],
-        "review_note": "Five in-app browser loads at 1200 px on 29 December 2026. A local parent recorded long tasks through font readiness, two frames and 300 ms. Zero means no long task was reported."
+        ]
       },
       "fa/tools/ai-tool-error-rate/index.html": {
         "html_sha256": "fafc4383309db3f6a3eb4e32a86c17d846e9cac0f636094579bcbf3307e90772",
@@ -601,8 +577,7 @@
           0,
           0,
           0
-        ],
-        "review_note": "Five in-app browser loads at 1200 px on 29 December 2026. A local parent recorded long tasks through font readiness, two frames and 300 ms. Zero means no long task was reported."
+        ]
       },
       "ar/tools/ai-tool-error-rate/index.html": {
         "html_sha256": "285d871d92b0315933606df5195501c51e2c6dc8799c75e9d5759758d4baed2d",
@@ -612,8 +587,7 @@
           0,
           0,
           0
-        ],
-        "review_note": "Five in-app browser loads at 1200 px on 29 December 2026. A local parent recorded long tasks through font readiness, two frames and 300 ms. Zero means no long task was reported."
+        ]
       },
       "tools/ai-api-cost-calculator/index.html": {
         "html_sha256": "d75932229c85f1a292b5cd2db447136485dd4b8a3fa32f79480793ac89cdcd63",
@@ -623,19 +597,17 @@
           0,
           0,
           0
-        ],
-        "review_note": "Five in-app browser loads at 1200 px on 30 December 2026. A local parent recorded long tasks through font readiness, two frames and 300 ms. Zero means no long task was reported."
+        ]
       },
       "fa/tools/ai-api-cost-calculator/index.html": {
         "html_sha256": "53060fe20a3c9e8b9226af8292708924fc9ddff1d7d3f018a7e3404d141f8258",
         "longest_task_ms": [
-          72,
+          58,
           0,
           0,
           0,
           0
-        ],
-        "review_note": "Five in-app browser loads at 1200 px on 30 December 2026. A local parent recorded long tasks through font readiness, two frames and 300 ms. Zero means no long task was reported."
+        ]
       },
       "ar/tools/ai-api-cost-calculator/index.html": {
         "html_sha256": "ce76357401d5e4a2966a7b8e44b3f97aa7d53de98389d27ec508d8b8420cd2ce",
@@ -645,15 +617,24 @@
           0,
           0,
           0
-        ],
-        "review_note": "Five in-app browser loads at 1200 px on 30 December 2026. A local parent recorded long tasks through font readiness, two frames and 300 ms. Zero means no long task was reported."
+        ]
+      },
+      "tools/valuation-range.html": {
+        "html_sha256": "4ea98e0edc77d614196d5168d954f95c35939502a664afaf2ed629fc55409baf",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
       }
     }
   },
   "calculator embed": {
     "max_bytes": 278528,
     "max_task_ms": 300,
-    "code_sha256": "51202181dd8184363e8eae73507b7e77be9796efff307a58ee4dda25de3ae5bc",
+    "code_sha256": "0b1834e78948463b3498f33bd53e142cd04b9f28dfaa85a589ec849f70d4dde6",
     "samples": {
       "tools/embed/dubai-purchase-cost.html": {
         "html_sha256": "7dd0a4210226cc61bf0d2171209eb88760c225e4f7801839317dc935e7c52022",
@@ -663,9 +644,17 @@
           0,
           0,
           0
-        ],
-        "measured_html_sha256": "417119fd9350897161966e9262f1d3cda061b0cdef0c9f5ef38f446fc4daf9b9",
-        "review_note": "Title and metadata correction only. Timing observations belong to the prior HTML with identical code and styles."
+        ]
+      },
+      "tools/embed/valuation-range.html": {
+        "html_sha256": "b3d7e0da7621d863c276add69c42a3c75a350202845caee3b4a5ec053d89c77a",
+        "longest_task_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
       }
     }
   },

@@ -1200,12 +1200,14 @@
     }
   },
   "fa/writing/avm-vs-appraisal.html": {
-    "prose_sha256": "0ba15affa0f769cc3b8cd80b0b79ba5c33f04ca32dcaa97b84d1c5b6940c2418",
+    "prose_sha256": "db1829d40e4f4ca6a3b84ad50ecafe6c3a3cd367019cb82fc3504942fd3c8740",
     "references": [
+      "/fa/about.html",
       "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
       "https://www.zillow.com/zestimate/",
       "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/valuation-standards/automated-valuation-models",
-      "https://a-samadi.com/fa/studies/ai-property-id-search/#lookup",
+      "https://a-samadi.com/tools/valuation-range.html#repeated-estimates",
+      "https://a-samadi.com/tools/valuation-repeats.csv",
       "https://doi.org/10.24432/C5J30W",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/comparable-sales-v1.0.0/property/comparables/README.fa.md",
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/valuation-review-v1.0.0/property/review/README.fa.md",
@@ -1215,11 +1217,20 @@
       "https://github.com/ahmadreza-smdi/ai-decision-check/blob/valuation-review-v1.0.0/property/review/trace.csv",
       "https://archive.ics.uci.edu/dataset/477/real+estate+valuation+data+set",
       "https://creativecommons.org/licenses/by/4.0/",
-      "https://a-samadi.com/tools/compare-review-queues/property-sources.ris"
+      "https://a-samadi.com/tools/compare-review-queues/property-sources.ris",
+      "https://a-samadi.com/fa/studies/ai-property-id-search/#lookup",
+      "/fa/writing/ai-home-value-estimates.html",
+      "/tools/valuation-range.html"
     ],
     "passages": [
       {
-        "sha256": "abcc6ad6aca1bc18f519683521c21cc31d319010b196702d797e250460047e97",
+        "sha256": "6592abd840a95338a0b037d73897d51f1f04ebdb1f39eaee2e90a1637473be88",
+        "sources": [
+          "/fa/about.html"
+        ]
+      },
+      {
+        "sha256": "c00f0e73133563bc09b0e81baffc9a7e494caae791e796aa4c5321598ba0e507",
         "sources": [
           "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
           "https://www.zillow.com/zestimate/",
@@ -1227,9 +1238,10 @@
         ]
       },
       {
-        "sha256": "479c495934a6405b8bc302edf20005342df844c160fa1779fa3ad9d195140fef",
+        "sha256": "59ad59cf868e0e29e37b030b80c98967d22b267df53f3c52469b15b4f3d32e42",
         "sources": [
-          "https://a-samadi.com/fa/studies/ai-property-id-search/#lookup"
+          "https://a-samadi.com/tools/valuation-range.html#repeated-estimates",
+          "https://a-samadi.com/tools/valuation-repeats.csv"
         ]
       },
       {
@@ -1281,6 +1293,19 @@
           "https://creativecommons.org/licenses/by/4.0/",
           "https://a-samadi.com/tools/compare-review-queues/property-sources.ris"
         ]
+      },
+      {
+        "sha256": "479c495934a6405b8bc302edf20005342df844c160fa1779fa3ad9d195140fef",
+        "sources": [
+          "https://a-samadi.com/fa/studies/ai-property-id-search/#lookup"
+        ]
+      },
+      {
+        "sha256": "e46719f2272b72ae31b1263fceddc6d2075ee50658284c2296b0be37876cf85c",
+        "sources": [
+          "/fa/writing/ai-home-value-estimates.html",
+          "/tools/valuation-range.html"
+        ]
       }
     ],
     "opening": {
@@ -1289,7 +1314,7 @@
         "https://www.zillow.com/zestimate/",
         "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/valuation-standards/automated-valuation-models"
       ],
-      "modified": "2026-12-30T07:53:57+03:30",
+      "modified": "2026-12-30T14:42:54+03:30",
       "article_citations": [
         "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
         "https://www.zillow.com/zestimate/",
@@ -16360,5 +16385,100 @@
         ]
       }
     ]
+  },
+  "tools/valuation-range.html": {
+    "prose_sha256": "12c2ca6080b6c630706855ffa3c180b38df859c1f92b9684558462826d12fc0c",
+    "references": [
+      "https://a-samadi.com/tools/valuation-repeats.csv",
+      "/writing/ai-home-value-estimates.html",
+      "/writing/avm-vs-appraisal.html",
+      "/tools/embed/valuation-range.html",
+      "/about.html",
+      "/writing/"
+    ],
+    "passages": [
+      {
+        "sha256": "6b5cd70bdbd4891e7b26b595b8fe8e06bab19ee744305dd80721e8ecb391b197",
+        "sources": [
+          "https://a-samadi.com/tools/valuation-repeats.csv"
+        ]
+      },
+      {
+        "sha256": "a426e610405d5c5059be20380812a8b6e2d3f98c522678035211a0235676b681",
+        "sources": [
+          "/writing/ai-home-value-estimates.html",
+          "/writing/avm-vs-appraisal.html"
+        ]
+      },
+      {
+        "sha256": "c0b6da56e667c5d860d7fc22834512a27fe61890b1b7ea3d4cc2a205bc322d92",
+        "sources": [
+          "/tools/embed/valuation-range.html"
+        ]
+      },
+      {
+        "sha256": "8822fc50313ddb2746fbaf869a167b2e18e1739cacf7929cb38802071aed5dbf",
+        "sources": [
+          "/about.html",
+          "/writing/"
+        ]
+      }
+    ]
+  },
+  "ar/writing/avm-vs-appraisal.html": {
+    "prose_sha256": "caf4e89950f9a9aac0032e8358febd39a4151313a5866e72f7567e1704074356",
+    "references": [
+      "/ar/about.html",
+      "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
+      "https://www.zillow.com/zestimate/",
+      "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/valuation-standards/automated-valuation-models",
+      "https://a-samadi.com/tools/valuation-range.html#repeated-estimates",
+      "https://a-samadi.com/tools/valuation-repeats.csv",
+      "/ar/writing/ai-home-value-estimates.html",
+      "/tools/valuation-range.html"
+    ],
+    "passages": [
+      {
+        "sha256": "5f861917fda8efc99388dc10201eaea8f89de94c162fe78078d3bfdc6c5c543e",
+        "sources": [
+          "/ar/about.html"
+        ]
+      },
+      {
+        "sha256": "c07b533571feb530bc45bdda60c31906c1ae14f4bfc93b3457ff305304508eae",
+        "sources": [
+          "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
+          "https://www.zillow.com/zestimate/",
+          "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/valuation-standards/automated-valuation-models"
+        ]
+      },
+      {
+        "sha256": "1bcaf1c6e7beb7b228c8cfb2185b364bb21381521107567e27f6059306286179",
+        "sources": [
+          "https://a-samadi.com/tools/valuation-range.html#repeated-estimates",
+          "https://a-samadi.com/tools/valuation-repeats.csv"
+        ]
+      },
+      {
+        "sha256": "d67a4cf411bd75a0d42f619e9d6a8a72d14b96edc0f65bff9afe0b870c58004d",
+        "sources": [
+          "/ar/writing/ai-home-value-estimates.html",
+          "/tools/valuation-range.html"
+        ]
+      }
+    ],
+    "opening": {
+      "sources": [
+        "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
+        "https://www.zillow.com/zestimate/",
+        "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/valuation-standards/automated-valuation-models"
+      ],
+      "modified": "2026-12-30T14:42:54+03:30",
+      "article_citations": [
+        "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/",
+        "https://www.zillow.com/zestimate/",
+        "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/valuation-standards/automated-valuation-models"
+      ]
+    }
   }
 }

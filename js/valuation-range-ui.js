@@ -5,6 +5,28 @@
  const share=document.querySelector('#share-link'),message=document.querySelector('#share-message');
  const currency=document.querySelector('#currency');
  const n=v=>new Intl.NumberFormat('en',{maximumFractionDigits:2}).format(v);
+ // Scope the fictional examples to their own controls. User-entered amounts stay private.
+ const demo=document.querySelector('#repeat-demo');
+ if(demo){
+  const choice=demo.querySelector('#repeat-choice');
+  const output=demo.querySelector('#repeat-result');
+  const original=[950000,1000000,1050000];
+  const copies=[[],[0],[1],[2],[0,0],[0,1],[0,2],[1,1],[1,2],[2,2]];
+  function showCopies(){
+   const inputs=original.concat(copies[choice.selectedIndex].map(i=>original[i]));
+   const stats=ValuationRange.summarize(inputs);
+   const flags=inputs.filter((_,i)=>stats.flagged[i]);
+   const line=document.createElement('p');
+   line.textContent=inputs.length+' entries from 3 original estimates. Median AED '+n(stats.median)+
+    '. Spread '+n(stats.spread)+'%. '+(flags.length?'Review AED '+n(flags[0])+'.':'No estimate is flagged.');
+   const list=document.createElement('p');
+   list.textContent='Sorted amounts in AED — '+inputs.slice().sort((a,b)=>a-b).map(n).join(' · ');
+   output.replaceChildren(line,list);
+  }
+  choice.addEventListener('change',showCopies);
+  showCopies();
+  demo.hidden=false;
+ }
  function values(){return rows.filter(r=>r.value!=='').map(r=>Number(r.value));}
  function clear(){result.hidden=true;share.value='';message.textContent='';error.textContent='';}
  function calculate(){

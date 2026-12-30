@@ -95,6 +95,12 @@ BUSINESS_PATHS = (
 # Keep findings, scope and caveats together. Check every sentence against visible
 # source copy. A missing qualification needs review, never silent removal.
 SOURCE_NOTES = {
+    'tools/valuation-range.html': (
+        'Yes. In Ahmadreza Samadi’s fictional example, three estimates of the same home are AED 950,000, AED 1,000,000 and AED 1,050,000. The median is AED 1,000,000. Both outer estimates are 5% from it. Neither triggers the checker’s review flag.',
+        'Now two sites republish the low estimate. With five entries the median falls to AED 950,000. The high estimate is now 10.53% above it and gets flagged. No new valuation was made.',
+        'Try repeating the high estimate twice instead. The low estimate is then 9.52% below the median. The gap stays AED 100,000, but the denominator changes. The flag means more than 10% from the median. It says nothing about which estimate is accurate.',
+        'Check the original report, property ID and valuation date before treating two listings as separate evidence. Two sources can reach the same number independently. Keep both when the evidence supports it.',
+    ),
     'tools/mrr-calculator/': (
         'Did a search update bury an answer? Compare the rank of one correct article per question. Find out which queries lost that article from the first k results.',
         'Ahmadreza Samadi compared two search edits using the same 144 fictional questions. When the screen shows one result, only edit 65 keeps every earlier hit. When it shows three, only edit 71 does. Both edits score the same on MRR and Recall at each of those limits. Check the question IDs and article titles',
@@ -377,6 +383,7 @@ SOURCE_NOTES = {
     ),
 }
 STUDY_FILES = {
+    'tools/valuation-range.html': ('valuation-repeats.csv',),
     'tools/mrr-calculator/': ('example.csv', 'depths.csv', 'Samadi-Search-Ranks-1.0.zip'),
     'tools/ai-agent-review-budget/': ('groups.csv', 'budgets.csv', 'Samadi-AI-Review-Budget-1.0.zip'),
     'tools/compare-review-queues/': ('examples.csv', 'remaining.csv', 'review-capacity.csv', 'property-sources.ris', 'next-reviews.ris', 'Samadi-Next-Reviews-1.0.zip'),
