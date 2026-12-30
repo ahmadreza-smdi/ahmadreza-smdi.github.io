@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/studies/ai-vendor-scorecard/"
 language: "fa"
 title: "مقایسه دو فروشنده هوش مصنوعی با امتیاز برابر | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-29T17:55:44+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-30T04:00:10+03:30"}]
 ---
 
 برگهٔ ارزیابی فروشندگان هوش مصنوعی · آزمون فرضی
@@ -12,7 +12,7 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-vendor-scorecard/#page", 
 
 هر دو سامانه از ۱۲ مورد، ۹ تصمیم درست می‌گیرند. کارشناس چهار مورد اختلاف را بررسی می‌کند. یک خطا پنهان می‌ماند چون هر دو سامانه همان پاسخ اشتباه را داده‌اند.
 
-[دریافت برگهٔ ارزیابی](https://a-samadi.com/fa/studies/ai-vendor-scorecard/#scorecard) [بررسی شناسه‌ها](https://a-samadi.com/fa/studies/ai-vendor-scorecard/#template) [دو پرونده را انتخاب کنید](https://a-samadi.com/fa/studies/ai-vendor-scorecard/#try) [بررسی محاسبات](https://a-samadi.com/fa/studies/ai-vendor-scorecard/#results) [ارجاع به این تمرین](https://a-samadi.com/fa/studies/ai-vendor-scorecard/#cite)
+[دریافت برگهٔ ارزیابی](https://a-samadi.com/fa/studies/ai-vendor-scorecard/#scorecard) [بررسی شناسه‌ها](https://a-samadi.com/fa/studies/ai-vendor-scorecard/#template) [دو پرونده را انتخاب کنید](https://a-samadi.com/fa/studies/ai-vendor-scorecard/#try) [بررسی محاسبات](https://a-samadi.com/fa/studies/ai-vendor-scorecard/#results) [مقایسهٔ دو صف](https://a-samadi.com/fa/studies/ai-vendor-scorecard/#model-disagreement) [ارجاع به این تمرین](https://a-samadi.com/fa/studies/ai-vendor-scorecard/#cite)
 
 [احمدرضا صمدی](https://a-samadi.com/fa/about.html) · تحلیل و نگارش با کمک هوش مصنوعی
 
@@ -143,6 +143,27 @@ dates: [{"entity": "https://a-samadi.com/fa/studies/ai-vendor-scorecard/#page", 
 در مثال اول، نتیجه در چهار پرونده تغییر کرد. چون امتیازها برابرند، دو افت و دو بهبود داریم. پیش از تغییر عرضه‌کننده، شناسهٔ هر دو پرونده‌ای را که افت داشته‌اند بخواهید و پیامد خطا را بررسی کنید.
 
 [بررسی ردیف اول (CSV)](https://a-samadi.com/studies/ai-vendor-scorecard/two-checks.csv) · [مقایسهٔ آفلاین با امتیازهای خودتان (ZIP)](https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip)
+
+## آیا ممکن است دو مدل هوش مصنوعی با هم مخالف باشند و هر دو اشتباه کنند؟
+
+بله. در آزمایشی جداگانه روی ۳۰۸۰ درخواست پشتیبانی انگلیسی از مجموعهٔ BANKING77، دو مدل در ۳۵۱ مورد با هم اختلاف داشتند. در ۱۱۶ مورد از این اختلاف‌ها هر دو مدل موضوع را اشتباه تشخیص دادند. در ۳۹۳ درخواست دیگر، هر دو یک موضوع نادرست را انتخاب کردند.
+
+مدل اول واژه‌ها را بررسی می‌کرد. مدل دوم جفت‌واژه‌های کنار هم را هم در نظر می‌گرفت. هر مدل از بین ۷۷ موضوع یکی را انتخاب می‌کرد. اگر فقط دو گزینه و یک پاسخ درست داشته باشیم، موقع اختلاف حتماً یکی از دو مدل درست می‌گوید. وقتی گزینه‌ها بیشترند، برای هر درخواست پاسخ هر دو مدل و برچسب مرجع را از فروشنده بگیرید.
+
+کدام خطاها به دست کارشناس می‌رسند؟
+
+| روش انتخاب ۳۵۱ درخواست | خطاهای داخل صف | خطاهای بیرون صف |
+| --- | --- | --- |
+| اختلاف دو مدل | ۲۲۶ | ۳۹۳ |
+| نزدیکی امتیازها | ۲۳۱ | ۳۸۸ |
+
+روش دوم درخواست‌هایی را انتخاب می‌کند که دو امتیاز بالای مدل اول به هم نزدیک‌ترند. فقط ۱۷۹ درخواست در هر دو صف بودند. با تغییر روش از اختلاف به نزدیکی امتیازها، ۹۸ خطای مدل اول از صف خارج شد و ۱۰۳ خطای دیگر به صف رسید.
+
+از فروشنده بپرسید کدام درخواست‌ها از صف خارج می‌شوند. پیش از تغییر روش، پیامد اشتباه در آن‌ها را بسنجید. با جایگزینی مدل دوم، در مقایسه‌ای با ظرفیت ۴۵۱ بازبینی در هر صف، نتیجه برعکس شد.
+
+اینجا خطا یعنی تفاوت با برچسب مرجع. ارجاع به کارشناس را شبیه‌سازی کردم. تعداد اصلاحات انسانی و صرفه‌جویی در زمان را اندازه نگرفتم.
+
+[شش مقایسه و منبع داده‌های BANKING77](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/review-queues-v1.0.0/examples/disagreement/README.fa.md) · [دریافت ابزار آفلاین مقایسه](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/review-queues-v1.0.0/Samadi-Review-Queues.html)
 
 ## آیا هوش مصنوعی می‌تواند در ۷۵ درصد آزمون‌ها موفق شود و در هر کار دست‌کم یک بار خطا کند؟
 

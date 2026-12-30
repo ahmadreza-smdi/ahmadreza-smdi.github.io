@@ -140,7 +140,28 @@
       "repeatHeads": "Address|Delivery date|Fee|Tasks passing all four",
       "repeatReading": "Read a row as one possible report. In the first row, every task fails once. In the last, the fee is wrong three times. If the assistant can charge a customer, ask to see the fee checks even when the overall scores match.",
       "repeatTry": "Ask for the task ID, run number and result. To try the last row, enter two tasks with four passes, one with a single pass and zero in the other fields.",
-      "repeatLink": "Try the support retest calculator"
+      "repeatLink": "Try the support retest calculator",
+      "jumpQueues": "Compare review queues",
+      "queues": {
+        "title": "Can two AI classifiers disagree and both be wrong?",
+        "lead": "Yes. In my separate test on {cases} English BANKING77 support requests, two classifiers disagreed on {checks}. Both chose the wrong category in {different_wrong_labels} of those disagreements. They chose the same wrong category on another {same_wrong_label} requests.",
+        "how": "The first classifier used words. The second added adjacent word pairs. Each chose one of {categories} categories. With only two choices and one correct answer, disagreement guarantees one is right. With more choices, ask for both predictions and the reference label on every case.",
+        "caption": "Which mistakes would a reviewer see?",
+        "cols": [
+          "How to select {checks} requests",
+          "Flagged errors",
+          "Errors outside review"
+        ],
+        "rules": [
+          "Different predictions",
+          "Smallest score gaps"
+        ],
+        "example": "The second rule takes the requests where the first model’s two best scores are closest. The queues shared only {same_queue_ids} requests. Switching to small gaps dropped {only_disagreement_caught} of the first model’s errors and picked up {only_gap_caught} others.",
+        "action": "Ask which requests would leave the queue. Check their impact before changing the rule. A different second model reversed the result at {other} checks per queue.",
+        "limit": "An error here means a difference from the supplied label. This comparison simulated referrals. It measured neither human corrections nor time saved.",
+        "study": "Check the six comparisons and the BANKING77 source",
+        "tool": "Download the offline comparison"
+      }
     },
     "fa": {
       "title": "مقایسه دو فروشنده هوش مصنوعی با امتیاز برابر",
@@ -270,7 +291,28 @@
       "repeatHeads": "نشانی|تاریخ تحویل|هزینه|تعداد کارهای موفق در هر چهار اجرا",
       "repeatReading": "هر ردیف یک گزارش ممکن است. در ردیف اول، دستیار در هر کار یک بار اشتباه می‌کند. در ردیف آخر، سه بار هزینه را اشتباه اعلام می‌کند. اگر دستیار می‌تواند از مشتری پول بگیرد، حتی وقتی امتیازها برابرند، نتیجهٔ بررسی هزینه را بخواهید.",
       "repeatTry": "شناسهٔ کار، شمارهٔ اجرا و نتیجه را بخواهید. برای امتحان ردیف آخر، دو کار با چهار موفقیت و یک کار با یک موفقیت وارد کنید و در بقیهٔ خانه‌ها صفر بگذارید.",
-      "repeatLink": "ماشین‌حساب آزمون دوبارهٔ دستیار پشتیبانی را امتحان کنید"
+      "repeatLink": "ماشین‌حساب آزمون دوبارهٔ دستیار پشتیبانی را امتحان کنید",
+      "jumpQueues": "مقایسهٔ دو صف",
+      "queues": {
+        "title": "آیا ممکن است دو مدل هوش مصنوعی با هم مخالف باشند و هر دو اشتباه کنند؟",
+        "lead": "بله. در آزمایشی جداگانه روی {cases} درخواست پشتیبانی انگلیسی از مجموعهٔ BANKING77، دو مدل در {checks} مورد با هم اختلاف داشتند. در {different_wrong_labels} مورد از این اختلاف‌ها هر دو مدل موضوع را اشتباه تشخیص دادند. در {same_wrong_label} درخواست دیگر، هر دو یک موضوع نادرست را انتخاب کردند.",
+        "how": "مدل اول واژه‌ها را بررسی می‌کرد. مدل دوم جفت‌واژه‌های کنار هم را هم در نظر می‌گرفت. هر مدل از بین {categories} موضوع یکی را انتخاب می‌کرد. اگر فقط دو گزینه و یک پاسخ درست داشته باشیم، موقع اختلاف حتماً یکی از دو مدل درست می‌گوید. وقتی گزینه‌ها بیشترند، برای هر درخواست پاسخ هر دو مدل و برچسب مرجع را از فروشنده بگیرید.",
+        "caption": "کدام خطاها به دست کارشناس می‌رسند؟",
+        "cols": [
+          "روش انتخاب {checks} درخواست",
+          "خطاهای داخل صف",
+          "خطاهای بیرون صف"
+        ],
+        "rules": [
+          "اختلاف دو مدل",
+          "نزدیکی امتیازها"
+        ],
+        "example": "روش دوم درخواست‌هایی را انتخاب می‌کند که دو امتیاز بالای مدل اول به هم نزدیک‌ترند. فقط {same_queue_ids} درخواست در هر دو صف بودند. با تغییر روش از اختلاف به نزدیکی امتیازها، {only_disagreement_caught} خطای مدل اول از صف خارج شد و {only_gap_caught} خطای دیگر به صف رسید.",
+        "action": "از فروشنده بپرسید کدام درخواست‌ها از صف خارج می‌شوند. پیش از تغییر روش، پیامد اشتباه در آن‌ها را بسنجید. با جایگزینی مدل دوم، در مقایسه‌ای با ظرفیت {other} بازبینی در هر صف، نتیجه برعکس شد.",
+        "limit": "اینجا خطا یعنی تفاوت با برچسب مرجع. ارجاع به کارشناس را شبیه‌سازی کردم. تعداد اصلاحات انسانی و صرفه‌جویی در زمان را اندازه نگرفتم.",
+        "study": "شش مقایسه و منبع داده‌های BANKING77",
+        "tool": "دریافت ابزار آفلاین مقایسه"
+      }
     },
     "ar": {
       "title": "مقارنة مورّدي الذكاء الاصطناعي عند التعادل",
@@ -400,8 +442,29 @@
       "repeatHeads": "العنوان|موعد التسليم|الرسوم|مهام نجحت في المحاولات الأربع",
       "repeatReading": "يمثّل كل صف تقريرًا محتملًا. في الصف الأول يخطئ المساعد مرة في كل مهمة. وفي الصف الأخير يخطئ في الرسوم ثلاث مرات. إذا كان المساعد يستطيع تحصيل المال من العميل، فاطلب نتائج التحقق من الرسوم حتى لو تساوت الدرجات الإجمالية.",
       "repeatTry": "اطلب معرّف المهمة ورقم المحاولة والنتيجة. لتجربة الصف الأخير، أدخل مهمتين نجحتا أربع مرات ومهمة نجحت مرة واحدة، وضع صفرًا في بقية الخانات.",
-      "repeatLink": "جرّب حاسبة إعادة اختبار مساعد الدعم"
+      "repeatLink": "جرّب حاسبة إعادة اختبار مساعد الدعم",
+      "jumpQueues": "مقارنة طابورَي المراجعة",
+      "queues": {
+        "title": "هل يمكن أن يختلف نموذجان في التصنيف ويخطئا معًا؟",
+        "lead": "نعم. في اختبار منفصل على {cases} طلب دعم باللغة الإنجليزية من مجموعة BANKING77، اختلف النموذجان في تصنيف {checks} طلبًا. وفي {different_wrong_labels} حالة من حالات الاختلاف اختار كل نموذج فئة خاطئة. واختارا الفئة الخاطئة نفسها في {same_wrong_label} طلبًا آخر.",
+        "how": "اعتمد النموذج الأول على الكلمات وأضاف الثاني أزواج الكلمات المتجاورة. اختار كل منهما فئة من بين {categories} فئة. عندما يكون هناك خياران فقط وإجابة صحيحة واحدة، فإن اختلاف النموذجين يضمن صحة أحدهما. إذا تعددت الخيارات، اطلب من المورّد تصنيف كل نموذج والفئة المرجعية لكل طلب.",
+        "caption": "أي أخطاء تصل إلى الموظف؟",
+        "cols": [
+          "طريقة اختيار {checks} طلبًا",
+          "أخطاء داخل الطابور",
+          "أخطاء خارج الطابور"
+        ],
+        "rules": [
+          "اختلاف النموذجين",
+          "تقارب الدرجات"
+        ],
+        "example": "تختار الطريقة الثانية الطلبات التي تتقارب فيها درجتا أفضل فئتين لدى النموذج الأول. لم يشترك الطابوران إلا في {same_queue_ids} طلبًا. عند الانتقال إلى تقارب الدرجات خرج {only_disagreement_caught} خطأ من أخطاء النموذج الأول ودخل {only_gap_caught} خطأ آخر.",
+        "action": "اسأل المورّد عن الطلبات التي ستخرج من المراجعة. افحص تبعات الخطأ فيها قبل تغيير القاعدة. عندما غيّرت النموذج الثاني انعكست النتيجة في مقارنة شملت {other} طلبًا لكل طابور.",
+        "limit": "الخطأ هنا اختلاف عن التصنيف المرجعي. أجريت محاكاة للإحالات ولم أقس عدد التصحيحات البشرية أو الوقت الموفّر.",
+        "study": "المقارنات الست ومصدر بيانات BANKING77",
+        "tool": "تنزيل أداة المقارنة للاستخدام دون اتصال"
+      }
     }
   },
-  "modified": "2026-12-29T17:55:44+03:30"
+  "modified": "2026-12-30T04:00:10+03:30"
 }

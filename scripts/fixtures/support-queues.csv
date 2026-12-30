@@ -1,0 +1,8 @@
+sample,primary,partner,cases,primary_misses,partner_misses,checks,primary_only_wrong,partner_only_wrong,different_wrong_labels,same_wrong_label,same_correct,same_queue_ids,only_disagreement_caught,only_gap_caught,caught_by_both,caught_by_neither,missed_after_disagreement,missed_after_gap,extra_missed_by_disagreement,boundary_cases,boundary_checked,min_missed_after_gap,max_missed_after_gap
+all,words,pairs,3080,619,634,351,110,125,116,393,2336,179,98,103,128,290,393,388,5,1,1,388,388
+all,words,chars,3080,619,451,451,243,75,133,243,2386,249,162,75,214,168,243,330,-87,1,1,330,330
+all,pairs,words,3080,634,619,351,125,110,116,393,2336,188,103,93,138,300,393,403,-10,1,1,403,403
+all,pairs,chars,3080,634,451,548,295,112,141,198,2334,329,158,69,278,129,198,287,-89,1,1,287,287
+all,chars,words,3080,451,619,451,75,243,133,243,2386,235,63,102,145,141,243,204,39,1,1,204,204
+all,chars,pairs,3080,451,634,548,112,295,141,198,2334,302,58,91,195,107,198,165,33,1,1,165,165
+distinct,words,pairs,3051,617,633,350,109,125,116,392,2309,178,98,103,127,289,392,387,5,1,1,387,387

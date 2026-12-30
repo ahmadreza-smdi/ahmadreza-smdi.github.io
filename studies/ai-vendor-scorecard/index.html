@@ -23,7 +23,7 @@
       "author": {
         "@id": "https://a-samadi.com/#person"
       },
-      "dateModified": "2026-12-29T17:55:44+03:30",
+      "dateModified": "2026-12-30T04:00:10+03:30",
       "isAccessibleForFree": true,
       "breadcrumb": {
         "@id": "https://a-samadi.com/studies/ai-vendor-scorecard/#breadcrumbs"
@@ -192,7 +192,7 @@
 <div><div class="eyebrow">AI vendor scorecard · Fictional trial</div>
 <h1>Two AI suppliers tie. Which files would you check?</h1>
 <p class="intro">Both systems get nine of twelve decisions right. A person reviews the four disagreements. One mistake slips through because both systems give the same wrong answer.</p>
-<div class="actions"><a href="#scorecard">Get the scorecard</a> <a href="#template">Check your case IDs</a> <a href="#try">Try two checks</a> <a href="#results">Check the maths</a> <a href="#cite">Cite this exercise</a></div>
+<div class="actions"><a href="#scorecard">Get the scorecard</a> <a href="#template">Check your case IDs</a> <a href="#try">Try two checks</a> <a href="#results">Check the maths</a> <a href="#model-disagreement">Compare review queues</a> <a href="#cite">Cite this exercise</a></div>
 <p class="by"><a href="https://a-samadi.com/about.html">Ahmadreza Samadi</a> · AI-assisted analysis and writing</p></div>
 <figure><table data-markdown-table><caption>What reaches the reviewer?</caption><thead><tr><th scope="col">Decision</th><th scope="col">Files</th><th scope="col">Sent for review</th></tr></thead><tbody><tr><th scope="row">Both say yes</th><td>5</td><td>No</td></tr>
 <tr><th scope="row">Both say no</th><td>3</td><td>No</td></tr>
@@ -249,6 +249,15 @@
 <p>Supplier B fails three cases. Any number from zero to three of those could be cases A passed. Each loss requires a gain to keep the scores tied. The outer rows show what the totals alone allow.</p>
 <p>In the first example, four cases change status. With equal scores, two must be losses and two must be gains. Before switching suppliers, ask for the two lost case IDs and check what each error would cost.</p>
 <p><a href="https://a-samadi.com/studies/ai-vendor-scorecard/two-checks.csv">Check the first row (CSV)</a> · <a href="https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip" download>Try your own scores offline (ZIP)</a></p></section>
+<section class="narrow" id="model-disagreement"><h2>Can two AI classifiers disagree and both be wrong?</h2>
+<p>Yes. In my separate test on 3080 English BANKING77 support requests, two classifiers disagreed on 351. Both chose the wrong category in 116 of those disagreements. They chose the same wrong category on another 393 requests.</p>
+<p>The first classifier used words. The second added adjacent word pairs. Each chose one of 77 categories. With only two choices and one correct answer, disagreement guarantees one is right. With more choices, ask for both predictions and the reference label on every case.</p>
+<table data-markdown-table><caption>Which mistakes would a reviewer see?</caption><thead><tr><th scope="col">How to select 351 requests</th><th scope="col">Flagged errors</th><th scope="col">Errors outside review</th></tr></thead><tbody><tr><th scope="row">Different predictions</th><td>226</td><td>393</td></tr>
+<tr><th scope="row">Smallest score gaps</th><td>231</td><td>388</td></tr></tbody></table>
+<p>The second rule takes the requests where the first model’s two best scores are closest. The queues shared only 179 requests. Switching to small gaps dropped 98 of the first model’s errors and picked up 103 others.</p>
+<p>Ask which requests would leave the queue. Check their impact before changing the rule. A different second model reversed the result at 451 checks per queue.</p>
+<p>An error here means a difference from the supplied label. This comparison simulated referrals. It measured neither human corrections nor time saved.</p>
+<p><a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/review-queues-v1.0.0/examples/disagreement/README.md">Check the six comparisons and the BANKING77 source</a> · <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/review-queues-v1.0.0/Samadi-Review-Queues.html">Download the offline comparison</a></p></section>
 <section class="narrow" id="repeated-runs"><h2>Can an AI pass 75% of tests and still fail every task at least once?</h2>
 <p>In a separate fictional test, a support assistant tries each of three tasks four times. Nine passes in twelve runs can mean that zero, one or two tasks passed every time.</p>
 <table data-markdown-table><caption>Passes in four runs of each task</caption><thead><tr><th scope="col">Address</th><th scope="col">Delivery date</th><th scope="col">Fee</th><th scope="col">Tasks passing all four</th></tr></thead><tbody><tr><th scope="row">3</th><td>3</td><td>3</td><td>0</td></tr>

@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/studies/ai-vendor-scorecard/"
 language: "en"
 title: "AI vendor scorecard for tied results | Ahmadreza Samadi"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-29T17:55:44+03:30"}]
+dates: [{"entity": "https://a-samadi.com/studies/ai-vendor-scorecard/#page", "datePublished": "2026-12-28T22:25:52+03:30", "dateModified": "2026-12-30T04:00:10+03:30"}]
 ---
 
 AI vendor scorecard · Fictional trial
@@ -12,7 +12,7 @@ AI vendor scorecard · Fictional trial
 
 Both systems get nine of twelve decisions right. A person reviews the four disagreements. One mistake slips through because both systems give the same wrong answer.
 
-[Get the scorecard](https://a-samadi.com/studies/ai-vendor-scorecard/#scorecard) [Check your case IDs](https://a-samadi.com/studies/ai-vendor-scorecard/#template) [Try two checks](https://a-samadi.com/studies/ai-vendor-scorecard/#try) [Check the maths](https://a-samadi.com/studies/ai-vendor-scorecard/#results) [Cite this exercise](https://a-samadi.com/studies/ai-vendor-scorecard/#cite)
+[Get the scorecard](https://a-samadi.com/studies/ai-vendor-scorecard/#scorecard) [Check your case IDs](https://a-samadi.com/studies/ai-vendor-scorecard/#template) [Try two checks](https://a-samadi.com/studies/ai-vendor-scorecard/#try) [Check the maths](https://a-samadi.com/studies/ai-vendor-scorecard/#results) [Compare review queues](https://a-samadi.com/studies/ai-vendor-scorecard/#model-disagreement) [Cite this exercise](https://a-samadi.com/studies/ai-vendor-scorecard/#cite)
 
 [Ahmadreza Samadi](https://a-samadi.com/about.html) · AI-assisted analysis and writing
 
@@ -143,6 +143,27 @@ Supplier B fails three cases. Any number from zero to three of those could be ca
 In the first example, four cases change status. With equal scores, two must be losses and two must be gains. Before switching suppliers, ask for the two lost case IDs and check what each error would cost.
 
 [Check the first row (CSV)](https://a-samadi.com/studies/ai-vendor-scorecard/two-checks.csv) · [Try your own scores offline (ZIP)](https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip)
+
+## Can two AI classifiers disagree and both be wrong?
+
+Yes. In my separate test on 3080 English BANKING77 support requests, two classifiers disagreed on 351. Both chose the wrong category in 116 of those disagreements. They chose the same wrong category on another 393 requests.
+
+The first classifier used words. The second added adjacent word pairs. Each chose one of 77 categories. With only two choices and one correct answer, disagreement guarantees one is right. With more choices, ask for both predictions and the reference label on every case.
+
+Which mistakes would a reviewer see?
+
+| How to select 351 requests | Flagged errors | Errors outside review |
+| --- | --- | --- |
+| Different predictions | 226 | 393 |
+| Smallest score gaps | 231 | 388 |
+
+The second rule takes the requests where the first model’s two best scores are closest. The queues shared only 179 requests. Switching to small gaps dropped 98 of the first model’s errors and picked up 103 others.
+
+Ask which requests would leave the queue. Check their impact before changing the rule. A different second model reversed the result at 451 checks per queue.
+
+An error here means a difference from the supplied label. This comparison simulated referrals. It measured neither human corrections nor time saved.
+
+[Check the six comparisons and the BANKING77 source](https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/review-queues-v1.0.0/examples/disagreement/README.md) · [Download the offline comparison](https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/review-queues-v1.0.0/Samadi-Review-Queues.html)
 
 ## Can an AI pass 75% of tests and still fail every task at least once?
 

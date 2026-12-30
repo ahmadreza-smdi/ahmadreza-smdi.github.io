@@ -24,7 +24,7 @@
       "author": {
         "@id": "https://a-samadi.com/#person"
       },
-      "dateModified": "2026-12-29T17:55:44+03:30",
+      "dateModified": "2026-12-30T04:00:10+03:30",
       "isAccessibleForFree": true,
       "breadcrumb": {
         "@id": "https://a-samadi.com/ar/studies/ai-vendor-scorecard/#breadcrumbs"
@@ -185,7 +185,7 @@
 <div><div class="eyebrow">بطاقة تقييم مورّدي الذكاء الاصطناعي · اختبار افتراضي</div>
 <h1>تعادل نظامان. أي ملفين تراجع؟</h1>
 <p class="intro">أصاب كل نظام في تسعة قرارات من أصل ١٢. راجع موظف الملفات الأربعة التي اختلف فيها النظامان. ظل خطأ واحد خفيًا لأن النظامين أعطيا الإجابة الخاطئة نفسها.</p>
-<div class="actions"><a href="#scorecard">نزّل بطاقة التقييم</a> <a href="#template">فحص المعرّفات</a> <a href="#try">اختر ملفين</a> <a href="#results">تحقق من الحساب</a> <a href="#cite">استشهد بهذا التمرين</a></div>
+<div class="actions"><a href="#scorecard">نزّل بطاقة التقييم</a> <a href="#template">فحص المعرّفات</a> <a href="#try">اختر ملفين</a> <a href="#results">تحقق من الحساب</a> <a href="#model-disagreement">مقارنة طابورَي المراجعة</a> <a href="#cite">استشهد بهذا التمرين</a></div>
 <p class="by"><a href="https://a-samadi.com/ar/about.html">أحمدرضا صمدي</a> · تحليل وكتابة بمساعدة الذكاء الاصطناعي</p></div>
 <figure><table data-markdown-table><caption>ما الملفات التي تصل إلى المراجع؟</caption><thead><tr><th scope="col">القرار</th><th scope="col">العدد</th><th scope="col">يُحال للمراجعة</th></tr></thead><tbody><tr><th scope="row">كلاهما يوافق</th><td>٥</td><td>لا</td></tr>
 <tr><th scope="row">كلاهما يرفض</th><td>٣</td><td>لا</td></tr>
@@ -242,6 +242,15 @@
 <p>أخفق المورّد الثاني في ثلاث حالات. ربما نجح الأول في أي عدد منها بين صفر وثلاث. لكل تراجع تحسّن يقابله حتى تبقى الدرجتان متساويتين. يعتمد الصفّان الأول والأخير على الدرجتين وحدهما.</p>
 <p>في المثال الأول تغيّرت النتيجة في أربع حالات. وبما أن الدرجتين متساويتان، تراجعت حالتان وتحسّنت حالتان. قبل تغيير المورّد، اطلب معرّفَي الحالتين اللتين تراجعتا وراجع عواقب كل خطأ.</p>
 <p><a href="https://a-samadi.com/studies/ai-vendor-scorecard/two-checks.csv">تحقّق من الصف الأول (CSV)</a> · <a href="https://a-samadi.com/assets/resources/Samadi-Score-Changes-1.0.zip" download>جرّب درجاتك دون اتصال (ZIP)</a></p></section>
+<section class="narrow" id="model-disagreement"><h2>هل يمكن أن يختلف نموذجان في التصنيف ويخطئا معًا؟</h2>
+<p>نعم. في اختبار منفصل على ٣٠٨٠ طلب دعم باللغة الإنجليزية من مجموعة BANKING77، اختلف النموذجان في تصنيف ٣٥١ طلبًا. وفي ١١٦ حالة من حالات الاختلاف اختار كل نموذج فئة خاطئة. واختارا الفئة الخاطئة نفسها في ٣٩٣ طلبًا آخر.</p>
+<p>اعتمد النموذج الأول على الكلمات وأضاف الثاني أزواج الكلمات المتجاورة. اختار كل منهما فئة من بين ٧٧ فئة. عندما يكون هناك خياران فقط وإجابة صحيحة واحدة، فإن اختلاف النموذجين يضمن صحة أحدهما. إذا تعددت الخيارات، اطلب من المورّد تصنيف كل نموذج والفئة المرجعية لكل طلب.</p>
+<table data-markdown-table><caption>أي أخطاء تصل إلى الموظف؟</caption><thead><tr><th scope="col">طريقة اختيار ٣٥١ طلبًا</th><th scope="col">أخطاء داخل الطابور</th><th scope="col">أخطاء خارج الطابور</th></tr></thead><tbody><tr><th scope="row">اختلاف النموذجين</th><td>٢٢٦</td><td>٣٩٣</td></tr>
+<tr><th scope="row">تقارب الدرجات</th><td>٢٣١</td><td>٣٨٨</td></tr></tbody></table>
+<p>تختار الطريقة الثانية الطلبات التي تتقارب فيها درجتا أفضل فئتين لدى النموذج الأول. لم يشترك الطابوران إلا في ١٧٩ طلبًا. عند الانتقال إلى تقارب الدرجات خرج ٩٨ خطأ من أخطاء النموذج الأول ودخل ١٠٣ خطأ آخر.</p>
+<p>اسأل المورّد عن الطلبات التي ستخرج من المراجعة. افحص تبعات الخطأ فيها قبل تغيير القاعدة. عندما غيّرت النموذج الثاني انعكست النتيجة في مقارنة شملت ٤٥١ طلبًا لكل طابور.</p>
+<p>الخطأ هنا اختلاف عن التصنيف المرجعي. أجريت محاكاة للإحالات ولم أقس عدد التصحيحات البشرية أو الوقت الموفّر.</p>
+<p><a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/review-queues-v1.0.0/examples/disagreement/README.ar.md">المقارنات الست ومصدر بيانات BANKING77</a> · <a href="https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/review-queues-v1.0.0/Samadi-Review-Queues.html">تنزيل أداة المقارنة للاستخدام دون اتصال</a></p></section>
 <section class="narrow" id="repeated-runs"><h2>هل ينجح الذكاء الاصطناعي في ٧٥٪ من الاختبارات ويخطئ في كل مهمة مرة على الأقل؟</h2>
 <p>نعم. في هذا المثال الافتراضي المنفصل، ينفّذ مساعد الدعم كل مهمة من ثلاث مهام أربع مرات. إذا نجح في تسع محاولات من أصل اثنتي عشرة، فقد ينجح في المحاولات الأربع لمهمتين أو لمهمة واحدة أو لا يحقق ذلك في أي مهمة.</p>
 <table data-markdown-table><caption>عدد مرات النجاح في أربع محاولات لكل مهمة</caption><thead><tr><th scope="col">العنوان</th><th scope="col">موعد التسليم</th><th scope="col">الرسوم</th><th scope="col">مهام نجحت في المحاولات الأربع</th></tr></thead><tbody><tr><th scope="row">٣</th><td>٣</td><td>٣</td><td>٠</td></tr>

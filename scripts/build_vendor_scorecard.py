@@ -104,6 +104,49 @@ def repeat_rows(number):
     return [tuple(map(number, (*t, t.count(4)))) for t in records]
 
 
+
+def support_queues(root, language, number, text):
+    """Use only the two preselected comparisons from the tagged English study."""
+    path = root / 'scripts/fixtures/support-queues.csv'
+    require(hashlib.sha256(path.read_bytes()).hexdigest() ==
+            'b031a0c9ab4fa0a99f18f812d93f9b415ede9a7f27f9a406f77d84a57f5ffdf2', 'Check the review queue source')
+    with path.open(encoding='utf-8', newline='') as source:
+        rows = list(csv.DictReader(source))
+    primary, alternate = rows[:2]
+    require([(r['sample'], r['primary'], r['partner']) for r in rows[:2]] ==
+            [('all', 'words', 'pairs'), ('all', 'words', 'chars')], 'Check the order of the classifiers')
+    values = {k: int(v) for k, v in primary.items() if v.isdigit()}
+    checks = values['checks']
+    require(checks == values['primary_only_wrong'] + values['partner_only_wrong'] +
+            values['different_wrong_labels'], 'Check disagreements where both models missed')
+    require(int(primary['extra_missed_by_disagreement']) > 0 >
+            int(alternate['extra_missed_by_disagreement']), 'Check the comparison direction')
+    summary = []
+    for label, method in zip(text['rules'], ('disagreement', 'gap'), strict=True):
+        missed = values['missed_after_' + method]
+        flagged = values['primary_misses'] - missed
+        require(0 <= flagged <= checks, 'Check the review counts')
+        summary.append((label, number(flagged), number(missed)))
+    fields = {k: number(v) for k, v in values.items()}
+    fields.update(categories=number(77), other=number(alternate['checks']))
+    chart = table(text['caption'], [c.format(**fields) for c in text['cols']], summary)
+    def line(key):
+        return escape(text[key].format(**fields), quote=False)
+    base = 'https://github.com/ahmadreza-smdi/ai-workflow-cost/'
+    tag = 'review-queues-v1.0.0'
+    name = {'en': 'README.md', 'fa': 'README.fa.md', 'ar': 'README.ar.md'}[language]
+    guide = base + 'blob/' + tag + '/examples/disagreement/' + name
+    tool = base + 'releases/download/' + tag + '/Samadi-Review-Queues.html'
+    return f"""<section class="narrow" id="model-disagreement"><h2>{line('title')}</h2>
+<p>{line('lead')}</p>
+<p>{line('how')}</p>
+{chart}
+<p>{line('example')}</p>
+<p>{line('action')}</p>
+<p>{line('limit')}</p>
+<p><a href="{guide}">{line('study')}</a> · <a href="{tool}">{line('tool')}</a></p></section>"""
+
+
 def render(root, meta, lang, first, fractions):
     here = HOST + LOCALES[lang]
     url = here + ROUTE
@@ -163,7 +206,7 @@ def render(root, meta, lang, first, fractions):
     link = lambda address, label: '<a href="' + escape(address) + '">' + escape(d[label]) + '</a>'
     anchors = ' '.join(link('#' + target, label) for target, label in
                        [('scorecard', 'cta'), ('template', 'jumpCases'), ('try', 'try'),
-                        ('results', 'proof'), ('cite', 'cite')])
+                        ('results', 'proof'), ('model-disagreement', 'jumpQueues'), ('cite', 'cite')])
     counts_by_overlap = check_template(root, meta)
     repeats = table(d['repeatCaption'], d['repeatHeads'].split('|'), repeat_rows(number))
     coverage = table(d['captionCases'], d['headsCases'].split('~'), [
@@ -231,6 +274,7 @@ def render(root, meta, lang, first, fractions):
 <p><a href="{HOST+ROUTE+pilot.FILE}">{show('csv')}</a> · <a href="{pilot.CHECKER}">{show('checker')}</a></p>
 <p>{show('hint')} <a href="{pilot.GUIDE+pilot.NAMES[lang]}">{show('guide')}</a></p></section>
 {section(root, ROUTE, lang)}
+{support_queues(root, lang, number, d['queues'])}
 <section class="narrow" id="repeated-runs"><h2>{e('repeatTitle')}</h2>
 <p>{e('repeatAnswer')}</p>
 {repeats}

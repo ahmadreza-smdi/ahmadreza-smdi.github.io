@@ -233,6 +233,9 @@ SOURCE_NOTES = {
         'Yes. In Ahmadreza Samadi’s fictional bakery trial, both suppliers passed five orders and failed one. The buyer required every supplier to pass the after-hours pickup test. A failed that test. B failed an ordinary gift note request. Only B qualified.',
         'In 16 of the 36 pairs, exactly one missing grade covers a mandatory order. Only a failure on that order settles the comparison by itself. In the other 20 pairs, either first answer leaves more than one possibility. Collect both grades for the final record.',
         'The table counts 36 ordered pairs of omissions. Each supplier could omit any of six orders, including the same one. The 16 ties come from four ordinary choices for A times four for B. These counts do not estimate the chances of any outcome.',
+        'Yes. In my separate test on 3080 English BANKING77 support requests, two classifiers disagreed on 351. Both chose the wrong category in 116 of those disagreements. They chose the same wrong category on another 393 requests.',
+        'The second rule takes the requests where the first model’s two best scores are closest. The queues shared only 179 requests. Switching to small gaps dropped 98 of the first model’s errors and picked up 103 others.',
+        'An error here means a difference from the supplied label. This comparison simulated referrals. It measured neither human corrections nor time saved.',
     ),
     'tools/ai-support-retest/': (
         'In one split of a GPT-4.1 simulation, 30 tasks passed twice. Eight of those failed at least one of the two remaining checks.',

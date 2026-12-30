@@ -6903,7 +6903,7 @@
     ]
   },
   "ar/studies/ai-vendor-scorecard/index.html": {
-    "prose_sha256": "1fd1eca3de3142f70322809b4bee80bbc593939ada9ee8732b3950fa4cdfe1ca",
+    "prose_sha256": "5defe5f177a026dba09ad4480f3466c9734477a9a4adc248c3501a20aee1ca8e",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/ar/studies/ai-transport-storage-eu/#compare-files",
@@ -6929,7 +6929,9 @@
       "https://a-samadi.com/ar/studies/ai-document-accuracy/",
       "https://a-samadi.com/ar/studies/ai-repeat-purchase/",
       "https://a-samadi.com/ar/studies/ai-construction-eu/#compare-files",
-      "https://a-samadi.com/ar/studies/business-ai/"
+      "https://a-samadi.com/ar/studies/business-ai/",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/review-queues-v1.0.0/examples/disagreement/README.ar.md",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/review-queues-v1.0.0/Samadi-Review-Queues.html"
     ],
     "passages": [
       {
@@ -7051,11 +7053,18 @@
           "https://a-samadi.com/ar/studies/ai-construction-eu/#compare-files",
           "https://a-samadi.com/ar/studies/business-ai/"
         ]
+      },
+      {
+        "sha256": "400100a5dd3e86219d013cc6b08d1241cb6ccb77c39e06b0bb64dd5b8aee5338",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/review-queues-v1.0.0/examples/disagreement/README.ar.md",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/review-queues-v1.0.0/Samadi-Review-Queues.html"
+        ]
       }
     ]
   },
   "fa/studies/ai-vendor-scorecard/index.html": {
-    "prose_sha256": "755ace454eae10fca70f48841433482a393ac45bc0357904cc0ec8bd46cebf8a",
+    "prose_sha256": "27f9135c38d2fde5f7895210fceaa6af562d412e4848739cc7cd45c8df494cd4",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/fa/studies/ai-transport-storage-eu/#compare-files",
@@ -7081,7 +7090,9 @@
       "https://a-samadi.com/fa/studies/ai-document-accuracy/",
       "https://a-samadi.com/fa/studies/ai-repeat-purchase/",
       "https://a-samadi.com/fa/studies/ai-construction-eu/#compare-files",
-      "https://a-samadi.com/fa/studies/business-ai/"
+      "https://a-samadi.com/fa/studies/business-ai/",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/review-queues-v1.0.0/examples/disagreement/README.fa.md",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/review-queues-v1.0.0/Samadi-Review-Queues.html"
     ],
     "passages": [
       {
@@ -7203,11 +7214,18 @@
           "https://a-samadi.com/fa/studies/ai-construction-eu/#compare-files",
           "https://a-samadi.com/fa/studies/business-ai/"
         ]
+      },
+      {
+        "sha256": "4e407cee5a788985ca485dbb72c1f3a19ac434b4eb8c916eea58971dbf5b86f1",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/review-queues-v1.0.0/examples/disagreement/README.fa.md",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/review-queues-v1.0.0/Samadi-Review-Queues.html"
+        ]
       }
     ]
   },
   "studies/ai-vendor-scorecard/index.html": {
-    "prose_sha256": "912c124a0aa12cd2d481cbe4d023334edf6d941338a6c54def076ccfdffffac5",
+    "prose_sha256": "fc1ad83b3f95cc863d06eb680df678f43e5cacf04b53c184b93c411d5770f60f",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/studies/ai-transport-storage-eu/#compare-files",
@@ -7233,7 +7251,9 @@
       "https://a-samadi.com/studies/ai-document-accuracy/",
       "https://a-samadi.com/studies/ai-repeat-purchase/",
       "https://a-samadi.com/studies/ai-construction-eu/#compare-files",
-      "https://a-samadi.com/studies/business-ai/"
+      "https://a-samadi.com/studies/business-ai/",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/review-queues-v1.0.0/examples/disagreement/README.md",
+      "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/review-queues-v1.0.0/Samadi-Review-Queues.html"
     ],
     "passages": [
       {
@@ -7354,6 +7374,13 @@
         "sources": [
           "https://a-samadi.com/studies/ai-construction-eu/#compare-files",
           "https://a-samadi.com/studies/business-ai/"
+        ]
+      },
+      {
+        "sha256": "e6bc75f068af47f62e1fa5bf7de3d74525d37bcc89c513305dba46dcf8c64fcc",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/review-queues-v1.0.0/examples/disagreement/README.md",
+          "https://github.com/ahmadreza-smdi/ai-workflow-cost/releases/download/review-queues-v1.0.0/Samadi-Review-Queues.html"
         ]
       }
     ]
