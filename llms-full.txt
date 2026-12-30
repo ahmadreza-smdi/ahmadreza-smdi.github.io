@@ -75,6 +75,9 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 - [Business AI data finder](https://a-samadi.com/tools/business-ai-data/): Find the CSV behind an AI claim in Ahmadreza Samadi’s 18 studies. Search 42 files by column offline and check three rates from one fictional booking log.
   Ahmadreza Samadi’s data finder covers 42 CSV files from 18 business AI studies. Pick a question below or search all 462 column entries in the offline edition. In Ahmadreza Samadi’s fictional test of the one-slot rule, 36 of 106 positive replies promised a booking the calendar had not saved. That is 34.0% of confirmations. Each of the 70 runs had two visitors. This is a simulation of four rules. No supplier or model took part. The event orders need not be equally common in practice. Would both AI answers meet a three-source rule? In Ahmadreza Samadi’s test with one assistant, both replies passed for 18 of 24 questions when repeated citations counted, 10 when each URL counted once and 5 when each host counted once. Different hosts can publish the same report.
   [Download the data finder in three languages (ZIP)](https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.1.zip) · [Rates for all four rules (CSV)](https://a-samadi.com/tools/business-ai-data/confirmation-rates.csv) · [Download the data package description (JSON)](https://a-samadi.com/tools/business-ai-data/datapackage.json)
+- [How much human review do AI agents need?](https://a-samadi.com/tools/ai-agent-review-budget/): Estimate how many checks to reserve for AI order changes. Compare a shared team with fixed task allowances across four trials and test your own counts offline.
+  For 68 simulated retail tasks that passed four times, a shared team needed capacity for 97 checks per trial. With a fixed allowance for each task, the team needed room for 101. Both plans cover exactly the same order change requests. In the Claude 3.7 Sonnet retail simulation, 68 tasks passed all four times. Each trial had 97 requests to change orders across those tasks. Allow one check per request, including retries. Choose the rule that fits your team. Keep the same model and include all 114 tasks. The busiest trial had 185 requests. Reserving each task’s own peak required 201 slots per trial. Use the complete workload when you plan a pilot. I compared 1,824 simulated retail runs from the June 2025 τ²-bench archive. Each of four configurations faced the same 114 tasks four times. The data files show all tasks and the subset that passed every time for each configuration. These are hypothetical checks on attempted changes. No reviewer was timed. The comparison assumes equal effort per check and cannot predict staffing needs, future peaks or required approvals.
+  [Counts by task (CSV)](https://a-samadi.com/tools/ai-agent-review-budget/groups.csv) · [Compare the budgets (CSV)](https://a-samadi.com/tools/ai-agent-review-budget/budgets.csv) · [Download the offline worksheet and data (ZIP)](https://a-samadi.com/tools/ai-agent-review-budget/Samadi-AI-Review-Budget-1.0.zip)
 - [Compare review queues with missing labels](https://a-samadi.com/tools/compare-review-queues/): Compare two AI review queues with missing labels. Ahmadreza Samadi shows which files to check first and when the remaining cases cannot change the winner.
   To find which rule sends more errors to a person, check the cases that change lists. In my property test, I knew the outcomes on the current list. It took 25 more checks to establish a tie. The 87 files outside both lists could not change it. I used 157 historical sales in Taiwan. Each unit price estimate was the median of the five nearest earlier sales. A large error was a gap of at least 20% of the recorded unit price. Both rules selected 45 estimates across four periods. A ranked files by distance to the fifth nearest sale, farthest first. B ranked them by price range, widest first. The lists shared 20 files with 7 large errors. The files unique to A contained 8 large errors. For B to win, its 25 new files must contain at least 9 errors. A wins as soon as 18 of those files are confirmed free of large errors. The new files actually had 8 large errors and 17 other estimates. Each list selected 15 large errors. With even one new label missing, the tie was still uncertain. Checking outside both lists revealed 14 more large errors that neither rule selected.
   [48 worked comparisons (CSV)](https://a-samadi.com/tools/compare-review-queues/examples.csv) · [Download all 351 combinations of checks and errors (CSV)](https://a-samadi.com/tools/compare-review-queues/remaining.csv)
@@ -326,6 +329,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Two AI suppliers tie. Which files would you check? (Arabic)](https://a-samadi.com/ar/studies/ai-vendor-scorecard/) · [Markdown](https://a-samadi.com/ar/studies/ai-vendor-scorecard/index.md)
 * [Business AI research and tools (Arabic)](https://a-samadi.com/ar/studies/business-ai/) · [Markdown](https://a-samadi.com/ar/studies/business-ai/index.md)
 * [Rent vs owning: what do the cash-budget scenarios show? (Arabic)](https://a-samadi.com/ar/studies/rent-own-2026/) · [Markdown](https://a-samadi.com/ar/studies/rent-own-2026/index.md)
+* [How much human review do AI agents need? (Arabic)](https://a-samadi.com/ar/tools/ai-agent-review-budget/) · [Markdown](https://a-samadi.com/ar/tools/ai-agent-review-budget/index.md)
 * [AI API subscription cost calculator (Arabic)](https://a-samadi.com/ar/tools/ai-api-cost-calculator/) · [Markdown](https://a-samadi.com/ar/tools/ai-api-cost-calculator/index.md)
 * [What does a two-document AI test miss? (Arabic)](https://a-samadi.com/ar/tools/ai-document-sample/) · [Markdown](https://a-samadi.com/ar/tools/ai-document-sample/index.md)
 * [Did you count the same AI cost twice? (Arabic)](https://a-samadi.com/ar/tools/ai-duplicate-charges/) · [Markdown](https://a-samadi.com/ar/tools/ai-duplicate-charges/index.md)
@@ -461,6 +465,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [Business AI research and tools (Persian)](https://a-samadi.com/fa/studies/business-ai/) · [Markdown](https://a-samadi.com/fa/studies/business-ai/index.md)
 * [Rent vs owning: what do the cash-budget scenarios show? (Persian)](https://a-samadi.com/fa/studies/rent-own-2026/) · [Markdown](https://a-samadi.com/fa/studies/rent-own-2026/index.md)
 * [AI agent cost calculator for accepted results (Persian)](https://a-samadi.com/fa/tools/ai-agent-cost-calculator/) · [Markdown](https://a-samadi.com/fa/tools/ai-agent-cost-calculator/index.md)
+* [How much human review do AI agents need? (Persian)](https://a-samadi.com/fa/tools/ai-agent-review-budget/) · [Markdown](https://a-samadi.com/fa/tools/ai-agent-review-budget/index.md)
 * [AI API subscription cost calculator (Persian)](https://a-samadi.com/fa/tools/ai-api-cost-calculator/) · [Markdown](https://a-samadi.com/fa/tools/ai-api-cost-calculator/index.md)
 * [What does a two-document AI test miss? (Persian)](https://a-samadi.com/fa/tools/ai-document-sample/) · [Markdown](https://a-samadi.com/fa/tools/ai-document-sample/index.md)
 * [Does your AI speak up? (Persian)](https://a-samadi.com/fa/tools/ai-document-test/) · [Markdown](https://a-samadi.com/fa/tools/ai-document-test/index.md)
@@ -593,6 +598,7 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
 * [How much income goes to gross rent? · Markdown](https://a-samadi.com/studies/rent-burden/index.md)
 * [Rent vs owning: what do the cash-budget scenarios show? · Markdown](https://a-samadi.com/studies/rent-own-2026/index.md)
 * [AI agent cost calculator for accepted results · Markdown](https://a-samadi.com/tools/ai-agent-cost-calculator/index.md)
+* [How much human review do AI agents need? · Markdown](https://a-samadi.com/tools/ai-agent-review-budget/index.md)
 * [AI API subscription cost calculator · Markdown](https://a-samadi.com/tools/ai-api-cost-calculator/index.md)
 * [What does a two-document AI test miss? · Markdown](https://a-samadi.com/tools/ai-document-sample/index.md)
 * [Does your AI speak up? · Markdown](https://a-samadi.com/tools/ai-document-test/index.md)
@@ -3683,6 +3689,8 @@ Check for duplicate charges · A summary and its line items both appear on the b
 
 Human review capacity · You know when each batch is due. See which deadlines you would miss even if the total hours look sufficient.
 
+Human review per AI task · One team can cover 97 checks, but fixed allowances for the same tasks require 101. Test which reviewers can share work.
+
 Add the cost of all attempts and human review. Divide by the number of distinct accepted results. Use the same task and acceptance rule for both offers. If none pass, the unit cost is undefined.
 
 ## Which AI agent costs less after people finish the remaining tasks?
@@ -4046,6 +4054,68 @@ Open the AI pilot checklist
 Give the supplier only orders.csv and a copy of blank.csv with the priority rule. Ask for 1 to accept or 0 to defer each request. Require the system to use stock records, not the case ID. Run the included checker on a copy of the answers. Use fresh private cases for a buying decision because this answer key is public.
 
 Get the offline calculator, supplier files and Python checker (ZIP) · Inspect the 279 decisions and stock balances (CSV)
+
+# How much human review do AI agents need?
+
+For 68 simulated retail tasks that passed four times, a shared team needed capacity for 97 checks per trial. With a fixed allowance for each task, the team needed room for 101. Both plans cover exactly the same order change requests.
+
+Ahmadreza Samadi · AI agent evaluation for retail teams
+
+Compare three plans · Check two tasks · Get the data
+
+## Who can take the next request?
+
+In the Claude 3.7 Sonnet retail simulation, 68 tasks passed all four times. Each trial had 97 requests to change orders across those tasks. Allow one check per request, including retries. Choose the rule that fits your team.
+
+Any reviewer can help
+
+97 checks per trial. Add all tasks within each trial, then take the largest total.
+
+Only two tasks share capacity
+
+100 checks per trial. Tasks T014 and T075 share 4 checks. Separate allowances for the other 66 tasks add up to 96.
+
+Each task keeps its own allowance
+
+101 checks per trial. Find the largest count for each task across the four trials, then add those individual peaks. They occurred at different times.
+
+Each plan reserves the same capacity before every trial. Unused checks expire at the end of that trial.
+
+## Test your review groups
+
+Give two tasks the same group number only if the team can move a check between them in time. Enter counts for four trials. The worksheet shows how many slots each plan would have needed.
+
+Download the offline worksheet and data (ZIP)
+
+Unzip and open Budget-en.html. It works locally with numbers only.
+
+## Why can one review slot sit idle?
+
+T014 needed 2, 1, 1 and 2 checks. T075 needed 2, 3, 2 and 2. In trial 2 a slot was free on T014 just as T075 needed a third check.
+
+Together the two tasks needed 4, 4, 3 and 4 checks. A shared allowance of 4 covers all four trials. Separate allowances of 2 and 3 require 5.
+
+Across all 68 passing tasks, the counts changed for 6 tasks. The total stayed flat. I chose this pair after seeing the counts to illustrate how a transfer could work.
+
+Ask the supplier for counts by task and trial, including unsuccessful attempts.
+
+## What if you include failures?
+
+Keep the same model and include all 114 tasks. The busiest trial had 185 requests. Reserving each task’s own peak required 201 slots per trial. Use the complete workload when you plan a pilot.
+
+I compared 1,824 simulated retail runs from the June 2025 τ²-bench archive. Each of four configurations faced the same 114 tasks four times. The data files show all tasks and the subset that passed every time for each configuration.
+
+Counts by task (CSV) · Compare the budgets (CSV)
+
+These are hypothetical checks on attempted changes. No reviewer was timed. The comparison assumes equal effort per check and cannot predict staffing needs, future peaks or required approvals.
+
+Ahmadreza Samadi calculated the budgets with AI assistance. No independent review. Matched trial study · Benchmark paper · Sierra Research MIT
+
+## How do I convert checks into time?
+
+Measure how long each kind of review takes. Multiply each count by its own time and add the results. Test the busiest period against the minutes the team actually has before its deadline.
+
+Calculate review time by shift · All business AI tools
 
 # Compare review queues with missing labels
 
@@ -5270,6 +5340,8 @@ Across four historical retail lists, adding spending history identified 6 more r
 Ask for the IDs of the cases each system sent to a person. In a simulation with 3080 support requests, A referred 843 and B referred 857. Both referred 626 of the same requests. Suppose one reviewer makes 15 mistakes and gets the rest right. If all the mistakes fall on shared cases, A finishes with 14 more correct answers. Move the mistakes to cases only A referred and B wins by one. Check the handoff calculation for split 4 at 90%
 
 Ask for counts by shift. Test the busiest shift in the AI review calculator
+
+A spare slot helps only if another task can use it in time. Compare shared and separate review budgets for 68 tasks.
 
 How many runs need review if the tool returns 280 errors?
 

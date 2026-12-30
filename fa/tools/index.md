@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/tools/"
 language: "fa"
 title: "ابزارهای ارزیابی هوش مصنوعی در کسب‌وکار | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T06:29:54+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T07:28:48+03:30"}]
 ---
 
 # ابزارهای ارزیابی هوش مصنوعی در کسب‌وکار
@@ -45,6 +45,8 @@ dates: [{"entity": "https://a-samadi.com/fa/tools/#page", "datePublished": "2026
 [تشخیص هزینهٔ تکراری](https://a-samadi.com/fa/tools/ai-duplicate-charges/) · هم جمع هزینه‌ها و هم ریز آن‌ها در صورتحساب آمده است. ببینید حذف کدام موارد تکراری می‌تواند انتخاب بین دو پیشنهاد را عوض کند.
 
 [ظرفیت بازبینی انسانی](https://a-samadi.com/fa/tools/ai-review-capacity/) · موعد تحویل هر دسته را می‌دانید. حتی اگر مجموع ساعت‌ها کافی باشد، بررسی کنید کدام دسته ممکن است دیر آماده شود.
+
+[بازبینی انسانی به تفکیک کار](https://a-samadi.com/fa/tools/ai-agent-review-budget/) · در یک مثال، ظرفیت ۹۷ بررسی برای تیم مشترک کافی است. با سهم جداگانه، همان کارها به ۱۰۱ بررسی نیاز دارند. اثر گروه‌بندی کارهای خودتان را بسنجید.
 
 هزینهٔ همهٔ تلاش‌ها و بازبینی انسانی را با هم جمع کنید و بر تعداد نتایج پذیرفته‌شدهٔ یکتا تقسیم کنید. برای هر دو گزینه نوع کار و معیار پذیرش را ثابت نگه دارید. اگر هیچ نتیجه‌ای پذیرفته نشد، هزینهٔ واحد قابل محاسبه نیست.
 

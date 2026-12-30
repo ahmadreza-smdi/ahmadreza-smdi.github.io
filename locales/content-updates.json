@@ -554,19 +554,19 @@
     "reason": "Linked the check for duplicate model costs in a supplier report."
   },
   "tools/ai-pilot-checklist/index.html": {
-    "dateModified": "2026-12-29T23:32:21+03:30",
-    "sourceCommit": "643e2e9ccf87757ad5423bf8f55d15d7e739f6a8",
-    "reason": "Included the calculator for monthly subscription limits with expiring API usage allowances."
+    "dateModified": "2026-12-30T07:28:48+03:30",
+    "sourceCommit": "52c2a211f53e77beee66df22c04fcc0d50937d30",
+    "reason": "Link the comparison of shared and separate review budgets for repeated AI tasks."
   },
   "fa/tools/ai-pilot-checklist/index.html": {
-    "dateModified": "2026-12-29T23:32:21+03:30",
-    "sourceCommit": "643e2e9ccf87757ad5423bf8f55d15d7e739f6a8",
-    "reason": "Included the calculator for monthly subscription limits with expiring API usage allowances."
+    "dateModified": "2026-12-30T07:28:48+03:30",
+    "sourceCommit": "52c2a211f53e77beee66df22c04fcc0d50937d30",
+    "reason": "Link the comparison of shared and separate review budgets for repeated AI tasks."
   },
   "ar/tools/ai-pilot-checklist/index.html": {
-    "dateModified": "2026-12-29T23:32:21+03:30",
-    "sourceCommit": "643e2e9ccf87757ad5423bf8f55d15d7e739f6a8",
-    "reason": "Included the calculator for monthly subscription limits with expiring API usage allowances."
+    "dateModified": "2026-12-30T07:28:48+03:30",
+    "sourceCommit": "52c2a211f53e77beee66df22c04fcc0d50937d30",
+    "reason": "Link the comparison of shared and separate review budgets for repeated AI tasks."
   },
   "tools/business-ai-data/index.html": {
     "dateModified": "2026-12-30T01:11:54+03:30",
@@ -634,19 +634,19 @@
     "reason": "Showed a supplier comparison and linked its question-level evidence and pilot checklist."
   },
   "tools/index.html": {
-    "dateModified": "2026-12-30T06:29:54+03:30",
-    "sourceCommit": "196497b930a0a5838fb46fb6a4a04dd5a5f5409d",
-    "reason": "Link the comparison of human review queues with partial labels and the worked stopping conditions."
+    "dateModified": "2026-12-30T07:28:48+03:30",
+    "sourceCommit": "52c2a211f53e77beee66df22c04fcc0d50937d30",
+    "reason": "Link the comparison of shared and separate review budgets for repeated AI tasks."
   },
   "fa/tools/index.html": {
-    "dateModified": "2026-12-30T06:29:54+03:30",
-    "sourceCommit": "196497b930a0a5838fb46fb6a4a04dd5a5f5409d",
-    "reason": "Link the comparison of human review queues with partial labels and the worked stopping conditions."
+    "dateModified": "2026-12-30T07:28:48+03:30",
+    "sourceCommit": "52c2a211f53e77beee66df22c04fcc0d50937d30",
+    "reason": "Link the comparison of shared and separate review budgets for repeated AI tasks."
   },
   "ar/tools/index.html": {
-    "dateModified": "2026-12-30T06:29:54+03:30",
-    "sourceCommit": "196497b930a0a5838fb46fb6a4a04dd5a5f5409d",
-    "reason": "Link the comparison of human review queues with partial labels and the worked stopping conditions."
+    "dateModified": "2026-12-30T07:28:48+03:30",
+    "sourceCommit": "52c2a211f53e77beee66df22c04fcc0d50937d30",
+    "reason": "Link the comparison of shared and separate review budgets for repeated AI tasks."
   },
   "tools/ai-duplicate-charges/index.html": {
     "dateModified": "2026-12-29T23:32:21+03:30",

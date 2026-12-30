@@ -9488,7 +9488,7 @@
     "prose_sha256": "71dd5b52213b1846aee94bad547baa49ff0bd909d68718d780ef2e1b68ff2840"
   },
   "tools/ai-pilot-checklist/index.html": {
-    "prose_sha256": "d79498eea5d73b7598a29293152dd00eb74c868c86bf60bb10c48add8c9dcc19",
+    "prose_sha256": "9c4b44feb7def509bc07f052f2ef809f4e7c78ae3d171e1c1289372f2660059d",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip",
@@ -9510,7 +9510,8 @@
       "https://a-samadi.com/studies/ai-repeat-purchase/#capacity",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/handoff-audit-v1.0.0/examples/handoffs/README.md",
       "https://a-samadi.com/tools/ai-review-capacity/#example",
-      "https://a-samadi.com/tools/ai-tool-error-rate/"
+      "https://a-samadi.com/tools/ai-tool-error-rate/",
+      "https://a-samadi.com/tools/ai-agent-review-budget/"
     ],
     "passages": [
       {
@@ -9633,11 +9634,17 @@
         "sources": [
           "https://a-samadi.com/tools/ai-tool-error-rate/"
         ]
+      },
+      {
+        "sha256": "3a8e5440c4f852aa7c656922e15753eeb3464f567f67bcaf86828d3792e97a0c",
+        "sources": [
+          "https://a-samadi.com/tools/ai-agent-review-budget/"
+        ]
       }
     ]
   },
   "fa/tools/ai-pilot-checklist/index.html": {
-    "prose_sha256": "adc572ab16c696423c09d2f067d54c008be3ca10eb6474867576669bbe6e665a",
+    "prose_sha256": "ba91792ed942e3cc157bcd7bbbd30547c7caa0a39c12a17e03fc41317aaba5db",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip",
@@ -9659,7 +9666,8 @@
       "https://a-samadi.com/fa/studies/ai-repeat-purchase/#capacity",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/handoff-audit-v1.0.0/examples/handoffs/README.fa.md",
       "https://a-samadi.com/fa/tools/ai-review-capacity/#example",
-      "https://a-samadi.com/fa/tools/ai-tool-error-rate/"
+      "https://a-samadi.com/fa/tools/ai-tool-error-rate/",
+      "https://a-samadi.com/fa/tools/ai-agent-review-budget/"
     ],
     "passages": [
       {
@@ -9782,11 +9790,17 @@
         "sources": [
           "https://a-samadi.com/fa/tools/ai-tool-error-rate/"
         ]
+      },
+      {
+        "sha256": "ea516452e642571617430ea36bdc47df09b419dc7764eb6b0b9b8439a82fbcdb",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-agent-review-budget/"
+        ]
       }
     ]
   },
   "ar/tools/ai-pilot-checklist/index.html": {
-    "prose_sha256": "8af14f2d04a80ff8f45d87658c206ad06403e89fcc94c081edde33dead03b34c",
+    "prose_sha256": "e4bbedf70f6ac46a3d21c495e17c9f83f48e0fa8440c87ad538a549eb3173b04",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip",
@@ -9808,7 +9822,8 @@
       "https://a-samadi.com/ar/studies/ai-repeat-purchase/#capacity",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/handoff-audit-v1.0.0/examples/handoffs/README.ar.md",
       "https://a-samadi.com/ar/tools/ai-review-capacity/#example",
-      "https://a-samadi.com/ar/tools/ai-tool-error-rate/"
+      "https://a-samadi.com/ar/tools/ai-tool-error-rate/",
+      "https://a-samadi.com/ar/tools/ai-agent-review-budget/"
     ],
     "passages": [
       {
@@ -9930,6 +9945,12 @@
         "sha256": "af2790f0ea463a98a814e90abb5f9db22a47e1647280b7b74e24f72086cdb818",
         "sources": [
           "https://a-samadi.com/ar/tools/ai-tool-error-rate/"
+        ]
+      },
+      {
+        "sha256": "58eea96dbace222e8be55baea5ce92470a1e024ee1d2968dfb5be25469cbd060",
+        "sources": [
+          "https://a-samadi.com/ar/tools/ai-agent-review-budget/"
         ]
       }
     ]
@@ -13792,7 +13813,7 @@
     ]
   },
   "tools/index.html": {
-    "prose_sha256": "a5751d0012020df7acdb6eef7c1bf7636bbb70716abe16a57db394fdcf9b7859",
+    "prose_sha256": "44d6430e2053ace1b08ce63fc769b81b45bedcb39c0bcb4acabeac2ed5af7240",
     "references": [
       "https://a-samadi.com/about.html",
       "https://a-samadi.com/tools/ai-agent-cost-calculator/",
@@ -13801,6 +13822,7 @@
       "https://a-samadi.com/tools/ai-api-cost-calculator/",
       "https://a-samadi.com/tools/ai-duplicate-charges/",
       "https://a-samadi.com/tools/ai-review-capacity/",
+      "https://a-samadi.com/tools/ai-agent-review-budget/",
       "https://a-samadi.com/tools/Samadi-Completion-Range-1.0.zip",
       "https://a-samadi.com/studies/ai-retry-cost/#routing",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ea647825762ff72ab5d286582028193e78c92d0e/docs/unit-cost/README.md",
@@ -13858,6 +13880,12 @@
         "sha256": "fd5b7828945f75382457bb11105529390617708ec427b5e8d642e4f246c829bd",
         "sources": [
           "https://a-samadi.com/tools/ai-review-capacity/"
+        ]
+      },
+      {
+        "sha256": "d614208eadfe0f7c0203a6efae7b50523f1bd8ec74bc2646e6cfeb1965e4825d",
+        "sources": [
+          "https://a-samadi.com/tools/ai-agent-review-budget/"
         ]
       },
       {
@@ -13948,7 +13976,7 @@
     ]
   },
   "fa/tools/index.html": {
-    "prose_sha256": "0526fb7d3d3c2b2f20df11d6dd109cd9673f4c2eeb30a72e3585d7bf5150ee11",
+    "prose_sha256": "43528d2cb18ae643a643efbf8573bf9a2228d02fd7d2ed42b30504a7e817bf8c",
     "references": [
       "https://a-samadi.com/fa/about.html",
       "https://a-samadi.com/fa/tools/ai-agent-cost-calculator/",
@@ -13957,6 +13985,7 @@
       "https://a-samadi.com/fa/tools/ai-api-cost-calculator/",
       "https://a-samadi.com/fa/tools/ai-duplicate-charges/",
       "https://a-samadi.com/fa/tools/ai-review-capacity/",
+      "https://a-samadi.com/fa/tools/ai-agent-review-budget/",
       "https://a-samadi.com/tools/Samadi-Completion-Range-1.0.zip",
       "https://a-samadi.com/fa/studies/ai-retry-cost/#routing",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ea647825762ff72ab5d286582028193e78c92d0e/docs/unit-cost/README.fa.md",
@@ -14014,6 +14043,12 @@
         "sha256": "fdf4d926fd0e5b2a030da4cba341b05cd35d4c051f6677755d6f720ef87f8941",
         "sources": [
           "https://a-samadi.com/fa/tools/ai-review-capacity/"
+        ]
+      },
+      {
+        "sha256": "cac73f3d87487d3a23f3114acc023423e2e51ee93e723bd7763b15d3bb65c5cd",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-agent-review-budget/"
         ]
       },
       {
@@ -14104,7 +14139,7 @@
     ]
   },
   "ar/tools/index.html": {
-    "prose_sha256": "1ec4a09d589d8902e890d0b2f8b2e8e7afe86574e9b455e43ff045f577161eb3",
+    "prose_sha256": "40c0a2089d26447156122800aad2c77c03b1821e8de7b96028f97effda7f1da7",
     "references": [
       "https://a-samadi.com/ar/about.html",
       "https://a-samadi.com/ar/tools/compare-ai-offers/",
@@ -14113,6 +14148,7 @@
       "https://a-samadi.com/ar/tools/ai-api-cost-calculator/",
       "https://a-samadi.com/ar/tools/ai-duplicate-charges/",
       "https://a-samadi.com/ar/tools/ai-review-capacity/",
+      "https://a-samadi.com/ar/tools/ai-agent-review-budget/",
       "https://a-samadi.com/tools/Samadi-Completion-Range-1.0.zip",
       "https://a-samadi.com/ar/studies/ai-retry-cost/#routing",
       "https://github.com/ahmadreza-smdi/ai-workflow-cost/blob/ea647825762ff72ab5d286582028193e78c92d0e/docs/unit-cost/README.ar.md",
@@ -14170,6 +14206,12 @@
         "sha256": "d2d708aae89e6ec99431ac8249aba5c124786daf3b5570d78b41d8d73712f00b",
         "sources": [
           "https://a-samadi.com/ar/tools/ai-review-capacity/"
+        ]
+      },
+      {
+        "sha256": "1cdb74b358e39d9cbfbfc07b9e4a0f662e8a402150cca9574a5016088e0e51dd",
+        "sources": [
+          "https://a-samadi.com/ar/tools/ai-agent-review-budget/"
         ]
       },
       {
@@ -15107,6 +15149,189 @@
         "sources": [
           "https://a-samadi.com/ar/tools/",
           "https://a-samadi.com/ar/tools/compare-ai-models/"
+        ]
+      }
+    ]
+  },
+  "tools/ai-agent-review-budget/index.html": {
+    "prose_sha256": "68f7cf93f4553f213c050f13982920f0aa74f96b4b44644550ab594435cae3d6",
+    "references": [
+      "https://a-samadi.com/about.html",
+      "https://a-samadi.com/tools/ai-agent-review-budget/#cases",
+      "https://a-samadi.com/tools/ai-agent-review-budget/#example",
+      "https://a-samadi.com/tools/ai-agent-review-budget/#research",
+      "https://a-samadi.com/tools/ai-agent-review-budget/Samadi-AI-Review-Budget-1.0.zip",
+      "https://a-samadi.com/tools/ai-agent-review-budget/groups.csv",
+      "https://a-samadi.com/tools/ai-agent-review-budget/budgets.csv",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/936f1843cecc2bed57eb940ef0ff346cdce7acc3/approvals/repeats/README.md",
+      "https://arxiv.org/abs/2506.07982",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/936f1843cecc2bed57eb940ef0ff346cdce7acc3/approvals/Sierra-LICENSE.txt",
+      "https://a-samadi.com/tools/ai-review-capacity/#example",
+      "https://a-samadi.com/tools/"
+    ],
+    "passages": [
+      {
+        "sha256": "a8757c0e29330972287d342eb9cd5fca95ecb2b43a8aba0ec6dde0d10be65795",
+        "sources": [
+          "https://a-samadi.com/about.html"
+        ]
+      },
+      {
+        "sha256": "e41b4321b54be37bb7183b5fc781ef60ff445faa9f69128018933d76093c16cb",
+        "sources": [
+          "https://a-samadi.com/tools/ai-agent-review-budget/#cases",
+          "https://a-samadi.com/tools/ai-agent-review-budget/#example",
+          "https://a-samadi.com/tools/ai-agent-review-budget/#research"
+        ]
+      },
+      {
+        "sha256": "da36997ba19036af12e1bb3b457ac35f16bee2249f928e2541bcadc9fb118775",
+        "sources": [
+          "https://a-samadi.com/tools/ai-agent-review-budget/Samadi-AI-Review-Budget-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "96e345eef8b7193cc07483734cf867b3d7eddf22c115fdf8f6fade84c7988b2a",
+        "sources": [
+          "https://a-samadi.com/tools/ai-agent-review-budget/groups.csv",
+          "https://a-samadi.com/tools/ai-agent-review-budget/budgets.csv"
+        ]
+      },
+      {
+        "sha256": "99aa907282828851d2a52793d1af7efd92caf6902a9786bb12a6855d9743df70",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/936f1843cecc2bed57eb940ef0ff346cdce7acc3/approvals/repeats/README.md",
+          "https://arxiv.org/abs/2506.07982",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/936f1843cecc2bed57eb940ef0ff346cdce7acc3/approvals/Sierra-LICENSE.txt"
+        ]
+      },
+      {
+        "sha256": "1489a2abd04a6604aa7075ede5ff067035130aea7ac780d861a58194783408c4",
+        "sources": [
+          "https://a-samadi.com/tools/ai-review-capacity/#example",
+          "https://a-samadi.com/tools/"
+        ]
+      }
+    ]
+  },
+  "fa/tools/ai-agent-review-budget/index.html": {
+    "prose_sha256": "c6dbf52d4673ae2687f5b582b2142fa90a6cf64542fb9a42343165fa0d658314",
+    "references": [
+      "https://a-samadi.com/fa/about.html",
+      "https://a-samadi.com/fa/tools/ai-agent-review-budget/#cases",
+      "https://a-samadi.com/fa/tools/ai-agent-review-budget/#example",
+      "https://a-samadi.com/fa/tools/ai-agent-review-budget/#research",
+      "https://a-samadi.com/tools/ai-agent-review-budget/Samadi-AI-Review-Budget-1.0.zip",
+      "https://a-samadi.com/tools/ai-agent-review-budget/groups.csv",
+      "https://a-samadi.com/tools/ai-agent-review-budget/budgets.csv",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/936f1843cecc2bed57eb940ef0ff346cdce7acc3/approvals/repeats/README.fa.md",
+      "https://arxiv.org/abs/2506.07982",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/936f1843cecc2bed57eb940ef0ff346cdce7acc3/approvals/Sierra-LICENSE.txt",
+      "https://a-samadi.com/fa/tools/ai-review-capacity/#example",
+      "https://a-samadi.com/fa/tools/"
+    ],
+    "passages": [
+      {
+        "sha256": "2832c3760aa018056ac7b2b8c9d97f08aa38cb01c88ef81d73ec518ee40cf116",
+        "sources": [
+          "https://a-samadi.com/fa/about.html"
+        ]
+      },
+      {
+        "sha256": "4dbfd1cb1e69005d23a4997c1cf1b5958d6802ece63bfbab96c66102f7c616c8",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-agent-review-budget/#cases",
+          "https://a-samadi.com/fa/tools/ai-agent-review-budget/#example",
+          "https://a-samadi.com/fa/tools/ai-agent-review-budget/#research"
+        ]
+      },
+      {
+        "sha256": "bac8dc4a4ca274954d515c18e5563463a2cddec5caf34c484dd1cf6d8d936dae",
+        "sources": [
+          "https://a-samadi.com/tools/ai-agent-review-budget/Samadi-AI-Review-Budget-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "214e0a634b389fe56568797b78f8968d899fbf90fae341e3eeb31dd4bf62dd0d",
+        "sources": [
+          "https://a-samadi.com/tools/ai-agent-review-budget/groups.csv",
+          "https://a-samadi.com/tools/ai-agent-review-budget/budgets.csv"
+        ]
+      },
+      {
+        "sha256": "66e45983ef22c01b5ed9a4f50339078d43057eef83d92ae2d7a118bd7558e0f1",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/936f1843cecc2bed57eb940ef0ff346cdce7acc3/approvals/repeats/README.fa.md",
+          "https://arxiv.org/abs/2506.07982",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/936f1843cecc2bed57eb940ef0ff346cdce7acc3/approvals/Sierra-LICENSE.txt"
+        ]
+      },
+      {
+        "sha256": "f5544b2edb7c03d108965a6dc61b74cd3c314d64a0e0d551613639950415daa6",
+        "sources": [
+          "https://a-samadi.com/fa/tools/ai-review-capacity/#example",
+          "https://a-samadi.com/fa/tools/"
+        ]
+      }
+    ]
+  },
+  "ar/tools/ai-agent-review-budget/index.html": {
+    "prose_sha256": "76a8bd12714c38fb9e56a3688f0ba621cf53bf8b2e1349bd8300bb9704b0b29a",
+    "references": [
+      "https://a-samadi.com/ar/about.html",
+      "https://a-samadi.com/ar/tools/ai-agent-review-budget/#cases",
+      "https://a-samadi.com/ar/tools/ai-agent-review-budget/#example",
+      "https://a-samadi.com/ar/tools/ai-agent-review-budget/#research",
+      "https://a-samadi.com/tools/ai-agent-review-budget/Samadi-AI-Review-Budget-1.0.zip",
+      "https://a-samadi.com/tools/ai-agent-review-budget/groups.csv",
+      "https://a-samadi.com/tools/ai-agent-review-budget/budgets.csv",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/936f1843cecc2bed57eb940ef0ff346cdce7acc3/approvals/repeats/README.ar.md",
+      "https://arxiv.org/abs/2506.07982",
+      "https://github.com/ahmadreza-smdi/ai-decision-check/blob/936f1843cecc2bed57eb940ef0ff346cdce7acc3/approvals/Sierra-LICENSE.txt",
+      "https://a-samadi.com/ar/tools/ai-review-capacity/#example",
+      "https://a-samadi.com/ar/tools/"
+    ],
+    "passages": [
+      {
+        "sha256": "820b53d8c3ccc23c8981a49f89323d9acf142f07a1f37bf33cbc2f38b9574cfd",
+        "sources": [
+          "https://a-samadi.com/ar/about.html"
+        ]
+      },
+      {
+        "sha256": "ad6e154bc5777a63d32c537720efc43842f3e5b63a216bc8747c9d66a3ca2a7f",
+        "sources": [
+          "https://a-samadi.com/ar/tools/ai-agent-review-budget/#cases",
+          "https://a-samadi.com/ar/tools/ai-agent-review-budget/#example",
+          "https://a-samadi.com/ar/tools/ai-agent-review-budget/#research"
+        ]
+      },
+      {
+        "sha256": "3981d98544cd109e5a188d95b38823a9fffee7477c892b538aaa9422e2d5cc6a",
+        "sources": [
+          "https://a-samadi.com/tools/ai-agent-review-budget/Samadi-AI-Review-Budget-1.0.zip"
+        ]
+      },
+      {
+        "sha256": "efd9dbcdf6acd72cb347dfff1c34e300f25842eda2acdeedc66ec19f2d97164c",
+        "sources": [
+          "https://a-samadi.com/tools/ai-agent-review-budget/groups.csv",
+          "https://a-samadi.com/tools/ai-agent-review-budget/budgets.csv"
+        ]
+      },
+      {
+        "sha256": "171cc57e86f8528ec72128f0c386d68196a60a49d4a469d3f45361a115c1cebf",
+        "sources": [
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/936f1843cecc2bed57eb940ef0ff346cdce7acc3/approvals/repeats/README.ar.md",
+          "https://arxiv.org/abs/2506.07982",
+          "https://github.com/ahmadreza-smdi/ai-decision-check/blob/936f1843cecc2bed57eb940ef0ff346cdce7acc3/approvals/Sierra-LICENSE.txt"
+        ]
+      },
+      {
+        "sha256": "f8ab6d3a822d1f575dc8b968f58d078be422528bee2b67dd8eea989c970ef14b",
+        "sources": [
+          "https://a-samadi.com/ar/tools/ai-review-capacity/#example",
+          "https://a-samadi.com/ar/tools/"
         ]
       }
     ]

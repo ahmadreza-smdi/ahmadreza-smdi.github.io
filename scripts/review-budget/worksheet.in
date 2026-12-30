@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="@@lang@@" dir="@@dir@@"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="@@policy@@">
+<title>@@title@@ | @@name@@</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#153443;background:#f1faf9;font:1rem/1.75 system-ui,sans-serif}
+main{width:min(96%,54rem);margin:auto;padding:1.6rem .6rem}h1{font-size:clamp(1.6rem,5vw,2.4rem);line-height:1.36}h1,h2,p{margin:.65em 0}h2{font-size:1.25rem}
+a{color:#064a74;text-underline-offset:.2em}section{margin-top:1rem;padding:1.2rem;background:white;border-radius:1rem;border:1px solid #aacdc9}
+nav{display:flex;flex-wrap:wrap;gap:.55rem;margin:1rem 0}button,textarea{font:inherit;border:1px solid #487972;border-radius:.55rem;padding:.6rem;min-height:44px}
+button{color:#113946;background:#d9f5ef;font-weight:650;cursor:pointer}button[aria-pressed=true]{color:white;background:#145049}
+textarea{width:100%;margin-top:.7rem;tab-size:3;color:#193748;font-family:ui-monospace,monospace;font-variant-numeric:tabular-nums}
+:focus-visible{outline:3px solid #9a3a22;outline-offset:3px}label,dt{font-weight:bold}dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,11rem),1fr));gap:.6rem}dl div{padding:.8rem;background:#edf5fa;border-radius:.7rem}dl div:nth-child(2){background:#d6f4ea}
+dd{color:#104856;margin:0;font-size:1.7rem;font-weight:bold;font-variant-numeric:tabular-nums}footer{margin-top:1rem;font-size:.95rem}#error{font-weight:bold;color:#942828}
+</style></head>
+<body><main>
+<header>@@name@@ · τ²-bench · 1.0</header>
+<h1>@@title@@</h1>
+<p>@@explain@@</p>
+<noscript>@@nojs@@</noscript>
+<section id="editor" hidden aria-labelledby="edit">
+<h2 id="edit">@@edit@@</h2>
+<p id="info">@@instructions@@</p>
+<p>@@swap@@</p>
+<nav aria-label="@@examples@@">
+<button type="button" id="pair">@@pair@@</button><button type="button" id="passing">@@passing@@</button><button type="button" id="all">@@all@@</button><button type="button" id="custom" hidden>@@custom@@</button>
+</nav>
+<label for="rows">@@label@@</label>
+<textarea autocomplete="off" spellcheck="false" id="rows" dir="ltr" rows="6" aria-describedby="info limits" wrap="off"></textarea>
+<p id="limits">@@limits@@</p>
+<p role="alert" id="error"></p>
+<div role="status" aria-atomic="true" id="report">
+<dl>
+<div><dt>@@pooled@@</dt><dd id="shared"></dd></div>
+<div><dt>@@grouped@@</dt><dd id="selected"></dd></div>
+<div><dt>@@reserved@@</dt><dd id="fixed"></dd></div>
+</dl>
+<p>@@total@@ <bdi dir="ltr" id="totals"></bdi></p>
+<p>@@groups@@ <bdi id="count"></bdi></p>
+</div>
+<p>@@reading@@</p>
+</section>
+<section aria-labelledby="scope"><h2 id="scope">@@scope@@</h2>
+<p>@@context@@</p><p>@@limit@@</p><p>@@privacy@@</p></section>
+<footer><a href="@@url@@">@@online@@</a> · <a href="@@ref@@">@@source@@</a></footer>
+</main>
+<script>
+(() => {
+  'use strict';
+  const by = id => document.getElementById(id);
+  const alphabet = '@@digits@@';
+  const num = n => String(n).replace(/[0-9]/g, c => alphabet[Number(c)]);
+  const cases = @@sets@@;
+  const buttons = [...Object.keys(cases), 'custom'];
+  let draft;
+  const field = by('rows');
+  const limits = [1000, 9999, 9999, 9999, 9999];
+  const parse = row => row.replace(/[۰-۹٠-٩]/g, c => String(c.charCodeAt(0) % 16))
+    .split(/[,،\t]/).map(s => s.trim());
+  function update(active) {
+    for (const id of buttons) by(id).setAttribute('aria-pressed', String(id === active));
+    const lines = field.value.replace(/\r/g, '').split('\n');
+    while (lines.length && !lines[lines.length - 1].trim()) lines.pop();
+    const groups = new Map(), total = [0, 0, 0, 0];
+    let fixed = 0;
+    function error(i) {
+      field.setAttribute('aria-invalid', 'true');
+      by('error').textContent = i ? '@@bad@@ ' + num(i) : '@@empty@@';
+      by('report').hidden = true;
+      for (const id of ['shared','selected','fixed','totals','count']) by(id).textContent = '';
+    }
+    if (!lines.length || lines.length > 1000) return error(0);
+    for (const [i, line] of lines.entries()) {
+      const row = parse(line);
+      if (row.length !== 5 || !row.every((v, j) => /^[0-9]{1,4}$/.test(v) && +v <= limits[j]) || +row[0] === 0)
+        return error(i + 1);
+      const [pool, ...counts] = row.map(Number);
+      fixed += Math.max(...counts);
+      if (!groups.has(pool)) groups.set(pool, [0, 0, 0, 0]);
+      counts.forEach((v, j) => { total[j] += v; groups.get(pool)[j] += v; });
+    }
+    let selected = 0;
+    for (const series of groups.values()) selected += Math.max(...series);
+    field.setAttribute('aria-invalid', 'false');
+    by('error').textContent = '';
+    by('shared').textContent = num(Math.max(...total));
+    by('selected').textContent = num(selected);
+    by('fixed').textContent = num(fixed);
+    by('totals').textContent = total.map(num).join(' · ');
+    by('count').textContent = num(groups.size);
+    by('report').hidden = false;
+  }
+  function load(active) {
+    field.value = active === 'custom' ? draft : cases[active].map(row => row.map(num).join(', ')).join('\n');
+    field.scrollTop = 0;
+    update(active);
+  }
+  for (const id of buttons) by(id).addEventListener('click', () => load(id));
+  field.addEventListener('input', () => { draft = field.value; by('custom').hidden = false; update('custom'); });
+  load('passing');
+  by('editor').hidden = false;
+})();
+</script></body></html>
