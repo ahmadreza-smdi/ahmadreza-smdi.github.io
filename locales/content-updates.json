@@ -554,19 +554,19 @@
     "reason": "Linked the check for duplicate model costs in a supplier report."
   },
   "tools/ai-pilot-checklist/index.html": {
-    "dateModified": "2026-12-30T07:28:48+03:30",
-    "sourceCommit": "52c2a211f53e77beee66df22c04fcc0d50937d30",
-    "reason": "Link the comparison of shared and separate review budgets for repeated AI tasks."
+    "dateModified": "2026-12-30T11:04:29+03:30",
+    "sourceCommit": "c4e1f2ea0e591ea038855a0fa7192b384e855223",
+    "reason": "Compare a larger batch that fits with a smaller one that exceeds a review team’s capacity."
   },
   "fa/tools/ai-pilot-checklist/index.html": {
-    "dateModified": "2026-12-30T07:28:48+03:30",
-    "sourceCommit": "52c2a211f53e77beee66df22c04fcc0d50937d30",
-    "reason": "Link the comparison of shared and separate review budgets for repeated AI tasks."
+    "dateModified": "2026-12-30T11:04:29+03:30",
+    "sourceCommit": "c4e1f2ea0e591ea038855a0fa7192b384e855223",
+    "reason": "Compare a larger batch that fits with a smaller one that exceeds a review team’s capacity."
   },
   "ar/tools/ai-pilot-checklist/index.html": {
-    "dateModified": "2026-12-30T07:28:48+03:30",
-    "sourceCommit": "52c2a211f53e77beee66df22c04fcc0d50937d30",
-    "reason": "Link the comparison of shared and separate review budgets for repeated AI tasks."
+    "dateModified": "2026-12-30T11:04:29+03:30",
+    "sourceCommit": "c4e1f2ea0e591ea038855a0fa7192b384e855223",
+    "reason": "Compare a larger batch that fits with a smaller one that exceeds a review team’s capacity."
   },
   "tools/business-ai-data/index.html": {
     "dateModified": "2026-12-30T01:11:54+03:30",
@@ -634,19 +634,19 @@
     "reason": "Showed a supplier comparison and linked its question-level evidence and pilot checklist."
   },
   "tools/index.html": {
-    "dateModified": "2026-12-30T09:05:05+03:30",
-    "sourceCommit": "ebdd53d960a4038b42df830680c98d1348809b64",
-    "reason": "Link the search calculator for paired changes in rank and visible answers."
+    "dateModified": "2026-12-30T11:04:29+03:30",
+    "sourceCommit": "c4e1f2ea0e591ea038855a0fa7192b384e855223",
+    "reason": "Link the pilot checks for missing orders and overloaded review teams."
   },
   "fa/tools/index.html": {
-    "dateModified": "2026-12-30T09:05:05+03:30",
-    "sourceCommit": "ebdd53d960a4038b42df830680c98d1348809b64",
-    "reason": "Link the search calculator for paired changes in rank and visible answers."
+    "dateModified": "2026-12-30T11:04:29+03:30",
+    "sourceCommit": "c4e1f2ea0e591ea038855a0fa7192b384e855223",
+    "reason": "Link the pilot checks for missing orders and overloaded review teams."
   },
   "ar/tools/index.html": {
-    "dateModified": "2026-12-30T09:05:05+03:30",
-    "sourceCommit": "ebdd53d960a4038b42df830680c98d1348809b64",
-    "reason": "Link the search calculator for paired changes in rank and visible answers."
+    "dateModified": "2026-12-30T11:04:29+03:30",
+    "sourceCommit": "c4e1f2ea0e591ea038855a0fa7192b384e855223",
+    "reason": "Link the pilot checks for missing orders and overloaded review teams."
   },
   "tools/ai-duplicate-charges/index.html": {
     "dateModified": "2026-12-29T23:32:21+03:30",

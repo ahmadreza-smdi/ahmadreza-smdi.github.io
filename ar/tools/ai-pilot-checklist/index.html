@@ -42,9 +42,11 @@
         "https://a-samadi.com/ar/studies/ai-cost-per-resolution/#decision",
         "https://a-samadi.com/ar/studies/ai-retry-cost/#results",
         "https://a-samadi.com/ar/studies/ai-time-savings/#results",
-        "https://a-samadi.com/ar/studies/ai-repeat-purchase/#capacity"
+        "https://a-samadi.com/ar/studies/ai-repeat-purchase/#capacity",
+        "https://github.com/ahmadreza-smdi/ai-decision-check/blob/436158909519560b79a4357596d560c01565b854/approvals/teams/README.ar.md",
+        "https://github.com/ahmadreza-smdi/ai-decision-check/blob/436158909519560b79a4357596d560c01565b854/approvals/teams/review-capacity.ipynb"
       ],
-      "dateModified": "2026-12-30T07:28:48+03:30",
+      "dateModified": "2026-12-30T11:04:29+03:30",
       "downloadUrl": "https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip",
       "softwareVersion": "1.0"
     },
@@ -138,7 +140,8 @@
 <p class="note"><a href="https://a-samadi.com/ar/about.html">أحمدرضا صمدي</a> · أُعدّت بمساعدة الذكاء الاصطناعي.</p>
 </div>
 <div class="pair">
-<div class="sheet"><h2>قائمة التحقق</h2><ol><li><a href="#orders">هل لكل حالة نتيجة؟</a></li><li><a href="#files">كم ملفا اجتاز الاختبار؟</a></li><li><a href="#search">أي الإجابات اختفت؟</a></li><li><a href="#fixes">هل دام الإصلاح؟</a></li><li><a href="#retries">أي عمل وفّرته إعادة المحاولة؟</a></li><li><a href="#invoice">هل تنخفض الفاتورة؟</a></li><li><a href="#capacity">هل يتفوّق النموذج ضمن قدرتنا على المراجعة؟</a></li></ol></div>
+<div class="sheet"><h2>قائمة التحقق</h2><ol><li><a href="#orders">هل لكل حالة نتيجة؟</a></li><li><a href="#files">كم ملفا اجتاز الاختبار؟</a></li><li><a href="#search">أي الإجابات اختفت؟</a></li><li><a href="#fixes">هل دام الإصلاح؟</a></li><li><a href="#retries">أي عمل وفّرته إعادة المحاولة؟</a></li><li><a href="#invoice">هل تنخفض الفاتورة؟</a></li><li><a href="#capacity">هل يتفوّق النموذج ضمن قدرتنا على المراجعة؟</a></li></ol>
+<p><a href="#teams">كيف يزداد العجز مع انخفاض عدد الطلبات؟</a></p></div>
 <section class="summary"><h2>جدول اجتماعك</h2>
 <p>لطباعة الأسئلة التي تنتظر دليلا فقط، فك ضغط الملف وافتح Checklist-ar.html وحدد اختياراتك ثم اختر طباعة جدول الاجتماع.</p><p><a href="https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip" download>نزّل النسخ الثلاث (ZIP)</a></p>
 <p><a href="https://a-samadi.com/ar/tools/business-ai-data/">اعثر على جداول بيانات تقرير التجربة</a></p>
@@ -190,6 +193,18 @@
 <p><a href="https://a-samadi.com/ar/tools/ai-review-capacity/#example">اطلب عدد الحالات في كل فترة واحسب وقت المراجعة في الفترة الأكثر ازدحامًا</a></p>
 <p>قد يتعذّر نقل حصة مراجعة فائضة إذا اختلفت الصلاحيات المطلوبة. <a href="https://a-samadi.com/ar/tools/ai-agent-review-budget/">قارن الحصص المشتركة والمنفصلة للمهام الـ٦٨ في أربع تجارب.</a></p>
 <p><a href="https://a-samadi.com/ar/tools/ai-tool-error-rate/">كم تجربة تحتاج إلى مراجعة إذا أعادت الأداة ٢٨٠ رسالة خطأ؟</a></p>
+<section id="teams" aria-labelledby="team-question">
+<h3 id="team-question">كيف تكفي السعة لمراجعة ١٩٠ طلبًا ويبقى ٨ من أصل ١٨٤ في الانتظار؟</h3>
+<p>في تحليل أحمدرضا صمدي لمحاكاة متجر، توفّر لأربعة فرق ١٩٣ مكانًا للمراجعة. اتّسعت قوائم الفرق لكل الطلبات في جولة شملت ١٩٠ طلبًا. في جولة اختبار شملت ١٨٤ طلبًا، تلقّى فريق لديه ٦٤ مكانًا فقط ما مجموعه ٧٢ طلبًا. ولم تستطع الفرق الأخرى تولّي الطلبات الثمانية الإضافية. <a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/436158909519560b79a4357596d560c01565b854/approvals/teams/README.ar.md">توزيع العمل الثابت بين الفرق</a></p>
+<p>حدّدت سعة كل فريق باستخدام ١٥ جولة من المحاكاة. من بينها الجولة الثانية من GPT-4.1 mini. ضمّت ٤٥ طلب استبدال و١٨ طلب تغيير عنوان. توفّر للفريق ٦٤ مكانًا لمراجعة ٦٣ طلبًا. <a href="https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/batches.csv">أعداد الطلبات من الأنواع الستة في كل جولة (CSV)</a></p>
+<p>استبعدت الجولة الثالثة من GPT-4.1 mini من التخطيط لاختبار الخطة عليها. مع ٥٠ طلب استبدال و٢٢ طلب تغيير عنوان احتاج الفريق إلى ٧٢ مكانًا. بقي لدى الفرق الثلاثة الأخرى ١٧ مكانًا شاغرًا. <a href="https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/omissions.csv">نتائج استبعاد كل جولة (CSV)</a></p>
+<details><summary><strong>أين بقيت الأماكن الشاغرة وعددها ١٧؟</strong></summary>
+<p>شغلت طلبات الإلغاء وتغيير المنتجات قبل الشحن ٦٧ مكانًا من أصل ٧٦. وشغلت ٧٤ في الجولة الأكبر.</p>
+<p>شغلت طلبات الإرجاع ٤٤ مكانًا من أصل ٥١. وشغلت ٥١ في الجولة الأكبر.</p>
+<p>شغلت طلبات تغيير وسيلة الدفع مكانًا واحدًا من أصل ٢. وفي الجولة الأكبر شغلت المكانين.</p></details>
+<p>اطلب من المورّد عدد الطلبات لكل فريق واختبر الخطة على جولة لم تدخل في حساب السعة. في محاكاة τ²-bench افترضنا مراجعة لكل محاولة لتعديل طلب حتى عند تكرارها. لا تحدّد الأعداد عدد الموظفين المطلوب أو أوقات الانتظار.</p>
+<p><a href="https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/Samadi-Review-Teams-1.0.zip">جرّب أرقامك دون اتصال (ZIP)</a> · <a href="https://github.com/ahmadreza-smdi/ai-decision-check/blob/436158909519560b79a4357596d560c01565b854/approvals/teams/review-capacity.ipynb">دفتر الحسابات</a> · <a href="https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/references/by-result/teams.ris">مرجع التحليل والبيانات (RIS)</a></p>
+</section>
 </section>
 </div>
 <div class="limits"><p>تستند الأمثلة إلى سيناريوهات افتراضية ودرجات مستندات من دوكيوبنش وسجلات تاريخية لتجارة التجزئة عبر الإنترنت من جامعة كاليفورنيا في إرفاين. لكل اختبار بياناته الخاصة.</p><p>تنظّم هذه القائمة الأسئلة. لا تمنح المورّد اعتمادا ولا تتنبأ بالوفر.</p></div>

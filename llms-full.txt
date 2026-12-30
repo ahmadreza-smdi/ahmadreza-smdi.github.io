@@ -71,12 +71,14 @@ Ahmadreza Samadi, also known as Ahmad Samadi, is a technology entrepreneur based
   In one split of a GPT-4.1 simulation, 30 tasks passed twice. Eight of those failed at least one of the two remaining checks. These figures cannot predict customer incidents or rank today’s products. The benchmark team supplied the simulated conversations and scores. Ahmadreza Samadi compared the two decision rules. This analysis has no independent review or endorsement.
 - [AI pilot checklist for buyers](https://a-samadi.com/tools/ai-pilot-checklist/): Use Ahmadreza Samadi’s AI pilot checklist to test seven supplier claims. Ask for the missing records, check the calculations and print a meeting agenda.
   Review seven claims before buying an AI system. For each one, choose whether you need evidence, have checked it or can leave it out of this pilot. Examples use fictional scenarios, DocuBench document scores and historical UCI Online Retail records. They come from separate tests. This checklist organizes questions. It cannot certify a supplier or predict savings. Which missing grade should you request first? In a fictional bakery trial, two suppliers finish on five passes each. Only one failed the mandatory pickup test. Ask for the IDs of the cases each system sent to a person. In a simulation with 3080 support requests, A referred 843 and B referred 857. Both referred 626 of the same requests. Suppose one reviewer makes 15 mistakes and gets the rest right. If all the mistakes fall on shared cases, A finishes with 14 more correct answers. Move the mistakes to cases only A referred and B wins by one. Ask which cases the supplier left out. Three models gave 108 replies about conflicting fictional records in English. One model picked a side without flagging the conflict in 13 replies. Testing only two-document cases would have missed 9 of those replies.
+  In Ahmadreza Samadi’s test on simulated retail orders, four review teams had 193 slots. One batch of 190 requests fit. In a separate test batch of 184, one team received 72 requests for 64 slots. The other teams could not take the extra 8. I used 15 simulated batches to set the limits. The second GPT-4.1 mini batch was one of them. It had 45 exchanges and 18 address changes. That team had 64 slots for 63 requests. Ask the supplier for counts by team and test a batch they left out of planning. This replay of τ²-bench assumes one check per attempted change, including retries. It cannot predict staffing needs or waiting times. [See the fixed review plan](https://github.com/ahmadreza-smdi/ai-decision-check/blob/436158909519560b79a4357596d560c01565b854/approvals/teams/README.md) · [Six action counts per batch (CSV)](https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/batches.csv) · [Check every omitted batch (CSV)](https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/omissions.csv) · [Try your counts offline (ZIP)](https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/Samadi-Review-Teams-1.0.zip) · [Run the notebook](https://github.com/ahmadreza-smdi/ai-decision-check/blob/436158909519560b79a4357596d560c01565b854/approvals/teams/review-capacity.ipynb) · [Cite the analysis and data (RIS)](https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/references/by-result/teams.ris)
   [Download the three editions (ZIP)](https://a-samadi.com/tools/ai-pilot-checklist/Samadi-AI-Pilot-Checklist-1.0.zip)
 - [Business AI data finder](https://a-samadi.com/tools/business-ai-data/): Find the CSV behind an AI claim in Ahmadreza Samadi’s 18 studies. Search 42 files by column offline and check three rates from one fictional booking log.
   Ahmadreza Samadi’s data finder covers 42 CSV files from 18 business AI studies. Pick a question below or search all 462 column entries in the offline edition. In Ahmadreza Samadi’s fictional test of the one-slot rule, 36 of 106 positive replies promised a booking the calendar had not saved. That is 34.0% of confirmations. Each of the 70 runs had two visitors. This is a simulation of four rules. No supplier or model took part. The event orders need not be equally common in practice. Would both AI answers meet a three-source rule? In Ahmadreza Samadi’s test with one assistant, both replies passed for 18 of 24 questions when repeated citations counted, 10 when each URL counted once and 5 when each host counted once. Different hosts can publish the same report.
   [Download the data finder in three languages (ZIP)](https://a-samadi.com/tools/business-ai-data/Samadi-Data-Finder-1.1.zip) · [Rates for all four rules (CSV)](https://a-samadi.com/tools/business-ai-data/confirmation-rates.csv) · [Download the data package description (JSON)](https://a-samadi.com/tools/business-ai-data/datapackage.json)
 - [How much human review do AI agents need?](https://a-samadi.com/tools/ai-agent-review-budget/): Estimate how many checks to reserve for AI order changes. Compare a shared team with fixed task allowances across four trials and test your own counts offline.
   For 68 simulated retail tasks that passed four times, a shared team needed capacity for 97 checks per trial. With a fixed allowance for each task, the team needed room for 101. Both plans cover exactly the same order change requests. In the Claude 3.7 Sonnet retail simulation, 68 tasks passed all four times. Each trial had 97 requests to change orders across those tasks. Allow one check per request, including retries. Choose the rule that fits your team. Keep the same model and include all 114 tasks. The busiest trial had 185 requests. Reserving each task’s own peak required 201 slots per trial. Use the complete workload when you plan a pilot. I compared 1,824 simulated retail runs from the June 2025 τ²-bench archive. Each of four configurations faced the same 114 tasks four times. The data files show all tasks and the subset that passed every time for each configuration. These are hypothetical checks on attempted changes. No reviewer was timed. The comparison assumes equal effort per check and cannot predict staffing needs, future peaks or required approvals.
+  All four recorded trials fit. In Ahmadreza Samadi’s stress test of the GPT-4.1 retail simulation, swapping two counts for a single task raises the peak from 179 to 182 checks. The four trials still total 696 requests. The rearranged peaks are hypothetical. The swaps may break real dependencies between tasks. They cannot tell you how likely an overload is or how long reviews take. [Read the study](https://github.com/ahmadreza-smdi/ai-decision-check/blob/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/README.md) · [Method](https://github.com/ahmadreza-smdi/ai-decision-check/blob/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/METHOD.md) · [All limits (CSV)](https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/limits.csv) · [Try your own four counts per task offline (ZIP)](https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/Samadi-Review-Stress-1.0.zip) · [Cite the test and τ²-bench (RIS)](https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/references/by-result/stress.ris)
   [Counts by task (CSV)](https://a-samadi.com/tools/ai-agent-review-budget/groups.csv) · [Compare the budgets (CSV)](https://a-samadi.com/tools/ai-agent-review-budget/budgets.csv) · [Download the offline worksheet and data (ZIP)](https://a-samadi.com/tools/ai-agent-review-budget/Samadi-AI-Review-Budget-1.0.zip)
 - [MRR and Recall@k calculator](https://a-samadi.com/tools/mrr-calculator/): Check an article’s rank before and after a search update. Compare MRR and Recall, then find lost answers with Ahmadreza Samadi’s offline calculator.
   Did a search update bury an answer? Compare the rank of one correct article per question. Find out which queries lost that article from the first k results. Ahmadreza Samadi compared two search edits using the same 144 fictional questions. When the screen shows one result, only edit 65 keeps every earlier hit. When it shows three, only edit 71 does. Both edits score the same on MRR and Recall at each of those limits. Check the question IDs and article titles In Ahmadreza Samadi’s fictional help centre test, edit 2442 raised Recall@3 from 126/144 to 129/144. Mean reciprocal rank at three rose from 0.7060 to 0.7269. Five questions gained an answer and two lost it. The Persian card request q108 and the Arabic broken plate request q043 both went from third to fourth. Switch the display limit to four to see them again. At four, both are visible but a new question loses its answer. The Arabic request about a cracked cup, q106, drops from fourth to fifth. Download the 144 input rows for edit 2442 (CSV) MRR is mean reciprocal rank. At three, award 1 for first place, ½ for second, ⅓ for third and 0 for anything lower. Divide the sum by the number of questions, including misses. With one correct article per question, Recall@k is the share that find it in the first k results. For ranks 1, 2 and 4 at k = 3, MRR is 0.5000 and Recall is 0.6667. Start with the same questions and decide how many results users see. If the first choice is used automatically, check the top result even when a longer list is available. Compare all 48 combinations of edit and display limit (CSV)
@@ -3749,6 +3751,8 @@ Compare AI use by firm size · You have a national adoption rate. Compare simila
 
 Compare AI use by technology · What share of EU firms use at least three AI technologies? See how the answer changes when you count only firms already using AI.
 
+Check two claims in a supplier report · Did every case get a grade? · Can the right team review every request?
+
 # AI agent tool error rate calculator
 
 How many conversations need a second look if a tool reports an error 280 times?
@@ -4139,9 +4143,9 @@ No swap can take these counts above 207. That is the sum of each task’s highes
 
 The rearranged peaks are hypothetical. The swaps may break real dependencies between tasks. They cannot tell you how likely an overload is or how long reviews take.
 
-Read the study · Method · All limits (CSV)
+[Read the study](https://github.com/ahmadreza-smdi/ai-decision-check/blob/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/README.md) · [Method](https://github.com/ahmadreza-smdi/ai-decision-check/blob/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/METHOD.md) · [All limits (CSV)](https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/limits.csv)
 
-Try your own four counts per task offline (ZIP) · Cite the test and τ²-bench (RIS)
+[Try your own four counts per task offline (ZIP)](https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/approvals/stress/Samadi-Review-Stress-1.0.zip) · [Cite the test and τ²-bench (RIS)](https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92/references/by-result/stress.ris)
 
 ## How do I convert checks into time?
 
@@ -5379,6 +5383,8 @@ Ahmadreza Samadi · Prepared with AI assistance.
 
 • Does the model win at our review capacity?
 
+Can the smaller batch leave more work waiting?
+
 ## Your meeting agenda
 
 To print only the questions that still need evidence, extract the ZIP and open Checklist-en.html. Mark your choices there and select Print agenda.
@@ -5450,6 +5456,26 @@ Ask for counts by shift. Test the busiest shift in the AI review calculator
 A spare slot helps only if another task can use it in time. Compare shared and separate review budgets for 68 tasks.
 
 How many runs need review if the tool returns 280 errors?
+
+### Why did 190 requests fit while 184 left 8 waiting?
+
+In Ahmadreza Samadi’s test on simulated retail orders, four review teams had 193 slots. One batch of 190 requests fit. In a separate test batch of 184, one team received 72 requests for 64 slots. The other teams could not take the extra 8. [See the fixed review plan](https://github.com/ahmadreza-smdi/ai-decision-check/blob/436158909519560b79a4357596d560c01565b854/approvals/teams/README.md)
+
+I used 15 simulated batches to set the limits. The second GPT-4.1 mini batch was one of them. It had 45 exchanges and 18 address changes. That team had 64 slots for 63 requests. [Six action counts per batch (CSV)](https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/batches.csv)
+
+I kept the third GPT-4.1 mini batch out of planning. Its 50 exchanges and 22 address changes needed 72 slots. The other three teams had 17 unused slots between them. [Check every omitted batch (CSV)](https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/omissions.csv)
+
+Where were the 17 unused slots?
+
+Cancellations and changes to items before dispatch used 67 of 76 slots. The larger batch used 74.
+
+Returns used 44 of 51 slots. The larger batch used 51.
+
+Payment changes used 1 of 2 slots. The larger batch used 2.
+
+Ask the supplier for counts by team and test a batch they left out of planning. This replay of τ²-bench assumes one check per attempted change, including retries. It cannot predict staffing needs or waiting times.
+
+[Try your counts offline (ZIP)](https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/Samadi-Review-Teams-1.0.zip) · [Run the notebook](https://github.com/ahmadreza-smdi/ai-decision-check/blob/436158909519560b79a4357596d560c01565b854/approvals/teams/review-capacity.ipynb) · [Cite the analysis and data (RIS)](https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/references/by-result/teams.ris)
 
 Examples use fictional scenarios, DocuBench document scores and historical UCI Online Retail records. They come from separate tests.
 

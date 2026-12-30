@@ -640,6 +640,62 @@ FULL_RESOURCES = {
 }
 
 
+# Preserve the exact study and its limitations together in both text editions.
+REVIEW_STUDIES = {
+    'tools/ai-pilot-checklist/': (
+        'teams', '436158909519560b79a4357596d560c01565b854',
+        ('four review teams had 193 slots', 'I used 15 simulated batches', 'one check per attempted change'),
+        ('README.md', 'batches.csv', 'omissions.csv', 'Samadi-Review-Teams-1.0.zip',
+         'review-capacity.ipynb', 'teams.ris')),
+    'tools/ai-agent-review-budget/': (
+        'stress', '6aabcb8957b45fd9ef2e590bc0a4d12b0a359b92',
+        ('raises the peak from 179 to 182 checks', 'The rearranged peaks are hypothetical.'),
+        ('README.md', 'METHOD.md', 'limits.csv', 'Samadi-Review-Stress-1.0.zip', 'stress.ris')),
+}
+
+
+def review_sources(path):
+    part, commit, _, files = REVIEW_STUDIES[path]
+    project = 'ahmadreza-smdi/ai-decision-check/'
+    blob = 'https://github.com/' + project + 'blob/' + commit + '/'
+    raw = 'https://raw.githubusercontent.com/' + project + commit + '/'
+    links = []
+    for name in files:
+        base = blob if name.endswith(('.md', '.ipynb')) else raw
+        folder = 'references/by-result/' if name.endswith('.ris') else 'approvals/' + part + '/'
+        links.append(base + folder + name)
+    return links
+
+
+def review_summary(doc, path, eligible):
+    section, _, required, _ = REVIEW_STUDIES[path]
+    within = lambda node: eligible(node) and node.within(
+        lambda p: p.tag == 'section' and p.get('id') == section)
+    paragraphs = [p for p in doc.tags('p') if within(p)]
+    links = [a for a in doc.tags('a') if within(a)]
+    if [a.get('href') for a in links] != review_sources(path):
+        raise ValueError('Check the review study links in ' + path)
+    result = []
+    for phrase in required:
+        matches = [p for p in paragraphs if phrase in p.text()]
+        if len(matches) != 1:
+            raise ValueError('Check the review example and its limits in ' + path)
+        result.append(matches[0].text())
+    if 'Ahmadreza Samadi' not in result[0] or not all(a.text() for a in links):
+        raise ValueError('Missing attribution or study label')
+    # The team study puts its source in the answer, the swap example below it.
+    if section == 'teams':
+        link = links[0]
+        if not result[0].endswith(link.text()):
+            raise ValueError('Keep the team study in the answer')
+        result[0] = result[0][:-len(link.text())].rstrip()
+        if not result[1].endswith(links[1].text()):
+            raise ValueError('Check the training batch counts')
+        result[1] = result[1][:-len(links[1].text())].rstrip()
+    sources = ' · '.join(f'[{link.text()}]({link.get("href")})' for link in links)
+    return ' '.join(result) + ' ' + sources
+
+
 def source_details(url, text, *, full=False):
     """Include only material that can also be found on the linked page."""
     path = url.removeprefix(BASE)
@@ -669,6 +725,8 @@ def source_details(url, text, *, full=False):
             lines.append(f'{notes[0]} · {notes[1]}. ' + ' '.join(notes[2:]))
         else:
             lines.append(' '.join(notes))
+    if path in REVIEW_STUDIES:
+        lines.append(review_summary(doc, path, eligible))
     if path == 'writing/property-data-enrichment.html':
         # The location comparison uses historical sales. Keep it separate from
         # the fictional photo assignment exercise on the same page.
@@ -776,6 +834,10 @@ TOOL_RATE_SOURCES = (BASE + 'tools/ai-tool-error-rate/#example', BASE + 'studies
 
 
 def passage_link(match, path):
+    route = path.removesuffix('index.html')
+    if route in REVIEW_STUDIES and any(match.group(0) == f'[{match.group(1)}]({url})'
+                                       for url in review_sources(route)):
+        return match.group(0)
     # Keep the evidence links beside each workload example in the press kit.
     if path == 'press.html' and any(match.group(0) == f'[{match.group(1)}]({url})'
                                     for url in REVIEW_LIST_SOURCES + ORDER_REVIEW_SOURCES + TOOL_RATE_SOURCES

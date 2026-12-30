@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/ar/tools/ai-pilot-checklist/"
 language: "ar"
 title: "قائمة تحقق لتجربة الذكاء الاصطناعي قبل الشراء | أحمدرضا صمدي"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/ar/tools/ai-pilot-checklist/#tool", "dateModified": "2026-12-30T07:28:48+03:30"}]
+dates: [{"entity": "https://a-samadi.com/ar/tools/ai-pilot-checklist/#tool", "dateModified": "2026-12-30T11:04:29+03:30"}]
 ---
 
 # قائمة تحقق لتجربة الذكاء الاصطناعي قبل الشراء
@@ -29,6 +29,8 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/ai-pilot-checklist/#tool", "da
 - [هل تنخفض الفاتورة؟](https://a-samadi.com/ar/tools/ai-pilot-checklist/#invoice)
 
 - [هل يتفوّق النموذج ضمن قدرتنا على المراجعة؟](https://a-samadi.com/ar/tools/ai-pilot-checklist/#capacity)
+
+[كيف يزداد العجز مع انخفاض عدد الطلبات؟](https://a-samadi.com/ar/tools/ai-pilot-checklist/#teams)
 
 ## جدول اجتماعك
 
@@ -101,6 +103,26 @@ dates: [{"entity": "https://a-samadi.com/ar/tools/ai-pilot-checklist/#tool", "da
 قد يتعذّر نقل حصة مراجعة فائضة إذا اختلفت الصلاحيات المطلوبة. [قارن الحصص المشتركة والمنفصلة للمهام الـ٦٨ في أربع تجارب.](https://a-samadi.com/ar/tools/ai-agent-review-budget/)
 
 [كم تجربة تحتاج إلى مراجعة إذا أعادت الأداة ٢٨٠ رسالة خطأ؟](https://a-samadi.com/ar/tools/ai-tool-error-rate/)
+
+### كيف تكفي السعة لمراجعة ١٩٠ طلبًا ويبقى ٨ من أصل ١٨٤ في الانتظار؟
+
+في تحليل أحمدرضا صمدي لمحاكاة متجر، توفّر لأربعة فرق ١٩٣ مكانًا للمراجعة. اتّسعت قوائم الفرق لكل الطلبات في جولة شملت ١٩٠ طلبًا. في جولة اختبار شملت ١٨٤ طلبًا، تلقّى فريق لديه ٦٤ مكانًا فقط ما مجموعه ٧٢ طلبًا. ولم تستطع الفرق الأخرى تولّي الطلبات الثمانية الإضافية. [توزيع العمل الثابت بين الفرق](https://github.com/ahmadreza-smdi/ai-decision-check/blob/436158909519560b79a4357596d560c01565b854/approvals/teams/README.ar.md)
+
+حدّدت سعة كل فريق باستخدام ١٥ جولة من المحاكاة. من بينها الجولة الثانية من GPT-4.1 mini. ضمّت ٤٥ طلب استبدال و١٨ طلب تغيير عنوان. توفّر للفريق ٦٤ مكانًا لمراجعة ٦٣ طلبًا. [أعداد الطلبات من الأنواع الستة في كل جولة (CSV)](https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/batches.csv)
+
+استبعدت الجولة الثالثة من GPT-4.1 mini من التخطيط لاختبار الخطة عليها. مع ٥٠ طلب استبدال و٢٢ طلب تغيير عنوان احتاج الفريق إلى ٧٢ مكانًا. بقي لدى الفرق الثلاثة الأخرى ١٧ مكانًا شاغرًا. [نتائج استبعاد كل جولة (CSV)](https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/omissions.csv)
+
+أين بقيت الأماكن الشاغرة وعددها ١٧؟
+
+شغلت طلبات الإلغاء وتغيير المنتجات قبل الشحن ٦٧ مكانًا من أصل ٧٦. وشغلت ٧٤ في الجولة الأكبر.
+
+شغلت طلبات الإرجاع ٤٤ مكانًا من أصل ٥١. وشغلت ٥١ في الجولة الأكبر.
+
+شغلت طلبات تغيير وسيلة الدفع مكانًا واحدًا من أصل ٢. وفي الجولة الأكبر شغلت المكانين.
+
+اطلب من المورّد عدد الطلبات لكل فريق واختبر الخطة على جولة لم تدخل في حساب السعة. في محاكاة τ²-bench افترضنا مراجعة لكل محاولة لتعديل طلب حتى عند تكرارها. لا تحدّد الأعداد عدد الموظفين المطلوب أو أوقات الانتظار.
+
+[جرّب أرقامك دون اتصال (ZIP)](https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/approvals/teams/Samadi-Review-Teams-1.0.zip) · [دفتر الحسابات](https://github.com/ahmadreza-smdi/ai-decision-check/blob/436158909519560b79a4357596d560c01565b854/approvals/teams/review-capacity.ipynb) · [مرجع التحليل والبيانات (RIS)](https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/436158909519560b79a4357596d560c01565b854/references/by-result/teams.ris)
 
 تستند الأمثلة إلى سيناريوهات افتراضية ودرجات مستندات من دوكيوبنش وسجلات تاريخية لتجارة التجزئة عبر الإنترنت من جامعة كاليفورنيا في إرفاين. لكل اختبار بياناته الخاصة.
 

@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/tools/"
 language: "fa"
 title: "ابزارهای ارزیابی هوش مصنوعی در کسب‌وکار | احمدرضا صمدی"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T09:05:05+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/tools/#page", "datePublished": "2026-12-29T22:11:46+03:30", "dateModified": "2026-12-30T11:04:29+03:30"}]
 ---
 
 # ابزارهای ارزیابی هوش مصنوعی در کسب‌وکار
@@ -99,3 +99,5 @@ dates: [{"entity": "https://a-samadi.com/fa/tools/#page", "datePublished": "2026
 [مقایسهٔ استفاده از هوش مصنوعی بر اساس اندازهٔ شرکت](https://a-samadi.com/fa/tools/ai-use-by-firm-size/) · نرخ استفاده در کل کشور را دارید. پیش از انتخاب مبنا، شرکت‌های هم‌اندازه را در کشورهای اتحادیهٔ اروپا مقایسه کنید.
 
 [مقایسهٔ کاربرد هوش مصنوعی بر اساس نوع فناوری](https://a-samadi.com/fa/tools/ai-use-by-technology/) · چند درصد از شرکت‌های اتحادیهٔ اروپا از دست‌کم سه فناوری هوش مصنوعی استفاده می‌کنند؟ ببینید اگر فقط شرکت‌های استفاده‌کننده از هوش مصنوعی را بشمارید، پاسخ چه تغییری می‌کند.
+
+دو ادعای فروشنده را بررسی کنید · [آیا هر مورد آزمایشی امتیاز گرفته است؟](https://a-samadi.com/fa/tools/ai-pilot-checklist/#orders) · [آیا تیم مربوط به هر درخواست فرصت بازبینی آن را دارد؟](https://a-samadi.com/fa/tools/ai-pilot-checklist/#teams)
