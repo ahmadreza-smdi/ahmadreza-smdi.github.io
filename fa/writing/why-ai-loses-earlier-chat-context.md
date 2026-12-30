@@ -3,7 +3,7 @@ canonical: "https://a-samadi.com/fa/writing/why-ai-loses-earlier-chat-context.ht
 language: "fa"
 title: "چرا هوش مصنوعی در گفت‌وگوی طولانی پیام قبلی را گم می‌کند؟"
 person: {"@id": "https://a-samadi.com/#person", "name": "Ahmadreza Samadi", "alternateName": ["Ahmad Samadi"], "jobTitle": ["Co-Founder & CTO, Appraiva", "Co-Founder & CEO, Royal Abraj Group"]}
-dates: [{"entity": "https://a-samadi.com/fa/writing/why-ai-loses-earlier-chat-context.html#article", "datePublished": "2026-10-10T12:00:13+03:30", "dateModified": "2026-12-15T02:44:12+03:30"}, {"entity": "https://a-samadi.com/fa/writing/why-ai-loses-earlier-chat-context.html", "dateModified": "2026-12-15T02:44:12+03:30"}]
+dates: [{"entity": "https://a-samadi.com/fa/writing/why-ai-loses-earlier-chat-context.html#article", "datePublished": "2026-10-10T12:00:13+03:30", "dateModified": "2026-12-30T09:44:25+03:30"}, {"entity": "https://a-samadi.com/fa/writing/why-ai-loses-earlier-chat-context.html", "dateModified": "2026-12-30T09:44:25+03:30"}]
 ---
 
 فناوری روزمره به زبان ساده
@@ -14,7 +14,7 @@ dates: [{"entity": "https://a-samadi.com/fa/writing/why-ai-loses-earlier-chat-co
 
 نویسنده: [احمدرضا صمدی](https://a-samadi.com/fa/about.html) · ۱۰ اکتبر ۲۰۲۶ · [نسخه انگلیسی](https://a-samadi.com/writing/why-ai-loses-earlier-chat-context.html)
 
-به‌روزرسانی ۱۵ دسامبر ۲۰۲۶
+به‌روزرسانی ۳۰ دسامبر ۲۰۲۶
 
 ## در یک نگاه
 
@@ -75,6 +75,14 @@ dates: [{"entity": "https://a-samadi.com/fa/writing/why-ai-loses-earlier-chat-co
 [آیا آخرین دستور به دستیار رسید؟ سه نسخه از یک گفت‌وگو را مقایسه کنید.](https://a-samadi.com/fa/studies/ai-instruction-test/)
 
 منبع: [Anthropic: Context windows](https://platform.claude.com/docs/en/build-with-claude/context-windows) · [Anthropic: Effective context engineering for AI agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)
+
+## چرا سه استعلام آخر هم گاهی کافی نیست؟
+
+فرض کنید مشتری می‌خواهد کالایی را در سفارش اولش تغییر دهد. دستیار بعد از آن سه سفارش دیگر را بررسی کرده است. اگر صفحهٔ بازبینی فقط سه استعلام آخر را نشان دهد، مشخصات همان سفارشی که مشتری درباره‌اش حرف می‌زند از قلم می‌افتد. [پروندهٔ ۲۴ را قدم‌به‌قدم ببینید](https://github.com/ahmadreza-smdi/ai-decision-check/blob/14c2d0ef5fbc8b915151c331d5a91c251b922896/approvals/context/README.fa.md).
+
+در بازسازی احمدرضا صمدی از شبیه‌سازی فروشگاهی GPT-4.1، سه استعلام آخر برای ۴۱۷ درخواست از ۴۹۵ درخواست، شمارهٔ سفارش و همهٔ اقلام اولیه را با تعداد درست نشان می‌دادند. با انتخاب آخرین استعلام همان شمارهٔ سفارش، هر ۴۹۵ درخواست پوشش کامل داشتند. [روش محاسبه و موارد استثنا در پیکربندی‌های دیگر (انگلیسی)](https://github.com/ahmadreza-smdi/ai-decision-check/blob/14c2d0ef5fbc8b915151c331d5a91c251b922896/approvals/context/METHOD.md)
+
+این آزمایش فقط اطلاعاتی را می‌سنجد که می‌توان به بازبین نشان داد. از آن نمی‌توان فهمید مدل چه چیزی را فراموش کرده است. حتی با پیدا کردن سفارش درست، آخرین خواستهٔ مشتری و وضعیت فعلی سفارش را جداگانه بررسی کنید. [دانلود ابزار آفلاین و داده‌های ۱٬۹۸۷ درخواست در چهار پیکربندی (ZIP)](https://raw.githubusercontent.com/ahmadreza-smdi/ai-decision-check/14c2d0ef5fbc8b915151c331d5a91c251b922896/approvals/context/Samadi-Order-Context-1.0.zip)
 
 ## توضیح در اسلایدها
 
